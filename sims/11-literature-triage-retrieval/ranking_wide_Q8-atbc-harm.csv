@@ -1,0 +1,41 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,16.0177,13,0.6634,11551327,1999,Canadian journal of dietetic practice and research : a publication of Dietitians of Canada = Revue canadienne de la pratique et de la recherche en dietetique : une publication des Dietetistes du Canada,Beta-Carotene and Lung Cancer: A Review of Randomized Clinical Trials.
+2,16.0071,12,0.6641,12787812,2003,Mutation research,Beta-carotene: a cancer chemopreventive agent or a co-carcinogen?
+3,16.0012,16,0.6616,29889248,2019,Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco,"β-Carotene Supplementation and Lung Cancer Incidence in the Alpha-Tocopherol, Beta-Carotene Cancer Prevention Study: The Role of Tar and Nicotine."
+4,15.9995,23,0.6588,8901854,1996,Journal of the National Cancer Institute,"Alpha-Tocopherol and beta-carotene supplements and lung cancer incidence in the alpha-tocopherol, beta-carotene cancer prevention study: effects of base-line characteristics and study compliance."
+5,15.9965,30,0.6559,18429004,2008,Cancer,Beta-carotene in multivitamins and the possible risk of lung cancer among smokers versus former smokers: a meta-analysis and evaluation of national brands.
+6,15.9935,8,0.6718,8127329,1994,The New England journal of medicine,The effect of vitamin E and beta carotene on the incidence of lung cancer and other cancers in male smokers.
+7,15.9879,2,0.6935,8810825,1996,Nutrition reviews,Beta-carotene increases lung cancer incidence in cigarette smokers.
+8,15.9841,6,0.6723,12804424,2003,The Cochrane database of systematic reviews,Drugs for preventing lung cancer in healthy people.
+9,15.9809,3,0.6866,9611613,1998,Annual review of public health,Chemoprevention of lung cancer: the rise and demise of beta-carotene.
+10,15.9805,34,0.6552,15065316,2003,Monaldi archives for chest disease = Archivio Monaldi per le malattie del torace,Diet and lung cancer.
+11,15.9785,1,0.6949,20738040,2010,Prescrire international,Lung cancer associated with beta-carotene supplementation in smokers.
+12,15.9643,5,0.675,39522798,2024,Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association,"Investigating the relationship between β-carotene intake from diet and supplements, smoking, and lung cancer risk."
+13,15.9526,7,0.6718,20484175,2010,"Cancer prevention research (Philadelphia, Pa.)",Effects of beta-carotene supplementation on molecular markers of lung carcinogenesis in male smokers.
+14,15.9523,40,0.6533,14744731,2004,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology",Dietary carotenoids and risk of lung cancer in a pooled analysis of seven cohort studies.
+15,15.9492,4,0.6752,11914189,2002,American journal of epidemiology,Is residual confounding a reasonable explanation for the apparent protective effects of beta-carotene found in epidemiologic studies of lung cancer in smokers?
+16,15.9437,28,0.6565,10720774,2000,Toxicology letters,Chemoprevention of cancer: lessons to be learned from beta-carotene trials.
+17,15.9108,10,0.6655,18689373,2008,The American journal of clinical nutrition,Carotenoids and the risk of developing lung cancer: a systematic review.
+18,15.8859,25,0.6584,23076895,2012,The Cochrane database of systematic reviews,Drugs for preventing lung cancer in healthy people.
+19,15.8716,33,0.6553,12635093,2003,Seminars in oncology,The role of carotenoids on the risk of lung cancer.
+20,15.8363,22,0.6592,8348063,1993,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology",The Carotene and Retinol Efficacy Trial (CARET) to prevent lung cancer in high-risk populations: pilot study with cigarette smokers.
+21,15.834,38,0.6538,10466174,1999,The Proceedings of the Nutrition Society,Vitamins and lung cancer.
+22,15.7865,14,0.6617,10568335,1999,Nutrition reviews,Procarcinogenic and anticarcinogenic effects of beta-carotene.
+23,15.779,21,0.6593,9209902,1997,Hematology/oncology clinics of North America,Chemoprevention of respiratory tract cancer.
+24,15.7635,36,0.6547,19208726,2009,American journal of epidemiology,"Long-term use of beta-carotene, retinol, lycopene, and lutein supplements and lung cancer risk: results from the VITamins And Lifestyle (VITAL) study."
+25,15.7467,39,0.6537,14585306,2003,Molecular aspects of medicine,Prooxidant effects of beta-carotene in cultured cells.
+26,15.723,20,0.6599,8090376,1994,Nutrition reviews,"The Alpha-Tocopherol, Beta-Carotene Cancer Prevention Study in Finland."
+27,15.6991,31,0.6558,8538202,1995,Journal of cellular biochemistry. Supplement,beta-carotene and cancer chemoprevention.
+28,15.557,11,0.6647,7495244,1995,The American journal of clinical nutrition,"Beta-Carotene, vitamin A, and lung cancer chemoprevention: results of an intermediate endpoint study."
+29,15.4653,9,0.667,10528024,1999,Journal of the National Cancer Institute,Serum alpha-tocopherol and subsequent risk of lung cancer among male smokers.
+30,15.431,24,0.6587,10391016,1999,Nutrition reviews,Dietary carotenoids and lung cancer: a review of recent research.
+31,15.3717,15,0.6616,1457358,1992,British journal of cancer,Beta-carotene supplementation in smokers reduces the frequency of micronuclei in sputum.
+32,15.2347,27,0.6582,12597353,2003,Expert review of anticancer therapy,Chemoprevention of lung cancer: soon daily practice?
+33,15.0522,29,0.6562,12759389,2003,Journal of the National Cancer Institute,Neoplastic and antineoplastic effects of beta-carotene on colorectal adenoma recurrence: results of a randomized trial.
+34,15.0011,32,0.6556,14611918,2003,"Lung cancer (Amsterdam, Netherlands)",Chemoprevention of lung cancer: current status and future prospects.
+35,14.0841,35,0.6548,9541437,1998,Acta ophthalmologica Scandinavica,Retinal vascular changes following supplementation with alpha-tocopherol or beta-carotene.
+36,13.7673,17,0.6615,11440962,2001,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology","Prediagnostic levels of serum beta-cryptoxanthin and retinol predict smoking-related lung cancer risk in Shanghai, China."
+37,13.0495,18,0.6615,3055930,1988,The American journal of clinical nutrition,Serum level changes after administration of a pharmacologic dose of beta-carotene.
+38,12.6847,26,0.6582,15454352,2004,Nutrition and cancer,"Supplemental beta-carotene, smoking, and urinary F2-isoprostane excretion in patients with prior early stage head and neck cancer."
+39,12.6649,19,0.661,12814997,2003,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology","The association between lung and prostate cancer risk, and serum micronutrients: results and lessons learned from beta-carotene and retinol efficacy trial."
+40,7.0926,37,0.6538,11489760,2001,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology",Exposure to environmental tobacco smoke is associated with lower plasma beta-carotene levels among nonsmoking women married to a smoker.

@@ -1,0 +1,15 @@
+CIC-DUX4 fusion oncoprotein drives small round cell sarcoma.
+CIC::DUX4 suppresses MHC class I antigen presentation via p300 and CBP.
+p300/CBP bromodomain inhibitors inobrodib and A-485 reverse histone H3 acetylation.
+EZH2 inhibition with tazemetostat depletes H3K27me3.
+DUX4 antagonises STAT1 and blocks interferon-stimulated gene induction.
+MCL1 is a dependency in CIC::DUX4 tumoroid models.
+HMGA2, IGF2BP, IGF2, IGF1R and the AKT-mTOR axis confer trabectedin sensitivity.
+Pembrolizumab monotherapy in advanced soft tissue sarcoma and bone sarcoma.
+Nivolumab plus relatlimab dual immune checkpoint blockade.
+Beta-carotene supplementation and lung cancer incidence in smokers.
+Fermented food diet modulates gut microbiota and inflammation.
+Regional hyperthermia with neoadjuvant chemotherapy in high-risk soft tissue sarcoma.
+Ifosfamide, doxorubicin, etoposide, vincristine and cyclophosphamide chemotherapy.
+SLFN11 and DNA damage response determine chemosensitivity.
+Ewing sarcoma and undifferentiated round cell sarcoma of bone and soft tissue.

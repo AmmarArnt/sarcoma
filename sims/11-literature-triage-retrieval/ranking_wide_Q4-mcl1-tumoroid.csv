@@ -1,0 +1,4 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.6652,1,0.6125,40841513,2025,Nature communications,Patient-derived tumoroids from CIC::DUX4 rearranged sarcoma identify MCL1 as a therapeutic target.
+2,14.2081,2,0.5872,40841360,2025,Nature communications,Small round cell sarcoma tumoroid biobank reveals CIC::DUX4 sarcoma vulnerability to MCL-1 inhibition.
+3,-7.7082,3,0.4852,34685592,2021,Cells,The CAM Model for CIC-DUX4 Sarcoma and Its Potential Use for Precision Medicine.

@@ -1,0 +1,30 @@
+{
+  "accessed": "2026-12-18",
+  "arms": {
+    "narrow": 60,
+    "wide": 500
+  },
+  "rerank_top": 40,
+  "results": [
+    {
+      "arm": "narrow",
+      "gold_total": 11,
+      "gold_in_pool": 8,
+      "retrieval_top1": 6,
+      "retrieval_top5": 8,
+      "rerank_top1": 6,
+      "rerank_top5": 8,
+      "rerank_top10": 8
+    },
+    {
+      "arm": "wide",
+      "gold_total": 11,
+      "gold_in_pool": 11,
+      "retrieval_top1": 7,
+      "retrieval_top5": 10,
+      "rerank_top1": 8,
+      "rerank_top5": 10,
+      "rerank_top10": 11
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.8728,1,0.6581,37092726,2023,eLife,Human DUX4 and mouse Dux interact with STAT1 and broadly inhibit interferon-stimulated gene induction.
+2,14.4784,2,0.622,31327741,2019,Developmental cell,DUX4 Suppresses MHC Class I to Promote Cancer Immune Evasion and Resistance to Checkpoint Blockade.
+3,8.3338,4,0.5873,37691147,2023,Cell reports,DUX4 expression in cancer induces a metastable early embryonic totipotent program.
+4,5.6541,3,0.5898,43050516,2026,Science advances,The interferon-gamma response pathway is a targetable driver of FSHD muscular dystrophy progression.
+5,5.3223,8,0.5754,31505171,2019,Developmental cell,"The Good, The Bad, and The Unexpected: Roles of DUX4 in Health and Disease."
+6,3.091,5,0.5839,37747887,2023,PLoS biology,The transcription factor DUX4 orchestrates translational reprogramming by broadly suppressing translation efficiency and promoting expression of DUX4-induced mRNAs.
+7,1.2216,10,0.5651,40965510,2025,The Journal of experimental medicine,DUX4-stimulated genes define an antiviral defense program in human placental trophoblasts.
+8,1.2158,9,0.5664,39896594,2025,bioRxiv : the preprint server for biology,DUX4-stimulated genes define an antiviral defense program in human placental trophoblasts.
+9,1.0418,11,0.5467,41211819,2025,mBio,Human-specific activation of the DUX4-SLC34A2 axis by herpesviruses suppresses antiviral innate immunity.
+10,0.8005,12,0.5371,41299516,2025,Molecular cancer,Modeling CIC::DUX4 sarcoma reveals oncogene-mediated MHCI-dependent immune evasion.
+11,0.2478,6,0.5832,37502871,2023,bioRxiv : the preprint server for biology,DUX4 is a common driver of immune evasion and immunotherapy failure in metastatic cancers.
+12,0.2275,7,0.583,38829686,2024,eLife,DUX4 is a common driver of immune evasion and immunotherapy failure in metastatic cancers.
+13,-10.9574,13,0.5096,40427614,2025,Biomolecules,Embryonic Origins of Cancer: Insights from Double Homeobox 4 Regulation.
+14,-12.927,14,0.5079,37876935,2023,Frontiers in immunology,Pioneer factors in viral infection.

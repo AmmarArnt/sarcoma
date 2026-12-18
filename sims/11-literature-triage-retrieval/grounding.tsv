@@ -1,0 +1,77 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.941	0	8
+oncology_detection_superclinical	Cancer	small round cell sarcoma	0.889	35	59
+oncology_detection_superclinical	Gene_or_gene_product	CIC	0.677	61	64
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.894	66	70
+oncology_detection_superclinical	Gene_or_gene_product	I	0.483	92	93
+oncology_detection_superclinical	Gene_or_gene_product	p300	0.938	119	123
+oncology_detection_superclinical	Gene_or_gene_product	CBP	0.931	128	131
+oncology_detection_superclinical	Gene_or_gene_product	p300	0.937	133	137
+oncology_detection_superclinical	Gene_or_gene_product	CBP	0.932	138	141
+oncology_detection_superclinical	Simple_chemical	inobrodib	0.970	165	174
+oncology_detection_superclinical	Simple_chemical	A-485	0.962	179	184
+oncology_detection_superclinical	Gene_or_gene_product	histone H3	0.936	193	203
+oncology_detection_superclinical	Gene_or_gene_product	EZH2	0.947	217	221
+oncology_detection_superclinical	Simple_chemical	tazemetostat	0.965	238	250
+oncology_detection_superclinical	Gene_or_gene_product	H3K27me3	0.938	260	268
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.932	270	274
+oncology_detection_superclinical	Gene_or_gene_product	STAT1	0.940	287	292
+oncology_detection_superclinical	Gene_or_gene_product	interferon-stimulated	0.945	304	325
+oncology_detection_superclinical	Gene_or_gene_product	MCL1	0.946	342	346
+oncology_detection_superclinical	Cell	CIC	0.835	366	369
+oncology_detection_superclinical	Cell	DUX4 tumoroid	0.904	371	384
+oncology_detection_superclinical	Gene_or_gene_product	HMGA2	0.937	393	398
+oncology_detection_superclinical	Gene_or_gene_product	IGF2BP	0.937	400	406
+oncology_detection_superclinical	Gene_or_gene_product	IGF2	0.928	408	412
+oncology_detection_superclinical	Gene_or_gene_product	IGF1R	0.943	414	419
+oncology_detection_superclinical	Gene_or_gene_product	AKT-mTOR	0.938	428	436
+oncology_detection_superclinical	Gene_or_gene_product	trabectedin	0.942	449	460
+oncology_detection_superclinical	Simple_chemical	Pembrolizumab	0.959	474	487
+oncology_detection_superclinical	Cancer	soft tissue sarcoma	0.795	512	531
+oncology_detection_superclinical	Cancer	bone sarcoma	0.943	536	548
+oncology_detection_superclinical	Simple_chemical	Nivolumab	0.958	550	559
+oncology_detection_superclinical	Simple_chemical	relatlimab	0.964	565	575
+oncology_detection_superclinical	Simple_chemical	Beta-carotene	0.954	609	622
+oncology_detection_superclinical	Cancer	lung cancer	0.955	643	654
+oncology_detection_superclinical	Cellular_component	gut	0.395	707	710
+oncology_detection_superclinical	Tissue	microbiota	0.373	711	721
+oncology_detection_superclinical	Cancer	high-risk soft tissue sarcoma	0.770	795	824
+oncology_detection_superclinical	Simple_chemical	Ifosfamide	0.954	826	836
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.934	838	849
+oncology_detection_superclinical	Simple_chemical	etoposide	0.958	851	860
+oncology_detection_superclinical	Simple_chemical	vincristine	0.956	862	873
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.908	878	894
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.941	909	915
+oncology_detection_superclinical	Cellular_component	DNA	0.855	920	923
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.963	968	981
+oncology_detection_superclinical	Cancer	round cell sarcoma	0.934	1003	1021
+oncology_detection_superclinical	Organ	bone	0.407	1025	1029
+oncology_detection_superclinical	Tissue	soft tissue	0.651	1034	1045
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.900	0	8
+pharma_detection_superclinical	CHEM	CIC	0.889	61	64
+pharma_detection_superclinical	CHEM	DUX4	0.581	66	70
+pharma_detection_superclinical	CHEM	inobrodib	0.917	165	174
+pharma_detection_superclinical	CHEM	A-485	0.934	179	184
+pharma_detection_superclinical	CHEM	tazemetostat	0.941	238	250
+pharma_detection_superclinical	CHEM	DUX4	0.928	270	274
+pharma_detection_superclinical	CHEM	CIC	0.853	366	369
+pharma_detection_superclinical	CHEM	DUX4	0.446	371	375
+pharma_detection_superclinical	CHEM	trabectedin	0.943	449	460
+pharma_detection_superclinical	CHEM	Pembrolizumab	0.940	474	487
+pharma_detection_superclinical	CHEM	Nivolumab	0.945	550	559
+pharma_detection_superclinical	CHEM	relatlimab	0.918	565	575
+pharma_detection_superclinical	CHEM	Beta-carotene	0.941	609	622
+pharma_detection_superclinical	CHEM	Ifosfamide	0.952	826	836
+pharma_detection_superclinical	CHEM	doxorubicin	0.946	838	849
+pharma_detection_superclinical	CHEM	etoposide	0.949	851	860
+pharma_detection_superclinical	CHEM	vincristine	0.952	862	873
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.954	878	894
+disease_detection_superclinical	DISEASE	sarcoma	0.907	52	59
+disease_detection_superclinical	DISEASE	tumoroid	0.916	376	384
+disease_detection_superclinical	DISEASE	soft tissue sarcoma	0.953	512	531
+disease_detection_superclinical	DISEASE	bone sarcoma	0.892	536	548
+disease_detection_superclinical	DISEASE	lung cancer	0.967	643	654
+disease_detection_superclinical	DISEASE	hyperthermia	0.949	749	761
+disease_detection_superclinical	DISEASE	soft tissue sarcoma	0.956	805	824
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.953	968	981
+disease_detection_superclinical	DISEASE	round cell sarcoma	0.512	1003	1021

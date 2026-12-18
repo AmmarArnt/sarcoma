@@ -1,0 +1,246 @@
+{
+  "accessed": "2026-12-18",
+  "rerank_top": 40,
+  "pools": [
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q1-mhc1-p300",
+      "pubmed_query": "(CIC-DUX4 OR \"CIC::DUX4\" OR \"CIC rearranged\") AND sarcoma",
+      "pmids_returned": 60,
+      "with_abstract": 60,
+      "esearch_position": {
+        "41299516": 35
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q2-p300-requirement",
+      "pubmed_query": "(\"CIC-DUX4\" OR \"CIC::DUX4\") AND (p300 OR CBP OR acetylation OR coactivator)",
+      "pmids_returned": 6,
+      "with_abstract": 6,
+      "esearch_position": {
+        "34642317": 5,
+        "38275898": 3
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q3-dux4-stat1-isg",
+      "pubmed_query": "DUX4 AND (STAT1 OR interferon OR ISG OR immune evasion)",
+      "pmids_returned": 14,
+      "with_abstract": 14,
+      "esearch_position": {
+        "37092726": 12
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q4-mcl1-tumoroid",
+      "pubmed_query": "(\"CIC::DUX4\" OR \"CIC-DUX4\" OR \"round cell sarcoma\") AND (MCL1 OR \"MCL-1\" OR tumoroid OR organoid)",
+      "pmids_returned": 3,
+      "with_abstract": 3,
+      "esearch_position": {
+        "40841513": 1,
+        "40841360": 2
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q5-hmga2-igf1r",
+      "pubmed_query": "(\"CIC-DUX4\" OR \"CIC::DUX4\") AND (HMGA2 OR IGF1R OR IGF2BP OR mTOR OR trabectedin)",
+      "pmids_returned": 5,
+      "with_abstract": 5,
+      "esearch_position": {
+        "34903601": 2
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q6-sarc028",
+      "pubmed_query": "pembrolizumab AND sarcoma AND (phase 2 OR multicentre OR multicenter)",
+      "pmids_returned": 60,
+      "with_abstract": 60,
+      "esearch_position": {
+        "28988646": null
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q7-dual-icb-case",
+      "pubmed_query": "(\"CIC::DUX4\" OR \"CIC-DUX4\") AND (nivolumab OR relatlimab OR immunotherapy OR checkpoint)",
+      "pmids_returned": 4,
+      "with_abstract": 4,
+      "esearch_position": {
+        "40128305": 2
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q8-atbc-harm",
+      "pubmed_query": "beta carotene AND (lung cancer) AND (supplementation OR prevention trial)",
+      "pmids_returned": 60,
+      "with_abstract": 58,
+      "esearch_position": {
+        "8127329": null
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q9-fermented-foods",
+      "pubmed_query": "fermented food diet AND (microbiome OR microbiota) AND inflammation",
+      "pmids_returned": 60,
+      "with_abstract": 60,
+      "esearch_position": {
+        "34256014": null
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "narrow",
+      "retmax": 60,
+      "question_id": "Q10-hyperthermia-sts",
+      "pubmed_query": "regional hyperthermia AND soft tissue sarcoma AND (randomised OR randomized OR chemotherapy)",
+      "pmids_returned": 60,
+      "with_abstract": 55,
+      "esearch_position": {},
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q1-mhc1-p300",
+      "pubmed_query": "(CIC-DUX4 OR \"CIC::DUX4\" OR \"CIC rearranged\") AND sarcoma",
+      "pmids_returned": 289,
+      "with_abstract": 266,
+      "esearch_position": {
+        "41299516": 35
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q2-p300-requirement",
+      "pubmed_query": "(\"CIC-DUX4\" OR \"CIC::DUX4\") AND (p300 OR CBP OR acetylation OR coactivator)",
+      "pmids_returned": 6,
+      "with_abstract": 6,
+      "esearch_position": {
+        "34642317": 5,
+        "38275898": 3
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q3-dux4-stat1-isg",
+      "pubmed_query": "DUX4 AND (STAT1 OR interferon OR ISG OR immune evasion)",
+      "pmids_returned": 14,
+      "with_abstract": 14,
+      "esearch_position": {
+        "37092726": 12
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q4-mcl1-tumoroid",
+      "pubmed_query": "(\"CIC::DUX4\" OR \"CIC-DUX4\" OR \"round cell sarcoma\") AND (MCL1 OR \"MCL-1\" OR tumoroid OR organoid)",
+      "pmids_returned": 3,
+      "with_abstract": 3,
+      "esearch_position": {
+        "40841513": 1,
+        "40841360": 2
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q5-hmga2-igf1r",
+      "pubmed_query": "(\"CIC-DUX4\" OR \"CIC::DUX4\") AND (HMGA2 OR IGF1R OR IGF2BP OR mTOR OR trabectedin)",
+      "pmids_returned": 5,
+      "with_abstract": 5,
+      "esearch_position": {
+        "34903601": 2
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q6-sarc028",
+      "pubmed_query": "pembrolizumab AND sarcoma AND (phase 2 OR multicentre OR multicenter)",
+      "pmids_returned": 81,
+      "with_abstract": 80,
+      "esearch_position": {
+        "28988646": 78
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q7-dual-icb-case",
+      "pubmed_query": "(\"CIC::DUX4\" OR \"CIC-DUX4\") AND (nivolumab OR relatlimab OR immunotherapy OR checkpoint)",
+      "pmids_returned": 4,
+      "with_abstract": 4,
+      "esearch_position": {
+        "40128305": 2
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q8-atbc-harm",
+      "pubmed_query": "beta carotene AND (lung cancer) AND (supplementation OR prevention trial)",
+      "pmids_returned": 442,
+      "with_abstract": 395,
+      "esearch_position": {
+        "8127329": 385
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q9-fermented-foods",
+      "pubmed_query": "fermented food diet AND (microbiome OR microbiota) AND inflammation",
+      "pmids_returned": 173,
+      "with_abstract": 172,
+      "esearch_position": {
+        "34256014": 124
+      },
+      "accessed": "2026-12-18"
+    },
+    {
+      "arm": "wide",
+      "retmax": 500,
+      "question_id": "Q10-hyperthermia-sts",
+      "pubmed_query": "regional hyperthermia AND soft tissue sarcoma AND (randomised OR randomized OR chemotherapy)",
+      "pmids_returned": 325,
+      "with_abstract": 291,
+      "esearch_position": {},
+      "accessed": "2026-12-18"
+    }
+  ]
+}

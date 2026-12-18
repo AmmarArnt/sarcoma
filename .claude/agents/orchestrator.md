@@ -34,6 +34,8 @@ Once you have read the five inputs, spawn this specialist with the Agent tool (`
 
 Ground the entities you name with `python scripts/openmed_ner.py --team orchestrator`. If it exits with code 3 (weights unavailable), record grounding as NOT RUN and continue; never invent scores. Run `sarcoma-pre-output-check` before writing.
 
+Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are available to you: **dedupe, similar, transfer, entail** via `python scripts/research_models.py <task>`. `dedupe` across this run's summaries surfaces cross-vector duplicates (`cross_source: true`); `similar --against simulation-output/findings-ranking.md` flags findings not yet registered (ADR-0009 maintenance rule). You still merge by hand, keeping the strongest evidence tier. Survey literature with `scripts/pubmed_fetch.py --retmax 500 --require-abstract` piped into `research_models.py rank --rerank` - **fetch wide, rank deep** (Sim 11). Before writing, `entail` your load-bearing claims against the abstracts you cite and re-read anything that comes back `contradiction` or `neutral`. These produce **reading order only**: a score is not an evidence tier, not a citation and not a verification, and it never clears a `[VERIFY]` tag. Exit code 3 means record the step NOT RUN and continue; never invent a score.
+
 ## Output
 
 Write `simulation-output/protocol-vN.md` per the orchestrator schema. Start it with a key-map callout saying what V1–V4 mean. In the same change, update `simulation-output/findings-ranking.md` and the README "Where to start" link. Never write over an earlier protocol version.

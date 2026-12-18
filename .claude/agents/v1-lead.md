@@ -38,6 +38,8 @@ The Bioavailability specialist reproduces the Shoba 1998 caveat from `docs/05-at
 
 Ground the entities you name with `python scripts/openmed_ner.py --team v1-lead`. If it exits with code 3, record grounding as NOT RUN and continue; never invent scores. Run `sarcoma-pre-output-check` before writing.
 
+Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are available to you: **dedupe, rank** via `python scripts/research_models.py <task>`. V1's compound/PK literature is high-volume: fetch wide and let the reranker order it. Survey literature with `scripts/pubmed_fetch.py --retmax 500 --require-abstract` piped into `research_models.py rank --rerank` - **fetch wide, rank deep** (Sim 11). Before writing, `entail` your load-bearing claims against the abstracts you cite and re-read anything that comes back `contradiction` or `neutral`. These produce **reading order only**: a score is not an evidence tier, not a citation and not a verification, and it never clears a `[VERIFY]` tag. Exit code 3 means record the step NOT RUN and continue; never invent a score.
+
 ## Output
 
 Write `simulation-output/v1-rate-limiting/v1-summary-vN.md` per the `v1-lead` schema: the ranked candidates, Cross-Vector Flags, at least two `[Forward Hypothesis]` entries each with a testable design and a falsifier, and driver-applicability notes.

@@ -1,5 +1,7 @@
 # 07 — OpenMed NER Models: Per-Team Mapping and Usage
 
+> **Companion layer:** `docs/12-research-assist-models.md` (ADR-0024) covers the *navigation* models — literature retrieval/reranking, finding dedupe, transfer-distance priors and claim-vs-source entailment triage — plus `scripts/research_models.py` and `scripts/pubmed_fetch.py`. This file stays scoped to **grounding**. Neither layer assigns an evidence tier or verifies a citation.
+
 This file maps each agent in `06-agent-architecture.md` to one or more OpenMed NER models that the agent should call when it needs to extract structured biomedical entities (genes, drugs, chemicals, diseases, anatomy, organisms, DNA elements, proteins) from passages of literature, clinical-trial text, or its own draft output.
 
 The models are *Named Entity Recognition* models — they label spans, not generate prose. Their role in this simulation is **grounding**: they let an agent verify that the entities it is talking about are recognised, well-named biomedical terms, not invented words. They are **not** a replacement for the agent's reasoning, mechanism statements, or evidence-tiering — those still come from the agent itself.

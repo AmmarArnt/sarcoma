@@ -1,0 +1,41 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.7002,5,0.6468,40647044,2025,"Foods (Basel, Switzerland)",Fermented Foods as Functional Systems: Microbial Communities and Metabolites Influencing Gut Health and Systemic Outcomes.
+2,14.4477,4,0.6572,42619926,2026,bioRxiv : the preprint server for biology,Fermentation-Derived Metabolites Shape Host Biology to Attenuate Severity of Inflammatory and Metabolic Disease.
+3,13.6301,8,0.6389,41195914,2025,Molecular nutrition & food research,Gut Microbiota and Dietary Strategies for Age-Related Diseases.
+4,12.5509,14,0.6239,41129937,2025,Semergen,Food-driven inflammation in inflammatory bowel disease: Dietary instigators and emerging nutritional strategies.
+5,11.2124,2,0.6593,42588462,2026,"Molecules (Basel, Switzerland)",How Complex Dietary Fibers Can Be Used to Shape the Human Gut Microbiome Toward Reduced Inflammatory Potential: A Pilot Study.
+6,10.7331,23,0.6128,40077728,2025,Nutrients,The Detrimental Impact of Ultra-Processed Foods on the Human Gut Microbiome and Gut Barrier.
+7,9.9641,1,0.6594,39738315,2024,Scientific reports,Modulating the human gut microbiome and health markers through kombucha consumption: a controlled clinical study.
+8,9.7595,38,0.5999,42280310,2026,Nutrients,"Early Biomarkers, Risk Factors, and Functional Indicators of Healthy Longevity and Their Relationship with Diet."
+9,8.7764,3,0.6589,41282040,2025,"Medical archives (Sarajevo, Bosnia and Herzegovina)",Impact of Areca Catechu Kombucha on Inflammatory Markers and Gut Microbiota - a Review.
+10,8.4164,6,0.6423,41879065,2026,The British journal of nutrition,Culturally acceptable fermented grain may improve gut health in South African postpartum mothers in a randomised trial.
+11,8.1182,35,0.6026,40795534,2025,Semergen,Gut microbiome-centric nutritional strategies in inflammatory bowel disease: Modulating dysbiosis for therapeutic benefit.
+12,7.9788,15,0.6231,41424069,2025,The Proceedings of the Nutrition Society,"Probiotics, prebiotics, and synbiotics to counteract sarcopenia: where are we now and what challenges need to be faced?"
+13,6.7283,7,0.6389,41094562,2025,Journal of translational medicine,The anti-inflammatory effects of three different dietary supplement interventions.
+14,5.7124,17,0.6226,41687784,2026,The Journal of nutrition,Impact of Yogurt and Rolled Oats Consumption on the Gut Microbiome: A Randomized Crossover Study Displaying Individual Responses and General Resilience.
+15,5.2758,12,0.6319,42884751,2026,Nutrients,Is There a Relationship Between the Gut Microbiome and the Functional Capabilities of Skeletal Muscle? A Narrative Review.
+16,5.0603,10,0.6353,40476741,2025,Journal of food science,The Impact of Fermented Milk Products on Gut Microbiota-Derived Metabolites in Obesity: A Narrative Review.
+17,3.6627,28,0.6067,40993517,2025,BMC microbiology,Consumption of traditional Sardinian fermented milk promotes changes in the rat gut microbiota composition and functions.
+18,2.115,9,0.636,40047326,2025,Journal of food science,Evaluation of antiobesogenic properties of fermented foods: In silico insights.
+19,1.1024,19,0.6201,41867676,2026,Frontiers in nutrition,Dietary index for gut microbiota is inversely associated with colorectal cancer risk: a case-control study.
+20,1.0624,24,0.6109,41734872,2026,"Advances in nutrition (Bethesda, Md.)","Gut Microbiome-Associated Effects of Plant-Based Diets on Glucose Homeostasis, Body Composition, and Cognitive Function: A Scoping Review."
+21,0.5973,29,0.6049,41754095,2026,Nutrients,"The Diet-Microbiota-Polyamine Axis in Intestinal Aging: Microbial Pathways, Functional Foods, and Physiological Implications."
+22,0.0421,22,0.6131,41370015,2026,Nutrition reviews,Elucidating the Probiotic Potential of Lactobacillus and Bifidobacterium Species in Modulating Glucose Metabolism and Inflammation in Gestational Diabetes Mellitus: A Scoping Review.
+23,-1.0752,21,0.6166,41156481,2025,Nutrients,Co-Fermented Black Barley and Quinoa Alleviate Hepatic Inflammation via Regulating Metabolic Disorders and Gut Microbiota in Mice Fed with High-Fat Diet.
+24,-1.7134,18,0.6207,43049815,2026,Current atherosclerosis reports,"Gut Microbiota, Red Wine and Atherosclerosis."
+25,-1.9876,36,0.602,42641696,2027,Immunology letters,Innate Lymphoid Cells and diet: the multitask cells in metabolic syndrome progression.
+26,-2.6698,25,0.6092,42098165,2026,NPJ biofilms and microbiomes,Dietary grape pomace mitigates high-NSP-induced inflammation and production loss via microbiome-SCFA-immune mediated pathways.
+27,-3.1305,30,0.6044,42797015,2026,Nutrients,Microbiome-Derived Metabolic Signaling in the Gut-Skin Axis: Implications for Nutricosmetics and Healthy Skin Aging.
+28,-3.3831,11,0.6338,41076330,2026,"Nutrition, metabolism, and cardiovascular diseases : NMCD","Effect of different kefir dosages on inflammation status, metabolic profile, and anthropometric measurements in adults: A systematic review and meta-analysis."
+29,-3.4525,26,0.6073,43001593,2026,Journal of food science,Synbiotic Kefir-Yacon Drink Ameliorates Hypertension by Modulating Antioxidant and Anti-Inflammatory Pathways.
+30,-4.2021,33,0.603,42070309,2026,International journal of food microbiology,From economic crop to high-value product: Fermentation of chestnut protein by Lactobacillus rhamnosus ameliorates chronic inflammation via the gut microbiota-SCFAs axis.
+31,-4.3052,40,0.5977,41314291,2026,The Journal of nutrition,"Effects of Kefir Consumption on Gastrointestinal Health, Biochemical Parameters, Sleep, and Mental Well-Being in Healthy Young Adults: a Randomized Controlled Trial."
+32,-4.4679,31,0.6035,40431358,2025,Nutrients,"Beneficial Effects of Traditional Fermented Soybean Sauce (Kanjang) on Memory Function, Body Water, and Glucose Metabolism: Roles of Gut Microbiota and Neuroinflammation."
+33,-5.8057,13,0.6249,42655130,2026,Microorganisms,"Precision Nutrigenomics in Cultured Finfish: Dietary Regulation of Gene Expression, Microbial Ecology, Metabolism, and Immunity."
+34,-6.4232,27,0.6073,43177692,2026,"Foods (Basel, Switzerland)",Effects of Lacticaseibacillus paracasei-Saccharomyces cerevisiae Co-Fermented Cyperus esculentus L. Tuber Milk on High-Fat Diet-Induced Obesity: An Exploratory Multi-Omics Study.
+35,-6.626,20,0.6187,42669294,2026,Food & function,"Effects of γ-aminobutyric acid-rich fermented rice bran on hepatic histology, gut microbiota, and fecal metabolites in a rat model of high-fat diet-induced NAFLD-like hepatic injury."
+36,-7.6447,39,0.5986,39531444,2024,PloS one,Lactobacillus plantarum KAD protects against high-fat diet-induced hepatic complications in Swiss albino mice: Role of inflammation and gut integrity.
+37,-8.218,34,0.6027,41683230,2026,Nutrients,Supplementation of Yoghurt with Apilactobacillus kunkeei Strain Ameliorates Non-Alcoholic Fatty Liver Disease in Rat Model.
+38,-9.1665,32,0.6032,41778161,2026,Frontiers in endocrinology,Lacticaseibacillus rhamnosus B6 alleviates metabolic dysfunction-associated fatty liver disease by suppressing intestinal LPS synthesis and regulating lipid metabolism.
+39,-9.619,16,0.6226,40133027,2025,"The journal of nutrition, health & aging",Microbiota-derived resveratrol metabolites: New biomarkers of red wine consumption are inversely associated with inflammation in a longitudinal study of a Mediterranean population.
+40,-13.0988,37,0.5999,39630625,2024,PloS one,Relationship between frequency of yogurt consumption at 1 year of age and development at 3 years of age: The Japan Environment and Children's Study.

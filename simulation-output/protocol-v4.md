@@ -639,7 +639,7 @@ regulatory/trial facts: **2026-06-14** unless noted; **v4 additions full-text/ab
 - Tazemetostat worldwide withdrawal 2026-03-09 (Ipsen press releases; OncLive; CancerNetwork) `[VERIFY]`; NCT02601950, NCT04917042. Valemetostat NCT07303387.
 - BMS-986158 NCT02419417 / PMID 36077617; pediatric NCT03936465; OTX015 NCT02296476; AZD5153 (AACR/MCT 2023); ZEN-3694 NCT06161493.
 - Palbociclib GEIS ph2 PMC10598203; abemaciclib DDLPS (JCO PO.21.00211). CDK4/6i FDA 2015–2017 / EMA 2016–2018.
-- EORTC 62961-ESHO 95 (Issels, *Lancet Oncol* 2010;11:561-570; *JAMA Oncol* 2018) NCT00003052 `[PMID VERIFY]` — regional hyperthermia STS.
+- EORTC 62961-ESHO 95 — regional hyperthermia STS: Issels et al., *Lancet Oncol* 2010;11:561-570, **PMID 20434400**, DOI 10.1016/S1470-2045(10)70071-1, PMC3517819; long-term outcomes *JAMA Oncol* 2018, **PMID 29450452**, DOI 10.1001/jamaoncol.2017.4996, PMC5885262. NCT00003052. *(`[PMID VERIFY]` resolved 2026-12-18 via Sim 11 / live E-utilities — both records confirmed Phase III RCT, no retraction or erratum flag. Bibliographic identity only: claims about the trial's results still require full text per ADR-0020.)*
 
 **Immune / V4:**
 - Tawbi et al. *Lancet Oncol* 2017, PMID 28988646 (SARC028); D'Angelo et al. *Lancet Oncol* 2018 (Alliance A091401; 2024 expansion PMID 39343511).
