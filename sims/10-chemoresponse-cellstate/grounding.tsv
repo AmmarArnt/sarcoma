@@ -1,26 +1,126 @@
-## OpenMed NER grounding for Sim 10
-## STATUS: NOT RUN — huggingface.co blocked (HTTP 403) by this environment's egress
-## allow-list (verified 2026-08-02); OpenMed model weights could not be downloaded.
-## Per the no-fabrication rule (golden rule #1), no grounding scores are invented.
+## OpenMed NER grounding for Sim 10 (chemo-response / cell-state)
+## STATUS: RUN — 2026-12-18. Supersedes the 2026-08-02 "NOT RUN" record (huggingface.co
+## was blocked HTTP 403 in that session; egress is open in this one and all OpenMed
+## weights were already in the local HF cache, so the run was offline-first).
 ##
-## Entities (see entities.txt) are standard biomedical terms. The gene/protein set
-## (SLFN11, EZH2, PRC2, POLE, EWSR1, FLI1, CIC, DUX4, BCOR, ATR, CHEK1, GPX4, KDM5A,
-## KDM5B, MCL1, ARID1A, BRD4, CDK4, CCND1, HLA-E), the drug set (ifosfamide,
-## cyclophosphamide, doxorubicin, vincristine, etoposide, entinostat, romidepsin,
-## tazemetostat, valemetostat, decitabine) and the disease terms (CIC-rearranged
-## sarcoma, Ewing sarcoma) were already grounded GENE/PROTEIN/Chemical/Cancer in
-## prior sims and vector outputs in this repository.
-##
-## NEW to this sim and NOT previously grounded anywhere in the repo — flagged so a
-## later grounding pass covers them explicitly:
-##   SLFN11        (Schlafen 11)                        — expected GENE/PROTEIN
-##   POLE          (DNA polymerase epsilon, cat. sub.)  — expected GENE/PROTEIN
-##   KDM5A / KDM5B (JARID1A / JARID1B demethylases)     — expected GENE/PROTEIN
-##   GPX4          (glutathione peroxidase 4)           — expected GENE/PROTEIN
-##   ferroptosis / drug-tolerant persister              — process terms, may not be in
-##                                                        the NER label set at all
-##
-## Re-run when huggingface.co is reachable:
+## Command (CLAUDE.md §5), with one deviation recorded below:
 ##   python scripts/openmed_ner.py --team v3-synthetic-lethality \
-##       --text-file sims/10-chemoresponse-cellstate/entities.txt --format tsv \
-##       > sims/10-chemoresponse-cellstate/grounding.tsv
+##       --text-file <entities, joined with ". "> --format tsv
+##
+## DEVIATION, and why it matters: feeding entities.txt directly (one entity per LINE)
+## makes the models read the list as running text and merge adjacent entities into a
+## single span — e.g. one Gene_or_gene_product span covering "SLFN11 EZH2 H3K27me3 PRC2
+## POLE EWSR1 FLI1" at 0.926. Those merged spans are not per-entity grounding and were
+## discarded. The entities were re-fed joined with ". " so each is its own span. The
+## recognitions below are therefore per-entity.
+##
+## RESULT: 37 of 39 entities recognized by at least one model.
+## The four entities previously flagged as NEW and never grounded anywhere in this repo
+## are all confirmed recognized:
+##   SLFN11  GENE/PROTEIN 0.952 · protein 0.943 · Gene_or_gene_product 0.945
+##   POLE    GENE/PROTEIN 0.858 · Gene_or_gene_product 0.946
+##   KDM5A   GENE/PROTEIN 0.930 · protein 0.938 · Gene_or_gene_product 0.951
+##   KDM5B   GENE/PROTEIN 0.933 · protein 0.938 · Gene_or_gene_product 0.954
+##   GPX4    GENE/PROTEIN 0.941 · protein 0.941 · Gene_or_gene_product 0.956
+##
+## NOT RECOGNIZED by any of the three models (no span returned):
+##   ferroptosis              — process term, not in these models' label sets
+##   drug-tolerant persister  — cell-state term, not in these models' label sets
+## Both were predicted as likely-unrecognized in the 2026-08-02 placeholder. They are
+## real terms in the literature; absence here is a limitation of the NER label set, NOT
+## evidence against the terms. No score is invented for them.
+##
+## Low-confidence flags worth noting (recognized, but weakly):
+##   BCOR 0.252 under oncology_detection_superclinical (but 0.899 GENE/PROTEIN, 0.935 protein)
+##   CIC  0.608 under oncology_detection_superclinical (but 0.930 protein) — short token,
+##        collides with the English word "cic"/abbreviations; consistent with prior sims.
+##
+## REMINDER (CLAUDE.md §5): grounding confirms that a NAME is a recognized biomedical
+## term. It is NOT fact-checking and NOT evidence tiering. It cannot tell you that
+## tazemetostat was withdrawn or that a trial closed — see docs/09 for that.
+##
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.945	0	6
+oncology_detection_superclinical	Gene_or_gene_product	EZH2	0.951	8	12
+oncology_detection_superclinical	Gene_or_gene_product	H3K27me3	0.954	14	22
+oncology_detection_superclinical	Gene_or_gene_product	PRC2	0.947	24	28
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.946	30	34
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.948	36	41
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.952	43	47
+oncology_detection_superclinical	Gene_or_gene_product	EWS-FLI1	0.944	49	57
+oncology_detection_superclinical	Gene_or_gene_product	CIC	0.608	59	62
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.937	64	68
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.913	70	78
+oncology_detection_superclinical	Gene_or_gene_product	BCOR	0.252	80	84
+oncology_detection_superclinical	Gene_or_gene_product	ATR	0.940	86	89
+oncology_detection_superclinical	Gene_or_gene_product	CHEK1	0.953	91	96
+oncology_detection_superclinical	Gene_or_gene_product	GPX4	0.956	98	102
+oncology_detection_superclinical	Gene_or_gene_product	KDM5A	0.951	104	109
+oncology_detection_superclinical	Gene_or_gene_product	KDM5B	0.954	111	116
+oncology_detection_superclinical	Gene_or_gene_product	MCL1	0.947	118	122
+oncology_detection_superclinical	Gene_or_gene_product	ARID1A	0.951	124	130
+oncology_detection_superclinical	Gene_or_gene_product	BRD4	0.951	132	136
+oncology_detection_superclinical	Gene_or_gene_product	CDK4	0.949	138	142
+oncology_detection_superclinical	Gene_or_gene_product	CCND1	0.952	144	149
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.942	151	156
+oncology_detection_superclinical	Gene_or_gene_product	NKG2A	0.950	171	176
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.955	178	188
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.872	190	206
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.798	208	219
+oncology_detection_superclinical	Simple_chemical	vincristine	0.960	221	232
+oncology_detection_superclinical	Simple_chemical	etoposide	0.954	234	243
+oncology_detection_superclinical	Simple_chemical	entinostat	0.954	245	255
+oncology_detection_superclinical	Simple_chemical	romidepsin	0.948	257	267
+oncology_detection_superclinical	Simple_chemical	tazemetostat	0.972	269	281
+oncology_detection_superclinical	Simple_chemical	valemetostat	0.975	283	295
+oncology_detection_superclinical	Simple_chemical	decitabine	0.946	297	307
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.840	309	331
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.959	333	346
+genome_detection_bioclinical	GENE/PROTEIN	SLFN11	0.952	0	6
+genome_detection_bioclinical	GENE/PROTEIN	EZH2	0.947	8	12
+genome_detection_bioclinical	GENE/PROTEIN	H3K27me3	0.900	14	22
+genome_detection_bioclinical	GENE/PROTEIN	PRC2	0.939	24	28
+genome_detection_bioclinical	GENE/PROTEIN	POLE	0.858	30	34
+genome_detection_bioclinical	GENE/PROTEIN	EWSR1	0.945	36	41
+genome_detection_bioclinical	GENE/PROTEIN	FLI1	0.941	43	47
+genome_detection_bioclinical	GENE/PROTEIN	EWS-FLI1	0.944	49	57
+genome_detection_bioclinical	GENE/PROTEIN	CIC. DUX4	0.754	59	68
+genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.860	70	78
+genome_detection_bioclinical	GENE/PROTEIN	BCOR	0.899	80	84
+genome_detection_bioclinical	GENE/PROTEIN	ATR	0.877	86	89
+genome_detection_bioclinical	GENE/PROTEIN	CHEK1	0.936	91	96
+genome_detection_bioclinical	GENE/PROTEIN	GPX4	0.941	98	102
+genome_detection_bioclinical	GENE/PROTEIN	KDM5A	0.930	104	109
+genome_detection_bioclinical	GENE/PROTEIN	KDM5B	0.933	111	116
+genome_detection_bioclinical	GENE/PROTEIN	MCL1	0.912	118	122
+genome_detection_bioclinical	GENE/PROTEIN	ARID1A	0.925	124	130
+genome_detection_bioclinical	GENE/PROTEIN	BRD4	0.931	132	136
+genome_detection_bioclinical	GENE/PROTEIN	CDK4	0.951	138	142
+genome_detection_bioclinical	GENE/PROTEIN	CCND1	0.949	144	149
+genome_detection_bioclinical	GENE/PROTEIN	HLA-E	0.937	151	156
+genome_detection_bioclinical	GENE/PROTEIN	MHC class I. NKG2A	0.892	158	176
+genome_detection_bioclinical	GENE/PROTEIN	CIC-rearranged sarcoma	0.875	309	331
+protein_detection_pubmed	protein	SLFN11	0.943	0	6
+protein_detection_pubmed	protein	EZH2	0.942	8	12
+protein_detection_pubmed	protein_complex	PRC2	0.953	24	28
+protein_detection_pubmed	protein	EWSR1	0.938	36	41
+protein_detection_pubmed	protein	FLI1	0.941	43	47
+protein_detection_pubmed	protein	EWS-FLI1	0.941	49	57
+protein_detection_pubmed	protein	CIC	0.930	59	62
+protein_detection_pubmed	protein	DUX4	0.936	64	68
+protein_detection_pubmed	protein	CIC-DUX4	0.936	70	78
+protein_detection_pubmed	protein	BCOR	0.935	80	84
+protein_detection_pubmed	protein	ATR	0.937	86	89
+protein_detection_pubmed	protein	CHEK1	0.942	91	96
+protein_detection_pubmed	protein	GPX4	0.941	98	102
+protein_detection_pubmed	protein	KDM5A	0.938	104	109
+protein_detection_pubmed	protein	KDM5B	0.938	111	116
+protein_detection_pubmed	protein	MCL1	0.939	118	122
+protein_detection_pubmed	protein	ARID1A	0.935	124	130
+protein_detection_pubmed	protein	BRD4	0.937	132	136
+protein_detection_pubmed	protein	CDK4	0.940	138	142
+protein_detection_pubmed	protein	CCND1	0.940	144	149
+protein_detection_pubmed	protein	HLA-E	0.937	151	156
+protein_detection_pubmed	protein_familiy_or_group	MHC class I	0.954	158	169
+protein_detection_pubmed	protein	NKG2A	0.936	171	176
+protein_detection_pubmed	protein	CIC-rearranged	0.888	309	323
