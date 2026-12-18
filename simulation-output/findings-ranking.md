@@ -15,7 +15,10 @@
 >
 > **Maintenance:** this file is a **standing deliverable** (ADR-0009). When a new sim, team output, or
 > analysis produces a result that deserves to be compared against the others, **add a row here** in the
-> same commit/PR that adds the artifact. See "Maintenance rule" at the bottom. Last updated: **2026-08-02**
+> same commit/PR that adds the artifact. See "Maintenance rule" at the bottom. Last updated: **2026-12-18**
+> (**Sim 11 + ADR-0024** — research-assist retrieval/dedupe/entailment layer added and validated; one
+> process row in §D; resolved the EORTC 62961-ESHO 95 `[PMID VERIFY]` to PMID 29450452 + 20434400.
+> No biological finding added or re-scored.) Prior entry: **2026-08-02**
 > (**Sim 10 + ADR-0021** — the patient's observed chemotherapy response admitted as *evidence*: a new
 > chemo-sensitivity/DDR **cell-state layer** with five rows added across §B and §C, and two "Top picks"
 > entries updated. **Every citation in that layer is `[VERIFY]`** — PubMed/PMC/nature.com/EuropePMC/Crossref
@@ -108,6 +111,7 @@
 | **V2 (compiler-protection) is the least applicable vector to the current disease** | protocol #10 | Mechanistic | **Medium** | N/A | The relapsed lesion already carries the driver. |
 | **MCL1's cardiotoxicity stacks on this patient's prior anthracycline (doxorubicin)** — class-wide cardiac signal (ABBV-467 troponin in 4/8 pts; AZD5991 cardiac-arrest AE-death; BRD-810 = next-gen optimised-clearance) | `evidence-refresh-2026-06.md` §D; **ABBV-467 PMID 37880389 ✅, AZD5991 PMID 39167622/PMC11528199 ✅, BRD-810 PMID 39179926 ✅** (verified 2026-06-25) | Clinical (class safety) | **Medium** | **F3–F4 cardio-gated** for THIS patient `[re-verify]` | Patient-conditioned down-weight the generic MCL1 row misses; an oncologist owns any cardiac-risk judgement. |
 | **[Forward] CIC-DUX4 may nucleate a p300/CBP-dependent transcriptional condensate via the junction-invariant DUX4 C-term IDR — *heterotypic*, not prion-like** | Sim 9 (`09-condensate-llps/`); FH-9.1 (executed 2026-06-25) | **Theoretical** (no DUX4/CIC-DUX4 LLPS study exists) | **Low** (forward lane; not scored) | N/A — falsifier = p300/CBPi (A-485/inobrodib) condensate-dissolution test | Novel + fusion-agnostic (covers the ~5%) + anchored to an already-druggable node. **Sim 9 now executed:** 3 predictor families (localcider + metapredict + PLAAC) converge — DUX4 C-term is a disordered **acidic activation domain, NOT a FET-type prion-like LCD** (PLAAC PRDscore 0 vs EWSR1 77.6 / FUS 113.7). Refutes the naive EWSR1-analogy homotypic model; **redirects the mechanism onto p300/CBP coactivator-condensate partitioning** — same node as the §B refresh delta. |
+| **[Process/tooling] Neural literature triage recovers the evidence this repo already calls load-bearing — and PubMed's own ordering buries it** | Sim 11 (`11-literature-triage-retrieval/`); `docs/12`; ADR-0024 | N/A — **methods result, not biological evidence** | **Medium-High** (11 gold PMIDs, topic-level queries, live PubMed 2026-12-18; agreement-with-past-judgment, not discovery) | **F1** (runs locally today) | Fetch-wide + cross-encoder rerank puts **11/11 gold papers top-10, 8/11 at rank 1**; **SARC028 #78→#1, Wastyk #124→#1, ATBC #385→#6** — a narrow `retmax 60` query misses all three. **Resolved an open `[PMID VERIFY]`**: EORTC 62961-ESHO 95 = **PMID 29450452** (*JAMA Oncol* 2018) + **PMID 20434400** (*Lancet Oncol* 2010), both live-confirmed, Phase III RCT, no retraction flag — bibliographic identity only, results-claims still gated. **A rank is not a tier**; per ADR-0009 this is NOT ranked above any real-data vector finding. |
 
 ---
 

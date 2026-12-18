@@ -62,6 +62,7 @@ real-data vector evidence (ADR-0009) and never prune the forward lane (golden ru
 | Reasoning process: clinician steering, red-team / "try to disprove X", debiasing, premature convergence, expanding or contracting the search | `docs/11-hypothesis-steering-and-adversarial-reasoning.md` (0017) | Red-team self-challenge (disconfirm / alternative / flip-test / steer-audit — also in `sarcoma-pre-output-check`). Steering reframes the search but never supplies an evidence tier; contraction never prunes the forward lane. |
 | Beyond systemic drugs: cellular (TIL/CAR-T/CAR-NK/TCR), gene/viral, vaccines, local-regional, physical (hyperthermia, HIFU, radiation priming), dietary; drug repurposing; ethnopharmacology / phytotherapy | `therapeutic-modality-layer.md` (0018) | Modality axis M1–M8, orthogonal to the vectors: it moves **feasibility**, never tier or mechanism. Thin spots M3/M4/M6/M7 — **M7 regional hyperthermia** has a positive phase-3 STS RCT. Repurposing and phytotherapy candidates go through tier + Directness + concentration-mismatch + `sarcoma-chemo-interactions`. Junction-specific cellular/vaccine modalities are fusion-contingent. |
 | Oncolytic viruses / "make the cold tumour hot with a virus" / a named platform (T-VEC, RP1/2/3, OH2, VG161, pelareorep, NDV, Seneca Valley) | `oncolytic-virotherapy-danger-signal-layer.md` (0019) | OV as an artificial danger-signal generator (visibility axis). One positive sarcoma signal (T-VEC + pembrolizumab ORR 30%, NCT03069378); Ewing/round-cell data show *low* susceptibility and no CIC-DUX4 OV data exist → `Theoretical`; fusion-agnostic; RP1's twice-rejected FDA path and visceral anatomy bound feasibility. Gating experiment: a tropism screen. |
+| Which paper do I read first / is this PMID real / are these two findings the same / does this source actually support the claim | `docs/12-research-assist-models.md` (0024) + `sims/11-literature-triage-retrieval/` | `rank` (fetch wide, `--rerank`), `dedupe`, `similar`, `transfer`, `entail` via `scripts/research_models.py`; real PMIDs via `scripts/pubmed_fetch.py`. **Reading order only** — a score is never a tier, a citation or a verification, and never clears `[VERIFY]`. |
 | Refresh the evidence / does a new paper change anything / is finding X still current | Live evidence-refresh lane (0020): dated `evidence-refresh-YYYY-MM.md` | Tier and cite each claim. Snippet/abstract-sourced claims are `[VERIFY]` and may not enter a protocol version until verified against a live source (PubMed/PMC/GEO/registry per `docs/09`), PMID/accession inline, perishable status date-stamped; failures are corrected or **retracted in place** (this caught the 2026-06 WEE1 retraction). A verified refresh may produce the next `protocol-vN.md` on a **user-gated** promotion (update `findings-ranking.md` + README "Where to start"). Symmetric: it can refute as well as confirm. |
 | Executed in-silico experiments | `sims/01–10/` (see `sims/00-INDEX.md`) | Each has `RESULTS.md`, a data `MANIFEST.md`, and grounding. |
 
@@ -172,8 +173,9 @@ When asked for a clean-slate exercise, don't use stored personal memory.
 ## 4. Running the Python simulations
 
 Interpreter: the repo venv at `.venv/bin/python` (from a git worktree, the main checkout's venv). It has
-pandas, numpy, scipy, networkx, requests, GEOparse, and `openmed`. `scripts/openmed_ner.py` and
-`scripts/dispatch.py` find the venv themselves.
+pandas, numpy, scipy, networkx, requests, GEOparse, `openmed`, and `torch`/`transformers` (the
+ADR-0024 research-assist layer). `scripts/openmed_ner.py`, `scripts/research_models.py`,
+`scripts/pubmed_fetch.py` and `scripts/dispatch.py` find the venv themselves.
 
 Each sim is run as `.venv/bin/python sims/NN-*/<script>.py`; `sims/00-INDEX.md` lists them with their
 convergent findings.
@@ -210,6 +212,38 @@ the weights aren't cached and huggingface.co is unreachable (typical in network-
 sessions): record grounding as `NOT RUN` with the reason, as in
 `sims/10-chemoresponse-cellstate/grounding.tsv`, and never invent scores. Fixes are in `docs/07`.
 
+## 5b. Research-assist models (retrieval / dedupe / entailment) — ADR-0024
+
+A second model layer answers **navigation** questions, where §5 answers "is this a real term?" Registry,
+per-team mapping and the full boundary are in **`docs/12-research-assist-models.md`**; validated in
+`sims/11-literature-triage-retrieval/`.
+
+```bash
+python scripts/research_models.py list-models          # models / tasks / teams
+python scripts/research_models.py check --team v3-lead # runnable here?
+python scripts/pubmed_fetch.py --query '("CIC::DUX4") AND (p300 OR CBP)' \
+    --retmax 500 --require-abstract --out /tmp/hits.jsonl   # REAL PMIDs, live
+python scripts/research_models.py rank --query "<the question>" \
+    --candidates /tmp/hits.jsonl --rerank --top 20
+```
+
+| Task | Use it for |
+|---|---|
+| `rank` | which abstract to read first (evidence-refresh lane, ADR-0020) — **fetch wide, rank deep**, always `--rerank` |
+| `dedupe` | two vectors reporting one finding (orchestrator intake) |
+| `similar` | is a finding already in `findings-ranking.md` (ADR-0009 maintenance) |
+| `transfer` | topical proximity to the case — a reading-order **prior**, never a Directness rung |
+| `entail` | does the cited source support, ignore or **contradict** the draft claim |
+
+**The boundary (non-negotiable).** A similarity/relevance/entailment score is **not** an evidence tier, not
+a citation, not a verification, not a confidence, and not a P0–P4 rung. **A high entailment score never
+clears a `[VERIFY]` tag; only reading the live source does.** This layer is blind to perishable facts and
+is **tooling, not a fifth vector** (golden rule 8). Exit code 3 → record **NOT RUN** and continue, exactly
+as for grounding. `pubmed_fetch.py` writes nothing on failure, so a partial pool is never reused as whole.
+
+Use `pubmed_fetch.py` whenever a PMID needs to exist: every record it emits came from NCBI this run, which
+is the one real defence against golden rule 1.
+
 ---
 
 ## 6. Skills (`.claude/skills/`)
@@ -241,7 +275,9 @@ Four audience tiers. Dot-prefixed = Tier 4 (machine/config); plain names are tie
 Key paths: `docs/06-agent-architecture.md` (full agent prompts + schemas) · `docs/07-openmed-models.md`
 (NER map + install/offline) · `docs/08` (confidence axis) · `docs/09` (verification registries) ·
 `docs/10` (transferability ladder) · `docs/11` (steering + adversarial reasoning) · `docs/adr/` (decision
-log) · `scripts/dispatch.py` (wave plan + gates) · `scripts/openmed_ner.py` (grounding CLI).
+log) · `scripts/dispatch.py` (wave plan + gates) · `scripts/openmed_ner.py` (grounding CLI) ·
+`docs/12-research-assist-models.md` + `scripts/research_models.py` + `scripts/pubmed_fetch.py`
+(research-assist retrieval / dedupe / entailment layer, ADR-0024).
 
 ---
 

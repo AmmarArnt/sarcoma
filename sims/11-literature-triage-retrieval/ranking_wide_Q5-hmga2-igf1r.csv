@@ -1,0 +1,6 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.6691,1,0.7695,34903601,2022,Cancer research,Integrated Molecular Characterization of Patient-Derived Models Reveals Therapeutic Strategies for Treating CIC-DUX4 Sarcoma.
+2,11.4924,2,0.7148,31941891,2020,Scientific reports,"Author Correction: Establishment of a novel human CIC-DUX4 sarcoma cell line, Kitra-SRS, with autocrine IGF-1R activation and metastatic potential to the lungs."
+3,3.6082,3,0.6977,28759137,2017,Pathology international,Soft tissue sarcomas: From a morphological to a molecular biological approach.
+4,2.461,4,0.6871,39737578,2025,Journal of cutaneous pathology,Dermal CIC-Rearranged Sarcoma With Neuroendocrine Differentiation Mimicking Merkel Cell Carcinoma.
+5,-1.2481,5,0.6447,28404587,2017,Cancer research,CIC-DUX4 Induces Small Round Cell Sarcomas Distinct from Ewing Sarcoma.

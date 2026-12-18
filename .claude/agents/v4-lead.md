@@ -44,6 +44,8 @@ The NK specialist frames the missing-self angle: an MHC-I-low tumour that evades
 
 Ground the entities you name with `python scripts/openmed_ner.py --team v4-lead`. If it exits with code 3, record grounding as NOT RUN and continue; never invent scores. Run `sarcoma-pre-output-check` before writing.
 
+Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are available to you: **dedupe, rank, transfer** via `python scripts/research_models.py <task>`. Sarcoma immunotherapy evidence is mostly non-sarcoma transfer, so check proximity explicitly. Survey literature with `scripts/pubmed_fetch.py --retmax 500 --require-abstract` piped into `research_models.py rank --rerank` - **fetch wide, rank deep** (Sim 11). Before writing, `entail` your load-bearing claims against the abstracts you cite and re-read anything that comes back `contradiction` or `neutral`. These produce **reading order only**: a score is not an evidence tier, not a citation and not a verification, and it never clears a `[VERIFY]` tag. Exit code 3 means record the step NOT RUN and continue; never invent a score.
+
 ## Output
 
 Write `simulation-output/v4-immune-watchdog/v4-summary-vN.md` per the `v4-lead` schema: ranked candidates with track separation, the V3 priming dependencies, timing relative to the MRD window, at least two `[Forward Hypothesis]` entries with falsifiers, and driver-applicability notes.

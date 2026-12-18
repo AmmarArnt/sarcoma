@@ -1,0 +1,41 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,16.0012,2,0.6616,29889248,2019,Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco,"β-Carotene Supplementation and Lung Cancer Incidence in the Alpha-Tocopherol, Beta-Carotene Cancer Prevention Study: The Role of Tar and Nicotine."
+2,15.9996,6,0.6392,36715090,2023,Nutrition reviews,Association between β-carotene supplementation and risk of cancer: a meta-analysis of randomized controlled trials.
+3,15.9805,8,0.6372,35405977,2022,Nutrients,Role of Beta-Carotene in Lung Cancer Primary Chemoprevention: A Systematic Review with Meta-Analysis and Meta-Regression.
+4,15.9643,1,0.675,39522798,2024,Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association,"Investigating the relationship between β-carotene intake from diet and supplements, smoking, and lung cancer risk."
+5,15.3984,7,0.6391,30925812,2019,Nutrients,The Effects of Dietary Supplements on Asthma and Lung Cancer Risk in Smokers and Non-Smokers: A Review of the Literature.
+6,15.2723,3,0.6521,38268471,2024,Journal of the National Cancer Institute,"Changes in smoking use and subsequent lung cancer risk in the Alpha-Tocopherol, Beta-Carotene Cancer Prevention Study."
+7,15.1044,36,0.5753,42137389,2026,Kansas journal of medicine,Vitamins and Cancer Risk: A Comprehensive Review of Epidemiologic and Clinical Evidence.
+8,14.9909,4,0.6486,31077299,2020,Journal of the National Cancer Institute,A Prospective Study of Serum Vitamin E and 28-Year Risk of Lung Cancer.
+9,14.6967,22,0.59,35928292,2022,Frontiers in medicine,Association Between Beta-Carotene Supplementation and Mortality: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.
+10,14.0776,9,0.6211,32210038,2020,"Antioxidants (Basel, Switzerland)",The Benefits and Risks of Certain Dietary Carotenoids that Exhibit both Anti- and Pro-Oxidative Mechanisms-A Comprehensive Review.
+11,13.2829,14,0.6015,24622914,2014,International journal of cancer,Estimated intake of vitamin D and its interaction with vitamin A on lung cancer risk among smokers.
+12,12.132,5,0.6454,32130738,2020,The Cochrane database of systematic reviews,Drugs for preventing lung cancer in healthy people.
+13,11.7436,24,0.5879,38846679,2024,EFSA journal. European Food Safety Authority,Scientific opinion on the tolerable upper intake level for preformed vitamin A and β-carotene.
+14,11.5356,11,0.6094,25542826,2015,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology",Baseline serum β-carotene concentration and mortality among long-term asbestos-exposed insulators.
+15,10.9034,17,0.5959,35727272,2022,JAMA,Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.
+16,10.5869,12,0.6078,29521683,2019,European journal of cancer prevention : the official journal of the European Cancer Prevention Organisation (ECP),Body mass index and prostate cancer risk in the Carotene and Retinol Efficacy Trial.
+17,10.5428,13,0.6064,24857143,2014,American Society of Clinical Oncology educational book. American Society of Clinical Oncology. Annual Meeting,Nutritional supplements and cancer: potential benefits and proven harms.
+18,9.8581,21,0.5909,42514387,2026,Nutrients,"Lycopene, Carotenoids, and Retinoids in Cancer Chemoprevention: Molecular Mechanisms and Clinical Implications."
+19,7.9961,10,0.6102,34774845,2021,Biochemical pharmacology,Redox regulation by carotenoids: Evidence and conflicts for their application in cancer.
+20,7.9117,37,0.573,38731692,2024,"Foods (Basel, Switzerland)","The Efficacy of Dietary Intake, Supplementation, and Blood Concentrations of Carotenoids in Cancer Prevention: Insights from an Umbrella Meta-Analysis."
+21,7.8794,33,0.5795,41450867,2026,Ophthalmology science,A Datasheet for Age-Related Eye Disease Study 2 on the Database of Genotypes and Phenotypes.
+22,6.8228,20,0.5925,25466302,2015,Maturitas,Carotenoids and health in older people.
+23,5.4646,29,0.5812,30254071,2018,"Cancer prevention research (Philadelphia, Pa.)",Methylation-derived Neutrophil-to-Lymphocyte Ratio and Lung Cancer Risk in Heavy Smokers.
+24,5.4368,27,0.5826,36829901,2023,"Antioxidants (Basel, Switzerland)",Association between Dietary and Supplemental Antioxidants Intake and Lung Cancer Risk: Evidence from a Cancer Screening Trial.
+25,4.2645,26,0.5844,35653117,2022,JAMA ophthalmology,Long-term Outcomes of Adding Lutein/Zeaxanthin and ω-3 Fatty Acids to the AREDS Supplements on Age-Related Macular Degeneration Progression: AREDS2 Report 28.
+26,3.1252,23,0.5879,35782935,2022,Frontiers in nutrition,"Association of Dietary Carrot/Carotene Intakes With Colorectal Cancer Incidence and Mortality in the Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial."
+27,2.6255,25,0.5863,39179310,2024,The Lancet. Digital health,Evaluation of risk prediction models to select lung cancer screening participants in Europe: a prospective cohort consortium analysis.
+28,2.5592,28,0.5818,24853549,2014,Cancer research,Telomere length in white blood cell DNA and lung cancer: a pooled analysis of three prospective cohorts.
+29,2.0798,19,0.5953,28698186,2017,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology","Serum Insulin, Glucose, Indices of Insulin Resistance, and Risk of Lung Cancer."
+30,1.0521,34,0.5779,30624689,2019,Journal of the National Cancer Institute,COMT and Alpha-Tocopherol Effects in Cancer Prevention: Gene-Supplement Interactions in Two Randomized Clinical Trials.
+31,0.579,18,0.5953,25293879,2014,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology",Pooled analysis of mitochondrial DNA copy number and lung cancer risk in three prospective studies.
+32,0.0991,15,0.6009,25456734,2014,"Lung cancer (Amsterdam, Netherlands)","Serum vitamin D, vitamin D binding protein, and lung cancer survival."
+33,-1.0047,16,0.5982,28096201,2017,"Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology","Serum C-peptide, Total and High Molecular Weight Adiponectin, and Pancreatic Cancer: Do Associations Differ by Smoking?"
+34,-2.821,30,0.5812,31612201,2020,American journal of epidemiology,Serum Retinol and Risk of Overall and Site-Specific Cancer in the ATBC Study.
+35,-5.3836,38,0.5705,34477829,2021,The American journal of clinical nutrition,An investigation of cross-sectional associations of a priori-selected dietary components with circulating bile acids.
+36,-5.5187,32,0.5802,38554236,2024,European journal of epidemiology,A prospective study of smoking-related white blood cell DNA methylation markers and risk of bladder cancer.
+37,-5.8003,35,0.5759,25647181,2015,Epigenetics,LINE1 methylation levels in pre-diagnostic leukocyte DNA and future renal cell carcinoma risk.
+38,-6.0531,39,0.5696,24913781,2014,Cancer causes & control : CCC,Serum transforming growth factor-β1 and risk of pancreatic cancer in three prospective cohort studies.
+39,-8.1257,31,0.581,26085045,2015,American journal of epidemiology,Circulating Leptin and Risk of Pancreatic Cancer: A Pooled Analysis From 3 Cohorts.
+40,-13.8222,40,0.5673,28756617,2017,The Cochrane database of systematic reviews,Antioxidant vitamin and mineral supplements for preventing age-related macular degeneration.

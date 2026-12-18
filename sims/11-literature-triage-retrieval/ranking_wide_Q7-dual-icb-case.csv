@@ -1,0 +1,5 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.479,1,0.7012,40128305,2025,NPJ precision oncology,Immunologic correlates in a CIC::DUX4 fusion-positive sarcoma responsive to dual immune checkpoint blockade.
+2,8.408,2,0.6454,35315355,2022,JCI insight,WEE1 kinase is a therapeutic vulnerability in CIC-DUX4 undifferentiated sarcoma.
+3,1.5207,3,0.6019,40760094,2025,Oncogene,The CIC::DUX4 oncoprotein maintains DNA integrity through direct regulation of the catalytic subunit of DNA polymerase epsilon (POLE).
+4,-7.0455,4,0.5433,27067846,2016,Gan to kagaku ryoho. Cancer & chemotherapy,[Genetic Aberration and Pathological Diagnosis in Bone and Soft-Tissue Tumors].
