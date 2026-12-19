@@ -255,3 +255,30 @@ about the patient.
 
 *No new biology, no fabricated citations, not medical advice. Statuses are date-stamped (2026-06-13) and
 perishable — re-verify before any external use.*
+
+---
+
+# ⚠ ATTRITION-REASON REFRESH — 2026-12-19
+
+> Annotations on the **2026-12-19 band refresh** in `translational-feasibility-layer.md`. Rows above are
+> preserved. **A reason code annotates feasibility; it is never a new axis and never changes a tier**
+> (ADR-0013). Research simulation only — not medical advice.
+
+| Item | 2026-12 band | Reason code | Does it carry negative biology? |
+|---|---|---|---|
+| **Tazemetostat** | **F5-global** (was F4-US / F3-EU) | **R4 + R2** *(upgraded from R5+R4)* | **Partly — and this is a real change.** The June reading was a pure commercial withdrawal (R5). It now also carries **R4 (regulatory)** — the EU orphan designation was *removed* from the Union Register in April 2026, so it was **never authorised there at all** — and **R2 (trial failure)**, since *all* trials and *all* expanded-access programs are discontinued, not just the marketed indications. **Still not R1:** the target was not invalidated, and PRC2/EZH2→MHC-I de-repression is untouched. The mechanism survives; the molecule does not. Re-anchor on **valemetostat** (EZH1/2) per §5.1 above. |
+| **RP1 / vusolimogene oderparepvec** | **F2-US** (was F4) | **reason code RETIRED** | **No — and the previous annotation must be withdrawn.** The catalog recorded a "twice-rejected FDA path" as a feasibility ceiling. With **FDA accelerated approval 2026-08-06**, that attrition reason no longer exists. Two CRLs followed by approval is an R4-that-resolved, not a standing R4. |
+| **NTX1088** (anti-PVR) | **F3** | **R0/R5 — indeterminate** | **Unknown, and say so.** "Enrolment closed" with no posted results and no stated reason discriminates nothing. Do **not** read it as R1 or R2. |
+| **TT125-802** (p300/CBP bromodomain) | **F3→F4 (watch)** | **R0 — reporting gap** | **No.** Completed-with-no-results is an absence of information, not a negative result. |
+| **REGOBONE Cohort E** (`NCT02389244`, CIC cohort) | **F4** — `COMPLETED`, unreported 14+ months | **R0 (reporting), not R1/R2** | **No — and this is the standing example.** The June entry already said "results pending, not negative"; the only change is that the trial has now *closed* and still has not reported. A completed-but-unreported CIC cohort is the single most frustrating gap in the catalog, and it remains **not** evidence against regorafenib in this entity. |
+| **NCT06820957** (VI-R + VDC/IE, phase 2/3) | **F4** | **R5 — explicitly** | **No, and unusually cleanly so.** The registry states `whyStopped = "Drug supply issues"` with actual enrolment of **2**. This is the textbook R5: a trial that never got the chance to test its hypothesis. **It says nothing whatsoever about the biology of adding irinotecan/regorafenib to VDC/IE**, and must not be cited as if it did. |
+| **NCT06414434** (BTX-A51, CIC-named) | **F3** | **none — active** | n/a. Enrolment closed, estimated completion **2027-06-01**. A pending readout, not an attrition. |
+
+> **The pattern worth naming.** Of the seven items re-checked, **not one carries R1 (target invalidated)**,
+> and only tazemetostat carries any R2 at all. Every other feasibility loss in this refresh is
+> **regulatory, commercial, logistical or a reporting gap.** That is the whole point of this extension:
+> the catalog's feasibility bands have been falling for reasons that are **not** biological, and reading
+> them as biological would prune mechanisms that nothing has actually tested.
+
+*Refresh verified 2026-12-19 (ClinicalTrials.gov API v2) and 2026-12-18 (regulatory). Perishable.
+Not medical advice.*
