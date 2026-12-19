@@ -42,3 +42,18 @@ no CRISPR screens) corrects a stated assumption.
 - **Mine GSE248040** (2024 CIC-DUX4 ChIP-seq) and the **Nat Commun 2025 patient-derived tumoroid drug-screen/CRISPR** data — real CIC-DUX4 dependency resources that can replace the Ewing proxy (see `simulation-output/evidence-refresh-2026-06.md` §F).
 
 All results are research-simulation hypotheses, not medical advice.
+
+---
+
+## Sims 11–12 (night 3 of the nightly research lane, 2026-12-19)
+
+| Sim | Question | Data | Headline result | Kill criterion |
+|---|---|---|---|---|
+| **11 — `11-era-b-posterior-recalibration/`** | Do the Era-B driver posteriors survive once the two response-rate figures they were calibrated against are retracted as unsupported? | No download: live-verified literature anchors only (NCBI E-utilities 2026-12-19). Replacement bound **derived** from published quartiles, **PMID 40526143** (n=181: median histological response 90%, IQR 60–100% ⟹ P(≥95%) ∈ [0.25, 0.50]); enforced by rejection sampling, 42.1% acceptance of 200,000 draws | **The kill criterion FIRED.** D4's lead over D1 does not survive: margin **+0.122 → −0.006** (D1 **0.311**, D4 **0.306**, overlapping 90% CIs). The DDR/SLFN11 cell state **survives unchanged** (0.937, CI 0.820–0.984), as does the whole S-gated top of the intervention ranking. A published 2×2 attributes ~25% of the collapse to the verified bound and ~67% to removing false precision. **Downstream: the driver-contingent lines got *less* dead** (MCL1 drop-out 99.1% → 91.3%; junction ASO/vaccine re-enters in 23.7%) | Stated before the run: D4 is no longer modal in a majority of accepted samples ⟹ retract `CASE-BASELINE.md` §3's headline. **It fired.** |
+| **12 — `12-lw1-watchdog-accumulation/`** | **L-W1 (owner-originated):** does anything accumulate across repeated non-signalling encounters — "three strikes you are out" — or does the watchdog instead just wait long enough? | **Real GTEx v8** median expression, **20 genes × 54 normal tissue sites** (sha256 in MANIFEST.md) for the K3 specificity test; stochastic encounter model for the two arms; nine verified PMIDs | **K3 evaluated first and did NOT fire at tissue resolution** — silence alone flags **14/54** normal tissues (CNS-dominated), the AND-gate reduces it to **1/54** (testis, with **no HLA-E brake**, rank 53/54). **Arm A (counting) KILLED as natural biology** on three independent adverse literature lines. **Arm B STALLED** above the synapse timescale. **Effector turnover is the only real discriminator** and it kills counters: Arm A **1.000 → 0.037** as effectors go 1 → 300, Arm B-target unchanged. **Sparse encounters do *not* discriminate — this corrects the brief.** | K0/K1/K2/K3 all pre-registered in `simulation-output/leads-register.md`. **K0(a) fired, K2 partially fired, K3 did not fire, K1 unresolved** (needs immune-infiltrate data on this tumour — the top gap). |
+
+**Note on Sim 10.** Its *driver* posteriors are superseded by Sim 11 and its `RESULTS.md` carries a
+correction banner. It is **not rewritten** — it is the record of what was concluded under the retracted
+anchors. Its model *structure*, its cell-state result and its intervention logic all stand.
+
+All results are research-simulation hypotheses, not medical advice.
