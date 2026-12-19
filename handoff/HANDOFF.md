@@ -47,7 +47,7 @@ GTEx → HTTP 200).
 
 **One-line state:** the night-1 correctness debts are **paid**, the owner's L-W1 question is **answered and
 largely negative**, and the carried-over work (BCOR, retraction watch, registers) is **done**. Six commits,
-**PR #— opened against `main`, not merged.**
+**[PR #44](https://github.com/AmmarArnt/sarcoma/pull/44) opened against `main`, assigned to the owner, NOT merged** — the agent owns it until the owner says it is ready.
 
 ### What was done
 
