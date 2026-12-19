@@ -1,0 +1,8 @@
+claim,confidence,basis
+ArmA_natural_exists_as_described,0.15,inverted: 0.85 that it does NOT
+ArmA_engineerable,0.6,"synthetic counter primitive, no NK construct located"
+ArmB_synapse_timescale,0.8,PMID 26320254
+ArmB_integrates_hours_to_days,0.2,no described mechanism
+ArmB_target_beats_ArmA_under_turnover,0.75,"model result, see grid"
+ANDgate_necessary,0.9,GTEx: silence alone flags many normal tissues
+ANDgate_sufficient,0.25,bulk resolution; optimistic by construction

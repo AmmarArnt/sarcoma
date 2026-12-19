@@ -1,0 +1,7 @@
+quantity,value,source,status
+sim10_implied_P_O1_given_D4,0.5625,Sim 10 parameters,VIOLATES verified bound
+verified_P_O1_given_Ewing_lo,0.25,"PMID 40526143 quartiles (median 90%, IQR 60-100%, n=181)",VERIFIED 2026-12-19
+verified_P_O1_given_Ewing_hi,0.5,"PMID 40526143 quartiles (median 90%, IQR 60-100%, n=181)",VERIFIED 2026-12-19
+retracted_CIC_response_rate,0.3,claimed from PMID 35178869 / PMC9041083,RETRACTED - absent from source
+retracted_Ewing_response_rate,0.53,unsourced,RETRACTED - unsourced; 53% in source is CIC 2-yr OS
+acceptance_rate,0.421,rejection sampling,computed

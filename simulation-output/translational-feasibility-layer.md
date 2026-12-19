@@ -281,3 +281,54 @@ not evidence about the patient.
 
 *No new biology, no fabricated citations, not medical advice. Bands are jurisdiction- and date-stamped
 (as of June 2026) and perishable — re-verify before any external use.*
+
+---
+
+# ⚠ BAND REFRESH — 2026-12-19 (supersedes the June-2026 bands above)
+
+> **Read this section before using any band above.** Bands in the main body are stamped **June 2026** and
+> **7 of 10 re-checked perishable statuses had changed.** The rows above are **preserved, not rewritten**
+> (they record what was true in June); this block is the current state. All statuses below were verified
+> against **ClinicalTrials.gov API v2** and regulatory sources on the dates given.
+>
+> Research simulation only — **not medical advice, not a treatment recommendation.** A band is an *access*
+> judgement, never an endorsement.
+
+## Changed bands
+
+| Item | June 2026 | **2026-12** | What changed | Verified |
+|---|---|---|---|---|
+| **RP1 / vusolimogene oderparepvec (Tudriqev)** — oncolytic HSV-1 (M4 / V4) | **F4** "twice-rejected FDA path" | **F2-US** ⬆⬆ | **FDA accelerated approval 2026-08-06** after two CRLs. The catalog's "twice-rejected" framing is **obsolete**. | Lane B primary-source attribution, 2026-12-18. **⚠ Re-verify against Drugs@FDA before this enters a `protocol-vN.md`** — I did not personally re-open the FDA approval page; the corroboration is the marketed drug name plus a recruiting sarcoma trial. |
+| **Tazemetostat** — EZH2i (V3→V4) | **F4 (US), F3 (EU)** | **F5-global** ⬇⬇ | All trials **and** all expanded-access programs discontinued; in the EU it was **never authorised at all** — orphan designation removed from the Union Register, **April 2026**. Dual attribution **R4 + R2**. | 2026-12-18 |
+| **N-803 / nogapendekin alfa inbakicept (Anktiva)** — IL-15 superagonist (V4 NK) | **F1 (US), F2/F1 (EU)** | **F1-US, and now with a first sarcoma route** | Label expanded **2026-10-14**; **first sarcoma trial** `NCT07261657` — **RECRUITING**, synovial sarcoma + myxoid/round-cell liposarcoma. Not this entity, but the nearest sarcoma route this agent has ever had. | API v2, **2026-12-19**: `RECRUITING`, last update 2026-12-11 |
+| **Inobrodib** — p300/CBP **bromodomain** inhibitor | F3 (phase 1/2) | **F2** ⬆ | Advanced to **phase 3**. | 2026-12-18 |
+| **TT125-802** — p300/CBP bromodomain inhibitor | F3 | **F3→F4 (watch)** | Trial **completed with no results posted**. Not a failure signal on its own; a reporting gap. | 2026-12-18 |
+| **NTX1088** — anti-PVR (V4) | F2/F3 | **F3** ⬇ | **Enrolment closed.** | 2026-12-18 |
+| **REGOBONE Cohort E** (`NCT02389244`) — regorafenib, incl. a **CIC-rearranged** cohort | F2 "results pending" | **F4 — closed and still unreported** | Status now **`COMPLETED`** (last update 2026-07-21) with *CIC-Rearranged Sarcoma* among its conditions, **14+ months with no posted results**. Still **not** a negative-biology signal (see the attrition extension). | API v2, **2026-12-19** |
+| **T-VEC + pembrolizumab** (`NCT03069378`) | ORR 30% (catalog) | **confirmed 13/41 = 31.7%** | Registry results now posted and **consistent** with the catalog's recorded figure. Status `ACTIVE_NOT_RECRUITING`, last update 2026-07-17. | API v2, **2026-12-19** |
+
+## Trials this layer did not carry — CIC-rearranged sarcoma specifically
+
+Queried `clinicaltrials.gov/api/v2` on `query.cond="CIC-rearranged sarcoma"`, **2026-12-19**. Four studies
+name the entity; **three of them are not in the catalog**:
+
+| NCT | Status (2026-12-19) | What it is | Band |
+|---|---|---|---|
+| **NCT06414434** | `ACTIVE_NOT_RECRUITING` | **BTX-A51** (CK1α/CDK7/CDK9 inhibitor) phase 1 pilot, n=24 est., in MDM2-amplified / myxoid liposarcoma **and CIC-rearranged sarcoma**. Start 2024-09-30, est. completion 2027-06-01. **The only CIC-named interventional study of a targeted agent in the registry.** | **F3** — enrolment closed, results pending |
+| **NCT07089992** | `RECRUITING` | **URSa-1**, a phase 2 **minibasket of pembrolizumab in ultra-rare sarcomas**, n=32 est., start 2025-12-04. | **F2** — an open route, subject to eligibility |
+| **NCT06820957** | **`TERMINATED`** | Randomized phase 2/3 **vincristine–irinotecan–regorafenib added to VDC/IE**. Terminated; **`whyStopped` = "Drug supply issues"**; actual enrolment **2** of a planned phase-2/3 cohort. | **F4** — but **R5 (commercial/logistics)**, explicitly **not** R1/R2. **No negative biology.** |
+| **NCT02389244** | `COMPLETED` | REGOBONE — see above. | F4 (unreported) |
+
+> **The BTX-A51 study is the most notable gap.** It is the one registry trial that names CIC-rearranged
+> sarcoma as a target population for a targeted agent, and the catalog does not carry it. It is
+> **CDK9-adjacent**, which connects to the independent 2026 literature signal on **CDK2 + CDK9/MYC in
+> CIC-rearranged sarcoma**. Enrolment is closed, so it is not an access route for this patient — it is an
+> **evidence** route, and its readout should be watched.
+
+**Era-B note.** Under `CASE-BASELINE.md` §5a as corrected on 2026-12-19, CIC-named trials are weighted at
+the **D1+D2 posterior (~0.42, up from ~0.36)** — their relevance rose slightly with the driver correction,
+and the Ewing/round-cell basket routes (`NCT07089992`, `NCT07261657`) keep their up-weighting. Neither is
+"in this tumour".
+
+*Band refresh verified 2026-12-19 (ClinicalTrials.gov API v2) and 2026-12-18 (regulatory, Lane B).
+Perishable — re-verify before any external use. Not medical advice.*

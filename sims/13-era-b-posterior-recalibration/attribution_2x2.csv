@@ -1,0 +1,5 @@
+arm,accepted,pct_D4_top,pct_D1_top,median_D1,median_D4,margin_D4_minus_D1
+"A  Sim-10 ranges, no constraint (reproduces Sim 10)",200000,72.61,22.96,0.2528,0.3708,0.118
+B  Sim-10 ranges + verified Ewing constraint,58305,66.34,27.88,0.2619,0.3492,0.0874
+"C  widened ranges, no constraint",200000,54.62,41.09,0.2981,0.3335,0.0354
+D  widened ranges + constraint (Sim 13 headline),84078,45.25,48.79,0.3111,0.3048,-0.0064

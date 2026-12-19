@@ -1,0 +1,12 @@
+intervention,median_payoff,pct_dropped_from_pursue_set,cls
+immune_MRD_window_NKfirst,1.688,0.0,immune in MRD window (V4)
+SLFN11_maintenance_EZH2i_HDACi,1.5983,0.0,"DDR-state maintenance (V3, doubles as V4 priming)"
+CDK4_CCND1_i,1.4858,0.0,cell-cycle (V1)
+BRD4_BETi,1.4844,0.0,throttle (V1)
+GPX4_ferroptosis_persister,1.06,0.0,"persister-directed (V3, driver-agnostic)"
+immune_NK_checkpt,0.96,0.0,host/driver-agnostic (V4)
+p300_CBP_i,0.7754,0.0,writer (V1/V3/V4)
+EZH2i_MHCI_prime,0.6933,0.0,epigenetic bridge (V3->V4)
+ATR_CHK1i_synthlethal,-0.1608,96.13,DDR synthetic-lethal (V3)
+junction_ASO_vax,-0.397,76.27,junction-specific (contingent)
+MCL1i_reArm_DUX4,-0.6503,91.35,DUX4-fragility (contingent)

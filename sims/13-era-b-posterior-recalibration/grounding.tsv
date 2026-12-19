@@ -1,0 +1,28 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	ifosfamide	0.943	54	64
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.944	66	82
+chemical_detection_pubmed	CHEM	doxorubicin	0.942	84	95
+chemical_detection_pubmed	CHEM	vincristine	0.933	97	108
+chemical_detection_pubmed	CHEM	etoposide	0.944	110	119
+pharma_detection_superclinical	CHEM	CIC. DUX4	0.917	0	9
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.941	11	19
+pharma_detection_superclinical	CHEM	ifosfamide	0.951	54	64
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.946	66	82
+pharma_detection_superclinical	CHEM	doxorubicin	0.927	84	95
+pharma_detection_superclinical	CHEM	vincristine	0.948	97	108
+pharma_detection_superclinical	CHEM	etoposide	0.954	110	119
+oncology_detection_superclinical	Gene_or_gene_product	CIC	0.706	0	3
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.825	5	9
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.938	11	19
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.933	21	25
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.929	27	33
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.948	35	40
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.938	42	46
+oncology_detection_superclinical	Gene_or_gene_product	BCOR	0.642	48	52
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.961	54	64
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.911	66	82
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.804	84	95
+oncology_detection_superclinical	Simple_chemical	vincristine	0.962	97	108
+oncology_detection_superclinical	Simple_chemical	etoposide	0.966	110	119
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.845	121	143
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.965	145	158

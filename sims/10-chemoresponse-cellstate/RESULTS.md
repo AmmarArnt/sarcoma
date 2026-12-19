@@ -1,5 +1,39 @@
 # Sim 10 — Chemo-Response Phenotype as Evidence: Driver Re-Conditioning + DDR Cell-State Resolution — RESULTS
 
+> ## ⚠ CORRECTION NOTICE — 2026-12-19: this sim's DRIVER posteriors are SUPERSEDED
+>
+> Live citation verification on 2026-12-18 found that **both response-rate figures this sim used as its
+> `[CONSISTENCY CHECK]` calibration targets are unsupported**: the **~30%** CIC good-response rate is
+> **absent from its cited source** (PMC9041083 / PMID 35178869 — zero occurrences in full text), and the
+> **~53%** Ewing figure is **unsourced**. The claim in this file and in the script docstring that the
+> parameters were *"NOT fitted to the outcome literature"* therefore **cannot stand** — they were judged
+> against two numbers that do not exist.
+>
+> **`sims/13-era-b-posterior-recalibration/` re-derives the posteriors on verified anchors only** and its
+> pre-registered kill criterion **fired**:
+>
+> | | Sim 10 (this file) | **Sim 13 (current)** |
+> |---|---|---|
+> | D1 cryptic CIC-DUX4 | 0.264 | **0.311** [0.133, 0.494] |
+> | D4 phenocopy / misclassified | **0.386** | **0.306** [0.164, 0.476] |
+> | margin D4 − D1 | +0.122 | **−0.006 — a tie** |
+> | P(S_hi) DDR cell state | 0.94 [0.83, 0.98] | **0.937 [0.820, 0.984] — UNCHANGED** |
+>
+> **What is superseded:** every driver-posterior number in this file; the "most-likely driver flips D1→D4
+> in 75.2% of sweeps" result; and — because they are driver-conditioned — the **MCL1 99.1% drop-out**
+> (now **91.3%**) and the junction ASO/vaccine drop-out (now **76.3%**, i.e. it **re-enters** the
+> pursue-set in 23.7% of accepted parameterisations). D1 rose, so **the driver-contingent lines got less
+> dead, not more.** Both stay held under golden rule #9 (no confirmed fusion), but the correction pushes
+> *toward* resolving the driver, not away from it.
+>
+> **What still stands:** the DDR/SLFN11 cell-state resolution, the model *structure*
+> (driver → DDR state → response), the entropy-rises-for-D result, and the whole S-gated top of the
+> ranking (MRD-window NK-first, SLFN11 maintenance, CDK4/6i, BETi — all unchanged, none dropped in any
+> accepted sample).
+>
+> **This file is deliberately not rewritten.** It is the record of what was concluded under the retracted
+> anchors. See `simulation-output/era-b-correction-record-2026-12.md` (ADR-0025).
+
 **One-line:** Treating this patient's **deep, twice-repeated chemotherapy response** as a likelihood-bearing
 observation (not just a clinical fact) and propagating it through an explicit *driver → DDR-state → response*
 model shows that **the response resolves the therapeutically decisive variable — the DNA-damage-response /

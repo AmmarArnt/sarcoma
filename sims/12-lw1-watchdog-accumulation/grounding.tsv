@@ -1,0 +1,34 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.947	191	204
+disease_detection_superclinical	DISEASE	sarcoma	0.945	221	228
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.958	0	5
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.942	7	12
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.938	14	19
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.940	21	24
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.944	26	30
+oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.945	32	36
+oncology_detection_superclinical	Gene_or_gene_product	MICA	0.520	38	42
+oncology_detection_superclinical	Gene_or_gene_product	MICB	0.698	44	48
+oncology_detection_superclinical	Gene_or_gene_product	ULBP1	0.961	50	55
+oncology_detection_superclinical	Gene_or_gene_product	ULBP2	0.953	57	62
+oncology_detection_superclinical	Gene_or_gene_product	ULBP3	0.957	64	69
+oncology_detection_superclinical	Gene_or_gene_product	RAET1E	0.953	71	77
+oncology_detection_superclinical	Gene_or_gene_product	RAET1G	0.939	79	85
+oncology_detection_superclinical	Gene_or_gene_product	PVR	0.938	87	90
+oncology_detection_superclinical	Gene_or_gene_product	NECTIN2	0.951	92	99
+oncology_detection_superclinical	Gene_or_gene_product	MKI67	0.944	101	106
+oncology_detection_superclinical	Gene_or_gene_product	TOP2A	0.949	108	113
+oncology_detection_superclinical	Gene_or_gene_product	CCNB1	0.952	115	120
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.950	122	127
+oncology_detection_superclinical	Gene_or_gene_product	NKG2A	0.953	129	134
+oncology_detection_superclinical	Gene_or_gene_product	NKG2D	0.952	136	141
+oncology_detection_superclinical	Gene_or_gene_product	NKG2C	0.953	143	148
+oncology_detection_superclinical	Gene_or_gene_product	KIR	0.947	150	153
+oncology_detection_superclinical	Gene_or_gene_product	DNAM-1	0.950	155	161
+oncology_detection_superclinical	Cell	TIGIT	0.893	163	168
+oncology_detection_superclinical	Cell	natural killer cell	0.906	170	189
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.958	191	204
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.849	206	228
+anatomy_detection_electramed	Anatomy	natural killer cell	0.934	170	189
+anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.962	191	204
+anatomy_detection_electramed	Anatomy	CIC-rearranged sarcoma	0.911	206	228
