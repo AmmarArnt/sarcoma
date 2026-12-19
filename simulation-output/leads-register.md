@@ -62,12 +62,35 @@ itself is the finding to record.
 
 | Lead ID | Lead (one line) | Night | Confidence + basis | Evidence tier | Independent of prior night? | Kill criterion | Status |
 |---|---|---|---|---|---|---|---|
-| — | *No leads logged yet. The register was created on 2026-12-19 under a wrap-up signal, with no simulation run that night.* | — | — | — | — | — | — |
+| **L-W1-A** | **"Three strikes": a counter over repeated non-signalling encounters exists as natural NK biology** | **3** (2026-12-19) | **0.15** that it exists — i.e. **0.85 that it does not**. Basis: three independent adverse literature lines, each failing for a *different* reason — licensing is a developmental set-point against self-MHC (PMID 16079848); NK memory is of strong engagement, never of absence (15304389, 21825173, 19136945); sustained ligand *desensitizes* (16116470). | `Established` (the literature on each mechanism) | **n/a — first night of the lead** | K0(a): literature shows surveillance is memoryless w.r.t. non-signalling encounters | **KILLED** |
+| **L-W1-A-eng** | The same counter as an **engineered** circuit in a cell product | **3** (2026-12-19) | **0.60** that the primitive is constructible. Basis: recombinase/CRISPRa counters are standard synthetic biology — **but no NK or CAR-NK implementation was located**, so this is confidence in the primitive, not in a demonstrated construct. | `Theoretical` | n/a — first night | K0(b): no substrate could hold the count in a deliverable product | `EXPLORING` |
+| **L-W1-B** | **Dwell time**: an integrator over silence is the trigger instead of a count | **3** (2026-12-19) | **0.80** it exists at the **synapse** timescale (PMID 26320254, single-cell imaging of NK contact dynamics). **0.20** that anything integrates above it, over hours-to-days — no described mechanism. | `Preclinical-Cell` (synapse) / `Theoretical` (above it) | n/a — first night | K2: dwell sensing is strictly local and resets completely on disengagement | **`STALLED`** above the synapse timescale — Arm B-local is real and useless at the owner's timescale; Arm B-target is the only viable form and has **no known substrate** |
+| **L-W1-B-vs-A** | Arm B-target **beats** Arm A under effector turnover | **3** (2026-12-19) | **0.75**. Basis: direct model result — at 5 encounters/day, Arm A falls **1.000 → 0.037** as effectors go 1 → 300, while Arm B-target is **unchanged at 1.000**. Robust across the grid; contact statistics are literature-*informed* ranges, not measurements. | `Theoretical` | n/a — first night | the two arms do not come apart on any physiologically plausible condition | `EXPLORING` — **direction only**, not a probability for this patient |
+| **L-W1-K3** | **An AND-gate (missing-self AND stress ligand) is NECESSARY — silence alone is not safe** | **3** (2026-12-19) | **0.90**. Basis: **real GTEx v8 data**, 54 normal tissue sites — silence alone flags **14/54** normal tissues (CNS-dominated); the AND-gate reduces this to **1/54**. | `Mechanistic` (real expression data, normal tissue) | n/a — first night | no second signal separates a silent tumour cell from a silent normal cell | `EXPLORING` — the night's **positive** result |
+| **L-W1-K3-suff** | The AND-gate is **SUFFICIENT** for safety | **3** (2026-12-19) | **0.25**. Basis: the GTEx test is **bulk tissue** and structurally cannot see an MHC-I-low sub-population inside an MHC-I-adequate tissue — i.e. it cannot see the stem-cell-niche worry at all. It can rule a problem **in**, not **out**. Residual false positive: **testis**, with **no HLA-E brake** (HLA-E rank 53/54). | `Mechanistic`, with a resolution limitation | n/a — first night | single-cell data show MHC-I-low / stress-high normal sub-populations | `EXPLORING` — **next night: re-run at single-cell resolution** |
+
+> **L-W1 night-3 summary.** Arm A as natural biology is **killed** (K0(a) fired on three independent
+> lines). Arm B is **stalled** above the synapse timescale. **K3 did not fire at tissue resolution** and
+> produced the night's one positive result: a *quantitative* demonstration that V4's existing missing-self
+> + NKG2D-ligand AND-gate is **necessary**, where the catalog previously carried it only qualitatively.
+> **K1 (misapplied premise) is unresolved and is the top gap** — it needs immune-infiltrate data on this
+> tumour, which does not exist. Full write-up: `sims/12-lw1-watchdog-accumulation/RESULTS.md`.
+>
+> **One of the owner's two discriminating conditions does not discriminate.** The brief predicted sparse
+> encounters would separate the arms; it separates Arm A only from Arm B-**local**, because Arm B-**target**
+> is *cumulative* rather than *continuous* and fires slightly more often than the counter under sparseness
+> (0.611 vs 0.518). Effector turnover is the only genuine discriminator. Recorded here so it is not
+> carried forward uncorrected.
 
 **Do not backfill this table from earlier nights' artifacts.** Nights 1 (2026-12-18) and 2 (2026-12-19)
 were verification, triage and governance work — they ran no in-silico simulation and produced no lead with
-a per-night confidence, so there is nothing to enter that would not be invented. The first real rows come
-from the first night that actually runs a bolder-in-silico simulation under mandate item 3.
+a per-night confidence, so there is nothing to enter that would not be invented. The rows above are the
+register's **first** entries, from night 3, the first night to run a bolder-in-silico simulation under
+mandate item 3.
+
+> **Note on `KILLED` after one night.** The multi-night rule governs **promotion** — nothing reaches the
+> owner on one night. It does not govern **refutation**: a kill criterion that fires, fires. Keeping the
+> row is the point (see the status table above).
 
 ---
 
@@ -81,17 +104,19 @@ confidence yet, and none may be reported to the owner.
 | **p300/CBP catalytic vs bromodomain** | protocol-v4's headline multi-vector node may rest on a pharmacology conflation: the CIC-direct evidence is for **catalytic HAT** inhibition while every clinical-stage asset is a **bromodomain** inhibitor | Separate the two pharmacologies against the CIC-direct data; structural/binding work on the two site classes | If the catalytic and bromodomain routes converge on the same downstream transcriptional effect, the conflation is harmless and the node survives intact |
 | **EZH2/PRC2 → SLFN11 → chemo-sensitivity maintenance** | the one Era-B mechanism spine that **cleared** the ADR-0020 gate (Gardner, PMID 28196596) | Chromatin/expression reanalysis for H3K27me3 over *SLFN11* in round-cell sarcoma data; test whether the SCLC axis transfers | SLFN11 not expressed, or no H3K27me3 gain over the locus in available sarcoma data |
 | **Persister / GPX4 ferroptosis** | now has its first **lineage-proximate** support (GPX4/FSP1 in Ewing) rather than SCLC-only transfer | Dependency and expression mining in Ewing/round-cell lines; FSP1 as the bypass axis | Ewing/round-cell lines show no GPX4 dependency above background |
-| **BCOR-altered sarcoma therapeutics** | **D4 (phenocopy/misclassified) is the leading driver hypothesis at 0.386** and this is the largest unexamined branch under it | Literature + dependency mining for the BCOR-altered branch specifically | BCOR-altered biology offers no therapeutic node distinct from what the catalog already carries |
+| **BCOR-altered sarcoma therapeutics** | **D4 is now 0.306 and TIED with D1, not leading** (corrected 2026-12-19, Sim 11) — still the largest unexamined branch under D4, but the branch carries less posterior weight than when this row was written | Literature + dependency mining for the BCOR-altered branch specifically | BCOR-altered biology offers no therapeutic node distinct from what the catalog already carries |
 | **SLFN11 alkylator-axis gap** | **every** cited SLFN11→sensitivity result is TOP1/PARP/platinum — **never alkylators**, which is what actually worked in this patient (FH-V.1) | Reanalyse public SLFN11-vs-drug-response data restricted to the alkylator class | SLFN11 shows no association with alkylator sensitivity — which would undercut the whole §4 spine for *this* patient |
-| **L-W1 — "three strikes" / does anything accumulate across repeated non-signalling encounters?** (owner-originated, 2026-12-19) | See the dedicated brief below — the catalog has missing-self as its V4 Rank-1 framing but **nothing on accumulation across encounters** | Below | Below |
+| ~~**L-W1 — "three strikes"**~~ **RUN on night 3** — see the register above and `sims/12-lw1-watchdog-accumulation/` | — | — | — |
 
 ---
 
 ## L-W1 — the watchdog "three strikes" question (owner-originated, queued for night 3)
 
-**Status: QUEUED — not yet run. No confidence, no register row.** Raised by the owner 2026-12-19; the
-wrap-up signal was already in force, so only the catalog-placement question below was answered. **The
-owner's framing is a hypothesis to test, not a finding.**
+**Status: RUN on night 3 (2026-12-19) → `sims/12-lw1-watchdog-accumulation/`.** The brief below is kept
+**verbatim as the pre-registration** — it states the arms and kill criteria that were fixed *before* the
+run, which is what makes the result auditable. **Read the register rows above for the outcome**; in short,
+**Arm A (natural) is KILLED, Arm B is STALLED above the synapse timescale, K3 did not fire at tissue
+resolution**, and one of the two named discriminating conditions turned out not to discriminate.
 
 ### The owner's question, verbatim
 > "if sarcoma is in the infinite loop of not raising a signal back to the watchdog, and the watchdog

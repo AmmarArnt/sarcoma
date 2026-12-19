@@ -1,0 +1,7 @@
+quantile,presentation_cut,n_R1_silence,n_R2_and_gate,n_R3_and_prolif,R2_tissues
+0.1,62.88,6,0,0,
+0.15,65.41,8,0,0,
+0.2,72.67,11,0,0,
+0.25,87.0,14,1,1,Testis
+0.33,124.86,18,1,1,Testis
+0.5,224.27,27,5,2,Testis;Esophagus_Muscularis;Esophagus_Gastroesophageal_Junction;Esophagus_Mucosa;Colon_Sigmoid
