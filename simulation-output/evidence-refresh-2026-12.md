@@ -523,3 +523,89 @@ verification. Promotion to `protocol-v5` is **recommended, not performed** — i
 Entity grounding: OpenMed NER RUN 2026-12-18 (`--team v1-lead`), all named entities recognised;
 grounding confirms names, not claims. Research simulation and hypothesis generation only — not medical
 advice, not a diagnosis, not a testing or treatment recommendation.*
+
+---
+
+# ADDENDUM — 2026-12-19: retraction/correction watch + the p300/CBP question resolved
+
+> Two of this file's own open items, closed. Appended rather than edited in place. Research simulation
+> only — not medical advice.
+
+## A. Retraction / correction watch — **RUN** (it was unrun through nights 1–2)
+
+All **32** load-bearing PMIDs across the Era-A and Era-B spines plus this refresh were re-resolved against
+live NCBI `esummary` on **2026-12-19** and screened for retraction, erratum, correction and
+expression-of-concern publication types.
+
+**Result: 31 clean, 1 hit — and the hit matters.**
+
+> ### ⚠ **PMID 42022387 does not exist as cited. Retract the claim.**
+>
+> This refresh cited `PMID 42022387` for the finding that **patient-derived Ewing cultures do express
+> ICAM-1 and are CVA21-sensitive**, which was recorded as *"ADR-0019's premise that Ewing/round-cell
+> tumours are OV-resistant is challenged at the root"* and would have weakened the oncolytic-virotherapy
+> layer's central caveat.
+>
+> **That PMID resolves to:** *"Correction: Veterinary clients value animal welfare and environmental
+> sustainability in pet food"*, **Front Vet Sci** 2026 (Clark M). An unrelated paper in an unrelated field.
+>
+> **Disposition: the claim is RETRACTED in place (ADR-0020).** This file flagged it as `[VERIFY]` with
+> "the PMID itself still needs confirming" — that check has now been done and it failed. **ADR-0019's
+> low-OV-susceptibility caveat stands unchallenged.** The underlying biological question (is the Ewing
+> OV-resistance signal a cell-line artefact?) is not answered either way; it has simply lost its only
+> support and returns to being an open question.
+>
+> **This is exactly what the retraction watch is for, and it had gone unrun for two nights.**
+
+**Clean on re-resolution, with titles confirmed matching their claims:** 40542203 · 28196596 · 29088702 ·
+20371346 (Sharma, *Cell* 2010) · 16203864 (Gattinoni) · 16230420 (Wang/Shu/Plautz) · 24950227 (Panagopoulos
+— the "grep" caller-failure paper) · 28493604 (Yoshida — CIC break-apart FISH misses a subset) · 39985394 ·
+39921488 · 35178869 · 28346326 · 36537582 · 38713225 · 40526143 · 42478587 · 41554678 (CanSaRCC) · 36791667
+(GRACefUl — Palmerini, and note it covers **CIC-rearranged, BCOR::CCNB3 and other ultra-rare** round-cell
+sarcomas, which makes it more directly useful under Era B than recorded) · 16079848 · 15304389 · 21825173 ·
+19136945 · 26320254 · 16116470 · 10426993 · 12150888 · 26878797 · 42229678 · 30254634 · 32477964 · 42470855.
+
+**No retractions, errata or expressions of concern** were found on any of these.
+
+### Method note worth reusing
+
+Screening on `esummary` **publication type** catches formal retractions and errata. It does **not** catch a
+PMID that simply points at the wrong paper — that needs a **title-vs-claim** check, which is how 42022387
+was caught. **Run both.** Separately, nine PMIDs recalled from memory during the L-W1 work resolved to
+unrelated papers and were discarded before citation (see `sims/12-lw1-watchdog-accumulation/MANIFEST.md`) —
+the same failure mode, caught the same way.
+
+## B. The p300/CBP catalytic-vs-bromodomain conflation — **RESOLVED, and the finding was overstated**
+
+Next-step item 5 asked whether `protocol-v4`'s headline consolidated p300/CBP node rests on a pharmacology
+conflation: CIC-direct evidence for **catalytic HAT** inhibition while *"every clinical-stage asset is a
+bromodomain inhibitor."* The cited source, **PMID 42229678**, was `[VERIFY]`. It has now been read.
+
+**PMID 42229678 is real and correctly cited** — Masuda T et al., *Pharmacol Res* 2026,
+DOI 10.1016/j.phrs.2026.108275, "Targeting the transcriptional coactivator p300/CBP in cancer: Mechanistic
+insights and translational implications for **osteosarcoma**." Verified 2026-12-19.
+
+**But it does not support the claim attributed to it.** The review states that p300/CBP can be targeted
+through **"catalytic histone acetyltransferase (HAT) inhibitors, bromodomain (BRD) inhibitors, dual
+BET-p300 inhibitors, and emerging targeted protein degradation approaches"** — four classes, not one — and
+concludes that **"Early-phase clinical studies indicate that p300-directed agents can achieve
+pharmacodynamic modulation in patients"**, positioning **"p300 catalytic inhibition as a mechanistically
+defined and pharmacologically tractable strategy."**
+
+| Night-1 finding | Status after reading the source |
+|---|---|
+| "The CIC-direct evidence is for catalytic HAT inhibition" | **Stands.** |
+| "**Every** clinical-stage asset is a bromodomain inhibitor" | **NOT SUPPORTED by this source — soften or retract.** The review puts catalytic HAT inhibitors in early-phase clinical study with H3K27ac as a measurable pharmacodynamic biomarker. |
+| "v4's central node does not have the clinical translation path it claims" | **Does not follow.** The translation path exists for the catalytic route the CIC-direct evidence actually supports. |
+
+> **Net: `protocol-v4`'s p300/CBP node is in better shape than night 1 suggested, and the blocker on a
+> future v5 is lifted.** What survives is narrower and still worth doing: **the node should name which
+> pharmacology it means.** Catalytic HAT inhibition and bromodomain inhibition are distinct mechanisms with
+> distinct pharmacodynamics, and the catalog currently consolidates them under one heading. That is an
+> imprecision to fix, not a structural fault.
+>
+> **Directness caveat:** PMID 42229678 is a review oriented to **osteosarcoma**, not CIC-rearranged or
+> round-cell sarcoma. Under `docs/10` it is **P2**, and under `CASE-BASELINE.md` §5a it carries no P0
+> anchor. It establishes that the pharmacology exists; it says nothing about this entity.
+
+*Addendum 2026-12-19. Identifiers verified live against NCBI E-utilities on that date.*
