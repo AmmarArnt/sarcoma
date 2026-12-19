@@ -126,6 +126,62 @@ silence"); the surveilling cell disengages; it later re-encounters the same sile
 across those encounters**, so the loop never terminates. The question: does a counting or memory mechanism
 across repeated non-signalling encounters **exist**, or could one be **engineered**?
 
+### The two arms — test them AGAINST EACH OTHER, not in isolation (owner addition, 2026-12-19)
+
+The owner's second thought: the watchdog **may not count occurrences at all, but instead wait long
+enough**. L-W1 therefore has **two competing arms**, and the night's job is to discriminate between them —
+not to confirm either.
+
+| | **Arm A — discrete counting** | **Arm B — dwell time / persistence** |
+|---|---|---|
+| **Rule** | *n* separate non-signalling encounters ("three strikes") | one continuous or cumulative period of silence past some duration is *itself* the trigger |
+| **State required** | a counter that **survives disengagement and re-encounter** — the hard requirement | **no counter**: only continuous or integrated exposure |
+| **Where state lives** | must persist in the effector cell (or the niche) between encounters | can be purely kinetic, within a single engagement |
+| **Engineering cost** | higher — needs durable, resettable memory | lower — a timer/integrator is a simpler circuit |
+
+**Why this is genuinely useful rather than a restatement: the arms come apart, and in named conditions.**
+They make **different predictions** exactly when (a) **encounters are sparse** — a timer keyed on
+continuous exposure never fires if contacts are brief and widely spaced, whereas a counter still
+accumulates; and (b) **the same silent cell is met by different effector cells** — a per-cell counter never
+reaches threshold because each effector starts at zero, whereas cumulative dwell time across the population
+does accumulate on the *target*. **These are the discriminating experiments. Design the simulation around
+them.**
+
+**Where to start, and why it may already be solved at a shorter timescale than the owner's framing
+assumes:** established timing behaviour in immune surveillance — **kinetic proofreading**, **serial
+engagement and dwell times**, **NK immune-synapse duration**. Arm B may already exist as real biology at
+the seconds-to-minutes scale, in which case the open question is not "does a timer exist" but "can its
+threshold be retuned, and does anything integrate it over hours-to-days". **Establish the native timescale
+before assuming a new mechanism is needed.**
+
+### The specificity problem — FIRST-CLASS, not an appendix (owner addition, 2026-12-19)
+
+The owner raises this himself and it is to be treated as a **co-equal part of the lead**. **Any rule keyed
+on silence or slowness fires on quiescent and slow-cycling normal tissue.** Healthy cells that naturally
+divide slowly meet the same criterion, and we do not want them killed:
+
+- **stem-cell niches** · **hepatocytes** · **neurons** · **memory lymphocytes**
+- normal tissue that is **legitimately MHC-low**, including **immune-privileged sites**
+
+So the question is **not only whether the mechanism can exist, but whether it can discriminate at all.**
+A perfectly functioning three-strikes or timeout rule that cannot tell a silent tumour from a silent
+hepatocyte is not a therapeutic lead — it is a description of autoimmunity.
+
+**What the night must produce on this, concretely:**
+1. **The second signal / coincidence requirement** that separates a silent tumour from a silent healthy
+   cell. Candidates to assess (not a conclusion): stress-ligand co-presentation (MICA/B, ULBP) as an
+   AND-gate on top of missing-self; proliferation or metabolic markers; neoantigen or DAMP context;
+   tissue-restricted licensing; a local-niche permission signal. **An AND-gate is the shape of the answer
+   if there is one** — silence alone is necessary but must not be sufficient.
+2. **The expected false-positive burden on normal tissue**, stated explicitly — which tissues, roughly what
+   magnitude, and whether it is survivable. A number or a range with its basis, not "there may be toxicity".
+3. **An honest verdict.** "No discriminator exists" is a **publishable finding and a legitimate output.**
+
+> **Note this is a kill criterion in its own right, for BOTH arms simultaneously** — not a caveat attached
+> to one of them. If silence cannot be distinguished from benign quiescence, then Arm A and Arm B both fail
+> together regardless of how elegantly either counts or waits, and regardless of what the licensing
+> literature says. **Report it as the result, not as a limitation paragraph at the end.**
+
 ### What night 3 must establish, in order
 1. **Is this already answered in the literature?** Say so plainly if it is, and **say whether the answer
    kills the lead.** The prior is that parts are well-studied and must not be re-derived: **NK education /
@@ -141,18 +197,44 @@ across repeated non-signalling encounters **exist**, or could one be **engineere
    count. Candidates to assess: epigenetic marks in the NK/T cell, a surface-receptor set-point, a
    transcriptional circuit in an engineered cell product, or state held *outside* the cell in the niche.
    **If no substrate can hold the count, the engineering half fails regardless of the biology half.**
-4. **Then and only then**, the in-silico work: push it as far as computation allows under mandate item 3.
+4. **Run the two arms against each other** on the discriminating conditions named above — sparse encounters,
+   and the same silent target met by *different* effector cells. Ask the two questions the owner poses
+   explicitly: **which, if either, does the biology actually implement**, and **which is more tractable to
+   engineer**? These can have different answers, and that would itself be the finding.
+5. **Settle the specificity question (K3) before — not after — concluding anything about either arm.** If
+   K3 fires, steps 1–4 are moot and the honest report is "both arms fail on discrimination". Do not
+   sequence this last, where it becomes a limitations paragraph.
+6. **Then** push the in-silico work as far as computation allows under mandate item 3, with a calibrated
+   confidence **per arm** rather than one figure for the lead as a whole.
 
 ### Kill criterion — stated before the run, per mandate
-**The lead dies if** (a) the literature shows NK/T surveillance decisions are **memoryless with respect to
-non-signalling encounters** — i.e. each encounter is evaluated independently with no persistent state — AND
-(b) no engineered substrate could plausibly hold such a count in a deliverable cell product. **Either half
-alone wounds it:** (a) alone kills the *natural-mechanism* claim and leaves only the engineered branch;
-(b) alone kills the *engineering* claim and leaves a descriptive biology finding with no intervention.
 
-**A second, independent kill path:** if the tumour's evasion is dominated by a mechanism where counting is
-irrelevant — e.g. the watchdog never engages at all rather than engaging-and-disengaging — then the
-"repeated encounter" premise is wrong and the whole frame is misapplied, however good the counting biology.
+**K0 — primary (unchanged, applies to Arm A).** The lead dies if (a) the literature shows NK/T surveillance
+decisions are **memoryless with respect to non-signalling encounters** — each encounter evaluated
+independently with no persistent state — AND (b) no engineered substrate could plausibly hold such a count
+in a deliverable cell product. **Either half alone wounds it:** (a) alone kills the *natural-mechanism*
+claim and leaves only the engineered branch; (b) alone kills the *engineering* claim and leaves a
+descriptive biology finding with no intervention.
+
+**K1 — the misapplied-premise path (unchanged).** If the tumour's evasion is dominated by a mechanism where
+counting is irrelevant — e.g. the watchdog **never engages at all** rather than engaging-and-disengaging —
+then the "repeated encounter" premise is wrong and the whole frame is misapplied, however good the counting
+biology turns out to be.
+
+**K2 — Arm B specific (new).** Arm B dies if no integrator over silence exists *or can exist* above the
+synapse timescale — i.e. if dwell-time sensing is real but strictly **local and non-persisting** (resets
+completely on disengagement, integrating nothing beyond a single contact), and no engineered circuit could
+extend it. Note the asymmetry worth testing for: **K2 firing does not kill Arm A, and K0 firing does not
+kill Arm B.** That is the point of running them against each other.
+
+**K3 — the specificity path, and it kills BOTH arms at once (new, co-equal).** If **silence or slowness
+cannot be distinguished from benign quiescence** — if no second signal or coincidence requirement separates
+a silent tumour cell from a silent hepatocyte, neuron, stem cell or memory lymphocyte, or from legitimately
+MHC-low immune-privileged tissue — then **Arm A and Arm B both fail together**, regardless of how elegantly
+either counts or waits, and regardless of what the licensing literature says. **This is a kill criterion,
+not a caveat: report it as the result.**
+
+**Neither arm reaches `OWNER-READY` on one night**, however clean the discrimination looks.
 
 ### Honest pre-registration
 It is entirely possible this resolves to **"the mechanism is known not to exist in the form described, and
