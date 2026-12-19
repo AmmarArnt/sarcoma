@@ -1,5 +1,28 @@
 # HANDOFF — nightly research lane
 
+## ⚠ STANDING MANDATE (owner, 2026-12-19) — supersedes earlier session rules
+
+Canonical copy, with full wording, is in **`.claude/agents/orchestrator.md`** (top section). Summary:
+
+1. **Write access is granted.** Commit and open PRs in `AmmarArnt/sarcoma` **without asking**. You own any
+   PR you open until it is ready; **only the owner approves or merges — never merge your own work.** Still
+   no posting to other external surfaces; issue comments stay with `github-issue-runner`.
+2. **The Era-B corrections are AUTHORIZED** — the owner's answer to the open question. Correct
+   `CASE-BASELINE.md` and the driver posteriors (including the unsupported ~30% CIC figure) and propagate
+   through Sim 10, `findings-ranking.md` and the feasibility layers. **Tier-1 files are no longer frozen.**
+3. **Go bolder in silico — the main change.** Stop parking leads at "this needs a lab check"; that stopping
+   point is now the target. Push each lead as far as computation allows (structure/binding, expression and
+   single-cell, perturbation/knockdown, network modelling, reanalysis of published trial and cohort data).
+   **Design each simulation so it can fail, state what would kill the lead, report calibrated confidence.**
+   Golden rules are unchanged — bolder means more computation, *never* weaker evidence standards.
+4. **Multi-night corroboration gates the owner.** A lead reaches the owner only after the same simulation
+   returns high confidence on **several separate nights, independently** — not one run repeated. Track it in
+   **`simulation-output/leads-register.md`** (created 2026-12-19; read its independence rule before adding a
+   row). **Never send a one-night hypothesis.**
+
+Spending rule unchanged: on `Wrap up for today`, stop and finalize this file.
+
+
 > **Read this file first, then that night's new archive.org input.** Then read
 > `CASE-BASELINE.md` (the canonical Era-B case) before doing anything else.
 >
@@ -14,6 +37,27 @@
 **Interpreter:** `/Users/ammararnautovic/code/sarcoma/.venv/bin/python` (worktrees have no venv of their own)
 
 ---
+
+## Night 2 — 2026-12-19: governance only, no research run
+
+**No new input** (archive.org scan returned 0 hits for the last 24 hours), and **the wrap-up signal arrived
+before any research began**, so the night's assigned priorities — BCOR-altered sarcoma therapeutics, the
+retraction watch, the registers — are **all still untouched and carried forward**. No subagents were
+spawned, so none needed stopping.
+
+What was done, and it is all governance:
+- **Wrote the owner's standing mandate into the repo** so no future night has to be told again:
+  `.claude/agents/orchestrator.md` (canonical, full wording, top section) and the summary block at the top
+  of this file.
+- **Created `simulation-output/leads-register.md`** — the per-night confidence register mandate item 4
+  requires, with the independence rule (data / method / assumption / direction), the kill-criterion
+  requirement, and a promotion ladder where only `OWNER-READY` may reach the owner. **Deliberately empty**:
+  nights 1 and 2 ran no simulation, so backfilling it would have meant inventing confidences. It carries a
+  queue of five candidate leads with a first-attack and a kill criterion each.
+
+**The most important change for tomorrow: Tier-1 files are no longer frozen.** Last night's handoff said to
+ask the owner before touching `CASE-BASELINE.md`; mandate item 2 *is* that answer. The correctness debts
+below are now **authorized work, not open questions**.
 
 ## Status as of night of 2026-12-18 (night 1) — session ended on a wrap-up signal
 
@@ -192,8 +236,20 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 
 ## Next steps, in priority order
 
-> **Two of these are correctness debts, not improvements.** Items 1 and 2 mean the repo currently states
-> numbers that verification showed are wrong. Do them first.
+> **Re-read under the 2026-12-19 mandate.** Items 1, 2 and 4 below were written as *blocked on an owner
+> decision*; that decision has arrived and they are now **authorized**. Where the text says "ask the owner
+> first" about the Era-B corrections, **that gate is closed — proceed.** The ordering below still holds:
+> fix the known-wrong numbers before building anything new on top of them, and under mandate item 3 the
+> repair work is also the natural first use of the bolder in-silico licence (re-deriving `P(response|D1)`
+> and re-running the Sim 10 sweep *is* a simulation, and it should carry a kill criterion and a calibrated
+> confidence like any other).
+>
+> **Suggested order for night 3:** (a) correct `CASE-BASELINE.md` + propagate through Sim 10 /
+> `findings-ranking.md` / feasibility layers — mandate item 2, authorized; (b) the untouched night-2
+> priorities, starting with the **retraction watch** (cheap, and skipping it is how a retracted finding
+> survives in the catalog) and **BCOR-altered therapeutics** (D4 is the leading hypothesis); (c) open the
+> first real `leads-register.md` rows from the candidate queue. Consider opening a PR for nights 1–2's
+> artifacts, which is now permitted — **do not merge it.**
 
 1. **`findings-ranking.md` is NOT yet updated — this is an acknowledged ADR-0009 debt.** The maintenance
    rule wants the register updated in the *same* change as a new result; tonight's wrap-up signal arrived
@@ -251,6 +307,13 @@ updates, and — **notably — the retraction/correction watch that caught the 2
    abstract-level only" statement becomes **out of date** — but note the Era-A/Era-B rule: Era-A artifacts
    are never retro-edited. `CASE-BASELINE.md` is itself an **Era-B** document, so it *may* be updated —
    confirm with the owner before editing the canonical baseline.
+
+8. **Night 2's untouched priorities, carried forward verbatim** — none was started:
+   - **BCOR-altered sarcoma therapeutics** (Lane B's most material gap; D4 at 0.386 is the leading driver
+     hypothesis, and this is its largest unexamined branch).
+   - **The retraction/correction watch** — still unrun. It is what caught the 2026-06 WEE1 retraction.
+     Cheap, and omitting it is precisely how a retracted finding quietly survives in the catalog.
+   - **The registers** — `findings-ranking.md` and `sims/00-INDEX.md`, now unblocked (see item 1).
 
 ## Inputs still to process
 
