@@ -308,7 +308,22 @@ updates, and — **notably — the retraction/correction watch that caught the 2
    are never retro-edited. `CASE-BASELINE.md` is itself an **Era-B** document, so it *may* be updated —
    confirm with the owner before editing the canonical baseline.
 
-8. **Night 2's untouched priorities, carried forward verbatim** — none was started:
+8. **L-W1 — the owner's "three strikes" watchdog question (queued 2026-12-19, owner-originated).**
+   Full brief, kill criterion and run order: **`simulation-output/leads-register.md` → section "L-W1"**.
+   *Does anything accumulate across repeated non-signalling encounters, so that a watchdog meeting the same
+   "radio silence" twice could act on the second?*
+   - **Placement is already settled, do not re-litigate it:** this belongs **inside V4 "Immune Watchdog"**
+     (a fixed vector, golden rule #8) — extending `immune-watchdog-expansion.md` Module C and its FH-1.
+     **Not a fifth vector, not a parallel structure.**
+   - **The gap is real:** missing-self is already V4's Rank-1 framing, but the repo has **nothing** on NK
+     education/licensing thresholds, hysteresis, or integration over encounters, and treats surveillance as
+     a single-encounter decision throughout. "Memory-like NKG2C+" appears once, only as a *cell product*.
+   - **First question is whether the literature already answers it** — NK licensing and adaptive NKG2C⁺ NK
+     cells are established fields, and classical licensing is a developmental set-point against *self*-MHC
+     rather than a counter over encounters, so the "three strikes" analogy may dissolve on contact. **If the
+     literature kills the lead, say so plainly rather than preserving it as a forward hypothesis.**
+
+9. **Night 2's untouched priorities, carried forward verbatim** — none was started:
    - **BCOR-altered sarcoma therapeutics** (Lane B's most material gap; D4 at 0.386 is the leading driver
      hypothesis, and this is its largest unexamined branch).
    - **The retraction/correction watch** — still unrun. It is what caught the 2026-06 WEE1 retraction.
