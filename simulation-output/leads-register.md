@@ -268,5 +268,39 @@ cannot be engineered usefully"**. That is an acceptable and valuable outcome and
 "untestable in silico", in which case say that rather than running a simulation that cannot bear on it.
 **Do not promote to `OWNER-READY` on one night** regardless of how clean the result looks.
 
+## Register status as of night 3 (2026-12-19) — where tomorrow picks up
+
+**Six rows logged, all from night 3, all `night 1 of their lead`.** Nothing is `CORROBORATED` and nothing
+is `OWNER-READY` — by design: the mandate's multi-night gate means **no lead here may be reported to the
+owner yet**, however clean it looks. One arm is `KILLED` and one is `STALLED`; those are results, not
+failures to promote.
+
+### What a second *independent* night on L-W1 would have to change
+
+Per the independence rule above, re-running Sim 12 unchanged would **not** count. The two axes that are
+actually open:
+
+| Axis | The specific move | Which row it tests |
+|---|---|---|
+| **Data** | Re-run the K3 specificity test at **single-cell** resolution instead of GTEx bulk. This is the only thing that can move `L-W1-K3-suff` off **0.25** — bulk data structurally cannot see an MHC-I-low sub-population inside an MHC-I-adequate tissue, which is the owner's stem-cell-niche worry. | `L-W1-K3-suff`, and by extension `L-W1-K3` |
+| **Direction** | Attempt to **falsify** the AND-gate necessity result rather than reproduce it — e.g. find a normal tissue or cell state that is MHC-I-low *and* stress-ligand-high and therefore should be attacked. | `L-W1-K3` |
+
+**Do not** re-log `L-W1-A` as a second night unless new literature appears; it is `KILLED` and the row
+stands. **K1 (does the watchdog engage at all) remains unresolved and gates the whole L-W1 frame** — it
+needs immune-infiltrate data on this tumour, which does not exist, so it is not advanceable in silico and
+should be stated as such rather than modelled around.
+
+### The other candidate leads, re-prioritised after night 3
+
+| Candidate | Change after night 3 |
+|---|---|
+| **p300/CBP catalytic vs bromodomain** | **Largely closed, and in the catalog's favour.** PMID 42229678 was read and does **not** support "every clinical-stage asset is a bromodomain inhibitor" — catalytic HAT inhibitors are in early-phase clinical study. What remains is an **imprecision to fix** (the node should name its pharmacology), not a lead. |
+| **EZH2/PRC2 → SLFN11** | **Unchanged and still the strongest spine** — it is the one Era-B mechanism that cleared the ADR-0020 gate, and the Sim 13 correction left the S-gated ranking untouched. **Best candidate for night 4's main simulation.** |
+| **Persister / GPX4 ferroptosis** | Unchanged. |
+| **BCOR-altered therapeutics** | **Examined on night 3; its kill criterion largely fired** → `bcor-altered-therapeutics-2026-12.md`. What survives is one narrow, cheap experiment: separate the **BCOR** contribution from the **PTCH1** confound on the SHH/vismodegib node (BCOR-altered, PTCH1-wild-type lines). Do that before advancing it past `EXPLORING`. |
+| **SLFN11 alkylator-axis gap** | **Unchanged and now more important** — Sim 13 did nothing to it, and it remains the sharpest objection to the §4 spine *for this patient*, since every cited SLFN11 result is TOP1/PARP/platinum and alkylators are what actually worked. |
+
+---
+
 *Register maintained under the standing mandate in `.claude/agents/orchestrator.md`. Research simulation
 only — not medical advice.*

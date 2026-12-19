@@ -47,7 +47,32 @@ GTEx → HTTP 200).
 
 **One-line state:** the night-1 correctness debts are **paid**, the owner's L-W1 question is **answered and
 largely negative**, and the carried-over work (BCOR, retraction watch, registers) is **done**. Six commits,
-**[PR #44](https://github.com/AmmarArnt/sarcoma/pull/44) opened against `main`, assigned to the owner, NOT merged** — the agent owns it until the owner says it is ready.
+**[PR #44](https://github.com/AmmarArnt/sarcoma/pull/44) opened against `main`, assigned to the owner,
+NOT merged** — the agent owns it until the owner says it is ready. **Status: `MERGEABLE` / `CLEAN`,
+14 commits, re-verified 2026-12-19 after resolving a conflict with PR #43 (below).**
+
+### ⚠ PR #43 landed on `main` mid-flight — read this before numbering anything
+
+PR #43 ("Research-assist model layer") merged to `main` while this branch was open and **claimed both
+numbers this branch had used**. Git flagged only **one** content conflict (`findings-ranking.md`) because
+the other two collisions sit on distinct paths — but in this repo an ADR number and a sim number are
+**identifiers**, so they had to be resolved too. All three were pure text reconciliation; **no result
+changed**, and both sims were re-run after the rename and produce identical numbers.
+
+| Collision | `main` (PR #43) owns | This branch renumbered to |
+|---|---|---|
+| ADR number | **ADR-0024** — research-assist model layer | **ADR-0025** — Era-B correction protocol + standing mandate |
+| Sim number | **Sim 11** — `11-literature-triage-retrieval/` | **Sim 13** — `13-era-b-posterior-recalibration/` |
+| `findings-ranking.md` header | rewrote the "Last updated" block | **chained** chronologically: 2026-12-19 → 2026-12-18 → 2026-08-02, rather than choosing |
+
+**Sim 12 (L-W1) did not collide and keeps its number**, so `sims/00-INDEX.md` now lists **12 before 13**.
+`docs/adr/README.md` gained the ADR-0025 row this branch had omitted. **PR #43's own references to its
+Sim 11 and ADR-0024 were left untouched** — if you grep for "Sim 11" or "ADR-0024" you will still find
+them, and they are correct.
+
+**Lesson for tomorrow night: take the next ADR and sim number from `origin/main`, not from the branch.**
+`git fetch origin && ls sims/ && ls docs/adr/` before creating either. This branch picked 11 and 0024 from
+a stale base and cost a renumbering pass.
 
 ### What was done
 
