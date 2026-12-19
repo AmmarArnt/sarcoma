@@ -1,7 +1,7 @@
 # Era-B Correction Record — 2026-12-19
 
 > **What changed in the canonical Era-B artifacts on 2026-12-19, and why.** Authorized by the owner's
-> standing mandate item 2 (`.claude/agents/orchestrator.md`); framework rationale in **ADR-0024**.
+> standing mandate item 2 (`.claude/agents/orchestrator.md`); framework rationale in **ADR-0025**.
 >
 > **This record exists so the corrections are auditable rather than silent.** Every row names the artifact,
 > the old text, the new text, and the verification that forced the change.
@@ -64,20 +64,20 @@ is **reduced, not eliminated**.
 | **§1** | "repair-proficient and responds well in only ~30% of patients" | Mechanism (PMID 40542203) + three verified survival figures (PMID 28346326 / 36537582 / 35178869); **~30% retracted in an inline correction box** |
 | **§2** inferred row | "Most-likely driver is a phenocopy (D4) rather than cryptic CIC-DUX4 (D1) — 0.386 vs 0.264" | **Struck through and replaced**: "D1 and D4 are co-leading and indistinguishable — 0.311 vs 0.306, CIs overlapping" |
 | **§2** guardrail | "D1 still holds ~26%"; FISH false-negative "14–46%"; callers "filter CIC::DUX4 on the DUX4 repeats" | "~31%, **statistically tied with D4, not behind it**"; **14–43%** with three verified PMIDs (28493604 / 39985394 / 39921488); **caller-mechanism gloss retracted as unsourced**, phenomenon kept (PMID 24950227) |
-| **§3** | Sim 10 posteriors as the current belief | **Superseded by Sim 11**, with 90% CIs, the fired kill criterion, and the 2×2 attribution |
-| **§4** DDR row | "Sim 10; predicted, never measured" | "+ **re-confirmed by Sim 11** (0.937, CI 0.820–0.984)" — **this read survives the correction** |
+| **§3** | Sim 10 posteriors as the current belief | **Superseded by Sim 13**, with 90% CIs, the fired kill criterion, and the 2×2 attribution |
+| **§4** DDR row | "Sim 10; predicted, never measured" | "+ **re-confirmed by Sim 13** (0.937, CI 0.820–0.984)" — **this read survives the correction** |
 | **§5a** | CIC-direct "discounted to ~0.36"; Ewing "up-weighted — D4 is now the leading hypothesis" | CIC-direct **~0.42**; Ewing **"up-weighted, but less sharply — D4 is no longer the leading hypothesis"**, *alongside* not ahead of the CIC-class anchor |
 | **§7** | "Era-B spine is snippet/abstract-level only; every citation `[VERIFY]`" (2026-08-02 403s) | **Rewritten**: gate **partly cleared**, 4 YES / 4 PARTIAL / 2 NO, per-claim table, and an explicit statement of **what remains gated** (the §5 immunological-window argument and the §2 comparator table) |
-| **§8** | — | New row: a verified CIC response rate would re-anchor and re-run Sim 11 |
-| **§9** + footer | — | Pointer to this record; correction stamp (ADR-0024) |
+| **§8** | — | New row: a verified CIC response rate would re-anchor and re-run Sim 13 |
+| **§9** + footer | — | Pointer to this record; correction stamp (ADR-0025) |
 
 ### 4b. `sims/10-chemoresponse-cellstate/` (Era-B)
 
-**Not rewritten.** A correction banner was added to `RESULTS.md` pointing to Sim 11. Sim 10 remains the
+**Not rewritten.** A correction banner was added to `RESULTS.md` pointing to Sim 13. Sim 10 remains the
 record of what was concluded under the retracted anchors — the same preserve-don't-clobber discipline the
-Era-A rule applies, extended to a superseded Era-B sim (ADR-0024).
+Era-A rule applies, extended to a superseded Era-B sim (ADR-0025).
 
-### 4c. `sims/11-era-b-posterior-recalibration/` — new
+### 4c. `sims/13-era-b-posterior-recalibration/` — new
 
 The re-derivation. Verified anchors only; rejection sampling on the one real outcome constraint;
 pre-registered kill criterion; 2×2 attribution; calibrated confidence per claim; grounding run.

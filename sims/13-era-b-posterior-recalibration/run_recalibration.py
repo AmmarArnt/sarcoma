@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sim 11 — Era-B driver/cell-state posterior RE-CALIBRATION on verified anchors only.
+"""Sim 13 — Era-B driver/cell-state posterior RE-CALIBRATION on verified anchors only.
 
 WHY THIS SIM EXISTS
 -------------------
@@ -129,7 +129,7 @@ def implied_p_o1(p_shi, p_o1_given_s, idx):
 def main() -> None:
     out = lambda n: os.path.join(HERE, n)
     print("=" * 80)
-    print("Sim 11 — Era-B posterior re-calibration on verified anchors only")
+    print("Sim 13 — Era-B posterior re-calibration on verified anchors only")
     print("=" * 80)
 
     # ----- 0. What Sim 10 asserted, re-checked against the verified bound -----
@@ -173,7 +173,7 @@ def main() -> None:
     lo_d = np.percentile(acc_post_d, 5, axis=0); hi_d = np.percentile(acc_post_d, 95, axis=0)
     d4_top = float((acc_post_d.argmax(axis=1) == 3).mean())
     d1_top = float((acc_post_d.argmax(axis=1) == 0).mean())
-    print("\n[2] DRIVER POSTERIOR — Sim 10 point value vs Sim 11 constrained median")
+    print("\n[2] DRIVER POSTERIOR — Sim 10 point value vs Sim 13 constrained median")
     sim10_vals = [0.264, 0.100, 0.095, 0.386, 0.156]
     print(f"{'driver':<30}{'Sim10':>9}{'Sim11 med':>11}{'90% CI':>20}{'change':>10}")
     rows = []
@@ -206,7 +206,7 @@ def main() -> None:
     lo_s, hi_s = np.percentile(acc_post_s[:, 0], [5, 95])
     print("\n[4] DDR / SLFN11 CELL STATE S_hi — the therapeutically decisive variable")
     print(f"  Sim 10 reported 0.94 (90% CI 0.83-0.98)")
-    print(f"  Sim 11 constrained median {med_s:.3f}  90% CI [{lo_s:.3f}, {hi_s:.3f}]")
+    print(f"  Sim 13 constrained median {med_s:.3f}  90% CI [{lo_s:.3f}, {hi_s:.3f}]")
     print(f"  secondary kill criterion (median S_hi < 0.80): "
           f"{'*** FIRED ***' if med_s < 0.80 else 'survives'}")
     with open(out("state_posterior_recalibrated.csv"), "w", newline="") as fh:
@@ -266,7 +266,7 @@ def main() -> None:
     arms = [("A  Sim-10 ranges, no constraint (reproduces Sim 10)", orig_shi_range, False),
             ("B  Sim-10 ranges + verified Ewing constraint", orig_shi_range, True),
             ("C  widened ranges, no constraint", P_SHI_GIVEN_D_RANGE, False),
-            ("D  widened ranges + constraint (Sim 11 headline)", P_SHI_GIVEN_D_RANGE, True)]
+            ("D  widened ranges + constraint (Sim 13 headline)", P_SHI_GIVEN_D_RANGE, True)]
     print(f"{'arm':<50}{'D4 top':>9}{'D1 top':>9}{'med D1':>9}{'med D4':>9}{'margin':>9}")
     arows = []
     for lbl, rng_s, con in arms:

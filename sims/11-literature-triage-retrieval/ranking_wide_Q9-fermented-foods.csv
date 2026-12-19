@@ -1,0 +1,41 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.7622,2,0.664,34256014,2021,Cell,Gut-microbiota-targeted diets modulate human immune status.
+2,15.7002,9,0.6468,40647044,2025,"Foods (Basel, Switzerland)",Fermented Foods as Functional Systems: Microbial Communities and Metabolites Influencing Gut Health and Systemic Outcomes.
+3,14.4477,6,0.6572,42619926,2026,bioRxiv : the preprint server for biology,Fermentation-Derived Metabolites Shape Host Biology to Attenuate Severity of Inflammatory and Metabolic Disease.
+4,13.8856,10,0.6465,34358465,2021,Cell,"Fe, fi, fo, fum, I smell the diet of a healthy human."
+5,13.6301,14,0.6389,41195914,2025,Molecular nutrition & food research,Gut Microbiota and Dietary Strategies for Age-Related Diseases.
+6,12.5509,35,0.6239,41129937,2025,Semergen,Food-driven inflammation in inflammatory bowel disease: Dietary instigators and emerging nutritional strategies.
+7,11.2124,4,0.6593,42588462,2026,"Molecules (Basel, Switzerland)",How Complex Dietary Fibers Can Be Used to Shape the Human Gut Microbiome Toward Reduced Inflammatory Potential: A Pilot Study.
+8,9.988,1,0.6884,31191465,2019,Frontiers in microbiology,Fermented Dairy Foods: Impact on Intestinal Microbiota and Health-Linked Biomarkers.
+9,9.9641,3,0.6594,39738315,2024,Scientific reports,Modulating the human gut microbiome and health markers through kombucha consumption: a controlled clinical study.
+10,8.7764,5,0.6589,41282040,2025,"Medical archives (Sarajevo, Bosnia and Herzegovina)",Impact of Areca Catechu Kombucha on Inflammatory Markers and Gut Microbiota - a Review.
+11,8.7111,34,0.6246,32846611,2020,"Food research international (Ottawa, Ont.)",Potential contribution of beneficial microbes to face the COVID-19 pandemic.
+12,8.4164,11,0.6423,41879065,2026,The British journal of nutrition,Culturally acceptable fermented grain may improve gut health in South African postpartum mothers in a randomised trial.
+13,7.9907,12,0.641,28615382,2017,The Journal of nutrition,"Factors Influencing the Gut Microbiota, Inflammation, and Type 2 Diabetes."
+14,7.9788,37,0.6231,41424069,2025,The Proceedings of the Nutrition Society,"Probiotics, prebiotics, and synbiotics to counteract sarcopenia: where are we now and what challenges need to be faced?"
+15,6.7283,13,0.6389,41094562,2025,Journal of translational medicine,The anti-inflammatory effects of three different dietary supplement interventions.
+16,5.8002,27,0.6307,24422720,2014,Journal of physiological anthropology,"Fermented foods, microbiota, and mental health: ancient practice meets nutritional psychiatry."
+17,5.2758,25,0.6319,42884751,2026,Nutrients,Is There a Relationship Between the Gut Microbiome and the Functional Capabilities of Skeletal Muscle? A Narrative Review.
+18,5.0603,18,0.6353,40476741,2025,Journal of food science,The Impact of Fermented Milk Products on Gut Microbiota-Derived Metabolites in Obesity: A Narrative Review.
+19,4.6766,7,0.6524,29043005,2017,Genes & nutrition,Impact of supplementation with a food-derived microbial community on obesity-associated inflammation and gut microbiota composition.
+20,4.2661,40,0.6226,32562590,2020,Alimentary pharmacology & therapeutics,"Review article: FODMAPS, prebiotics and gut health-the FODMAP hypothesis revisited."
+21,3.6596,15,0.6386,32886125,2020,The Journal of nutrition,Distinct Effects of Milk-Derived and Fermented Dairy Protein on Gut Microbiota and Cardiometabolic Markers in Diet-Induced Obese Mice.
+22,3.4496,38,0.6229,37839120,2024,Food chemistry,Probiotic-fermented tomato alleviates high-fat diet-induced obesity in mice: Insights from microbiome and metabolomics.
+23,2.6586,24,0.6321,36334759,2022,Immunology letters,Dairy starters and fermented dairy products modulate gut mucosal immunity.
+24,2.115,17,0.636,40047326,2025,Journal of food science,Evaluation of antiobesogenic properties of fermented foods: In silico insights.
+25,1.6481,16,0.6379,27409822,2016,Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists,"GUT MICROBIOTA, PREBIOTICS, PROBIOTICS, AND SYNBIOTICS IN MANAGEMENT OF OBESITY AND PREDIABETES: REVIEW OF RANDOMIZED CONTROLLED TRIALS."
+26,1.5025,31,0.6282,36034155,2022,Journal of functional foods,Fermented natural product targeting gut microbiota regulate immunity and anti-inflammatory activity: A possible way to prevent COVID-19 in daily diet.
+27,0.9931,21,0.6337,34836151,2021,Nutrients,"Water Kefir and Derived Pasteurized Beverages Modulate Gut Microbiota, Intestinal Permeability and Cytokine Production In Vitro."
+28,0.5117,29,0.629,29453751,2019,European journal of nutrition,Effects of ewe's milk yogurt (whole and semi-skimmed) and cow's milk yogurt on inflammation markers and gut microbiota of subjects with borderline-high plasma cholesterol levels: a crossover study.
+29,-0.2033,22,0.6324,38682205,2024,Frontiers in bioscience (Landmark edition),"Does Yogurt Enriched with Platelet-Activating Factor Inhibitors from Olive Oil By-Products Affect Gut Microbiota and Faecal Metabolites in Healthy Overweight Subjects? (A randomized, parallel, three arm trial.)."
+30,-1.9337,23,0.6323,35114943,2022,BMC microbiology,Yoghurt consumption is associated with changes in the composition of the human gut microbiome and metabolome.
+31,-2.6427,28,0.6307,25864430,2015,The British journal of nutrition,"Effects of two whole-grain barley varieties on caecal SCFA, gut microbiota and plasma inflammatory markers in rats consuming low- and high-fat diets."
+32,-3.0466,19,0.6343,28531784,2016,Clinical nutrition ESPEN,"Gut microbiota mediated benefits of barley kernel products on metabolism, gut hormones, and inflammatory markers as affected by co-ingestion of commercially available probiotics: a randomized controlled study in healthy subjects."
+33,-3.3831,20,0.6338,41076330,2026,"Nutrition, metabolism, and cardiovascular diseases : NMCD","Effect of different kefir dosages on inflammation status, metabolic profile, and anthropometric measurements in adults: A systematic review and meta-analysis."
+34,-3.9161,32,0.6262,35840231,2022,"Food research international (Ottawa, Ont.)",Kimchi intake alleviates obesity-induced neuroinflammation by modulating the gut-brain axis.
+35,-4.9402,36,0.6237,39134513,2024,"Bioscience, biotechnology, and biochemistry",Soymilk yogurt fermented using Pediococcus pentosaceus TOKAI 759 m improves mice gut microbiota and reduces pro-inflammatory cytokine production.
+36,-5.1772,30,0.6283,31136662,2019,The American journal of clinical nutrition,Yogurt improves insulin resistance and liver fat in obese women with nonalcoholic fatty liver disease and metabolic syndrome: a randomized controlled trial.
+37,-5.8057,33,0.6249,42655130,2026,Microorganisms,"Precision Nutrigenomics in Cultured Finfish: Dietary Regulation of Gene Expression, Microbial Ecology, Metabolism, and Immunity."
+38,-5.8826,26,0.6317,29680064,2018,Food chemistry,Fermented non-digestible fraction from combined nixtamalized corn (Zea mays L.)/cooked common bean (Phaseolus vulgaris L.) chips modulate anti-inflammatory markers on RAW 264.7 macrophages.
+39,-6.4744,8,0.651,36318230,2023,Mutagenesis,Probiotic bacteria isolated from fermented meat displays high antioxidant and anti-inflammatory potential.
+40,-9.619,39,0.6226,40133027,2025,"The journal of nutrition, health & aging",Microbiota-derived resveratrol metabolites: New biomarkers of red wine consumption are inversely associated with inflammation in a longitudinal study of a Mediterranean population.

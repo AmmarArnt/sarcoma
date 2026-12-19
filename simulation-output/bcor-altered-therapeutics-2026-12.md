@@ -7,7 +7,7 @@
 > evidence refresh flagged BCOR-altered therapeutics as its **largest unexamined branch**. It has been
 > carried forward untouched for two nights. This is that examination.
 >
-> **Context correction, same day.** D4 is **no longer "leading"** — Sim 11 re-derived the posteriors on
+> **Context correction, same day.** D4 is **no longer "leading"** — Sim 13 re-derived the posteriors on
 > verified anchors and D4 fell to **0.306, statistically tied with D1 at 0.311**
 > (`era-b-correction-record-2026-12.md`). The BCOR branch therefore carries **less** posterior weight than
 > when it was queued, not more. It is still worth examining — D4 at 0.306 is a third of the belief mass —
@@ -129,7 +129,7 @@ protocol — which has already been given, twice, with deep responses. The branc
 
 **PMID 40298239** (*Am J Surg Pathol* 2026) — "The Extensive Case Series of 21 CIC::DUX4, 18 BCOR::CCNB3
 and 148 Ewing's Sarcomas From a Single Center." **Not read beyond the title this night** → `[VERIFY]`.
-This is the kind of single-centre three-way comparison that could sharpen the `P(S_hi|D)` parameters Sim 11
+This is the kind of single-centre three-way comparison that could sharpen the `P(S_hi|D)` parameters Sim 13
 had to widen for lack of data, and it should be the **first thing read** on the next night that touches the
 driver posterior.
 

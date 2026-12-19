@@ -25,14 +25,14 @@ months** (**PMID 35178869**, n=18). The chemo-sensitive phenotype is the one exp
 Ewing/round-cell family instead. The working baseline is therefore: **a chemo-responsive, Ewing-like,
 driver-unresolved round-cell sarcoma**, not "CIC-DUX4 sarcoma."
 
-> **⚠ Correction, 2026-12-19 (authorized; ADR-0024).** This paragraph previously stated that canonical
+> **⚠ Correction, 2026-12-19 (authorized; ADR-0025).** This paragraph previously stated that canonical
 > CIC-DUX4 "responds well in only **~30%** of patients." **That figure is retracted: it is not in its cited
 > source.** Full-text `efetch` on PMC9041083 (Connolly, PMID 35178869) returns zero occurrences of "30%";
 > the figure appears to be 1-of-3 (n=3 neoadjuvant-evaluable) restated as a population rate. **No verified
 > population chemotherapy-response rate for CIC-rearranged sarcoma exists** — the three substantial cohorts
 > report survival only. The *premise* survives on the mechanism plus the survival differential above, both
 > verified; **the number does not.** See `simulation-output/era-b-correction-record-2026-12.md` and
-> `sims/11-era-b-posterior-recalibration/`.
+> `sims/13-era-b-posterior-recalibration/`.
 
 ## 2. What is established, what is inferred, what is still open
 
@@ -45,7 +45,7 @@ Keeping these three columns apart is the whole point of this file.
 | | Excellent response to first-line VDC/IE (>95% necrosis); complete radiographic response of relapsed lung nodules to 4× ifosfamide | **Fact** (pathology report + imaging) |
 | | Metastatic from diagnosis (12 lung nodules); WLI + leg RT; NED May 2025→May 2026; oligometastatic relapse May 2026 | **Fact** |
 | **Inferred (modelled, ADR-0021 / Sim 10)** | The tumour's DNA-damage-response state is **repair-limited / SLFN11-competent** | **~94% posterior**, 90% CI 0.83–0.98 |
-| | ~~Most-likely driver is a **phenocopy / non-canonical entity (D4)** rather than cryptic CIC-DUX4 (D1)~~ **RETRACTED 2026-12-19** → **D1 and D4 are co-leading and indistinguishable** | **0.311 vs 0.306**, CIs overlapping (Sim 11) — *not* a lean in either direction |
+| | ~~Most-likely driver is a **phenocopy / non-canonical entity (D4)** rather than cryptic CIC-DUX4 (D1)~~ **RETRACTED 2026-12-19** → **D1 and D4 are co-leading and indistinguishable** | **0.311 vs 0.306**, CIs overlapping (Sim 13) — *not* a lean in either direction |
 | **Still open** | **The actual driver is UNRESOLVED.** | see §3 |
 | | Whether SLFN11 is expressed in this tumour (never measured; no SLFN11 data exist in CIC-DUX4 at all) | **Unmeasured** |
 | | Whether the relapse is a drug-tolerant persister population or a pre-existing metastatic clone | **Unmeasured** |
@@ -68,14 +68,14 @@ Keeping these three columns apart is the whole point of this file.
 > undifferentiated round-cell, true Ewing) — it is not a molecular diagnosis, and no EWSR1 fusion has been
 > reported either.
 
-## 3. Driver posterior (the current belief, from `sims/11-era-b-posterior-recalibration/`)
+## 3. Driver posterior (the current belief, from `sims/13-era-b-posterior-recalibration/`)
 
 **Superseded 2026-12-19.** Sim 10's posteriors were calibrated against two response-rate figures that
-night-1 verification showed do not exist (§1 correction box). Sim 11 re-derived them using only live-
+night-1 verification showed do not exist (§1 correction box). Sim 13 re-derived them using only live-
 verified anchors, enforcing the one real outcome constraint available by rejection sampling. **The kill
 criterion fired: D4's lead over D1 does not survive.**
 
-| Driver hypothesis | Era-A prior | Sim 10 (superseded) | **Current posterior (Sim 11)** | 90% CI |
+| Driver hypothesis | Era-A prior | Sim 10 (superseded) | **Current posterior (Sim 13)** | 90% CI |
 |---|---|---|---|---|
 | **D1 — cryptic / false-negative CIC-DUX4** | 0.450 | 0.264 | **0.311** | [0.133, 0.494] |
 | D2 — rare non-DUX4 CIC partner (NUTM1/FOXO4/LEUTX/NUTM2A) | 0.120 | 0.100 | **0.105** | [0.042, 0.209] |
@@ -88,7 +88,7 @@ criterion fired: D4's lead over D1 does not survive.**
 > two 90% CIs overlap almost entirely. **Do not report D1 as leading either** — that is a coin flip.
 > Confidence that "D4 leads" is no longer supportable: **0.85**. Confidence that "D1 leads": **0.50**.
 
-**Where the shift came from — read before quoting.** Sim 11 publishes a 2×2 attribution. Of the 0.124
+**Where the shift came from — read before quoting.** Sim 13 publishes a 2×2 attribution. Of the 0.124
 margin collapse, the **verified Ewing calibration bound** (PMID 40526143: median histological response 90%,
 IQR 60–100%, n=181 ⟹ P(≥95%) ∈ [0.25, 0.50], which Sim 10's implied 0.562 **violated**) contributes ~25%;
 **widening the over-narrow `P(S_hi|D1)` range** contributes ~67%. The correction works mainly by **removing
@@ -96,7 +96,7 @@ false precision**, not by moving a point estimate. Defending the old D4 lean req
 range — and that range was narrow *because* of the retracted ~30% figure.
 
 **Note the counter-intuitive part, which the correction preserves:** entropy over the driver **rose** under
-Sim 10 (2.065 → 2.110 bits) and stays essentially flat under Sim 11 (2.065 → 2.069). The chemo response did
+Sim 10 (2.065 → 2.110 bits) and stays essentially flat under Sim 13 (2.065 → 2.069). The chemo response did
 not identify the driver. **The correction makes the driver question more open still, not less.** What the
 response *did* resolve is the cell state (§4) — and that read **survives the correction unchanged**.
 
@@ -107,7 +107,7 @@ response *did* resolve is the cell state (§4) — and that read **survives the 
 | Proliferative fraction | **high, cycling** | alkylator CR requires cells in S-phase |
 | Pharmacologic accessibility | **lesions are reachable** — small, well-perfused lung nodules | the CR itself; favours antibodies + cell therapies, which are more delivery-limited than small molecules |
 | Mitochondrial apoptotic priming | **INTACT** — damage converts to death | the CR itself (a BH3 profile without the assay) |
-| DNA-damage response | **sensing-competent, repair-limited** → predicted **SLFN11-positive** | Sim 10, **re-confirmed by Sim 11** (0.937, 90% CI 0.820–0.984 after correction); *predicted, never measured* |
+| DNA-damage response | **sensing-competent, repair-limited** → predicted **SLFN11-positive** | Sim 10, **re-confirmed by Sim 13** (0.937, 90% CI 0.820–0.984 after correction); *predicted, never measured* |
 | Relapse-seeding compartment | **drug-tolerant persister reservoir** — slow-cycling, epigenetic/reversible, GPX4-dependent | relapse after deep response; class-level persister biology |
 
 **Strategic consequence:** chemotherapy has solved the *bulk* problem twice. The unsolved problem is the
@@ -199,14 +199,14 @@ it constrains the *mechanistic interpretation* in §4 and §5a.
 | **Methylation array returns a non-CIC class** (e.g. BCOR, Ewing) | Era B hardens into a *specific* entity, and that entity's own literature becomes the P0 anchor |
 | **SLFN11 IHC is negative** | The §4 DDR read fails; chemo-sensitivity runs through another route (e.g. HR/ARID1A) and the ATR/CHK1i branch opens |
 | Disease **stops responding** to DNA-damaging chemotherapy | The core Era-B premise is gone; re-derive from the resistant phenotype |
-| A verified CIC-rearranged-sarcoma cohort reporting an actual chemotherapy **response rate** is published or found | re-anchor `P(O1\|D1)` on it and re-run Sim 11; the current D1/D4 tie may break in either direction (2026-12-19) |
+| A verified CIC-rearranged-sarcoma cohort reporting an actual chemotherapy **response rate** is published or found | re-anchor `P(O1\|D1)` on it and re-run Sim 13; the current D1/D4 tie may break in either direction (2026-12-19) |
 
 ## 9. Where to go next
 
 | Question | Read |
 |---|---|
 | What does the chemo response imply, and which immunotherapy vector/timing? | `simulation-output/chemosensitivity-ddr-cellstate-layer.md` (+ `sims/10-chemoresponse-cellstate/`) |
-| **What exactly was corrected on 2026-12-19, and why** | **`simulation-output/era-b-correction-record-2026-12.md`** (+ `sims/11-era-b-posterior-recalibration/`, `simulation-output/era-b-citation-verification-2026-12.md`) |
+| **What exactly was corrected on 2026-12-19, and why** | **`simulation-output/era-b-correction-record-2026-12.md`** (+ `sims/13-era-b-posterior-recalibration/`, `simulation-output/era-b-citation-verification-2026-12.md`) |
 | The full ranked hypothesis catalog (Era A — read via §5) | `simulation-output/protocol-v4.md` |
 | Every finding scored on the three axes | `simulation-output/findings-ranking.md` |
 | Why the framework operates the way it does | `docs/adr/README.md` (ADR-0021, ADR-0022 are the Era-B records) |
@@ -214,8 +214,8 @@ it constrains the *mechanistic interpretation* in §4 and §5a.
 
 ---
 
-*Baseline established 2026-08-02 (ADR-0022). **Corrected 2026-12-19 (ADR-0024)** — §1 ~30% figure
-retracted, §3 driver posteriors re-derived on verified anchors (Sim 11), §2 false-negative range narrowed
+*Baseline established 2026-08-02 (ADR-0022). **Corrected 2026-12-19 (ADR-0025)** — §1 ~30% figure
+retracted, §3 driver posteriors re-derived on verified anchors (Sim 13), §2 false-negative range narrowed
 to 14–43%, §5a Directness weights updated, §7 verification status partly cleared. Era-A artifacts are not
 retro-edited; this file is an Era-B document and is editable under the owner's standing mandate.
 Research simulation / hypothesis generation only — not medical advice, not a diagnosis, and not a testing

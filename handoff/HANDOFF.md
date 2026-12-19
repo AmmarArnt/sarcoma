@@ -53,13 +53,13 @@ largely negative**, and the carried-over work (BCOR, retraction watch, registers
 
 | # | Work | Outcome |
 |---|---|---|
-| 1 | **Era-B corrections** (mandate item 2, authorized) → **Sim 11** + `era-b-correction-record-2026-12.md` | **The kill criterion fired.** The ~30% CIC figure is retracted (absent from PMC9041083), the ~53% Ewing figure is retracted (unsourced), and once the posteriors are re-derived on verified anchors **D4 no longer leads D1: 0.306 vs 0.311, overlapping CIs.** The DDR/SLFN11 cell-state read **survived unchanged** (0.937). Propagated through `CASE-BASELINE.md` §§1–5a, 7–9, Sim 10 (banner, not rewritten), `findings-ranking.md` §E, and both feasibility layers. |
+| 1 | **Era-B corrections** (mandate item 2, authorized) → **Sim 13** + `era-b-correction-record-2026-12.md` | **The kill criterion fired.** The ~30% CIC figure is retracted (absent from PMC9041083), the ~53% Ewing figure is retracted (unsourced), and once the posteriors are re-derived on verified anchors **D4 no longer leads D1: 0.306 vs 0.311, overlapping CIs.** The DDR/SLFN11 cell-state read **survived unchanged** (0.937). Propagated through `CASE-BASELINE.md` §§1–5a, 7–9, Sim 10 (banner, not rewritten), `findings-ranking.md` §E, and both feasibility layers. |
 | 2 | **L-W1 — the owner's "three strikes" question**, both arms, K3 first → **Sim 12** | **Arm A KILLED as natural biology** (three independent adverse literature lines). **Arm B STALLED** above the synapse timescale. **K3 did not fire at tissue resolution** and produced the night's one positive result. **Effector turnover is the only real discriminator; sparse encounters are not — which corrects the brief.** |
 | 3 | **Retraction watch — first run** (unrun through nights 1–2) | 31/32 clean, **1 hit**: `PMID 42022387` points at an unrelated veterinary correction. The Ewing-OV-sensitivity claim is **retracted**; ADR-0019's caveat stands. |
 | 4 | **p300/CBP catalytic-vs-bromodomain** (night-1 next-step 5) | **Resolved, and the finding was overstated.** Its own source (PMID 42229678, verified) reports catalytic HAT inhibitors in early-phase clinical study. **The v5 blocker is lifted.** |
 | 5 | **BCOR-altered therapeutics** (carried over 2 nights) → `bcor-altered-therapeutics-2026-12.md` | **Its own kill criterion largely fires.** Prognostically informative (~75% 5-yr OS vs CIC's 43%), **therapeutically quiet** — no entity-specific agent; treatment *is* the Ewing protocol. One new node (BCOR→SHH→vismodegib) heavily discounted on a PTCH1 confound. |
 | 6 | **Feasibility refresh** | 7 of 10 bands changed. **RP1 F4 → F2-US**, **tazemetostat F4-US → F5-global**. Three CIC-named trials the catalog did not carry, incl. **NCT06414434 (BTX-A51)**. |
-| 7 | **Registers + ADR-0024** | `findings-ranking.md` §E (the ADR-0020 ledger), `sims/00-INDEX.md` rows, **`leads-register.md`'s first six real rows**, and ADR-0024 recording the Era-B correction protocol + the standing mandate. |
+| 7 | **Registers + ADR-0025** | `findings-ranking.md` §E (the ADR-0020 ledger), `sims/00-INDEX.md` rows, **`leads-register.md`'s first six real rows**, and ADR-0025 recording the Era-B correction protocol + the standing mandate. |
 
 ### The one thing to read if you read nothing else
 
@@ -70,7 +70,7 @@ is now more trustworthy than it was on 2026-12-18, but smaller.
 
 **The single most important correction:** `CASE-BASELINE.md` said the driver leaned D4. **It does not.**
 D1 and D4 are tied at ~0.31 with overlapping CIs, and **~67% of that shift came from removing false
-precision, not from new data** — see Sim 11's published 2×2 before quoting the result either way.
+precision, not from new data** — see Sim 13's published 2×2 before quoting the result either way.
 **Do not now report D1 as leading**; that is a coin flip.
 
 ### Next steps, in priority order
@@ -85,7 +85,7 @@ precision, not from new data** — see Sim 11's published 2×2 before quoting th
 3. **Separate BCOR from PTCH1 on the SHH node.** BCOR-altered, **PTCH1-wild-type** lines: no SHH-target
    elevation and no SMO-inhibitor sensitivity would kill FH-BCOR.2 cheaply. Tractable in silico.
 4. **Read PMID 40298239** (21 CIC::DUX4 · 18 BCOR::CCNB3 · 148 Ewing, single centre) — currently
-   title-level only. It is the best candidate for sharpening the `P(S_hi|D)` parameters Sim 11 had to widen.
+   title-level only. It is the best candidate for sharpening the `P(S_hi|D)` parameters Sim 13 had to widen.
 5. **Resolve whether BCOR::CCNB3 Cyclin D1 positivity is CCNB3 cross-reactivity.** Gates FH-BCOR.1.
 6. **Re-verify the RP1 FDA approval against Drugs@FDA** before it enters any `protocol-vN.md`. Still
    second-hand.
@@ -104,7 +104,7 @@ precision, not from new data** — see Sim 11's published 2×2 before quoting th
   pharmacovigilance portals, MCL1/BRD-810 and condensate updates. Twelve of 25 literature items are still
   title-level only.
 - **No ADR was needed for the research itself** — verification, refresh and correction are existing lanes.
-  ADR-0024 was written for the *framework* changes (the correction protocol, the mandate, the two-pass
+  ADR-0025 was written for the *framework* changes (the correction protocol, the mandate, the two-pass
   retraction watch).
 
 ---

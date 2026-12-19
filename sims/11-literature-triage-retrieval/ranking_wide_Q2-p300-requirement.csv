@@ -1,0 +1,7 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.9404,2,0.7097,34642317,2021,Oncogenesis,"Inactivation of the CIC-DUX4 oncogene through P300/CBP inhibition, a therapeutic approach for CIC-DUX4 sarcoma."
+2,15.9383,1,0.7223,38275898,2024,Cancers,CIC-DUX4 Chromatin Profiling Reveals New Epigenetic Dependencies and Actionable Therapeutic Targets in CIC-Rearranged Sarcomas.
+3,15.9103,5,0.6759,41299516,2025,Molecular cancer,Modeling CIC::DUX4 sarcoma reveals oncogene-mediated MHCI-dependent immune evasion.
+4,15.808,3,0.7017,36358827,2022,Cancers,CIC-Rearranged Sarcomas: An Intriguing Entity That May Lead the Way to the Comprehension of More Common Cancers.
+5,12.2925,4,0.678,40093518,2025,RSC medicinal chemistry,Development of p300-targeting degraders with enhanced selectivity and onset of degradation.
+6,5.5548,6,0.6466,28643791,2017,"Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",EWSR1 fusion proteins mediate PAX7 expression in Ewing sarcoma.

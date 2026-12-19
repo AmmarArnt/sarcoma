@@ -1,4 +1,4 @@
-# Sim 11 — RESULTS: Era-B driver posterior re-calibrated on verified anchors only
+# Sim 13 — RESULTS: Era-B driver posterior re-calibrated on verified anchors only
 
 **Run date:** 2026-12-19 · **Era B** · **Tier: `Mechanistic`** (Bayesian decision model)
 **Script:** `run_recalibration.py` · **Interpreter:** `/Users/ammararnautovic/code/sarcoma/.venv/bin/python`
@@ -17,7 +17,7 @@ Once the only verified outcome anchor available is enforced and the false precis
 parameter that the retracted ~30% figure was propping up, **D1 and D4 become statistically
 indistinguishable**:
 
-| Driver | Sim 10 (2026-08-02) | **Sim 11 median** | 90% CI | Change |
+| Driver | Sim 10 (2026-08-02) | **Sim 13 median** | 90% CI | Change |
 |---|---|---|---|---|
 | D1 — cryptic / false-negative **CIC-DUX4** | 0.264 | **0.311** | [0.133, 0.494] | **+0.047** |
 | D2 — rare non-DUX4 CIC partner | 0.100 | 0.105 | [0.042, 0.209] | +0.005 |
@@ -38,7 +38,7 @@ same direction the entropy result already pointed.
 
 ### The cell-state read survives intact
 
-| | Sim 10 | **Sim 11** |
+| | Sim 10 | **Sim 13** |
 |---|---|---|
 | P(S_hi) — SLFN11-high / sensing-competent, repair-limited | 0.94, 90% CI [0.83, 0.98] | **0.937, 90% CI [0.820, 0.984]** |
 
@@ -108,7 +108,7 @@ Two things changed at once. A 2×2 separates them:
 | **A** Sim-10 ranges, no constraint *(reproduces Sim 10)* | 72.6% | 23.0% | 0.253 | 0.371 | **+0.118** |
 | **B** Sim-10 ranges + verified Ewing constraint | 66.3% | 27.9% | 0.262 | 0.349 | **+0.087** |
 | **C** widened ranges, no constraint | 54.6% | 41.1% | 0.298 | 0.334 | **+0.035** |
-| **D** widened ranges + constraint *(Sim 11 headline)* | 45.3% | 48.8% | 0.311 | 0.305 | **−0.006** |
+| **D** widened ranges + constraint *(Sim 13 headline)* | 45.3% | 48.8% | 0.311 | 0.305 | **−0.006** |
 
 > **Read this before quoting the headline.** Of the 0.124 margin collapse, the **verified calibration
 > bound contributes ~0.031 (25%)** and **widening the uncertainty contributes ~0.083 (67%)**. The
@@ -207,5 +207,5 @@ merged spans — one cosmetic artefact remains (`CIC. DUX4` read as one chemical
 
 ---
 
-*Sim 11, 2026-12-19. Written under the owner's standing mandate (items 2 and 3). Research simulation
+*Sim 13, 2026-12-19. Written under the owner's standing mandate (items 2 and 3). Research simulation
 only — not medical advice, not a diagnosis.*

@@ -1,0 +1,41 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.9777,1,0.7327,41299516,2025,Molecular cancer,Modeling CIC::DUX4 sarcoma reveals oncogene-mediated MHCI-dependent immune evasion.
+2,5.8544,4,0.6362,40093518,2025,RSC medicinal chemistry,Development of p300-targeting degraders with enhanced selectivity and onset of degradation.
+3,-1.3093,3,0.6363,40542203,2025,NPJ precision oncology,Upregulation of POLE and proficient DNA repair are features of CIC::DUX4 sarcomas.
+4,-2.7352,9,0.612,40128305,2025,NPJ precision oncology,Immunologic correlates in a CIC::DUX4 fusion-positive sarcoma responsive to dual immune checkpoint blockade.
+5,-2.88,27,0.5711,40841360,2025,Nature communications,Small round cell sarcoma tumoroid biobank reveals CIC::DUX4 sarcoma vulnerability to MCL-1 inhibition.
+6,-3.4241,7,0.6146,40841513,2025,Nature communications,Patient-derived tumoroids from CIC::DUX4 rearranged sarcoma identify MCL1 as a therapeutic target.
+7,-3.7238,10,0.6064,40463157,2025,bioRxiv : the preprint server for biology,First Generation Tools for the Modeling of Capicua (CIC) - Family Fusion Oncoprotein-Driven Cancers.
+8,-3.953,6,0.6155,42972022,2026,Communications medicine,Co-targeting CDK2 and CDK9 inhibits MYC oncogenic programs and has anti-tumor effects in CIC-rearranged sarcoma.
+9,-4.2509,15,0.59,42156088,2026,BMJ case reports,"CIC::DUX4 sarcoma: clinical, diagnostic and therapeutic insights into a distinct oncologic entity."
+10,-6.1533,2,0.6386,40760094,2025,Oncogene,The CIC::DUX4 oncoprotein maintains DNA integrity through direct regulation of the catalytic subunit of DNA polymerase epsilon (POLE).
+11,-7.3046,5,0.6186,41279843,2025,bioRxiv : the preprint server for biology,Efficacy of Minnelide in a Next-Generation Dual-Recombinase Regulated Genetically Engineered Mouse Model of CIC::DUX4 Sarcoma.
+12,-7.4176,8,0.6128,42302177,2026,The Journal of clinical investigation,Targeting CIC::DUX4 sarcoma with Minnelide in a dual recombinase-initiated genetically engineered mouse model.
+13,-7.9363,11,0.6029,42256952,2026,Clinical case reports,CIC-DUX4 Rearranged Gastric Sarcoma Confirmed by Next-Generation Sequencing: A Case Report and Review of Literature.
+14,-8.8612,13,0.5917,41725147,2026,Pediatric blood & cancer,CIC-Rearranged Sarcomas With Unusual Morphology and Molecular Features: A Case Series of Pediatric Patients.
+15,-9.3508,14,0.5901,40599504,2025,Cureus,CIC::DUX4 Sarcoma With Preferentially Expressed Antigen in Melanoma (PRAME) Immunopositivity.
+16,-9.6466,22,0.5781,40398821,2025,Human pathology,CIC-rearranged sarcoma in the breast: A series of 3 rare cases with literature review.
+17,-10.4091,17,0.5875,41669265,2025,Frontiers in oncology,Recurrent CIC-rearranged sarcoma of central nervous system: a clinicopathological case report.
+18,-10.7257,38,0.55,41545801,2026,Virchows Archiv : an international journal of pathology,Gene fusion-driven cutaneous mesenchymal neoplasms: An updated review emphasizing the emerging entities.
+19,-11.2506,16,0.5879,41426942,2025,Cureus,First Radiologic Description of CIC-FOXO4 Sarcoma: A Case Report of a Rare and Aggressive Sarcoma and Review of the Literature.
+20,-11.3147,21,0.5797,39985394,2025,Archives of pathology & laboratory medicine,Comparison of Molecular Testing Methodologies for CIC-Rearranged Sarcomas.
+21,-11.3655,31,0.5658,42693277,2026,Virchows Archiv : an international journal of pathology,Undifferentiated round cell sarcoma with CIC::NUTM1 fusion: expanding the clinicopathologic spectrum of a rare molecular variant of CIC-rearranged sarcoma.
+22,-11.4901,34,0.5574,42378138,2026,Acta cytologica,Cytological Features of CIC-Rearranged Sarcoma: A Report of 5 New Cases and Review of the Literature.
+23,-11.5515,32,0.5652,41159260,2026,Diagnostic cytopathology,A Rare Case of CIC-DUX4 Sarcoma in a Mediastinal Lymph Node Diagnosed by Fine Needle Aspiration Cytology.
+24,-11.6913,25,0.5759,42068352,2026,Virchows Archiv : an international journal of pathology,A primary subcutaneous sarcoma with ATXN1::DUX4 fusion: the first report in soft tissue and further evidence for a CIC/ATXN1 pathway-altered sarcoma family.
+25,-11.9708,18,0.587,42816716,2026,Brain tumor pathology,Dural CIC::DUX4 sarcoma presenting with intracranial hemorrhage at both initial diagnosis and recurrence: a case report and literature review.
+26,-12.0148,20,0.5802,42368635,2026,Journal of surgical case reports,Successful surgical management of CIC-DUX4 sarcoma of the chest wall.
+27,-12.8069,19,0.5831,40722508,2025,"Diagnostics (Basel, Switzerland)",CIC-Rearranged Sarcoma: A Clinical and Pathological Study of a Peculiar Entity.
+28,-13.0851,28,0.5709,41053525,2026,Virchows Archiv : an international journal of pathology,Superficially located CIC::DUX4-rearranged sarcomas in children: insights from a long-term survival case series.
+29,-13.489,40,0.5483,40716917,2025,Surgical pathology clinics,Undifferentiated Small Round Cell Sarcomas of Bone.
+30,-14.1587,24,0.5775,40374389,2025,Hematology/oncology clinics of North America,"Ewing Sarcoma, Desmoplastic Small Round Cell Tumor, and Other Round Cell Sarcomas."
+31,-14.2619,30,0.5666,42935811,2026,Frontiers in oncology,Natural history and literature review of primary intracranial CIC-rearranged sarcomas: case report.
+32,-14.6467,36,0.551,41918274,2026,International journal of surgical pathology,Undifferentiated Round Cell Sarcomas: A Comprehensive Review and Practical Diagnostic Guide with an Emphasis on Superficial Body Sites.
+33,-14.66,29,0.5707,42850403,2027,Skeletal radiology,CIC-rearranged sarcoma of the arm presenting as a soft tissue mass with regional lymphadenopathy and tumor thrombus.
+34,-14.8871,26,0.5713,43146686,2026,Indian journal of pathology & microbiology,CIC: NUTM1 sarcoma presenting as a spinal schwannoma: A case report and review of the literature.
+35,-15.0248,37,0.55,42751661,2026,HCA healthcare journal of medicine,Neuromotor Compromise as a Presenting Symptom in Advanced Lower Extremity Soft Tissue Sarcoma: A Case Series.
+36,-15.0267,33,0.5629,41554678,2026,Cancer medicine,A Real-World Analysis of Outcomes in CIC-Rearranged Sarcomas: A Canadian Sarcoma Research and Clinical Collaboration (CanSaRCC) Study.
+37,-15.3314,39,0.5496,40255429,2025,Frontiers in oncology,Cerebral CIC-NUTM1 rearrangement sarcoma- case report and review of the literature.
+38,-15.3972,12,0.5937,39949923,2025,American journal of cancer research,A huge gluteal mass diagnosed as CIC-rearranged sarcoma: a rare case report and literature review.
+39,-15.4374,23,0.5778,41093144,2026,"Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",Unraveling Round Cell Sarcomas: A Contemporary Diagnostic Guide Beyond Ewing Sarcoma.
+40,-15.6429,35,0.5556,41065077,2025,Clinical neuropathology,Rare encounter of spinal atypical teratoid/rhabdoid tumor in an adult: A case report and review of clinicopathological diagnostic pitfalls.

@@ -1,4 +1,4 @@
-# Sim 11 — Data MANIFEST
+# Sim 13 — Data MANIFEST
 
 **Run date / access date: 2026-12-19.** Interpreter `/Users/ammararnautovic/code/sarcoma/.venv/bin/python`.
 
@@ -42,8 +42,8 @@ constraint, and it is reported as a finding rather than filled with a substitute
 
 | File | Contents |
 |---|---|
-| `driver_posterior_recalibrated.csv` | per-driver Sim 10 value, Sim 11 median, 90% CI, change |
-| `state_posterior_recalibrated.csv` | P(S_hi): Sim 10 vs Sim 11 median + 90% CI |
+| `driver_posterior_recalibrated.csv` | per-driver Sim 10 value, Sim 13 median, 90% CI, change |
+| `state_posterior_recalibrated.csv` | P(S_hi): Sim 10 vs Sim 13 median + 90% CI |
 | `calibration_audit.csv` | Sim 10's implied P(O1\|D4) vs the verified bound; both retracted numbers with their status; acceptance rate |
 | `attribution_2x2.csv` | the 2×2 separating the verified-constraint effect from the range-widening effect |
 | `intervention_reranking_corrected.csv` | Sim 10's intervention definitions (imported unchanged) re-scored on the corrected posterior |

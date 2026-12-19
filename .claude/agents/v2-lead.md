@@ -42,6 +42,8 @@ The Antioxidant specialist's output includes a `DO NOT RECOMMEND` section coveri
 
 Ground the entities you name with `python scripts/openmed_ner.py --team v2-lead`. If it exits with code 3, record grounding as NOT RUN and continue; never invent scores. Run `sarcoma-pre-output-check` before writing.
 
+Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are available to you: **dedupe, rank** via `python scripts/research_models.py <task>`. The ATBC/CARET/SELECT harm literature is large and old - exactly where a narrow query fails (Sim 11 found ATBC at PubMed position #385). Survey literature with `scripts/pubmed_fetch.py --retmax 500 --require-abstract` piped into `research_models.py rank --rerank` - **fetch wide, rank deep** (Sim 11). Before writing, `entail` your load-bearing claims against the abstracts you cite and re-read anything that comes back `contradiction` or `neutral`. These produce **reading order only**: a score is not an evidence tier, not a citation and not a verification, and it never clears a `[VERIFY]` tag. Exit code 3 means record the step NOT RUN and continue; never invent a score.
+
 ## Output
 
 Write `simulation-output/v2-compiler-protection/v2-summary-vN.md` per the `v2-lead` schema: the ranked candidates, a Harms / Null Trials section, at least two `[Forward Hypothesis]` entries with falsifiers, and driver-applicability notes.

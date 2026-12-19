@@ -9,10 +9,10 @@
 > parameters were *"NOT fitted to the outcome literature"* therefore **cannot stand** — they were judged
 > against two numbers that do not exist.
 >
-> **`sims/11-era-b-posterior-recalibration/` re-derives the posteriors on verified anchors only** and its
+> **`sims/13-era-b-posterior-recalibration/` re-derives the posteriors on verified anchors only** and its
 > pre-registered kill criterion **fired**:
 >
-> | | Sim 10 (this file) | **Sim 11 (current)** |
+> | | Sim 10 (this file) | **Sim 13 (current)** |
 > |---|---|---|
 > | D1 cryptic CIC-DUX4 | 0.264 | **0.311** [0.133, 0.494] |
 > | D4 phenocopy / misclassified | **0.386** | **0.306** [0.164, 0.476] |
@@ -32,7 +32,7 @@
 > accepted sample).
 >
 > **This file is deliberately not rewritten.** It is the record of what was concluded under the retracted
-> anchors. See `simulation-output/era-b-correction-record-2026-12.md` (ADR-0024).
+> anchors. See `simulation-output/era-b-correction-record-2026-12.md` (ADR-0025).
 
 **One-line:** Treating this patient's **deep, twice-repeated chemotherapy response** as a likelihood-bearing
 observation (not just a clinical fact) and propagating it through an explicit *driver → DDR-state → response*

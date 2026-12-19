@@ -1,4 +1,4 @@
-# ADR-0024 — Era-B correction protocol, and the nightly lane's standing mandate
+# ADR-0025 — Era-B correction protocol, and the nightly lane's standing mandate
 
 - **Status:** Accepted
 - **Date:** 2026-12-19
@@ -77,5 +77,5 @@ caught `PMID 42022387` on 2026-12-19; the first pass alone would have missed it.
 
 ADR-0008 (driver as latent variable) · ADR-0009 (findings-ranking maintenance) · ADR-0020 (evidence-refresh
 lane, symmetric) · ADR-0021 (chemo-response cell-state layer) · ADR-0022 (Era-B baseline) ·
-`simulation-output/era-b-correction-record-2026-12.md` · `sims/11-era-b-posterior-recalibration/` ·
+`simulation-output/era-b-correction-record-2026-12.md` · `sims/13-era-b-posterior-recalibration/` ·
 `sims/12-lw1-watchdog-accumulation/`

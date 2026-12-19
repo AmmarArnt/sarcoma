@@ -1,0 +1,41 @@
+rerank_rank,rerank_score,retrieval_rank,retrieval_score,pmid,year,journal,title
+1,15.9777,1,0.7327,41299516,2025,Molecular cancer,Modeling CIC::DUX4 sarcoma reveals oncogene-mediated MHCI-dependent immune evasion.
+2,9.6762,2,0.6917,34642317,2021,Oncogenesis,"Inactivation of the CIC-DUX4 oncogene through P300/CBP inhibition, a therapeutic approach for CIC-DUX4 sarcoma."
+3,8.6926,11,0.6374,37092726,2023,eLife,Human DUX4 and mouse Dux interact with STAT1 and broadly inhibit interferon-stimulated gene induction.
+4,5.8544,13,0.6362,40093518,2025,RSC medicinal chemistry,Development of p300-targeting degraders with enhanced selectivity and onset of degradation.
+5,3.697,3,0.6867,38275898,2024,Cancers,CIC-DUX4 Chromatin Profiling Reveals New Epigenetic Dependencies and Actionable Therapeutic Targets in CIC-Rearranged Sarcomas.
+6,1.2315,4,0.6655,36358827,2022,Cancers,CIC-Rearranged Sarcomas: An Intriguing Entity That May Lead the Way to the Comprehension of More Common Cancers.
+7,-0.1399,39,0.5916,31941891,2020,Scientific reports,"Author Correction: Establishment of a novel human CIC-DUX4 sarcoma cell line, Kitra-SRS, with autocrine IGF-1R activation and metastatic potential to the lungs."
+8,-1.3093,12,0.6363,40542203,2025,NPJ precision oncology,Upregulation of POLE and proficient DNA repair are features of CIC::DUX4 sarcomas.
+9,-1.4942,6,0.6536,38895482,2024,bioRxiv : the preprint server for biology,The Capicua C1 Domain is Required for Full Activity of the CIC::DUX4 Fusion Oncoprotein.
+10,-2.7297,5,0.6568,39530749,2024,Cancer research communications,The Capicua C1 Domain Is Required for Full Activity of the CIC::DUX4 Fusion Oncoprotein.
+11,-2.7352,24,0.612,40128305,2025,NPJ precision oncology,Immunologic correlates in a CIC::DUX4 fusion-positive sarcoma responsive to dual immune checkpoint blockade.
+12,-3.1796,9,0.6397,38882060,2024,Frontiers in cell and developmental biology,Molecular and therapeutic advancements in Capicua (CIC)-rearranged sarcoma.
+13,-3.2858,19,0.6184,38413794,2024,Oncogene,Spontaneous expression of the CIC::DUX4 fusion oncoprotein from a conditional allele potently drives sarcoma formation in genetically engineered mice.
+14,-3.4241,22,0.6146,40841513,2025,Nature communications,Patient-derived tumoroids from CIC::DUX4 rearranged sarcoma identify MCL1 as a therapeutic target.
+15,-3.7238,25,0.6064,40463157,2025,bioRxiv : the preprint server for biology,First Generation Tools for the Modeling of Capicua (CIC) - Family Fusion Oncoprotein-Driven Cancers.
+16,-3.953,21,0.6155,42972022,2026,Communications medicine,Co-targeting CDK2 and CDK9 inhibits MYC oncogenic programs and has anti-tumor effects in CIC-rearranged sarcoma.
+17,-5.0367,35,0.5954,35730520,2022,Current opinion in oncology,CIC-DUX4 sarcomas.
+18,-5.1132,17,0.6218,37961185,2023,Research square,Expression of the CIC-DUX4 fusion oncoprotein mimics human CIC-rearranged sarcoma in genetically engineered mouse models.
+19,-5.233,8,0.6416,37873100,2023,bioRxiv : the preprint server for biology,Mapping chromatin state and transcriptional response in CIC-DUX4 undifferentiated round cell sarcoma.
+20,-5.4207,15,0.6276,37808628,2023,bioRxiv : the preprint server for biology,Expression of the CIC-DUX4 fusion oncoprotein mimics human CIC-rearranged sarcoma in genetically engineered mouse models.
+21,-6.053,7,0.6511,31329165,2019,The Journal of clinical investigation,CIC-DUX4 oncoprotein drives sarcoma metastasis and tumorigenesis via distinct regulatory programs.
+22,-6.1533,10,0.6386,40760094,2025,Oncogene,The CIC::DUX4 oncoprotein maintains DNA integrity through direct regulation of the catalytic subunit of DNA polymerase epsilon (POLE).
+23,-6.5662,16,0.6252,35315355,2022,JCI insight,WEE1 kinase is a therapeutic vulnerability in CIC-DUX4 undifferentiated sarcoma.
+24,-6.5986,14,0.6336,32788348,2020,Proceedings of the National Academy of Sciences of the United States of America,Negative MAPK-ERK regulation sustains CIC-DUX4 oncoprotein expression in undifferentiated sarcoma.
+25,-7.3046,18,0.6186,41279843,2025,bioRxiv : the preprint server for biology,Efficacy of Minnelide in a Next-Generation Dual-Recombinase Regulated Genetically Engineered Mouse Model of CIC::DUX4 Sarcoma.
+26,-7.4176,23,0.6128,42302177,2026,The Journal of clinical investigation,Targeting CIC::DUX4 sarcoma with Minnelide in a dual recombinase-initiated genetically engineered mouse model.
+27,-7.9363,27,0.6029,42256952,2026,Clinical case reports,CIC-DUX4 Rearranged Gastric Sarcoma Confirmed by Next-Generation Sequencing: A Case Report and Review of Literature.
+28,-7.9384,32,0.5984,36593014,2023,"In vivo (Athens, Greece)",Chromosome Translocation t(10;19)(q26;q13) in a CIC-sarcoma.
+29,-8.0727,40,0.5915,28278156,2017,PLoS genetics,A new mode of DNA binding distinguishes Capicua from other HMG-box factors and explains its mutation patterns in cancer.
+30,-8.8612,38,0.5917,41725147,2026,Pediatric blood & cancer,CIC-Rearranged Sarcomas With Unusual Morphology and Molecular Features: A Case Series of Pediatric Patients.
+31,-8.8626,30,0.6001,39441368,2024,Surgical case reports,An aggressive gastric CIC-DUX4 sarcoma surgically resected with multivisceral organs: a case report.
+32,-9.4728,34,0.5962,37114626,2023,Pathologica,CIC-rearranged sarcoma presenting with superior vena cava syndrome: case report.
+33,-9.5208,33,0.5982,39015640,2024,Case reports in oncology,CIC-DUX4 Rearranged Sarcoma Presenting in the Skin: Case Report.
+34,-10.3925,28,0.6026,28643791,2017,"Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",EWSR1 fusion proteins mediate PAX7 expression in Ewing sarcoma.
+35,-10.5285,20,0.6184,33338234,2021,Japanese journal of clinical oncology,Primary capicua transcriptional repressor-rearranged sarcoma of the lung.
+36,-12.077,29,0.6012,28985030,2017,Cancer science,A double-edged sword: The world according to Capicua in cancer.
+37,-14.0744,31,0.5996,37900856,2023,Case reports in oncology,First Female Patient with a Rare CIC-FOXO4-Translocated Sarcoma: A Case Report.
+38,-14.3207,26,0.6036,33680459,2021,Molecular and clinical oncology,Secondary CIC-rearranged sarcoma responsive to chemotherapy regimens for Ewing sarcoma: A case report.
+39,-15.3972,37,0.5937,39949923,2025,American journal of cancer research,A huge gluteal mass diagnosed as CIC-rearranged sarcoma: a rare case report and literature review.
+40,-15.761,36,0.5943,32293288,2020,BMC gastroenterology,Pancreaticoduodenectomy for a primary duodenal capicua transcriptional repressor (CIC) -rearranged sarcoma with severe bleeding: a case report.
