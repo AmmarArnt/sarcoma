@@ -1,0 +1,185 @@
+{
+  "sim": 16,
+  "part": 2,
+  "source": "cBioPortal public API, TCGA PanCancer Atlas",
+  "retrieved": "2026-12-20",
+  "study_failures": [],
+  "n_samples": 10071,
+  "n_studies": 32,
+  "shh_core_genes": [
+    "GLI1",
+    "HHIP",
+    "PTCH2"
+  ],
+  "summary": [
+    {
+      "group": "BCOR-mut / PTCH1-WT",
+      "n": 256,
+      "median_SHH_core_z": -0.1393666666666667,
+      "mean_SHH_core_z": -0.08223333333333332,
+      "delta_median_vs_neither": -0.04130000000000006,
+      "mwu_p_greater_than_neither": 0.6551313839094817,
+      "cliffs_delta_vs_neither": -0.014598228367153854
+    },
+    {
+      "group": "PTCH1(or SUFU)-mut / BCOR-WT",
+      "n": 231,
+      "median_SHH_core_z": -0.16393333333333338,
+      "mean_SHH_core_z": -0.08910476190476191,
+      "delta_median_vs_neither": -0.06586666666666674,
+      "mwu_p_greater_than_neither": 0.8829818415239054,
+      "cliffs_delta_vs_neither": -0.04575290128859677
+    },
+    {
+      "group": "both altered",
+      "n": 73,
+      "median_SHH_core_z": -0.10886666666666667,
+      "mean_SHH_core_z": -0.1391611872146119,
+      "delta_median_vs_neither": -0.010800000000000032,
+      "mwu_p_greater_than_neither": 0.8121595007992923,
+      "cliffs_delta_vs_neither": -0.060093359815527214
+    },
+    {
+      "group": "neither",
+      "n": 9511,
+      "median_SHH_core_z": -0.09806666666666664,
+      "mean_SHH_core_z": -0.05808724284162198,
+      "delta_median_vs_neither": 0.0
+    }
+  ],
+  "per_gene_median_z": {
+    "GLI1": {
+      "BCOR-mut": 0.00975,
+      "PTCH1-mut": 0.078,
+      "both": -0.0612,
+      "neither": -0.0185
+    },
+    "HHIP": {
+      "BCOR-mut": -0.21700000000000003,
+      "PTCH1-mut": -0.4055,
+      "both": -0.344,
+      "neither": -0.2649
+    },
+    "PTCH2": {
+      "BCOR-mut": -0.0474,
+      "PTCH1-mut": -0.1489,
+      "both": -0.1446,
+      "neither": -0.0465
+    },
+    "GLI2": {
+      "BCOR-mut": -0.1018,
+      "PTCH1-mut": 0.0227,
+      "both": 0.0261,
+      "neither": 0.0332
+    },
+    "SMO": {
+      "BCOR-mut": 0.0335,
+      "PTCH1-mut": 0.0642,
+      "both": -0.0672,
+      "neither": 0.1074
+    },
+    "PTCH1": {
+      "BCOR-mut": -0.02615,
+      "PTCH1-mut": -0.1927,
+      "both": -0.315,
+      "neither": 0.0223
+    }
+  },
+  "per_study": [
+    {
+      "study": "blca_tcga_pan_can_atlas_2018",
+      "n_bcor": 11,
+      "n_ptch1": 20,
+      "n_neither": 375,
+      "delta_bcor": -0.13350000000000004,
+      "delta_ptch1": -0.07413333333333336
+    },
+    {
+      "study": "brca_tcga_pan_can_atlas_2018",
+      "n_bcor": 12,
+      "n_ptch1": 11,
+      "n_neither": 1057,
+      "delta_bcor": 0.15474999999999997,
+      "delta_ptch1": -0.26416666666666666
+    },
+    {
+      "study": "cesc_tcga_pan_can_atlas_2018",
+      "n_bcor": 9,
+      "n_ptch1": 2,
+      "n_neither": 280,
+      "delta_bcor": -0.08041666666666669,
+      "delta_ptch1": -0.3887333333333333
+    },
+    {
+      "study": "coadread_tcga_pan_can_atlas_2018",
+      "n_bcor": 23,
+      "n_ptch1": 23,
+      "n_neither": 539,
+      "delta_bcor": -0.7472333333333333,
+      "delta_ptch1": -0.6281
+    },
+    {
+      "study": "hnsc_tcga_pan_can_atlas_2018",
+      "n_bcor": 6,
+      "n_ptch1": 17,
+      "n_neither": 492,
+      "delta_bcor": 0.06004999999999994,
+      "delta_ptch1": 0.8031666666666667
+    },
+    {
+      "study": "lgg_tcga_pan_can_atlas_2018",
+      "n_bcor": 14,
+      "n_ptch1": 2,
+      "n_neither": 497,
+      "delta_bcor": -0.20691666666666664,
+      "delta_ptch1": 0.377
+    },
+    {
+      "study": "luad_tcga_pan_can_atlas_2018",
+      "n_bcor": 23,
+      "n_ptch1": 18,
+      "n_neither": 468,
+      "delta_bcor": 0.2031166666666667,
+      "delta_ptch1": -0.19431666666666667
+    },
+    {
+      "study": "lusc_tcga_pan_can_atlas_2018",
+      "n_bcor": 15,
+      "n_ptch1": 11,
+      "n_neither": 457,
+      "delta_bcor": -0.010900000000000017,
+      "delta_ptch1": -0.10479999999999999
+    },
+    {
+      "study": "skcm_tcga_pan_can_atlas_2018",
+      "n_bcor": 32,
+      "n_ptch1": 22,
+      "n_neither": 382,
+      "delta_bcor": -0.002899999999999986,
+      "delta_ptch1": 0.36660000000000004
+    },
+    {
+      "study": "stad_tcga_pan_can_atlas_2018",
+      "n_bcor": 22,
+      "n_ptch1": 16,
+      "n_neither": 365,
+      "delta_bcor": 0.037833333333333316,
+      "delta_ptch1": -0.39303333333333335
+    },
+    {
+      "study": "ucec_tcga_pan_can_atlas_2018",
+      "n_bcor": 49,
+      "n_ptch1": 31,
+      "n_neither": 409,
+      "delta_bcor": 0.30539999999999995,
+      "delta_ptch1": 0.16563333333333333
+    }
+  ],
+  "verdict": {
+    "control_PTCH1_arm_elevated": false,
+    "BCOR_arm_elevated": false,
+    "n_studies_with_bcor_up": 5,
+    "n_studies_tested": 11,
+    "verdict": "NOT TESTABLE even in primary tumours \u2014 the PTCH1-mutant positive control does not raise SHH output either. The contrast cannot be made with available public data; this is a finding about the lead's TESTABILITY, not about BCOR."
+  }
+}
