@@ -13,6 +13,18 @@
 > says so.
 >
 > **Resume point: §3f "Resume here" at the end of this file.**
+>
+> **⚠ Update 2026-12-20 (night 4) — read this before using §0.** Two of the states above have changed,
+> and §0 has been edited to match:
+> - **Part 2's literature pass is now COMPLETE at abstract level, 24/24.** The twelve items that were
+>   `IN PROGRESS` (title-level only) had their abstracts read verbatim via E-utilities on 2026-12-20 →
+>   **Addendum C** at the end of this file. All twelve PMIDs resolve and every title matches its claim.
+>   Full text is still unread, so `[VERIFY]` persists for tables, per-subgroup n and CIs.
+> - **RP1's approval is re-verified** against two primary FDA surfaces (CBER product page + openFDA SPL,
+>   **BLA 125827**) — see `translational-feasibility-layer.md` and the dated block in
+>   `oncolytic-virotherapy-danger-signal-layer.md`. The **`NOT YET CHECKED` list in §0 is unchanged** —
+>   the GEO sweep, methylation classifiers, host-biology, mRNA, M7, pharmacovigilance, EU CTIS/WHO ICTRP,
+>   MCL1/BRD-810 and the condensate frontier were **still not searched**. **This file is still PARTIAL.**
 
 > **One-line summary.** This is the live-evidence-refresh delta since
 > `evidence-refresh-2026-06.md`: it (a) re-verifies ten perishable regulatory/trial statuses against
@@ -115,7 +127,7 @@ uninterpretable). **`NOT YET CHECKED`** = never queried this session; **assume n
 | Item | State |
 |---|---|
 | **L1** Minnelide CIC::DUX4 GEMM · **L2** CDK2+CDK9 CIC · **L5** WHO STB6 · **L10** SLFN11 paediatric/osteosarcoma · **L11** alkylator→SLFN11→PARP1 · **L12** HDAC3–SLFN11 · **L13** GPX4/FSP1 Ewing · **L17** IL1RAP CAR-imNK · **L20** ICAM-1/CVA21 Ewing · **L21** EWSR1-FLI1 peptide vaccine · **L22** SV-ctDNA MRD · **L25** p300/CBP review | **VERIFIED** (abstract read verbatim 2026-12-18; PMID + DOI confirmed via E-utilities) |
-| **L3** ecubectedin/PM54 · **L4** HMGA2 IHC · **L7** Nano-RAPID · **L8** NL Ewing epidemiology · **L9** ancillary testing vs WHO · **L14** Ewing ROS/OXPHOS programs · **L15** ovarian persisters · **L16** shogaol Ewing · **L18** IL1RAP ADC · **L19** Trp–Kyn–AHR Ewing · **L23** NK paediatric STS review · **L24** adoptive cell therapy review | **IN PROGRESS** — PMID/DOI/title confirmed live via esummary, **abstract NOT read**. `[VERIFY]`; forward-lane only; **do not quote any number from these** |
+| **L3** ecubectedin/PM54 · **L4** HMGA2 IHC · **L7** Nano-RAPID · **L8** NL Ewing epidemiology · **L9** ancillary testing vs WHO · **L14** Ewing ROS/OXPHOS programs · **L15** ovarian persisters · **L16** shogaol Ewing · **L18** IL1RAP ADC · **L19** Trp–Kyn–AHR Ewing · **L23** NK paediatric STS review · **L24** adoptive cell therapy review | **VERIFIED 2026-12-20 (night 4) — abstracts read verbatim via E-utilities `efetch`; all twelve PMIDs resolve and every title matches its claim → see Addendum C.** Was `IN PROGRESS` (title-level only). Full text still unread, so `[VERIFY]` persists for tables, per-subgroup n and CIs, and none may enter a protocol version on an abstract alone. **Part 2's literature pass is now 24/24 abstract-verified.** |
 | `NCT05023655` posted results (tazemetostat/ARID1A) | **IN PROGRESS** — results read but **uninterpretable** (unit/denominator inconsistency); no rate asserted |
 | `NCT04917042` tazemetostat MPNST ORR 0% / PFS 1.9 mo | **VERIFIED** (registry results section) |
 
@@ -609,3 +621,98 @@ defined and pharmacologically tractable strategy."**
 > anchor. It establishes that the pharmacology exists; it says nothing about this entity.
 
 *Addendum 2026-12-19. Identifiers verified live against NCBI E-utilities on that date.*
+
+---
+
+# Addendum C — Lane B Part 2: the twelve `IN PROGRESS` items, abstracts now read (2026-12-20)
+
+**Night 4.** The twelve literature items that nights 1–3 left at *"PMID/DOI/title confirmed live via
+esummary, **abstract NOT read**"* have had their abstracts fetched verbatim from **NCBI E-utilities
+`efetch`** (one request, HTTP 200, 2026-12-20) and their citation details re-confirmed via `esummary`.
+**All twelve PMIDs resolve, and every title matches the claim the register attributed to it** — so the
+night-3 retraction-watch failure mode (a PMID pointing at an unrelated paper) does not recur here.
+
+**State change: `IN PROGRESS` → `VERIFIED`** for L3, L4, L7, L8, L9, L14, L15, L16, L18, L19, L23, L24,
+under this document's own definition of VERIFIED ("abstract read verbatim; PMID + DOI confirmed via
+E-utilities"). **Part 2's literature pass is now complete: 24 of 24 items abstract-verified.**
+Full-text detail — tables, per-subgroup n, confidence intervals — remains unread, so **`[VERIFY]` still
+applies to anything that needs them**, and none of these may enter a protocol version on the strength of
+an abstract alone.
+
+## The two that change something
+
+**L3 — PMID 42600063** · Cancer Res Commun 2026;6(9):2056–2066 · DOI 10.1158/2767-9764.CRC-26-0377 ·
+**Preclinical-Animal**. *"Antitumor Activity of Novel Transcriptional Inhibitors Ecubectedin and PM54 in
+Soft Tissue Sarcoma Patient-Derived Xenografts."*
+
+> **This is in-vivo drug-response data in a CIC-rearranged sarcoma PDX, which barely exists anywhere.**
+> Six PDX models (2 LMS, 2 DDLPS, 1 synovial, **1 CIC-rearranged**), 364 mice, dosing days 1/8/15,
+> sacrifice day 16. **The CIC-rearranged model showed tumour shrinkage: 63% regression from baseline to
+> ecubectedin and 24% to PM54** — against trabectedin, lurbinectedin, doxorubicin and vehicle arms. The
+> paper's own framing is that *"translocation-related sarcomas demonstrate higher vulnerability to
+> next-generation ecteinascidin treatment compared with more complex sarcoma subtypes."*
+>
+> **Read the limits before the number.** **n = 1 CIC PDX model**, one experiment, a **16-day** endpoint
+> with no survival or durability readout, and the authors describe the overall activity as **"modest"**.
+> A 63% regression in a single PDX is a signal, not an effect size. Under `CASE-BASELINE.md` §5a this is
+> **CIC-direct evidence with no P0 anchor in this case**, so it is discounted to the D1+D2 posterior
+> (~0.36) — but the mechanism (ecteinascidin transcriptional inhibition) is **fusion-agnostic**, and the
+> *translocation-related vs complex* contrast the paper draws applies to the Ewing-like branch too.
+> Ecubectedin and PM54 are PharmaMar assets in the trabectedin/lurbinectedin family; **their regulatory
+> and trial status was NOT checked tonight and must be verified live before any feasibility band.**
+
+**L19 — PMID 43161291** · Signal Transduct Target Ther 2026;11(1) · DOI 10.1038/s41392-026-03014-7 ·
+**Preclinical-Animal** (knockdown + pharmacological inhibition, subcutaneous and orthotopic xenografts).
+*"Dynamic oncogene activity metabolically reprograms the tryptophan-kynurenine-AHR axis driving immune
+evasion and tumor progression in Ewing sarcoma."*
+
+> **A fusion-agnostic, druggable V4 node that the catalog does not carry at all.** Low EWSR1::ETS
+> activity in primary tumours associates with adverse outcome and **AHR pathway activation**; low-fusion
+> states drive tryptophan catabolism and **kynurenine** accumulation, which **impairs NK-cell
+> cytotoxicity** and enriches immunoregulatory infiltrates. **AHR silencing or pharmacological
+> inhibition improves NK-mediated killing** of Ewing cells, suppresses proliferation/clonogenicity/
+> spheroid growth, reduces tumour burden in subcutaneous xenografts, and **reduces metastatic competence
+> in an orthotopic model**.
+>
+> **Why it matters here specifically.** V4's Rank-1 framing is NK-first missing-self, and Sims 12 and 15
+> have been testing whether a missing-self rule can discriminate at all. **This is an orthogonal
+> NK-restoring mechanism that needs no discrimination rule**: it removes an NK-suppressive metabolite
+> rather than adding a kill signal. It is **state**-dependent (fusion *activity* level), not
+> **junction**-dependent, so under golden rule 9 it is **fusion-agnostic and still applicable** to a
+> case with no confirmed fusion — unlike the junction ASO/vaccine lines. It also connects to the
+> existing MRD-window argument: kynurenine-driven NK suppression is exactly what would blunt the
+> post-chemotherapy NK window the catalog says is the best immunological moment.
+>
+> **Limits:** Ewing (EWSR1::ETS) models throughout — **P1, not P0**; no CIC or round-cell-with-no-fusion
+> data; AHR inhibitors' clinical status **not checked tonight**; and the human association is
+> correlative (low fusion activity ↔ outcome), with causality carried by the mouse work.
+
+## The other ten, in one line each
+
+| Item | PMID · journal | Tier | What the abstract actually says, and the caveat |
+|---|---|---|---|
+| **L4** HMGA2 IHC in CIC-rearranged sarcoma | **41804677** · *Histopathology* 2026;89(1):110–121 | `Established` (diagnostic performance) | Sensitivity **78%** (strong) / **100%** (any); specificity **82%** / **70%**; **9 CRS vs 119 other small round/epithelioid tumours**. Positive in a subset of Ewing, EWSR1::NFATC2, SEF, ACTB::GLI1 tumours and melanoma. **"Double-negative CRS cases were strongly positive for HMGA2"** and it is more interpretable than WT1/MUC5AC. **Caveat the authors state themselves: n = 9, needs a larger series, "particularly in non-DUX4 CRS and ATXN1/ATXN1L-rearranged sarcomas"** — i.e. exactly this case's situation is the untested one. A cheap **P1 adjunct with mediocre specificity**, not a rule-in test. |
+| **L7** Nano-RAPID nanopore integrated diagnosis | **42752933** · *Genes Chromosomes Cancer* 2026;65(9):e70174 | `Clinical-Trial`-adjacent (diagnostic cohort) | 22 retrospective + 9 prospective sarcoma cases; **correct tumour type by at least one modality in 19/22 and 9/9**; methylation classified 15/22 and 5/9; 46–98 h sequencing + ~12 h analysis, and **halving consumables with 24 h of data gave near-equivalent results**. **Relevant to Sim 8's EVSI ordering** (long-read WGS+RNA > DUX4 IHC > methylation array): this is one platform delivering **fusion detection, SNVs, copy number *and* methylation classification at once**, which the EVSI model treated as separate tests. Authors call it **"exploratory"**; fresh/frozen tissue required, which matters against the P1-archived-FFPE / P2-fresh provenance ladder. |
+| **L8** Netherlands paediatric Ewing & **Ewing-like** epidemiology | **42967889** · *Cancer Med* 2026;15(11) | Epidemiological cohort | **n = 464**, 1990–2018, national registry, follow-up to Feb 2024. Incidence **3.7 → 5.2 per million** (AAPC **+2.1%/yr**); 5-yr OS **56% → 70%**, 10-yr **51% → 65%**; multivariable HR **0.4 (95% CI 0.3–0.6)** for 2010–2018 vs 1990–1999. **The "Ewing-like" grouping is this case's own category**, which is why it is P1 rather than P2. **Metastatic disease and older children remain the high-mortality groups** — the patient's own setting. Registry data cannot separate Ewing from Ewing-like within the 464. |
+| **L9** Ancillary testing vs WHO criteria | **42791067** · *J Clin Pathol* 2026;79(11):759–765 | Observational diagnostic audit | 309 paediatric non-CNS solid tumours, 2019–2021, single national centre. Morphology alone sufficient in **58.9%**; **morphology + IHC + molecular needed in 24.6%**, and that group is explicitly **"soft tissue tumours and undifferentiated small round cell sarcomas"** — i.e. this case needs the full stack by design, not by bad luck. Supports the diagnostic-information-gain layer's sequencing argument; says nothing about which molecular test. |
+| **L14** ROS-adaptive vs OXPHOS-dependent Ewing programs | **42925917** · *J Proteomics* 2027;333:105752 | **Preclinical-Cell** | **CD44-high** cells: spindled, migratory, IL6/CXCL8/CCL2/SERPINE1/SPARC/AXL-high, enriched for EMT, TNFα/NF-κB, inflammation, hypoxia, angiogenesis, ROS — **and for glutathione metabolism and ferroptosis pathways**. **CD99-high** cells: proliferative, clonogenic, enriched for E2F targets, G2/M, mTORC1, DNA repair, **OXPHOS** — and **more sensitive to doxorubicin and tigecycline**. **This is the persister/GPX4 lead's missing lineage-proximate state assignment**: the ferroptosis-vulnerable compartment is the CD44-high invasive one, not the chemo-sensitive bulk — which is exactly the persister-vs-bulk distinction ADR-0021 draws. **Note the tension with Sim 14**: Ewing *lines* are CD99-high and DNA-repair/OXPHOS-skewed, which is the doxorubicin-sensitive side, so a line panel systematically under-samples the CD44-high state. Two cell populations from cultured lines; no patient data. |
+| **L15** Ovarian-cancer drug-tolerant persisters | **42923094** · *NAR Cancer* 2026;8(4):zcag030 | `Mechanistic` (**review**) | Epigenetic coordination of DTP phenotypes — quiescence, metabolic/hypoxic stress, EMT plasticity, immune evasion — via DNA methylation, histone PTMs, enhancer rewiring and TF networks, plus epigenetic therapies in trials aimed at depleting MRD. **P3 transfer at best** (HGSOC, not sarcoma) and **a review, so it is not a data source** — it is useful as a framework for the MRD-depletion argument and nothing more. |
+| **L16** Shogaol in Ewing sarcoma | **42303003** · *Free Radic Biol Med* 2026;254:281–293 | **Preclinical-Animal** | Ginger-derived shogaol induces apoptosis **and ferroptosis** in Ewing cells (lipid ROS, MDA, Fe²⁺ up; BAX/BCL2/**GPX4**/SLC3A2 altered), inhibits growth in an **SK-N-MC subcutaneous xenograft**, and acts via **PLK1 → reduced NPM1 Thr199 phosphorylation → TRIM28-mediated NPM1 ubiquitination → MAPK suppression**, validated by CETSA, ITDRF, co-IP and ubiquitination assays. **Mechanistically well-supported and a dietary-plausibility trap: this is M8/phytotherapy and the standing concentration-mismatch rule applies in full** — no plasma-concentration argument is made in the abstract, dietary ginger intake is not the exposure tested, and nothing here licenses a supplement. **Must go through `sarcoma-chemo-interactions`** before it appears next to any dietary entry. |
+| **L18** IL1RAP antibody-drug conjugates | **41973074** · *Cancer Discov* 2026;16(9):1859–1883 | **Preclinical-Animal** | **EWSR1-ETS oncofusions directly induce surface IL1RAP**; ADCs blocked growth and induced **durable regression** of Ewing xenografts and reduced metastatic dissemination; the same vulnerability holds for **NPM-ALK** ALCL and **ETV6-NTRK3** sarcomas; **no detectable normal-tissue toxicity, including in non-human primates** (limited healthy-tissue expression except placenta). **Flag under golden rule 9: this is FUSION-CONTINGENT in the strict sense** — target expression is *induced by the fusion*. In a case with no confirmed fusion, IL1RAP surface expression is an **unmeasured premise, not an assumption**; it is also directly measurable by IHC, which makes it a cheap conditional test rather than a dead end. |
+| **L23** NK cells in paediatric soft-tissue sarcoma | **42500831** · *Pediatr Blood Cancer* 2026;73(9):e70578 | `Mechanistic` (**systematic review**, PROSPERO CRD420251072481) | Several pSTS subtypes are susceptible to NK-mediated lysis; cytokine activation and sensitising agents improve killing in vitro; CAR-NK shows potency **in RMS specifically**; adoptive NK trials ongoing. **The review's own conclusion is the caveat: the evidence base is "largely dominated by studies in RMS."** So V4's NK-first framing has a systematic review behind it but **not in round-cell sarcoma** — which is consistent with, and does not relieve, the L-W1 discrimination problem. |
+| **L24** Adoptive cell therapy in bone and soft-tissue sarcoma | **43186741** · *Crit Rev Oncol Hematol* 2026;230:105775 | `Clinical-Trial` (**review** of trial evidence) | Compares TCR-T, CAR-T, TIL and CAR-NK across subtypes; reconciles the approval-cohort, final and integrated confirmatory **SPEARHEAD-1** response rates; separates early NY-ESO-1 studies from **IGNYTE-ESO**. States **afamitresgene autoleucel (afami-cel) received accelerated approval Aug 2024 for synovial sarcoma with full approval in June 2026** — **a perishable regulatory claim taken from a review, therefore `[VERIFY]`: it was NOT checked against the FDA this session** (and note the Sim 16 lesson — afami-cel is a CBER product, so Drugs@FDA is the wrong registry for it). Relevant to M3 in the modality layer, which the audit flagged as thin. |
+
+## What this addendum does not do
+
+- **It does not close the `NOT YET CHECKED` list.** The GEO/dataset sweep (incl. **GSE248040**), the
+  methylation-classifier line, host-biology/microbiome/nutrition/exercise, mRNA/BNT162b2, M7
+  hyperthermia, repurposing/ethnopharmacology, checkpoint/LAG-3 follow-up, MCL1/BRD-810, the condensate
+  frontier, EU CTIS / WHO ICTRP and the pharmacovigilance portals were **not searched tonight**. Those
+  remain gaps, and nothing may be inferred from their absence.
+- **It does not promote anything to a protocol version.** Abstracts are not full texts; promotion stays
+  user-gated (ADR-0020).
+- **It checked no regulatory or trial status.** Ecubectedin, PM54, AHR inhibitors and afami-cel all carry
+  status claims that are **perishable and unverified as of this addendum**.
+
+*Access date 2026-12-20 · NCBI E-utilities `efetch` + `esummary`, HTTP 200 · research simulation only,
+not medical advice.*
