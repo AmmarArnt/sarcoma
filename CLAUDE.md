@@ -10,8 +10,10 @@ Readers are clinicians and an informed patient.
 2026-08-02) and supersedes the case framing embedded in `protocol-v1..v4`, `sims/01–09`, `docs/`, and
 `ADR-0001..0020`. Those Era-A artifacts assumed canonical CIC-DUX4 biology; they are **preserved, not
 rewritten**, and `CASE-BASELINE.md` §5 is the translation table for reading them. The driver is genuinely
-*unresolved* (D4 phenocopy 0.386 > D1 cryptic CIC-DUX4 0.264; ADR-0021/0022): do not default to CIC-DUX4
-biology, and do not overclaim the reverse — "not CIC-DUX4" is not established.
+*unresolved* and the two leading hypotheses are **tied**: **D1 cryptic CIC-DUX4 0.311 ≈ D4 phenocopy 0.306,
+overlapping 90% CIs** (Sim 13, 2026-12-19; ADR-0021/0022/0025 — the earlier 0.386 > 0.264 reading is
+**superseded**). Do not default to CIC-DUX4 biology, do not overclaim the reverse — "not CIC-DUX4" is not
+established — and **do not now report D1 as leading either; it is a coin flip.**
 
 **This is research and hypothesis generation only. No medical advice, no personal dosing, no
 start/stop instructions for any therapy.** Mechanisms, food sources, evidence tiers, and published
@@ -64,7 +66,8 @@ real-data vector evidence (ADR-0009) and never prune the forward lane (golden ru
 | Oncolytic viruses / "make the cold tumour hot with a virus" / a named platform (T-VEC, RP1/2/3, OH2, VG161, pelareorep, NDV, Seneca Valley) | `oncolytic-virotherapy-danger-signal-layer.md` (0019) | OV as an artificial danger-signal generator (visibility axis). One positive sarcoma signal (T-VEC + pembrolizumab ORR 30%, NCT03069378); Ewing/round-cell data show *low* susceptibility and no CIC-DUX4 OV data exist → `Theoretical`; fusion-agnostic; RP1's twice-rejected FDA path and visceral anatomy bound feasibility. Gating experiment: a tropism screen. |
 | Which paper do I read first / is this PMID real / are these two findings the same / does this source actually support the claim | `docs/12-research-assist-models.md` (0024) + `sims/11-literature-triage-retrieval/` | `rank` (fetch wide, `--rerank`), `dedupe`, `similar`, `transfer`, `entail` via `scripts/research_models.py`; real PMIDs via `scripts/pubmed_fetch.py`. **Reading order only** — a score is never a tier, a citation or a verification, and never clears `[VERIFY]`. |
 | Refresh the evidence / does a new paper change anything / is finding X still current | Live evidence-refresh lane (0020): dated `evidence-refresh-YYYY-MM.md` | Tier and cite each claim. Snippet/abstract-sourced claims are `[VERIFY]` and may not enter a protocol version until verified against a live source (PubMed/PMC/GEO/registry per `docs/09`), PMID/accession inline, perishable status date-stamped; failures are corrected or **retracted in place** (this caught the 2026-06 WEE1 retraction). A verified refresh may produce the next `protocol-vN.md` on a **user-gated** promotion (update `findings-ranking.md` + README "Where to start"). Symmetric: it can refute as well as confirm. |
-| Executed in-silico experiments | `sims/01–10/` (see `sims/00-INDEX.md`) | Each has `RESULTS.md`, a data `MANIFEST.md`, and grounding. |
+| Executed in-silico experiments | `sims/01–16/` (see `sims/00-INDEX.md`) | Each has `RESULTS.md`, a data `MANIFEST.md`, and grounding. **Sims 11–16 are nightly-lane runs** and each carries its kill criteria pre-registered in the script docstring; **Sims 12–16 also have a row per lead in `simulation-output/leads-register.md`** with a per-night confidence. |
+| Is a lead corroborated / may it reach the owner / what was already killed | `simulation-output/leads-register.md` (0025) | Per-night confidence history, the data/method/assumption/direction independence rule, and the promotion ladder. **Only `OWNER-READY` (≥3 independent nights) may reach the owner; nothing is there yet.** `KILLED` and `STALLED` rows are kept deliberately — a fired kill criterion is the most valuable entry. |
 
 ---
 
