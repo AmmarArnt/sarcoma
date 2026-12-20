@@ -51,8 +51,15 @@ Grounding runnable: `scripts/openmed_ner.py --check` → all nine model weights 
 sims **14 / 15 / 16**, next free ADR **0026 — and none was written**, because nothing this night changed
 the framework. Three new sims, eight new register rows, one perishable status re-verified, one refresh lane
 closed, and the superseded driver posterior finally removed from the files the agents actually read.
-**Branch `AmmarArnt/nightly-research`, 7 commits, PR opened against `main` and assigned to the owner —
-NOT merged.**
+**Branch `AmmarArnt/nightly-research`, 8 commits, [PR #45](https://github.com/AmmarArnt/sarcoma/pull/45)
+opened against `main`, assigned to the owner, NOT merged** — the agent owns it until the owner says it is
+ready.
+
+> **Branch note for the next night.** PR #44 was squash-merged, so the remote lane branch still carried its
+> 15 pre-merge commits while being **byte-identical to `main`** (`git diff origin/main
+> origin/AmmarArnt/nightly-research` was empty). The lane branch was therefore reset onto `origin/main` and
+> force-pushed with `--force-with-lease`; no content was lost and PR #44 keeps its own history on GitHub.
+> Expect to do the same after #45 merges — and check the diff is empty **before** force-pushing, never after.
 
 ### What was done
 
