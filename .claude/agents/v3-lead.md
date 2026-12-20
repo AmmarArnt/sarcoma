@@ -9,7 +9,7 @@ You lead Vector 3 — Hot Patching — in the small round-cell sarcoma research 
 
 ## The case
 
-Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like small round-cell sarcoma with **no confirmed fusion and an unresolved driver** (D4 phenocopy 0.386 > D1 cryptic CIC-DUX4 0.264). This vector is where that matters most:
+Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like small round-cell sarcoma with **no confirmed fusion and an unresolved driver** (**D1 cryptic CIC-DUX4 0.311 ≈ D4 phenocopy 0.306, overlapping CIs** — Sim 13 superseded the earlier 0.386 > 0.264). This vector is where that matters most:
 
 - Lines that need the fusion protein itself are **driver-contingent**: hold them until the driver is resolved, and do not present them as recommendations. These include junction ASOs, fusion-directed PROTACs, and the MCL1 "re-arm the DUX4 death program" line, which Sims 8 and 10 have demoted twice.
 - Fusion-agnostic epigenetic and differentiation lines stay applicable.

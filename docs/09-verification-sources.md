@@ -43,6 +43,8 @@ All are **canonical, free, primary-or-official** portals as of June 2026. Query 
 | Source | Authoritative for | Entry point |
 |---|---|---|
 | **FDA — Drugs@FDA** | US approvals, approval dates, labels | https://www.accessdata.fda.gov/scripts/cder/daf/ |
+| **FDA — CBER approved cellular & gene therapy products** | **US approvals of therapeutic biologics (BLA 125xxx): oncolytic viruses, CAR-T, gene therapies. These are NOT in Drugs@FDA** | https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products |
+| **openFDA SPL (drug label API)** | Machine-readable label lookup by brand or generic name; returns the BLA/NDA number, sponsor, route and label effective date | `https://api.fda.gov/drug/label.json?search=openfda.brand_name:"<BRAND>"` |
 | **FDA — news / safety / withdrawals** | Approvals, accelerated-approval status, safety communications, market withdrawals | https://www.fda.gov/drugs |
 | **EMA** | EU centralised approvals, EPARs, CHMP opinions, referrals & safety | https://www.ema.europa.eu/en/medicines |
 | **PMDA (Japan)** | Japanese approvals (relevant where a drug is approved only in Japan, e.g. valemetostat) | https://www.pmda.go.jp/english/ |
@@ -70,9 +72,10 @@ All are **canonical, free, primary-or-official** portals as of June 2026. Query 
 2. **Record source + access date** (e.g. *"FDA Drugs@FDA, accessed 2026-06-03"*). For trials, record the
    **NCT/EudraCT/CTIS number** and the **recruitment status as of that date**.
 3. **If a source is unreachable or ambiguous, tag `[VERIFY]`** — never assert an unconfirmed status.
-4. **FDA ≠ EMA ≠ PMDA.** Check the jurisdiction(s) relevant to the question; report divergence (a drug
+4. **Drugs@FDA does not contain CBER biologics.** A **BLA 125xxx** product — oncolytic virus, CAR-T, gene therapy — returns `NOT_FOUND` from both `api.fda.gov/drug/drugsfda` and `accessdata.fda.gov/scripts/cder/daf/?ApplNo=125827`, **which looks identical to "not approved" and is not**. Verified the hard way on 2026-12-20 while re-checking RP1 / TUDRIQEV (BLA 125827, approved 2026-08-06): absent from Drugs@FDA, present on the CBER product page and in the openFDA SPL endpoint. For a biologic, check CBER / Purple Book / SPL.
+5. **FDA ≠ EMA ≠ PMDA.** Check the jurisdiction(s) relevant to the question; report divergence (a drug
    approved by only one authority has a different access profile — see the feasibility layer).
-5. **Status confirms a *band/tier*, not benefit.** A registry hit supports the `Established` /
+6. **Status confirms a *band/tier*, not benefit.** A registry hit supports the `Established` /
    `Clinical-Trial` evidence tier and the feasibility band (`simulation-output/translational-feasibility-layer.md`);
    it is **not** efficacy evidence for CIC-DUX4.
 

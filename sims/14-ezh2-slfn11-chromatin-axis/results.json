@@ -1,0 +1,476 @@
+{
+  "sim": 14,
+  "title": "EZH2/PRC2 -> SLFN11 axis transfer to the round-cell sarcoma family",
+  "depmap_release": "24Q4 Public (figshare 27993248)",
+  "gdsc_release": "8.5 (27Oct23 fitted dose response)",
+  "part_a_substrate": {
+    "n_lines_pan": 1673,
+    "pan_q25": 0.137503523749935,
+    "pan_median": 2.440952198029637,
+    "pan_q75": 4.6959938131099,
+    "n_ewing": 24,
+    "ewing_median": 6.511646911550292,
+    "n_cic_dux4": 3,
+    "cic_dux4_values": {
+      "TE441T": 0.2750070474998697,
+      "NCCCDS1X3C1": 0.903038270112912,
+      "NCCCDS1X1C1": 0.0285691521967709
+    },
+    "n_sclc": 59,
+    "sclc_median": 4.150559676575382,
+    "n_roundcell": 27,
+    "roundcell_median": 6.483493351284395,
+    "ewing_median_pct_of_pan": 97.66885833831441,
+    "sclc_median_pct_of_pan": 65.72026300059773,
+    "ewing_vs_rest_mwu_p": 2.5404496854673994e-15,
+    "frac_roundcell_below_pan_q25": 0.037037037037037035,
+    "K_A_fires": false
+  },
+  "part_b_dependency": {
+    "table": [
+      {
+        "gene": "EZH2",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": 0.010211904741464354,
+        "pan_mean_ge": -0.0877401916425992,
+        "delta": 0.09795209638406356,
+        "mwu_p": 0.05676126150015008,
+        "frac_roundcell_dependent_lt_-0.5": 0.0
+      },
+      {
+        "gene": "EED",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": -0.16831631423121649,
+        "pan_mean_ge": -0.18930055091979672,
+        "delta": 0.020984236688580238,
+        "mwu_p": 0.7980956497147352,
+        "frac_roundcell_dependent_lt_-0.5": 0.18518518518518517
+      },
+      {
+        "gene": "SUZ12",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": -0.4181785467141594,
+        "pan_mean_ge": -0.4850247012968891,
+        "delta": 0.06684615458272974,
+        "mwu_p": 0.2624842665616324,
+        "frac_roundcell_dependent_lt_-0.5": 0.37037037037037035
+      },
+      {
+        "gene": "EZH1",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": -0.10408131548218928,
+        "pan_mean_ge": -0.13563620999211481,
+        "delta": 0.03155489450992553,
+        "mwu_p": 0.05705939357665805,
+        "frac_roundcell_dependent_lt_-0.5": 0.0
+      },
+      {
+        "gene": "RBBP4",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": -1.304005093369194,
+        "pan_mean_ge": -1.1830316632891906,
+        "delta": -0.12097343008000339,
+        "mwu_p": 0.04925479289136816,
+        "frac_roundcell_dependent_lt_-0.5": 1.0
+      },
+      {
+        "gene": "RBBP7",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": -0.006792748846562625,
+        "pan_mean_ge": -0.1109389222218858,
+        "delta": 0.10414617337532317,
+        "mwu_p": 0.012130138864472556,
+        "frac_roundcell_dependent_lt_-0.5": 0.0
+      },
+      {
+        "gene": "RNF2",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": -0.09445746101729927,
+        "pan_mean_ge": -0.04242847718110802,
+        "delta": -0.05202898383619125,
+        "mwu_p": 0.024984020738110718,
+        "frac_roundcell_dependent_lt_-0.5": 0.0
+      },
+      {
+        "gene": "BMI1",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": 0.2041365774903916,
+        "pan_mean_ge": 0.10644726541159814,
+        "delta": 0.09768931207879346,
+        "mwu_p": 0.0015674993198963804,
+        "frac_roundcell_dependent_lt_-0.5": 0.0
+      },
+      {
+        "gene": "RING1",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": -0.12775191607323041,
+        "pan_mean_ge": -0.13747153856824995,
+        "delta": 0.009719622495019536,
+        "mwu_p": 0.7963284868468288,
+        "frac_roundcell_dependent_lt_-0.5": 0.0
+      },
+      {
+        "gene": "SLFN11",
+        "n_roundcell": 27,
+        "roundcell_mean_ge": 0.1700090847973722,
+        "pan_mean_ge": -0.023689255888842953,
+        "delta": 0.19369834068621516,
+        "mwu_p": 6.787018593309074e-10,
+        "frac_roundcell_dependent_lt_-0.5": 0.0
+      }
+    ],
+    "ge_vs_slfn11_expression": {
+      "EZH2": {
+        "n": 1103,
+        "spearman_rho": 0.04078066044018943,
+        "p": 0.17592406432756796
+      },
+      "EED": {
+        "n": 1103,
+        "spearman_rho": 0.04554661294405609,
+        "p": 0.1306004835105221
+      },
+      "SUZ12": {
+        "n": 1103,
+        "spearman_rho": 0.01536866456747222,
+        "p": 0.6101447061594374
+      }
+    },
+    "K_B_fires": true
+  },
+  "part_c_chromatin": {
+    "status": "RUN",
+    "lines_with_H3K27me3": [
+      "A673"
+    ],
+    "line_slfn11_expression": {
+      "A673": {
+        "ModelID": "ACH-000052",
+        "SLFN11_log2tpm1": 6.368244526376844,
+        "pan_percentile": 96.62283323371189,
+        "OncotreeSubtype": "Ewing Sarcoma"
+      }
+    },
+    "verdict": {
+      "A673": {
+        "slfn11_pan_percentile": 96.62283323371189,
+        "slfn11_low": false,
+        "H3K27me3_promoter": false,
+        "H3K27me3_gene_body": false,
+        "H3K4me3_promoter": true,
+        "H3K27ac_promoter": true,
+        "bivalent": false,
+        "K_C": "UNINFORMATIVE - line is not SLFN11-low, so absence of H3K27me3 says nothing about whether PRC2 can repress the locus"
+      }
+    },
+    "promoter_pad_bp": 2000
+  },
+  "part_d_functional": {
+    "status": "RUN",
+    "by_class": {
+      "PARP": {
+        "n_drugs": 9,
+        "median_rho": -0.23048216980867267,
+        "n_sig_negative_q05": 9
+      },
+      "TOP1": {
+        "n_drugs": 5,
+        "median_rho": -0.44768122843719593,
+        "n_sig_negative_q05": 5
+      },
+      "TOP2/anthracycline": {
+        "n_drugs": 2,
+        "median_rho": -0.2301297382564853,
+        "n_sig_negative_q05": 2
+      },
+      "alkylator (direct-acting)": {
+        "n_drugs": 2,
+        "median_rho": -0.2565265732649513,
+        "n_sig_negative_q05": 2
+      },
+      "alkylator (hepatic prodrug)": {
+        "n_drugs": 2,
+        "median_rho": -0.10180316158531111,
+        "n_sig_negative_q05": 1
+      },
+      "antimetabolite": {
+        "n_drugs": 8,
+        "median_rho": -0.16428124547760936,
+        "n_sig_negative_q05": 8
+      },
+      "antimitotic": {
+        "n_drugs": 8,
+        "median_rho": -0.11395780231294425,
+        "n_sig_negative_q05": 5
+      },
+      "platinum/crosslinker": {
+        "n_drugs": 4,
+        "median_rho": -0.28475981480413826,
+        "n_sig_negative_q05": 4
+      }
+    },
+    "K_D": {
+      "control_replicates": true,
+      "any_alkylator_significant_negative": true,
+      "alkylators": [
+        {
+          "dataset": "GDSC1",
+          "drug": "Temozolomide",
+          "class": "alkylator (direct-acting)",
+          "n": 657,
+          "rho_SLFN11_vs_lnIC50": -0.28120520893370343,
+          "q_lnIC50": 5.99290888351826e-12,
+          "rho_SLFN11_vs_AUC": -0.10426761002064637,
+          "p_AUC": 0.0074775339846679814,
+          "median_AUC": 0.978031,
+          "sd_lnIC50": 0.7935387379219251,
+          "frac_lines_IC50_above_max_conc": 0.984779299847793,
+          "max_conc_uM": 30.0,
+          "sd_percentile_vs_all_drugs": 4.552352048558422
+        },
+        {
+          "dataset": "GDSC2",
+          "drug": "Temozolomide",
+          "class": "alkylator (direct-acting)",
+          "n": 711,
+          "rho_SLFN11_vs_lnIC50": -0.23184793759619918,
+          "q_lnIC50": 8.358937039107723e-09,
+          "rho_SLFN11_vs_AUC": -0.1451132106195122,
+          "p_AUC": 0.00010311312345371488,
+          "median_AUC": 0.979596,
+          "sd_lnIC50": 1.3071206488685123,
+          "frac_lines_IC50_above_max_conc": 0.9676511954992968,
+          "max_conc_uM": 30.0,
+          "sd_percentile_vs_all_drugs": 52.655538694992416
+        },
+        {
+          "dataset": "GDSC2",
+          "drug": "Cyclophosphamide",
+          "class": "alkylator (hepatic prodrug)",
+          "n": 705,
+          "rho_SLFN11_vs_lnIC50": -0.15925002684830786,
+          "q_lnIC50": 0.00017274155432837437,
+          "rho_SLFN11_vs_AUC": 0.07116785144635782,
+          "p_AUC": 0.05893481775397038,
+          "median_AUC": 0.979134,
+          "sd_lnIC50": 0.9017281696355924,
+          "frac_lines_IC50_above_max_conc": 1.0,
+          "max_conc_uM": 10.0,
+          "sd_percentile_vs_all_drugs": 12.5948406676783
+        },
+        {
+          "dataset": "GDSC2",
+          "drug": "Dacarbazine",
+          "class": "alkylator (hepatic prodrug)",
+          "n": 552,
+          "rho_SLFN11_vs_lnIC50": -0.044356296322314345,
+          "q_lnIC50": 0.35102658440430295,
+          "rho_SLFN11_vs_AUC": 0.18916764175650633,
+          "p_AUC": 7.647473667506878e-06,
+          "median_AUC": 0.9721580000000001,
+          "sd_lnIC50": 0.9312153419859679,
+          "frac_lines_IC50_above_max_conc": 0.9963768115942029,
+          "max_conc_uM": 20.0,
+          "sd_percentile_vs_all_drugs": 15.022761760242792
+        }
+      ],
+      "alkylators_with_adequate_dynamic_range": [],
+      "verdict": "NOT TESTABLE in this data - no alkylator in the panel has adequate dynamic range; report as a data gap, NOT as a negative. Any nominally significant alkylator rho here is extrapolation artefact.",
+      "nominally_significant_alkylators_ignoring_adequacy": true
+    },
+    "n_measurements": 425826,
+    "n_lines": 717,
+    "roundcell_only": [
+      {
+        "dataset": "GDSC1",
+        "drug": "Cisplatin",
+        "class": "platinum/crosslinker",
+        "n_roundcell_lines": 12,
+        "rho": -0.3957819559345229,
+        "p": 0.20282693748881753
+      },
+      {
+        "dataset": "GDSC1",
+        "drug": "Doxorubicin",
+        "class": "TOP2/anthracycline",
+        "n_roundcell_lines": 12,
+        "rho": -0.06349453230774381,
+        "p": 0.844580822688862
+      },
+      {
+        "dataset": "GDSC1",
+        "drug": "Gemcitabine",
+        "class": "antimetabolite",
+        "n_roundcell_lines": 12,
+        "rho": -0.4409342521371097,
+        "p": 0.15134626094905274
+      },
+      {
+        "dataset": "GDSC1",
+        "drug": "Olaparib",
+        "class": "PARP",
+        "n_roundcell_lines": 12,
+        "rho": 0.0,
+        "p": 1.0
+      },
+      {
+        "dataset": "GDSC1",
+        "drug": "SN-38",
+        "class": "TOP1",
+        "n_roundcell_lines": 12,
+        "rho": 0.19789097796726146,
+        "p": 0.5375513413439648
+      },
+      {
+        "dataset": "GDSC2",
+        "drug": "Docetaxel",
+        "class": "antimitotic",
+        "n_roundcell_lines": 12,
+        "rho": -0.7266596475219568,
+        "p": 0.007429608327204357
+      },
+      {
+        "dataset": "GDSC2",
+        "drug": "Oxaliplatin",
+        "class": "platinum/crosslinker",
+        "n_roundcell_lines": 13,
+        "rho": -0.03324214510505395,
+        "p": 0.9141482901260667
+      }
+    ]
+  },
+  "part_e_driver_contingency": {
+    "status": "RUN",
+    "table": [
+      {
+        "gene": "SLFN11",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 0.2750070474998697,
+        "n_ewing": 24,
+        "ewing_median": 6.511646911550292,
+        "delta_cic_minus_ewing": -6.236639864050423,
+        "mwu_p_UNDERPOWERED": 0.0006837606837606838
+      },
+      {
+        "gene": "SLFN5",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 2.0669502439246266,
+        "n_ewing": 24,
+        "ewing_median": 1.3645479540685521,
+        "delta_cic_minus_ewing": 0.7024022898560744,
+        "mwu_p_UNDERPOWERED": 0.562774138912096
+      },
+      {
+        "gene": "SLFN12",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 4.490570130446201,
+        "n_ewing": 24,
+        "ewing_median": 0.34464958026794584,
+        "delta_cic_minus_ewing": 4.145920550178255,
+        "mwu_p_UNDERPOWERED": 0.012082392266982139
+      },
+      {
+        "gene": "STAT1",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 4.624685810525398,
+        "n_ewing": 24,
+        "ewing_median": 4.9555330543515925,
+        "delta_cic_minus_ewing": -0.33084724382619424,
+        "mwu_p_UNDERPOWERED": 0.3514529914529914
+      },
+      {
+        "gene": "STAT2",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 4.009884588931844,
+        "n_ewing": 24,
+        "ewing_median": 4.271432747308815,
+        "delta_cic_minus_ewing": -0.26154815837697054,
+        "mwu_p_UNDERPOWERED": 0.24478632478632478
+      },
+      {
+        "gene": "IRF1",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 2.873813198359087,
+        "n_ewing": 24,
+        "ewing_median": 2.0789503311388433,
+        "delta_cic_minus_ewing": 0.7948628672202438,
+        "mwu_p_UNDERPOWERED": 0.5825641025641024
+      },
+      {
+        "gene": "IRF9",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 3.851998837112446,
+        "n_ewing": 24,
+        "ewing_median": 2.865571251121981,
+        "delta_cic_minus_ewing": 0.986427585990465,
+        "mwu_p_UNDERPOWERED": 0.16205128205128205
+      },
+      {
+        "gene": "B2M",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 8.578070722276552,
+        "n_ewing": 24,
+        "ewing_median": 10.600743707124291,
+        "delta_cic_minus_ewing": -2.0226729848477394,
+        "mwu_p_UNDERPOWERED": 0.007521367521367521
+      },
+      {
+        "gene": "HLA-A",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 2.761285273361619,
+        "n_ewing": 24,
+        "ewing_median": 7.8099590624819335,
+        "delta_cic_minus_ewing": -5.048673789120315,
+        "mwu_p_UNDERPOWERED": 0.0006837606837606838
+      },
+      {
+        "gene": "NLRC5",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 1.292781749227846,
+        "n_ewing": 24,
+        "ewing_median": 0.8196160816246385,
+        "delta_cic_minus_ewing": 0.47316566760320744,
+        "mwu_p_UNDERPOWERED": 0.8470074532612144
+      },
+      {
+        "gene": "IFI27",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 0.2750070474998697,
+        "n_ewing": 24,
+        "ewing_median": 1.231824305673623,
+        "delta_cic_minus_ewing": -0.9568172581737534,
+        "mwu_p_UNDERPOWERED": 0.18735042735042734
+      },
+      {
+        "gene": "ISG15",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 3.8308637567517576,
+        "n_ewing": 24,
+        "ewing_median": 4.764994488963353,
+        "delta_cic_minus_ewing": -0.9341307322115955,
+        "mwu_p_UNDERPOWERED": 0.9135042735042733
+      },
+      {
+        "gene": "MX1",
+        "n_cic_dux4": 3,
+        "cic_dux4_median": 0.2750070474998697,
+        "n_ewing": 24,
+        "ewing_median": 0.4527909793831951,
+        "delta_cic_minus_ewing": -0.17778393188332542,
+        "mwu_p_UNDERPOWERED": 0.8469612797827066
+      }
+    ],
+    "alternative_explanation_check": {
+      "slfn11_delta": -6.236639864050423,
+      "median_ifn_panel_delta": -0.2961977011015824,
+      "slfn_cluster_also_down": {
+        "SLFN5": 0.7024022898560744,
+        "SLFN12": 4.145920550178255
+      },
+      "slfn11_drop_exceeds_ifn_drop_by": -5.94044216294884,
+      "interpretation": "SLFN11 falls further than the IFN panel -> the drop is not merely a global interferon-tone difference"
+    },
+    "n_cic_dux4_lines": 3,
+    "n_ewing_lines": 24
+  }
+}

@@ -15,8 +15,10 @@ table.
 
 Three things this changes for your output:
 
-1. **Do not default to CIC-DUX4 biology.** The driver is **unresolved**: D4 phenocopy/misclassified 0.386
-   > D1 cryptic CIC-DUX4 0.264 > D5 0.156 > D2 0.100 > D3 0.095.
+1. **Do not default to CIC-DUX4 biology.** The driver is **unresolved, and the top two are tied**:
+   **D1 cryptic CIC-DUX4 0.311 [0.133, 0.494] ≈ D4 phenocopy/misclassified 0.306 [0.164, 0.476]**, then
+   D5 / D2 / D3 (Sim 13, 2026-12-19, re-derived on verified anchors). **The earlier "D4 0.386 > D1 0.264"
+   ordering is superseded — and D1 is not now "leading" either.** Treat the two as indistinguishable.
 2. **Do not overclaim the reverse either.** "Not CIC-DUX4" is **not** established — cryptic CIC-DUX4 holds
    ~26%, CIC break-apart FISH runs 14–46% false-negative, and "Ewing-like" is a *morphological* descriptor
    covering several entities, not a molecular diagnosis. No EWSR1 fusion has been reported either.

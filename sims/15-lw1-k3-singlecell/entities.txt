@@ -1,0 +1,30 @@
+HLA-A
+HLA-B
+HLA-C
+B2M
+TAP1
+TAP2
+NLRC5
+HLA-E
+MICA
+MICB
+ULBP1
+ULBP2
+ULBP3
+RAET1E
+RAET1G
+PVR
+NECTIN2
+MKI67
+TOP2A
+CCNB1
+natural killer cell
+missing-self recognition
+NKG2D
+cardiomyocyte
+hepatocyte
+spermatogonia
+hematopoietic stem cell
+mesenchymal stromal cell
+Ewing sarcoma
+CIC-DUX4 sarcoma

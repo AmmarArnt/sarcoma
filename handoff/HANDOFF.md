@@ -39,6 +39,163 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 4 — 2026-12-20
+
+**No new input** — the archive.org scan for the last 24 hours found nothing worth keeping. Network egress
+re-verified at session start (NCBI E-utilities, ClinicalTrials.gov v2, UniProt, HuggingFace, GEO,
+api.fda.gov, accessdata.fda.gov, Ensembl, ENCODE, cog.sanger.ac.uk, ndownloader.figshare.com → HTTP 200;
+`depmap.org/portal/api/*` serves a bot-verification interstitial, `api.datacommons.org` 401).
+Grounding runnable: `scripts/openmed_ner.py --check` → all nine model weights cached, exit 0.
+
+**Numbering taken from `origin/main`, not from this branch** (the night-3 lesson after PR #43):
+sims **14 / 15 / 16**, next free ADR **0026 — and none was written**, because nothing this night changed
+the framework. Three new sims, eight new register rows, one perishable status re-verified, one refresh lane
+closed, and the superseded driver posterior finally removed from the files the agents actually read.
+**Branch `AmmarArnt/nightly-research`, 8 commits, [PR #45](https://github.com/AmmarArnt/sarcoma/pull/45)
+opened against `main`, assigned to the owner, NOT merged** — the agent owns it until the owner says it is
+ready.
+
+> **Branch note for the next night.** PR #44 was squash-merged, so the remote lane branch still carried its
+> 15 pre-merge commits while being **byte-identical to `main`** (`git diff origin/main
+> origin/AmmarArnt/nightly-research` was empty). The lane branch was therefore reset onto `origin/main` and
+> force-pushed with `--force-with-lease`; no content was lost and PR #44 keeps its own history on GitHub.
+> Expect to do the same after #45 merges — and check the diff is empty **before** force-pushing, never after.
+
+### What was done
+
+1. **Sim 14 — EZH2/PRC2 → SLFN11 chromatin axis** (`sims/14-ezh2-slfn11-chromatin-axis/`), the night's main
+   simulation. Four kill criteria pre-registered in the script docstring before first execution.
+   DepMap 24Q4 + GDSC 8.5 + ENCODE replicated peaks + Ensembl.
+2. **Sim 15 — single-cell re-run of the L-W1 K3 test** (`sims/15-lw1-k3-singlecell/`), HPA single-cell
+   consensus, scoring rule copied **unchanged** from Sim 12 so only the data layer differs.
+3. **Sim 16 — separating BCOR from the PTCH1 confound** (`sims/16-bcor-ptch1-shh/`), cell lines plus a
+   live cBioPortal sweep of all 32 TCGA PanCancer Atlas studies (10,071 samples, zero study failures).
+4. **PMID 40298239 read beyond its title** (next-step item 4) — see below.
+5. **RP1 re-verified** against primary FDA sources (next-step item 6) — and the registry gotcha recorded in
+   `docs/09-verification-sources.md` as a new discipline item.
+6. **Lane B closed to 24/24 abstract-verified**: the twelve title-level-only items now have their abstracts
+   read, as Addendum C in `simulation-output/evidence-refresh-2026-12.md`. **The file as a whole is still
+   PARTIAL** (the GEO sweep, EU CTIS/WHO ICTRP, pharmacovigilance and the host-biology/mRNA/M7 lanes are
+   still unchecked) — the header says so.
+7. **The Sim 13 correction propagated into the operational files.** Night 3 fixed `CASE-BASELINE.md` and the
+   registers but left "D4 0.386 > D1 0.264" standing in `CLAUDE.md`, the `sarcoma-contract` skill,
+   `orchestrator.md` and `v3-lead.md` — i.e. in every file an agent loads at the start of a task. Fixed.
+   ADRs, `protocol-v4.md`, `chemosensitivity-ddr-cellstate-layer.md` and `input-triage.md` keep the old
+   numbers deliberately: dated records and Era-A artifacts are **not** retro-edited.
+
+### The one thing to read if you read nothing else
+
+**The night's strongest result is one nobody asked for.** Sim 14 went looking for PRC2 silencing of SLFN11
+and did not find it — **K-B fired** (0 of 27 round-cell lines EZH2-dependent; EZH2 gene effect +0.010 vs
+−0.088 pan-cancer; |Spearman| ≤ 0.046 over n=1,103) and K-C came back uninformative because the one
+round-cell line with ENCODE chromatin, A673, is SLFN11-**high** (96.6th percentile, H3K27me3 = 0.000 over
+the locus). But the same chromatin panel shows **H3K27me3 selectively over HLA-B** (promoter 0.588, body
+0.652, with zero H3K4me3 and zero H3K27ac) while HLA-A and HLA-C are active, and TAP1 and ULBP1 bivalent.
+That is a **V3→V4 bridge candidate with a positive method control in the same file** (CDKN2A's zero peaks
+reproduce the known deletion) — `L-V34-HLAB`, one night, confidence 0.55, **EXPLORING**.
+
+The second thing: **Sim 15 killed the AND-gate sufficiency claim** rather than rescuing it. Moving from bulk
+GTEx to single cells **multiplied the false-positive share 2.79×** (1/54 = 1.9% → 8/155 = 5.2%, monotone
+across the sweep), and the survivors are not obscure — **cardiomyocytes** and **esophageal basal cells**
+clear the gate. `L-W1-K3-suff` 0.25 → **0.10, KILLED**. The necessity half went the other way: the gate
+rescues neurons 8/8, hepatocytes 1/1, memory lymphocytes 6/6, so `L-W1-K3` 0.90 → **0.92** and becomes the
+register's **first `CORROBORATED` row** (two nights, independent on data *and* direction).
+
+### Results, with their kill criteria
+
+| Sim | Pre-registered criterion | Outcome |
+|---|---|---|
+| 14 | **K-A substrate** | Does **not** fire, but splits on the driver: Ewing median SLFN11 6.51 (97.7th pct, above SCLC's 65.7) vs three CIC-DUX4 lines at 0.275 / 0.903 / 0.029. SLFN11 KO gives round-cell lines a *fitness gain* (+0.170 vs −0.024, p=6.8e-10). |
+| 14 | **K-B dependency** | **FIRES.** PRC2 is not a dependency in this lineage and SLFN11 has no PRC2 relationship. The EZH2i→SLFN11 line is **wounded**, not merely unsupported. |
+| 14 | **K-C chromatin** | **Uninformative by construction** — the only available round-cell line is SLFN11-high. Says nothing either way; the unanticipated HLA-B finding came out of the same panel. |
+| 14 | **K-D alkylator (FH-V.1)** | **NOT TESTABLE.** TOP1 5/5 and PARP 9/9 replicate (topotecan ρ=−0.511, q=1e-35), but 97–100% of lines never reach IC50 for any alkylator and cyclophosphamide — a prodrug inert in vitro — returns q=1.7e-4 with an **opposite-signed** AUC correlation. Reported as inadequate assay, not as a negative. |
+| 15 | **K3-sc-A / K3-sc-B** | **K3-sc-B fires on both halves** (above). Method control passes: neural presentation 8.9 vs cohort 22.6, immune 65.9, progenitor proliferation 99.1 vs 3.3. |
+| 16 | **K-BP + control gate** | **NOT ADVANCEABLE IN SILICO.** The control gate never opened: vismodegib IC50 is above the top dose in 99–100% of lines and GLI1 sits at 0.71–1.04 log2(TPM+1) in all four genotype groups. Tumours: PTCH1-mutant Δ **−0.066**, p=0.88, Cliff's δ −0.046, per-study direction scattered. |
+
+**Sim 16's real finding is a correction to night 3's own next-step list.** Item 3 called the separating
+falsifier "tractable in silico." It is **cheap but not decisive**: BCOR/PTCH1 co-mutation counts track
+hypermutation (UCEC 245, STAD 77, SKCM 75, COADREAD 66), every SHH-driven entity in cBioPortal is
+mutations-only with no mRNA profile, and the genotype matrix is damaging-SNVs — so a ***BCOR::CCNB3* fusion
+is not represented in it at all**. FH-BCOR.2 is **STALLED on data availability, not refuted.**
+
+**PMID 40298239** (21 CIC::DUX4 · 18 BCOR::CCNB3 · 148 Ewing, single centre) — read in full. Histopathologic
+regression response was **"similar among all three groups"**, which is the opposite of what next-step item 4
+hoped for: chemo response carries **little likelihood ratio between D1 and D4**, so it cannot sharpen
+`P(S_hi|D)`. DUX4 IHC was positive in 100% of CIC::DUX4 cases. One finding cuts against night 3's framing:
+BCOR::CCNB3 regression was **30% on the Ewing regimen vs 70% on non-Ewing regimens** (n ≤ 18 — hypothesis,
+not evidence).
+
+**RP1 / vusolimogene oderparepvec** — now verified from two primary sources, not second-hand: openFDA SPL
+gives **BLA 125827**, Replimune, intratumoral, label effective 20260817, accelerated approval, melanoma +
+nivolumab; FDA CBER's product page gives approval **2026-08-06**. Both `api.fda.gov/drug/drugsfda` and
+Drugs@FDA return **NOT_FOUND** for ApplNo 125827 — **Drugs@FDA does not contain CBER biologics**, which is
+now `docs/09` discipline item 4. The feasibility row is updated; the virotherapy layer gets a *dated
+correction block* (the body is not retro-edited) retiring the "rejected twice" framing and recording that
+RP1 is ΔICP34.5/ΔICP47.
+
+### Materially new from Lane B
+
+- **PMID 42600063** — CIC-rearranged **PDX**: 63% regression to ecubectedin, 24% to PM54. **n=1 model,
+  16-day endpoint, and the authors themselves call the activity "modest."**
+- **PMID 43161291** — low EWSR1::ETS → kynurenine → impaired NK cytotoxicity; AHR inhibition restores NK
+  killing and cuts metastatic competence. **Fusion-agnostic** and orthogonal to the L-W1 problem.
+- **PMID 41973074** — IL1RAP ADCs. The fusion *induces* the target, so this is fusion-contingent — but
+  IL1RAP IHC is a cheap conditional test.
+- **PMID 42925917** — ferroptosis vulnerability maps to the **CD44-high** state while the cell lines are
+  CD99-high. **This is a standing bias against the persister compartment in every DepMap-based conclusion in
+  this repo, Sim 14 included.** Note it whenever a DepMap dependency is quoted.
+
+### Honest limitations of tonight's work
+
+- **Two decision-logic bugs were caught by inspection, not by the data**, and both are disclosed in the
+  RESULTS files: Sim 14's K-D branch order originally let statistical significance outrank assay adequacy
+  (it would have reported the alkylator axis as *confirmed*), and Sim 15's method control falsely read
+  FAILED because `np.median` propagated NaN from cell types whose proliferation genes all read zero. The
+  Sim 15 fix changed **no K3 number**. A kill criterion whose branch order is wrong is worse than none.
+- **DepMap 24Q4 is the newest release on the public figshare API**; `Chronos parameters (Public 26Q3)` proves
+  newer data exists but only behind figshare+. The `Model.csv` / `CRISPRGeneEffect.csv` sha256 reproduce
+  Sim 02's manifest exactly — an independent provenance cross-check.
+- **HPA's per-tissue single-cell tables 404** (they serve HTML). Sim 15 therefore pools cell types across
+  organs, so its false-positive share is a **lower bound** — the honest direction, given the result.
+- **CD99 shows zero ENCODE peaks despite 99.9th-percentile expression** — a PAR1 mapping/blacklist artefact.
+  Every PAR-region negative in Sim 14 is uninterpretable, CD99 above all.
+
+### Next steps, in priority order
+
+1. **`L-V34-HLAB` needs a second independent night** — and it is the most promising thing on the board.
+   The independence axes point at a **different data layer**: primary-tumour H3K27me3 or an EZH2i-treatment
+   expression series showing HLA-B rising, rather than a second cell-line ChIP track. One line, one night is
+   not a finding.
+2. **K1 is still unresolved and still gates the whole L-W1 frame** (unchanged from night 3). Needs immune
+   infiltrate data on this tumour, which does not exist. Say so rather than modelling around it.
+3. **Re-run Sim 14's part D on a dataset with alkylator dynamic range** (patient-derived or PRISM), or
+   accept FH-V.1 as untestable in public cell-line pharmacology and say so in the catalog. Note that
+   `depmap.org/portal/api/*` is bot-gated, so PRISM Repurposing was **not** obtainable this night.
+4. **FH-BCOR.2 is STALLED, not dead.** It needs *BCOR::CCNB3*-fusion expression data, which no public
+   genotype matrix in this repo's reach contains. Do not re-run Sim 16 against TCGA expecting a different
+   answer — the limitation is the cohort, not the method.
+5. **The CD44-high persister bias (PMID 42925917) should be annotated once, centrally**, rather than
+   re-discovered per sim. It applies to every DepMap-derived dependency in `findings-ranking.md`.
+6. **The protocol-v5 question remains the owner's** (unchanged, ADR-0020). Both night-1 blockers are still
+   cleared and Lane B is now 24/24 abstract-verified, which strengthens the case — **but do not write it
+   unprompted.**
+7. **`CASE-BASELINE.md` was deliberately NOT annotated** with Sim 14's driver-contingent SLFN11 split. The
+   split rests on **n=3 CIC-DUX4 lines** and the multi-night rule applies. If a second night reproduces it
+   on different data, that annotation is the right next edit.
+
+### Open threads
+
+- **Lane B's remaining lanes** (GEO/dataset sweep, methylation-classifier literature, EU CTIS, WHO ICTRP,
+  pharmacovigilance portals, MCL1/BRD-810, condensates, host-biology / mRNA / M7) are **still unchecked**.
+  Part 2 is 24/24; the file is not.
+- **No ADR this night.** Three sims, a re-verification and a refresh addendum are all existing lanes. The
+  posterior propagation is a correction to existing rules, not a new one. Worth stating explicitly so the
+  next session does not go looking for ADR-0026 — **0026 is still free.**
+- **Nothing is `OWNER-READY`.** `L-W1-K3` is the register's first `CORROBORATED` row (2 nights); the ladder
+  needs 3 independent nights. **Nothing may reach the owner yet.**
+
+---
+
 ## Night 3 — 2026-12-19 (started in the morning, not at 1 AM, on the owner's instruction)
 
 **No new input** — the archive.org scan for the last 24 hours found nothing worth keeping. **Network egress
@@ -437,9 +594,11 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 
 ## Standing reminders for any night
 
-- `CASE-BASELINE.md` first. The driver is **genuinely unresolved** (D4 phenocopy 0.386 > D1 cryptic
-  CIC-DUX4 0.264). Never default to CIC-DUX4 biology; equally, **never state "it is not CIC-DUX4"** —
-  cryptic CIC-DUX4 still holds ~26%, and CIC break-apart FISH has a documented high false-negative rate.
+- `CASE-BASELINE.md` first. The driver is **genuinely unresolved and the top two are tied**: D1 cryptic
+  CIC-DUX4 **0.311** [0.133, 0.494] ≈ D4 phenocopy **0.306** [0.164, 0.476], overlapping 90% CIs (Sim 13,
+  2026-12-19). **The "D4 0.386 > D1 0.264" ordering is superseded — and D1 is not now leading either.**
+  Never default to CIC-DUX4 biology; equally, **never state "it is not CIC-DUX4"** — cryptic CIC-DUX4 still
+  holds ~31%, and CIC break-apart FISH has a documented high false-negative rate.
 - Reuse existing artifacts before spawning anything (`CLAUDE.md` §0 has the question → artifact table).
   Re-running the full multi-agent cycle is slow, expensive and almost never what the question needs.
 - Era-A artifacts (2026-06-02 → 2026-08-01) are **preserved, not rewritten**; `CASE-BASELINE.md` §5 is the

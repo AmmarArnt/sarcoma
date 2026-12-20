@@ -1,0 +1,232 @@
+{
+  "sim": 16,
+  "title": "Separating BCOR from the PTCH1 confound on the SHH / vismodegib node",
+  "depmap_release": "24Q4 Public (figshare 27993248)",
+  "gdsc_release": "8.5",
+  "group_counts": {
+    "neither": 1517,
+    "PTCH1(or SUFU)-alt / BCOR-WT": 39,
+    "BCOR-alt / PTCH1-WT": 38,
+    "both altered": 3
+  },
+  "shh_composite_genes": [
+    "GLI1",
+    "HHIP",
+    "PTCH2"
+  ],
+  "shh_by_group": [
+    {
+      "group": "BCOR-alt / PTCH1-WT",
+      "n": 38,
+      "SHH_core_median": 0.4857676736499128,
+      "delta_vs_neither": -0.047239210892356276,
+      "mwu_p_greater_than_neither": 0.43794504425975667
+    },
+    {
+      "group": "PTCH1(or SUFU)-alt / BCOR-WT",
+      "n": 39,
+      "SHH_core_median": 0.7243690934645498,
+      "delta_vs_neither": 0.19136220892228073,
+      "mwu_p_greater_than_neither": 0.23663613531707056
+    },
+    {
+      "group": "both altered",
+      "n": 3,
+      "SHH_core_median": 0.5710993797369522,
+      "delta_vs_neither": 0.03809249519468316,
+      "mwu_p_greater_than_neither": 0.4968484121578259
+    },
+    {
+      "group": "neither",
+      "n": 1517,
+      "SHH_core_median": 0.5330068845422691,
+      "delta_vs_neither": 0.0,
+      "mwu_p_greater_than_neither": null
+    }
+  ],
+  "shh_per_gene_medians": {
+    "GLI1": {
+      "BCOR-alt/P1-WT": 0.8875041938077973,
+      "PTCH1-alt": 1.0426443374084935,
+      "both": 0.9107326619029126,
+      "neither": 0.7136958148433591
+    },
+    "GLI2": {
+      "BCOR-alt/P1-WT": 0.5787805880455942,
+      "PTCH1-alt": 0.4646682670034443,
+      "both": 3.073820233291672,
+      "neither": 0.6040713236688608
+    },
+    "HHIP": {
+      "BCOR-alt/P1-WT": 0.070389327891398,
+      "PTCH1-alt": 0.2016338611696504,
+      "both": 0.1890338243900171,
+      "neither": 0.1763227726404628
+    },
+    "PTCH2": {
+      "BCOR-alt/P1-WT": 0.3895247764187293,
+      "PTCH1-alt": 0.6229303509201767,
+      "both": 0.4854268271702416,
+      "neither": 0.2509615735332187
+    },
+    "SFRP1": {
+      "BCOR-alt/P1-WT": 0.13091582937606835,
+      "PTCH1-alt": 0.1634987322828795,
+      "both": 0.1634987322828795,
+      "neither": 0.3103401206121505
+    },
+    "BOC": {
+      "BCOR-alt/P1-WT": 0.45823832221885824,
+      "PTCH1-alt": 0.2750070474998697,
+      "both": 0.1243281350022017,
+      "neither": 0.7570232465074596
+    },
+    "CCND1": {
+      "BCOR-alt/P1-WT": 5.696672488486334,
+      "PTCH1-alt": 6.701271802201968,
+      "both": 6.587515013818194,
+      "neither": 6.44575980445338
+    },
+    "FOXM1": {
+      "BCOR-alt/P1-WT": 5.491678526919182,
+      "PTCH1-alt": 5.981167667105682,
+      "both": 6.633140549522396,
+      "neither": 5.682011390800694
+    },
+    "SMO": {
+      "BCOR-alt/P1-WT": 1.8052791683019198,
+      "PTCH1-alt": 2.353323291162897,
+      "both": 0.3673710656485294,
+      "neither": 2.4828482830684653
+    },
+    "PTCH1": {
+      "BCOR-alt/P1-WT": 2.7419272317699765,
+      "PTCH1-alt": 2.9411063109464317,
+      "both": 3.168321115739723,
+      "neither": 2.4802651220544627
+    },
+    "SUFU": {
+      "BCOR-alt/P1-WT": 2.40723675934568,
+      "PTCH1-alt": 2.51096191927738,
+      "both": 2.358958825832329,
+      "neither": 2.472487771462744
+    },
+    "GLI3": {
+      "BCOR-alt/P1-WT": 0.25694747338246365,
+      "PTCH1-alt": 0.1890338243900171,
+      "both": 0.0565835283663675,
+      "neither": 1.622930350920177
+    },
+    "SHH": {
+      "BCOR-alt/P1-WT": 0.035606744802632304,
+      "PTCH1-alt": 0.1110313123887439,
+      "both": 2.4802651220544627,
+      "neither": 0.0426443374084937
+    },
+    "IHH": {
+      "BCOR-alt/P1-WT": 0.0285691521967709,
+      "PTCH1-alt": 0.070389327891398,
+      "both": 2.582556003014061,
+      "neither": 0.0285691521967709
+    },
+    "DHH": {
+      "BCOR-alt/P1-WT": 0.01435529297707,
+      "PTCH1-alt": 0.01435529297707,
+      "both": 0.0565835283663675,
+      "neither": 0.01435529297707
+    }
+  },
+  "smo_inhibitors": [
+    {
+      "dataset": "GDSC1",
+      "drug": "Cyclopamine",
+      "n_total": 394,
+      "median_AUC": 0.975178,
+      "frac_lines_IC50_above_max_conc": 0.9416243654822335,
+      "max_conc_uM": 16.0,
+      "by_group": {
+        "BCOR-alt / PTCH1-WT": {
+          "n": 6,
+          "median_lnIC50": 4.927141000000001,
+          "mwu_p_more_sensitive_than_neither": 0.5749378513200757
+        },
+        "PTCH1(or SUFU)-alt / BCOR-WT": {
+          "n": 6,
+          "median_lnIC50": 4.775627,
+          "mwu_p_more_sensitive_than_neither": 0.45845299246959786
+        },
+        "both altered": {
+          "n": 1,
+          "median_lnIC50": 4.82714
+        },
+        "neither": {
+          "n": 241,
+          "median_lnIC50": 4.74067
+        }
+      }
+    },
+    {
+      "dataset": "GDSC1",
+      "drug": "Vismodegib",
+      "n_total": 935,
+      "median_AUC": 0.975895,
+      "frac_lines_IC50_above_max_conc": 0.9925133689839573,
+      "max_conc_uM": 10.0,
+      "by_group": {
+        "BCOR-alt / PTCH1-WT": {
+          "n": 13,
+          "median_lnIC50": 3.829959,
+          "mwu_p_more_sensitive_than_neither": 0.07940849232473346
+        },
+        "PTCH1(or SUFU)-alt / BCOR-WT": {
+          "n": 22,
+          "median_lnIC50": 4.4548435,
+          "mwu_p_more_sensitive_than_neither": 0.2719598062087336
+        },
+        "both altered": {
+          "n": 2,
+          "median_lnIC50": 4.407776500000001
+        },
+        "neither": {
+          "n": 650,
+          "median_lnIC50": 4.5103115
+        }
+      }
+    },
+    {
+      "dataset": "GDSC2",
+      "drug": "Vismodegib",
+      "n_total": 948,
+      "median_AUC": 0.9738865,
+      "frac_lines_IC50_above_max_conc": 0.9957805907172996,
+      "max_conc_uM": 10.0,
+      "by_group": {
+        "BCOR-alt / PTCH1-WT": {
+          "n": 14,
+          "median_lnIC50": 4.788599,
+          "mwu_p_more_sensitive_than_neither": 0.13698456295859834
+        },
+        "PTCH1(or SUFU)-alt / BCOR-WT": {
+          "n": 22,
+          "median_lnIC50": 4.8364525,
+          "mwu_p_more_sensitive_than_neither": 0.16574770843953557
+        },
+        "both altered": {
+          "n": 2,
+          "median_lnIC50": 5.1801625
+        },
+        "neither": {
+          "n": 659,
+          "median_lnIC50": 5.057046
+        }
+      }
+    }
+  ],
+  "verdict": {
+    "positive_control_PTCH1_arm_shows_SHH_elevation": false,
+    "BCOR_PTCH1WT_arm_shows_SHH_elevation": false,
+    "smo_assays_with_adequate_dynamic_range": [],
+    "BCOR_PTCH1WT_arm_more_SMO_sensitive": false,
+    "verdict": "NOT TESTABLE in this model system \u2014 the PTCH1-altered positive control does not show SHH target elevation either, so a flat BCOR arm carries no information. Report as a model-system limit, NOT as a kill."
+  }
+}

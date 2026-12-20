@@ -1,0 +1,300 @@
+{
+  "sim": 15,
+  "title": "L-W1 K3 specificity at single-cell-type resolution",
+  "source": "Human Protein Atlas single-cell-type consensus nCPM",
+  "n_cell_types": 155,
+  "method_control": {
+    "neural_median_presentation": 8.920339972180129,
+    "immune_median_presentation": 65.85671471983277,
+    "cohort_median_presentation": 22.617647232759563,
+    "proliferative_median_MKI67axis": 99.07615390033804,
+    "cohort_median_MKI67axis": 3.2573011399138876,
+    "n_cell_types_with_undefined_proliferation": 2,
+    "neural_below_cohort": true,
+    "immune_above_cohort": true,
+    "proliferative_above_cohort": true,
+    "passes": true
+  },
+  "sweep": [
+    {
+      "quantile": 0.1,
+      "presentation_cut": 3.83,
+      "n_R1_silence": 16,
+      "n_R2_andgate": 1,
+      "n_R3_plus_prolif": 1,
+      "pct_R1": 10.3,
+      "pct_R2": 0.6
+    },
+    {
+      "quantile": 0.15,
+      "presentation_cut": 6.18,
+      "n_R1_silence": 24,
+      "n_R2_andgate": 3,
+      "n_R3_plus_prolif": 2,
+      "pct_R1": 15.5,
+      "pct_R2": 1.9
+    },
+    {
+      "quantile": 0.2,
+      "presentation_cut": 8.22,
+      "n_R1_silence": 31,
+      "n_R2_andgate": 5,
+      "n_R3_plus_prolif": 2,
+      "pct_R1": 20.0,
+      "pct_R2": 3.2
+    },
+    {
+      "quantile": 0.25,
+      "presentation_cut": 9.57,
+      "n_R1_silence": 39,
+      "n_R2_andgate": 8,
+      "n_R3_plus_prolif": 4,
+      "pct_R1": 25.2,
+      "pct_R2": 5.2
+    },
+    {
+      "quantile": 0.3,
+      "presentation_cut": 12.09,
+      "n_R1_silence": 47,
+      "n_R2_andgate": 11,
+      "n_R3_plus_prolif": 6,
+      "pct_R1": 30.3,
+      "pct_R2": 7.1
+    },
+    {
+      "quantile": 0.4,
+      "presentation_cut": 16.72,
+      "n_R1_silence": 62,
+      "n_R2_andgate": 17,
+      "n_R3_plus_prolif": 9,
+      "pct_R1": 40.0,
+      "pct_R2": 11.0
+    },
+    {
+      "quantile": 0.5,
+      "presentation_cut": 22.62,
+      "n_R1_silence": 78,
+      "n_R2_andgate": 26,
+      "n_R3_plus_prolif": 13,
+      "pct_R1": 50.3,
+      "pct_R2": 16.8
+    }
+  ],
+  "bottom_quartile": {
+    "presentation_cut": 9.565372664017367,
+    "stress_cut_median": 4.3,
+    "n_R1_silence": 39,
+    "n_R2_andgate": 8,
+    "survivors": [
+      {
+        "cell_type": "early spermatids",
+        "presentation": 3.247304933545863,
+        "pres_rel_median": 0.144,
+        "stress_max": 6.0,
+        "stress_rel_median": 1.395,
+        "hla_e": 0.2,
+        "proliferation": 12.511626515910757,
+        "owner_categories": [
+          "immune-privileged"
+        ],
+        "hla_e_below_median": true
+      },
+      {
+        "cell_type": "differentiating spermatogonia",
+        "presentation": 4.588909056933698,
+        "pres_rel_median": 0.203,
+        "stress_max": 5.5,
+        "stress_rel_median": 1.279,
+        "hla_e": 0.2,
+        "proliferation": 102.16842033217195,
+        "owner_categories": [
+          "immune-privileged"
+        ],
+        "hla_e_below_median": true
+      },
+      {
+        "cell_type": "cardiomyocytes",
+        "presentation": 6.173493548476496,
+        "pres_rel_median": 0.273,
+        "stress_max": 6.1,
+        "stress_rel_median": 1.419,
+        "hla_e": 6.0,
+        "proliferation": 0.3301927248894627,
+        "owner_categories": [
+          "cardiomyocytes / muscle"
+        ],
+        "hla_e_below_median": true
+      },
+      {
+        "cell_type": "prostatic hillock cells",
+        "presentation": 6.263390809653837,
+        "pres_rel_median": 0.277,
+        "stress_max": 7.6,
+        "stress_rel_median": 1.767,
+        "hla_e": 13.3,
+        "proliferation": 1.7017283460460024,
+        "owner_categories": [],
+        "hla_e_below_median": false
+      },
+      {
+        "cell_type": "pancreatic acinar cells",
+        "presentation": 7.129254640708562,
+        "pres_rel_median": 0.315,
+        "stress_max": 13.4,
+        "stress_rel_median": 3.116,
+        "hla_e": 35.0,
+        "proliferation": 0.6164414002968976,
+        "owner_categories": [],
+        "hla_e_below_median": false
+      },
+      {
+        "cell_type": "esophageal basal cells",
+        "presentation": 8.464299244261072,
+        "pres_rel_median": 0.374,
+        "stress_max": 15.4,
+        "stress_rel_median": 3.581,
+        "hla_e": 9.3,
+        "proliferation": 124.17964587193323,
+        "owner_categories": [
+          "stem / progenitor"
+        ],
+        "hla_e_below_median": true
+      },
+      {
+        "cell_type": "alveolar cells type 2",
+        "presentation": 8.536367585046754,
+        "pres_rel_median": 0.377,
+        "stress_max": 5.3,
+        "stress_rel_median": 1.233,
+        "hla_e": 7.4,
+        "proliferation": 9.879514146148779,
+        "owner_categories": [],
+        "hla_e_below_median": true
+      },
+      {
+        "cell_type": "esophageal apical cells",
+        "presentation": 8.964058985701074,
+        "pres_rel_median": 0.396,
+        "stress_max": 38.5,
+        "stress_rel_median": 8.953,
+        "hla_e": 34.7,
+        "proliferation": 1.2765008597719816,
+        "owner_categories": [],
+        "hla_e_below_median": false
+      }
+    ]
+  },
+  "owner_worry_categories": {
+    "neurons": {
+      "n_cell_types_in_data": 9,
+      "n_silence_alone": 8,
+      "n_survive_AND_gate": 0,
+      "silence_alone": [
+        "brain excitatory neurons",
+        "brain inhibitory neurons",
+        "retinal ganglion cells",
+        "retinal amacrine cells",
+        "retinal bipolar cells",
+        "retinal horizontal cells",
+        "rod photoreceptor cells",
+        "cone photoreceptor cells"
+      ],
+      "survive_AND_gate": [],
+      "median_presentation_rel": 0.172
+    },
+    "glia / CNS support": {
+      "n_cell_types_in_data": 8,
+      "n_silence_alone": 1,
+      "n_survive_AND_gate": 0,
+      "silence_alone": [
+        "m\u00fcller glia"
+      ],
+      "survive_AND_gate": [],
+      "median_presentation_rel": 1.006
+    },
+    "hepatocytes": {
+      "n_cell_types_in_data": 2,
+      "n_silence_alone": 1,
+      "n_survive_AND_gate": 0,
+      "silence_alone": [
+        "hepatocytes"
+      ],
+      "survive_AND_gate": [],
+      "median_presentation_rel": 3.095
+    },
+    "cardiomyocytes / muscle": {
+      "n_cell_types_in_data": 3,
+      "n_silence_alone": 2,
+      "n_survive_AND_gate": 1,
+      "silence_alone": [
+        "cardiomyocytes",
+        "myonuclei"
+      ],
+      "survive_AND_gate": [
+        "cardiomyocytes"
+      ],
+      "median_presentation_rel": 0.273
+    },
+    "stem / progenitor": {
+      "n_cell_types_in_data": 14,
+      "n_silence_alone": 4,
+      "n_survive_AND_gate": 1,
+      "silence_alone": [
+        "pituitary stem cells",
+        "undifferentiated spermatogonia",
+        "esophageal basal cells",
+        "fibro-adipogenic progenitors"
+      ],
+      "survive_AND_gate": [
+        "esophageal basal cells"
+      ],
+      "median_presentation_rel": 0.839
+    },
+    "memory lymphocytes": {
+      "n_cell_types_in_data": 6,
+      "n_silence_alone": 0,
+      "n_survive_AND_gate": 0,
+      "silence_alone": [],
+      "survive_AND_gate": [],
+      "median_presentation_rel": 2.739
+    },
+    "immune-privileged": {
+      "n_cell_types_in_data": 12,
+      "n_silence_alone": 6,
+      "n_survive_AND_gate": 2,
+      "silence_alone": [
+        "early spermatids",
+        "late spermatids",
+        "differentiating spermatogonia",
+        "syncytiotrophoblasts",
+        "cytotrophoblasts",
+        "extravillous trophoblasts"
+      ],
+      "survive_AND_gate": [
+        "early spermatids",
+        "differentiating spermatogonia"
+      ],
+      "median_presentation_rel": 0.414
+    }
+  },
+  "verdict": {
+    "method_control_passes": true,
+    "bulk_andgate_share": 0.0185,
+    "singlecell_andgate_share": 0.0516,
+    "ratio": 2.787,
+    "irreplaceable_cell_types_surviving_andgate": [
+      "cardiomyocytes",
+      "differentiating spermatogonia",
+      "early spermatids",
+      "esophageal basal cells"
+    ],
+    "K3_sc_fires": true,
+    "verdict": "K3-sc-B FIRES"
+  },
+  "bulk_reference_sim12": {
+    "n_sites": 54,
+    "n_R1_silence": 14,
+    "n_R2_andgate": 1,
+    "r2_survivor": "Testis"
+  }
+}

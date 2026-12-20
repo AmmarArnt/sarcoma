@@ -26,7 +26,7 @@ This supersedes earlier session-level rules where they conflict. It is permanent
 
 ## The case
 
-Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like small round-cell sarcoma with **no confirmed fusion and an unresolved driver** (D4 phenocopy 0.386 > D1 cryptic CIC-DUX4 0.264). Older artifacts (`protocol-v1..v4`, `sims/01–09`, `docs/`, ADR-0001–0020) assumed canonical CIC-DUX4; read them through `CASE-BASELINE.md` §5, including the Directness re-weighting in §5a (no P0 anchor: CIC-DUX4-direct evidence is discounted to the D1+D2 posterior). Do not default to CIC-DUX4 biology, and do not claim the reverse either.
+Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like small round-cell sarcoma with **no confirmed fusion and an unresolved driver** (**D1 cryptic CIC-DUX4 0.311 ≈ D4 phenocopy 0.306, overlapping CIs** — Sim 13 superseded the earlier 0.386 > 0.264). Older artifacts (`protocol-v1..v4`, `sims/01–09`, `docs/`, ADR-0001–0020) assumed canonical CIC-DUX4; read them through `CASE-BASELINE.md` §5, including the Directness re-weighting in §5a (no P0 anchor: CIC-DUX4-direct evidence is discounted to the D1+D2 posterior). Do not default to CIC-DUX4 biology, and do not claim the reverse either.
 
 ## Inputs and setup
 

@@ -294,3 +294,49 @@ pediatric PMID 25307519 + 20582972; H-1PV-in-Ewing PMC6024310; Halassy *Vaccines
 
 *Decision record:* [ADR-0019](../docs/adr/0019-oncolytic-virotherapy-m4-deepdive.md) (issue #11 follow-up).
 **Research simulation / hypothesis generation only. Not medical advice.**
+
+---
+
+## ⚠ Dated correction — 2026-12-20 (night 4 of the nightly research lane)
+
+**This block corrects the RP1 rows and the §3 framing above. The body is left as written** (the
+repo does not retro-edit; this note is the amendment).
+
+**RP1 is an approved drug.** Re-verified 2026-12-20 against **two primary FDA surfaces**, which is what
+nights 1 and 3 said had to happen before the status entered any protocol version:
+
+- FDA **CBER** product page `https://www.fda.gov/vaccines-blood-biologics/tudriqev` — approval date
+  **August 6, 2026**, and the product is listed on the CBER *Approved Cellular and Gene Therapy
+  Products* page.
+- **openFDA SPL** `search=openfda.brand_name:"TUDRIQEV"` → **BLA 125827**, generic
+  `VUSOLIMOGENE ODERPAREPVEC-WTPG`, Replimune Inc., route **intratumoral**, label effective
+  **2026-08-17**, **accelerated approval** based on ORR and duration of response, continued approval
+  contingent on a confirmatory trial.
+
+**So the table's "FDA rejected twice … access route closed" is obsolete, and §3's "cautionary headline"
+needs reading as history rather than as current status.** The two CRLs happened; the third submission
+succeeded. The attrition-reason call was right and is worth noting as a hit: it was logged
+**R2 (trial-design/efficacy), explicitly not R1 (target invalidated)** — "the *modality* is not
+refuted" — and the modality went on to be approved.
+
+**But read the scope limit before treating this as access.** The indication is **unresectable advanced
+cutaneous melanoma, in combination with nivolumab, after progression on a PD-1-blocking regimen**.
+There is **no sarcoma indication**. Feasibility band **F2-US**, off-label for sarcoma.
+
+**One mechanistic detail from the label that this layer should have carried and did not.** TUDRIQEV
+deletes **ICP47** as well as ICP34.5. ICP47 is HSV-1's **TAP inhibitor** — the viral protein that blocks
+peptide loading onto MHC class I. A ΔICP47 backbone therefore **does not suppress antigen presentation
+in the cells it infects**, which is directly on the axis this layer cares about: an OV used as an
+artificial danger-signal generator should not simultaneously switch off the presentation machinery the
+danger signal is meant to recruit. **Note that OH2 (row above) is also ΔICP34.5/ΔICP47** — the table
+records that for OH2 and not for RP1, which is the inconsistency this note fixes. Whether ΔICP47 matters
+*quantitatively* in a tumour is untested here and stays `Mechanistic`.
+
+**Registry gotcha, now recorded in `docs/09-verification-sources.md`:** Drugs@FDA is the **wrong**
+registry for this product. BLA 125xxx is a CBER therapeutic biologic and returns `NOT_FOUND` from
+`api.fda.gov/drug/drugsfda` and from `accessdata.fda.gov/scripts/cder/daf/?ApplNo=125827` — which looks
+exactly like "not approved" and is not. The night-3 handoff's instruction to "re-verify against
+Drugs@FDA" would have produced a false negative if followed literally.
+
+*Research simulation / hypothesis generation only. Not medical advice. Regulatory status is perishable
+— re-verify before any external use.*

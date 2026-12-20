@@ -1,0 +1,34 @@
+model	label	text	confidence	start	end
+protein_detection_pubmed	protein	HLA-A	0.818	0	5
+protein_detection_pubmed	protein	HLA-B	0.838	7	12
+protein_detection_pubmed	protein	HLA-C	0.936	14	19
+protein_detection_pubmed	protein	B2M	0.939	21	24
+protein_detection_pubmed	protein	TAP1	0.935	26	30
+protein_detection_pubmed	protein	TAP2	0.935	32	36
+protein_detection_pubmed	protein	NLRC5	0.941	38	43
+protein_detection_pubmed	protein	HLA-E	0.937	45	50
+protein_detection_pubmed	protein	MICA	0.935	52	56
+protein_detection_pubmed	protein	MICB	0.929	58	62
+protein_detection_pubmed	protein	ULBP1	0.936	64	69
+protein_detection_pubmed	protein	ULBP2	0.936	71	76
+protein_detection_pubmed	protein	ULBP3	0.942	78	83
+protein_detection_pubmed	protein	RAET1E	0.941	85	91
+protein_detection_pubmed	protein	RAET1G	0.942	93	99
+protein_detection_pubmed	protein	PVR	0.929	101	104
+protein_detection_pubmed	protein	NECTIN2	0.938	106	113
+protein_detection_pubmed	protein	MKI67	0.938	115	120
+protein_detection_pubmed	protein	TOP2A	0.936	122	127
+protein_detection_pubmed	protein	CCNB1	0.937	129	134
+protein_detection_pubmed	protein	NKG2D	0.932	183	188
+protein_detection_pubmed	protein	CIC-DUX4	0.906	298	306
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.958	283	296
+disease_detection_superclinical	DISEASE	sarcoma	0.941	307	314
+anatomy_detection_electramed	Anatomy	natural killer cell	0.952	136	155
+anatomy_detection_electramed	Anatomy	NKG2D	0.851	183	188
+anatomy_detection_electramed	Anatomy	cardiomyocyte	0.909	190	203
+anatomy_detection_electramed	Anatomy	hepatocyte	0.959	205	215
+anatomy_detection_electramed	Anatomy	spermatogonia	0.948	217	230
+anatomy_detection_electramed	Anatomy	hematopoietic stem cell	0.955	232	255
+anatomy_detection_electramed	Anatomy	mesenchymal stromal cell	0.960	257	281
+anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.963	283	296
+anatomy_detection_electramed	Anatomy	CIC-DUX4 sarcoma	0.957	298	314
