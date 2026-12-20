@@ -58,3 +58,13 @@ correction banner. It is **not rewritten** — it is the record of what was conc
 anchors. Its model *structure*, its cell-state result and its intervention logic all stand.
 
 All results are research-simulation hypotheses, not medical advice.
+
+---
+
+## Sim 14 (night 4 of the nightly research lane, 2026-12-20)
+
+| Sim | Question | Data | Headline result | Kill criterion |
+|---|---|---|---|---|
+| **14 — `14-ezh2-slfn11-chromatin-axis/`** | Does the **EZH2/PRC2 → SLFN11** axis — Era B's one mechanism spine that cleared the ADR-0020 gate (Gardner, **PMID 28196596**, established in **SCLC**) — transfer to the round-cell sarcoma family? | **DepMap 24Q4 Public** (figshare 27993248; `Model.csv` + `CRISPRGeneEffect.csv` reproduce Sim 02's sha256 exactly), **GDSC release 8.5** (425,826 measurements × 717 lines after the join), **ENCODE GRCh38 replicated peaks** for A673 (H3K27me3/H3K4me3/H3K27ac) and SK-N-MC, **Ensembl REST** GRCh38 coordinates. Hashes + recorded download failures in `MANIFEST.md` | **The axis is driver-contingent, and on the Ewing-like branch there is nothing to de-repress.** Ewing lines are SLFN11-**high** (median 6.51, **97.7th** pan-cancer percentile — above SCLC's 65.7), A673's *SLFN11* carries H3K4me3 0.865 / H3K27ac 0.663 and **zero H3K27me3**, and *SLFN11* knockout gives these lines a **fitness gain** (+0.170 vs −0.024, p = 6.8 × 10⁻¹⁰). The three CIC-DUX4 lines are SLFN11-**null** (0.28 median) — gene-specific, **not** an interferon-tone artefact and **not** a block silencing (SLFN12 is *higher*). **Unanticipated positive: H3K27me3 selectively marks *HLA-B*** — the lowest-expressed class-I gene in A673 — with *TAP1* and *ULBP1* bivalent: the repo's first **direct chromatin** evidence for the V3 → V4 MHC-I-priming bridge. **K-D is NOT TESTABLE:** 97–100% of GDSC lines never reach IC50 for any alkylator, and **cyclophosphamide — a prodrug that cannot act in vitro — still returns q = 1.7 × 10⁻⁴ with an opposite-signed AUC correlation**, which calibrates the temozolomide "hit" as extrapolation artefact | Four pre-registered in the script docstring. **K-A does not fire** (but splits on the driver); **K-B FIRES** — 0/27 round-cell lines are EZH2-dependent and PRC2 dependency is unrelated to SLFN11 expression pan-cancer (ρ ≤ +0.046); **K-C UNINFORMATIVE by construction** — the only round-cell line with H3K27me3 is on the SLFN11-high side; **K-D NOT TESTABLE**, reported as a data gap rather than a negative. Method control (SLFN11 → TOP1/PARP) replicates 5/5 and 9/9 |
+
+All results are research-simulation hypotheses, not medical advice.
