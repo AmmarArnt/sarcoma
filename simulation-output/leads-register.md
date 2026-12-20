@@ -68,6 +68,13 @@ itself is the finding to record.
 | **L-W1-B-vs-A** | Arm B-target **beats** Arm A under effector turnover | **3** (2026-12-19) | **0.75**. Basis: direct model result — at 5 encounters/day, Arm A falls **1.000 → 0.037** as effectors go 1 → 300, while Arm B-target is **unchanged at 1.000**. Robust across the grid; contact statistics are literature-*informed* ranges, not measurements. | `Theoretical` | n/a — first night | the two arms do not come apart on any physiologically plausible condition | `EXPLORING` — **direction only**, not a probability for this patient |
 | **L-W1-K3** | **An AND-gate (missing-self AND stress ligand) is NECESSARY — silence alone is not safe** | **3** (2026-12-19) | **0.90**. Basis: **real GTEx v8 data**, 54 normal tissue sites — silence alone flags **14/54** normal tissues (CNS-dominated); the AND-gate reduces this to **1/54**. | `Mechanistic` (real expression data, normal tissue) | n/a — first night | no second signal separates a silent tumour cell from a silent normal cell | `EXPLORING` — the night's **positive** result |
 | **L-W1-K3-suff** | The AND-gate is **SUFFICIENT** for safety | **3** (2026-12-19) | **0.25**. Basis: the GTEx test is **bulk tissue** and structurally cannot see an MHC-I-low sub-population inside an MHC-I-adequate tissue — i.e. it cannot see the stem-cell-niche worry at all. It can rule a problem **in**, not **out**. Residual false positive: **testis**, with **no HLA-E brake** (HLA-E rank 53/54). | `Mechanistic`, with a resolution limitation | n/a — first night | single-cell data show MHC-I-low / stress-high normal sub-populations | `EXPLORING` — **next night: re-run at single-cell resolution** |
+| **L-W1-K3** | **An AND-gate (missing-self AND stress ligand) is NECESSARY — silence alone is not safe** | **4** (2026-12-20) | **0.92**, up from 0.90. Basis: reproduced on **independent data at higher resolution** — HPA single-cell consensus, 155 normal cell types: silence alone flags **39/155**, including **8 of 9** neural cell types. Two datasets, two resolutions, same direction. | `Mechanistic` (real human expression, normal cell types) | **YES — data** (HPA single-cell vs GTEx bulk: different source, assay and resolution) **and direction** (run as a falsification attempt) | no second signal separates a silent tumour cell from a silent normal cell | **`CORROBORATED`** — 2 independent nights, same direction, high confidence. **Still not `OWNER-READY`** (needs a 3rd) |
+| **L-W1-K3-suff** | The AND-gate is **SUFFICIENT** for safety | **4** (2026-12-20) | **0.10**, down from 0.25. Basis: **K3-sc-B fired on both halves.** AND-gate false-positive share **1/54 = 1.9% (bulk) → 8/155 = 5.2% (single-cell) = 2.79×**, monotone across the whole stringency sweep; and **cardiomyocytes** (presentation 0.27× median, stress 1.42×, **HLA-E below median**) plus **esophageal basal cells** (a stem/progenitor compartment) sit in the attacked quadrant. Residual 0.10 is for protein-level or per-tissue data reversing the cardiomyocyte call. | `Mechanistic`, resolution limitation now **removed** rather than carried | **YES — data and direction** (as above) | single-cell data show MHC-I-low / stress-high normal sub-populations — **this is what fired** | **`KILLED`** — the stated kill criterion fired on the one move the register named. Keep the row. |
+| **L-W1-K3-rescue** | The AND-gate **does** rescue the owner's three first-named worries | **4** (2026-12-20) | **0.80**. Basis: at the matched cut the gate spares **8/8** silence-flagged neural cell types, **1/1** flagged hepatocyte population and **6/6** memory-lymphocyte types. Direction agrees with Sim 12's CNS finding from different data. | `Mechanistic` | n/a — first night of this sub-claim | the gate fails to rescue neurons, hepatocytes or memory lymphocytes | `EXPLORING` — the **positive** half of a night that killed the headline |
+| **L-V3-SLFN11** | **The EZH2/PRC2 → SLFN11 spine transfers from SCLC to the round-cell family** | **4** (2026-12-20) | **0.20** that it transfers as a *therapeutic lever* on the Ewing-like branch — i.e. **0.80 that it does not**. Basis: three agreeing readouts in Sim 14 — Ewing lines are SLFN11-**high** (median 6.51 log2 TPM+1, **97.7th** pan-cancer percentile, *above* SCLC's 65.7); A673's *SLFN11* carries H3K4me3 0.865 / H3K27ac 0.663 and **zero H3K27me3**; and *SLFN11* knockout gives round-cell lines a **fitness gain** (+0.170 vs −0.024, p = 6.8 × 10⁻¹⁰). There is nothing at this locus for an EZH2 inhibitor to de-repress. | `Preclinical-Cell` / `Mechanistic` (chromatin) | n/a — first night of the lead | SLFN11 absent, or no H3K27me3 gain over the locus in available sarcoma data (the register's own stated criterion) — **the second half fired, the first did not** | **`KILLED` on the Ewing-like branch**, open on the CIC-DUX4 branch |
+| **L-V3-PRC2dep** | PRC2 is a **dependency** node in round-cell sarcoma | **4** (2026-12-20) | **0.10**. Basis: **0 / 27** round-cell lines are EZH2-dependent (mean gene effect **+0.010** vs pan-cancer −0.088); EED and EZH1 likewise; PRC2 dependency is unrelated to SLFN11 expression pan-cancer (Spearman ≤ +0.046, n = 1,103). | `Preclinical-Cell` (DepMap 24Q4 Chronos) | n/a — first night | PRC2 gene effect indistinguishable from pan-cancer **and** no SLFN11 relationship — **K-B fired** | **`KILLED`** as a *dependency* claim. Does **not** kill a de-repression rationale, which is a different question. |
+| **L-V34-HLAB** | **H3K27me3 selectively marks *HLA-B* in a round-cell sarcoma line** — direct chromatin support for the V3 → V4 MHC-I-priming bridge | **4** (2026-12-20) | **0.60**. Basis: ENCODE A673 replicated peaks — HLA-B promoter H3K27me3 **0.588** / body 0.652 with **zero** H3K4me3 and **zero** H3K27ac, while HLA-A and HLA-C carry active marks and no H3K27me3; *TAP1* and *ULBP1* promoters are **bivalent**. Corroborated by HLA-B being that line's lowest class-I transcript (35.6th pct vs 66.2 / 58.9). **One line, one experiment** — that is what caps this at 0.60. | `Mechanistic` | n/a — first night, and **unanticipated** (the panel was carried as a control) | H3K27me3 absent from all class-I genes, or present on all three equally (which would make it a locus-level artefact, not allele-selective) | `EXPLORING` — **needs a second line with H3K27me3; A673 is the only round-cell line in ENCODE that has it** |
+| **L-V4-FHV1** | **FH-V.1 — SLFN11 predicts sensitivity to ALKYLATORS**, the class that actually worked in this patient | **4** (2026-12-20) | **no confidence assignable — NOT TESTABLE in GDSC.** Basis: 97–100% of lines never reach IC50 for any of the three alkylators screened (median AUC ≥ 0.97), two of three are hepatic prodrugs, and **ifosfamide is absent**. The decisive control: **cyclophosphamide, which cannot act in a plate, still returns q = 1.7 × 10⁻⁴ — with an opposite-signed AUC correlation.** The positive control (TOP1 5/5, PARP 9/9) replicates, so this is a data limit, not a pipeline limit. | — (no tier: no claim made) | n/a | no alkylator association **while the assays have adequate dynamic range** — the adequacy condition failed, so the criterion could not be evaluated | **`STALLED`** on data access — blocked on **PRISM Repurposing** (melphalan / bendamustine / carmustine), which `depmap.org` serves only behind JS bot verification |
 
 > **L-W1 night-3 summary.** Arm A as natural biology is **killed** (K0(a) fired on three independent
 > lines). Arm B is **stalled** above the synapse timescale. **K3 did not fire at tissue resolution** and
@@ -81,6 +88,25 @@ itself is the finding to record.
 > is *cumulative* rather than *continuous* and fires slightly more often than the counter under sparseness
 > (0.611 vs 0.518). Effector turnover is the only genuine discriminator. Recorded here so it is not
 > carried forward uncorrected.
+
+> **L-W1 night-4 summary (2026-12-20).** The register named one move that could shift
+> `L-W1-K3-suff` off 0.25 — re-run K3 at single-cell resolution — and that move was made.
+> **It fired the kill criterion rather than lifting the confidence.** `L-W1-K3-suff` 0.25 → **0.10**;
+> the AND-gate's false-positive share goes **1.9% (bulk) → 5.2% (single-cell), 2.79×**, and
+> **cardiomyocytes** and **esophageal basal cells** — a stem/progenitor compartment — sit in the
+> attacked quadrant with HLA-E low. **Both L-W1 arms therefore fail on discrimination**, which the
+> night-3 brief pre-registered as the consequence of K3 firing. **The necessity result went the other
+> way and is now `CORROBORATED`** across two independent nights (`L-W1-K3` 0.90 → 0.92), and the gate
+> demonstrably rescues the owner's three first-named worries — neurons 8/8, hepatocytes 1/1, memory
+> lymphocytes 6/6. **K1 is still unresolved and still gates the frame.**
+> Full write-up: `sims/15-lw1-k3-singlecell/RESULTS.md`.
+>
+> **Night-4 V3 summary.** The register's "best candidate for night 4's main simulation" — EZH2/PRC2 →
+> SLFN11 — was run as Sim 14 and **largely killed on the Ewing-like branch**, by its own stated kill
+> criterion, while opening a **driver contingency** the catalog did not carry: Ewing lines are
+> SLFN11-high with open, PRC2-free chromatin at the locus, and the three CIC-DUX4 lines are
+> SLFN11-null. An **unanticipated positive** came out of the same control panel (`L-V34-HLAB`).
+> Full write-up: `sims/14-ezh2-slfn11-chromatin-axis/RESULTS.md`.
 
 **Do not backfill this table from earlier nights' artifacts.** Nights 1 (2026-12-18) and 2 (2026-12-19)
 were verification, triage and governance work — they ran no in-silico simulation and produced no lead with
@@ -290,6 +316,8 @@ stands. **K1 (does the watchdog engage at all) remains unresolved and gates the 
 needs immune-infiltrate data on this tumour, which does not exist, so it is not advanceable in silico and
 should be stated as such rather than modelled around.
 
+---
+
 ### The other candidate leads, re-prioritised after night 3
 
 | Candidate | Change after night 3 |
@@ -299,6 +327,51 @@ should be stated as such rather than modelled around.
 | **Persister / GPX4 ferroptosis** | Unchanged. |
 | **BCOR-altered therapeutics** | **Examined on night 3; its kill criterion largely fired** → `bcor-altered-therapeutics-2026-12.md`. What survives is one narrow, cheap experiment: separate the **BCOR** contribution from the **PTCH1** confound on the SHH/vismodegib node (BCOR-altered, PTCH1-wild-type lines). Do that before advancing it past `EXPLORING`. |
 | **SLFN11 alkylator-axis gap** | **Unchanged and now more important** — Sim 13 did nothing to it, and it remains the sharpest objection to the §4 spine *for this patient*, since every cited SLFN11 result is TOP1/PARP/platinum and alkylators are what actually worked. |
+
+> Kept verbatim as the night-3 record. **Night 4's re-prioritisation is below, not in place of it** —
+> the whole point of this file is that the history is the deliverable.
+
+## Register status as of night 4 (2026-12-20) — where tomorrow picks up
+
+**13 rows, 7 added tonight.** Night 4 is the first night with a **`CORROBORATED`** row and the first
+with multiple kills in a single session.
+
+| Status | Rows |
+|---|---|
+| `CORROBORATED` (≥2 independent nights) | **`L-W1-K3`** — AND-gate **necessity**, 0.90 → 0.92 |
+| `KILLED` | `L-W1-A` (n3) · **`L-W1-K3-suff`** (n4) · **`L-V3-SLFN11`**, Ewing-like branch (n4) · **`L-V3-PRC2dep`** (n4) |
+| `STALLED` | `L-W1-B` (above the synapse timescale) · **`L-V4-FHV1`** (blocked on PRISM access) |
+| `EXPLORING` | `L-W1-A-eng` · `L-W1-B-vs-A` · **`L-W1-K3-rescue`** · **`L-V34-HLAB`** |
+| `OWNER-READY` | **none** |
+
+**Nothing may go to the owner.** `L-W1-K3` is the only row with two independent nights and the ladder
+requires three. The three kills are *results* and may be written up in the repo, but they are not
+promotions and must not be presented as a recommendation of any kind.
+
+### What a third independent night on `L-W1-K3` would have to change
+
+Nights 3 (GTEx bulk, 54 sites) and 4 (HPA single-cell, 155 cell types) are independent on **data** and,
+for night 4, also on **direction**. A third night must differ again. The open axes:
+
+| Axis | The specific move | Why it is not a repeat |
+|---|---|---|
+| **Data** | A third expression source at cell-type resolution — **CZI CELLxGENE Census** or **Tabula Sapiens** (the API responded HTTP 200 in this session's egress probe) — ideally **cell type *within* tissue**, which the HPA per-tissue table could not supply (it 404'd) | different cohort and, critically, removes the cross-tissue pooling that makes night 4 still optimistic |
+| **Method** | Score **protein-level** MHC-I instead of transcript — HPA immunohistochemistry, or a surface-proteomics resource | the standing caveat on both nights is that transcript ≠ surface presentation; this is the one move that addresses it rather than restating it |
+| **Assumption** | Add the inhibitory inputs the two-signal model omits — **KIR–HLA allotype**, **NKG2A–HLA-E as an explicit NOT-gate**, **SIRPα–CD47** — and re-ask whether the surviving cell types are still attacked | a different null model, not a different dataset. Note HLA-E is **below median in 5 of the 8 survivors**, so an HLA-E NOT-gate is predicted *not* to rescue them — which makes this a real test with a predicted failure |
+
+**Do not re-log `L-W1-K3-suff` as a further night unless protein-level or per-tissue data appear.** It
+is `KILLED` and the row stands.
+
+### The other candidate leads, re-prioritised after night 4
+
+| Candidate | Change after night 4 |
+|---|---|
+| **p300/CBP catalytic vs bromodomain** | Unchanged from the night-3 note: largely closed, in the catalog's favour, with an imprecision left to fix. Sim 14 carried *EP300* and *CREBBP* in its chromatin panel incidentally — both are active loci in A673, which neither supports nor undercuts the node. |
+| ~~**EZH2/PRC2 → SLFN11**~~ | **RUN on night 4 → `L-V3-SLFN11`, `L-V3-PRC2dep`, `L-V34-HLAB`.** Killed as a lever on the Ewing-like branch; **open and untested on the CIC-DUX4 branch**, where SLFN11 *is* off. The blocker is concrete and nameable: **no CIC-DUX4 line has any histone ChIP-seq in ENCODE, and DepMap 24Q4 Public carries no methylation matrix**, so neither the PRC2 nor the DNA-methylation explanation can be tested. First move for a future night: a **GEO sweep for CIC-DUX4 ChIP-seq** — `sims/00-INDEX.md` already names **GSE248040** (2024 CIC-DUX4 ChIP-seq) as an unmined resource. |
+| **Persister / GPX4 ferroptosis** | Unchanged — not touched on night 4. *GPX4* is an active, H3K27me3-free locus in A673 (incidental, from Sim 14's panel). |
+| **BCOR-altered therapeutics** | Night 4 attempted the one surviving cheap experiment — separating **BCOR** from the **PTCH1** confound on the SHH/vismodegib node. See `L-FH-BCOR2` below if a row exists; otherwise see `sims/16-bcor-ptch1-shh/RESULTS.md`. |
+| **SLFN11 alkylator-axis gap (FH-V.1)** | **Promoted into the register as `L-V4-FHV1` and immediately `STALLED`.** It is **not refuted** — it is **not testable in GDSC**, and night 4 established why. Any future "no alkylator association" claim built on GDSC should be rejected on the cyclophosphamide control alone. |
+| **NEW — the driver-contingency of the V3/V4 reads** | Sim 14 §5 shows both round-cell branches are **MHC-I-reduced relative to pan-cancer, graded by driver** (Ewing HLA-A 7.81 / CIC-DUX4 2.76 vs pan 8.57). That strengthens V4's missing-self framing across the family and makes it *more* apt on the CIC-DUX4 branch — the opposite direction to the V3 SLFN11 contingency. **Worth a row once a second dataset confirms it; n = 3 CIC-DUX4 lines is not enough.** |
 
 ---
 
