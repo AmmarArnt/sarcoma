@@ -39,6 +39,139 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 5 — 2026-12-21
+
+**No new input** — archive.org returned nothing mentioning sarcoma in the last 24 hours. Network egress
+re-verified at session start: NCBI E-utilities, ClinicalTrials.gov v2, UniProt, HuggingFace, GEO (FTP-over-
+HTTPS **and** `acc.cgi`), Ensembl, ENCODE, Protein Atlas, openFDA, figshare, `cog.sanger.ac.uk` → **200**;
+**`api.cellxgene.cziscience.com` read-timed-out at session start but answered 200 later the same night**;
+**EU CTIS 403**; WHO ICTRP root 200 but its API path **404**. Grounding runnable (`--check` exit 0).
+
+**Numbering taken from `origin/main` after `git fetch`** (the night-3 lesson, now applied without incident):
+sims **17 / 18 / 19**, ADR **0026** — and unlike night 4, **one was written**. The lane branch was
+byte-identical to `main` after PR #45's squash-merge (`git diff origin/main HEAD` empty, checked **before**
+force-pushing), so it was reset onto `origin/main` and force-pushed with `--force-with-lease`.
+
+**Ten commits on `AmmarArnt/nightly-research`, PR opened against `main`, NOT merged by me.** The owner's
+2026-12-20 instruction to the coordinator is that my PRs may be merged automatically after review — **I
+still do not merge my own work.**
+
+### The one thing to read if you read nothing else
+
+**The register has its first `OWNER-READY` row, and it is a negative result.** `L-W1-K3` — *an AND-gate is
+necessary; MHC-I silence alone is not safe* — cleared the three-night gate: GTEx bulk tissue (n3) → HPA
+single-cell transcript (n4) → **HPA immunohistochemistry at protein level and cell-type-within-tissue
+resolution (n5)**, 0.90 → 0.92 → **0.95**, same direction, method control passing each night. At protein
+level silence alone flags **17/50 = 34%** of normal cell-type pairs — *more* than either transcript night —
+and 21–44% across all nine sweep settings.
+
+**Three cautions are mandatory (ADR-0026) and must travel with it:** it is a **design constraint, not a
+therapeutic lead and nothing to act on**; **K1 still gates the whole L-W1 frame** (third night running);
+and **nights 4 and 5 share HPA as provider** — independent on assay, correlated on source. **I have not
+sent it to the owner.** Promotion makes a row eligible; the owner decides.
+
+**The second thing:** night 4 was wrong that BCOR::CCNB3 expression data does not exist. **GSE34800 — ten
+fusion-annotated primary tumours — has been public since 2012.** Night 4 searched genotype matrices and not
+GEO. That produced ADR-0026's first rule and, on the data itself, a kill.
+
+### What was done
+
+1. **Sim 17 — `L-V34-HLAB` night 2** (`sims/17-hlab-ezh2i-perturbation/`), the night's main simulation and
+   the move the register named: *a different data layer, not a second cell-line ChIP track.*
+2. **Sim 18 — `L-W1-K3` night 3 at protein level** (`sims/18-lw1-k3-protein-notgates/`), on two of the
+   three axes the register listed, plus the NOT-gates.
+3. **Sim 19 — the BCOR::CCNB3 stall lifted** (`sims/19-bcor-ccnb3-shh-premise/`).
+4. **Lane B Addendum D** — five of the nine remaining lanes closed; **four still open**; the file stays
+   `PARTIAL`.
+5. **Registers maintained in the same changes**: `leads-register.md` (10 rows + night-5 section),
+   `findings-ranking.md` (group **G**, 16 rows), `sims/00-INDEX.md`.
+6. **The CD44-high persister bias is now annotated CENTRALLY** at the top of `findings-ranking.md`
+   (night-4 next-step 5, closed) — naming which row families it applies to and which it does not.
+7. **ADR-0026** + propagation into `CLAUDE.md` §0, the register's usage section, and the README.
+
+### Results, with their kill criteria
+
+| Sim | Pre-registered criterion | Outcome |
+|---|---|---|
+| 17 | **K-H2 drug-action control** (evaluated **first**) | **PASSES** — 8/14 canonical PRC2 targets up > 0.5 log2 in both lines, housekeeping flat. So K-H1 was *evaluable*. |
+| 17 | **K-H1 allele-selectivity** | **Does not fire.** Tazemetostat raises *HLA-B* **+1.15 (RDES, p = 4.1 × 10⁻⁴)** / **+3.54 (SKES1, p = 0.029)** vs *HLA-A* +0.16 / +0.47 (both ns). |
+| 17 | **K-H3 / K-H4 orthogonal assay + locus artefact** | **Neither fires.** Independent-lab CUT&RUN: *HLA-B* H3K27me3 **0.672**, *HLA-A* **0.000**, *HLA-C* 0.086; *HOXA9* 1.000, *ACTB*/*GAPDH*/*B2M* 0.000. |
+| 17 | **K-H5 pharmacological specificity** | **Does not fire, partially wounds** — entinostat alone gives +0.37 / +0.83 vs tazemetostat's +1.15 / +3.54. |
+| 18 | **METHOD CONTROL** | **Passes**, and **excludes *ULBP2*** for zero dynamic range (`Not detected` 76/76). |
+| 18 | **K3-pr-B necessity kill** | **Does not fire** — 34% silence-flagged at protein level, 21–44% across the sweep. |
+| 18 | **K3-pr-C sufficiency re-test** | **Kill stands, on a new basis.** The two night-4 types don't replicate; **neurons are attacked at every non-empty setting**. |
+| 18 | **K3-pr-D NOT-gates** | **FIRES — and it was predicted on night 4.** HLA-E 0/1, CD47 0/1. |
+| 19 | **K-BC1 entity control** | **PASSES decisively** — *CCNB3* +9.78, *NKX2-2* −9.25, both complete separation. |
+| 19 | **K-BC2 premise kill** | **Does not fire as written** — *PTCH1* +3.65, *GLI2* +3.16, *GLI3* +3.51. Which is why Part C exists. |
+| 19 | **Part C — the competing explanation** | **Wins.** 8/24 non-hedgehog Polycomb targets rise just as hard, effect sizes indistinguishable (**p = 0.60**); *GLI1* ns; **ligands and *SMO* flat**. Vismodegib acts at SMO. **STALLED → KILLED.** |
+
+### Honest limitations of tonight's work
+
+- **Sim 17 is the first night in this lane where NO pre-registered criterion fired on the main lead.** That
+  is exactly when a write-up overstates, so its red-team section is its longest, and **`L-V34-HLAB-spec`
+  was opened and immediately killed** rather than letting the narrow framing stand. The effect is
+  **module-wide, not allele-specific**: *TAP1*/*TAP2*/*PSMB8/9*/*NLRC5* rise as much while carrying **no
+  H3K27me3**, so that arm is **indirect**.
+- **Two of tonight's sims disagree**, and it is recorded in the same change as both: Sim 17 finds *HLA-B*
+  the lowest class-I transcript in cell lines; **Sim 19 finds *HLA-C* lowest in 8/14 CIC-DUX4 and 5/10
+  BCOR-CCNB3 *primary tumours***. **Primary-tumour data wins**; that sub-claim drops 0.35 → **0.20**.
+  Sim 17's chromatin and perturbation results survive it.
+- **Baseline headroom explains much of Sim 17's RDES half** — panel slope −0.145 (r = −0.57), *HLA-B*
+  residual only **z = +0.95** there vs +2.54 in SKES1. **SKES1 carries that result.**
+- **Sim 17 Part B is A673 again.** Independent on assay, lab and peak caller — **not on the cell line.**
+- **My own K3-pr-C threshold was badly specified** (1/50 = 2.00% against a 1/54 = 1.9% bar; different
+  denominators, both "one cell type"). Recorded rather than rounded into compliance.
+- **Sim 19 applies no multiple-testing correction** across ~64 tests, and with n = 10 vs 4 **p = 0.0020 is
+  the floor** — every "p = 0.0020" means complete separation, not a precise probability.
+- **A deletion can masquerade as an unmarked locus**: *CDKN2A* reads zero for all three marks in A673
+  because it is **deleted** there, so Sim 17's chromatin classes are only as good as that line's
+  copy-number state, which was not screened.
+- **Everything in Sim 17 is transcript; everything in Sim 18 is ordinal IHC.** Neither measures
+  peptide–MHC at the surface.
+
+### Next steps, in priority order
+
+1. **Install a bigWig reader (`pyBigWig` or `deeptools`). This is the single highest-value action open to
+   the lane.** `GSE176400` holds **18 Ewing cell lines with histone marks** and is bigWig-only; it is the
+   only resource that would give `L-V34-HLAB` a cell line other than A673 — the one axis that has not moved
+   across two nights. Four other Ewing chromatin series are blocked for the same reason.
+2. **Knock *NLRC5* down in silico and test whether the *TAP1*/*PSMB9* arm collapses while *HLA-B* does
+   not.** `L-V34-NLRC5` is the night's clearest new candidate: it moved in **both** of tonight's
+   perturbations (tazemetostat in Ewing, CIC-DUX4 shRNA in IB120), it is the most suppressed presentation
+   node in both cohorts, and **nothing in the repo has examined it.**
+3. **`L-V34-HLAB-fn` needs a CIC-DUX4 line or a primary-tumour EZH2i series.** Both of tonight's lines are
+   EWSR1::FLI1 (**P1**; this case has **no P0 anchor**). **`GSE248040` is still unmined** and is named in
+   `sims/00-INDEX.md` as the CIC-DUX4 ChIP-seq resource.
+4. **A fourth night on `L-W1-K3` must use a NON-HPA source** — CZI CELLxGENE Census answered 200 late in
+   the session, but `cellxgene-census` is not installed. This is the only move that breaks the provider
+   correlation.
+5. **`L-D1-MHCI` needs one more independent cohort** — ideally protein or methylation rather than array
+   transcript — and it promotes. Two datasets already agree.
+6. **`K1` is still unresolved and still gates the whole L-W1 frame.** Third night of saying so. It needs
+   immune-infiltrate data on *this* tumour, which does not exist. **Say so; do not model around it.**
+7. **The protocol-v5 question remains the owner's** (ADR-0020, unchanged). Tonight **strengthens** the case
+   — Lane B is now five lanes further on, the EZH2 node has a clinical-stage class behind it, and the
+   catalog's BCOR/SHH node is resolved — but **do not write it unprompted.**
+8. **Four Lane-B lanes are still unchecked**: host-biology, mRNA, **M7 regional hyperthermia** (which has a
+   positive phase-3 STS RCT and has never been re-verified), and the condensate frontier.
+
+### Open threads
+
+- **Blocked, with the block named** (ADR-0026 discipline): **bigWig reader** (five Ewing chromatin series) ·
+  **PRISM Repurposing** behind `depmap.org`'s JS bot gate (`L-V4-FHV1`) · **EU CTIS 403** · **WHO ICTRP
+  endpoint not found — a tooling failure, probably fixable, not an unavailability** · **`cellxgene-census`
+  not installed** · **`GSE248040` unmined** · HPA's single-cell **per-tissue** table still 404s (the file
+  cached in `sims/15-.../data/` is verified **not a valid zip**).
+- **Perishable and re-verified tonight — do not carry unchecked:** `zeprumetostat` is an **approved**
+  (China, conditional, Aug 2025, r/r PTCL) oral **EZH2 inhibitor** (PMID 41410728), so the **class is
+  F5 → F3** while **tazemetostat the molecule stays F5-global**; tazemetostat's discontinuation reason is
+  **combination-specific and NOT target invalidation**; `NCT06414434` (BTX-A51, CIC-rearranged) is now
+  **`ACTIVE_NOT_RECRUITING`**; the **MCL1 class has largely collapsed** (BRD-810 has **no registered study
+  at all**).
+- **Nothing has been sent to the owner.** One row is *eligible*; eligibility is not a report.
+
+---
+
 ## Night 4 — 2026-12-20
 
 **No new input** — the archive.org scan for the last 24 hours found nothing worth keeping. Network egress
