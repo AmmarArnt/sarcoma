@@ -25,6 +25,16 @@
 >   `oncolytic-virotherapy-danger-signal-layer.md`. The **`NOT YET CHECKED` list in §0 is unchanged** —
 >   the GEO sweep, methylation classifiers, host-biology, mRNA, M7, pharmacovigilance, EU CTIS/WHO ICTRP,
 >   MCL1/BRD-810 and the condensate frontier were **still not searched**. **This file is still PARTIAL.**
+>
+> **⚠ Update 2026-12-21 (night 5) — see Addendum D at the end of this file.** Five of those nine lanes are
+> now **closed**: GEO/dataset sweep (it produced Sims 17–19), methylation classifiers, MCL1/BRD-810,
+> pharmacovigilance, and EU CTIS + WHO ICTRP — the last **as blocked (403 / wrong endpoint), not as clear**.
+> **Four remain unchecked: host-biology · mRNA · M7 regional hyperthermia · the condensate frontier.**
+> Three materially new items, each read verbatim from a live primary abstract: **`zeprumetostat` is an
+> approved (China, conditional, Aug 2025, r/r PTCL) oral EZH2 inhibitor — so the class is not stranded**
+> (PMID 41410728); **tazemetostat's discontinuation reason is combination-specific and is NOT target
+> invalidation** (`NCT05023655` `whyStopped`, quoted verbatim); and a **cfDNA methylome/fragmentome relapse
+> monitor that includes 3 CIC-rearranged patients** (PMID 41792463). **This file is STILL PARTIAL.**
 
 > **One-line summary.** This is the live-evidence-refresh delta since
 > `evidence-refresh-2026-06.md`: it (a) re-verifies ten perishable regulatory/trial statuses against
@@ -716,3 +726,192 @@ evasion and tumor progression in Ewing sarcoma."*
 
 *Access date 2026-12-20 · NCBI E-utilities `efetch` + `esummary`, HTTP 200 · research simulation only,
 not medical advice.*
+
+---
+
+# Addendum D — night 5 (access date **2026-12-21**): the remaining Lane-B lanes
+
+> **What this addendum closes and what it does not.** Night 4 left nine lanes `NOT YET CHECKED`. This
+> addendum **closes five of them** (GEO/dataset sweep · methylation classifiers · pharmacovigilance ·
+> MCL1/BRD-810 · EU CTIS + WHO ICTRP, the last as *blocked* rather than clear), and leaves **four still
+> unchecked** (host-biology · mRNA · M7 regional hyperthermia · the condensate frontier). **This file is
+> therefore STILL PARTIAL, and the §0 register's remaining entries stand.** Every status below was queried
+> **live on 2026-12-21** and is **perishable** — do not carry it to another session unchecked.
+>
+> Research simulation / hypothesis generation only. **Not medical advice, not a treatment recommendation.**
+
+## D1. The three materially new items, all verified against primary abstracts this run
+
+### ⭐ The EZH2-inhibitor class is NOT dead — there is an approved agent, and the catalog says otherwise
+
+**`zeprumetostat` — an oral, selective, small-molecule EZH2 inhibitor (Jiangsu Hengrui Pharmaceutical),
+which received CONDITIONAL APPROVAL IN CHINA in August 2025** for adults with relapsed/refractory
+peripheral T-cell lymphoma after ≥ 1 line of systemic therapy.
+**PMID 41410728** · *Drugs* 2026 Mar;86(3):391–396 · doi `10.1007/s40265-025-02271-0` · abstract read
+verbatim via E-utilities 2026-12-21. A phase-2 study in relapsed/refractory cutaneous T-cell lymphoma,
+**NCT07854639** (Peking University First Hospital), is `NOT_YET_RECRUITING` with a start date of
+**2026-10-31** (registry last update 2026-10-02).
+
+**Why this matters more than its indication suggests.** The night-3 refresh moved tazemetostat
+**F4-US → F5-global** and the catalog has since read the EZH2 node as pharmacologically stranded. On
+**tier and mechanism nothing changes** — but on the **feasibility axis** the class is not concept-only: a
+regulator has approved an EZH2 inhibitor. **Tonight's Sim 17 result (EZH2 inhibition de-represses an MHC-I
+presentation program in Ewing lines) therefore has a clinical-stage class behind it, not just a withdrawn
+molecule.**
+
+**Three limits, stated so nobody over-reads this.** (1) The approval is **China-only, conditional, and for
+r/r PTCL** — **not** a sarcoma indication and **not** an access route for a patient outside China; it does
+not become F1/F2 for this case. (2) `zeprumetostat` has **not** been checked against FDA or EMA here.
+(3) The name was first encountered as the string "Zeprumetosta" in a registry title and the mechanism is
+taken from the *Drugs* first-approval review, which is a secondary (though authoritative and
+manufacturer-reviewed) source — **full-label verification is outstanding, so treat the mechanism as
+verified-at-abstract and the regulatory detail as `[VERIFY]` against a Chinese NMPA primary source.**
+
+### ⭐ The tazemetostat discontinuation reason is NARROW — and it is not target invalidation
+
+Retrieved in full from `NCT05023655`'s `whyStopped` field (registry last update **2026-12-10**, eleven days
+before this run), verbatim:
+
+> *"Ipsen has discontinued all active tazemetostat clinical trials and expanded access programs due to the
+> emergence of a clinically unfavorable benefit risk profile for tazemetostat **in combination with
+> lenalidomide and rituximab**."*
+
+**This is an ADR-0013 attribution correction.** The adverse benefit–risk finding is **specific to a
+combination regimen in lymphoma**. It is **R4 (regulatory/sponsor) + R2 (trial failure) on that
+combination** — it is **NOT R1 (target invalidated)** and carries **no negative biology for EZH2 inhibition
+as a mechanism, nor for monotherapy**. The feasibility band **F5-global for tazemetostat the molecule is
+unchanged and correct**; what changes is the inference the catalog may draw from it. Read together with
+zeprumetostat above, the honest statement is: **the molecule's program collapsed on a combination safety
+signal; the target did not.**
+
+**A registry inconsistency worth recording rather than resolving:** two tazemetostat studies still read
+non-terminated — **NCT04917042** (MPNST, `ACTIVE_NOT_RECRUITING`, last update 2026-06-04) and
+**NCT03155620** (pediatric MATCH, `ACTIVE_NOT_RECRUITING`, last update 2026-11-24). Both predate or sit
+close to the Ipsen decision and registry records update at different times. **"All active trials
+discontinued" is the sponsor's statement; the registry has not fully caught up.** Do not quote either side
+as settled.
+
+### ⭐ A cfDNA methylome/fragmentome relapse-monitoring assay that INCLUDES CIC-rearranged cases
+
+**PMID 41792463** · *EMBO Mol Med* 2026 Apr;18(4):1342–1357 · doi `10.1038/s44321-026-00396-7` ·
+abstract read verbatim 2026-12-21. T7-MBD-seq whole-genome + methylome sequencing of cfDNA,
+**87 serial samples from 23 Ewing sarcoma patients and 3 patients with CIC-rearranged sarcoma**. Their
+`EwingSign` model identified disease in **11/16 at diagnosis** and **15/18 clinically confirmed relapse
+events**, with **0/24 non-cancer controls** positive; adding global and regional fragmentome analysis
+**detected all 18 relapses** (15/18 by two or more modalities, 1/24 controls positive by one modality).
+
+**Tier: `Clinical-Trial`-adjacent observational biomarker study — but the authors' own caveat is explicit
+("if validated in a larger cohort"), and n = 3 for CIC.** It belongs in
+**`diagnostic-information-gain-layer.md`** as the first real content for its **P3 liquid-biopsy monitoring**
+step, which that layer named third in its sequence and had nothing concrete to put there. **It is a
+monitoring assay, not a driver-resolving one** — it does not bear on the D1/D4 question and must not be
+read as doing so. **Not a testing recommendation.**
+
+## D2. Methylation-classifier lane — **CLOSED**
+
+**PMID 41686231** · *Virchows Arch* 2026 May;488(5):1067–1076 · doi `10.1007/s00428-026-04437-x` ·
+**PMCID PMC13176176** · abstract read verbatim 2026-12-21. Fourteen CIC-rearranged sarcomas, single
+institution: **12 CIC::DUX4 and 2 identified by break-apart FISH only**; the commonest breakpoint is
+**CIC exon 20 – DUX4 exon 1 in 83%**; three novel visceral locations (**mesentery, pancreas,
+pterygopalatine fossa**); and DNA methylation analysis on seven cases "proven to be a reliable method with
+high sensitivity for clustering CIC-rearranged sarcomas."
+
+Two consequences. **(a)** It supports `CASE-BASELINE.md` §5a's existing position that **methylation
+profiling clusters this entity reliably**, which is relevant to the Sim 8 EVSI ordering (long-read WGS+RNA-seq
+> DUX4 IHC > methylation array) — it does **not** reorder that ranking, because clustering sensitivity is
+not the same as driver resolution in a fusion-negative case. **(b)** It is a further real datapoint for the
+FISH-only fraction: **2 of 14 cases here were FISH-positive without a demonstrated fusion partner**, the
+mirror image of this case's situation. Also found: **PMID 41706043** (*2026 May*) reports high-grade
+endometrial stromal sarcoma is closely related to **BCOR-altered** sarcomas of soft tissue and kidney —
+relevant to the D4 branch's boundaries, **title/abstract-listing level only, `[VERIFY]`**.
+
+## D3. MCL1 / BRD-810 lane — **CLOSED, and the clinical class has largely collapsed**
+
+ClinicalTrials.gov API v2, queried 2026-12-21:
+
+| Agent | Registry state |
+|---|---|
+| **BRD-810** | **no registered study returned at all** |
+| AMG 176 | `NCT02675452` TERMINATED ("sponsor decision, unrelated to safety") · `NCT03797261` TERMINATED (**"Safety"**) · `NCT05209152` TERMINATED ("sponsor decision") |
+| AZD5991 | `NCT03218683` TERMINATED ("Sponsor Decision") |
+| S64315 / MIK665 | `NCT02979366`, `NCT02992483`, `NCT03672695`, `NCT04629443` COMPLETED; `NCT04702425` TERMINATED ("Business reasons") |
+| ABBV-467 | `NCT04178902` TERMINATED ("Strategic considerations") |
+| S227928 | `NCT06563804` TERMINATED ("Sponsor decision"), last update **2026-03-30** |
+
+**Attribution (ADR-0013): predominantly R5 (commercial) and R4, with one explicit R2-Safety (`NCT03797261`)
+— and MCL1 cardiotoxicity is the known class concern.** **Feasibility for any MCL1-dependent line is
+F4–F5 and getting worse, with no approved or actively-recruiting asset identified.**
+
+**Consequence for the catalog: this reinforces holding the DUX4/MCL1 "re-arm" line, and adds a second,
+independent reason.** It was already on hold as **driver-contingent** (golden rule 9) and Sim 10 dropped it
+in 99.1% of sweeps. It is now **also pharmacologically stranded**. The two reasons are independent and
+should both be cited — a future session that resolves the driver toward D1 would still face an empty
+clinical cupboard.
+
+## D4. Pharmacovigilance lane — **CLOSED as a reachability check, with a caveat on what it can mean**
+
+openFDA FAERS (`api.fda.gov/drug/event.json`), 2026-12-21: **tazemetostat 197** reports · **vismodegib
+902** · **entinostat 140** · **vusolimogene oderparepvec `NOT_FOUND` (HTTP 404)**.
+
+**These are raw report counts and nothing more.** FAERS is a spontaneous-reporting system with no
+denominator, strong reporting bias, and no causality assessment — **a count is not an incidence and the
+comparison between these four numbers is not meaningful.** The vusolimogene 404 is consistent with a
+product approved 2026-08-06 and reported under a brand name, not evidence of a clean safety record.
+**No safety claim is made or implied here.** The lane is recorded as *reachable and queried*; extracting
+anything interpretable would need per-reaction stratification against exposure estimates, which was not
+done and should not be improvised.
+
+## D5. EU CTIS and WHO ICTRP — **BLOCKED, recorded as blocked rather than clear**
+
+| Registry | Endpoint tried | Result 2026-12-21 |
+|---|---|---|
+| **EU CTIS** | `https://euclinicaltrials.eu/ctis-public-api/search` | **HTTP 403** (also 403 in this session's opening egress probe) |
+| **WHO ICTRP** | `https://trialsearch.who.int/api/trial/Search` | **HTTP 404** — the portal root returns 200, so the site is reachable; this API path is wrong or retired |
+
+**Neither lane is cleared.** An EU-authorised or ICTRP-only study would not have been seen by any night of
+this refresh. The ICTRP 404 is a **tooling** failure (wrong endpoint) and may well be fixable; the CTIS
+403 looks like an access policy. **A future night should treat ICTRP as "endpoint not yet found" rather
+than "unavailable".**
+
+## D6. GEO / dataset sweep — **CLOSED, and it was the productive lane**
+
+This is the lane that produced tonight's three simulations; full provenance is in each sim's `MANIFEST.md`.
+Datasets located and **used**:
+
+| Accession | Content | Used in |
+|---|---|---|
+| **GSE285015** | RDES + SKES1 Ewing lines × tazemetostat / entinostat / both, isoform counts. Posted **2026-12-18**; **no linked PubMed ID** — cited as a dataset accession, never as a paper | **Sim 17** |
+| **GSE291134** | A673/A2.2 CUT&RUN H3K27me3 / H3K4me3 / H3K27ac, MACS2 peaks — **PMID 41484205** | **Sim 17** |
+| **GSE34800** | **10 × BCOR-CCNB3 + 4 × EWS-FLI1 fusion-annotated primary tumour biopsies**, public since **2012** | **Sim 19** |
+| **GSE60740** | **14 × CIC-DUX4 + 7 × EWSR1-NFATc2 primary tumours**, plus IB120 CIC-DUX4 shRNA knockdown | **Sim 19** |
+
+Located and **NOT** usable, with the reason:
+
+| Accession | Why not |
+|---|---|
+| **GSE176400** — Ewing Sarcoma Cell Line Atlas, **18 lines with histone marks** | **bigWig only**; no `pyBigWig`/`deeptools` in this venv. **This is the single highest-value blocked resource in the repo right now** — it is the only thing that would give `L-V34-HLAB` a cell line other than A673 |
+| GSE61953 · GSE61944 · GSE176339 · GSE267223 · GSE213249 | bigWig only, same reason |
+| **GSE248040** (named in `sims/00-INDEX.md` as the unmined CIC-DUX4 ChIP-seq resource) | **not reached this night** — remains unmined |
+| GSE188552 / GSE188555 | BCOR-CCNB3 renal sarcoma **methylation IDATs**; would need a minfi-equivalent pipeline |
+| GSE188554 | BCOR-CCNB3 renal sarcoma RNA-seq, featureCounts CSV, **n = 2** |
+
+**The lane's own finding, recorded in `leads-register.md` as the night's lesson:** night 4 concluded that
+BCOR::CCNB3-fusion expression data was not available in this repo's reach. **GSE34800 had been public for
+fourteen years.** Night 4 searched genotype matrices (cBioPortal, DepMap) and did not search GEO. **A stall
+logged on data availability must name which sources were searched.**
+
+## D7. What is STILL unchecked after this addendum
+
+**Four lanes, unchanged from night 4 and explicitly not filled with anything inferred:**
+
+1. **Host-biology lane** (microbiome, inflammation/NLR-mGPS, metabolic/sarcopenia, exercise, circadian) —
+   `host-biology-modifier-layer.md` has had **no refresh since 2026-06**.
+2. **mRNA / BNT162b2 lane** — no refresh since the original team output.
+3. **M7 regional hyperthermia** — the modality layer's one positive phase-3 STS RCT has **not** been
+   re-verified, and ADR-0018 flags M7 as a thin spot.
+4. **Condensate / LLPS frontier** (Sim 09's area) — no literature delta checked.
+
+Plus two carried blockers: **`GSE248040`** (unmined) and **PRISM Repurposing** (`depmap.org` JS bot
+verification, blocking `L-V4-FHV1`).
+
+**`evidence-refresh-2026-12.md` remains `PARTIAL`.** Five lanes closed, four open, two blocked.

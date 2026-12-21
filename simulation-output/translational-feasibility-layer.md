@@ -332,3 +332,45 @@ and the Ewing/round-cell basket routes (`NCT07089992`, `NCT07261657`) keep their
 
 *Band refresh verified 2026-12-19 (ClinicalTrials.gov API v2) and 2026-12-18 (regulatory, Lane B).
 Perishable — re-verify before any external use. Not medical advice.*
+
+---
+
+## Dated correction block — 2026-12-21 (night 5). The body above is NOT retro-edited.
+
+> Added under the ADR-0009 maintenance rule, in the same change as `evidence-refresh-2026-12.md`
+> **Addendum D**, which carries the full provenance. **Perishable — re-verify before any external use.
+> Not medical advice and not a treatment recommendation.**
+
+### The EZH2-inhibitor class is not stranded: `zeprumetostat` is approved
+
+**`zeprumetostat`** — oral, selective small-molecule **EZH2** inhibitor, Jiangsu Hengrui Pharmaceutical —
+received **conditional approval in China in August 2025** for adults with **relapsed/refractory peripheral
+T-cell lymphoma** after ≥ 1 prior line (**PMID 41410728**, *Drugs* 2026;86(3):391–396,
+doi `10.1007/s40265-025-02271-0`; abstract read verbatim 2026-12-21). A phase-2 study in r/r **cutaneous**
+T-cell lymphoma, **NCT07854639**, is `NOT_YET_RECRUITING` with start **2026-10-31**.
+
+| | Band | Basis |
+|---|---|---|
+| **tazemetostat** (the molecule) | **F5-global — UNCHANGED** | all trials and expanded-access programs discontinued; never authorised in the EU |
+| **EZH2 inhibition as a class/node** | **F5 → F3** | an approved agent exists (China, conditional) plus **valemetostat** (EZH1/2i, approved Japan — §F2 row above) and a recruiting phase 2 |
+| **`zeprumetostat` for THIS case** | **F4** | **China-only, conditional, non-sarcoma indication.** Not an access route for a patient outside China; **no FDA or EMA status was checked** |
+
+**What this changes and what it does not.** Tier and mechanism are untouched. What changes is the
+inference the catalog had started to draw from tazemetostat's collapse — §5 and the "re-anchor the V3→V4
+bridge" note at the end of the body read as though the EZH2 route were pharmacologically closed. **It is
+not.** This matters directly to **Sim 17** (2026-12-21), which found that EZH2 inhibition de-represses an
+MHC-I presentation program in Ewing lines: that node now has a clinical-stage class behind it.
+**`[VERIFY]`**: the mechanism is sourced to an authoritative secondary review rather than a label, and the
+regulatory detail has not been checked against a Chinese NMPA primary source.
+
+### MCL1 inhibitors: F4–F5 and deteriorating
+
+ClinicalTrials.gov API v2, 2026-12-21: **BRD-810 returns no registered study at all**; AMG 176 (×3),
+AZD5991, ABBV-467 and S227928 are all **TERMINATED**; S64315/MIK665 studies **COMPLETED** with the
+`NCT04702425` combination terminated for "business reasons". **No approved or actively-recruiting MCL1
+asset was identified.** The DUX4/MCL1 "re-arm" line was already on hold as **driver-contingent**
+(golden rule 9) and dropped out of 99.1% of Sim 10's sweeps; it is now **also pharmacologically stranded**,
+which is a second and independent reason to keep holding it.
+
+*Correction block verified live 2026-12-21 (ClinicalTrials.gov API v2 + NCBI E-utilities). The bands in
+the body above were verified 2026-12-19/18 and are superseded only where this block says so.*
