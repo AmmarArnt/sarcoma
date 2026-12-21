@@ -1,0 +1,60 @@
+{
+ "Ewing Sarcoma": {
+  "n": 24,
+  "medians": {
+   "HLA-A": 7.81,
+   "HLA-B": 4.546,
+   "HLA-C": 4.816,
+   "HLA-E": 4.979,
+   "B2M": 10.601,
+   "NLRC5": 0.82,
+   "TAP1": 3.45,
+   "EZH2": 6.409
+  },
+  "pct_of_pan": {
+   "HLA-A": 31.9,
+   "HLA-B": 14.0,
+   "HLA-C": 9.1,
+   "HLA-E": 12.6,
+   "B2M": 46.3,
+   "NLRC5": 10.3,
+   "TAP1": 14.4,
+   "EZH2": 91.5
+  },
+  "lowest_classI_counts": {
+   "HLA-B": 13,
+   "HLA-C": 10,
+   "HLA-A": 1
+  },
+  "frac_HLAB_lowest": 0.542
+ },
+ "Rhabdoid/ATRT": {
+  "n": 18,
+  "medians": {
+   "HLA-A": 6.34,
+   "HLA-B": 4.985,
+   "HLA-C": 6.704,
+   "HLA-E": 5.595,
+   "B2M": 9.277,
+   "NLRC5": 1.069,
+   "TAP1": 4.431,
+   "EZH2": 5.187
+  },
+  "pct_of_pan": {
+   "HLA-A": 11.8,
+   "HLA-B": 16.9,
+   "HLA-C": 28.1,
+   "HLA-E": 21.6,
+   "B2M": 16.0,
+   "NLRC5": 14.6,
+   "TAP1": 31.8,
+   "EZH2": 53.2
+  },
+  "lowest_classI_counts": {
+   "HLA-B": 8,
+   "HLA-A": 6,
+   "HLA-C": 4
+  },
+  "frac_HLAB_lowest": 0.444
+ }
+}
