@@ -1,0 +1,51 @@
+tissue,cell_type,presentation,n_stress_markers_annotated,stress_max,proliferation_max,hla_e,cd47
+adipose tissue,adipocytes,1.25,2,0.0,0.0,0.0,0.0
+adrenal gland,glandular cells,2.0,2,0.0,1.0,2.0,0.0
+bone marrow,hematopoietic cells,2.75,2,1.0,3.0,2.0,1.0
+breast,adipocytes,0.25,2,0.0,0.0,0.0,0.0
+breast,glandular cells,2.0,2,1.0,2.0,0.0,2.0
+breast,myoepithelial cells,2.0,2,0.0,0.0,0.0,0.0
+caudate,glial cells,0.75,2,0.0,0.0,0.0,0.0
+cerebellum,cells in granular layer,0.75,1,0.0,0.0,0.0,3.0
+cerebellum,cells in molecular layer,0.75,1,0.0,0.0,0.0,0.0
+cerebellum,purkinje cells,1.0,1,0.0,0.0,0.0,0.0
+cerebral cortex,endothelial cells,2.25,2,0.0,0.0,2.0,0.0
+cerebral cortex,glial cells,0.5,2,0.0,0.0,0.0,0.0
+cerebral cortex,neuronal cells,1.0,2,0.0,0.0,0.0,0.0
+cerebral cortex,neuropil,0.75,2,0.0,0.0,1.0,3.0
+cervix,glandular cells,1.5,2,0.0,2.0,2.0,2.0
+endometrium,cells in endometrial stroma,1.75,2,1.0,2.0,1.0,0.0
+endometrium,glandular cells,2.25,2,0.0,2.0,2.0,1.0
+epididymis,glandular cells,1.5,2,0.0,1.0,2.0,2.0
+esophagus,squamous epithelial cells,1.25,2,1.0,2.0,1.0,1.0
+heart muscle,cardiomyocytes,0.75,2,0.0,0.0,0.0,1.0
+hippocampus,glial cells,0.75,2,0.0,0.0,0.0,0.0
+hippocampus,neuronal cells,1.0,2,1.0,0.0,0.0,0.0
+kidney,cells in glomeruli,2.25,2,0.0,0.0,3.0,1.0
+liver,cholangiocytes,1.75,2,0.0,0.0,0.0,0.0
+liver,hepatocytes,1.0,2,0.0,0.0,0.0,0.0
+lung,macrophages,2.25,2,2.0,2.0,2.0,0.0
+lymph node,germinal center cells,2.0,2,1.0,3.0,2.0,1.0
+lymph node,non-germinal center cells,2.5,2,1.0,2.0,3.0,1.0
+oral mucosa,squamous epithelial cells,1.5,2,0.0,2.0,1.0,1.0
+ovary,ovarian stroma cells,0.75,2,0.0,0.0,0.0,1.0
+pancreas,exocrine glandular cells,0.75,2,0.0,0.0,0.0,0.0
+pancreas,pancreatic endocrine cells,1.25,2,0.0,0.0,0.0,1.0
+prostate,glandular cells,2.25,2,1.0,2.0,1.0,3.0
+salivary gland,glandular cells,1.5,2,0.0,2.0,0.0,2.0
+seminal vesicle,glandular cells,1.5,2,0.0,2.0,1.0,0.0
+skeletal muscle,myocytes,0.75,2,0.0,0.0,0.0,1.0
+skin,melanocytes,2.25,2,0.0,2.0,2.0,1.0
+smooth muscle,smooth muscle cells,0.75,2,0.0,1.0,0.0,0.0
+soft tissue,fibroblasts,1.25,2,0.0,0.0,1.0,1.0
+soft tissue,peripheral nerve,1.0,2,0.0,0.0,0.0,1.0
+spleen,cells in red pulp,2.5,2,0.0,2.0,2.0,1.0
+spleen,cells in white pulp,2.75,2,1.0,2.0,2.0,0.0
+stomach,glandular cells,2.0,2,1.0,2.0,1.0,1.0
+testis,leydig cells,1.5,2,1.0,0.0,0.0,0.0
+thyroid gland,glandular cells,1.5,2,0.0,0.0,1.0,1.0
+tonsil,germinal center cells,2.25,2,1.0,3.0,2.0,0.0
+tonsil,non-germinal center cells,2.75,2,1.0,2.0,3.0,1.0
+tonsil,squamous epithelial cells,2.25,2,0.0,2.0,2.0,2.0
+urinary bladder,urothelial cells,2.75,2,0.0,2.0,1.0,3.0
+vagina,squamous epithelial cells,1.25,2,1.0,2.0,0.0,2.0

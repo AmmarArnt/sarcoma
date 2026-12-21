@@ -282,3 +282,37 @@ perishable — re-verify before any external use.*
 
 *Refresh verified 2026-12-19 (ClinicalTrials.gov API v2) and 2026-12-18 (regulatory). Perishable.
 Not medical advice.*
+
+---
+
+## Dated correction block — 2026-12-21 (night 5). The body above is NOT retro-edited.
+
+**The tazemetostat attribution gets its reason, and the reason is narrower than the band implies.**
+`NCT05023655`'s `whyStopped` field (registry last update **2026-12-10**, retrieved live 2026-12-21) states
+verbatim:
+
+> *"Ipsen has discontinued all active tazemetostat clinical trials and expanded access programs due to the
+> emergence of a clinically unfavorable benefit risk profile for tazemetostat **in combination with
+> lenalidomide and rituximab**."*
+
+| | Previous attribution | **2026-12-21** |
+|---|---|---|
+| tazemetostat | **R4 + R2** | **R4 + R2, confirmed — and explicitly NOT R1.** The adverse benefit–risk finding is **specific to a combination regimen in lymphoma**; it carries **no negative biology for EZH2 inhibition as a mechanism, nor for monotherapy** |
+
+This is exactly the question this extension exists to answer — *does "withdrawn" mean it failed
+biologically?* — and here the answer is **no**. It also **strengthens the pattern named at the end of the
+body**: of the agents re-checked across nights 3 and 5, **still not one carries R1 (target invalidated)**.
+Corroborating evidence that the target is live: **`zeprumetostat`**, an oral selective EZH2 inhibitor,
+received **conditional approval in China in August 2025** (PMID 41410728) — see the dated block in
+`translational-feasibility-layer.md`.
+
+**A registry inconsistency recorded rather than resolved:** `NCT04917042` (MPNST) and `NCT03155620`
+(pediatric MATCH) both still read `ACTIVE_NOT_RECRUITING` (last updates 2026-06-04 and 2026-11-24). "All
+active trials discontinued" is the sponsor's statement; the registry has not fully caught up. **Do not
+quote either side as settled.**
+
+**MCL1 class, 2026-12-21:** predominantly **R5 (commercial) and R4**, with one explicit **R2-Safety**
+(`NCT03797261`, whyStopped "Safety") against a background of known MCL1 cardiotoxicity concern.
+**BRD-810 has no registered study at all — R0 (never built) on the registry evidence available.**
+
+*Correction block verified live 2026-12-21 (ClinicalTrials.gov API v2). Perishable. Not medical advice.*

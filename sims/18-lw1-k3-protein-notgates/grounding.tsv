@@ -1,0 +1,62 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	autoimmunity	0.919	481	493
+disease_detection_superclinical	DISEASE	round cell sarcoma	0.783	495	513
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.962	515	528
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.958	0	5
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.939	7	12
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.930	14	19
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.949	21	26
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.937	28	31
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.950	33	37
+oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.948	39	43
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.957	45	50
+oncology_detection_superclinical	Gene_or_gene_product	ULBP1	0.956	52	57
+oncology_detection_superclinical	Gene_or_gene_product	ULBP2	0.952	59	64
+oncology_detection_superclinical	Gene_or_gene_product	ULBP3	0.954	66	71
+oncology_detection_superclinical	Gene_or_gene_product	MICA	0.936	73	77
+oncology_detection_superclinical	Gene_or_gene_product	MICB	0.839	79	83
+oncology_detection_superclinical	Gene_or_gene_product	RAET1E	0.955	85	91
+oncology_detection_superclinical	Gene_or_gene_product	CD47	0.935	93	97
+oncology_detection_superclinical	Gene_or_gene_product	SIRPA	0.946	99	104
+oncology_detection_superclinical	Gene_or_gene_product	PVR	0.937	106	109
+oncology_detection_superclinical	Gene_or_gene_product	NECTIN2	0.949	111	118
+oncology_detection_superclinical	Gene_or_gene_product	MKI67	0.946	120	125
+oncology_detection_superclinical	Gene_or_gene_product	TOP2A	0.948	127	132
+oncology_detection_superclinical	Gene_or_gene_product	CCNB1	0.953	134	139
+oncology_detection_superclinical	Gene_or_gene_product	NKG2A	0.948	141	146
+oncology_detection_superclinical	Gene_or_gene_product	NKG2D	0.950	148	153
+oncology_detection_superclinical	Gene_or_gene_product	KLRC1	0.948	155	160
+oncology_detection_superclinical	Gene_or_gene_product	KLRK1	0.923	162	167
+oncology_detection_superclinical	Cell	natural killer cell	0.926	169	188
+oncology_detection_superclinical	Cell	hepatocytes	0.960	251	262
+oncology_detection_superclinical	Cell	cardiomyocytes	0.951	264	278
+oncology_detection_superclinical	Cell	neurons	0.956	280	287
+oncology_detection_superclinical	Cell	Purkinje cells	0.962	289	303
+oncology_detection_superclinical	Cell	astrocytes	0.946	305	315
+oncology_detection_superclinical	Cell	oligodendrocytes	0.950	317	333
+oncology_detection_superclinical	Cell	memory T cell	0.950	335	348
+oncology_detection_superclinical	Cell	hematopoietic stem cell	0.960	350	373
+oncology_detection_superclinical	Cell	Leydig cells	0.963	375	387
+oncology_detection_superclinical	Cell	squamous epithelial cells	0.962	389	414
+oncology_detection_superclinical	Organ	hippocampus	0.373	416	427
+oncology_detection_superclinical	Tissue	caudate nucleus	0.492	429	444
+oncology_detection_superclinical	Tissue	cerebral	0.382	446	454
+oncology_detection_superclinical	Multi-tissue_structure	cortex	0.393	455	461
+oncology_detection_superclinical	Cancer	round cell sarcoma	0.941	495	513
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.951	515	528
+anatomy_detection_electramed	Anatomy	natural killer cell	0.945	169	188
+anatomy_detection_electramed	Anatomy	hepatocytes	0.962	251	262
+anatomy_detection_electramed	Anatomy	cardiomyocytes	0.963	264	278
+anatomy_detection_electramed	Anatomy	neurons	0.947	280	287
+anatomy_detection_electramed	Anatomy	Purkinje cells	0.950	289	303
+anatomy_detection_electramed	Anatomy	astrocytes	0.955	305	315
+anatomy_detection_electramed	Anatomy	oligodendrocytes	0.960	317	333
+anatomy_detection_electramed	Anatomy	memory T cell	0.930	335	348
+anatomy_detection_electramed	Anatomy	hematopoietic stem cell	0.956	350	373
+anatomy_detection_electramed	Anatomy	Leydig cells	0.944	375	387
+anatomy_detection_electramed	Anatomy	squamous epithelial cells	0.954	389	414
+anatomy_detection_electramed	Anatomy	hippocampus	0.966	416	427
+anatomy_detection_electramed	Anatomy	caudate nucleus	0.952	429	444
+anatomy_detection_electramed	Anatomy	cerebral cortex	0.956	446	461
+anatomy_detection_electramed	Anatomy	round cell sarcoma	0.938	495	513
+anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.948	515	528

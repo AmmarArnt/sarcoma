@@ -1,0 +1,389 @@
+{
+ "sim": 18,
+ "lead": "L-W1-K3 (night 3) + L-W1-K3-suff (re-opened)",
+ "night": 5,
+ "date": "2026-12-21",
+ "source": "Human Protein Atlas normal_ihc_data (protein, ordinal, per tissue x cell type)",
+ "method_control": {
+  "per_marker_dynamic_range": {
+   "HLA-B": {
+    "n_annotations": 130,
+    "fraction_positive": 0.5769,
+    "reliability": [
+     "Enhanced"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "B2M": {
+    "n_annotations": 113,
+    "fraction_positive": 0.8673,
+    "reliability": [
+     "Enhanced"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "TAP1": {
+    "n_annotations": 72,
+    "fraction_positive": 0.9861,
+    "reliability": [
+     "Approved"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "TAP2": {
+    "n_annotations": 67,
+    "fraction_positive": 0.5075,
+    "reliability": [
+     "Approved"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "ULBP1": {
+    "n_annotations": 96,
+    "fraction_positive": 0.1042,
+    "reliability": [
+     "Enhanced"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "ULBP2": {
+    "n_annotations": 76,
+    "fraction_positive": 0.0,
+    "reliability": [
+     "Approved"
+    ],
+    "usable": false,
+    "note": "zero dynamic range \u2014 scored Not detected everywhere; EXCLUDED as an uninformative assay, NOT read as biological absence"
+   },
+   "ULBP3": {
+    "n_annotations": 82,
+    "fraction_positive": 0.2561,
+    "reliability": [
+     "Approved"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "MKI67": {
+    "n_annotations": 109,
+    "fraction_positive": 0.4037,
+    "reliability": [
+     "Enhanced"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "TOP2A": {
+    "n_annotations": 92,
+    "fraction_positive": 0.4674,
+    "reliability": [
+     "Enhanced"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "CCNB1": {
+    "n_annotations": 126,
+    "fraction_positive": 0.373,
+    "reliability": [
+     "Enhanced"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "HLA-E": {
+    "n_annotations": 91,
+    "fraction_positive": 0.5714,
+    "reliability": [
+     "Enhanced"
+    ],
+    "usable": true,
+    "note": ""
+   },
+   "CD47": {
+    "n_annotations": 95,
+    "fraction_positive": 0.5053,
+    "reliability": [
+     "Approved"
+    ],
+    "usable": true,
+    "note": ""
+   }
+  },
+  "usable_presentation_markers": [
+   "HLA-B",
+   "B2M",
+   "TAP1",
+   "TAP2"
+  ],
+  "usable_stress_markers": [
+   "ULBP1",
+   "ULBP3"
+  ],
+  "presentation_immune_rich": 2.234,
+  "n_immune_rich": 16,
+  "presentation_cns": 0.894,
+  "n_cns": 11,
+  "presentation_all": 1.483,
+  "n_all": 155,
+  "control_passes": true
+ },
+ "n_pairs": 50,
+ "presentation_cut_bottom_quartile": 1.0,
+ "silence_alone": {
+  "n_flagged": 17,
+  "share": 0.34,
+  "flagged": [
+   "breast / adipocytes",
+   "caudate / glial cells",
+   "cerebellum / cells in granular layer",
+   "cerebellum / cells in molecular layer",
+   "cerebellum / purkinje cells",
+   "cerebral cortex / glial cells",
+   "cerebral cortex / neuronal cells",
+   "cerebral cortex / neuropil",
+   "heart muscle / cardiomyocytes",
+   "hippocampus / glial cells",
+   "hippocampus / neuronal cells",
+   "liver / hepatocytes",
+   "ovary / ovarian stroma cells",
+   "pancreas / exocrine glandular cells",
+   "skeletal muscle / myocytes",
+   "smooth muscle / smooth muscle cells",
+   "soft tissue / peripheral nerve"
+  ]
+ },
+ "and_gate": {
+  "n_attacked": 1,
+  "share": 0.02,
+  "n_silent_with_stress_annotated": 17,
+  "attacked": [
+   "hippocampus / neuronal cells"
+  ],
+  "comparator_bulk_share_sim12": 0.019,
+  "comparator_singlecell_share_sim15": 0.052
+ },
+ "night4_survivors_rechecked": {
+  "cardiomyocytes": [
+   {
+    "tissue": "heart muscle",
+    "cell_type": "cardiomyocytes",
+    "presentation": 0.75,
+    "stress_max": 0.0,
+    "silent": true,
+    "attacked": false
+   },
+   {
+    "tissue": "skeletal muscle",
+    "cell_type": "myocytes",
+    "presentation": 0.75,
+    "stress_max": 0.0,
+    "silent": true,
+    "attacked": false
+   }
+  ],
+  "oesophageal basal cells": [
+   {
+    "tissue": "esophagus",
+    "cell_type": "squamous epithelial cells",
+    "presentation": 1.25,
+    "stress_max": 1.0,
+    "silent": false,
+    "attacked": false
+   },
+   {
+    "tissue": "oral mucosa",
+    "cell_type": "squamous epithelial cells",
+    "presentation": 1.5,
+    "stress_max": 0.0,
+    "silent": false,
+    "attacked": false
+   },
+   {
+    "tissue": "tonsil",
+    "cell_type": "squamous epithelial cells",
+    "presentation": 2.25,
+    "stress_max": 0.0,
+    "silent": false,
+    "attacked": false
+   },
+   {
+    "tissue": "vagina",
+    "cell_type": "squamous epithelial cells",
+    "presentation": 1.25,
+    "stress_max": 1.0,
+    "silent": false,
+    "attacked": false
+   }
+  ]
+ },
+ "not_gates": {
+  "HLA-E (NKG2A)": {
+   "attacked_with_gate_annotated": 1,
+   "rescued": 0,
+   "not_rescued": 1,
+   "rescued_cell_types": [],
+   "still_attacked": [
+    "hippocampus / neuronal cells"
+   ]
+  },
+  "CD47 (SIRPalpha)": {
+   "attacked_with_gate_annotated": 1,
+   "rescued": 0,
+   "not_rescued": 1,
+   "rescued_cell_types": [],
+   "still_attacked": [
+    "hippocampus / neuronal cells"
+   ]
+  },
+  "_survives_both_not_gates": [
+   "hippocampus / neuronal cells"
+  ]
+ },
+ "sensitivity_sweep": [
+  {
+   "min_markers": 2,
+   "cut_percentile": 15,
+   "n_pairs": 116,
+   "cut_value": 0.75,
+   "silence_alone_n": 26,
+   "silence_alone_share": 0.2241,
+   "and_gate_n": 1,
+   "and_gate_share": 0.0086,
+   "rescued_by_either_not_gate": 0,
+   "attacked": [
+    "caudate / neuronal cells"
+   ]
+  },
+  {
+   "min_markers": 2,
+   "cut_percentile": 25,
+   "n_pairs": 116,
+   "cut_value": 1.0,
+   "silence_alone_n": 33,
+   "silence_alone_share": 0.2845,
+   "and_gate_n": 3,
+   "and_gate_share": 0.0259,
+   "rescued_by_either_not_gate": 1,
+   "attacked": [
+    "caudate / neuronal cells",
+    "hippocampus / neuronal cells",
+    "ovary / follicle cells"
+   ]
+  },
+  {
+   "min_markers": 2,
+   "cut_percentile": 35,
+   "n_pairs": 116,
+   "cut_value": 1.5,
+   "silence_alone_n": 49,
+   "silence_alone_share": 0.4224,
+   "and_gate_n": 6,
+   "and_gate_share": 0.0517,
+   "rescued_by_either_not_gate": 3,
+   "attacked": [
+    "caudate / neuronal cells",
+    "esophagus / squamous epithelial cells",
+    "hippocampus / neuronal cells",
+    "ovary / follicle cells",
+    "testis / leydig cells",
+    "vagina / squamous epithelial cells"
+   ]
+  },
+  {
+   "min_markers": 3,
+   "cut_percentile": 15,
+   "n_pairs": 61,
+   "cut_value": 0.75,
+   "silence_alone_n": 13,
+   "silence_alone_share": 0.2131,
+   "and_gate_n": 1,
+   "and_gate_share": 0.0164,
+   "rescued_by_either_not_gate": 0,
+   "attacked": [
+    "caudate / neuronal cells"
+   ]
+  },
+  {
+   "min_markers": 3,
+   "cut_percentile": 25,
+   "n_pairs": 61,
+   "cut_value": 1.0,
+   "silence_alone_n": 18,
+   "silence_alone_share": 0.2951,
+   "and_gate_n": 2,
+   "and_gate_share": 0.0328,
+   "rescued_by_either_not_gate": 0,
+   "attacked": [
+    "caudate / neuronal cells",
+    "hippocampus / neuronal cells"
+   ]
+  },
+  {
+   "min_markers": 3,
+   "cut_percentile": 35,
+   "n_pairs": 61,
+   "cut_value": 1.25,
+   "silence_alone_n": 23,
+   "silence_alone_share": 0.377,
+   "and_gate_n": 4,
+   "and_gate_share": 0.0656,
+   "rescued_by_either_not_gate": 2,
+   "attacked": [
+    "caudate / neuronal cells",
+    "esophagus / squamous epithelial cells",
+    "hippocampus / neuronal cells",
+    "vagina / squamous epithelial cells"
+   ]
+  },
+  {
+   "min_markers": 4,
+   "cut_percentile": 15,
+   "n_pairs": 50,
+   "cut_value": 0.75,
+   "silence_alone_n": 12,
+   "silence_alone_share": 0.24,
+   "and_gate_n": 0,
+   "and_gate_share": 0.0,
+   "rescued_by_either_not_gate": 0,
+   "attacked": []
+  },
+  {
+   "min_markers": 4,
+   "cut_percentile": 25,
+   "n_pairs": 50,
+   "cut_value": 1.0,
+   "silence_alone_n": 17,
+   "silence_alone_share": 0.34,
+   "and_gate_n": 1,
+   "and_gate_share": 0.02,
+   "rescued_by_either_not_gate": 0,
+   "attacked": [
+    "hippocampus / neuronal cells"
+   ]
+  },
+  {
+   "min_markers": 4,
+   "cut_percentile": 35,
+   "n_pairs": 50,
+   "cut_value": 1.25,
+   "silence_alone_n": 22,
+   "silence_alone_share": 0.44,
+   "and_gate_n": 3,
+   "and_gate_share": 0.06,
+   "rescued_by_either_not_gate": 2,
+   "attacked": [
+    "esophagus / squamous epithelial cells",
+    "hippocampus / neuronal cells",
+    "vagina / squamous epithelial cells"
+   ]
+  }
+ ],
+ "K3_pr_B_fires": false,
+ "K3_pr_A_holds": true
+}

@@ -1,0 +1,108 @@
+model	label	text	confidence	start	end
+pharma_detection_superclinical	CHEM	BCOR	0.693	0	4
+pharma_detection_superclinical	CHEM	CCNB3	0.491	6	11
+pharma_detection_superclinical	CHEM	BCOR-CCNB3	0.680	13	23
+pharma_detection_superclinical	CHEM	CIC. DUX4	0.885	48	57
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.934	59	67
+pharma_detection_superclinical	CHEM	ETV4	0.921	92	96
+pharma_detection_superclinical	CHEM	SMO	0.879	130	133
+pharma_detection_superclinical	CHEM	SUFU	0.840	135	139
+pharma_detection_superclinical	CHEM	BOC	0.861	162	165
+pharma_detection_superclinical	CHEM	CDON	0.819	167	171
+pharma_detection_superclinical	CHEM	vismodegib	0.947	179	189
+pharma_detection_superclinical	CHEM	sonidegib	0.945	191	200
+pharma_detection_superclinical	CHEM	HOXA9	0.592	311	316
+pharma_detection_superclinical	CHEM	HOXA10	0.629	318	324
+pharma_detection_superclinical	CHEM	HOXA11	0.602	326	332
+pharma_detection_superclinical	CHEM	NKX2-5	0.947	417	423
+pharma_detection_superclinical	CHEM	TBX5	0.503	425	429
+oncology_detection_superclinical	Gene_or_gene_product	BCOR	0.913	0	4
+oncology_detection_superclinical	Gene_or_gene_product	CCNB3	0.942	6	11
+oncology_detection_superclinical	Gene_or_gene_product	BCOR-CCNB3	0.931	13	23
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.949	25	30
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.941	32	36
+oncology_detection_superclinical	Gene_or_gene_product	EWS-FLI1	0.938	38	46
+oncology_detection_superclinical	Gene_or_gene_product	CIC	0.877	48	51
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.907	53	57
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.950	59	67
+oncology_detection_superclinical	Gene_or_gene_product	NFATC2	0.949	69	75
+oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.949	77	81
+oncology_detection_superclinical	Gene_or_gene_product	2	0.949	82	83
+oncology_detection_superclinical	Gene_or_gene_product	NR0B1	0.942	85	90
+oncology_detection_superclinical	Organism	ETV4	0.510	92	96
+oncology_detection_superclinical	Gene_or_gene_product	GLI1	0.953	98	102
+oncology_detection_superclinical	Gene_or_gene_product	GLI2	0.948	104	108
+oncology_detection_superclinical	Gene_or_gene_product	GLI3	0.947	110	114
+oncology_detection_superclinical	Gene_or_gene_product	PTCH1	0.961	116	121
+oncology_detection_superclinical	Gene_or_gene_product	PTCH2	0.957	123	128
+oncology_detection_superclinical	Simple_chemical	BOC	0.926	162	165
+oncology_detection_superclinical	Gene_or_gene_product	CDON	0.845	167	171
+oncology_detection_superclinical	Gene_or_gene_product	GAS1	0.930	173	177
+oncology_detection_superclinical	Simple_chemical	vismodegib	0.975	179	189
+oncology_detection_superclinical	Simple_chemical	sonidegib	0.972	191	200
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.936	202	207
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.953	209	214
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.933	216	221
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.949	223	228
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.936	230	233
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.943	235	239
+oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.944	241	245
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.950	247	252
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.948	254	259
+oncology_detection_superclinical	Gene_or_gene_product	EZH2	0.952	261	265
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.946	267	273
+oncology_detection_superclinical	Gene_or_gene_product	CDKN2A	0.946	275	281
+oncology_detection_superclinical	Gene_or_gene_product	CDKN1C	0.945	283	289
+oncology_detection_superclinical	Gene_or_gene_product	CDK4	0.953	291	295
+oncology_detection_superclinical	Gene_or_gene_product	CCND1	0.954	297	302
+oncology_detection_superclinical	Gene_or_gene_product	PTPRC	0.952	304	309
+oncology_detection_superclinical	Gene_or_gene_product	HOXA9	0.956	311	316
+oncology_detection_superclinical	Gene_or_gene_product	HOXA10	0.948	318	324
+oncology_detection_superclinical	Gene_or_gene_product	HOXA11	0.944	326	332
+oncology_detection_superclinical	Gene_or_gene_product	HOXD10	0.953	334	340
+oncology_detection_superclinical	Gene_or_gene_product	HOXD11	0.945	342	348
+oncology_detection_superclinical	Gene_or_gene_product	HOXD13	0.942	350	356
+oncology_detection_superclinical	Gene_or_gene_product	GATA4	0.955	358	363
+oncology_detection_superclinical	Gene_or_gene_product	GATA6	0.955	365	370
+oncology_detection_superclinical	Gene_or_gene_product	WT1	0.950	372	375
+oncology_detection_superclinical	Gene_or_gene_product	PAX3	0.944	377	381
+oncology_detection_superclinical	Gene_or_gene_product	MYT1	0.947	383	387
+oncology_detection_superclinical	Gene_or_gene_product	NEUROD1	0.953	389	396
+oncology_detection_superclinical	Gene_or_gene_product	SOX2	0.941	398	402
+oncology_detection_superclinical	Gene_or_gene_product	FOXG1	0.951	404	409
+oncology_detection_superclinical	Gene_or_gene_product	LHX2	0.947	411	415
+oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.959	417	421
+oncology_detection_superclinical	Gene_or_gene_product	5	0.958	422	423
+oncology_detection_superclinical	Gene_or_gene_product	TBX5	0.954	425	429
+oncology_detection_superclinical	Gene_or_gene_product	EN1	0.916	431	434
+oncology_detection_superclinical	Gene_or_gene_product	EN2	0.825	436	439
+oncology_detection_superclinical	Gene_or_gene_product	MSX1	0.945	441	445
+oncology_detection_superclinical	Gene_or_gene_product	MSX2	0.940	447	451
+oncology_detection_superclinical	Gene_or_gene_product	DLX1	0.948	453	457
+oncology_detection_superclinical	Gene_or_gene_product	DLX2	0.944	459	463
+oncology_detection_superclinical	Gene_or_gene_product	polycomb repressive complex 1	0.926	465	494
+oncology_detection_superclinical	Gene_or_gene_product	hedgehog	0.943	496	504
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.959	524	537
+oncology_detection_superclinical	Cancer	round cell sarcoma	0.929	539	557
+oncology_detection_superclinical	Cancer	undifferentiated sarcoma	0.754	559	583
+oncology_detection_superclinical	Cancer	bone sarcoma	0.936	585	597
+# entities with no span returned under --team v1-lead: HHIP, SHH, IHH, DHH - see the note below; all four ARE recognized by the gene-focused team.
+oncology_detection_superclinical	Organism	sonic hedgehog	0.654	21	35
+oncology_detection_superclinical	Organism	indian hedgehog	0.784	37	52
+genome_detection_bioclinical	GENE/PROTEIN	SHH	0.920	0	3
+genome_detection_bioclinical	GENE/PROTEIN	IHH	0.925	5	8
+genome_detection_bioclinical	GENE/PROTEIN	DHH	0.935	10	13
+genome_detection_bioclinical	GENE/PROTEIN	HHIP	0.940	15	19
+genome_detection_bioclinical	GENE/PROTEIN	sonic hedgehog	0.865	21	35
+genome_detection_bioclinical	GENE/PROTEIN	indian hedgehog	0.858	37	52
+protein_detection_pubmed	protein	SHH	0.933	0	3
+protein_detection_pubmed	protein	IHH	0.931	5	8
+protein_detection_pubmed	protein	DHH	0.864	10	13
+protein_detection_pubmed	protein	HHIP	0.937	15	19
+protein_detection_pubmed	protein	sonic hedgehog	0.938	21	35
+protein_detection_pubmed	protein	indian hedgehog	0.939	37	52
+# NOTE 2026-12-21: HHIP, SHH, IHH and DHH returned no span under --team v1-lead (drugs+genes),
+# but ARE recognized at 0.920-0.940 by --team v3-synthetic-lethality (genome_detection_bioclinical),
+# whose rows are appended above. The v1-lead miss is a team/label-set artefact, NOT an unrecognized
+# term. Also recorded as an NER failure mode worth knowing: oncology_detection_superclinical labels
+# "sonic hedgehog" and "indian hedgehog" as Organism. Grounding is name recognition, not fact-checking.
