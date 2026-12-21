@@ -46,6 +46,40 @@ a tier.
 before running the simulation, not after. If a night's work cannot name what would kill the lead, that
 itself is the finding to record.
 
+### Stall provenance — mandatory on any `STALLED` row (ADR-0026, added 2026-12-21)
+
+`STALLED` is the one status that asserts an **absence**, and an absence claim is only as good as the
+search behind it. A row stalled on data or tool availability **must name**:
+
+- **which sources were searched**, by name — e.g. *"cBioPortal and DepMap; **GEO, SRA and ArrayExpress not
+  searched**"* — and
+- **what the next unsearched source would be**, or **which missing tool** is the block.
+
+**Phrase it as a claim about the search, not about the world.** Write *"not found in X or Y; Z not
+searched"*, never *"no public dataset contains it"*. **A stall whose search is unrecorded is treated by the
+next night as unverified, not as settled.** This rule exists because night 4 logged `L-FH-BCOR2` as stalled
+on the grounds that no public matrix carried a *BCOR::CCNB3* fusion — it had searched genotype matrices and
+not GEO, where **GSE34800 had been public since 2012**, and night 5 lifted the stall and killed the node.
+
+### What an `OWNER-READY` row must carry (ADR-0026)
+
+Promotion makes a row **eligible** to reach the owner; it is **never by itself a clinical recommendation**,
+and the golden rules are unaffected by it. Before any row goes, the register must carry adjacent to it:
+
+1. **What kind of claim it is** — actionable finding, or **negative result / design constraint**. If it is
+   not actionable, say so in the **first sentence**.
+2. **Any unresolved criterion gating the frame** the finding sits in, with the consequence if it resolves
+   adversely.
+3. **Any residual source correlation** across the qualifying nights that the independence table structurally
+   cannot catch (shared provider, shared laboratory, shared comparator disease).
+
+### Pre-registered cross-night predictions (ADR-0026)
+
+Where one night's entry states what a **later** night's result should be and the later night tests it,
+**call out both the prediction and its outcome**. A prediction registered in advance and then borne out is
+stronger than the same result found post hoc, and the register should make that visible rather than leave
+it to be reconstructed.
+
 ### Promotion status
 
 | Status | Meaning |
