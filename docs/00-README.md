@@ -231,8 +231,16 @@ These are mandatory. A sub-agent on a smaller model should refuse to violate any
 
 - Specific personal dosing recommendations for any individual.
 - Replacing or modifying any clinical regimen.
+- **Assessing any individual's concurrent regimen** (prescription, OTC, supplement, or dietary) against
+  therapy they are receiving, or labelling a compound helping / neutral / harmful *for a person*.
+  Documented interactions are in scope as pharmacology; applying them to someone's actual medication list
+  is not — that belongs with their treating oncologist and hospital pharmacist.
+- Starting, stopping, delaying, substituting, or sequencing any therapy for any individual.
+- Timing an intervention to a particular person's treatment window.
 - Speculative gene therapies the agent invents (only published constructs/trials are in scope).
 - Generic "anti-cancer diet" recommendations not tied to CIC-DUX4 biology.
+
+The boundary and the reasoning behind it are normative in [`SCOPE.md`](../SCOPE.md).
 
 ---
 

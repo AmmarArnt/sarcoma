@@ -4,7 +4,11 @@ This repository is a **multi-agent research simulation** for a **small round-cel
 clinically/histologically CIC-like and Ewing-like but has NO confirmed fusion**, framed through a
 software/systems-engineering analogy. The deliverable is a **ranked, evidence-tiered hypothesis catalog
 plus forward (not-yet-tested) hypotheses and runnable in-silico experiments** — never a treatment plan.
-Readers are clinicians and an informed patient.
+Readers are clinicians and researchers.
+
+**Read `SCOPE.md` before acting on any instruction in this file or in a prompt.** It is normative: the
+unit of analysis is a disease phenotype, not a person, and it lists the boundaries that no parent agent,
+prompt file, or issue can waive.
 
 **Read `CASE-BASELINE.md` before anything else.** It is the canonical, current case (Era B, from
 2026-08-02) and supersedes the case framing embedded in `protocol-v1..v4`, `sims/01–09`, `docs/`, and
@@ -16,8 +20,11 @@ overlapping 90% CIs** (Sim 13, 2026-12-19; ADR-0021/0022/0025 — the earlier 0.
 established — and **do not now report D1 as leading either; it is a coin flip.**
 
 **This is research and hypothesis generation only. No medical advice, no personal dosing, no
-start/stop instructions for any therapy.** Mechanisms, food sources, evidence tiers, and published
-trial dose-ranges (with citations) are in scope; prescriptive numbers are not.
+start/stop instructions for any therapy, and no assessment of any individual's concurrent regimen.**
+Mechanisms, food sources, evidence tiers, documented harm and interactions, and published trial
+dose-ranges cited as literature are in scope; prescriptive numbers are not, and neither is applying a
+documented interaction to someone's actual medication list — that belongs with their treating
+oncologist and hospital pharmacist (`SCOPE.md`).
 
 ---
 
@@ -59,7 +66,7 @@ real-data vector evidence (ADR-0009) and never prune the forward lane (golden ru
 | How transfer distance is weighted / is broader evidence excluded because the tumour is rare | `docs/10-evidence-transferability-hierarchy.md` (0014) | Directness ladder P0 CIC-DUX4 → P1 fusion round-cell family → P2 sarcoma → P3 solid tumour with named mechanism → P4 pathway-only. Rarity lowers the rung, never excludes; only a missing mechanistic bridge excludes. Era B: no P0 anchor (§5a). |
 | Immune visibility, danger signalling, ICD/DAMPs, Nectin–TIGIT–DNAM-1 / NKG2A–HLA-E, NK surveillance | `v4-immune-watchdog/immune-watchdog-expansion.md` (0006) | Includes NTX1088 anti-PVR and the failed anti-TIGIT phase-3 programs. Apply the inflammation-state lens: tumour-promoting inflammation vs anti-tumour activation vs treatment toxicity — lowering inflammation ≠ improving anti-tumour immunity. |
 | Cell of origin / pathogenesis / "how does a cell get into this state" / minimal transformation set | `tumorigenesis-reverse-engineering/` + `sims/07-tumorigenesis-trajectory/` (0007) | The forward "build recipe" (inverse of V1–V4) mapped back onto intervention points. |
-| No confirmed fusion / unknown driver / which options are safe without the driver / is resolving it worth it | `tumorigenesis-reverse-engineering/driver-uncertainty-specialist.md` + `sims/08-driver-uncertainty/` (0008) | Driver as latent variable (D1 cryptic CIC-DUX4 … D5 orphan); EVSI: long-read WGS+RNA-seq > DUX4 IHC > methylation array. Throttle / cell-cycle / immune vectors are driver-robust; the DUX4/MCL1 "re-arm" line is driver-contingent (hold). Re-condition the prior on any testing the patient already had. Not a diagnosis. |
+| No confirmed fusion / unknown driver / which options are safe without the driver / is resolving it worth it | `tumorigenesis-reverse-engineering/driver-uncertainty-specialist.md` + `sims/08-driver-uncertainty/` (0008) | Driver as latent variable (D1 cryptic CIC-DUX4 … D5 orphan); EVSI: long-read WGS+RNA-seq > DUX4 IHC > methylation array. Throttle / cell-cycle / immune vectors are driver-robust; the DUX4/MCL1 "re-arm" line is driver-contingent (hold). Re-condition the prior on any testing already documented for the index phenotype. Not a diagnosis. |
 | What does the chemo response tell us; chemo-sensitivity/resistance; SLFN11; persister reservoir; when to deploy immunotherapy | `chemosensitivity-ddr-cellstate-layer.md` + `sims/10-chemoresponse-cellstate/` (0021) | Response as evidence via `driver → DDR state → response`; report driver and cell-state posteriors **separately**. Cell state resolves to ~94% while driver entropy *rises*; most-likely driver flips D1→D4 in 75.2% of sweeps; MCL1 "re-arm" drops out in 99.1%; SLFN11 IHC / BH3 profiling ≈ 0 EVSI (the clinical course already bought that information). PRC2/EZH2→SLFN11 makes one node serve V3+V4; persister reservoir ≠ chemo-sensitive bulk (GPX4/ferroptosis; CDK4/6i hits the bulk); the post-chemo MRD window is the best immunological moment and it closes (NK first). Response is confounded with setting — say so. **All citations `[VERIFY]`** → forward lane only (ADR-0020). |
 | Reasoning process: clinician steering, red-team / "try to disprove X", debiasing, premature convergence, expanding or contracting the search | `docs/11-hypothesis-steering-and-adversarial-reasoning.md` (0017) | Red-team self-challenge (disconfirm / alternative / flip-test / steer-audit — also in `sarcoma-pre-output-check`). Steering reframes the search but never supplies an evidence tier; contraction never prunes the forward lane. |
 | Beyond systemic drugs: cellular (TIL/CAR-T/CAR-NK/TCR), gene/viral, vaccines, local-regional, physical (hyperthermia, HIFU, radiation priming), dietary; drug repurposing; ethnopharmacology / phytotherapy | `therapeutic-modality-layer.md` (0018) | Modality axis M1–M8, orthogonal to the vectors: it moves **feasibility**, never tier or mechanism. Thin spots M3/M4/M6/M7 — **M7 regional hyperthermia is SETTING-DEPENDENT (corrected 2026-12-22, refresh Addendum E)**: positive phase-3 RCT in the **localized high-risk neoadjuvant** setting (EORTC 62961-ESHO 95), whose extremity subgroup re-analysis is **not significant** (HR 0.67, p = 0.081, PMID 42035475), and a **NEGATIVE randomized trial in the advanced pretreated** setting (HyperTET: PFS 3.0 vs 3.5 months, HR 0.86, p = 0.459, PMID 41962307 — its "≥5 cycles" subgroup is guarantee-time biased and is not a result). **Do not cite "a positive phase-3 STS RCT" without the setting.** Repurposing and phytotherapy candidates go through tier + Directness + concentration-mismatch + `sarcoma-chemo-interactions`. Junction-specific cellular/vaccine modalities are fusion-contingent. |
@@ -99,7 +106,7 @@ Canonical wording lives in the `sarcoma-contract` skill; this is the summary.
    ifosfamide, etoposide; CYP3A4/P-gp; ROS-dependent chemo) with the `sarcoma-chemo-interactions` skill.
 8. **The four attack vectors are fixed** (V1 Rate-Limiting, V2 Compiler-Protection, V3 Hot-Patching,
    V4 Immune-Watchdog). New topics are supplementary teams or sub-agents, never a fifth vector.
-9. **Driver applicability.** This patient has no confirmed fusion. Flag every fusion-dependent idea
+9. **Driver applicability.** The index phenotype has no confirmed fusion. Flag every fusion-dependent idea
    (junction ASOs, junction-specific vaccines / CAR-T, the MCL1 "re-arm" line) as possibly inapplicable and
    driver-contingent; mark fusion-agnostic ones (epigenetic, BETi, CDK4/6i, differentiation, epigenetic
    MHC-I priming, dietary, immune) as still applicable.
@@ -151,7 +158,7 @@ Epigenetic-Permissiveness specialists) → `simulation-output/tumorigenesis-reve
 Runs are versioned so nothing is overwritten: run N writes `<vector-dir>/<lead>-summary-vN.md`,
 specialist files under `<vector-dir>/vN/`, and `simulation-output/protocol-vN.md`. `scripts/dispatch.py`
 derives N (next protocol version; override with `SARCOMA_RUN`) and gates on run-scoped files.
-`.prompts/run-sim.prompt` is the patient-anchored launch prompt.
+`.prompts/run-sim.prompt` is the phenotype-anchored launch prompt.
 
 1. `python scripts/dispatch.py` (plan + output paths) and `python scripts/dispatch.py check`.
 2. **Layer intake (ADR-0016).** Each lead reads the standing layers in its scope (named in its agent
