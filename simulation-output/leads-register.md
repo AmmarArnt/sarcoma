@@ -131,6 +131,8 @@ it to be reconstructed.
 | **L-D1-MHCI-chromatin** | On the **CIC-DUX4** branch, class-I suppression is **transactivator-level, not chromatin-level** | **6** (2026-12-22) | **0.35.** Basis: GSE248040's three **CIC-DUX4 PRIMARY TUMOURS** (CIC2/CIC3/CIC4, verified `tissue: CICn Primary tumor`). **K-C1 FIRED: *HLA-B* is the least-active class-I gene in 0/3 samples on all three active-mark assays** — it carries H3K4me3 **3.115x / 6.444x / 15.569x**. So *HLA-B*'s promoter is **competent** on this branch, while night 5 found the module transcriptionally **low** (`L-D1-MHCI`: *HLA-B* −2.53, *NLRC5* −1.96, all p < 0.005). Most economical reconciliation: the promoters are open and the module is held down by low *NLRC5*. | `Mechanistic` (primary human tumour chromatin, n = 3) | n/a — first night | CIC-DUX4 material shows H3K27me3 over *HLA-B* comparable to the Ewing lines, or *NLRC5* restoration fails to raise class-I in a CIC-DUX4 model | `EXPLORING` — **registered as forward hypothesis FH-N6.1, NOT as a finding.** n = 3, no replicates, no within-series comparator, and **the series has no repressive-mark track to check the alternative against.** **If true, an EZH2 inhibitor is the wrong tool on the D1 branch — which carries one of the two joint-highest posteriors.** One night, three tumours: **nothing follows from it yet** |
 | **L-M7-HYPERTHERMIA** | Regional hyperthermia added to chemotherapy benefits soft-tissue sarcoma | **6** (2026-12-22) | **no confidence offered as a lead — this row exists to record a CORRECTION.** `therapeutic-modality-layer.md` (ADR-0018) and CLAUDE.md both carried "M7 has a **positive phase-3 STS RCT**" and it had **never been re-verified**. Live retrieval: **HyperTET (PMID 41962307, *ESMO Open* 2026) is NEGATIVE** — trabectedin ± RHT in advanced STS, n = 118, median PFS **3.0 vs 3.5 months**, stratified HR **0.86 (0.57–1.29), p = 0.459**; its "≥5 cycles" subgroup (12.8 vs 7.8 months) is **guarantee-time biased and is not a result**. And the original trial's **extremity subgroup re-analysis is not significant** (PMID 42035475, HR 0.67 [0.39–1.17], **p = 0.081**, absolute 5-yr OS difference 15.6% with a CI **touching zero**). | `Clinical-Trial` (two randomized trials, one positive in one setting, one negative in another) | n/a — a refresh lane, not a simulation | — (not a kill-criterion row) | **`KILLED` as the unqualified claim; the qualified claim survives.** Positive in the **localized high-risk neoadjuvant** setting; **negative** added to a later-line single agent in **advanced** disease. **Setting is the whole story.** M7 still moves **feasibility only**, never tier or mechanism (ADR-0018 unchanged) |
 | **L-CONDENSATE** | Fusion-oncoprotein **biomolecular condensates** are a tractable target in the round-cell family | **6** (2026-12-22) | **0.10 that it is actionable for this case**; **0.85 that the mechanism is real.** Basis: in Ewing, **EWS::FLI1 hijacks BAF through condensates formed by the prion-like domains of EWS and ARID1A**, and loss of condensate-competent ARID1A impairs tumour progression (PMID 39344201) — but the same authors state targeting is hard because the interactions are **transient**, and a systematic survey concludes cancer-driving LLPS scaffolds **"lack targeting options by current FDA-approved drugs"** (PMID 41039633, *Genome Biology* 2025, which names soft tissue sarcomas explicitly). | `Mechanistic` (mechanism) / `Theoretical` (transfer and tractability) | n/a — first night; a refresh lane, not a simulation | no agent, no trial, and a prerequisite this case has not met | **`STALLED` — concept-only (F5), and DRIVER-CONTINGENT in the strongest sense (golden rule 9): every mechanism above requires a fusion oncoprotein with a prion-like domain, and THIS PATIENT HAS NO CONFIRMED FUSION.** Sources searched: **PubMed 2024–2026 via `pubmed_fetch.py`, 53 records reranked**. **Not searched: patents, preprint servers, ClinicalTrials.gov for condensate-directed agents.** Changes nothing in the catalog today |
+| **L-W1-K3** | **An AND-gate (missing-self AND stress ligand) is NECESSARY — silence alone is not safe** | **6** (2026-12-22) | **0.96**, up from 0.95. Basis: **a third curating organisation** — CZI CELLxGENE Census, release **2025-11-08** (pinned, ADR-0027), **36,841,000** normal/primary/single-cell human cells, **753 cell types**, **616** retained at ≥500 cells. Silence alone flags **154/616 = 25.0%**, **inside** the 21–44% band and **within 0.0 points of night 4's independent 25%**; sweep **10.1%–40.1%**, **no setting at which silence alone is safe**. Method control K4-A passes first (immune **5.412** > all **4.272** > CNS/neural **1.664**). | `Preclinical-Cell` (real human single-cell transcriptomics, normal tissue) | **YES — data provider** (CZI vs HPA vs NIH/GTEx: the one axis per-night auditing structurally could not catch, and the axis the register itself named). **Scoring rule copied UNCHANGED from nights 3–5, so only the data layer differs.** | no second signal separates a silent tumour cell from a silent normal cell | **`OWNER-READY`, caution 3 DISCHARGED.** Four nights · three providers · two assay layers · 54 → 616 units · **25–34%** throughout. **The pre-registered cross-night prediction is BORNE OUT: neural types 3.72× over-represented among the flagged (34.4% vs 9.3%), 53 of 57 neural types flagged.** Still a **negative result and a design constraint** — nothing to act on. |
+| **L-W1-K3-notgate-cd47** | A ***CD47*/SIRPα NOT-gate** rescues the attacked cell types — the *CD47* half of the row night 5 killed | **6** (2026-12-22) | **0.35**, **re-opened from 0.10**. Basis: of **21 attacked neural cell types**, ***CD47* rescues 16/21** (cortical neurons 8.687 / 8.270 / 6.973 / 6.241); non-neural attacked 14/30. Night 5 measured **protein by IHC on one** attacked type and got 0/1. | `Preclinical-Cell` (transcript, n=21) **vs** night 5's `Mechanistic` protein IHC, n=1 | **YES — data provider and resolution**, and it **contradicts** rather than confirms | the two nights disagree on the one axis that decides it | **`EXPLORING` — re-opened on the *CD47* half ONLY.** The ***HLA-E* half stays `KILLED` and is strengthened: 0/21 on a fourth night** (non-neural 7/30). Three reasons this qualifies rather than reverses: protein n=1 vs transcript n=21; *"above the cohort median"* is **a weak bar for a broadly expressed gene**, inherited unchanged only so the comparison would be like-for-like; **16/21 ≠ 21/21** — five attacked neural types (GABAergic neurons, *CD47* **0.154**) are rescued by **neither** gate. **Transcript ≠ surface CD47 available to engage SIRPα — neither night measured that.** **It does NOT rescue `L-W1-K3-suff`.** |
 
 > **L-W1 night-3 summary.** Arm A as natural biology is **killed** (K0(a) fired on three independent
 > lines). Arm B is **stalled** above the synapse timescale. **K3 did not fire at tissue resolution** and
@@ -473,7 +475,7 @@ with a method control passing on each night. Three cautions travel with it and *
 | **`L-V34-HLAB-fn`** | A **CIC-DUX4** line under EZH2i, or any primary-tumour EZH2i series. Both of tonight's lines are EWSR1::FLI1 (**P1**, and this case has **no P0 anchor**) | tests the branch carrying the joint-highest posterior, which is wholly untested |
 | **`L-V34-NLRC5`** | **Knock *NLRC5* down and see whether the *TAP1*/*PSMB9* arm collapses while *HLA-B* does not.** The experiment is named and the prediction is directional | separates the direct PRC2 arm from the indirect transactivator arm — the mechanism question Sim 17 opened and did not close |
 | **`L-D1-MHCI`** | A third CIC-DUX4 cohort, ideally **protein or methylation** rather than array transcript | would promote it; two datasets agree and the row needs one more |
-| **`L-W1-K3`** | **A non-HPA cell-type resource** — CZI CELLxGENE Census answered **HTTP 200** this session (it read-timed-out earlier the same night), but `cellxgene-census` is not installed | breaks the provider correlation named above |
+| ~~**`L-W1-K3`**~~ **DONE n6** | ~~A non-HPA cell-type resource~~ — CZI CELLxGENE Census answered **HTTP 200** this session (it read-timed-out earlier the same night), but `cellxgene-census` is not installed | breaks the provider correlation named above |
 | **`L-BCOR-PRC11`** | Whether the PRC1.1 signature has any **drug-tractable** node at all | nothing was asked about actionability tonight |
 
 **Do not re-log** `L-W1-K3-suff` (killed twice now, on two different bases), `L-W1-A`, `L-V3-SLFN11`,
@@ -510,11 +512,11 @@ named tooling — not evidence — as the block on two separate rows for three c
 
 | Status | Rows |
 |---|---|
-| **`OWNER-READY`** (≥3 independent nights) | **`L-W1-K3`** — AND-gate **necessity**, 0.90 → 0.92 → 0.95 · **`L-V34-HLAB`** — H3K27me3 at *HLA-B*, 0.60 → 0.85 → **0.90** |
+| **`OWNER-READY`** (≥3 independent nights) | **`L-W1-K3`** — AND-gate **necessity**, 0.90 → 0.92 → 0.95 → **0.96 (FOUR nights, three providers)** · **`L-V34-HLAB`** — H3K27me3 at *HLA-B*, 0.60 → 0.85 → **0.90** |
 | `CORROBORATED` | — (both former `CORROBORATED` rows promoted or superseded) |
 | `KILLED` | `L-W1-A` (n3) · `L-W1-K3-suff` (n4, n5) · `L-V3-SLFN11` Ewing branch (n4) · `L-V3-PRC2dep` (n4) · `L-W1-K3-notgate` (n5, pre-registered) · `L-V34-HLAB-spec` (n5, **re-killed n6 on a new basis**) · `L-FH-BCOR2` (n5) · **`L-V34-NLRC5-sep`** (n6, **pre-registered direction, and the direction was wrong**) · **`L-M7-HYPERTHERMIA`** (n6, as the unqualified claim) |
 | `STALLED` | `L-W1-B` (above the synapse timescale) · `L-V4-FHV1` (PRISM access) · **`L-CONDENSATE`** (n6, concept-only + fusion-contingent) |
-| `EXPLORING` | `L-W1-A-eng` · `L-W1-B-vs-A` · `L-W1-K3-rescue` · `L-V34-HLAB-fn` · `L-BCOR-PRC11` · `L-D1-MHCI` · **`L-V34-NLRC5`** (0.55 → **0.75**) · **`L-V34-HLAB-bivalent`** · **`L-D1-MHCI-chromatin`** |
+| `EXPLORING` | `L-W1-A-eng` · `L-W1-B-vs-A` · `L-W1-K3-rescue` · `L-V34-HLAB-fn` · `L-BCOR-PRC11` · `L-D1-MHCI` · **`L-V34-NLRC5`** (0.55 → **0.75**) · **`L-V34-HLAB-bivalent`** · **`L-D1-MHCI-chromatin`** · **`L-W1-K3-notgate-cd47`** (n6, **re-opened**) |
 
 ### ⚠ `L-V34-HLAB` is now `OWNER-READY`. Read this before it goes anywhere.
 
@@ -547,28 +549,44 @@ lines (n6, 0.90)**, same direction, rising confidence, with a control passing ea
 on this row the honest covering sentence is: *a well-replicated chromatin observation in the wrong
 driver branch, whose functional half is one night old.*
 
-### `L-W1-K3`'s fourth night was attempted and is INCOMPLETE — recorded, not claimed
+### ✅ `L-W1-K3`'s fourth night COMPLETED — the HPA provider correlation is BROKEN
 
-The register named the move: *"a non-HPA cell-type resource — CZI CELLxGENE Census … but
-`cellxgene-census` is not installed."* **It was installed tonight** (1.18.0) and the Census answered:
-release **2025-11-08**, **217,768,036 cells**, of which **36,841,000** are normal / primary / single-cell
-across **753 cell types** and 59 tissues — by far the largest cohort any L-W1-K3 night has had, and a
-genuinely different provider.
+The register named the move and the block: *"a non-HPA cell-type resource — CZI CELLxGENE Census … but
+`cellxgene-census` is not installed."* **It was installed tonight (1.18.0) and the night ran to
+completion.**
 
-**`sims/22-lw1-k3-census/run_sim22.py` is committed with its four kill criteria pre-registered
-(K4-A method control first, K4-B necessity kill, K4-C a cross-night prediction that neural types recur
-among the flagged, K4-D provider-independence against the 21–44% band), but the expression read had not
-returned when this file was written.** The scoring rule is copied unchanged from nights 3–5 so that only
-the data layer differs.
+**Census release `2025-11-08` (pinned, never the `"stable"` alias — ADR-0027): 36,841,000 normal /
+primary / single-cell human cells, 753 cell types, 59 tissues; 616 cell types retained.** By far the
+largest cohort any L-W1-K3 night has had, **from a different curating organisation**, with the scoring
+rule **copied unchanged** from nights 3–5 so only the data layer differs.
 
-> **`L-W1-K3` therefore remains at 3 nights and 0.95 — no fourth-night confidence is entered, and the
-> HPA provider correlation is NOT yet broken.** A run that did not finish is not a result. **The next
-> night can execute the committed script as-is**; the likely fix is to read by contiguous coordinate
-> blocks rather than ~185,000 scattered `soma_joinid`s, which is what made it slow.
+**Silence alone flags 154/616 = 25.0%** at the matched cut — **inside** the 21–44% band and **within 0.0
+points of night 4's independent 25%**. The sweep runs **10.1%–40.1%**, with **no setting at which silence
+alone is safe**. **K4-B does not fire. K4-A passes** (immune 5.412 > all 4.272 > CNS/neural 1.664).
+**K4-C, registered in advance, is borne out emphatically: neural types are 3.72× over-represented among
+the flagged, and 53 of the atlas's 57 neural cell types are flagged.**
+
+**Caution 3 on the `OWNER-READY` promotion is now DISCHARGED.** Four nights, **three providers**
+(NIH/GTEx · HPA ×2 · CZI), two assay layers, 54 → 616 units of analysis, **25–34%** throughout.
 
 **K1 still gates the whole L-W1 frame.** Fourth consecutive night of recording that it needs
 immune-infiltrate data on *this* tumour, which **does not exist**, and is therefore not advanceable in
 silico. **If K1 resolves the wrong way, a well-characterised AND-gate answers a misapplied question.**
+
+### ⚠ And the fourth night partially REVERSES one of night 5's kills
+
+Night 5 killed `L-W1-K3-notgate` on **HLA-E 0/1 and CD47 0/1** at protein level. Of tonight's **21
+attacked neural cell types**: ***HLA-E* rescues 0/21** — **the kill confirmed on a fourth night and a
+different provider, and now the better-supported half** — but ***CD47* rescues 16/21** and **does not
+replicate**. *CD47* reads 8.687 / 8.270 / 6.973 / 6.241 in cortical neurons.
+
+**The CD47 half of that row is therefore re-opened; the HLA-E half stays killed and is strengthened.**
+Three reasons this qualifies rather than reverses: night 5 measured **protein by IHC on one** attacked
+type while tonight is **transcript on 21**; *"above the cohort median"* is **a weak bar for a broadly
+expressed gene**, inherited unchanged only so the comparison would be like-for-like; and **16/21 is not
+21/21** — five attacked neural types, GABAergic neurons among them (*CD47* 0.154), are **rescued by
+neither gate**. **It does NOT rescue `L-W1-K3-suff`**, which stays killed: the AND-gate still attacks
+**8.3%** of normal cell types, 21 of them neural.
 
 ### What a further independent night would have to change
 
@@ -578,7 +596,7 @@ silico. **If K1 resolves the wrong way, a well-characterised AND-gate answers a 
 | **`L-V34-HLAB-fn`** | A **CIC-DUX4 EZH2i expression series** — note this is a *different* GEO query from the ChIP one that found GSE248040, and has not been run | the functional half is 2 lines on 1 night, both EWSR1::FLI1 |
 | **`L-V34-NLRC5`** | **The round-cell reversal.** In 27 round-cell lines *PSMB8*/*PSMB9*/*TAP1* out-couple *HLA-B*, the opposite of the 1,673-line result. Re-ask on a larger round-cell cohort, or on primary tumours | tests whether the killed split is true *in this lineage only* — which would partially revive `L-V34-NLRC5-sep` on a narrower claim |
 | **`L-D1-MHCI-chromatin`** | *NLRC5* restoration in a CIC-DUX4 model, or any CIC-DUX4 repressive-mark data | FH-N6.1 is n = 3 and one night; it is a hypothesis, not a finding |
-| **`L-W1-K3`** | **Finish Sim 22.** The script and its criteria are committed and pre-registered | the provider correlation is still unbroken |
+| **`L-W1-K3-notgate-cd47`** | **Surface CD47 protein on the attacked neural types.** Transcript says a CD47 NOT-gate would spare 16/21; night 5's protein night said 0/1 | the two nights disagree on the one axis that decides it, and neither measured surface CD47 available to engage SIRPα |
 | **`L-D1-MHCI`** | A third CIC-DUX4 cohort, ideally protein or methylation | unchanged from night 5; two datasets agree and it needs one more |
 | **`L-BCOR-PRC11`** | Whether the PRC1.1 signature has any drug-tractable node | unchanged from night 5; nothing asked tonight |
 

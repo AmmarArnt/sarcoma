@@ -1,0 +1,48 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.953	330	343
+disease_detection_superclinical	DISEASE	sarcoma	0.892	345	352
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.958	0	5
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.939	7	12
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.930	14	19
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.949	21	26
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.937	28	31
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.950	33	37
+oncology_detection_superclinical	Gene_or_gene_product	ULBP1	0.961	39	44
+oncology_detection_superclinical	Gene_or_gene_product	ULBP2	0.951	46	51
+oncology_detection_superclinical	Gene_or_gene_product	ULBP3	0.955	53	58
+oncology_detection_superclinical	Gene_or_gene_product	MICA	0.898	60	64
+oncology_detection_superclinical	Gene_or_gene_product	MICB	0.902	66	70
+oncology_detection_superclinical	Gene_or_gene_product	RAET1E	0.948	72	78
+oncology_detection_superclinical	Gene_or_gene_product	CD47	0.939	80	84
+oncology_detection_superclinical	Gene_or_gene_product	MKI67	0.952	86	91
+oncology_detection_superclinical	Gene_or_gene_product	TOP2A	0.948	93	98
+oncology_detection_superclinical	Gene_or_gene_product	NKG2A	0.947	100	105
+oncology_detection_superclinical	Gene_or_gene_product	SIRPalpha	0.956	107	116
+oncology_detection_superclinical	Gene_or_gene_product	NKG2D	0.945	118	123
+oncology_detection_superclinical	Cell	natural killer cell	0.896	125	144
+oncology_detection_superclinical	Cell	neuron	0.917	146	152
+oncology_detection_superclinical	Cell	astrocyte	0.951	154	163
+oncology_detection_superclinical	Cell	Bergmann glial cell	0.960	165	184
+oncology_detection_superclinical	Cell	GABAergic neuron	0.954	186	202
+oncology_detection_superclinical	Cell	hepatocyte	0.941	204	214
+oncology_detection_superclinical	Cell	cardiomyocyte	0.945	216	229
+oncology_detection_superclinical	Cell	memory B cell	0.954	231	244
+oncology_detection_superclinical	Cell	macrophage	0.932	246	256
+oncology_detection_superclinical	Cell	fibroblast	0.940	258	268
+oncology_detection_superclinical	Cell	chondrocyte	0.939	270	281
+oncology_detection_superclinical	Gene_or_gene_product	I	0.593	293	294
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.956	330	343
+oncology_detection_superclinical	Cancer	sarcoma	0.597	345	352
+anatomy_detection_electramed	Anatomy	natural killer cell	0.794	125	144
+anatomy_detection_electramed	Anatomy	neuron	0.931	146	152
+anatomy_detection_electramed	Anatomy	astrocyte	0.903	154	163
+anatomy_detection_electramed	Anatomy	Bergmann glial cell	0.937	165	184
+anatomy_detection_electramed	Anatomy	GABAergic neuron	0.878	186	202
+anatomy_detection_electramed	Anatomy	hepatocyte	0.950	204	214
+anatomy_detection_electramed	Anatomy	cardiomyocyte	0.959	216	229
+anatomy_detection_electramed	Anatomy	memory B cell	0.926	231	244
+anatomy_detection_electramed	Anatomy	macrophage	0.922	246	256
+anatomy_detection_electramed	Anatomy	fibroblast	0.962	258	268
+anatomy_detection_electramed	Anatomy	chondrocyte	0.955	270	281
+anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.945	330	343
+anatomy_detection_electramed	Anatomy	sarcoma	0.763	345	352

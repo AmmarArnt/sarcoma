@@ -1,0 +1,1 @@
+HLA-A. HLA-B. HLA-C. HLA-E. B2M. TAP1. ULBP1. ULBP2. ULBP3. MICA. MICB. RAET1E. CD47. MKI67. TOP2A. NKG2A. SIRPalpha. NKG2D. natural killer cell. neuron. astrocyte. Bergmann glial cell. GABAergic neuron. hepatocyte. cardiomyocyte. memory B cell. macrophage. fibroblast. chondrocyte. MHC class I. major histocompatibility complex. Ewing sarcoma. sarcoma.

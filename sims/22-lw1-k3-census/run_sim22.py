@@ -32,6 +32,11 @@ way, a well-characterised AND-gate answers a misapplied question.
 ----------------------------------------------------------------------------------------------
 THE SCORING RULE IS COPIED UNCHANGED so that only the DATA LAYER differs
 ----------------------------------------------------------------------------------------------
+PERFORMANCE NOTE (recorded, not hidden): a first attempt used CAP=300 (~185,000 cells) with
+UNSORTED soma_joinids and did not return in 85 minutes. TileDB-SOMA reads by coordinate block, so
+scattered ids cost many random reads. This version sorts the ids and uses CAP=60. The scoring rule
+below is UNCHANGED either way.
+
 Presentation score = mean of HLA-A, HLA-B, HLA-C, B2M, TAP1
 Stress score       = mean of ULBP1, ULBP2, ULBP3, MICA, MICB, RAET1E
 NOT-gates          = HLA-E (NKG2A), CD47 (SIRPalpha)
@@ -80,7 +85,7 @@ PROLIF = ["MKI67", "TOP2A"]          # method-control context, as in nights 4-5
 GENES = PRESENT + STRESS + NOTGATE + PROLIF
 
 MIN_CELLS = 500        # a cell type must have at least this many cells to enter
-CAP = 300              # cells sampled per cell type
+CAP = 60               # cells sampled per cell type (see PERFORMANCE NOTE in the docstring)
 SEED = 20261222
 
 IMMUNE_KEY = ["t cell", "b cell", "monocyte", "macrophage", "natural killer", "dendritic",
@@ -129,19 +134,22 @@ def main():
         obs = obs[obs.cell_type.isin(keep)]
         print(f"    {len(keep)} cell types with >= {MIN_CELLS} cells")
 
-        rng = np.random.default_rng(SEED)
-        picks = (obs.groupby("cell_type", group_keys=False)
+        picks = (obs.groupby("cell_type", group_keys=False, observed=True)[
+                     ["soma_joinid", "cell_type"]]
                     .apply(lambda g: g.sample(min(len(g), CAP), random_state=SEED)))
-        ids = picks.soma_joinid.to_numpy()
-        print(f"    sampled up to {CAP}/cell type -> {len(ids):,} cells")
+        # SORTED coords: TileDB-SOMA reads by coordinate block, so scattered joinids cost many
+        # random reads. A first attempt with CAP=300 and unsorted ids did not return in 85 min;
+        # recorded in RESULTS.md rather than silently retried.
+        ids = np.sort(picks.soma_joinid.to_numpy())
+        print(f"    sampled up to {CAP}/cell type -> {len(ids):,} cells (sorted joinids)")
 
         print("\n[2] expression slice for the gene panel")
         ad = cc.get_anndata(
             census=census, organism="Homo sapiens",
             obs_coords=ids,
             var_value_filter=f"feature_name in {GENES}",
-            column_names={"obs": ["soma_joinid", "cell_type", "tissue_general"],
-                          "var": ["feature_name"]},
+            obs_column_names=["soma_joinid", "cell_type", "tissue_general"],
+            var_column_names=["feature_name"],
         )
         print(f"    anndata {ad.shape} · genes {list(ad.var.feature_name)}")
 
