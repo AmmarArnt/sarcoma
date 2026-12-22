@@ -1,0 +1,1 @@
+HLA-A. HLA-B. HLA-C. HLA-E. B2M. TAP1. TAP2. NLRC5. PSMB8. PSMB9. HOXA9. HOXA10. HOXD10. HOXD11. ACTB. GAPDH. RPL13A. CDKN2A. SLFN11. ULBP1. GPX4. EZH2. PRC2. H3K27me3. H3K4me3. H3K27ac. tazemetostat. EWSR1. FLI1. ERG. CIC. DUX4. Ewing sarcoma. soft tissue sarcoma. p300. MHC class I. antigen presentation.
