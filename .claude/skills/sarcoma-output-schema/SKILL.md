@@ -34,8 +34,12 @@ Output file: `simulation-output/protocol-vN.md`
 | Compound | Vector(s) | Mechanism (1 sentence) | Evidence tier | CIC-DUX4 specific? | Food sources | SOC contraindications |
 |---|---|---|---|---|---|---|
 
-### Supplements (only if dietary intake is insufficient AND safety profile is established)
-[Same columns, plus published-dose-range column with citations.]
+### Compound Pharmacology (literature-level; NOT a supplement protocol)
+[Same columns. Add a **Documented harm / antagonism** column — ATBC/CARET, SELECT, selenium's
+ narrow window, antioxidant-vs-ROS-chemo, and any CYP3A4 / P-gp interaction with the VDC/IE
+ backbone belong here, named. Do NOT add a dose column: where a published trial dose is
+ load-bearing, state it in prose as what that trial administered, with its citation. A column a
+ reader can read down and act on is out of scope (`SCOPE.md`).]
 
 ### Lifestyle (sleep, exercise, sun for vitamin D, fiber for microbiome)
 [Free-form, brief.]
@@ -170,7 +174,7 @@ Hard constraints: no mg/day prescriptions; "Brazil nuts: 1–2 per day" OK (RDA-
 
 Output: `simulation-output/v1-rate-limiting/supplement-protocol.md`
 
-Required fields per compound: standard supplement forms · dose ranges **from published clinical trials** (cite NCT or PubMed) · safety / upper limits · CYP3A4 / CYP2C9 / P-gp interactions · documented interactions with doxorubicin, vincristine, etoposide, ifosfamide, cyclophosphamide.
+Required fields per compound: standard forms · published trial dose ranges **stated in prose as what the trial administered**, with NCT or PubMed cited (not as an actionable column) · safety / upper limits · CYP3A4 / CYP2C9 / P-gp interactions · documented interactions with doxorubicin, vincristine, etoposide, ifosfamide, cyclophosphamide. Report these as pharmacology. Do not apply them to any individual's regimen (`SCOPE.md`).
 
 Every supplement entry ends: "consult oncologist before starting — possible interactions with [specific drugs]."
 

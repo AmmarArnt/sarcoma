@@ -6,6 +6,11 @@
 > `ADR-0001..0020`. Those artifacts are **preserved, not rewritten**; §5 tells you how to read them.
 >
 > **Research simulation / hypothesis generation only. NOT medical advice, NOT a diagnosis.**
+>
+> **This describes an index *phenotype*, not a patient under care.** It is a research input: the
+> clinical pattern that anchors which questions are worth asking. It is not a chart, not a request
+> for care, and not a basis for any individual decision. `SCOPE.md` is normative and overrides this
+> file where they appear to conflict.
 
 ---
 

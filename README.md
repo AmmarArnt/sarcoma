@@ -19,6 +19,12 @@ tested yet, and small **computational experiments** anyone can re-run.
 > ⚠️ **Research and hypothesis generation only.** Nothing here is medical advice, a dose, or a
 > start/stop instruction. It's meant to inform reading and to start grounded conversations with
 > qualified clinicians.
+>
+> **The unit of analysis is a disease phenotype, not a person.** This repository does not assess any
+> individual's regimen, time anything to anyone's treatment, or answer "is this safe for me." Interaction
+> questions about a regimen someone is actually taking belong with their treating oncologist and hospital
+> pharmacist — they hold the full medication list, organ function, cycle timing, and the authority to act.
+> See **[`SCOPE.md`](SCOPE.md)**, which is normative and overrides any other file here.
 
 ---
 
@@ -28,7 +34,8 @@ tested yet, and small **computational experiments** anyone can re-run.
 
 | Document | What it is |
 |---|---|
-| [`CASE-BASELINE.md`](CASE-BASELINE.md) | **Read this first — the current working snapshot of the case** (Era B, from 2026-08-02): what's established vs inferred vs still open, the driver posterior, the cell-state read, and how to read the older artifacts. |
+| [`SCOPE.md`](SCOPE.md) | **What this repository is and is not** — the normative boundary. Read it before `CASE-BASELINE.md`. |
+| [`CASE-BASELINE.md`](CASE-BASELINE.md) | **The index phenotype — the current working snapshot** (Era B, from 2026-08-02): what's established vs inferred vs still open, the driver posterior, the cell-state read, and how to read the older artifacts. |
 | [`simulation-output/chemosensitivity-ddr-cellstate-layer.md`](simulation-output/chemosensitivity-ddr-cellstate-layer.md) | What the chemotherapy response reveals about the cell's DNA-damage-response state, the relapse reservoir, and **when** in the treatment course immunotherapy has its best window. |
 | [`simulation-output/protocol-v4.md`](simulation-output/protocol-v4.md) | **The main hypothesis catalog — ranked and evidence-tiered.** (v4, 2026-06-25: an evidence-verified update of v3 — adds the p300/CBP multi-vector MHC-I-restoring node + DUX4-STAT1 immune-evasion arm; `protocol-v1/v2/v3.md` retained as prior baselines.) **Era-A document** — read alongside `CASE-BASELINE.md` §5. |
 | [`simulation-output/era-b-correction-record-2026-12.md`](simulation-output/era-b-correction-record-2026-12.md) | **⚠ Read with `CASE-BASELINE.md` — what was corrected on 2026-12-19 and why.** Two numbers the catalog asserted turned out not to be in their sources; the driver posterior was re-derived on verified anchors and **D4 no longer leads D1**. The cell-state read survived unchanged. |
