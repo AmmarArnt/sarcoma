@@ -173,7 +173,7 @@ Nothing else in the scoring changes.
 The ladder is itself the framework's principled response to the atypical case: when fusion status is
 unresolved, **P1 (the fusion round-cell family) is the robust evidence anchor** and P0 is discounted by
 the driver posterior (§4). The ladder is fusion-agnostic in construction — it classifies *evidence by
-biological proximity*, a classification that does not depend on the patient's junction being confirmed.
+biological proximity*, a classification that does not depend on the tumour's junction being confirmed.
 
 ---
 

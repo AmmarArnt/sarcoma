@@ -38,7 +38,7 @@ Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like smal
 
 ## Metastatic Disease Specialist
 
-Once you have read the five inputs, spawn this specialist with the Agent tool (`subagent_type: general-purpose`, `model: opus`). Give it `CASE-BASELINE.md`, the five summaries (not the specialist files underneath), and the schema role `metastatic-specialist`. Its question: do the vectors and the mRNA findings apply equally to lung metastases and the post-chemotherapy minimal-residual-disease state this patient is in, or does metastatic biology change the recommendations? It writes `simulation-output/metastatic-disease-considerations-vN.md`. Keep reading and reconciling while it runs.
+Once you have read the five inputs, spawn this specialist with the Agent tool (`subagent_type: general-purpose`, `model: opus`). Give it `CASE-BASELINE.md`, the five summaries (not the specialist files underneath), and the schema role `metastatic-specialist`. Its question: do the vectors and the mRNA findings apply equally to pulmonary metastatic disease and to the post-chemotherapy minimal-residual-disease state this phenotype presents, or does metastatic biology change the picture? It writes `simulation-output/metastatic-disease-considerations-vN.md`. Keep reading and reconciling while it runs.
 
 ## What the synthesis must get right
 
