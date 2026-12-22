@@ -129,6 +129,38 @@ Honest audit of `protocol-v2.md` + the V4 outputs against the modality grid. Fea
 
 ### The headline correction — M7 regional hyperthermia (a real, missed sarcoma signal)
 
+> ## ⚠ DATED CORRECTION BLOCK — 2026-12-22 (night 6). Read before quoting the section below.
+>
+> **The body of this section is NOT retro-edited** (Era-A/Era-B discipline, ADR-0022/0025). It remains
+> the 2026-08 record. **What follows amends it.** Source: `evidence-refresh-2026-12.md` **Addendum E**,
+> PMIDs retrieved live from NCBI 2026-12-22 and read at abstract level.
+>
+> **The claim "M7 has a positive phase-3 STS RCT" is TRUE ONLY OF ONE SETTING, and a newer randomized
+> trial in a different setting is NEGATIVE.**
+>
+> 1. **HyperTET — NEGATIVE** (PMID **41962307**, *ESMO Open* 2026, German Interdisciplinary Sarcoma
+>    Group). Randomized, open-label, multicentre: **trabectedin + regional hyperthermia vs trabectedin**
+>    in **advanced** STS after ≥1 anthracycline line, **n = 118**.
+>    **Median PFS 3.0 (95% CI 2.5–5.0) vs 3.5 months (95% CI 2.8–5.9); stratified HR 0.86
+>    (95% CI 0.57–1.29), p = 0.459.** The primary endpoint failed.
+>    ⚠ Its **"≥5 cycles" subgroup** (12.8 vs 7.8 months) is **defined by how much treatment a patient
+>    received**, so early progressors cannot be in it — **guarantee-time / immortal-time bias. It is not
+>    a result and must not be quoted as one.**
+> 2. **The original trial's extremity subgroup is NOT significant** (PMID **42035475**, *Cancer* 2026) —
+>    post-hoc Sarculator analysis of EORTC 62961-ESHO 95 itself, extremity STS **n = 135**, median
+>    follow-up 136 months: **HR 0.67 (95% CI 0.39–1.17), p = 0.081**, absolute 5-year OS difference
+>    **15.6% (95% CI 0.0%–31.4%)** — **the interval touches zero.**
+> 3. **Supporting but uncontrolled** (PMID **43167889**, *Radiation Oncology* 2026): definitive RT + RHT
+>    in **unresectable** STS, **retrospective n = 42, no comparator** — 93%/90% completion, late ≥ grade 2
+>    radiation toxicity 14%, ORR 22%, DCR 75%. **Feasibility and toxicity only, not benefit.**
+>
+> **What M7's entry should now say:** positive in the **localized, high-risk, neoadjuvant** setting;
+> **negative** added to a later-line single agent in **advanced** disease; the extremity re-analysis of
+> the positive trial does not reach significance. **Setting is the whole story.** The ADR-0018 rule is
+> unchanged — M7 moves **feasibility**, never tier or mechanism — and **this case is not an extremity STS
+> in the EORTC population.** This is a removed overstatement, not a killed modality.
+> **Still not a recommendation of any kind.**
+
 The **EORTC 62961-ESHO 95** randomised phase-3 trial (Issels et al., *Lancet Oncol* 2010;11:561–570;
 NCT00003052; `[PMID VERIFY]`) added **regional hyperthermia** to neoadjuvant chemotherapy in localised
 **high-risk soft-tissue sarcoma** and reported improved local progression-free and (on long-term follow-up,
