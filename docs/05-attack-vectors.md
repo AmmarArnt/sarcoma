@@ -246,7 +246,7 @@ Direct evidence for each mechanism in CIC-DUX4 specifically is more limited than
 - Tier: Theoretical.
 
 **4e. Neoantigen Vaccine (clinical, experimental)**
-- Patient-specific peptide vaccine targeting the patient's exact junction sequence.
+- Patient-specific peptide vaccine targeting the tumour's exact junction sequence.
 - Junction sequence varies across patients (see file 02) — pan-CIC-DUX4 vaccines would need to cover multiple variants.
 - Tier: Theoretical / Preclinical.
 
@@ -328,4 +328,4 @@ CIC-rearranged sarcoma standard of care today typically involves multi-agent che
 - Curcumin, EGCG, quercetin, and others have documented cytochrome P450 interactions that could alter drug metabolism — relevant for any concurrent medication.
 - Grapefruit-like CYP3A4 interactions are *not* the only concern; dietary compounds at supplement-level doses are pharmacologically active.
 
-Any dietary recommendation surfaced by this simulation must carry the orchestrator-level annotation: "potential interactions with standard-of-care chemotherapy and concurrent medications — must be reviewed by the patient's oncologist before any change."
+Any dietary recommendation surfaced by this simulation must carry the orchestrator-level annotation: "potential interactions with standard-of-care chemotherapy and concurrent medications; a question about a regimen an actual patient is taking belongs with their treating oncologist and hospital pharmacist" (`SCOPE.md`).

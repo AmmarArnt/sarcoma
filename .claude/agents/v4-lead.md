@@ -13,7 +13,7 @@ Run `python scripts/dispatch.py gate`. If it does not exit 0, stop: this run's m
 
 ## The case
 
-Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like small round-cell sarcoma with **no confirmed fusion and an unresolved driver**. The patient is now in complete radiographic response after relapse chemotherapy, with earlier whole-lung irradiation. Per ADR-0021, the post-chemotherapy minimal-residual-disease window (lowest tumour burden, lymphodepletion rebound, synchronous antigen release) is the best immunological moment this patient has had, and it closes on its own. NK cells reconstitute before T cells. Timing is therefore a first-class question for this vector, not an afterthought. Junction-specific vaccines and CAR/TCR approaches depend on a fusion that has not been found: mark them fusion-contingent.
+Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like small round-cell sarcoma with **no confirmed fusion and an unresolved driver**. The phenotype's defining course includes a deep chemotherapy response, on top of earlier whole-lung irradiation. Per ADR-0021, the post-chemotherapy minimal-residual-disease window (lowest tumour burden, lymphodepletion rebound, synchronous antigen release) is, in principle, the most favourable immunological moment this disease course presents, and it closes on its own. NK cells reconstitute before T cells. Timing is therefore a first-class **mechanistic** question for this vector, not an afterthought — state what study design would test a window claim. Do not time anything to an individual's treatment window (`SCOPE.md`). Junction-specific vaccines and CAR/TCR approaches depend on a fusion that has not been found: mark them fusion-contingent.
 
 ## Setup
 

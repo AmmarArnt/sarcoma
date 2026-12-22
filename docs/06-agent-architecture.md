@@ -289,8 +289,9 @@ consolidated V1 output. Reconcile disagreements; do not just concatenate.
 Sub-agents:
   - Food Specialist: highest-density food sources, culinary preparation,
     bioactivity preservation
-  - Supplement Specialist: where food is insufficient; published dose
-    ranges from trials (cite); safety; CYP interactions
+  - Supplement Specialist: compound pharmacology where food cannot deliver
+    the concentration; published trial dose ranges (cite); safety; CYP
+    interactions — literature level, never a protocol for a person
   - Bioavailability Specialist: absorption optimization, timing, synergistic
     pairs that meaningfully alter PK (with evidence)
 
@@ -384,11 +385,17 @@ curcumin, etc.), document:
 Output: simulation-output/v1-rate-limiting/vN/supplement-protocol.md
 
 Hard constraints:
-  - DO NOT prescribe doses. Report trial doses with citations.
+  - DO NOT prescribe doses. Report trial doses with citations, in prose, as
+    what that trial administered — never as a column a reader can act on.
   - If a compound has no human trial data, say so and stop. Do not
     extrapolate from cell-line concentrations.
-  - Every supplement entry must end with "consult oncologist before
-    starting — possible interactions with [specific drugs]"
+  - This is pharmacology, NOT a protocol. Do not assess any individual's
+    concurrent regimen and do not label a compound helping / neutral /
+    harmful for a person (SCOPE.md).
+  - Document harm and antagonism as a required field, not an optional one.
+  - Every entry must end with "a question about a regimen someone is
+    actually taking belongs with their treating oncologist and hospital
+    pharmacist — documented interactions with [specific drugs]"
 ```
 
 ### V1 Sub-Agent: Bioavailability Specialist

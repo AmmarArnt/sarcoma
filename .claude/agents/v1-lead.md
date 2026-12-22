@@ -27,7 +27,7 @@ Spawn all three in one message so they run in parallel (Agent tool, `subagent_ty
 | Supplement | `supplement-specialist` | `v1-supplement` | `simulation-output/v1-rate-limiting/vN/supplement-protocol.md` |
 | Bioavailability | `bioavailability-specialist` | `v1-bioavailability` | `simulation-output/v1-rate-limiting/vN/bioavailability.md` |
 
-The Bioavailability specialist reproduces the Shoba 1998 caveat from `docs/05-attack-vectors.md` verbatim for any curcumin + piperine entry. Piperine's CYP3A4 / P-gp inhibition against ifosfamide, vincristine, etoposide and doxorubicin is a priority interaction for this patient.
+The Bioavailability specialist reproduces the Shoba 1998 caveat from `docs/05-attack-vectors.md` verbatim for any curcumin + piperine entry. Piperine's CYP3A4 / P-gp inhibition against ifosfamide, vincristine, etoposide and doxorubicin is the priority interaction to document against this phenotype's VDC/IE backbone — as published pharmacology, never as an assessment of anyone's regimen (`SCOPE.md`).
 
 ## Reconciling
 

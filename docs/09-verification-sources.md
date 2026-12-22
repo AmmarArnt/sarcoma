@@ -7,7 +7,7 @@ not a one-off used only for the translational-feasibility layer.
 
 > **Not medical advice.** This registry says *where to verify a fact*, not what anyone should do. A
 > source confirming that a drug is "approved" or a trial is "recruiting" is a statement about
-> *status*, never about benefit for this patient.
+> *status*, never about benefit for any individual.
 
 ---
 

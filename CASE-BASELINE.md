@@ -139,7 +139,7 @@ this case. **That assumption no longer holds.**
 | **CIC-DUX4-direct** (p300/CBP papers, MCL1 tumoroid papers, DUX4-STAT1/ISG antagonism, GSE60740) | P0 — closest possible | **Discounted to ~D1+D2 posterior — now ~0.42, up from ~0.36 (2026-12-19 correction) — not excluded.** Still the best mechanistic anchor *if* the driver is CIC-class. |
 | **Ewing / fusion round-cell family** (SARC028, SLFN11/EWS-FLI1, rEECur, Ewing DepMap proxy lines) | P1 — one rung down | **Up-weighted, but less sharply than before.** D4 is **no longer "the leading hypothesis"** — it is tied with D1 (§3). The chemo phenotype still independently matches this family, so this remains *a* closest-available anchor — **alongside, not ahead of, the CIC-class one.** |
 | **Fusion-agnostic** (host biology, immune/NK, cell-cycle, danger-signalling, modality/feasibility) | full weight | **Unchanged — full weight.** These were never driver-dependent and are the most robust part of the catalog. |
-| **Evidence conditioned on the chemo-RESISTANT CIC phenotype** (POLE-high/repair-proficient reasoning) | assumed to apply | **Contradicted by this patient's phenotype** — down-weight sharply. |
+| **Evidence conditioned on the chemo-RESISTANT CIC phenotype** (POLE-high/repair-proficient reasoning) | assumed to apply | **Contradicted by the index phenotype** — down-weight sharply. |
 
 A useful side effect: the Ewing-proxy substitutions the sims already made out of necessity (Sim 2 used
 Ewing DepMap lines because no CIC-DUX4 CRISPR screen exists) are **less of a compromise under Era B than
@@ -153,7 +153,7 @@ they were under Era A**.
 | **"Resolve the driver first"** is the highest-leverage next action (ADR-0008) | **Qualified.** Still top-EVSI, but its purpose narrowed: it now mainly serves to re-open the fusion-contingent options. The therapeutically decisive variable (DDR state) was already resolved by the clinical course. |
 | **MCL1 "re-arm the DUX4 death program"** — most promising novel target | **Held / demoted on two independent axes** — driver-contingent (ADR-0008) *and* phenotypically argued against (intact apoptotic priming, ADR-0021). Also cardio-gated by prior anthracycline. |
 | **Junction-specific ASO / vaccine / TCR-T / CAR-T** | **Held.** Requires both a real fusion *and* a resolved junction; the drivers that support it lost posterior mass. |
-| **"CIC-DUX4 is chemo-resistant"** as a background assumption | **Does not describe this patient.** Any reasoning that leaned on it must be re-derived. |
+| **"CIC-DUX4 is chemo-resistant"** as a background assumption | **Does not describe the index phenotype.** Any reasoning that leaned on it must be re-derived. |
 | EZH2i repositioned as MHC-I priming, not cytotoxic (Sim 2, real DepMap data) | **Unchanged, and reinforced** — it gains a second rationale (SLFN11 maintenance, ADR-0021). Sim 2's real-data finding stands. |
 | Throttle / cell-cycle / immune backbone (BETi, CDK4, NK/checkpoint) | **Unchanged** — driver-robust by construction (Sim 8), with one new caveat: CDK4/6i targets the cycling bulk, not the persister reservoir. |
 | Golden rules #1–#10; the four fixed vectors; all layers (host-biology, feasibility, modality, VoI, steering) | **Unchanged.** Golden rule #9 (the atypical-case flag) moves from a footnote to the **centre** of the framing. |
