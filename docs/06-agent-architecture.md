@@ -382,7 +382,7 @@ curcumin, etc.), document:
   - Documented interactions with chemo: doxorubicin, vincristine, etoposide,
     ifosfamide, cyclophosphamide
 
-Output: simulation-output/v1-rate-limiting/vN/supplement-protocol.md
+Output: simulation-output/v1-rate-limiting/vN/compound-pharmacology.md
 
 Hard constraints:
   - DO NOT prescribe doses. Report trial doses with citations, in prose, as
@@ -1012,7 +1012,7 @@ simulation-output/
 │   └── vN/immune-effects.md, oncogenic-risk.md   ← optional specialists
 ├── v1-rate-limiting/
 │   ├── v1-summary-vN.md                    ← V1 Lead's consolidated output
-│   └── vN/food-sources.md, supplement-protocol.md, bioavailability.md
+│   └── vN/food-sources.md, compound-pharmacology.md, bioavailability.md
 ├── v2-compiler-protection/
 │   ├── v2-summary-vN.md
 │   └── vN/antioxidant-protocol.md, dna-repair-support.md, anti-inflammatory-protocol.md

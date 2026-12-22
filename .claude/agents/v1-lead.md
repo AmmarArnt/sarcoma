@@ -24,7 +24,7 @@ Spawn all three in one message so they run in parallel (Agent tool, `subagent_ty
 | Specialist | Schema role | NER team | Output |
 |---|---|---|---|
 | Food | `food-specialist` | `v1-food` | `simulation-output/v1-rate-limiting/vN/food-sources.md` |
-| Supplement | `supplement-specialist` | `v1-supplement` | `simulation-output/v1-rate-limiting/vN/supplement-protocol.md` |
+| Supplement | `supplement-specialist` | `v1-supplement` | `simulation-output/v1-rate-limiting/vN/compound-pharmacology.md` |
 | Bioavailability | `bioavailability-specialist` | `v1-bioavailability` | `simulation-output/v1-rate-limiting/vN/bioavailability.md` |
 
 The Bioavailability specialist reproduces the Shoba 1998 caveat from `docs/05-attack-vectors.md` verbatim for any curcumin + piperine entry. Piperine's CYP3A4 / P-gp inhibition against ifosfamide, vincristine, etoposide and doxorubicin is the priority interaction to document against this phenotype's VDC/IE backbone — as published pharmacology, never as an assessment of anyone's regimen (`SCOPE.md`).

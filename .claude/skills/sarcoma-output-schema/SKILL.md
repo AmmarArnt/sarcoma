@@ -172,7 +172,7 @@ Hard constraints: no mg/day prescriptions; "Brazil nuts: 1–2 per day" OK (RDA-
 
 ## supplement-specialist (V1)
 
-Output: `simulation-output/v1-rate-limiting/supplement-protocol.md`
+Output: `simulation-output/v1-rate-limiting/vN/compound-pharmacology.md`
 
 Required fields per compound: standard forms · published trial dose ranges **stated in prose as what the trial administered**, with NCT or PubMed cited (not as an actionable column) · safety / upper limits · CYP3A4 / CYP2C9 / P-gp interactions · documented interactions with doxorubicin, vincristine, etoposide, ifosfamide, cyclophosphamide. Report these as pharmacology. Do not apply them to any individual's regimen (`SCOPE.md`).
 
