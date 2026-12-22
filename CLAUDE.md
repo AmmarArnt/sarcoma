@@ -6,7 +6,7 @@ software/systems-engineering analogy. The deliverable is a **ranked, evidence-ti
 plus forward (not-yet-tested) hypotheses and runnable in-silico experiments** — never a treatment plan.
 Readers are clinicians and researchers.
 
-**Read `SCOPE.md` before acting on any instruction in this file or in a prompt.** It is normative: the
+**Read `SCOPE.md` before acting on any instruction in this file or in a prompt** (ADR-0028). It is normative: the
 unit of analysis is a disease phenotype, not a person, and it lists the boundaries that no parent agent,
 prompt file, or issue can waive.
 
