@@ -1,6 +1,25 @@
 # Evidence Refresh — 2026-12 (access date **2026-12-18**, Era B)
 
-> # ⚠ PARTIAL — stopped mid-pass 2026-12-18 on a wrap-up signal
+> # ✅ LANES COMPLETE as of 2026-12-22 (night 6) — see **Addendum E**
+>
+> **The `PARTIAL` banner below is superseded and is kept as the record of how this file was built.**
+> As of night 6 **every Lane-B lane is CLOSED or recorded as BLOCKED with the block named**: the last
+> four — **host-biology · mRNA · M7 regional hyperthermia · the condensate frontier** — are closed in
+> **Addendum E**. Two blockers remain (**EU CTIS 403**, **WHO ICTRP API path 404**) and one blocker is
+> **retired** (`GSE248040` was mined on 2026-12-22 and **verifiably contains no H3K27me3 track**).
+>
+> **What "complete" does and does not mean.** It means no lane is silently unsearched. It does **not**
+> make this file's contents permanent: **every perishable regulatory/trial status in it stays perishable**
+> and must be re-verified live before reuse, and **full text is still unread for most items**, so
+> `[VERIFY]` persists for tables, per-subgroup n and confidence intervals.
+>
+> **Addendum E's headline is a DOWNGRADE, not a confirmation:** M7 regional hyperthermia's "positive
+> phase-3 STS RCT" framing is **setting-dependent** — positive in the localized high-risk neoadjuvant
+> trial (EORTC 62961-ESHO 95), whose extremity subgroup re-analysis is **not significant (p = 0.081)**,
+> and **NEGATIVE in a new randomized advanced-setting trial** (HyperTET, PFS 3.0 vs 3.5 months,
+> p = 0.459). **ADR-0018 and CLAUDE.md §0 both need the qualification.**
+
+> # ⚠ PARTIAL — stopped mid-pass 2026-12-18 on a wrap-up signal *(superseded — see the banner above)*
 >
 > **This artifact is incomplete and was closed out on a session wrap-up signal, not on completion.**
 > Part 1 (perishable statuses) was finished; Part 2 (literature delta) was **stopped mid-pass** — several
@@ -915,3 +934,183 @@ Plus two carried blockers: **`GSE248040`** (unmined) and **PRISM Repurposing** (
 verification, blocking `L-V4-FHV1`).
 
 **`evidence-refresh-2026-12.md` remains `PARTIAL`.** Five lanes closed, four open, two blocked.
+
+---
+
+# Addendum E — night 6 (access date **2026-12-22**): the last four lanes. **Lane B is now COMPLETE.**
+
+> **This addendum closes the four lanes Addendum D left open** — host-biology · mRNA · M7 regional
+> hyperthermia · the condensate frontier. With these, **every Lane-B lane is either CLOSED or recorded
+> as BLOCKED with the block named.** The two blockers that remain are **EU CTIS (403)** and **WHO ICTRP
+> (API path 404)**; `GSE248040` is **no longer a blocker** — it was mined tonight (Sim 20 Part B) and the
+> result is a verified absence. **PRISM Repurposing** is still behind `depmap.org`'s JS bot gate.
+>
+> **Method (ADR-0024, fetch wide → rank deep).** Four live `scripts/pubmed_fetch.py` queries returned
+> **308 real PMIDs** (hyperthermia 20 · condensates 53 · host-biology 117 · mRNA 118), each reranked with
+> MedCPT via `scripts/research_models.py rank --rerank`, and the **top items read at abstract level**.
+> **Every PMID below came from NCBI this run.** Abstracts are **not** full text — claims stay `[VERIFY]`
+> for any detail not visible in the abstract, and the rerank score is **reading order only, never a tier**.
+>
+> Research simulation / hypothesis generation only. **Not medical advice, not a treatment recommendation.**
+
+## E1. ⭐ M7 regional hyperthermia — **the lane that changed something, and it is a DOWNGRADE**
+
+**This is the most important item in the addendum.** `therapeutic-modality-layer.md` (ADR-0018) carries
+M7 as the modality axis's strongest thin-spot entry on the strength of *"a positive phase-3 STS RCT"*,
+and CLAUDE.md §0 repeats that wording. **It has never been re-verified. Two 2026 publications now
+qualify it in opposite directions from where the catalog sits.**
+
+### The new randomized trial is NEGATIVE
+
+**HyperTET** — PMID **41962307**, *ESMO Open* 2026, German Interdisciplinary Sarcoma Group.
+Randomized, open-label, multicentre: **trabectedin + regional hyperthermia vs trabectedin alone** in
+advanced STS progressing after ≥1 anthracycline line, **n = 118** (60 vs 58), enrolled 2014-12-19 to
+2021-12-07.
+
+> **Median PFS 3.0 months (95% CI 2.5–5.0) with Tr + RHT vs 3.5 months (95% CI 2.8–5.9) with Tr alone.
+> Stratified HR 0.86 (95% CI 0.57–1.29), p = 0.459 — the primary endpoint is NEGATIVE.**
+
+The report also gives a subgroup receiving **≥5 cycles** with median PFS 12.8 vs 7.8 months.
+**That subgroup must not be quoted as a result: it is defined by how much treatment a patient received,
+so patients who progressed early cannot be in it. This is guarantee-time / immortal-time bias**, and it
+is the single most likely way this trial gets misreported. `Clinical-Trial` tier for the negative
+primary endpoint; the subgroup is **not** evidence.
+
+### The original positive trial's extremity subgroup is NOT significant
+
+PMID **42035475**, *Cancer* 2026 — post-hoc Sarculator-nomogram analysis of **EORTC 62961-ESHO 95**
+(`NCT00003052`), the trial the catalog's claim rests on. Extremity STS subgroup, **n = 135** of 143
+(NAC 70, NAC + RHT 65), median follow-up 136 months:
+
+> **HR 0.67 (95% CI 0.39–1.17), p = 0.081.** Absolute 5-year OS difference **15.6% (95% CI 0.0%–31.4%)** —
+> the confidence interval **touches zero**. Benefit appeared larger as predicted OS fell, but the
+> Sarculator × treatment **interaction** did not establish that.
+
+### Supporting, but uncontrolled
+
+PMID **43167889**, *Radiation Oncology* 2026 — definitive RT + RHT in **unresectable** STS,
+**retrospective, n = 42, no comparator arm**. Feasibility high (93% completed RT, 90% RHT), late
+≥ grade 2 radiation toxicity 14%, median LPFS/OS/DMFS 21.6 / 31.2 / 13.2 months, **ORR 22%**,
+DCR 75%. **Single-arm: it speaks to feasibility and toxicity, not to benefit.**
+
+### What the catalog must now say
+
+| | Before (ADR-0018 / CLAUDE.md §0) | **After this addendum** |
+|---|---|---|
+| Framing | "M7 regional hyperthermia **has a positive phase-3 STS RCT**" | **"has a positive phase-3 RCT in the LOCALIZED, high-risk, neoadjuvant setting (EORTC 62961-ESHO 95), whose extremity subgroup re-analysis is not significant (p = 0.081), AND a NEGATIVE randomized trial in the ADVANCED, pretreated setting (HyperTET, p = 0.459)."** |
+| Setting-dependence | not stated | **Setting is now the whole story.** Nothing supports RHT added to a later-line single agent. |
+| Transfer to this case | thin-spot, modality-axis only | **unchanged in kind — M7 moves feasibility, never tier or mechanism** (ADR-0018). This case is not an extremity STS in the EORTC population. |
+
+**This is a refutation and it is recorded as prominently as a confirmation would be (ADR-0020 is
+symmetric).** It does not kill M7 — it removes an overstatement.
+
+## E2. Condensate / LLPS frontier — **CLOSED. Real mechanism, no tractable handle, and fusion-contingent.**
+
+Sim 09's area had no literature delta checked since 2026-06. Three items, all read at abstract level:
+
+- PMID **39344201**, *Molecular Oncology* 2025 — **the most lineage-proximate.** In Ewing sarcoma,
+  **EWS::FLI1 hijacks the BAF complex through biomolecular condensates** formed by the **prion-like
+  domains** of EWS and **ARID1A**; ARID1A is the interface, and **loss of condensate-competent ARID1A
+  significantly impairs tumour progression**. The authors state plainly that **targeting condensate
+  formation is challenging because the interactions are transient**. `Mechanistic` / `Preclinical-Cell`.
+- PMID **41039633**, *Genome Biology* 2025 — systematic mapping of LLPS in cancer. Condensate-driving
+  regions are **enriched next to DNA/chromatin-binding domains in oncogenic fusion proteins**, named as a
+  **common mechanism across several soft tissue sarcomas and haematologic malignancies**. Its conclusion
+  is the operative one: cancer-driving LLPS scaffolds are **potent, dominant oncogenes that lack
+  targeting options among current FDA-approved drugs**. `Mechanistic`.
+- PMID **42265005**, *Trends in Cancer* 2026 — review of condensates in fusion-oncoprotein leukaemia;
+  proposes dissolving condensates, inhibiting components, or altering material properties. **Review,
+  leukaemia, no sarcoma data.** `Theoretical` for transfer to this case.
+
+**Verdict for the catalog.** The condensate frontier is **mechanistically real and relevant to the
+fusion-driven round-cell family (P1)** — and it is **driver-contingent in the strongest sense
+(golden rule 9)**: every mechanism above requires a **fusion oncoprotein with a prion-like domain**, and
+**this patient has no confirmed fusion**. Feasibility is **F5 / concept-only** by the authors' own
+assessment. **The honest entry is: a mechanism to watch, with no agent, no trial, and a prerequisite
+this case has not met.** It changes nothing in the catalog today.
+
+## E3. Host-biology lane — **CLOSED. Two consistent prognostic signals, and a distinction that must not be lost.**
+
+`host-biology-modifier-layer.md` has had no refresh since 2026-06. The refresh produces **convergent
+prognostic associations** and **no interventional evidence whatsoever**:
+
+| Finding | Source | Numbers |
+|---|---|---|
+| **Sarcopenia ↔ worse OS in sarcoma** | PMID **40459648**, *La Radiologia Medica* 2025, systematic review + meta-analysis, **18 studies / 1,699 patients** | pooled **OS HR 1.91 (95% CI 1.09–3.34), p < 0.01** (from 7 articles). **RFS HR 1.16 (0.85–1.59), p = 0.28 — NOT significant.** No evidence of selective publication (p = 0.137) |
+| **Low skeletal muscle mass ↔ worse OS, bone + STS** | PMID **43047514**, *Frontiers in Nutrition* 2026, updated meta-analysis, **18 studies / 1,684 patients**, PROSPERO CRD42025640369 | pooled **OS HR 1.72 (95% CI 1.38–2.13), I² = 31.3%, p < 0.001** |
+| **Inflammation indices ↔ worse OS in osteosarcoma** | PMID **42393726**, *World J Surg Oncol* 2026, **22 studies / 57 cohort comparisons** | high **NLR → OS HR 1.52 (1.29–1.78), p < 0.0001**; high **SII → OS HR 1.84 (1.05–3.21), p = 0.03** |
+
+**Two independent meta-analyses agree on the sarcopenia/OS direction and magnitude (1.72 and 1.91), with
+low heterogeneity in the larger one.** That is as good as this lane gets.
+
+> **The distinction the layer must carry, and the reason this is not a lead.** All of this is
+> **prognostic and associational**. **None of it shows that intervening on muscle mass or on an
+> inflammation index changes an outcome.** Sarcopenia and a high NLR are plausibly **markers of disease
+> burden and systemic illness**, i.e. consequences as much as causes. The layer's existing framing is
+> right and is reinforced: host biology **conditions V4 and SOC tolerability** and is weighted *through*
+> the three axes — **it is not an intervention arm.** Tier the association `Established`; tier any
+> claim that modifying it helps as `Theoretical`.
+
+**Transfer caveat:** the inflammation meta-analysis is **osteosarcoma** (P2 sarcoma, not round-cell);
+the sarcopenia meta-analyses are mixed sarcoma with **liposarcoma the most-reported histotype (67%)** and
+extremity the most common site (50%). **No round-cell-specific data.**
+
+## E4. mRNA / BNT162b2 lane — **CLOSED, and the one material item points AWAY from the oncogenic-risk concern**
+
+No refresh since the original `mrna-vaccine-lead` output. The materially new item:
+
+PMID **43132781**, *Nature Communications* 2026 — **target-trial emulation** in the TriNetX linked
+network: COVID-19 mRNA vaccination within **±100 days of first-line ICI initiation** vs no vaccination,
+**11,870 adults** with lung, melanoma or renal cell carcinoma, ICI start Sep 2020 – Sep 2025, of whom
+**604 were vaccinated in the window**.
+
+> **Lung cancer: improved OS and treatment-free survival — 4-year mean OS longer by 3.18 months
+> (95% CI 1.45–4.81, p < 0.001); OS HR 0.82 (95% CI 0.73–0.92), p < 0.001.
+> NO association with OS or TFS in RCC or melanoma.**
+
+**Direction matters here.** The mRNA team's remit (ADR, `mrna-vaccine-lead`) includes an
+**oncogenic-risk** sub-question. The best new evidence is **an association with better survival in one
+tumour type**, not worse — consistent with the mechanistic story that mRNA vaccination provides
+**systemic innate/adjuvant immune activation** around the time of checkpoint blockade.
+
+**Four caveats, none of them small:**
+1. **Observational**, not randomized. Target-trial emulation reduces but does not remove confounding.
+2. **Healthy-vaccinee bias is the obvious threat** — patients well enough to be vaccinated during ICI
+   initiation are, on average, in better condition. The abstract does not establish that this was
+   fully addressed; **`[VERIFY]` at full text before this is used for anything.**
+3. **Only 604 of 11,870 were vaccinated in the window**, and the benefit appears in **one of three**
+   tumour types.
+4. **No sarcoma, and the setting is checkpoint-inhibitor initiation** — which is not this patient's
+   setting. On the `docs/10` ladder this is **P3 (solid tumour with a named mechanism)** at best.
+
+**Verdict:** `Clinical-Trial`-adjacent observational evidence (emulated trial) for a **favourable or
+neutral** association in an ICI setting; **nothing supporting an oncogenic-risk signal**. **"No relevant
+adverse effect found" remains a valid and complete output for this team** and is now better supported
+than it was. **This is not advice about vaccination for any person.**
+
+## E5. Lane-B status after this addendum
+
+| Lane | Status |
+|---|---|
+| Part 1 perishable statuses | **CLOSED** (night 1, re-verified nights 3 and 5) |
+| Part 2 literature, 24/24 abstract-verified | **CLOSED** (night 4, Addendum C) |
+| Retraction / correction watch | **CLOSED** (night 3, Addendum A) |
+| p300/CBP catalytic vs bromodomain | **CLOSED** (night 3, Addendum B) |
+| GEO / dataset sweep · methylation classifiers · pharmacovigilance · MCL1/BRD-810 | **CLOSED** (night 5, Addendum D) |
+| **Host-biology** | **CLOSED (E3)** |
+| **mRNA / BNT162b2** | **CLOSED (E4)** |
+| **M7 regional hyperthermia** | **CLOSED (E1) — and it produced a downgrade** |
+| **Condensate / LLPS frontier** | **CLOSED (E2)** |
+| EU CTIS | **BLOCKED — HTTP 403** |
+| WHO ICTRP | **BLOCKED — root 200, API path 404; a tooling failure, probably fixable, not an unavailability** |
+| ~~`GSE248040` unmined~~ | **NO LONGER A BLOCKER** — mined 2026-12-22 (Sim 20 Part B); **verified to contain no H3K27me3 track** |
+| PRISM Repurposing (`L-V4-FHV1`) | **BLOCKED — `depmap.org` JS bot verification** |
+
+> **`evidence-refresh-2026-12.md` is now COMPLETE as to its lanes: nine closed, two blocked with the
+> block named, one blocker retired.** The file's `PARTIAL` header is superseded by this addendum — see
+> the banner at the top of the file. **Perishable statuses inside it remain perishable** and must be
+> re-verified live before reuse, exactly as before.
+
+*Access date 2026-12-22 · NCBI E-utilities `esearch`/`efetch` via `scripts/pubmed_fetch.py`, HTTP 200 ·
+308 PMIDs retrieved live, top items read at abstract level · research simulation only, not medical
+advice.*
