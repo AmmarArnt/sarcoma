@@ -23,7 +23,16 @@ Canonical copy, with full wording, is in **`.claude/agents/orchestrator.md`** (t
 Spending rule unchanged: on `Wrap up for today`, stop and finalize this file.
 
 
-> **Read this file first, then that night's new archive.org input.** Then read
+> **⚠ Read `SCOPE.md` FIRST — it is normative and it overrides this file (ADR-0028, landed on `main`
+> 2026-12-22 via PRs #48 and #49, from outside this lane).** The unit of analysis is a **disease
+> phenotype, not a person**. Five hard boundaries: no assessment of any individual's concurrent regimen
+> (including "helping / neutral / harmful" **for a person**), no dosing for an individual, no
+> start / stop / delay / substitute / sequence instruction, no timing an intervention to a particular
+> person's treatment window, no second opinion. **Check every planned lane against it before running the
+> night, not after writing it up** — night 7's owner-originated lead needed re-framing and the re-framing
+> is what made it a good question.
+>
+> **Then read this file, then that night's new archive.org input.** Then read
 > `CASE-BASELINE.md` (the canonical Era-B case) before doing anything else.
 >
 > Companion file: **`handoff/input-triage.md`** — the running log of which external inputs were
@@ -33,9 +42,197 @@ Spending rule unchanged: on `Wrap up for today`, stop and finalize this file.
 > Research simulation / hypothesis generation only. **Not medical advice, not a diagnosis.**
 
 **Workspace:** `/Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research` (git worktree)
-**Branch:** `AmmarArnt/nightly-research` · **write access granted (mandate item 1)** — commit and open PRs
+**Branch:** cut fresh from `origin/main` each night — night 7 used `AmmarArnt/nightly-research-n7`;
+earlier nights reused `AmmarArnt/nightly-research`, whose remote copy is stale after each squash-merge
+(see the night-7 branch note) · **write access granted (mandate item 1)** — commit and open PRs
 without asking. **You own any PR you open until it is ready; only the owner approves or merges.**
 **Interpreter:** `/Users/ammararnautovic/code/sarcoma/.venv/bin/python` (worktrees have no venv of their own)
+
+---
+
+## Night 7 — 2026-12-23
+
+**The whole night went to one owner-originated lead: NAD⁺ supplements.** One sim (**23**), five register
+rows, **two kills**, no promotions, **nothing sent to the owner.** No new ADR — the night changed no
+framework rule.
+
+**Branch `AmmarArnt/nightly-research-n7`, cut fresh from `origin/main` at `116912b`.** Numbering taken
+from `origin/main` after `git fetch`, as every night since night 3: **sim 23**, next free ADR **0029**
+(0027 and 0028 are taken; **none was written tonight**).
+
+> **Branch note.** The old lane branch `AmmarArnt/nightly-research-n6` still carries night 6's five
+> pre-squash commits and is **not** an ancestor of `main` — PR #47 was squash-merged, and its content
+> **is** on `main` (`sims/20`, `21`, `22` all present). Rather than reset-and-force-push as nights 4 and
+> 5 did, night 7 **branched fresh from `origin/main`**, which is simpler and leaves the old branch
+> harmless. **Check `git ls-tree origin/main sims/` before concluding anything is missing.**
+
+### ⚠ READ FIRST: the scope boundary moved between nights, and it changed this night's shape
+
+**`main` advanced past night 6 through two PRs that did not come from this lane** — **#48** "Scope the
+repository to disease-level research, not individual care" and **#49** "Align the runtime surfaces with
+SCOPE.md, and record the boundary as ADR-0028". **`SCOPE.md` is now normative and overrides every other
+file in the repository**, this handoff included.
+
+**The owner's new lead, as asked, was one sentence from the wrong side of boundary 1** — *"whether
+supplementation would help the immune side or feed the tumour"* is framing a compound as helping /
+neutral / harmful, and boundary 1 forbids that **for a person**. **It was re-framed to the disease level
+before the night was planned, not after the work was written:**
+
+| Asked | Run as |
+|---|---|
+| "would it feed the tumour?" | is **NAD⁺ biosynthesis a dependency or a selective vulnerability** in this tumour family? |
+| "would it help the immune side?" | what does published pharmacology say about **NAD⁺ and effector persistence**, and is the **CD38–NAD⁺ axis tumour-intrinsic** here? |
+| "does it touch L-W1?" | does **NAD⁺ status add or remove discrimination** in the AND-gate frame nights 3–6 built? |
+
+**All three are squarely in scope and none is advice.** The re-framing cost nothing and produced a better
+question. **Every future night must check its planned lanes against `SCOPE.md` before running them** —
+this is now a standing step, and ADR-0028 makes it an obligation for any new agent file, skill, prompt or
+schema too.
+
+**Lanes checked against the boundary and parked:** none of the register's open moves falls outside it —
+they are all chromatin, expression, dependency and normal-tissue work. The one artifact ADR-0028 itself
+flags as crossing the line, **`supplementary-pulsed-adjunct/regimen-timing-analysis.md`** (it lands on a
+concrete washout interval before a next ifosfamide cycle), was **not touched tonight**: ADR-0028 says
+that tree "needs its own decision" and that preserve-not-rewrite may be the wrong convention for it.
+**That decision is the owner's and it is the clearest piece of unfinished business on `main`.**
+
+### The one thing to read if you read nothing else
+
+**The owner's question has two halves and they point in opposite directions. The night does not
+adjudicate between them, and that is the finding rather than a failure to reach one.**
+
+- **Tumour half — and it is the unfavourable one.** Round-cell lines are **selectively, dramatically
+  sensitive to NAMPT inhibition**: daporinad (FK866/APO866) median IC50 **2.14 nM vs 70.8 nM** pan-cancer
+  in GDSC1 (**p = 6.6 × 10⁻⁶**, AUC 0.076 vs 0.520, **all 21 lines below the pan median**) and **2.63 nM
+  vs 20.1 nM** in GDSC2 (**p = 5.5 × 10⁻⁵**), **two independently screened arms**, with the **adequacy
+  gate passed FIRST in both** (ln(IC50) spread at the **100th percentile of all 542 screened drugs** —
+  the exact opposite of Sim 14's alkylator failure). NAD⁺ salvage is load-bearing for these cells, and
+  the direction of travel the field has chosen in this lineage is to **lower** tumour NAD⁺.
+- **Immune half — real elsewhere, untested here.** **CD38 is absent from the tumour cell** (median 0.084
+  log₂(TPM+1), **26/27 lines at floor**), so the NAD-consuming brake sits on immune cells. Published
+  preclinical work genuinely supports NAD⁺ as a substrate for effector persistence and memory
+  differentiation (**PMID 29129787**, **42231576**, **42962052**) — **all of it P3/P4, none of it in a
+  sarcoma.**
+- **Nothing measures the net effect of raising NAD⁺ in both compartments at once in this disease, and
+  no NAD⁺ precursor has ever been trialled in any sarcoma.** That is the honest headline.
+
+**The second thing:** the L-W1 sub-question resolved **cleanly, negatively, and on a direction written
+down before the run**. **K-D1 fired in the worse-than-neutral sense** — the normal cell types the silence
+rule already over-flags are **NAD-LOWER**, not higher, at every cut, so an NAD/quiescence term would
+**select FOR** the 53 neural types rather than excluding them. **The L-W1 specificity problem gets
+harder, not easier.**
+
+### Results, with their kill criteria
+
+| Part | Pre-registered criterion | Outcome |
+|---|---|---|
+| A | **K-A1 adequacy, evaluated FIRST** | **PASSES** — *NAMPT* pan-cancer mean gene effect −0.4357. |
+| A | **K-A2 lineage specificity** | **Does not fire — by 0.0024, and that is not a result.** Δ −0.1024 against a |Δ| < 0.10 bar, **p = 0.295**, 8/27 lines below −0.5. **Honest reading: CRISPR dependency is NOT lineage-selective.** |
+| A | **K-A3 Preiss–Handler escape** | **FIRES.** *NAPRT* 59.7th pan-cancer percentile, **0/27 at floor**. The nicotinic-acid bypass is intact. |
+| B | **K-B0 assay adequacy, evaluated FIRST** | **PASSES in both arms** (26.3% / 20.9% never reach IC50; sd at the 100th percentile). |
+| B | **K-B1 no selective sensitivity** | **Does not fire, twice, independently.** |
+| C | **K-C0 immune control** | **FAILS in both tumour cohorts** — *CD3E* and *CD8A* below the array 10th-percentile floor. |
+| C | **K-C1 tumour-intrinsic CD38** | **NOT TESTABLE in the tumour cohorts** (both excluded); **the cell-line half kills the tumour-intrinsic reading on its own.** |
+| D | **K-D0 method control** | **PASSES** — after a disclosed bug, below. |
+| D | **K-D1 NAD adds no discrimination** | **FIRES, in the pre-registered worse direction.** |
+
+### Honest limitations of tonight's work
+
+- **The night re-learned three of this project's own written-down failure modes, and the written-down
+  fixes are what caught two of them.** (1) The **Sim 14 branch-order rule** stopped `L-NAD-cd38` being
+  published as a false negative — **in the first pass, before the rule was wired in, K-C1 "FIRED" on an
+  array that cannot see T cells at all.** (2) The **Sim 15 NaN-in-a-control bug recurred verbatim**: Part
+  D matched `klass` against `["neural","CNS"]` while Sim 22's classifier emits `"CNS/neural"`, so the
+  neural subset was empty, its median NaN, and **K-D0 reported NOT TESTABLE for a string mismatch**. (3)
+  The **ADR-0027 unbounded-Census trap** was hit one night after Sim 22 wrote it down — the first Part D
+  asked Census for every matching cell and did not return. **Reading the previous night's limitations
+  section is cheaper than re-deriving it.**
+- **Two badly-specified thresholds in three nights.** K-A2 missed its effect-size bar by **0.0024** on a
+  quantity with p = 0.295. Night 5 made the same class of error on `K3-pr-C`. **A criterion written as a
+  conjunction of a p-value and an arbitrary effect-size cut can fail for arithmetic rather than biology.
+  Write the single test.**
+- **Part D carries a large depth confound and it is stated rather than buried.** Housekeeping falls in
+  the flagged types too (*ACTB* −0.622, p = 7.8 × 10⁻¹¹). **Only *NAMPT* falls by more than housekeeping**
+  (−0.852) while *GAPDH* rises; ***NAPRT*, *NMRK1* and *NADK* fall by LESS than *ACTB* and are not
+  separable from it.** The verdict's direction survives; its magnitude does not.
+- **`L-NAD-feed` is in the wrong driver branch.** **36 of 37** GDSC round-cell lines are Ewing, the
+  mechanism is **EWS-FLI1-contingent** by its own source's knockdown experiment, and **the one CIC-DUX4
+  line is the least sensitive in its arm.** The same P1-without-a-P0-anchor limitation `L-V34-HLAB`
+  carries.
+- **Nothing in Sim 23 measured NAD⁺.** Transcript, gene effect and drug response only — no NAD⁺, NMN, NR
+  or nicotinamide concentration in any compartment.
+- **Sim 23's two halves disagree** (pharmacology selective, CRISPR not) and the reconciliations were
+  **not tested**.
+
+### Next steps, in priority order
+
+1. **`supplementary-pulsed-adjunct/regimen-timing-analysis.md` needs the owner's decision.** ADR-0028
+   names it as the artifact that **crosses** the `SCOPE.md` boundary rather than merely being out of
+   date, and explicitly defers it. **Do not resolve it unilaterally in a nightly run** — but do not let
+   it keep rolling forward unmentioned either. **This is the top item on the board and it is not a
+   research question.**
+2. **`L-NAD-feed` needs a CIC-DUX4 model.** PRISM Repurposing is still behind `depmap.org`'s JS bot gate
+   (the same block as `L-V4-FHV1`, now **four** nights old). The unsearched alternatives are a **GEO/SRA
+   sweep for NAMPT-inhibitor response in CIC-rearranged models** and published CIC-DUX4 PDX pharmacology.
+3. **`L-NAD-cd38`'s microenvironmental half is untested, not refuted**, and bulk arrays structurally
+   cannot answer it. It needs **single-cell or spatial data on a round-cell sarcoma**; the register row
+   names exactly which sources were and were not searched.
+4. **`L-NAD-kmo` is the best fusion-agnostic thread opened tonight** and it needs a **functional**
+   readout — kynurenine, an AHR target signature, or NK co-culture — plus a check that the elevation is
+   round-cell rather than pan-sarcoma.
+5. **`L-V34-HLAB`'s CIC-DUX4 gap is unchanged from night 6.** GSE248040 is a **verified** dead end; the
+   next unsearched sources are **SRA raw reads for its BioProject**, ArrayExpress/BioStudies and ENCODE.
+6. **`K1` is still unresolved and still gates the whole L-W1 frame** — **fifth** consecutive night of
+   recording it. Needs immune-infiltrate data on *this* tumour, which does not exist. **Say so; do not
+   model around it.**
+7. **The protocol-v5 question remains the owner's** (ADR-0020, unchanged). Tonight adds nothing to the
+   case either way — it is a single owner-originated lead, mostly negative. **Do not write it unprompted.**
+8. **`sims/00-INDEX.md` had a formatting defect from night 6 and it is fixed here** — sims 20–22's rows
+   had been appended into a bullet list with **no table header**. Worth a glance after any night that
+   appends to that file.
+
+### Open threads
+
+- **Blocked, with the block named** (ADR-0026 discipline): **PRISM Repurposing** behind `depmap.org`'s JS
+  bot gate · **EU CTIS 403** · **WHO ICTRP endpoint not found** · **`GSE248040` verified to contain no
+  H3K27me3 track** (retired as a resource, night 6) · **no single-cell round-cell sarcoma dataset
+  searched for yet** (new tonight) · HPA's single-cell per-tissue table still 404s.
+- **Perishable and re-verified tonight — do not carry unchecked:** the **NAMPT-inhibitor class is F4, not
+  dead** — `NCT07107126` (**RPT1G**, selective NAMPT inhibitor, oral) is **RECRUITING**, phase 1, AML,
+  last update 2026-03-25. `NCT02702492` (KPT-9274 + niacin ER ± nivolumab) and `NCT04281420` (ATG-019 ±
+  niacin ER) are both **TERMINATED for sponsor/strategy reasons — R5, explicitly not R1**; `NCT04914845`
+  **COMPLETED**; `NCT03921879` (OT-82) is **UNKNOWN with a 2020-10-23 last update**. **No NAMPT-inhibitor
+  trial and no NR/NMN trial exists in any sarcoma.**
+- **Network egress verified at session start:** NCBI E-utilities, ClinicalTrials.gov v2, UniProt,
+  HuggingFace, GEO FTP-over-HTTPS **and** `acc.cgi`, `api.cellxgene.cziscience.com`, Protein Atlas,
+  openFDA → **200**. **`ndownloader.figshare.com` root 404** (the root, not a file path).
+  **`www.ebi.ac.uk/gxa/json/experiments` 403.** NCBI returns **429** under rapid unthrottled esearch —
+  rate-limit your own loops. Grounding runnable (`--check` exit 0).
+- **Nothing has been sent to the owner.** Two rows are *eligible*; **eligibility is not a report.**
+
+---
+
+## Night 6 — 2026-12-22 (section written on night 7; night 6 landed without one)
+
+**Night 6 shipped as [PR #47](https://github.com/AmmarArnt/sarcoma/pull/47) and was merged, but it never
+wrote a handoff section** — the state it left is recorded only in `simulation-output/leads-register.md`
+(night-6 status section) and `findings-ranking.md` group **H**. **Read those two for the detail.** The
+summary, reconstructed from them so the chain of nights is not broken:
+
+- **The night began with tooling**, because the register had named tooling — not evidence — as the block
+  on two rows for three consecutive nights. `pyBigWig` and `cellxgene-census` were installed; **one of
+  them moved `L-V34-HLAB` from one cell line to eighteen the same night.**
+- **Sims 20, 21, 22.** `L-V34-HLAB` → **`OWNER-READY`** (0.90, 18 Ewing lines, GSE176400 read by remote
+  bigWig range request). `L-W1-K3` → **fourth night on a third provider** (CZI Census), **0.96**, and
+  **caution 3 on its promotion is DISCHARGED**. `L-V34-NLRC5-sep` **KILLED on a pre-registered direction
+  that turned out wrong**, while the parent `L-V34-NLRC5` node got **stronger** (0.55 → 0.75).
+- **Two of night 5's own mechanism claims fell:** *HLA-B* is **bivalent, not silenced**, and the
+  peptide-loading machinery **does** carry H3K27me3 — **night 5 had read both off binary peak calls that
+  missed six-fold continuous enrichment.**
+- **ADR-0027** (remote-range data access and provenance when no file is downloaded) and **Lane B
+  Addendum E**, which **downgraded M7 regional hyperthermia** to setting-dependent.
+- **`GSE248040` retired as a blocker via a verified absence**, and the night-5 `L-W1-K3-notgate` kill
+  **partially reversed** on its *CD47* half.
 
 ---
 
@@ -727,7 +924,10 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 
 ## Standing reminders for any night
 
-- `CASE-BASELINE.md` first. The driver is **genuinely unresolved and the top two are tied**: D1 cryptic
+- **`SCOPE.md` before anything, including this file.** It is normative (ADR-0028) and overrides every
+  other file in the repo. **Check the night's planned lanes against its five boundaries before running
+  them.** A lane that falls outside it is **parked and said so**, not quietly reshaped mid-write-up.
+- `CASE-BASELINE.md` next. The driver is **genuinely unresolved and the top two are tied**: D1 cryptic
   CIC-DUX4 **0.311** [0.133, 0.494] ≈ D4 phenocopy **0.306** [0.164, 0.476], overlapping 90% CIs (Sim 13,
   2026-12-19). **The "D4 0.386 > D1 0.264" ordering is superseded — and D1 is not now leading either.**
   Never default to CIC-DUX4 biology; equally, **never state "it is not CIC-DUX4"** — cryptic CIC-DUX4 still
