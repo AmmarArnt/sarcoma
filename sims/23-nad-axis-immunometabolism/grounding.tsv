@@ -1,0 +1,174 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	NAD	0.934	0	3
+chemical_detection_pubmed	CHEM	nicotinamide adenine dinucleotide	0.944	6	39
+chemical_detection_pubmed	CHEM	nicotinamide riboside	0.943	41	62
+chemical_detection_pubmed	CHEM	nicotinamide mononucleotide	0.944	64	91
+chemical_detection_pubmed	CHEM	niacinamide	0.936	93	104
+chemical_detection_pubmed	CHEM	nicotinamide	0.937	106	118
+chemical_detection_pubmed	CHEM	nicotinic acid	0.944	120	134
+chemical_detection_pubmed	CHEM	niacin	0.910	136	142
+chemical_detection_pubmed	CHEM	KYNU	0.645	229	233
+chemical_detection_pubmed	CHEM	FK866	0.599	399	404
+chemical_detection_pubmed	CHEM	OT-82	0.631	423	428
+chemical_detection_pubmed	CHEM	KPT-9274	0.821	430	438
+chemical_detection_pubmed	CHEM	selisistat	0.932	440	450
+chemical_detection_pubmed	CHEM	tenovin-6	0.953	452	461
+chemical_detection_pubmed	CHEM	niraparib	0.938	463	472
+chemical_detection_pubmed	CHEM	vismodegib	0.938	474	484
+chemical_detection_pubmed	CHEM	tazemetostat	0.943	486	498
+chemical_detection_pubmed	CHEM	adenosine	0.942	866	875
+chemical_detection_pubmed	CHEM	ADP-ribose	0.939	877	887
+chemical_detection_pubmed	CHEM	kynurenine	0.939	889	899
+chemical_detection_pubmed	CHEM	doxorubicin	0.943	969	980
+chemical_detection_pubmed	CHEM	etoposide	0.944	982	991
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.943	993	1009
+chemical_detection_pubmed	CHEM	ifosfamide	0.939	1011	1021
+chemical_detection_pubmed	CHEM	vincristine	0.934	1023	1034
+chemical_detection_pubmed	CHEM	gemcitabine	0.939	1036	1047
+chemical_detection_pubmed	CHEM	mechlorethamine	0.937	1049	1064
+chemical_detection_pubmed	CHEM	poly(ADP-ribose)	0.945	1066	1082
+pharma_detection_superclinical	CHEM	NAD+	0.767	0	4
+pharma_detection_superclinical	CHEM	nicotinamide adenine dinucleotide	0.953	6	39
+pharma_detection_superclinical	CHEM	nicotinamide riboside	0.948	41	62
+pharma_detection_superclinical	CHEM	nicotinamide mononucleotide	0.946	64	91
+pharma_detection_superclinical	CHEM	niacinamide	0.957	93	104
+pharma_detection_superclinical	CHEM	nicotinamide	0.953	106	118
+pharma_detection_superclinical	CHEM	nicotinic acid	0.954	120	134
+pharma_detection_superclinical	CHEM	niacin	0.945	136	142
+pharma_detection_superclinical	CHEM	QPRT	0.704	218	222
+pharma_detection_superclinical	CHEM	KMO	0.899	224	227
+pharma_detection_superclinical	CHEM	KYNU	0.882	229	233
+pharma_detection_superclinical	CHEM	daporinad	0.914	388	397
+pharma_detection_superclinical	CHEM	FK866	0.942	399	404
+pharma_detection_superclinical	CHEM	APO866	0.930	406	412
+pharma_detection_superclinical	CHEM	GMX1778	0.934	414	421
+pharma_detection_superclinical	CHEM	OT-82	0.726	423	428
+pharma_detection_superclinical	CHEM	KPT-9274	0.954	430	438
+pharma_detection_superclinical	CHEM	selisistat	0.948	440	450
+pharma_detection_superclinical	CHEM	tenovin-6	0.953	452	461
+pharma_detection_superclinical	CHEM	niraparib	0.951	463	472
+pharma_detection_superclinical	CHEM	vismodegib	0.948	474	484
+pharma_detection_superclinical	CHEM	tazemetostat	0.948	486	498
+pharma_detection_superclinical	CHEM	MICA	0.949	539	543
+pharma_detection_superclinical	CHEM	CIC-rearranged	0.913	702	716
+pharma_detection_superclinical	CHEM	adenosine	0.950	866	875
+pharma_detection_superclinical	CHEM	ADP-ribose	0.908	877	887
+pharma_detection_superclinical	CHEM	kynurenine	0.954	889	899
+pharma_detection_superclinical	CHEM	daratumumab	0.947	944	955
+pharma_detection_superclinical	CHEM	isatuximab	0.954	957	967
+pharma_detection_superclinical	CHEM	doxorubicin	0.945	969	980
+pharma_detection_superclinical	CHEM	etoposide	0.946	982	991
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.952	993	1009
+pharma_detection_superclinical	CHEM	ifosfamide	0.951	1011	1021
+pharma_detection_superclinical	CHEM	vincristine	0.948	1023	1034
+pharma_detection_superclinical	CHEM	gemcitabine	0.952	1036	1047
+pharma_detection_superclinical	CHEM	mechlorethamine	0.950	1049	1064
+pharma_detection_superclinical	CHEM	poly	0.953	1066	1070
+pharma_detection_superclinical	CHEM	ADP-ribose	0.883	1071	1081
+oncology_detection_superclinical	Simple_chemical	NAD	0.967	0	3
+oncology_detection_superclinical	Simple_chemical	nicotinamide adenine dinucleotide	0.949	6	39
+oncology_detection_superclinical	Simple_chemical	nicotinamide riboside	0.959	41	62
+oncology_detection_superclinical	Simple_chemical	nicotinamide mononucleotide	0.946	64	91
+oncology_detection_superclinical	Simple_chemical	niacinamide	0.976	93	104
+oncology_detection_superclinical	Simple_chemical	nicotinamide	0.974	106	118
+oncology_detection_superclinical	Simple_chemical	nicotinic acid	0.921	120	134
+oncology_detection_superclinical	Simple_chemical	niacin	0.822	136	142
+oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.959	144	149
+oncology_detection_superclinical	Gene_or_gene_product	NAPRT	0.948	151	156
+oncology_detection_superclinical	Gene_or_gene_product	NMRK1	0.954	158	163
+oncology_detection_superclinical	Gene_or_gene_product	NMRK2	0.953	165	170
+oncology_detection_superclinical	Gene_or_gene_product	NMNAT1	0.960	172	178
+oncology_detection_superclinical	Gene_or_gene_product	NMNAT2	0.955	180	186
+oncology_detection_superclinical	Gene_or_gene_product	NMNAT3	0.957	188	194
+oncology_detection_superclinical	Gene_or_gene_product	NADK	0.952	196	200
+oncology_detection_superclinical	Gene_or_gene_product	NADK2	0.954	202	207
+oncology_detection_superclinical	Gene_or_gene_product	NADSYN1	0.953	209	216
+oncology_detection_superclinical	Gene_or_gene_product	QPRT	0.734	218	222
+oncology_detection_superclinical	Gene_or_gene_product	KYNU	0.387	229	233
+oncology_detection_superclinical	Gene_or_gene_product	IDO1	0.922	235	239
+oncology_detection_superclinical	Gene_or_gene_product	IDO2	0.903	241	245
+oncology_detection_superclinical	Gene_or_gene_product	TDO2	0.896	247	251
+oncology_detection_superclinical	Gene_or_gene_product	CD38	0.946	253	257
+oncology_detection_superclinical	Gene_or_gene_product	BST1	0.943	259	263
+oncology_detection_superclinical	Gene_or_gene_product	PARP1	0.948	265	270
+oncology_detection_superclinical	Gene_or_gene_product	PARP2	0.949	272	277
+oncology_detection_superclinical	Gene_or_gene_product	SARM1	0.952	279	284
+oncology_detection_superclinical	Gene_or_gene_product	SIRT1	0.943	286	291
+oncology_detection_superclinical	Gene_or_gene_product	SIRT2	0.908	293	298
+oncology_detection_superclinical	Gene_or_gene_product	SIRT3	0.829	300	305
+oncology_detection_superclinical	Gene_or_gene_product	SIRT4	0.843	307	312
+oncology_detection_superclinical	Gene_or_gene_product	SIRT5	0.836	314	319
+oncology_detection_superclinical	Gene_or_gene_product	SIRT6	0.828	321	326
+oncology_detection_superclinical	Gene_or_gene_product	SIRT7	0.837	328	333
+oncology_detection_superclinical	Gene_or_gene_product	ENPP1	0.951	335	340
+oncology_detection_superclinical	Gene_or_gene_product	NT5E	0.935	342	346
+oncology_detection_superclinical	Gene_or_gene_product	ENTPD1	0.951	348	354
+oncology_detection_superclinical	Gene_or_gene_product	ADORA2A	0.949	356	363
+oncology_detection_superclinical	Gene_or_gene_product	ADORA2B	0.949	365	372
+oncology_detection_superclinical	Gene_or_gene_product	KDM5A	0.949	374	379
+oncology_detection_superclinical	Gene_or_gene_product	FOXO1	0.946	381	386
+oncology_detection_superclinical	Simple_chemical	daporinad	0.972	388	397
+oncology_detection_superclinical	Simple_chemical	FK866	0.925	399	404
+oncology_detection_superclinical	Simple_chemical	APO866	0.951	406	412
+oncology_detection_superclinical	Simple_chemical	GMX1778	0.789	414	421
+oncology_detection_superclinical	Simple_chemical	OT-82	0.879	423	428
+oncology_detection_superclinical	Simple_chemical	selisistat	0.969	440	450
+oncology_detection_superclinical	Gene_or_gene_product	tenovin-6	0.847	452	461
+oncology_detection_superclinical	Simple_chemical	niraparib	0.960	463	472
+oncology_detection_superclinical	Simple_chemical	vismodegib	0.969	474	484
+oncology_detection_superclinical	Simple_chemical	tazemetostat	0.971	486	498
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.956	500	505
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.942	507	512
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.939	514	519
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.941	521	524
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.946	526	530
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.953	532	537
+oncology_detection_superclinical	Gene_or_gene_product	MICA	0.520	539	543
+oncology_detection_superclinical	Gene_or_gene_product	MICB	0.698	545	549
+oncology_detection_superclinical	Gene_or_gene_product	ULBP1	0.961	551	556
+oncology_detection_superclinical	Gene_or_gene_product	ULBP2	0.953	558	563
+oncology_detection_superclinical	Gene_or_gene_product	ULBP3	0.957	565	570
+oncology_detection_superclinical	Gene_or_gene_product	RAET1E	0.953	572	578
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.954	580	585
+oncology_detection_superclinical	Gene_or_gene_product	CD47	0.940	587	591
+oncology_detection_superclinical	Gene_or_gene_product	PTPRC	0.938	593	598
+oncology_detection_superclinical	Gene_or_gene_product	CD3E	0.946	600	604
+oncology_detection_superclinical	Gene_or_gene_product	CD8A	0.948	606	610
+oncology_detection_superclinical	Gene_or_gene_product	NCAM1	0.957	612	617
+oncology_detection_superclinical	Gene_or_gene_product	KLRD1	0.952	619	624
+oncology_detection_superclinical	Gene_or_gene_product	MKI67	0.951	626	631
+oncology_detection_superclinical	Gene_or_gene_product	TOP2A	0.949	633	638
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.948	640	645
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.943	647	651
+oncology_detection_superclinical	Gene_or_gene_product	EWS-FLI1	0.943	653	661
+oncology_detection_superclinical	Gene_or_gene_product	CIC	0.438	663	666
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.948	668	672
+oncology_detection_superclinical	Gene_or_gene_product	BCOR	0.892	674	678
+oncology_detection_superclinical	Gene_or_gene_product	CCNB3	0.943	680	685
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.957	687	700
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.853	702	724
+oncology_detection_superclinical	Cancer	small round cell sarcoma	0.924	726	750
+oncology_detection_superclinical	Cancer	rhabdomyosarcoma	0.941	752	768
+oncology_detection_superclinical	Cancer	osteosarcoma	0.815	770	782
+oncology_detection_superclinical	Cancer	multiple myeloma	0.887	784	800
+oncology_detection_superclinical	Cell	natural killer cell	0.905	802	821
+oncology_detection_superclinical	Gene_or_gene_product	CD8	0.893	823	826
+oncology_detection_superclinical	Cell	T cell	0.849	827	833
+oncology_detection_superclinical	Cell	regulatory T cell	0.936	835	852
+oncology_detection_superclinical	Cell	macrophage	0.850	854	864
+oncology_detection_superclinical	Simple_chemical	adenosine	0.919	866	875
+oncology_detection_superclinical	Simple_chemical	ADP-ribose	0.930	877	887
+oncology_detection_superclinical	Simple_chemical	kynurenine	0.951	889	899
+oncology_detection_superclinical	Cell	T cell	0.922	928	934
+oncology_detection_superclinical	Simple_chemical	daratumumab	0.957	944	955
+oncology_detection_superclinical	Simple_chemical	isatuximab	0.957	957	967
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.901	969	980
+oncology_detection_superclinical	Simple_chemical	etoposide	0.956	982	991
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.874	993	1009
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.957	1011	1021
+oncology_detection_superclinical	Simple_chemical	vincristine	0.962	1023	1034
+oncology_detection_superclinical	Simple_chemical	gemcitabine	0.892	1036	1047
+oncology_detection_superclinical	Simple_chemical	mechlorethamine	0.957	1049	1064
+oncology_detection_superclinical	Simple_chemical	poly	0.930	1066	1070
+oncology_detection_superclinical	Simple_chemical	ADP-ribose)	0.805	1071	1082
+oncology_detection_superclinical	Gene_or_gene_product	SIRT3	0.929	1084	1089

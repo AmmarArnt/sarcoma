@@ -87,3 +87,31 @@ Era-B weighting (`CASE-BASELINE.md` §5a up-weights the Ewing/round-cell family)
 are still excluded — bulk AI-generated content carries no evidence tier and has no verifiable
 identifier — but if a future scan surfaces **genuine** extraosseous-Ewing literature, that is squarely
 in scope and should be ingested rather than pattern-matched to this exclusion.
+
+---
+
+## Night 7 — 2026-12-23: archive.org scan, 6 hits, all 6 dropped
+
+**Verdict: EXCLUDE, all six** — and the reason is now **two-fold**, where previously it was one.
+
+The scan for items added **2026-12-22 → 2026-12-23** returned six hits, and all six are the **same bulk
+machine-written "Second Medical Opinion (2027) / Segunda Opinión Médica (2027)" soft-tissue-sarcoma
+guides** already excluded as Item 2 above — re-uploaded repeatedly in English and Spanish under
+near-identical identifiers.
+
+Two independent grounds, either sufficient:
+
+1. **No research content.** Bulk AI-generated material carries no evidence tier and no verifiable
+   identifier — the Item 2 reasoning, unchanged.
+2. **NEW, and it now applies before the first ground is even reached: `SCOPE.md` puts individual-care
+   material outside this repository.** These are **second-opinion guides**, which is boundary 5 of the
+   new normative scope (ADR-0028, landed on `main` 2026-12-22). Even a *well-researched* second-opinion
+   guide would now be out of scope as an input to this evidence base.
+
+**The standing note from Item 2 still holds and is not weakened:** genuine **extraosseous Ewing sarcoma**
+literature is on-topic under Era-B weighting (`CASE-BASELINE.md` §5a) and should be ingested if a future
+scan surfaces it. **Do not pattern-match a real paper to this exclusion.** What the new boundary adds is
+narrower: *patient-facing second-opinion and individual-care material* is out of scope **regardless of
+its quality**, which these items in any case do not have.
+
+**Nothing from this scan entered the evidence base. No finding, no row, no re-weighting.**
