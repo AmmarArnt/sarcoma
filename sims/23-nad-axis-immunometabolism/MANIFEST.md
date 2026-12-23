@@ -96,7 +96,11 @@ no new bulk file was written.
 ## Grounding
 
 `grounding.tsv` — `scripts/openmed_ner.py --team v1-lead` (drugs + genes, the right team for a panel
-that is half compounds), exit 0. **99 entities fed period-separated so each gets its own span; 100 spans
-returned; 98 of 99 recognized.** The one unrecognized entity is **`trained immunity`** — a process term
-outside the NER label sets, exactly as `ferroptosis` was in Sim 10. **No score was invented for it.**
-Grounding is name recognition, **not** fact-checking and **not** evidence tiering.
+that is half compounds), exit 0. **108 entities fed period-separated so each gets its own span; 110
+spans returned; 107 of 108 recognized.** The one unrecognized entity is **`trained immunity`** — a
+process term outside the NER label sets, exactly as `ferroptosis` was in Sim 10. **No score was invented
+for it.** Grounding is name recognition, **not** fact-checking and **not** evidence tiering.
+
+The panel was extended and grounding **re-run** after §9b was added, so the VDC/IE agents, gemcitabine,
+mechlorethamine, poly(ADP-ribose) and *SIRT3* are grounded too rather than appearing ungrounded in the
+text.

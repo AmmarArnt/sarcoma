@@ -338,6 +338,46 @@ invalidation.
 
 ---
 
+## 9b. Overlap with the standard-of-care regimen, as general mechanism only
+
+Golden rule 7 requires standard-of-care interactions to be flagged. `SCOPE.md` boundary 1 forbids an
+interaction check **presented as applying to a named or implied individual**. Both are satisfied by
+stating the **published general mechanism** and saying plainly what it does and does not establish.
+**Nothing below is an interaction assessment for anyone, and none of it is a reason to start, stop,
+delay or time anything.** The regimen this disease is treated with is VDC/IE — vincristine,
+doxorubicin, cyclophosphamide, ifosfamide, etoposide.
+
+**The mechanistic overlap is real and it is PARP.** PARP1/2 consume NAD⁺ stoichiometrically to build
+poly(ADP-ribose) during the repair of exactly the lesions this regimen makes: topoisomerase-II-poison
+damage from doxorubicin and etoposide, and alkylator adducts from the two oxazaphosphorines. In these
+tumour cells *PARP1* sits at the **88.1st pan-cancer expression percentile** (Part A) — well expressed,
+though **not a dependency** (gene effect −0.185, indistinguishable from pan-cancer).
+
+**The published evidence points in both directions and is thin in both.**
+
+| Direction | Finding | Source | Tier / transfer |
+|---|---|---|---|
+| **Unfavourable — NAD⁺ availability buffers alkylator stress** | **NAD⁺ depletion with FK866 *sensitised* cells to alkylator genotoxic stress, and NR supplementation *rescued* that sensitisation.** The alkylators are sulfur- and nitrogen-mustard derivatives (CEES, **mechlorethamine**) — the same chemistry class as the oxazaphosphorines, not the same molecules | **PMID 37830610** (*Cells* 2023;12(19):2396), abstract read verbatim 2026-12-23 | `Preclinical-Cell`; **P3** — immortalised human keratinocytes and a monocyte line, **no sarcoma** |
+| **Favourable — NAD⁺ repletion protects normal tissue during chemotherapy** | Boosting the NAD(P)⁺ metabolome protected fertility during chemotherapy | PMID 39169162 (*EMBO Mol Med* 2024) | `Preclinical-Animal`; **P4** — a normal-tissue endpoint, not a tumour one |
+| **Favourable — NAD⁺ repletion potentiates chemotherapy** | **NR potentiated gemcitabine** in vitro and in subcutaneous PDAC models, via SIRT3 | **PMID 41349909** (*Biochem Pharmacol* 2026) | `Preclinical-Animal`; **P3** — pancreatic adenocarcinoma, **and gemcitabine is not in this regimen** |
+
+**Read PMID 37830610 beyond its title, because the title overstates it.** Its own result is
+**system-specific**: in HaCaT keratinocytes NR raised NAD⁺ and the PAR response but **did not** improve
+DNA-damage repair, ATP levels or short- or long-term survival; it attenuated toxicity only in THP-1
+cells. The authors' own conclusion is *"cell line-dependent protective effects … indicative of
+system-specificity."* **The load-bearing half for this repository is the FK866 arm** — depleting NAD⁺
+sensitised, and restoring it reversed that — because that is the arm whose direction is consistent with
+Part B.
+
+**What this establishes: nothing about this disease.** There is **no study of any NAD⁺ precursor with
+any component of VDC/IE, in any sarcoma, at any tier.** The three findings above are two tumour types
+and one normal-tissue endpoint, none of them round-cell, and they disagree. **The honest output is that
+the mechanistic overlap exists, is plausible in both directions, and is unmeasured here** — which is
+also why `sarcoma-chemo-interactions` cannot be run to a conclusion on this compound class and was not
+forced to produce one.
+
+---
+
 ## 10. What I could not establish
 
 - **Which compartment wins.** The tumour arm and the immune arm are both real and they oppose each

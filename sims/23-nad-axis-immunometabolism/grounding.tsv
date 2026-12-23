@@ -19,8 +19,14 @@ chemical_detection_pubmed	CHEM	tazemetostat	0.943	486	498
 chemical_detection_pubmed	CHEM	adenosine	0.942	866	875
 chemical_detection_pubmed	CHEM	ADP-ribose	0.939	877	887
 chemical_detection_pubmed	CHEM	kynurenine	0.939	889	899
-chemical_detection_pubmed	CHEM	daratumumab	0.816	944	955
-chemical_detection_pubmed	CHEM	isatuximab	0.930	957	967
+chemical_detection_pubmed	CHEM	doxorubicin	0.943	969	980
+chemical_detection_pubmed	CHEM	etoposide	0.944	982	991
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.943	993	1009
+chemical_detection_pubmed	CHEM	ifosfamide	0.939	1011	1021
+chemical_detection_pubmed	CHEM	vincristine	0.934	1023	1034
+chemical_detection_pubmed	CHEM	gemcitabine	0.939	1036	1047
+chemical_detection_pubmed	CHEM	mechlorethamine	0.937	1049	1064
+chemical_detection_pubmed	CHEM	poly(ADP-ribose)	0.945	1066	1082
 pharma_detection_superclinical	CHEM	NAD+	0.767	0	4
 pharma_detection_superclinical	CHEM	nicotinamide adenine dinucleotide	0.953	6	39
 pharma_detection_superclinical	CHEM	nicotinamide riboside	0.948	41	62
@@ -48,8 +54,17 @@ pharma_detection_superclinical	CHEM	CIC-rearranged	0.913	702	716
 pharma_detection_superclinical	CHEM	adenosine	0.950	866	875
 pharma_detection_superclinical	CHEM	ADP-ribose	0.908	877	887
 pharma_detection_superclinical	CHEM	kynurenine	0.954	889	899
-pharma_detection_superclinical	CHEM	daratumumab	0.949	944	955
-pharma_detection_superclinical	CHEM	isatuximab	0.955	957	967
+pharma_detection_superclinical	CHEM	daratumumab	0.947	944	955
+pharma_detection_superclinical	CHEM	isatuximab	0.954	957	967
+pharma_detection_superclinical	CHEM	doxorubicin	0.945	969	980
+pharma_detection_superclinical	CHEM	etoposide	0.946	982	991
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.952	993	1009
+pharma_detection_superclinical	CHEM	ifosfamide	0.951	1011	1021
+pharma_detection_superclinical	CHEM	vincristine	0.948	1023	1034
+pharma_detection_superclinical	CHEM	gemcitabine	0.952	1036	1047
+pharma_detection_superclinical	CHEM	mechlorethamine	0.950	1049	1064
+pharma_detection_superclinical	CHEM	poly	0.953	1066	1070
+pharma_detection_superclinical	CHEM	ADP-ribose	0.883	1071	1081
 oncology_detection_superclinical	Simple_chemical	NAD	0.967	0	3
 oncology_detection_superclinical	Simple_chemical	nicotinamide adenine dinucleotide	0.949	6	39
 oncology_detection_superclinical	Simple_chemical	nicotinamide riboside	0.959	41	62
@@ -144,6 +159,16 @@ oncology_detection_superclinical	Cell	macrophage	0.850	854	864
 oncology_detection_superclinical	Simple_chemical	adenosine	0.919	866	875
 oncology_detection_superclinical	Simple_chemical	ADP-ribose	0.930	877	887
 oncology_detection_superclinical	Simple_chemical	kynurenine	0.951	889	899
-oncology_detection_superclinical	Cell	T cell	0.931	928	934
-oncology_detection_superclinical	Simple_chemical	daratumumab	0.964	944	955
-oncology_detection_superclinical	Simple_chemical	isatuximab	0.962	957	967
+oncology_detection_superclinical	Cell	T cell	0.922	928	934
+oncology_detection_superclinical	Simple_chemical	daratumumab	0.957	944	955
+oncology_detection_superclinical	Simple_chemical	isatuximab	0.957	957	967
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.901	969	980
+oncology_detection_superclinical	Simple_chemical	etoposide	0.956	982	991
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.874	993	1009
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.957	1011	1021
+oncology_detection_superclinical	Simple_chemical	vincristine	0.962	1023	1034
+oncology_detection_superclinical	Simple_chemical	gemcitabine	0.892	1036	1047
+oncology_detection_superclinical	Simple_chemical	mechlorethamine	0.957	1049	1064
+oncology_detection_superclinical	Simple_chemical	poly	0.930	1066	1070
+oncology_detection_superclinical	Simple_chemical	ADP-ribose)	0.805	1071	1082
+oncology_detection_superclinical	Gene_or_gene_product	SIRT3	0.929	1084	1089
