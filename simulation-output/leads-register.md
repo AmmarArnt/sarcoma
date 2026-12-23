@@ -134,6 +134,12 @@ it to be reconstructed.
 | **L-W1-K3** | **An AND-gate (missing-self AND stress ligand) is NECESSARY — silence alone is not safe** | **6** (2026-12-22) | **0.96**, up from 0.95. Basis: **a third curating organisation** — CZI CELLxGENE Census, release **2025-11-08** (pinned, ADR-0027), **36,841,000** normal/primary/single-cell human cells, **753 cell types**, **616** retained at ≥500 cells. Silence alone flags **154/616 = 25.0%**, **inside** the 21–44% band and **within 0.0 points of night 4's independent 25%**; sweep **10.1%–40.1%**, **no setting at which silence alone is safe**. Method control K4-A passes first (immune **5.412** > all **4.272** > CNS/neural **1.664**). | `Preclinical-Cell` (real human single-cell transcriptomics, normal tissue) | **YES — data provider** (CZI vs HPA vs NIH/GTEx: the one axis per-night auditing structurally could not catch, and the axis the register itself named). **Scoring rule copied UNCHANGED from nights 3–5, so only the data layer differs.** | no second signal separates a silent tumour cell from a silent normal cell | **`OWNER-READY`, caution 3 DISCHARGED.** Four nights · three providers · two assay layers · 54 → 616 units · **25–34%** throughout. **The pre-registered cross-night prediction is BORNE OUT: neural types 3.72× over-represented among the flagged (34.4% vs 9.3%), 53 of 57 neural types flagged.** Still a **negative result and a design constraint** — nothing to act on. |
 | **L-W1-K3-notgate-cd47** | A ***CD47*/SIRPα NOT-gate** rescues the attacked cell types — the *CD47* half of the row night 5 killed | **6** (2026-12-22) | **0.35**, **re-opened from 0.10**. Basis: of **21 attacked neural cell types**, ***CD47* rescues 16/21** (cortical neurons 8.687 / 8.270 / 6.973 / 6.241); non-neural attacked 14/30. Night 5 measured **protein by IHC on one** attacked type and got 0/1. | `Preclinical-Cell` (transcript, n=21) **vs** night 5's `Mechanistic` protein IHC, n=1 | **YES — data provider and resolution**, and it **contradicts** rather than confirms | the two nights disagree on the one axis that decides it | **`EXPLORING` — re-opened on the *CD47* half ONLY.** The ***HLA-E* half stays `KILLED` and is strengthened: 0/21 on a fourth night** (non-neural 7/30). Three reasons this qualifies rather than reverses: protein n=1 vs transcript n=21; *"above the cohort median"* is **a weak bar for a broadly expressed gene**, inherited unchanged only so the comparison would be like-for-like; **16/21 ≠ 21/21** — five attacked neural types (GABAergic neurons, *CD47* **0.154**) are rescued by **neither** gate. **Transcript ≠ surface CD47 available to engage SIRPα — neither night measured that.** **It does NOT rescue `L-W1-K3-suff`.** |
 
+| **L-NAD-feed** | **NAD⁺ salvage is load-bearing in the round-cell family, so raising precursor supply is the wrong direction for the tumour arm** | **7** (2026-12-23) | **0.80** that NAD⁺ salvage is a **selective pharmacological vulnerability** in Ewing-like lines; **0.25** that CRISPR dependency is lineage-selective — the two halves **disagree and both are reported**. Basis: GDSC 8.5 daporinad (FK866/APO866), **two independently screened arms agreeing** — GDSC1 round-cell median IC50 **2.14 nM vs 70.8 nM** pan-cancer (ln IC50 −6.146 vs −2.648, **p = 6.6 × 10⁻⁶**; AUC **0.076** vs 0.520; all 21 lines below the pan median), GDSC2 **2.63 nM vs 20.1 nM** (**p = 5.5 × 10⁻⁵**). **Adequacy gate K-B0 passed FIRST in both arms** (26.3% / 20.9% never reach IC50; ln(IC50) sd at the **100th percentile of all 542 screened drugs**) — the opposite of Sim 14's alkylator failure. Against it: DepMap 24Q4 *NAMPT* gene effect is **statistically indistinguishable from pan-cancer** (−0.394 vs −0.292, p = 0.295; only **8/27** lines below −0.5) and **no** other NAD node is a dependency. | `Preclinical-Cell` (drug response, 2 arms) / `Mechanistic` (dependency) | n/a — first night of the lead | round-cell lines show no selective sensitivity to NAMPT inhibition **while the assay has adequate dynamic range** — **adequacy passed and K-B1 did NOT fire** | `EXPLORING` — **and the honest covering sentence is that this answers the tumour half UNFAVOURABLY.** Two bounds, both load-bearing: (1) **fusion-contingent (golden rule 9)** — PMID 28160567's mechanism is that **EWS-FLI1 knockdown *reduces* FK866 sensitivity**, 21/21 GDSC1 and 15/16 GDSC2 round-cell lines are **Ewing**, and the **one CIC-DUX4 line (TE441T) is the LEAST sensitive in its arm** (ln IC50 −5.05 vs Ewing median −5.94; n = 1, a direction only); (2) **K-A3 fired** — these lines are **NAPRT-adequate** (59.7th pct, 0/27 at floor), and nicotinic acid is the published rescue (PMID 20515945), so **a plate with no nicotinic acid probably overstates the in-vivo window.** **GDSC media vitamin-B3 composition NOT verified — named as an unmeasured modifier.** |
+| **L-NAD-cd38** | **The CD38 → ADPR → adenosine route operates TUMOUR-INTRINSICALLY in this phenotype** | **7** (2026-12-23) | **0.10** that it is tumour-intrinsic. Basis: across **27 round-cell lines** *CD38* median **0.084 log₂(TPM+1)** with **26/27 (96.3%) at floor**, and *NT5E*/CD73 at floor in **18/27 (66.7%)** — **the NAD⁺-consuming step and the final adenosine step are both missing from the tumour cell**, while *ENPP1*/CD203a (82.7th pct) and *ENTPD1*/CD39 (74.1st) are present. So if the axis operates here it operates on **infiltrating or stromal cells**, which is a different claim. | `Preclinical-Cell` (cell-line expression) | n/a — first night | *CD38* at expression floor in the lines **and** not elevated in primary tumours — **the line half fired; the tumour half could not be evaluated** | **`KILLED` on the tumour-cell-intrinsic reading; the microenvironmental reading is UNTESTED, not refuted.** ⚠ **The primary-tumour half is `NOT TESTABLE` and is reported as such rather than scored:** *CD3E* and *CD8A* sit **below the array 10th-percentile floor** in both GSE60740 and GSE34800, so K-C0 failed and both cohorts were **excluded from K-C1**. **An array that cannot see CD45/CD3 cannot see CD38 on a TIL either.** **In the first pass, before the branch order was wired in, K-C1 "FIRED" on exactly that uninterpretable data — it would have been a false negative in print.** Sources searched: **GSE60740, GSE34800 (both bulk arrays, cached)**. **Not searched: any single-cell or spatial round-cell sarcoma dataset, GEO/SRA/ArrayExpress for one, or the Census tumour (non-`normal`) partition.** The next unsearched source is a GEO sweep for single-cell Ewing/CIC-rearranged tumour data. |
+| **L-NAD-timeout** | **NAD⁺ decline in slow-cycling cells adds the discrimination the L-W1 AND-gate lacks** — the owner's own interaction question | **7** (2026-12-23) | **0.10** that it adds discrimination — i.e. **0.90 that it does not, and the failure is worse than neutral.** Basis: CZI CELLxGENE Census release **2025-11-08** (pinned), **616 cell types / 36,960 cells**, with Sim 22's `MIN_CELLS`/`CAP`/`SEED` and sorted joinids **copied verbatim so Part D scores NAD metabolism on the SAME CELLS Sim 22 scored presentation on**. At every cut the silence-flagged normal cell types are **NAD-capacity LOWER**, monotonically: p20 Δ **−0.403** (p = 7.9 × 10⁻¹⁰), **p25 Δ −0.335** (p = 2.0 × 10⁻⁷), p33 Δ **−0.207** (p = 3.2 × 10⁻⁵). **No setting produces the helpful direction.** The 53 flagged neural types are lowest of all (0.595 vs cohort 0.936). | `Preclinical-Cell` (normal-tissue single-cell transcriptomics) | n/a — first night of this sub-claim. **Merge validity confirmed against Sim 22: 154/616 = 25.0% flagged (Sim 22: 25.0%) and 53 flagged neural types (Sim 22: 53 of 57) — exact agreement** | NAD-pathway expression does not separate the flagged from the unflagged cell types — **K-D1 FIRED, and in the direction pre-registered against the lead** | **`KILLED`, and PRE-REGISTERED.** The script docstring stated before the run: *"I expect K-D1 to FIRE, and the failure to be WORSE than neutral."* It was. **An NAD/quiescence term would select FOR the 53 neural cell types the silence rule already over-flags**, so the L-W1 specificity problem gets harder, not easier. ⚠ **Large honest discount, stated prominently:** housekeeping falls too (*ACTB* **−0.622**, p = 7.8 × 10⁻¹¹), so much of the capacity gap is **transcript depth**. What survives: ***NAMPT* falls MORE than housekeeping** (−0.852, q = 6.4 × 10⁻¹⁰) while *GAPDH* rises; ***NAPRT*/*NMRK1*/*NADK* fall by LESS than *ACTB* and are NOT separable from the confound.** **The verdict's direction survives; its magnitude does not. K-D1 would fire on *NAMPT* alone.** Internal validity: *NMNAT2* (+0.124, q = 1.4 × 10⁻¹⁵) and *SARM1* (+0.100) rise in the flagged set — the **axonal NAD-maintenance axis**, which is what a genuinely neuronal flagged set should show. |
+| **L-NAD-immune** | **NAD⁺ availability supports effector T/NK persistence, and the CD38 brake sits on the immune compartment rather than the tumour** | **7** (2026-12-23) | **0.55** that the mechanism is real **in other tumour types**; **no confidence offered that it transfers to this disease, and none that the net direction is favourable.** Basis, all verified live 2026-12-23: CD38-low T cells carry intrinsically higher NAD⁺, better OXPHOS and **vastly improved tumour control**, Sirt1-dependent (**PMID 29129787**, *Cell Metab* 2018); CD38 drives CD8 dysfunction cell-autonomously (**PMID 35602958**); CD38 stabilises Treg suppression by depleting NAD⁺ (**PMID 40117361**); **NR improves adoptive T-cell therapy via central-memory differentiation and Foxo1** (**PMID 42231576**, *Mol Ther* 2026); NMN resets macrophages M1-like (**PMID 42179971**); nuclear NAD⁺ sustains **trained innate immune memory** via KDM5A and **NMN rescues it in NAMPT-deficient and aged mice** (**PMID 42962052**, *Sci Immunol* 2026). Part C supplies the local premise: the tumour cell has **no CD38**. | `Preclinical-Animal` (the two strongest) / `Preclinical-Cell` / `Mechanistic` (reviews) | n/a — first night | no mechanism links NAD⁺ availability to effector function, **or** the CD38 brake turns out to be tumour-intrinsic here (which would make precursor supply straightforwardly bad) — **neither fired** | `EXPLORING` — **and explicitly NOT actionable.** ⚠ **There is no round-cell-sarcoma immune evidence at any tier**: every claim above is **P3/P4** on the Directness ladder. ⚠ **The same axis is argued in the OPPOSITE direction in the same literature** — PMID 31952784 advocates **depleting** NAD⁺ to potentiate anti-CD38 therapy — and three 2024–2026 reviews (PMID 42880252, 42995292, 39026037) frame NAD⁺ in cancer as **context-dependent, with tumour and immune compartments competing for one pool**. ⚠ **No NAD⁺ concentration was measured anywhere in this sim**, and **PMID 40117359** shows NR/NMN are substantially re-processed through **enterohepatic circulation** before reaching tissues, so "oral precursor → tumour or effector NAD⁺" has at least two unmeasured links. **`L-NAD-feed` and this row point in opposite directions and nothing here adjudicates between them — that is the finding.** |
+| **L-NAD-kmo** | ***KMO* sits at the top of the pan-cancer distribution in round-cell lines**, converging on the kynurenine–AHR route to NK suppression the lane already holds | **7** (2026-12-23) | **0.50** that the elevation is real and worth a second night; **no confidence that it is functional** — expression only. Basis: *KMO* round-cell median **4.822 log₂(TPM+1)** vs pan **0.176**, **99.5th pan-cancer percentile, q = 5.5 × 10⁻¹³**, 2/27 lines at floor; *QPRT* 64.3rd. This meets **PMID 43161291** (*Signal Transduct Target Ther* 2026, logged on night 4), where low EWSR1::ETS activity drives kynurenine production that **impairs NK cytotoxicity** and AHR inhibition restores killing. | `Preclinical-Cell` (expression) / `Mechanistic` (the transfer) | n/a — first night, and **unanticipated** — the de-novo panel was carried as a completeness control, like Sim 14's chromatin panel | *KMO* is not elevated, or its elevation is a pan-sarcoma artefact rather than round-cell — **not yet tested**; the named next experiment is the *KMO*/*IDO1*/*TDO2* axis against **NK co-culture or AHR-target** readouts, which this sim did not do | `EXPLORING` — **a thread nobody asked for, and the clearest new one this sim surfaced.** Two unrelated routes now point at the same node. **No kynurenine was measured, no AHR target read, no NK assay run**, so this is **not** corroboration of PMID 43161291 — it is an independent expression observation consistent with it. **Fusion-agnostic**, unlike `L-NAD-feed`. |
+
 > **L-W1 night-3 summary.** Arm A as natural biology is **killed** (K0(a) fired on three independent
 > lines). Arm B is **stalled** above the synapse timescale. **K3 did not fire at tissue resolution** and
 > produced the night's one positive result: a *quantitative* demonstration that V4's existing missing-self
@@ -623,5 +629,100 @@ all**, not on a search gap.
    `GSE248040` was carried as an unmined resource in three handoffs and `sims/00-INDEX.md`. It is now
    enumerated: **no repressive-mark track exists in it.** ADR-0026's rule, applied to a *tool*-blocked
    lane rather than a data-blocked one.
+
+---
+
+## Register status as of night 7 (2026-12-23) — the owner's NAD⁺ question, answered in both directions
+
+**38 rows, 5 added tonight, all from one sim (23).** The night was given to a single owner-originated
+lead and it resolved into **two opposing answers and one clean pre-registered kill**. **No row was
+promoted. The two `OWNER-READY` rows are unchanged and nothing has been sent to the owner.**
+
+| Status | Rows |
+|---|---|
+| **`OWNER-READY`** (≥3 independent nights) | `L-W1-K3` — AND-gate **necessity**, 0.90 → 0.92 → 0.95 → 0.96 (**unchanged tonight**) · `L-V34-HLAB` — H3K27me3 at *HLA-B*, 0.60 → 0.85 → 0.90 (**unchanged tonight**) |
+| `CORROBORATED` | — |
+| `KILLED` | `L-W1-A` (n3) · `L-W1-K3-suff` (n4, n5) · `L-V3-SLFN11` Ewing branch (n4) · `L-V3-PRC2dep` (n4) · `L-W1-K3-notgate` HLA-E half (n5, pre-registered) · `L-V34-HLAB-spec` (n5, re-killed n6) · `L-FH-BCOR2` (n5) · `L-V34-NLRC5-sep` (n6, pre-registered direction, wrong) · `L-M7-HYPERTHERMIA` (n6, unqualified claim) · **`L-NAD-cd38`** (n7, tumour-intrinsic reading) · **`L-NAD-timeout`** (n7, **pre-registered, and worse than neutral**) |
+| `STALLED` | `L-W1-B` · `L-V4-FHV1` (PRISM access) · `L-CONDENSATE` |
+| `EXPLORING` | `L-W1-A-eng` · `L-W1-B-vs-A` · `L-W1-K3-rescue` · `L-V34-HLAB-fn` · `L-BCOR-PRC11` · `L-D1-MHCI` · `L-V34-NLRC5` · `L-V34-HLAB-bivalent` · `L-D1-MHCI-chromatin` · `L-W1-K3-notgate-cd47` · **`L-NAD-feed`** · **`L-NAD-immune`** · **`L-NAD-kmo`** |
+
+### ⚠ How the owner's question was re-framed before it was run — and why that was necessary
+
+The lead arrived as *"check the effect of NAD⁺ supplements … whether supplementation would help the
+immune side or feed the tumour."* `SCOPE.md` (landed on `main` as PR #48/#49, ADR-0028, **after** night
+6) forbids framing a compound as *helping / neutral / harmful* **for a person** (boundary 1) and forbids
+anything a reader could execute (boundary 2). **The question was therefore taken at the disease level and
+only there** — is NAD⁺ biosynthesis a dependency in this phenotype, is the CD38–NAD⁺ axis operating
+tumour-intrinsically, and does NAD⁺ status add discrimination in the L-W1 frame. **All three are in
+scope; none of them is advice.** Published trial doses appear in prose with citations, never as a column.
+**This was checked before the night was planned, not after** — see the night-7 handoff section.
+
+### The answer, in the shape it actually came out
+
+**The two halves of the owner's question oppose each other, and this night does not adjudicate between
+them.** That is the finding, not a failure to reach one.
+
+- **Tumour half (`L-NAD-feed`, 0.80):** round-cell lines are **selectively, dramatically sensitive to
+  NAMPT inhibition** — **2.1 nM vs 70.8 nM** (GDSC1) and **2.6 nM vs 20.1 nM** (GDSC2), two independent
+  arms, adequacy gate passed first in both. NAD⁺ salvage is load-bearing for these cells and the field's
+  direction of travel in this lineage is to **lower** tumour NAD⁺.
+- **Immune half (`L-NAD-immune`, 0.55 elsewhere / no transfer claim):** NAD⁺ genuinely supports effector
+  persistence and memory differentiation in published preclinical work, and **the CD38 brake is not on
+  the tumour cell here** (`L-NAD-cd38` killed: 26/27 lines at floor).
+- **Nothing measures the net effect of raising NAD⁺ in both compartments at once in this disease, and
+  there is no trial of any NAD⁺ precursor in any sarcoma.** That open question is the honest headline.
+
+### ⚠ Three cautions that must travel with any mention of `L-NAD-feed`
+
+1. **It is a tumour-biology observation about a drug class, NOT a statement about a supplement, and NOT
+   a recommendation about either.** The experiment that produced it is a **NAMPT inhibitor** in cell
+   lines. It does **not** show that raising NAD⁺ accelerates this tumour in a person; it shows these
+   cells depend on NAD⁺ salvage under acute pharmacological blockade in culture.
+2. **It is fusion-contingent and the driver branch is wrong.** PMID 28160567's mechanism runs through
+   **EWS-FLI1**, 36 of 37 GDSC round-cell lines are Ewing, and **the single CIC-DUX4 line is the least
+   sensitive in its arm.** **P1, and this case has no P0 anchor** — the same limitation `L-V34-HLAB`
+   carries.
+3. **Its two halves disagree.** Pharmacology says selective; CRISPR says not (p = 0.295, 8/27 lines).
+   The reconciliations — 21-day adaptation, the **NAPRT bypass that K-A3 confirmed is intact**,
+   off-target activity — **were not tested.** If the CRISPR read is truer, the whole direction weakens
+   to *"these cells need NAD⁺ like most cells do."*
+
+### What a further independent night would have to change
+
+| Lead | The specific open move | Why it is not a repeat |
+|---|---|---|
+| **`L-NAD-feed`** | **A CIC-DUX4 model.** The only CIC-DUX4 line in GDSC (TE441T) is the least sensitive in its arm. **PRISM Repurposing** would widen the compound set but is still behind `depmap.org`'s JS bot gate (same block as `L-V4-FHV1`); the unsearched alternatives are a **GEO/SRA sweep for NAMPT-inhibitor response in CIC-rearranged models** and published CIC-DUX4 PDX pharmacology | tests the branch carrying one of the two joint-highest posteriors, which is almost absent tonight |
+| **`L-NAD-cd38`** | **Single-cell or spatial data on a round-cell sarcoma**, to ask where CD38 sits in the infiltrate. Sources searched tonight: **GSE60740 and GSE34800 only, both bulk arrays**; **not searched: GEO/SRA/ArrayExpress for single-cell sarcoma, or the Census non-`normal` partition** | the microenvironmental half is **untested**, not refuted, and bulk arrays structurally cannot answer it |
+| **`L-NAD-immune`** | Any readout in a **sarcoma** model — the entire arm is P3/P4 today | would move it off "real elsewhere, unknown here" |
+| **`L-NAD-kmo`** | *KMO* against a **functional** readout — kynurenine measurement, an AHR target signature, or NK co-culture — and a check that the elevation is round-cell rather than pan-sarcoma | tonight is expression only and says nothing about function |
+| **`L-NAD-timeout`** | **Do not re-log it.** `KILLED` on a pre-registered direction, and the depth confound is disclosed. A second night would need a **protein or metabolite** readout of NAD⁺ in the flagged cell types, which no public resource in this lane's reach provides | — |
+
+**Do not re-log** `L-W1-K3-suff`, `L-W1-A`, `L-V3-SLFN11`, `L-V3-PRC2dep`, `L-W1-K3-notgate` (HLA-E
+half), `L-FH-BCOR2`, `L-V34-NLRC5-sep` or **`L-NAD-timeout`** without genuinely new data.
+
+### The night-7 lessons worth carrying
+
+1. **A scope boundary that lands between nights must be read before the night is planned, not after the
+   work is written.** `SCOPE.md` and ADR-0028 reached `main` in two PRs that did not come from this lane.
+   The owner's new lead was, as asked, one sentence from the wrong side of boundary 1. **Re-framing it at
+   the disease level cost nothing and changed the whole shape of the deliverable** — the useful answer
+   was never "should someone take this", it was "what does this axis do in this disease", which is a
+   better question anyway.
+2. **The project's own recorded failure modes keep recurring, and the written-down fixes keep working.**
+   Tonight hit **three** of them: the Sim 14 **branch-order** rule stopped `L-NAD-cd38` being published
+   as a false negative off an array that cannot see T cells; the Sim 15 **NaN-in-a-control** bug recurred
+   verbatim (a `"CNS/neural"` label matched against `["neural","CNS"]`) and made K-D0 report NOT TESTABLE
+   for a string mismatch; and the ADR-0027 **unbounded-Census-read** trap was re-learned despite Sim 22
+   having written it down one night earlier. **Reading the previous night's limitations section is
+   cheaper than re-deriving it.**
+3. **Two badly-specified thresholds in three nights.** K-A2 required `p > 0.05 AND |Δ| < 0.10` and the
+   measured Δ was **−0.1024** — it missed by 0.0024 on a quantity with p = 0.295, so "does not fire"
+   would have implied a lineage-specific dependency that the data does not support. Night 5 recorded the
+   same class of error on `K3-pr-C`. **A criterion written as a conjunction of a p-value and an arbitrary
+   effect-size cut can fail for arithmetic rather than for biology.** Write the single test.
+4. **An honest negative on an owner-originated lead is the output, and it must not be softened.** The
+   owner asked a question with a hope built into it and explicitly said honest negatives are useful.
+   **The strongest result of the night is the unfavourable one, and the sub-lead closest to the owner's
+   own L-W1 frame was killed by a criterion whose direction was written down before the run.**
 
 ---

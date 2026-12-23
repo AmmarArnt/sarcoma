@@ -436,17 +436,44 @@ def _load_series_matrix(path: Path) -> pd.DataFrame:
     return df.apply(pd.to_numeric, errors="coerce")
 
 
-def _platform_map(path: Path) -> pd.DataFrame:
-    d = pd.read_csv(path, sep="\t", low_memory=True, comment="#")
-    sym_col = next((c for c in d.columns if c.lower() in
-                    ("gene symbol", "gene_symbol", "symbol", "genesymbol", "gene")), None)
-    id_col = d.columns[0]
-    if sym_col is None:
-        return pd.DataFrame()
-    m = d[[id_col, sym_col]].dropna()
-    m.columns = ["probe", "symbol"]
-    m["symbol"] = m["symbol"].astype(str).str.split("///").str[0].str.strip()
-    return m
+def _gpl570_maps(path: Path) -> tuple[dict[str, str], dict[str, str]]:
+    """probe -> symbol and symbol -> entrez, read from the GPL570 annotation table.
+
+    GPL17811 (the platform GSE60740 actually uses) carries NO gene-symbol column at
+    all - its probe IDs are literally '<entrez>_at'. So GPL570 supplies the
+    symbol->entrez bridge for it. Same approach Sim 19 used on the same two files.
+    """
+    probe2sym: dict[str, str] = {}
+    sym2entrez: dict[str, str] = {}
+    in_tab = False
+    i_id = i_sym = i_ez = None
+    with open(path, "r", errors="replace") as fh:
+        for line in fh:
+            if line.startswith("!platform_table_begin"):
+                in_tab = True
+                continue
+            if line.startswith("!platform_table_end"):
+                break
+            if not in_tab:
+                continue
+            parts = line.rstrip("\n").split("\t")
+            if i_id is None:
+                cols = [p.strip() for p in parts]
+                i_id = 0
+                i_sym = cols.index("Gene Symbol") if "Gene Symbol" in cols else None
+                i_ez = cols.index("ENTREZ_GENE_ID") if "ENTREZ_GENE_ID" in cols else None
+                continue
+            if i_sym is None or len(parts) <= max(i_sym, i_ez or 0):
+                continue
+            syms = [s.strip() for s in parts[i_sym].split("///") if s.strip()]
+            if not syms:
+                continue
+            probe2sym[parts[i_id].strip()] = syms[0]
+            if i_ez is not None:
+                ezs = [e.strip() for e in parts[i_ez].split("///") if e.strip()]
+                if ezs:
+                    sym2entrez.setdefault(syms[0], ezs[0])
+    return probe2sym, sym2entrez
 
 
 def part_c(part_a_expr_done: bool = True) -> dict:
@@ -484,33 +511,45 @@ def part_c(part_a_expr_done: bool = True) -> dict:
                     "table": "partC_adenosine_axis_lines.csv"}
 
     # --- C(ii) primary tumours ----------------------------------------------------------
-    cohorts = [
-        ("GSE60740", SIM19 / "GSE60740_series_matrix.txt.gz", SIM19 / "GPL570_table.txt"),
-        ("GSE34800", SIM19 / "GSE34800_series_matrix.txt.gz", SIM19 / "GPL17811_table.txt"),
-    ]
+    # NOTE the platform assignment, which is the opposite of the intuitive one and was
+    # got wrong on the first pass: GSE60740 is on GPL17811 (probe IDs '<entrez>_at'),
+    # GSE34800 is on GPL570 (Affymetrix probe IDs). Verified from each series matrix's
+    # own !Series_platform_id line.
+    probe2sym, sym2entrez = _gpl570_maps(SIM19 / "GPL570_table.txt")
+    log(f"  GPL570 annotation: {len(probe2sym):,} probe->symbol, "
+        f"{len(sym2entrez):,} symbol->entrez")
+    genes = sorted(set(ADENOSINE_AXIS + NAD_SALVAGE + NAD_PRECURSOR_KINASES
+                       + NAD_PREISS_HANDLER + NAD_CONSUMERS + SIRTUINS
+                       + IMMUNE_CONTROL + HOUSEKEEPING))
+    cohorts = [("GSE60740", SIM19 / "GSE60740_series_matrix.txt.gz", "GPL17811"),
+               ("GSE34800", SIM19 / "GSE34800_series_matrix.txt.gz", "GPL570")]
     res["primary_tumours"] = {}
     k_c0_pass_any = False
-    for name, mat_p, plat_p in cohorts:
-        if not mat_p.exists() or not plat_p.exists():
+    for name, mat_p, platform in cohorts:
+        if not mat_p.exists():
             log(f"  {name}: cache missing - reported, not worked around")
             res["primary_tumours"][name] = {"status": "NOT RUN", "reason": "cache missing"}
             continue
         mat = _load_series_matrix(mat_p)
-        pm = _platform_map(plat_p)
-        if pm.empty:
-            res["primary_tumours"][name] = {"status": "NOT RUN", "reason": "no symbol column"}
-            continue
-        pm = pm[pm["probe"].isin(mat.index)]
-        genes = ADENOSINE_AXIS + NAD_SALVAGE + NAD_PRECURSOR_KINASES + NAD_PREISS_HANDLER \
-            + NAD_CONSUMERS + IMMUNE_CONTROL + HOUSEKEEPING
-        sel = pm[pm["symbol"].isin(genes)]
         vals = {}
-        for sym, grp in sel.groupby("symbol"):
-            sub = mat.loc[[p for p in grp["probe"] if p in mat.index]]
-            if sub.empty:
-                continue
-            vals[sym] = sub.max(axis=0)          # max over probes per gene
+        if platform == "GPL570":
+            idx = pd.Series({p: probe2sym.get(p) for p in mat.index})
+            for sym in genes:
+                probes = [p for p, s in idx.items() if s == sym]
+                if probes:
+                    vals[sym] = mat.loc[probes].max(axis=0)
+        else:                                       # GPL17811: '<entrez>_at'
+            for sym in genes:
+                ez = sym2entrez.get(sym)
+                if ez is None:
+                    continue
+                probes = [p for p in (f"{ez}_at", ez) if p in mat.index]
+                if probes:
+                    vals[sym] = mat.loc[probes].max(axis=0)
         gm = pd.DataFrame(vals)
+        missing = [g for g in genes if g not in gm.columns]
+        if missing:
+            log(f"  {name}: genes with no probe on {platform}: {', '.join(missing)}")
         if gm.empty:
             res["primary_tumours"][name] = {"status": "NOT RUN", "reason": "no probes matched"}
             continue
@@ -533,22 +572,48 @@ def part_c(part_a_expr_done: bool = True) -> dict:
         tl = pd.DataFrame(summary).T.sort_values("median")
         log(tl.to_string())
         tl.to_csv(OUT / f"partC_{name}_genes.csv")
-        res["primary_tumours"][name] = {"status": "RUN", "n_samples": int(mat.shape[1]),
+        res["primary_tumours"][name] = {"status": "RUN", "platform": platform,
+                                        "n_samples": int(mat.shape[1]),
+                                        "n_probes": int(mat.shape[0]),
                                         "array_floor_p10": floor, "array_median": med,
-                                        "K_C0_pass": k_c0, "genes": summary}
+                                        "K_C0_pass": k_c0, "genes": summary,
+                                        "genes_without_probe": missing}
 
-    # ---- K-C1 ---------------------------------------------------------------------------
-    cd38_tumour_elevated = []
+    # ---- K-C1, with the branch order pre-registered ------------------------------------
+    # The Sim 14 lesson, applied: CONTROL ADEQUACY OUTRANKS THE RESULT. A cohort whose
+    # immune positive control fails cannot contribute a "CD38 is not elevated" reading,
+    # because an array that cannot see CD45 cannot see CD38 on an infiltrating cell
+    # either. Such a cohort is excluded from K-C1, not counted as evidence of absence.
+    usable, excluded, cd38_tumour_elevated = [], [], []
     for name, d in res["primary_tumours"].items():
-        if d.get("status") == "RUN" and "CD38" in d["genes"]:
-            cd38_tumour_elevated.append(d["genes"]["CD38"]["above_array_median"])
-    k_c1_fires = bool(cd38_line_floor and not any(cd38_tumour_elevated))
+        if d.get("status") != "RUN" or "CD38" not in d.get("genes", {}):
+            excluded.append(f"{name} (no CD38 probe)")
+            continue
+        if not d["K_C0_pass"]:
+            excluded.append(f"{name} (K-C0 immune control failed)")
+            continue
+        usable.append(name)
+        cd38_tumour_elevated.append(d["genes"]["CD38"]["above_array_median"])
     res["K_C0_any_pass"] = k_c0_pass_any
-    res["K_C1"] = {"fires": k_c1_fires,
-                   "cd38_at_floor_in_lines": cd38_line_floor,
-                   "cd38_above_array_median_in_tumours": cd38_tumour_elevated}
-    log(f"\n  >>> K-C1 tumour-intrinsic CD38: "
-        f"{'FIRES - CD38 is not a tumour-cell-intrinsic route in this phenotype' if k_c1_fires else 'does not fire'}")
+    if not usable:
+        k_c1 = {"fires": None,
+                "verdict": ("NOT TESTABLE in the tumour cohorts - no cohort passed the "
+                            "immune control, so 'CD38 not elevated' there is uninterpretable. "
+                            "The cell-line half stands on its own and is reported separately."),
+                "excluded_cohorts": excluded,
+                "cd38_at_floor_in_lines": cd38_line_floor}
+    else:
+        fires = bool(cd38_line_floor and not any(cd38_tumour_elevated))
+        k_c1 = {"fires": fires,
+                "verdict": ("FIRES - CD38 is not a tumour-cell-intrinsic route in this "
+                            "phenotype" if fires else "does not fire"),
+                "usable_cohorts": usable, "excluded_cohorts": excluded,
+                "cd38_at_floor_in_lines": cd38_line_floor,
+                "cd38_above_array_median_in_tumours": cd38_tumour_elevated}
+    res["K_C1"] = k_c1
+    log(f"\n  >>> K-C1 tumour-intrinsic CD38: {k_c1['verdict']}")
+    if excluded:
+        log(f"      cohorts excluded from K-C1: {'; '.join(excluded)}")
     return res
 
 
@@ -556,6 +621,11 @@ def part_c(part_a_expr_done: bool = True) -> dict:
 # Part D - the L-W1 interaction, on Sim 22's own 616 cell types
 # --------------------------------------------------------------------------------------
 CENSUS_VERSION = "2025-11-08"
+# Sim 22's sampling constants, copied verbatim so Part D scores NAD metabolism on the
+# same cells Sim 22 scored presentation on.
+SIM22_MIN_CELLS = 500
+SIM22_CAP = 60
+SIM22_SEED = 20261222
 PART_D_GENES = ["NAMPT", "NMNAT1", "NMNAT2", "NMRK1", "NAPRT", "NADK", "QPRT",
                 "CD38", "BST1", "PARP1", "SARM1", "SIRT1", "SIRT3", "SIRT6",
                 "NT5E", "ENPP1", "ACTB", "GAPDH"]
@@ -578,29 +648,59 @@ def part_d() -> dict:
             import cellxgene_census
         except ImportError:
             return {"status": "NOT RUN", "reason": "cellxgene-census not installed"}
+        # PERFORMANCE NOTE, recorded rather than hidden: the first version of this
+        # function asked Census for every matching cell. It did not return. Sim 22 had
+        # already written down why - TileDB-SOMA reads by coordinate block, so an
+        # unbounded or scattered read costs an unbounded number of random reads - and
+        # this function now uses Sim 22's EXACT obs filter, MIN_CELLS, CAP and SEED.
+        # That is deliberate beyond performance: identical sampling means Part D scores
+        # NAD metabolism on the SAME CELLS Sim 22 scored presentation on, so the merge
+        # is exact and the comparison is like-for-like rather than approximately so.
         log(f"  opening Census release {CENSUS_VERSION} (PINNED, never 'stable' - ADR-0027)")
         with cellxgene_census.open_soma(census_version=CENSUS_VERSION) as census:
+            h = census["census_data"]["homo_sapiens"]
+            obs = h.obs.read(
+                value_filter=("is_primary_data == True and disease == 'normal' "
+                              "and suspension_type == 'cell'"),
+                column_names=["soma_joinid", "cell_type"],
+            ).concat().to_pandas()
+            obs = obs[obs.cell_type != "unknown"]
+            vc = obs.cell_type.value_counts()
+            obs = obs[obs.cell_type.isin(vc[vc >= SIM22_MIN_CELLS].index)]
+            picks = (obs.groupby("cell_type", group_keys=False, observed=True)
+                        [["soma_joinid", "cell_type"]]
+                        .apply(lambda g: g.sample(min(len(g), SIM22_CAP),
+                                                  random_state=SIM22_SEED)))
+            ids = np.sort(picks.soma_joinid.to_numpy())
+            log(f"  {obs.cell_type.nunique()} cell types >= {SIM22_MIN_CELLS} cells; "
+                f"sampled up to {SIM22_CAP} each -> {len(ids):,} cells (sorted joinids)")
             adata = cellxgene_census.get_anndata(
-                census=census, organism="Homo sapiens",
-                obs_value_filter=(
-                    "is_primary_data == True and disease == 'normal' "
-                    "and assay in ['10x 3\\' v2','10x 3\\' v3','10x 5\\' v1','10x 5\\' v2']"
-                ),
+                census=census, organism="Homo sapiens", obs_coords=ids,
                 var_value_filter=f"feature_name in {PART_D_GENES!r}",
-                obs_column_names=["cell_type", "tissue_general", "assay"],
+                obs_column_names=["soma_joinid", "cell_type"],
+                var_column_names=["feature_name"],
             )
-        log(f"  cells retrieved: {adata.n_obs:,}  genes: {adata.n_vars}")
-        import scipy.sparse as sp
+        log(f"  anndata {adata.shape}; genes {list(adata.var.feature_name)}")
         X = adata.X
-        X = X.tocsr() if sp.issparse(X) else sp.csr_matrix(X)
-        names = list(adata.var["feature_name"])
-        df = pd.DataFrame.sparse.from_spmatrix(X, columns=names)
-        df["cell_type"] = list(adata.obs["cell_type"])
+        try:
+            X = X.toarray()
+        except AttributeError:
+            X = np.asarray(X)
+        # Same normalisation as Sim 22: raw counts -> CP10K -> log1p, so cell types of
+        # different sequencing depth are comparable. Changing it would make the merge
+        # dishonest.
+        tot = X.sum(axis=1, keepdims=True)
+        tot[tot == 0] = 1
+        df = pd.DataFrame(np.log1p(X / tot * 1e4), columns=list(adata.var.feature_name))
+        df["cell_type"] = adata.obs.cell_type.to_numpy()
         nad = df.groupby("cell_type").mean(numeric_only=True).reset_index()
-        counts = df.groupby("cell_type").size().rename("n_cells_nad").reset_index()
-        nad = nad.merge(counts, on="cell_type")
+        nad = nad.merge(df.cell_type.value_counts().rename("n_cells_nad").reset_index()
+                          .rename(columns={"index": "cell_type"}), on="cell_type")
         nad.to_csv(cache, index=False)
         log(f"  wrote {cache}")
+        missing = [g for g in PART_D_GENES if g not in nad.columns]
+        if missing:
+            log(f"  NOT PRESENT in census var: {missing} - recorded, not substituted")
 
     m = prof.merge(nad, on="cell_type", how="inner", suffixes=("", "_nad"))
     log(f"  merged on cell_type: {len(m)} types carry both the Sim 22 score and the NAD panel")
@@ -620,11 +720,21 @@ def part_d() -> dict:
     m["housekeeping"] = m[hk].mean(axis=1) if hk else np.nan
 
     # ---- K-D0 method control ------------------------------------------------------------
-    imm = m[m["klass"] == "immune"]
-    neural = m[m["klass"].isin(["neural", "CNS"])]
-    other = m[~m["klass"].isin(["immune", "neural", "CNS"])]
+    # DISCLOSED BUG, FIXED: the first run matched klass against ["neural", "CNS"], but
+    # Sim 22's classifier emits the single label "CNS/neural". The neural subset was
+    # therefore EMPTY, its median was NaN, and `imm > neural` evaluated False - so K-D0
+    # reported FAIL / NOT TESTABLE for a label-string mismatch rather than for anything
+    # in the data. This is the same NaN-propagating-into-a-control failure mode night 4
+    # recorded in Sim 15, and it is recorded here for the same reason: a kill criterion
+    # that can fail for a reason unrelated to the biology is worse than none.
+    is_neural = m["klass"].astype(str).str.contains("neural|CNS", case=False, regex=True)
+    imm = m[m["klass"].astype(str).str.contains("immune", case=False)]
+    neural = m[is_neural]
+    other = m[~is_neural & ~m["klass"].astype(str).str.contains("immune", case=False)]
     log(f"\n  classes present: {m['klass'].value_counts().to_dict()}")
     k_d0 = bool(len(imm) >= 5 and len(neural) >= 5
+                and np.isfinite(imm["NAMPT"].median())
+                and np.isfinite(neural["NAMPT"].median())
                 and imm["NAMPT"].median() > neural["NAMPT"].median())
     log(f"  >>> K-D0 method control: NAMPT immune {imm['NAMPT'].median():.3f} vs "
         f"neural {neural['NAMPT'].median():.3f} vs other {other['NAMPT'].median():.3f} -> "
@@ -694,7 +804,7 @@ def part_d() -> dict:
         log(gt.to_string(index=False))
 
     # neural subset, the pre-registered worry
-    neural_flag = m[flagged & m["klass"].isin(["neural", "CNS"])]
+    neural_flag = m[flagged & is_neural]
     log(f"\n  flagged neural/CNS types: {len(neural_flag)}; their NAD capacity median "
         f"{neural_flag['nad_capacity'].median():.3f} vs cohort {m['nad_capacity'].median():.3f}")
 

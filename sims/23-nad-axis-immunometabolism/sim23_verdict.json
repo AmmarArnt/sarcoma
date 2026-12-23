@@ -1,0 +1,957 @@
+{
+  "sim": 23,
+  "date": "2026-12-23",
+  "parts": {
+    "A": {
+      "status": "RUN",
+      "n_roundcell_lines_crispr": 27,
+      "K_A1": {
+        "pass": true,
+        "nampt_pan_mean": -0.4356638702674108
+      },
+      "K_A2": {
+        "fires": false,
+        "nampt_roundcell_median": -0.394063965734193,
+        "nampt_pan_median": -0.291677438726373,
+        "delta": -0.10238652700782003,
+        "p": 0.2954957770547346,
+        "frac_roundcell_dependent": 0.2962962962962963
+      },
+      "K_A3": {
+        "fires": true,
+        "naprt": {
+          "gene": "NAPRT",
+          "n_roundcell": 27,
+          "roundcell_median_log2tpm1": 4.866907978143166,
+          "pan_median_log2tpm1": 4.411426086431758,
+          "delta": 0.4554818917114076,
+          "pan_percentile_of_rc_median": 59.72053462940462,
+          "p": 0.26670513203931645,
+          "frac_rc_at_floor_lt_0p5": 0.0,
+          "q": 0.32004615844717976
+        }
+      },
+      "dependency_table": "partA_nad_dependency.csv",
+      "expression_table": "partA_nad_expression.csv"
+    },
+    "B": {
+      "status": "RUN",
+      "arms": [
+        {
+          "dataset": "GDSC1",
+          "n_lines": 877,
+          "frac_never_reaching_IC50": 0.2633979475484607,
+          "sd_lnIC50": 3.0798060858635186,
+          "sd_percentile_vs_all_drugs": 100.0,
+          "K_B0_adequate": true,
+          "max_conc_uM": 1.0,
+          "median_AUC_all": 0.497405,
+          "n_roundcell": 21,
+          "roundcell_median_lnIC50": -6.146305,
+          "pan_median_lnIC50": -2.6478325,
+          "roundcell_median_AUC": 0.075662,
+          "pan_median_AUC": 0.5200400000000001,
+          "p_lnIC50": 6.637788478725612e-06,
+          "roundcell_pct_of_pan_lnIC50": 14.485981308411215,
+          "lines": [
+            {
+              "StrippedCellLineName": "SKES1",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -7.290334,
+              "AUC": 0.035175
+            },
+            {
+              "StrippedCellLineName": "EW7",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -7.154986,
+              "AUC": 0.022834
+            },
+            {
+              "StrippedCellLineName": "ES1",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -7.077014,
+              "AUC": 0.04494
+            },
+            {
+              "StrippedCellLineName": "ES7",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -7.008061,
+              "AUC": 0.043232
+            },
+            {
+              "StrippedCellLineName": "EW3",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.831858,
+              "AUC": 0.062353
+            },
+            {
+              "StrippedCellLineName": "MHHES1",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.721467,
+              "AUC": 0.043497
+            },
+            {
+              "StrippedCellLineName": "SKPNDW",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.61006,
+              "AUC": 0.057567
+            },
+            {
+              "StrippedCellLineName": "EW24",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.595963,
+              "AUC": 0.043124
+            },
+            {
+              "StrippedCellLineName": "A673",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.548032,
+              "AUC": 0.04222
+            },
+            {
+              "StrippedCellLineName": "ES6",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.236837,
+              "AUC": 0.099485
+            },
+            {
+              "StrippedCellLineName": "EW13",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.146305,
+              "AUC": 0.099425
+            },
+            {
+              "StrippedCellLineName": "EW16",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.137212,
+              "AUC": 0.082442
+            },
+            {
+              "StrippedCellLineName": "TC71",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.955285,
+              "AUC": 0.075662
+            },
+            {
+              "StrippedCellLineName": "MCIXC",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.926888,
+              "AUC": 0.028017
+            },
+            {
+              "StrippedCellLineName": "ES8",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.875414,
+              "AUC": 0.08867
+            },
+            {
+              "StrippedCellLineName": "ES4",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.411775,
+              "AUC": 0.156005
+            },
+            {
+              "StrippedCellLineName": "EW22",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.218508,
+              "AUC": 0.142878
+            },
+            {
+              "StrippedCellLineName": "EW18",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -4.912513,
+              "AUC": 0.200893
+            },
+            {
+              "StrippedCellLineName": "ES5",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -4.439253,
+              "AUC": 0.268247
+            },
+            {
+              "StrippedCellLineName": "CADOES1",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": 2.225601,
+              "AUC": 0.988903
+            },
+            {
+              "StrippedCellLineName": "EW1",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": 2.334307,
+              "AUC": 0.983206
+            }
+          ],
+          "K_B1_fires": false
+        },
+        {
+          "dataset": "GDSC2",
+          "n_lines": 594,
+          "frac_never_reaching_IC50": 0.20875420875420875,
+          "sd_lnIC50": 2.7725852372478816,
+          "sd_percentile_vs_all_drugs": 99.54614220877458,
+          "K_B0_adequate": true,
+          "max_conc_uM": 0.1,
+          "median_AUC_all": 0.630029,
+          "n_roundcell": 16,
+          "roundcell_median_lnIC50": -5.940125,
+          "pan_median_lnIC50": -3.909225,
+          "roundcell_median_AUC": 0.422563,
+          "pan_median_AUC": 0.6355655,
+          "p_lnIC50": 5.4892729701670835e-05,
+          "roundcell_pct_of_pan_lnIC50": 13.840830449826989,
+          "lines": [
+            {
+              "StrippedCellLineName": "ES1",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -7.985047,
+              "AUC": 0.222224
+            },
+            {
+              "StrippedCellLineName": "ES7",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.884671,
+              "AUC": 0.354314
+            },
+            {
+              "StrippedCellLineName": "ES8",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.349506,
+              "AUC": 0.418477
+            },
+            {
+              "StrippedCellLineName": "A673",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.318847,
+              "AUC": 0.426649
+            },
+            {
+              "StrippedCellLineName": "MHHES1",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.272346,
+              "AUC": 0.330321
+            },
+            {
+              "StrippedCellLineName": "ES6",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.204895,
+              "AUC": 0.450622
+            },
+            {
+              "StrippedCellLineName": "EW22",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.163393,
+              "AUC": 0.448436
+            },
+            {
+              "StrippedCellLineName": "EW3",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -6.000938,
+              "AUC": 0.470118
+            },
+            {
+              "StrippedCellLineName": "EW7",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.879312,
+              "AUC": 0.483558
+            },
+            {
+              "StrippedCellLineName": "EW11",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.704918,
+              "AUC": 0.506273
+            },
+            {
+              "StrippedCellLineName": "MCIXC",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.585299,
+              "AUC": 0.226862
+            },
+            {
+              "StrippedCellLineName": "ES5",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -5.511398,
+              "AUC": 0.244836
+            },
+            {
+              "StrippedCellLineName": "TE441T",
+              "OncotreeSubtype": "CIC-DUX4 Sarcoma",
+              "LN_IC50": -5.047139,
+              "AUC": 0.309674
+            },
+            {
+              "StrippedCellLineName": "EW12",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -4.612717,
+              "AUC": 0.344584
+            },
+            {
+              "StrippedCellLineName": "EW24",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": -4.453983,
+              "AUC": 0.646535
+            },
+            {
+              "StrippedCellLineName": "SKPNDW",
+              "OncotreeSubtype": "Ewing Sarcoma",
+              "LN_IC50": 0.705867,
+              "AUC": 0.989578
+            }
+          ],
+          "K_B1_fires": false
+        }
+      ],
+      "comparators": [
+        {
+          "drug": "Selisistat",
+          "n_roundcell": 21,
+          "n_all": 908,
+          "frac_never_reaching_IC50": 0.9944933920704846,
+          "roundcell_median_lnIC50": 5.404064,
+          "pan_median_lnIC50": 5.46527,
+          "p": 0.07806891918168739
+        },
+        {
+          "drug": "Tenovin-6",
+          "n_roundcell": 21,
+          "n_all": 919,
+          "frac_never_reaching_IC50": 0.15342763873775844,
+          "roundcell_median_lnIC50": 1.288718,
+          "pan_median_lnIC50": 2.0056465,
+          "p": 4.442062630032716e-06
+        },
+        {
+          "drug": "Niraparib",
+          "n_roundcell": 23,
+          "n_all": 893,
+          "frac_never_reaching_IC50": 0.8611422172452408,
+          "roundcell_median_lnIC50": 1.634537,
+          "pan_median_lnIC50": 4.428739,
+          "p": 3.1972271410984153e-10
+        }
+      ]
+    },
+    "C": {
+      "status": "RUN",
+      "lines": {
+        "cd38_median_log2tpm1": 0.0840642647884745,
+        "cd38_frac_at_floor": 0.9629629629629629,
+        "cd38_at_floor": true,
+        "table": "partC_adenosine_axis_lines.csv"
+      },
+      "primary_tumours": {
+        "GSE60740": {
+          "status": "RUN",
+          "platform": "GPL17811",
+          "n_samples": 31,
+          "n_probes": 18960,
+          "array_floor_p10": 2.1647098137,
+          "array_median": 3.673157325,
+          "K_C0_pass": false,
+          "genes": {
+            "ACTB": {
+              "median": 11.47703767,
+              "min": 9.362745653,
+              "max": 12.71563666,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "ADORA2A": {
+              "median": 4.823225872,
+              "min": 4.392746065,
+              "max": 9.074441392,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "ADORA2B": {
+              "median": 4.98550157,
+              "min": 2.381520699,
+              "max": 10.07303304,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "BST1": {
+              "median": 4.006378653,
+              "min": 2.292549165,
+              "max": 9.145038673,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "CD38": {
+              "median": 2.200349083,
+              "min": 2.113580211,
+              "max": 6.828111534,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "CD3E": {
+              "median": 1.861179868,
+              "min": 1.811682565,
+              "max": 2.802864924,
+              "above_array_floor": false,
+              "above_array_median": false
+            },
+            "CD8A": {
+              "median": 2.054540643,
+              "min": 1.937965775,
+              "max": 6.70764166,
+              "above_array_floor": false,
+              "above_array_median": false
+            },
+            "ENPP1": {
+              "median": 2.914469011,
+              "min": 2.370921759,
+              "max": 8.977500388,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "ENTPD1": {
+              "median": 2.981357668,
+              "min": 2.319094658,
+              "max": 7.280392257,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "GAPDH": {
+              "median": 14.60486084,
+              "min": 13.99637575,
+              "max": 15.03031046,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "KLRD1": {
+              "median": 2.127955721,
+              "min": 2.069111365,
+              "max": 2.172494756,
+              "above_array_floor": false,
+              "above_array_median": false
+            },
+            "NADK": {
+              "median": 3.5092735,
+              "min": 2.992570521,
+              "max": 6.100812265,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NADK2": {
+              "median": 6.68875553,
+              "min": 5.265409476,
+              "max": 7.93975375,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NADSYN1": {
+              "median": 6.739347097,
+              "min": 4.381658715,
+              "max": 7.801332758,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NAMPT": {
+              "median": 9.234639824,
+              "min": 7.269711104,
+              "max": 11.20050542,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NAPRT": {
+              "median": 4.994422059,
+              "min": 2.421207303,
+              "max": 7.432943973,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NCAM1": {
+              "median": 2.263204109,
+              "min": 2.217218941,
+              "max": 3.431313672,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NMNAT1": {
+              "median": 3.6718437,
+              "min": 2.937745846,
+              "max": 5.211811323,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NMNAT2": {
+              "median": 2.045446536,
+              "min": 2.003092254,
+              "max": 6.096305434,
+              "above_array_floor": false,
+              "above_array_median": false
+            },
+            "NMNAT3": {
+              "median": 2.661460243,
+              "min": 2.567158134,
+              "max": 5.156351922,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NMRK1": {
+              "median": 5.737020365,
+              "min": 2.424115053,
+              "max": 8.729860138,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NMRK2": {
+              "median": 2.339085266,
+              "min": 2.26956181,
+              "max": 4.74085379,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NT5E": {
+              "median": 4.697491408,
+              "min": 2.250088392,
+              "max": 10.71691677,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "PARP1": {
+              "median": 10.6625445,
+              "min": 9.185303521,
+              "max": 11.6275806,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "PARP2": {
+              "median": 8.006578694,
+              "min": 7.011327369,
+              "max": 8.925703337,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "PTPRC": {
+              "median": 3.336545698,
+              "min": 2.950203612,
+              "max": 8.008906219,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "RPL13A": {
+              "median": 14.68692172,
+              "min": 14.24020799,
+              "max": 15.11026484,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SARM1": {
+              "median": 3.370253065,
+              "min": 3.110387088,
+              "max": 4.710725656,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "SIRT1": {
+              "median": 8.57413901,
+              "min": 7.603649799,
+              "max": 10.17501566,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT2": {
+              "median": 5.757641319,
+              "min": 4.650591488,
+              "max": 7.608305484,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT3": {
+              "median": 3.878588969,
+              "min": 3.612952821,
+              "max": 4.66865355,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT4": {
+              "median": 2.452114161,
+              "min": 2.381668099,
+              "max": 3.004790626,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "SIRT5": {
+              "median": 3.872839286,
+              "min": 3.259561057,
+              "max": 5.486715883,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT6": {
+              "median": 3.808526901,
+              "min": 3.679650591,
+              "max": 4.290363111,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT7": {
+              "median": 6.802737334,
+              "min": 6.364715865,
+              "max": 7.631174325,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "TBP": {
+              "median": 7.576156052,
+              "min": 6.508582153,
+              "max": 8.609246905,
+              "above_array_floor": true,
+              "above_array_median": true
+            }
+          },
+          "genes_without_probe": []
+        },
+        "GSE34800": {
+          "status": "RUN",
+          "platform": "GPL570",
+          "n_samples": 14,
+          "n_probes": 54675,
+          "array_floor_p10": 2.2115540031,
+          "array_median": 3.0840473504999997,
+          "K_C0_pass": false,
+          "genes": {
+            "ACTB": {
+              "median": 14.05878515,
+              "min": 13.70928215,
+              "max": 14.19508633,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "ADORA2A": {
+              "median": 3.007389615,
+              "min": 2.697964419,
+              "max": 3.201790105,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "ADORA2B": {
+              "median": 2.0783517314999997,
+              "min": 2.04404585,
+              "max": 4.618423618,
+              "above_array_floor": false,
+              "above_array_median": false
+            },
+            "BST1": {
+              "median": 2.3934258885,
+              "min": 2.261208865,
+              "max": 3.570577453,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "CD38": {
+              "median": 3.1082802904999998,
+              "min": 2.439709659,
+              "max": 8.672685553,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "CD3E": {
+              "median": 1.901806336,
+              "min": 1.865736956,
+              "max": 2.203207355,
+              "above_array_floor": false,
+              "above_array_median": false
+            },
+            "CD8A": {
+              "median": 2.070827516,
+              "min": 2.056310432,
+              "max": 2.111704152,
+              "above_array_floor": false,
+              "above_array_median": false
+            },
+            "ENPP1": {
+              "median": 6.692433729999999,
+              "min": 5.587465656,
+              "max": 9.482360055,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "ENTPD1": {
+              "median": 4.997935544500001,
+              "min": 2.834641144,
+              "max": 7.520364075,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "GAPDH": {
+              "median": 13.654760379999999,
+              "min": 12.80841236,
+              "max": 14.0653266,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "KLRD1": {
+              "median": 2.3897418165,
+              "min": 2.350317152,
+              "max": 2.990414316,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NADK": {
+              "median": 7.1855460155,
+              "min": 6.588339187,
+              "max": 8.510853755,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NADK2": {
+              "median": 7.8450660735,
+              "min": 6.531686442,
+              "max": 9.302270918,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NADSYN1": {
+              "median": 6.189261181,
+              "min": 5.517574205,
+              "max": 7.419057525,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NAMPT": {
+              "median": 6.73366219,
+              "min": 6.019256892,
+              "max": 8.105171499,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NAPRT": {
+              "median": 4.784211058,
+              "min": 2.979646625,
+              "max": 6.577579222,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NCAM1": {
+              "median": 8.176426038,
+              "min": 3.154820303,
+              "max": 10.21762582,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NMNAT1": {
+              "median": 4.941333173,
+              "min": 4.389483511,
+              "max": 5.328988469,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NMNAT2": {
+              "median": 2.2520907075,
+              "min": 2.226607476,
+              "max": 4.671741943,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NMNAT3": {
+              "median": 2.70015215,
+              "min": 2.674672579,
+              "max": 7.230381911,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NMRK1": {
+              "median": 7.716678813,
+              "min": 6.536232654,
+              "max": 9.052051464,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "NMRK2": {
+              "median": 2.7277055839999997,
+              "min": 2.671276641,
+              "max": 2.762102636,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "NT5E": {
+              "median": 3.182650756,
+              "min": 2.840704331,
+              "max": 6.468793411,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "PARP1": {
+              "median": 8.1761223915,
+              "min": 7.211832647,
+              "max": 8.878694574,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "PARP2": {
+              "median": 8.0089310265,
+              "min": 7.413633578,
+              "max": 8.532585885,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "PTPRC": {
+              "median": 4.3782709595,
+              "min": 3.540420553,
+              "max": 6.40460651,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "RPL13A": {
+              "median": 14.649889875,
+              "min": 14.42111826,
+              "max": 14.82235168,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SARM1": {
+              "median": 3.004941078,
+              "min": 2.939211001,
+              "max": 4.868583852,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "SIRT1": {
+              "median": 8.05614571,
+              "min": 7.488966559,
+              "max": 8.48802721,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT2": {
+              "median": 5.2035142505,
+              "min": 4.415441375,
+              "max": 6.380344527,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT3": {
+              "median": 5.2220758074999996,
+              "min": 4.754946313,
+              "max": 6.380307979,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT4": {
+              "median": 2.7626027605,
+              "min": 2.645217946,
+              "max": 4.349195439,
+              "above_array_floor": true,
+              "above_array_median": false
+            },
+            "SIRT5": {
+              "median": 6.3040126905000005,
+              "min": 5.504610243,
+              "max": 7.086079437,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT6": {
+              "median": 4.9105208145,
+              "min": 4.617861575,
+              "max": 5.448963058,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "SIRT7": {
+              "median": 6.4831534535,
+              "min": 5.626493011,
+              "max": 7.088456177,
+              "above_array_floor": true,
+              "above_array_median": true
+            },
+            "TBP": {
+              "median": 6.7213165895,
+              "min": 6.270590369,
+              "max": 7.553871431,
+              "above_array_floor": true,
+              "above_array_median": true
+            }
+          },
+          "genes_without_probe": []
+        }
+      },
+      "K_C0_any_pass": false,
+      "K_C1": {
+        "fires": null,
+        "verdict": "NOT TESTABLE in the tumour cohorts - no cohort passed the immune control, so 'CD38 not elevated' there is uninterpretable. The cell-line half stands on its own and is reported separately.",
+        "excluded_cohorts": [
+          "GSE60740 (K-C0 immune control failed)",
+          "GSE34800 (K-C0 immune control failed)"
+        ],
+        "cd38_at_floor_in_lines": true
+      }
+    },
+    "D": {
+      "status": "RUN",
+      "census_version": "2025-11-08",
+      "n_celltypes_merged": 616,
+      "capacity_genes": [
+        "NAMPT",
+        "NMNAT1",
+        "NMRK1",
+        "NAPRT",
+        "NADK",
+        "QPRT"
+      ],
+      "consumption_genes": [
+        "CD38",
+        "BST1",
+        "PARP1",
+        "SARM1"
+      ],
+      "K_D0": true,
+      "K_D1": {
+        "fires": true,
+        "any_helps": false,
+        "any_hurts": true
+      },
+      "by_cut": {
+        "cut_p20": {
+          "n_flagged": 124,
+          "n_total": 616,
+          "presentation_threshold": 2.3238685,
+          "nad_capacity_flagged_median": 0.5983703966666667,
+          "nad_capacity_unflagged_median": 1.0014230916666667,
+          "delta_nad_capacity": -0.40305269499999996,
+          "p_nad_capacity": 7.854417958048639e-10,
+          "delta_housekeeping": -0.49543035000000035,
+          "p_housekeeping": 0.0014432166031185427,
+          "nad_consumption_flagged_median": 0.8457360162500001,
+          "nad_consumption_unflagged_median": 0.6243102155,
+          "adds_discrimination": false,
+          "compounds_the_problem": true
+        },
+        "cut_p25": {
+          "n_flagged": 154,
+          "n_total": 616,
+          "presentation_threshold": 2.9644774,
+          "nad_capacity_flagged_median": 0.6558391166666666,
+          "nad_capacity_unflagged_median": 0.9906031391666668,
+          "delta_nad_capacity": -0.33476402250000015,
+          "p_nad_capacity": 1.9718571573669688e-07,
+          "delta_housekeeping": -0.37032057500000004,
+          "p_housekeeping": 0.011228455543501359,
+          "nad_consumption_flagged_median": 0.7606863825000001,
+          "nad_consumption_unflagged_median": 0.62996319875,
+          "adds_discrimination": false,
+          "compounds_the_problem": true
+        },
+        "cut_p33": {
+          "n_flagged": 203,
+          "n_total": 616,
+          "presentation_threshold": 3.648524765,
+          "nad_capacity_flagged_median": 0.7817060266666666,
+          "nad_capacity_unflagged_median": 0.9889303666666667,
+          "delta_nad_capacity": -0.20722434000000012,
+          "p_nad_capacity": 3.210157293595262e-05,
+          "delta_housekeeping": -0.27650350000000046,
+          "p_housekeeping": 0.00956293486265245,
+          "nad_consumption_flagged_median": 0.73704892,
+          "nad_consumption_unflagged_median": 0.6368023625,
+          "adds_discrimination": false,
+          "compounds_the_problem": true
+        }
+      },
+      "n_flagged_neural_at_p25": 53,
+      "neural_flagged_nad_capacity_median": 0.5946296050000001
+    }
+  }
+}
