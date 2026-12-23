@@ -634,7 +634,10 @@ all**, not on a search gap.
 
 ## Register status as of night 7 (2026-12-23) — the owner's NAD⁺ question, answered in both directions
 
-**38 rows, 5 added tonight, all from one sim (23).** The night was given to a single owner-originated
+**40 rows, 5 added tonight, all from one sim (23).** (Counted mechanically, not chained from the
+night-6 header: that header's "33 rows" undercounted the then-current **35**, so the running total is
+re-derived here rather than incremented. The 5 new rows are the only change to the count.)
+The night was given to a single owner-originated
 lead and it resolved into **two opposing answers and one clean pre-registered kill**. **No row was
 promoted. The two `OWNER-READY` rows are unchanged and nothing has been sent to the owner.**
 
