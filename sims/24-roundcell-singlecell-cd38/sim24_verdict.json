@@ -1,0 +1,311 @@
+{
+  "sim": 24,
+  "date": "2026-12-24",
+  "criteria": {
+    "K-24-A0": {
+      "name": "assay/label adequacy, evaluated first",
+      "ptprc_immune": 0.716710182767624,
+      "ptprc_tumour": 0.009708737864077669,
+      "cd3e_in_T": 0.6926229508196722,
+      "nkx2_2_tumour": 0.6470588235294118,
+      "nkx2_2_immune": 0.020887728459530026,
+      "cd99_tumour": 0.9411764705882353,
+      "cd99_immune": 0.6005221932114883,
+      "result": "PASSES"
+    },
+    "K-24-A1": {
+      "name": "CD38 absent from the infiltrate too -> full kill",
+      "n_patients": 7,
+      "wilcoxon_p": 0.15625,
+      "median_diff_immune_minus_tumour": 0.002701496976306137,
+      "immune_higher_in": "4/7",
+      "result": "FIRES"
+    },
+    "K-24-A2": {
+      "name": "tumour-intrinsic reading restored (pre-registered reversal)",
+      "result": "does not fire"
+    },
+    "K-24-B1": {
+      "name": "NAD-consuming ectoenzyme chain not assemblable",
+      "as_preregistered": {
+        "compartments_scanned": [
+          "tumour",
+          "T",
+          "myeloid"
+        ],
+        "chain": {
+          "CD38": [],
+          "BST1": [
+            "myeloid"
+          ],
+          "ENPP1": [
+            "tumour"
+          ],
+          "ENTPD1": [
+            "myeloid"
+          ],
+          "NT5E": []
+        },
+        "entry": true,
+        "middle": true,
+        "terminal_NT5E": false,
+        "result": "FIRES"
+      },
+      "corrected_all_compartments": {
+        "compartments_scanned": [
+          "B",
+          "Endothelial",
+          "Ewing sarcoma",
+          "Fibroblast",
+          "Myeloid",
+          "Osteoclast",
+          "T"
+        ],
+        "chain": {
+          "CD38": [],
+          "BST1": [
+            "Fibroblast",
+            "Myeloid"
+          ],
+          "ENPP1": [
+            "Ewing sarcoma",
+            "Fibroblast"
+          ],
+          "ENTPD1": [
+            "B",
+            "Endothelial",
+            "Fibroblast",
+            "Myeloid"
+          ],
+          "NT5E": [
+            "Endothelial",
+            "Fibroblast"
+          ]
+        },
+        "entry": true,
+        "middle": true,
+        "terminal_NT5E": true,
+        "result": "does not fire"
+      },
+      "operative_result": "does not fire",
+      "disclosure": "The pre-registered criterion enumerated tumour/T/myeloid only. NT5E/CD73 is a canonical CAF and endothelial enzyme, so the as-written criterion structurally could not see the terminal step. The as-written fire is a property of the criterion, not of the tumour. Recorded rather than silently widened.",
+      "cd38_positive_cells": 14,
+      "nt5e_positive_cells": 108,
+      "n_cells": 6228
+    },
+    "K-24-C1": {
+      "name": "blood/tumour contrast uninformative",
+      "n_patients": 4,
+      "wilcoxon_p": 0.125,
+      "median_tumour_minus_blood": -0.012087970226966997,
+      "result": "FIRES"
+    },
+    "K-24-D0": {
+      "name": "cytotoxic scoring method control",
+      "T": 0.34785732329883085,
+      "myeloid": 0.013903977820058594,
+      "tumour": 0.008908546427612416,
+      "result": "PASSES"
+    },
+    "K-24-D1": {
+      "name": "L-W1 repeated-encounter premise unsupported even at P1",
+      "pct_cytotoxic_of_compartment": 3.339755940912011,
+      "n_cytotoxic": 208,
+      "n_cells": 6228,
+      "samples_with_any": 7,
+      "n_samples": 7,
+      "result": "does not fire",
+      "DOES_NOT_RESOLVE_K1": true,
+      "why": "Ewing/EWSR1::ETS tumours are P1 on the Directness ladder; K1 asks about the index phenotype (CIC-like, no confirmed fusion), for which no immune-infiltrate data exists."
+    },
+    "K-24-E1": {
+      "name": "HLA-B not the lowest class-I transcript in primary tumour cells",
+      "hla_b_lowest_in": "2/7",
+      "per_sample": [
+        {
+          "sample": "001_Primary",
+          "n_tumour": 160,
+          "usable": true,
+          "mean_HLA-A": 1.1388162511518538,
+          "mean_HLA-B": 0.7364900212231362,
+          "mean_HLA-C": 0.7423835999021448,
+          "lowest": "HLA-B"
+        },
+        {
+          "sample": "005_Primary",
+          "n_tumour": 1524,
+          "usable": true,
+          "mean_HLA-A": 0.9516824659340736,
+          "mean_HLA-B": 0.5830477920031716,
+          "mean_HLA-C": 0.3279645878717269,
+          "lowest": "HLA-C"
+        },
+        {
+          "sample": "010_Primary",
+          "n_tumour": 843,
+          "usable": true,
+          "mean_HLA-A": 1.3530365218798592,
+          "mean_HLA-B": 0.5901787242232025,
+          "mean_HLA-C": 0.7315361640115472,
+          "lowest": "HLA-B"
+        },
+        {
+          "sample": "038_Primary",
+          "n_tumour": 542,
+          "usable": true,
+          "mean_HLA-A": 0.9562361152237302,
+          "mean_HLA-B": 0.31837316700771306,
+          "mean_HLA-C": 0.23480628718669544,
+          "lowest": "HLA-C"
+        },
+        {
+          "sample": "051_Primary",
+          "n_tumour": 44,
+          "usable": true,
+          "mean_HLA-A": 0.9879418415330108,
+          "mean_HLA-B": 0.6606781178303326,
+          "mean_HLA-C": 0.39823476602800406,
+          "lowest": "HLA-C"
+        },
+        {
+          "sample": "061_Primary",
+          "n_tumour": 1834,
+          "usable": true,
+          "mean_HLA-A": 1.3607933864927086,
+          "mean_HLA-B": 0.9202517866602794,
+          "mean_HLA-C": 0.9076874191885007,
+          "lowest": "HLA-C"
+        },
+        {
+          "sample": "066_Primary",
+          "n_tumour": 306,
+          "usable": true,
+          "mean_HLA-A": 1.203021766549054,
+          "mean_HLA-B": 0.7197425521365804,
+          "mean_HLA-C": 0.41375194157716566,
+          "lowest": "HLA-C"
+        }
+      ],
+      "result": "FIRES"
+    }
+  },
+  "notes": [],
+  "genes_absent_from_matrix": [
+    "RAET1E"
+  ],
+  "K-24-A1_power_disclosure": {
+    "blood_cd38_detection_by_compartment": {
+      "B": 0.0392156862745098,
+      "Dendritic": 0.017857142857142856,
+      "Erythrocyte": 0.010752688172043012,
+      "Ewing sarcoma": 0.0,
+      "Monocyte": 0.011115861479264643,
+      "Plasmacytoid dendritic": 0.034482758620689655,
+      "Platelet": 0.0040650406504065045,
+      "T": 0.015873015873015872
+    },
+    "note": "Post-hoc, not pre-registered. A detection-fraction test on a gene near the assay floor has limited power. Transcript detection is not surface protein; no protein-level CD38 was measured anywhere in this run."
+  },
+  "t_cell_inhibitory_state": {
+    "PDCD1": {
+      "det_T": 0.06557377049180328,
+      "mean_T": 0.09343929544200227
+    },
+    "HAVCR2": {
+      "det_T": 0.01639344262295082,
+      "mean_T": 0.031243001986716083
+    },
+    "LAG3": {
+      "det_T": 0.0430327868852459,
+      "mean_T": 0.07050479248937598
+    },
+    "TIGIT": {
+      "det_T": 0.12704918032786885,
+      "mean_T": 0.21995894475012195
+    },
+    "CTLA4": {
+      "det_T": 0.07991803278688525,
+      "mean_T": 0.14379540898651696
+    },
+    "TOX": {
+      "det_T": 0.10040983606557377,
+      "mean_T": 0.15098964723416403
+    },
+    "ENTPD1": {
+      "det_T": 0.036885245901639344,
+      "mean_T": 0.05790360595696003
+    }
+  },
+  "presentation_module_tumour": {
+    "HLA-A": {
+      "det_tumour": 0.8701694269940986,
+      "mean_tumour": 1.180040664969141
+    },
+    "HLA-B": {
+      "det_tumour": 0.6662859318484675,
+      "mean_tumour": 0.6878992945593291
+    },
+    "HLA-C": {
+      "det_tumour": 0.6373500856653341,
+      "mean_tumour": 0.6037271183014151
+    },
+    "B2M": {
+      "det_tumour": 0.9937178754997145,
+      "mean_tumour": 3.1276861331043997
+    },
+    "HLA-E": {
+      "det_tumour": 0.8753093470397868,
+      "mean_tumour": 1.2172399639272766
+    },
+    "TAP1": {
+      "det_tumour": 0.1846563868265753,
+      "mean_tumour": 0.08985987508781958
+    },
+    "TAP2": {
+      "det_tumour": 0.11403007805063774,
+      "mean_tumour": 0.04986238538564188
+    },
+    "PSMB8": {
+      "det_tumour": 0.4169046259280411,
+      "mean_tumour": 0.26675003802138414
+    },
+    "PSMB9": {
+      "det_tumour": 0.18084903864458404,
+      "mean_tumour": 0.10025617280077637
+    },
+    "NLRC5": {
+      "det_tumour": 0.030649152865029505,
+      "mean_tumour": 0.012946100327919442
+    }
+  },
+  "stress_ligands_tumour": {
+    "ULBP1": {
+      "det_tumour": 0.012944983818770227,
+      "mean_tumour": 0.007438041751662256
+    },
+    "ULBP2": {
+      "det_tumour": 0.0407386255473063,
+      "mean_tumour": 0.028441377850823867
+    },
+    "ULBP3": {
+      "det_tumour": 0.0009518370454978108,
+      "mean_tumour": 0.0007299196911518065
+    },
+    "MICA": {
+      "det_tumour": 0.18237197791738055,
+      "mean_tumour": 0.08104732056595658
+    },
+    "MICB": {
+      "det_tumour": 0.03540833809251856,
+      "mean_tumour": 0.014618392265752497
+    },
+    "PVR": {
+      "det_tumour": 0.11441081286883685,
+      "mean_tumour": 0.051641668612992735
+    },
+    "NECTIN2": {
+      "det_tumour": 0.16866552446221206,
+      "mean_tumour": 0.08661436074452235
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "sim": "25C",
+  "date": "2026-12-24",
+  "criteria": {
+    "K-25-H0": {
+      "name": "fusion-activity adequacy, evaluated first",
+      "delta_NR0B1": -3.1002771826539264,
+      "delta_NKX2_2": -2.8710355916212906,
+      "max_abs_housekeeping": 0.4217280634561096,
+      "n_top_arm": 2,
+      "n_control_arm": 10,
+      "result": "PASSES"
+    },
+    "K-25-H1": {
+      "name": "the kynurenine entry step is not inducible by fusion loss",
+      "inducible_entry_genes": [
+        {
+          "gene": "IDO1",
+          "rho": 0.30269239132990217,
+          "p": 0.01873501992468542,
+          "delta": 0.7957555660430846
+        }
+      ],
+      "result": "does not fire"
+    },
+    "K-25-H2": {
+      "name": "KMO itself collapses with fusion loss",
+      "rho": -0.43484427450969937,
+      "p": 0.000516772301788112,
+      "delta_top_vs_ctl": -0.1890612613837916,
+      "result": "FIRES"
+    },
+    "K-25-H3": {
+      "name": "the AHR transcriptional output does not follow",
+      "targets": [
+        "CYP1A1",
+        "CYP1B1",
+        "TIPARP",
+        "AHRR",
+        "NQO1"
+      ],
+      "rho": 0.5189968002986911,
+      "p": 2.1516994728095587e-05,
+      "score_control": 2.1043359542683144,
+      "score_top_arm": 3.1640660065555877,
+      "result": "does not fire"
+    }
+  },
+  "disclosures": {
+    "shared_authors_with_PMID_43161291": [
+      "Florencia Cidre-Aranaz",
+      "Thomas G. Grunewald"
+    ],
+    "cell_background": "A673-derived dTAG clones A2.2 and B3.1; A2.2 is the same clone as GSE291134 used on night 5",
+    "note": "NOT a fully independent source; disclosed before the run."
+  },
+  "unresolved_symbols": [],
+  "panel_genes_absent_from_matrix": []
+}

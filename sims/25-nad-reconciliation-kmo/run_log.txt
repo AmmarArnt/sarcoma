@@ -1,0 +1,119 @@
+==============================================================================
+Sim 25 — the two NAD reconciliations night 7 left untested
+==============================================================================
+[load] DepMap expression 1673 lines x 19193 genes
+       round-cell lines with expression: 27
+
+==============================================================================
+PART A — is the daporinad selectivity a general-sensitivity artefact?
+==============================================================================
+
+--- GDSC1 ---
+  round-cell n = 21, median ln(IC50) = -6.146
+  K-25-A0 merge adequacy (expect -6.146): PASSES
+  general-sensitivity baseline from 378 drugs x 968 lines (median 330 drugs per line)
+  RAW       daporinad z: round-cell -1.164 vs pan -0.027   p = 3.32e-06
+  RESIDUAL  (minus each line's own general sensitivity): round-cell -0.697 vs pan -0.081   p = 0.000663
+  general sensitivity itself: round-cell -0.331 vs pan +0.063
+  K-25-A2 rank of Daporinad among 375 eligible compounds: raw 27/375, residualised 33/375 (1 = most round-cell-selective)
+  top 8 residualised-selective compounds in this arm:
+      Talazoparib                        delta_resid -1.893 (raw -2.554, n_rc 22)
+      PARP_9482                          delta_resid -1.587 (raw -2.068, n_rc 22)
+      SB52334                            delta_resid -1.336 (raw -1.664, n_rc 22)
+      Linsitinib                         delta_resid -1.332 (raw -1.479, n_rc 20)
+      Olaparib                           delta_resid -1.310 (raw -1.936, n_rc 44)
+      PARP_0108                          delta_resid -1.221 (raw -1.841, n_rc 22)
+      Pemetrexed                         delta_resid -1.157 (raw -1.840, n_rc 21)
+      YM201636                           delta_resid -1.137 (raw -1.387, n_rc 22)
+
+  K-25-B1 NAPRT vs daporinad ln(IC50), n = 645: Spearman rho = +0.178, one-sided p = 2.66e-06 (expected sign: POSITIVE)
+          -> does not fire
+  K-25-B2 NAPRT-high  n_rc   5  rc -6.548 vs pan -1.635  p = 0.0332
+  NAPRT expression: round-cell 5.601 vs pan 4.899 log2(TPM+1)
+
+--- GDSC2 ---
+  round-cell n = 16, median ln(IC50) = -5.940
+  general-sensitivity baseline from 286 drugs x 967 lines (median 270 drugs per line)
+  RAW       daporinad z: round-cell -0.923 vs pan -0.190   p = 2.74e-05
+  RESIDUAL  (minus each line's own general sensitivity): round-cell -0.556 vs pan -0.202   p = 0.0465
+  general sensitivity itself: round-cell -0.454 vs pan +0.060
+  K-25-A2 rank of Daporinad among 286 eligible compounds: raw 48/286, residualised 47/286 (1 = most round-cell-selective)
+  top 8 residualised-selective compounds in this arm:
+      Talazoparib                        delta_resid -1.500 (raw -2.071, n_rc 24)
+      Olaparib                           delta_resid -1.468 (raw -1.884, n_rc 24)
+      Niraparib                          delta_resid -1.440 (raw -1.849, n_rc 23)
+      Linsitinib                         delta_resid -1.227 (raw -1.728, n_rc 24)
+      Schweinfurthin A                   delta_resid -1.182 (raw -1.720, n_rc 20)
+      Irinotecan                         delta_resid -1.049 (raw -1.446, n_rc 24)
+      BEN                                delta_resid -0.983 (raw -1.356, n_rc 20)
+      SN-38                              delta_resid -0.968 (raw -1.344, n_rc 24)
+
+  K-25-B1 NAPRT vs daporinad ln(IC50), n = 412: Spearman rho = +0.207, one-sided p = 1.18e-05 (expected sign: POSITIVE)
+          -> does not fire
+  K-25-B2 NAPRT-high  n_rc   3  rc -6.272 vs pan -3.480  p = 0.173
+  NAPRT expression: round-cell 5.601 vs pan 4.960 log2(TPM+1)
+
+  >>> K-25-A1 (selectivity is a general-sensitivity artefact): does not fire — survives residualisation in 2/2 arms
+
+==============================================================================
+PART B — L-NAD-kmo: is the KMO elevation specific, entered, engaged, needed?
+==============================================================================
+  KMO round-cell median = 4.822 log2(TPM+1) (Sim 23: 4.822) -> PASSES
+
+  cohorts: round-cell 27 | other bone/soft-tissue sarcoma 104 | non-sarcoma 1542
+  KMO medians: round-cell 4.822 | other sarcoma 0.084 | non-sarcoma 0.176
+  K-25-C1 round-cell vs OTHER SARCOMA: p = 4.56e-14
+          (for reference, round-cell vs non-sarcoma: p = 9.41e-15)
+          -> does not fire
+          other-sarcoma lines above the round-cell median: 0/104
+
+  kynurenine pathway, round-cell vs other sarcoma vs non-sarcoma (median log2(TPM+1)):
+    IDO1     rc  0.367 | other-sarc  0.176 | non-sarc  0.070 | 20/27 rc lines < 1.0
+    IDO2     rc  0.000 | other-sarc  0.000 | non-sarc  0.000 | 27/27 rc lines < 1.0
+    TDO2     rc  0.151 | other-sarc  0.678 | non-sarc  0.163 | 20/27 rc lines < 1.0
+    AFMID    rc  5.681 | other-sarc  5.032 | non-sarc  5.014 | 0/27 rc lines < 1.0
+    KYNU     rc  0.138 | other-sarc  0.362 | non-sarc  1.254 | 26/27 rc lines < 1.0
+    KMO      rc  4.822 | other-sarc  0.084 | non-sarc  0.176 | 4/27 rc lines < 1.0
+    HAAO     rc  0.070 | other-sarc  0.163 | non-sarc  0.098 | 23/27 rc lines < 1.0
+    QPRT     rc  5.163 | other-sarc  3.574 | non-sarc  3.881 | 3/27 rc lines < 1.0
+    ACMSD    rc  0.057 | other-sarc  0.029 | non-sarc  0.057 | 27/27 rc lines < 1.0
+    KYAT1    rc  3.394 | other-sarc  2.361 | non-sarc  2.614 | 0/27 rc lines < 1.0
+    KYAT3    rc  4.813 | other-sarc  4.557 | non-sarc  4.184 | 0/27 rc lines < 1.0
+    AHR      rc  2.108 | other-sarc  3.404 | non-sarc  3.519 | 4/27 rc lines < 1.0
+
+  K-25-D1 pathway entry (IDO1/IDO2/TDO2 all at floor): FIRES — above floor: NONE
+
+  control: AHR round-cell median 2.108 -> PASS
+  AHR-target score (CYP1A1+CYP1B1+TIPARP+AHRR+NQO1) vs KMO across 1673 lines: Spearman rho = +0.063, p = 0.0104
+  AHR-target score: round-cell 2.583 vs other-sarcoma 3.533 vs non-sarcoma 3.523
+  within round-cell lines only (n = 27): rho = -0.179, p = 0.37
+  K-25-E1 -> does not fire
+
+  CRISPR: 1178 lines, round-cell 27
+
+   gene  status  pan_mean   pan_sd  roundcell_mean  roundcell_median  n_roundcell  rc_below_minus_0.5  p_rc_more_dependent
+    KMO present  0.043228 0.110494        0.032904          0.012312           27                   0             0.284339
+   QPRT present -0.008704 0.100626        0.046268          0.020227           27                   0             0.994589
+   IDO1 present  0.026429 0.116812        0.035485          0.029188           27                   0             0.585856
+   TDO2 present  0.033710 0.112964       -0.020353         -0.003236           27                   0             0.018438
+    AHR present  0.042272 0.253009        0.060438          0.067566           27                   1             0.759078
+   KYNU present -0.056671 0.110706       -0.124872         -0.129185           27                   0             0.000460
+   HAAO present -0.107911 0.128023       -0.149289         -0.141232           27                   0             0.033102
+  NAMPT present -0.435664 0.389338       -0.468971         -0.394064           27                   8             0.147748
+  NAPRT present -0.139623 0.133986       -0.114321         -0.109149           27                   0             0.825725
+NADSYN1 present -0.035607 0.101946       -0.051266         -0.058206           27                   0             0.113505
+
+  control: KMO pan-cancer spread sd = 0.1105 -> PASS
+  KMO gene effect: round-cell mean +0.0329 vs pan-cancer +0.0432, p = 0.284; 0/27 round-cell lines below -0.5
+  K-25-F1 -> FIRES
+
+  K-25-G — the tryptophan->NAD de-novo route (forward observation):
+    KMO     round-cell median  4.822, 4/27 lines below floor
+    HAAO    round-cell median  0.070, 23/27 lines below floor
+    QPRT    round-cell median  5.163, 3/27 lines below floor
+    KYNU    round-cell median  0.138, 26/27 lines below floor
+    ACMSD   round-cell median  0.057, 27/27 lines below floor
+    de-novo route (KMO -> HAAO -> QPRT) above floor in the round-cell median: False
+    NOTE: expression is not flux. No quinolinate, no NAD+ and no isotope tracing was measured. This is a hypothesis with a falsifier, not a result.
+
+[done] verdict written to sim25_verdict.json

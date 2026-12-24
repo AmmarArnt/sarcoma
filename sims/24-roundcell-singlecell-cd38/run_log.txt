@@ -1,0 +1,186 @@
+==============================================================================
+Sim 24 — CD38/NAD axis and the immune infiltrate of round-cell sarcoma
+GSE277083, primary Ewing sarcoma tumours + matched blood, single-cell
+==============================================================================
+
+[load] primary metadata: 6228 cells, 7 samples
+       Broad.Cell.Type: {"Ewing sarcoma": 5253, "Myeloid": 224, "T": 488, "B": 34, "Endothelial": 68, "Osteoclast": 20, "Fibroblast": 141}
+       immune labels found: ['T', 'Myeloid', 'B', 'Osteoclast']
+
+[load] streaming primary counts matrix for the panel ...
+       matrix: 6228 cells x 67 panel genes
+       NOTE: 1 panel genes absent from the matrix and will be reported as ABSENT, never as zero-expressed: ['RAET1E']
+       cells matched to metadata: 6228
+       tumour 5253 | immune 766 (T 488, myeloid 224)
+
+==============================================================================
+PART A — K-24-A0 ASSAY / LABEL ADEQUACY (evaluated FIRST)
+==============================================================================
+  (i)   PTPRC detection: immune 0.717 vs tumour 0.010  -> PASS
+  (ii)  CD3E in T-labelled cells: 0.693 (>0.20) -> PASS
+  (iii) NKX2-2 tumour 0.647 vs immune 0.021; CD99 tumour 0.941 vs immune 0.601 -> PASS
+
+  K-24-A0: PASSES
+
+==============================================================================
+PART B — where does CD38 sit?  (K-24-A1, K-24-A2, K-24-B1)
+==============================================================================
+
+   gene  status  det_tumour  det_immune    det_T  det_myeloid  mean_tumour  mean_immune   mean_T
+   CD38 present    0.000761    0.009138 0.004098     0.022321     0.000407     0.015091 0.007785
+   BST1 present    0.020560    0.031332 0.002049     0.102679     0.010218     0.041583 0.002288
+  ENPP1 present    0.637921    0.019582 0.022541     0.013393     0.714728     0.024569 0.031842
+ ENTPD1 present    0.012755    0.080940 0.036885     0.178571     0.006483     0.109157 0.057904
+   NT5E present    0.007995    0.006527 0.008197     0.004464     0.005769     0.010020 0.012559
+ADORA2A present    0.017133    0.032637 0.045082     0.013393     0.007404     0.038973 0.055196
+ADORA2B present    0.031220    0.002611 0.000000     0.008929     0.012032     0.002188 0.000000
+  NAMPT present    0.559680    0.275457 0.127049     0.620536     0.485251     0.519657 0.172812
+  NAPRT present    0.519703    0.112272 0.061475     0.214286     0.335347     0.148804 0.086026
+  NMRK1 present    0.359985    0.160574 0.202869     0.071429     0.216190     0.220391 0.284563
+  NMRK2 present    0.001904    0.000000 0.000000     0.000000     0.001538     0.000000 0.000000
+   NADK present    0.170188    0.062663 0.032787     0.111607     0.079608     0.080900 0.041288
+ NMNAT1 present    0.122597    0.036554 0.028689     0.053571     0.053016     0.041573 0.039790
+ NMNAT2 present    0.000952    0.000000 0.000000     0.000000     0.000352     0.000000 0.000000
+ NMNAT3 present    0.225966    0.011749 0.012295     0.004464     0.117461     0.017090 0.018365
+NADSYN1 present    0.210927    0.082245 0.073770     0.102679     0.096001     0.105480 0.099898
+   QPRT present    0.371978    0.028721 0.010246     0.062500     0.245156     0.036931 0.014789
+    KMO present    0.317342    0.032637 0.012295     0.071429     0.279069     0.039926 0.015735
+   IDO1 present    0.036741    0.032637 0.008197     0.080357     0.020460     0.042351 0.014728
+   TDO2 present    0.003046    0.000000 0.000000     0.000000     0.002451     0.000000 0.000000
+   KYNU present    0.000952    0.060052 0.002049     0.191964     0.000693     0.073718 0.006001
+    AHR present    0.065867    0.193211 0.145492     0.316964     0.039593     0.296136 0.203908
+
+  per-patient CD38 detection fraction (patients with >=10 cells per side):
+     sample  n_tumour  n_immune  usable  cd38_det_tumour  cd38_det_immune
+001_Primary       160       107    True         0.000000         0.009346
+005_Primary      1524        42    True         0.000000         0.023810
+010_Primary       843        67    True         0.000000         0.000000
+038_Primary       542       205    True         0.000000         0.019512
+051_Primary        44        12    True         0.000000         0.000000
+061_Primary      1834       308    True         0.000545         0.003247
+066_Primary       306        25    True         0.009804         0.000000
+
+  paired Wilcoxon (immune > tumour), n = 7 patients: p = 0.1562; median diff = +0.0027; immune higher in 4/7
+
+  (a) K-24-B1 AS PRE-REGISTERED — compartments scanned: tumour, T, myeloid
+      CD38     NONE
+      BST1     ['myeloid']
+      ENPP1    ['tumour']
+      ENTPD1   ['myeloid']
+      NT5E     NONE
+      -> FIRES [entry True, middle True, terminal NT5E False]
+
+  (b) CORRECTED — all annotated compartments with >=10 cells and >5% detection:
+      CD38     NONE
+      BST1     ['Fibroblast', 'Myeloid']
+      ENPP1    ['Ewing sarcoma', 'Fibroblast']
+      ENTPD1   ['B', 'Endothelial', 'Fibroblast', 'Myeloid']
+      NT5E     ['Endothelial', 'Fibroblast']
+      -> K-24-B1 does not fire [entry True, middle True, terminal NT5E True]
+  ** The operative verdict is (b). (a) is retained because the criterion as written omitted the compartment the terminal enzyme lives in. **
+
+  compartment  n_cells     CD38     BST1    ENPP1   ENTPD1     NT5E    PTPRC   COL1A1   PECAM1     ACTB
+Ewing sarcoma     5253 0.000761 0.020560 0.637921 0.012755 0.007995 0.009709 0.041119 0.005140 0.986294
+            T      488 0.004098 0.002049 0.022541 0.036885 0.008197 0.811475 0.022541 0.063525 0.944672
+      Myeloid      224 0.022321 0.102679 0.013393 0.178571 0.004464 0.562500 0.138393 0.241071 1.000000
+   Fibroblast      141 0.021277 0.163121 0.085106 0.248227 0.368794 0.007092 0.893617 0.042553 0.971631
+  Endothelial       68 0.000000 0.029412 0.000000 0.367647 0.132353 0.000000 0.147059 0.602941 0.838235
+            B       34 0.000000 0.000000 0.029412 0.117647 0.000000 0.500000 0.088235 0.029412 0.941176
+   Osteoclast       20 0.000000 0.000000 0.000000 0.000000 0.000000 0.500000 0.000000 0.000000 1.000000
+
+  CD38-positive cells anywhere in the dataset: 14 / 6228
+  NT5E-positive cells anywhere in the dataset: 108 / 6228
+
+==============================================================================
+PART C — matched peripheral blood vs tumour infiltrate (K-24-C1)
+==============================================================================
+  blood metadata: 7139 cells, 8 samples
+  Broad.Cell.Type: {"T": 3843, "B": 204, "Platelet": 246, "Erythrocyte": 93, "Monocyte": 2339, "Ewing sarcoma": 157, "Dendritic": 112, "Plasmacytoid dendritic": 145}
+  blood cells matched: 7139
+
+  POWER DISCLOSURE (post-hoc) — CD38 detection in BLOOD, the sensitivity anchor:
+    B                           3.92%
+    Plasmacytoid dendritic      3.45%
+    Dendritic                   1.79%
+    T                           1.59%
+    Monocyte                    1.11%
+    Erythrocyte                 1.08%
+    Platelet                    0.41%
+    Ewing sarcoma               0.00%
+  CD38 is near the floor of this protocol even where it is known to be present.
+  K-24-A1's verdict must be read as 'no detectable enrichment', NOT as 'no CD38 protein'.
+  patients with BOTH blood and tumour: ['001', '005', '010', '038']
+
+pid  n_blood_T  n_tumour_T  usable  cd38_det_blood_T  cd38_det_tumour_T
+001        152          41    True          0.039474           0.024390
+005        610          25    True          0.003279           0.000000
+010        158          21    True          0.037975           0.000000
+038       1237          97    True          0.019402           0.010309
+
+  paired Wilcoxon (two-sided), n = 4: p = 0.125; median tumour-minus-blood = -0.0121
+
+==============================================================================
+PART D — cytotoxic-lymphocyte presence: a BOUND on K1, not a resolution
+==============================================================================
+  cytotoxic score (NKG7+GNLY+PRF1+GZMB+KLRD1): T 0.348 > myeloid 0.014 > tumour 0.009 -> PASS
+  cytotoxic-effector-positive T/NK cells: 208 / 6228 cells = 3.34% of the tumour compartment
+
+     sample  n_cells  n_T  n_cytotoxic  pct_cytotoxic
+001_Primary      388   41           17       4.381443
+005_Primary     1580   25           12       0.759494
+010_Primary      929   21            8       0.861141
+038_Primary      794   97           36       4.534005
+051_Primary       56    2            2       3.571429
+061_Primary     2143  286          124       5.786281
+066_Primary      338   16            9       2.662722
+
+  K-24-D1 (premise unsupported even at P1): does not fire
+  ** This does NOT resolve K1. Ewing is P1; the index phenotype has no P0 anchor. **
+
+  inhibitory-receptor state of the T compartment (descriptive):
+    PDCD1    detected in   6.6% of T cells, mean 0.093
+    HAVCR2   detected in   1.6% of T cells, mean 0.031
+    LAG3     detected in   4.3% of T cells, mean 0.071
+    TIGIT    detected in  12.7% of T cells, mean 0.220
+    CTLA4    detected in   8.0% of T cells, mean 0.144
+    TOX      detected in  10.0% of T cells, mean 0.151
+    ENTPD1   detected in   3.7% of T cells, mean 0.058
+
+==============================================================================
+PART E — class-I ordering in primary round-cell tumour cells (K-24-E1)
+==============================================================================
+
+     sample  n_tumour  usable  mean_HLA-A  mean_HLA-B  mean_HLA-C lowest
+001_Primary       160    True    1.138816    0.736490    0.742384  HLA-B
+005_Primary      1524    True    0.951682    0.583048    0.327965  HLA-C
+010_Primary       843    True    1.353037    0.590179    0.731536  HLA-B
+038_Primary       542    True    0.956236    0.318373    0.234806  HLA-C
+051_Primary        44    True    0.987942    0.660678    0.398235  HLA-C
+061_Primary      1834    True    1.360793    0.920252    0.907687  HLA-C
+066_Primary       306    True    1.203022    0.719743    0.413752  HLA-C
+
+  HLA-B lowest of A/B/C in 2/7 patients -> K-24-E1 FIRES
+  (A fire bounds the transfer of the chromatin claim to transcript in primary tissue; it does not un-promote L-V34-HLAB.)
+
+  presentation module in tumour cells (pooled):
+    HLA-A    det  87.0%  mean 1.180
+    HLA-B    det  66.6%  mean 0.688
+    HLA-C    det  63.7%  mean 0.604
+    B2M      det  99.4%  mean 3.128
+    HLA-E    det  87.5%  mean 1.217
+    TAP1     det  18.5%  mean 0.090
+    TAP2     det  11.4%  mean 0.050
+    PSMB8    det  41.7%  mean 0.267
+    PSMB9    det  18.1%  mean 0.100
+    NLRC5    det   3.1%  mean 0.013
+
+  NKG2D / DNAM-1 ligands in tumour cells (pooled):
+    ULBP1    det   1.3%  mean 0.007
+    ULBP2    det   4.1%  mean 0.028
+    ULBP3    det   0.1%  mean 0.001
+    MICA     det  18.2%  mean 0.081
+    MICB     det   3.5%  mean 0.015
+    PVR      det  11.4%  mean 0.052
+    NECTIN2  det  16.9%  mean 0.087
+
+[done] verdict written to sim24_verdict.json

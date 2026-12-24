@@ -1,0 +1,159 @@
+{
+  "sim": 25,
+  "date": "2026-12-24",
+  "criteria": {
+    "K-25-A0": {
+      "name": "merge adequacy vs Sim 23, evaluated first",
+      "gdsc1_roundcell_median_lnIC50": -6.146305,
+      "sim23_value": -6.146,
+      "result": "PASSES"
+    },
+    "K-25-B1": {
+      "name": "NAPRT bypass does not behave as published",
+      "arm": "GDSC2",
+      "n": 412,
+      "spearman_rho": 0.2066730112114935,
+      "p_one_sided": 1.1789312939968645e-05,
+      "result": "does not fire"
+    },
+    "K-25-B2": {
+      "name": "NAPRT explains the round-cell effect",
+      "strata": [
+        {
+          "stratum": "NAPRT-high",
+          "n_rc": 3,
+          "median_rc": -6.272346,
+          "median_pan": -3.480205,
+          "p": 0.17282737390480696
+        }
+      ],
+      "naprt_roundcell": 5.601436725403812,
+      "naprt_pan": 4.960001019926642,
+      "result": "reported, not a kill"
+    },
+    "K-25-A1": {
+      "name": "daporinad selectivity is a general-sensitivity artefact",
+      "arms": [
+        {
+          "arm": "GDSC1",
+          "n_round_cell": 21,
+          "n_pan": 856,
+          "median_z_rc": -1.1637974644062443,
+          "median_z_pan": -0.027210069650851307,
+          "p_raw": 3.318894239362806e-06,
+          "median_zresid_rc": -0.6968613702129915,
+          "median_zresid_pan": -0.08064364361097379,
+          "p_residual": 0.0006633914557653684,
+          "general_sens_rc": -0.3313625834131636,
+          "general_sens_pan": 0.06318178823152559,
+          "rank_raw": 27,
+          "rank_residual": 33,
+          "n_compounds_ranked": 375,
+          "drug_name": "Daporinad"
+        },
+        {
+          "arm": "GDSC2",
+          "n_round_cell": 16,
+          "n_pan": 578,
+          "median_z_rc": -0.9232187441125922,
+          "median_z_pan": -0.1901081273550622,
+          "p_raw": 2.7446364850835417e-05,
+          "median_zresid_rc": -0.556129458728629,
+          "median_zresid_pan": -0.20160765515869283,
+          "p_residual": 0.04649734294291666,
+          "general_sens_rc": -0.4540564727973937,
+          "general_sens_pan": 0.06049443296814479,
+          "rank_raw": 48,
+          "rank_residual": 47,
+          "n_compounds_ranked": 286,
+          "drug_name": "Daporinad"
+        }
+      ],
+      "result": "does not fire"
+    },
+    "K-25-A2": {
+      "name": "selectivity rank among all compounds (context only)",
+      "arms": [
+        {
+          "arm": "GDSC1",
+          "drug_name": "Daporinad",
+          "rank_raw": 27,
+          "rank_residual": 33,
+          "n_compounds_ranked": 375
+        },
+        {
+          "arm": "GDSC2",
+          "drug_name": "Daporinad",
+          "rank_raw": 48,
+          "rank_residual": 47,
+          "n_compounds_ranked": 286
+        }
+      ]
+    },
+    "K-25-C0": {
+      "name": "merge adequacy vs Sim 23, evaluated first",
+      "kmo_roundcell_median": 4.822220271621528,
+      "sim23_value": 4.822,
+      "result": "PASSES"
+    },
+    "K-25-C1": {
+      "name": "KMO elevation is a pan-sarcoma artefact",
+      "median_roundcell": 4.822220271621528,
+      "median_other_sarcoma": 0.0840642647884745,
+      "median_non_sarcoma": 0.1763227726404628,
+      "n_roundcell": 27,
+      "n_other_sarcoma": 104,
+      "p_vs_other_sarcoma": 4.5583537938929e-14,
+      "p_vs_non_sarcoma": 9.41027131931168e-15,
+      "other_sarcoma_above_roundcell_median": "0/104",
+      "result": "does not fire"
+    },
+    "K-25-D1": {
+      "name": "the kynurenine pathway has no entry step in these cells",
+      "entry_genes_above_floor": [],
+      "floor": 1.0,
+      "result": "FIRES"
+    },
+    "K-25-E1": {
+      "name": "the kynurenine-AHR axis is not functionally engaged",
+      "targets": [
+        "CYP1A1",
+        "CYP1B1",
+        "TIPARP",
+        "AHRR",
+        "NQO1"
+      ],
+      "spearman_rho_all_lines": 0.06261756819474912,
+      "p_all_lines": 0.010413010258701743,
+      "spearman_rho_roundcell_only": -0.1794871794871795,
+      "p_roundcell_only": 0.3703504228621996,
+      "ahr_target_score_roundcell": 2.583254264553779,
+      "ahr_target_score_other_sarcoma": 3.532745976002768,
+      "ahr_target_score_non_sarcoma": 3.5231673470790197,
+      "result": "does not fire"
+    },
+    "K-25-F1": {
+      "name": "the KMO elevation is not load-bearing",
+      "gene": "KMO",
+      "pan_mean": 0.0432280329037079,
+      "pan_sd": 0.11049385871791469,
+      "roundcell_mean": 0.03290428408770881,
+      "roundcell_median": 0.0123119515021899,
+      "n_roundcell": "27",
+      "rc_below_minus_0.5": "0",
+      "p_rc_more_dependent": 0.2843394457653853,
+      "result": "FIRES"
+    },
+    "K-25-G": {
+      "name": "tryptophan->NAD de-novo route as a third bypass",
+      "route_genes": [
+        "KMO",
+        "HAAO",
+        "QPRT"
+      ],
+      "route_above_floor_at_median": false,
+      "falsifier": "tracer or metabolomic data showing no quinolinate flux to NAD+ in round-cell lines, or QPRT knockout having no effect on NAD+ under NAMPT blockade",
+      "result": "forward observation, not a finding"
+    }
+  }
+}

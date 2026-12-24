@@ -1,0 +1,86 @@
+==============================================================================
+Sim 25 Part C — is the kynurenine ENTRY step inducible by fusion loss?
+GSE291060, EWS::FLI1 degron titration, 164 samples
+==============================================================================
+
+[ids] resolving symbols against the Ensembl REST API (nothing hardcoded) ...
+      resolved 31/31
+
+[load] metadata: 164 samples
+[load] counts: 63086 genes x 164 samples
+[load] panel genes found in the matrix: 31/31
+[load] samples matched to metadata: 164
+[load] treated samples with dose: 144; on-treatment (no washout): 60
+       dose levels: {"0.0": 10, "1.5": 10, "5.0": 10, "15.0": 10, "50.0": 10, "150.0": 10}
+
+==============================================================================
+K-25-H0 — FUSION-ACTIVITY ADEQUACY (evaluated FIRST)
+==============================================================================
+  highest-dose/longest arm: n = 2 (150 nM, 28 d)
+  0 nM control arm:         n = 10
+
+  gene  delta_log1pCPM         class
+ NR0B1       -3.100277 fusion target
+NKX2-2       -2.871036 fusion target
+  GLI1       -0.778960 fusion target
+  CAV1       -0.563341 fusion target
+   LOX        3.527621 fusion target
+ CCND1       -1.062980 fusion target
+  ACTB        0.386052  housekeeping
+ GAPDH        0.421728  housekeeping
+RPL13A       -0.122195  housekeeping
+
+  NR0B1 -3.100, NKX2-2 -2.871, max |housekeeping| 0.422
+  K-25-H0: PASSES
+
+==============================================================================
+K-25-H1 / H2 / H3 — does the kynurenine axis respond to fusion loss?
+==============================================================================
+  (positive rho = rises as dTAG dose rises = rises as fusion activity falls)
+/Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research/sims/25-nad-reconciliation-kmo/run_sim25_partC.py:264: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho, pv = stats.spearmanr(on_treatment["dose"], v)
+
+   gene  status  mean_ctl  mean_top  delta_top_vs_ctl  spearman_rho_vs_dose            p
+   IDO1 present  0.052592  0.848348          0.795756              0.302692 1.873502e-02
+   IDO2 present  0.000000  0.000000          0.000000                   NaN          NaN
+   TDO2 present  0.366891  0.485406          0.118515             -0.240756 6.387957e-02
+    KMO present  0.381215  0.192154         -0.189061             -0.434844 5.167723e-04
+   KYNU present  0.188354  2.991625          2.803270              0.494102 6.015225e-05
+   HAAO present  1.999482  0.105251         -1.894231             -0.584256 9.541742e-07
+   QPRT present  3.363236  2.114321         -1.248916             -0.185970 1.548348e-01
+  AFMID present  3.459298  3.067520         -0.391778             -0.376428 3.033437e-03
+  ACMSD present  0.000000  0.000000          0.000000             -0.038115 7.724780e-01
+ CYP1A1 present  0.463239  0.266165         -0.197074             -0.494714 5.870634e-05
+ CYP1B1 present  1.987458  6.570790          4.583333              0.826676 4.100464e-16
+ TIPARP present  4.170772  3.735678         -0.435094             -0.402913 1.414091e-03
+   AHRR present  0.128501  0.192154          0.063653              0.100799 4.434869e-01
+   NQO1 present  3.771710  5.055543          1.283833              0.365721 4.058987e-03
+    AHR present  2.299617  5.023891          2.724274              0.799063 1.980705e-14
+  NAMPT present  3.427674  5.366221          1.938547              0.720171 8.828417e-11
+  NAPRT present  3.628465  3.576665         -0.051800             -0.307115 1.699301e-02
+   CD38 present  0.132588  1.797543          1.664956              0.142978 2.757956e-01
+ SLC7A5 present  4.887969  4.228384         -0.659586             -0.569713 2.025350e-06
+SLC7A11 present  4.394719  2.882127         -1.512592             -0.701575 4.265647e-10
+   ACTB present  7.537099  7.923151          0.386052              0.350506 6.040320e-03
+  GAPDH present  8.319184  8.740912          0.421728              0.732005 3.029445e-11
+ RPL13A present  7.665401  7.543206         -0.122195              0.055788 6.720245e-01
+
+  >>> K-25-H1 (entry step not inducible): does not fire
+      IDO1: rho +0.303, p 0.0187, top-vs-control +0.796 log1pCPM
+
+  >>> K-25-H2 (KMO collapses with fusion loss): FIRES [rho -0.435, p 0.000517, delta -0.189]
+
+  >>> K-25-H3 (AHR output does not follow): does not fire [AHR-target score vs dose: rho +0.519, p 2.15e-05]
+      score: control 2.104 -> top arm 3.164
+
+  per-dose means (on-treatment samples only):
+
+ dose_nM  n  NR0B1  NKX2-2  IDO1  IDO2  TDO2   KMO  QPRT   AHR  CYP1A1  CYP1B1  TIPARP  AHRR  NQO1
+     0.0 10  3.366   4.828 0.053   0.0 0.367 0.381 3.363 2.300   0.463   1.987   4.171 0.129 3.772
+     1.5 10  1.765   3.338 0.229   0.0 1.310 0.186 1.719 3.510   0.908   4.114   4.049 0.194 4.994
+     5.0 10  1.026   2.901 0.422   0.0 1.312 0.039 1.414 4.512   0.771   5.610   4.064 0.313 5.344
+    15.0 10  0.441   2.755 0.528   0.0 0.569 0.000 1.425 4.858   0.272   6.149   3.923 0.422 5.242
+    50.0 10  0.783   2.882 0.489   0.0 0.410 0.073 1.904 5.108   0.019   6.306   3.858 0.151 5.133
+   150.0 10  0.601   2.459 0.614   0.0 0.293 0.038 2.158 5.024   0.154   6.402   3.925 0.156 5.214
+
+[done] verdict written to sim25C_verdict.json
