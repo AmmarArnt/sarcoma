@@ -1,0 +1,75 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	SLFN11	0.673	133	139
+chemical_detection_pubmed	CHEM	daporinad	0.874	141	150
+chemical_detection_pubmed	CHEM	FK866	0.930	152	157
+chemical_detection_pubmed	CHEM	APO866	0.924	159	165
+chemical_detection_pubmed	CHEM	talazoparib	0.934	167	178
+chemical_detection_pubmed	CHEM	olaparib	0.937	180	188
+chemical_detection_pubmed	CHEM	niraparib	0.937	190	199
+chemical_detection_pubmed	CHEM	irinotecan	0.941	201	211
+chemical_detection_pubmed	CHEM	pemetrexed	0.945	213	223
+chemical_detection_pubmed	CHEM	linsitinib	0.939	225	235
+chemical_detection_pubmed	CHEM	nicotinic. acid	0.932	237	252
+chemical_detection_pubmed	CHEM	niacin	0.930	254	260
+chemical_detection_pubmed	CHEM	kynurenine	0.936	320	330
+chemical_detection_pubmed	CHEM	3-hydroxykynurenine	0.942	332	351
+chemical_detection_pubmed	CHEM	quinolinic. acid	0.941	353	369
+chemical_detection_pubmed	CHEM	tryptophan	0.938	371	381
+pharma_detection_superclinical	CHEM	KMO	0.954	0	3
+pharma_detection_superclinical	CHEM	KYNU	0.755	34	38
+pharma_detection_superclinical	CHEM	HAAO	0.612	40	44
+pharma_detection_superclinical	CHEM	daporinad	0.903	141	150
+pharma_detection_superclinical	CHEM	FK866	0.942	152	157
+pharma_detection_superclinical	CHEM	APO866	0.932	159	165
+pharma_detection_superclinical	CHEM	talazoparib	0.947	167	178
+pharma_detection_superclinical	CHEM	olaparib	0.951	180	188
+pharma_detection_superclinical	CHEM	niraparib	0.952	190	199
+pharma_detection_superclinical	CHEM	irinotecan	0.947	201	211
+pharma_detection_superclinical	CHEM	pemetrexed	0.947	213	223
+pharma_detection_superclinical	CHEM	linsitinib	0.947	225	235
+pharma_detection_superclinical	CHEM	nicotinic. acid	0.929	237	252
+pharma_detection_superclinical	CHEM	niacin	0.862	254	260
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.618	278	286
+pharma_detection_superclinical	CHEM	kynurenine	0.954	320	330
+pharma_detection_superclinical	CHEM	3-hydroxykynurenine	0.951	332	351
+pharma_detection_superclinical	CHEM	quinolinic. acid	0.943	353	369
+pharma_detection_superclinical	CHEM	tryptophan	0.931	371	381
+oncology_detection_superclinical	Gene_or_gene_product	IDO1	0.960	11	15
+oncology_detection_superclinical	Gene_or_gene_product	IDO2	0.954	17	21
+oncology_detection_superclinical	Gene_or_gene_product	TDO2	0.957	23	27
+oncology_detection_superclinical	Gene_or_gene_product	AHR	0.475	29	32
+oncology_detection_superclinical	Gene_or_gene_product	KYNU	0.746	34	38
+oncology_detection_superclinical	Gene_or_gene_product	HAAO	0.422	40	44
+oncology_detection_superclinical	Gene_or_gene_product	ACMSD	0.393	46	51
+oncology_detection_superclinical	Gene_or_gene_product	AFMID	0.551	53	58
+oncology_detection_superclinical	Gene_or_gene_product	KYAT1	0.958	60	65
+oncology_detection_superclinical	Gene_or_gene_product	KYAT3	0.957	67	72
+oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.954	74	79
+oncology_detection_superclinical	Gene_or_gene_product	NAPRT	0.938	81	86
+oncology_detection_superclinical	Gene_or_gene_product	NADSYN1	0.954	88	95
+oncology_detection_superclinical	Gene_or_gene_product	CYP1A1	0.953	97	103
+oncology_detection_superclinical	Gene_or_gene_product	CYP1B1	0.952	105	111
+oncology_detection_superclinical	Gene_or_gene_product	TIPARP	0.845	113	119
+oncology_detection_superclinical	Gene_or_gene_product	AHRR	0.895	121	125
+oncology_detection_superclinical	Gene_or_gene_product	NQO1	0.944	127	131
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.907	133	139
+oncology_detection_superclinical	Simple_chemical	daporinad	0.974	141	150
+oncology_detection_superclinical	Simple_chemical	FK866	0.959	152	157
+oncology_detection_superclinical	Simple_chemical	APO866	0.967	159	165
+oncology_detection_superclinical	Simple_chemical	talazoparib	0.954	167	178
+oncology_detection_superclinical	Simple_chemical	olaparib	0.952	180	188
+oncology_detection_superclinical	Simple_chemical	niraparib	0.963	190	199
+oncology_detection_superclinical	Simple_chemical	irinotecan	0.939	201	211
+oncology_detection_superclinical	Simple_chemical	pemetrexed	0.955	213	223
+oncology_detection_superclinical	Simple_chemical	linsitinib	0.952	225	235
+oncology_detection_superclinical	Simple_chemical	nicotinic. acid. niacin	0.748	237	260
+oncology_detection_superclinical	Cancer	Ewing. sarcoma	0.908	262	276
+oncology_detection_superclinical	Organism	CIC-DUX4	0.557	278	286
+oncology_detection_superclinical	Cancer	sarcoma	0.910	288	295
+oncology_detection_superclinical	Cancer	soft	0.877	297	301
+oncology_detection_superclinical	Cancer	tissue	0.879	303	309
+oncology_detection_superclinical	Cancer	sarcoma	0.898	311	318
+oncology_detection_superclinical	Simple_chemical	kynurenine	0.972	320	330
+oncology_detection_superclinical	Simple_chemical	3	0.922	332	333
+oncology_detection_superclinical	Simple_chemical	hydroxykynurenine	0.967	334	351
+oncology_detection_superclinical	Simple_chemical	quinolinic. acid. tryptophan.	0.826	353	382

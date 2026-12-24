@@ -42,11 +42,197 @@ Spending rule unchanged: on `Wrap up for today`, stop and finalize this file.
 > Research simulation / hypothesis generation only. **Not medical advice, not a diagnosis.**
 
 **Workspace:** `/Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research` (git worktree)
-**Branch:** cut fresh from `origin/main` each night — night 7 used `AmmarArnt/nightly-research-n7`;
-earlier nights reused `AmmarArnt/nightly-research`, whose remote copy is stale after each squash-merge
+**Branch:** cut fresh from `origin/main` each night — night 8 used `AmmarArnt/nightly-research-n8` off
+`c8d3968`, night 7 used `AmmarArnt/nightly-research-n8`'s predecessor `…-n7`; earlier nights reused
+`AmmarArnt/nightly-research`, whose remote copy is stale after each squash-merge
 (see the night-7 branch note) · **write access granted (mandate item 1)** — commit and open PRs
 without asking. **You own any PR you open until it is ready; only the owner approves or merges.**
 **Interpreter:** `/Users/ammararnautovic/code/sarcoma/.venv/bin/python` (worktrees have no venv of their own)
+
+---
+
+## Night 8 — 2026-12-24
+
+**The night began with searching, not simulating, and that is why it produced anything.** Three register
+rows had been blocked for between two and six nights on sources the register itself named as **"not
+searched"**. The ADR-0026 sweep took under an hour, **lifted two stalls, closed one gap as a verified
+absence, and supplied the data for both of tonight's simulations**. Two sims (**24**, **25** — the latter
+in three parts), **twelve new register rows**, **five kills**, **one large correction to a night-7 row**,
+**no promotions, nothing sent to the owner.** No new ADR — the night changed no framework rule.
+
+**Branch `AmmarArnt/nightly-research-n8`, cut fresh from `origin/main` at `c8d3968`** (PR #50, merged
+2026-12-23), as night 7 did. Numbering taken from `origin/main` after `git fetch`: **sims 24 and 25**,
+next free ADR **0029** (0027 and 0028 are taken; **none was written tonight**).
+
+> **`SCOPE.md` was checked against tonight's planned lanes BEFORE the night was planned**, as ADR-0028
+> and night 7's lesson 1 require. **All lanes are inside the boundary** — they are expression,
+> dependency, chromatin, drug-response and normal/tumour-tissue work on a disease phenotype. No lane
+> needed re-framing this time. The one artifact ADR-0028 flags as *crossing* the line,
+> **`supplementary-pulsed-adjunct/regimen-timing-analysis.md`**, was **not touched**, and **it is still
+> the owner's decision and still the clearest piece of unfinished business on `main`.**
+
+### The one thing to read if you read nothing else
+
+**"Not searched" is a to-do item, and this lane had three of them sitting for up to six nights.** Night 6
+learned that *tooling* debt masquerades as evidence scarcity. **Night 8's finding is that SEARCH debt does
+the same thing and is even cheaper to pay off.**
+
+- **`L-NAD-cd38`'s stall said "not searched: any single-cell or spatial round-cell sarcoma dataset."**
+  **34 GEO series exist.** One of them — **GSE277083**, 7 primary Ewing tumours with matched blood,
+  6,228 author-annotated cells — answered the question the same night. **This lane now has
+  immune-infiltrate data on a round-cell sarcoma at single-cell resolution for the first time.**
+- **`L-V34-HLAB`'s CIC-DUX4 gap named three unsearched sources.** All three were searched, plus a
+  complete enumeration of GEO. **No public repressive-mark chromatin data exists for ANY CIC-DUX4 model
+  in GEO, SRA, ArrayExpress/BioStudies or ENCODE.** That gap is **not fixable by searching harder** — it
+  needs data that has not been generated. **Stop carrying it as a gap with a next source.**
+- **`L-NAD-feed`'s CIC-DUX4 gap:** 0 GEO series for NAMPT/FK866/daporinad in any sarcoma or CIC model,
+  0 trials of the class in any sarcoma. **Still open, and the only route left is published PDX
+  pharmacology in the literature — a PubMed query, not a repository one.**
+
+**The second thing: `L-NAD-kmo` was logged on night 7 as "fusion-agnostic, unlike `L-NAD-feed`". That is
+wrong, and it is the largest correction of the night.** All three CIC-DUX4 lines are ***KMO*-null**
+(0.345 / 0.642 / 0.227 vs an Ewing median of **5.138**; **23/24 Ewing above floor, 0/3 CIC-DUX4**,
+**complete separation**). On the D1 branch — one of the two joint-highest driver posteriors — **the node
+is absent, not merely weaker.** It is the most fusion-contingent result in the NAD lane.
+
+### Results, with their kill criteria
+
+**Sim 24 — the CD38 question at single-cell resolution** (GSE277083, 7 primary Ewing tumours + matched
+blood)
+
+| Criterion | Pre-registered | Outcome |
+|---|---|---|
+| **K-24-A0** | assay/label adequacy, **FIRST** | **PASSES on all three legs** — labels verified by marker detection, not trusted (*PTPRC* 71.7% immune vs 1.0% tumour; *CD3E* 69.3% in T cells; *NKX2-2* 64.7% vs 2.1%). |
+| **K-24-A1** | CD38 absent from the infiltrate too → full kill | **FIRES** (paired p = 0.156, immune higher in 4/7, **14 CD38⁺ cells in 6,228**) — ⚠ **with a power disclosure, below.** |
+| **K-24-A2** | tumour-intrinsic reading restored (**pre-registered reversal**) | **Does not fire** — night 7's cell-line kill **replicates in primary tissue** (0.08%, zero in 5/7 patients). |
+| **K-24-B1** | ectoenzyme chain not assemblable | **As written FIRES; corrected, does NOT fire.** See below — this is the night's methodological finding. |
+| **K-24-C1** | blood/tumour contrast uninformative | **FIRES** (p = 0.125, n = 4) — direction consistent: tumour T cells CD38-**lower** than the same patient's blood T cells in **4/4**. |
+| **K-24-D0 / D1** | cytotoxic method control / L-W1 premise unsupported at P1 | **PASSES / does not fire** — cytotoxic lymphocytes in **7/7** tumours, **3.34%** of cells. |
+| **K-24-E1** | *HLA-B* not the lowest class-I transcript in primary tumour cells | **FIRES** — *HLA-B* lowest in **2/7**, ***HLA-C* lowest in 5/7**. |
+
+**Sim 25 — the two NAD reconciliations** (DepMap 24Q4 + GDSC 8.5 + GSE291060)
+
+| Criterion | Pre-registered | Outcome |
+|---|---|---|
+| **K-25-A0 / C0** | merge adequacy, **FIRST**, both parts | **PASS, reproducing Sim 23 exactly** (ln IC50 **−6.146**; *KMO* **4.822**). |
+| **K-25-A1** | the selectivity is a **general-sensitivity artefact** | **Does not fire, in both arms** — but **~40% of night 7's effect was general sensitivity** (z −1.164 → **−0.697**, p → 6.6 × 10⁻⁴; −0.923 → **−0.556**, p → **0.047**). |
+| **K-25-A2** | selectivity rank (context) | **Deflationary: daporinad ranks 27/375 and 48/286**, behind talazoparib, olaparib, niraparib, irinotecan, SN-38. |
+| **K-25-B1** | the NAPRT bypass misbehaves | **Does not fire** — *NAPRT* predicts **resistance** as published (+0.178 / +0.207, p = 2.7 × 10⁻⁶ / 1.2 × 10⁻⁵) **and round-cell lines are NAPRT-HIGHER while still more sensitive.** |
+| **K-25-C1** | *KMO* elevation is a **pan-sarcoma** artefact | **Does not fire, emphatically** — 4.822 vs **0.084** in 104 other sarcoma lines, **0/104** above the round-cell median. |
+| **K-25-D1** | the pathway has **no entry step** | **FIRES, as pre-registered** — *IDO1*, *IDO2*, *TDO2* **all at floor**; and *KYNU* (26/27) and *HAAO* (23/27) too. |
+| **K-25-E1** | the axis is not functionally engaged | **"Does not fire" — and the criterion is BADLY SPECIFIED.** See the lessons. |
+| **K-25-F1** | the elevation is **not load-bearing** | **FIRES** — *KMO* is not a dependency (**0/27** below −0.5, p = 0.284). |
+| **K-25-G** | tryptophan→NAD de-novo third bypass | **Self-falsified in the same run** — *KYNU*/*HAAO* at floor break the route in its middle. |
+| **K-25-H0** | fusion-activity adequacy, **FIRST** | **PASSES** (*NR0B1* −3.100, *NKX2-2* −2.871 vs max \|housekeeping\| 0.422; monotone across six doses). |
+| **K-25-H1** | entry step not inducible | **Does not fire** (*IDO1* +0.796, p = 0.019) — ⚠ **weak: only ~2× the housekeeping drift.** |
+| **K-25-H2** | ***KMO* collapses with fusion loss** | **FIRES** (rho **−0.435**, p = **5.2 × 10⁻⁴**) — **the pathway is never complete in EITHER state.** |
+| **K-25-H3** | the AHR output does not follow | **Does not fire** (score rho +0.519; *AHR* itself +2.72, p = 2.0 × 10⁻¹⁴) — ⚠ **but the target set SPLITS: canonical *CYP1A1* FALLS.** |
+
+### What moved, and by how much
+
+| Row | Night 7 | Night 8 | Why |
+|---|---|---|---|
+| `L-NAD-kmo` **(a) expression** | 0.50 | **0.85** | round-cell-specific, **not** pan-sarcoma; 0/104 other-sarcoma lines above the median |
+| `L-NAD-kmo` **(b) mechanism** | (0.50 implied) | **0.10**, tier `Mechanistic` → **`Theoretical`** | four independent failures; the mechanistic bridge is what broke |
+| `L-NAD-feed` | 0.80 | **0.65** | survives residualisation twice, but ~40% of the effect was general sensitivity and it ranks 27th/48th |
+| `L-NAD-cd38` | 0.10 | **0.05** | the reversal criterion did not fire on primary tissue — **second independent night** |
+| `L-V34-NLRC5` | 0.75 | **0.78** | a fourth dataset, **but still an observation, not a causal test** |
+| **New rows** | — | `L-NAD-cd38-tme` · `L-RC-ENPP1` · `L-W1-K1-bound` · `L-V34-NECTIN-TIGIT` · `L-V34-HLAB-tissue` · `L-NAD-feed-naprt-cic` · `L-NAD-kmo-state` · `L-RC-PARP-TOP1` | — |
+
+**Two genuinely new leads came out of results nobody asked for:**
+
+- **`L-RC-ENPP1`** — the adenosine route **is** assembled in this tumour and it is **CD38-independent**:
+  *ENPP1* in **63.8%** of tumour cells, *ENTPD1* on myeloid/stromal, ***NT5E*/CD73 on CAFs (36.9%) and
+  endothelium (13.2%)**. **ENPP1 hydrolyses NAD⁺ as well as ATP.** This came out of *correcting a kill
+  criterion*, not from a hypothesis.
+- **`L-RC-PARP-TOP1`** — an unbiased 375/286-compound scan puts **talazoparib, olaparib, niraparib,
+  irinotecan and SN-38** at the top of round-cell selectivity, 2–3× above daporinad, **with no knowledge
+  of SLFN11 used in the ranking**. It independently recovers Sim 14's *SLFN11*-high finding — **and
+  sharpens `L-V4-FHV1`'s objection that those classes are not the alkylators, which is what this
+  phenotype's clinical course responded to.**
+
+### Honest limitations of tonight's work
+
+- **Every tumour and every line in both sims is Ewing or EWSR1::ETS except the three CIC-DUX4 lines in
+  Sim 25 §4. That is P1, and this case has NO P0 anchor.** The one CIC-DUX4 result tonight — *KMO*-null —
+  points **away** from the lead transferring to D1.
+- **`K-24-B1` fired because of how I wrote it, not because of the tumour.** It enumerated tumour / T /
+  myeloid and the enzyme it was looking for (CD73) lives on fibroblasts and endothelium. **Both
+  evaluations are kept in `sim24_verdict.json`; the criterion was not silently widened.**
+- **Two badly-specified criteria tonight, and both are NEW varieties.** `K-24-A1` is a **power** failure
+  — a detection-fraction test on a gene at the assay floor cannot tell absence from insensitivity, and
+  the blood sensitivity anchor (CD38 **1.6–3.9%** even in blood) should have been computed before the
+  criterion was fixed. `K-25-E1` is an **effect-size** failure — rho **+0.063** at p = 0.0104 across
+  n = 1,673 "does not fire" and would have licensed the exact opposite of the honest reading. **Four
+  badly-specified thresholds in four nights.**
+- **The Part C housekeeping drift is real and is applied, not re-learned**: *GAPDH* +0.42, *ACTB* +0.39
+  across the dose gradient. ***IDO1*'s +0.80 is only ~2× that**, so `K-25-H1`'s "does not fire" is weak.
+  Only *CYP1B1*, *AHR*, *KYNU*, *HAAO* and *KMO* clear the drift.
+- **Part C is one cell background and shares two authors with the paper it tests** (Cidre-Aranaz,
+  Grünewald), and the clones are A673-derived — **A2.2 is the same clone night 5 used. The cell
+  background on this axis has never left A673.** Disclosed before the run.
+- **No metabolite was measured anywhere tonight** — no kynurenine, 3-HK, quinolinate, NAD⁺, NMN, NR,
+  adenosine or ADPR. Transcript, gene effect and drug response only.
+- **Single-cell compartment fractions carry a published confound**: `GSE200529` exists to document that
+  dissociation protocol biases the sarcoma single-cell transcriptome.
+- **n is small everywhere**: 7 patients, 4 paired blood/tumour pairs, **3 CIC-DUX4 lines** carrying the
+  whole driver-split result on complete separation.
+
+### Next steps, in priority order
+
+1. **`supplementary-pulsed-adjunct/regimen-timing-analysis.md` still needs the owner's decision.**
+   ADR-0028 names it as the artifact that **crosses** the `SCOPE.md` boundary and defers it explicitly.
+   **Not resolved tonight, and not resolvable in a nightly run. Still the top item on the board and still
+   not a research question.**
+2. **Test the prediction `L-NAD-feed-naprt-cic` registered tonight.** CIC-DUX4 lines are ***NAPRT*-low**
+   (0.888 / 1.251 in two of three, vs Ewing 4.991, p = 0.001), and *NAPRT* predicts NAMPT-inhibitor
+   **resistance** — so CIC-DUX4 should be **more** sensitive, **yet TE441T is the least sensitive line in
+   its arm.** Registered in advance so it cannot be resolved post hoc. **The sharpest cheap experiment
+   left in the NAD lane.** Needs PRISM (still gated) or **published CIC-DUX4 PDX pharmacology**.
+3. **`L-NAD-kmo` needs a metabolite, and no public dataset in this lane's reach supplies one.** Say that
+   plainly rather than running a fourth transcript night. The live sub-question worth a cheap look:
+   **KMO-high with *KYNU* at floor implies 3-hydroxykynurenine accumulation**, which is redox-active in
+   its own right — a *different* hypothesis from the one that died, with its own falsifier.
+4. **`L-RC-ENPP1` is the best new fusion-agnostic thread tonight opened.** First move is cheap: is
+   *ENPP1* a **dependency** in round-cell lines (DepMap gene effect)? ENPP1-inhibitor status is
+   **perishable and was NOT verified tonight.**
+5. **`L-D1-MHCI-chromatin` has an available, unanalysed resource: GSE248117's CDS1/CDS2 CIC-DUX4 cell
+   lines and its siCIC-DUX4 H3K27ac arm.** Active marks only, same series and laboratory as night 6's
+   three primary tumours — **independent on sample type, correlated on provider.**
+6. **`L-V34-HLAB`'s CIC-DUX4 gap is CLOSED as a verified absence.** Four repositories searched with
+   recorded queries. **Stop listing next sources for it; the data does not exist.**
+7. **`K1` is unresolved for the SEVENTH consecutive night.** Tonight added a **bound at P1** — cytotoxic
+   lymphocytes present in 7/7 round-cell tumours — which was **pre-registered as not resolving K1**.
+   It needs immune-infiltrate data on the **index phenotype**, which does not exist. **Say so; do not
+   model around it.**
+8. **Do not write `protocol-v5`.** ADR-0020: it is the owner's decision and still gated on them. Tonight
+   adds nothing to the case either way.
+9. **`sims/00-INDEX.md` was appended to tonight with a proper table header** — glance at it anyway, per
+   the night-6 defect that night 7 fixed.
+
+### Open threads
+
+- **Blocked, with the block named** (ADR-0026): **PRISM Repurposing** behind `depmap.org`'s JS bot gate —
+  **sixth night** · **EU CTIS 403** · **WHO ICTRP endpoint not found** · **CIC-DUX4 repressive-mark
+  chromatin: VERIFIED ABSENT across GEO, SRA, ArrayExpress/BioStudies and ENCODE** (new tonight, and this
+  one is settled rather than pending) · **CD38 at protein level in a round-cell TUMOUR** — `GSE236284` is
+  CITE-seq but cell lines only (new tonight) · **published CIC-DUX4 PDX pharmacology not searched** (a
+  literature query, not a repository one) · HPA's single-cell per-tissue table still 404s.
+- **Perishable and re-verified live tonight (2026-12-24) — do not carry unchecked:** `NCT07107126`
+  (RPT1G, oral selective NAMPT inhibitor) **RECRUITING**, ph1 AML/MDS, last update **2026-03-23**;
+  `NCT02702492` and `NCT04281420` **TERMINATED** (**R5 sponsor/strategy, explicitly not R1**);
+  `NCT04914845` **COMPLETED**, last update **2026-01-07**; `NCT03921879` (OT-82) **UNKNOWN**, last update
+  **2020-10-22**. **ZERO NAMPT-inhibitor, NR or NMN trials in any sarcoma** (4 queries, all 0).
+  **The class remains F4, not dead.** Two trivial date corrections against night 7's record are logged in
+  `sims/25-*/RESULTS.md` §5 rather than silently overwritten. **No PARP, TOP1 or ENPP1 inhibitor status
+  was verified tonight and none may be quoted as feasibility without live re-verification.**
+- **Network egress verified at session start:** NCBI E-utilities, ClinicalTrials.gov v2,
+  `api.cellxgene.cziscience.com`, **`ebi.ac.uk/biostudies/api/v1/search`**, **`encodeproject.org`**, GEO
+  FTP-over-HTTPS and **`rest.ensembl.org`** → **200**. `www.ebi.ac.uk/gxa/json/experiments` → **500**.
+  **NCBI returns 429 under rapid unthrottled esearch — throttle your loops.** Grounding runnable
+  (`--check` exit 0); **71/71 and 44/45 entities recognised** (the one miss, `QPRT`, is recognised by the
+  `v4-lead` team and not by `v1-lead`).
+- **Nothing has been sent to the owner.** Two rows are *eligible* and **eligibility is not a report.**
 
 ---
 
