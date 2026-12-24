@@ -1,0 +1,43 @@
+ENPP1
+ENPP3
+ENTPD1
+NT5E
+CD38
+BST1
+ALPL
+ADORA1
+ADORA2A
+ADORA2B
+ADORA3
+CGAS
+TMEM173
+STING1
+IFI16
+TBK1
+IRF3
+ISG15
+IFIT1
+MX1
+CXCL10
+KMO
+QPRT
+SLFN11
+NKX2-2
+PAX7
+CD99
+VRK1
+PTPRC
+COL1A1
+PECAM1
+adenosine
+cyclic GMP-AMP
+nicotinamide adenine dinucleotide
+Ewing sarcoma
+CIC-DUX4 sarcoma
+cancer-associated fibroblast
+natural killer cell
+JNJ-87890387
+SR-8541A
+RBS2418
+etrumadenant
+oleclumab

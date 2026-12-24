@@ -1,0 +1,24 @@
+SLFN11
+PARP1
+TOP1
+talazoparib
+olaparib
+niraparib
+irinotecan
+SN-38
+trametinib
+selumetinib
+cisplatin
+oxaliplatin
+mitomycin C
+bleomycin
+temozolomide
+cyclophosphamide
+ifosfamide
+dacarbazine
+Ewing sarcoma
+CIC-DUX4 sarcoma
+small cell lung cancer
+EWSR1
+FLI1
+TE441T

@@ -51,6 +51,124 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 9 — 2026-12-24
+
+**The night's widest-consequence result is a constraint on this lane's own methods, not a therapeutic
+lead.** Three sims (**26**, **27**, **28**), **twelve new register rows** (52 → **64**), **three kills**,
+**one framework-level ADR (`ADR-0029`)**, **one lead down-rated on its own primary claim and replaced by a
+better gene from the same table**, and **no promotions, nothing sent to the owner.** The two
+`OWNER-READY` rows were not re-run and are unchanged.
+
+**Started early at the owner's request, who went to sleep.** Nobody was available to answer a question or
+click an approval, so nothing was blocked on one: the two items that genuinely need his decision are
+recorded below and the rest of the night ran.
+
+### Read this if you read nothing else
+
+**`ADR-0029`.** The DepMap "round-cell" cohort this lane has used since night 4 is **24 Ewing lines + 3
+CIC-DUX4 lines pooled**, and on the genes the lane has actually claimed, **the two branches do not
+agree**: **7/7** lane-claimed round-cell-elevated genes place all three CIC-DUX4 lines below the Ewing
+median, while **0/5** housekeeping controls do, and the lineage markers separate too (so it is biology,
+not read depth).
+
+Night 8 found this for *KMO*/*QPRT* and logged it as a correction to one row. Tonight it was tested as a
+**general** pattern, with a housekeeping control panel written in advance. **The consequence is now
+binding:** any claim computed against that pooled cohort must report the two branches separately with the
+three CIC-DUX4 values given individually; **where it has not been split, read and write it as an EWING /
+P1 claim.** `CLAUDE.md` golden rule 9 and the §0 `leads-register.md` row are updated to match.
+**Existing artifacts are not retrofitted.**
+
+**n = 3 is a DIRECTION.** p = 3.4 × 10⁻⁴ is the attainable floor at 24-vs-3 — it means complete
+separation, not a precise probability. Do not quote it as one.
+
+### What was run, and what each arm returned
+
+| Sim | Lane | Verdict | Confidence |
+|---|---|---|---|
+| **26 — `26-d1-cicdux4-chromatin-perturbation/`** | `L-D1-MHCI-chromatin` night 2 + the lane's **first causal test** of this axis | **The night-6 result replicates in a second sample type; the causal arm does not support the mechanism it was built to test.** `K-26-B1` (pre-registered reversal) **does not fire, 0/4**; `K-26-E1` **does not fire, 0/7** (*NLRC5*'s promoter is open); `K-26-C0` passes (the knockdown works) and **`K-26-C1` FIRES** — but **`K-26-D1`, the drift control written in advance, FIRES in siQ**, so one arm shows nothing module-specific and the other is uninterpretable | `L-D1-MHCI-chromatin` **0.35 → 0.55** (`CORROBORATED`) · `L-D1-CAUSAL` **0.20** (`KILLED`, kill down-weighted by its own control) · `L-V34-NLRC5` **0.78 → 0.80** |
+| **27 — `27-enpp1-ectoenzyme-route/`** | `L-RC-ENPP1` night 1 as its own test | **The lead loses its primary claim and two unlooked-for rows open beside it.** `K-27-B1` **FIRES** (*ENPP1* is not round-cell-specific, p = 0.342); `K-27-D1` **and** the calibrated `K-27-D2` **both FIRE** (no receiver); `K-27-F1` does not fire **but only via fibroblasts** (obligately paracrine); `K-27-G1`/`G2` do not fire (***ENPP3* is the gene *ENPP1* was claimed to be**); `K-27-H1` does not fire → **ADR-0029** | `L-RC-ENPP1` **0.60 → 0.40** · `L-RC-ADENO-RECEIVER` **0.10** (`KILLED`) · `L-RC-NT5E-low` **0.85** (new) · `L-RC-ENPP3` **0.70** (new) · `L-RC-BRANCH-SPLIT` **0.85** (new) |
+| **28 — `28-slfn11-parp-top1-mediation/`** | `L-RC-PARP-TOP1` night 2 — is the selectivity **mediated** by *SLFN11*? | **The mechanism is PARTIAL, the driver-branch prediction comes true, and night 8's own numbers do not reproduce.** `K-28-D1` **does not fire** (median 75.4% of the lineage coefficient retained → mostly lineage, partly *SLFN11*); **`K-28-E1`'s advance prediction borne out 5/5**, with `E2`, `E3`, `E4` all failing to fire, so it is not an artefact; `K-28-B0` passes emphatically (7 index hits, **0/8** negative controls); **`K-28-A0` FAILS** against night 8's magnitudes; `K-28-F1` **FIRES** but **mitomycin-C and cisplatin are adequate and round-cell-selective** | `L-RC-PARP-TOP1` **0.70 → 0.72** (ranking), **magnitudes implementation-specific** · `L-RC-SLFN11-MED` **0.25** full / **~0.70** partial (`KILLED` as full mediation) · `L-NAD-feed-naprt-cic` **tension wider, no single confidence** · `L-V4-FHV1` **STALLED, 7th night, now PARTIAL** |
+
+### What changed a previous night's conclusion
+
+1. **Night 8's `L-RC-ENPP1` is down-rated on the claim it was opened for.** *ENPP1* is **present**, not
+   **selective** (2.761 vs 2.503 in 104 other sarcoma lines, p = 0.342). Night 8 established a detection
+   fraction and a pan-cancer percentile, neither of which is a comparison against the right control
+   group. **The register should have said so when the row was opened.**
+2. **Night 8's selectivity magnitudes do not reproduce — `K-28-A0` FAILS.** GDSC1 talazoparib −1.5135 vs
+   −1.893, GDSC2 −1.4798 vs −1.500, GDSC1 olaparib −1.1837 vs −1.310, GDSC2 −1.3942 vs −1.468: same sign,
+   same rank order, **none within the 0.02 bar**. The *SLFN11* median mismatch **is** explained (6.51 over
+   27 lines with expression vs 6.4578 over the 11 that also carry a Sanger model ID); **the selectivity
+   mismatch is not**, and most likely sits in the general-sensitivity term. **Consequences applied rather
+   than noted:** nothing in Sim 28 is presented as replicating night 8's figures, night 8's deltas are
+   labelled implementation-specific in the register row itself, and `B0`/`D1`/`E1`–`E4` are internally
+   self-contained.
+3. **Night 8's one-gene correction becomes a lane-wide rule** (`ADR-0029`, above).
+4. **The seventh-night `L-V4-FHV1` stall is now PARTIAL, and its wording must change.** GDSC is **fully
+   enumerated** for this question: 10 alkylating/crosslinking agents, **6 inadequate**, **2 adequate and
+   round-cell-selective** (mitomycin-C, cisplatin), **ifosfamide absent entirely**. **Do not restate the
+   stall as "alkylators cannot be screened" — the regimen's members cannot be; the class can.**
+
+### Honest limitations of tonight's work
+
+- **`L-D1-MHCI-chromatin`'s two nights share a provider.** Nights 6 and 9 are both GSE248117, same
+  laboratory. They are independent on **sample type** and correlated on **source**. A third night must
+  change the provider — and the repressive-mark axis **cannot** supply it, because night 8 verified that
+  no repressive-mark chromatin data exists for any CIC-DUX4 model anywhere.
+- **The causal arm is n = 1 cell line × 2 siRNAs**, and the drift control fires in one of them.
+- **`L-NAD-feed-naprt-cic` rests on ONE cell line.** TE441T is the only CIC-DUX4 line with GDSC
+  pharmacology at all, GDSC2 only. Three criteria agreeing on one cell line is one cell line.
+- **`L-RC-ENPP3` is one night and, by ADR-0029, an EWING claim**: all three CIC-DUX4 lines read 0.000.
+- **A pattern explicitly refused in Sim 26.** Classical class-I reads 0.00–5.70 H3K4me3 while *B2M* reads
+  42–89 and *HLA-E* 13–47 — which is the signature of **MHC mappability bias**. Sim 20's `K-M3`
+  polymorphism control **was not re-run**, so the one comparison that confound would invalidate is not
+  used, in either direction.
+- **No CNV screen** for CDS1/CDS2 or the three tumours (Sim 17's *CDKN2A* lesson).
+- **Trial searches used `pageSize=25` without `countTotal`**, so they establish **presence, not
+  exhaustive absence** — except the `PARP AND CIC-rearranged sarcoma` query, which returned **0 rows**.
+- **Grounding recognition was low on first pass and the night-1 gotcha was the cause, in my own work.**
+  Newline-separated `entities.txt` makes NER read the list as running text and merge spans. Joining with
+  `". "` and taking the union of three teams gave **38/38, 43/43, 24/24**. Recorded in each MANIFEST.
+
+### ⚠ Two items that need the owner's decision — recorded, not acted on
+
+1. **`simulation-output/supplementary-pulsed-adjunct/regimen-timing-analysis.md` is still untouched and
+   still his call.** ADR-0028 defers it as the one artifact that crosses the `SCOPE.md` boundary. **Night
+   9 did not touch it.** Carried forward unchanged from nights 7 and 8.
+2. **`protocol-v5` remains gated on the owner and was not written.** Four nights of results now sit
+   outside any protocol version.
+
+### Next steps, in priority order
+
+1. **Split `L-RC-ENPP3` by driver branch — the data is already on disk.** `GSE60740`'s **14 primary
+   CIC-DUX4 tumours** are cached in `sims/19-*/data/` and have **never been queried for *ENPP3***. This is
+   the cheapest high-value move available and it is the question ADR-0029 makes decisive.
+2. **Reconcile `K-28-A0`.** The gap between night 8's and tonight's selectivity magnitudes is most likely
+   in the general-sensitivity term — a **code** question, resolvable with no new data.
+3. **Change the provider for `L-D1-MHCI-chromatin`'s third night.** A GEO sweep for CIC-DUX4 chromatin
+   outside GSE248117 / GSE248040, or a CIC-DUX4 expression series from a different laboratory.
+4. **`L-V4-FHV1`: leave GDSC.** CTRP, NCI-60, or published PDX pharmacology for melphalan / bendamustine /
+   carmustine. PRISM stays blocked behind JS bot verification.
+5. **A *NLRC5* perturbation in a sarcoma model.** Five datasets and two assays agree on the observation;
+   not one is causal. This is the only move that promotes the row.
+6. **K1, for the ninth night.** Immune-infiltrate data on the **index phenotype** does not exist. Say so;
+   do not model around it.
+
+### Open threads
+
+- **`L-W1-K3` and `L-V34-HLAB` are the only `OWNER-READY` rows and were not re-run tonight.** Read their
+  mandatory cautions in the night-5 and night-6 register sections before either is quoted anywhere.
+- **Five badly-specified thresholds in five nights**, tonight's a new variety: a threshold **uncalibrated
+  against its own anchor** (`K-27-D1`). The anchor was computed first exactly as pre-registered, then the
+  cut was fixed without reference to it.
+- **Fourth recurrence of a silent symbol/label mismatch in a control, twice in one night** (*STING1* vs
+  *TMEM173*; `Sample2` vs `Sample`). The generalising fix was applied: **a criterion that cannot
+  distinguish "absent" from "mislabelled" now exits rather than reporting a verdict.**
+
+BREAKTHROUGH CANDIDATES: NONE. No row reached the multi-night high-confidence bar tonight. The nearest is `L-D1-MHCI-chromatin` (0.35 → 0.55), which is `CORROBORATED` at **2** independent nights and whose two nights are **correlated on provider**; `L-RC-ENPP3` (0.70) and `L-RC-NT5E-low` (0.85) are **night 1**; `L-RC-ENPP1` went **down** (0.60 → 0.40); `L-RC-PARP-TOP1` (0.70 → 0.72) had its adequacy gate **fail**. The two existing `OWNER-READY` rows — `L-W1-K3` (0.90 → 0.92 → 0.95 → 0.96) and `L-V34-HLAB` (0.60 → 0.85 → 0.90) — were **not re-run and are unchanged**.
+
+---
+
 ## Night 8 — 2026-12-24
 
 **The night began with searching, not simulating, and that is why it produced anything.** Three register
@@ -1125,3 +1243,7 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 - No fabricated citations, ever. Tier every claim. Perishable regulatory/trial status must be re-verified
   live and date-stamped — never carried across sessions unchecked.
 - Four attack vectors are fixed (V1–V4). New topics are supplementary teams, never a fifth vector.
+
+---
+
+BREAKTHROUGH CANDIDATES: NONE (night 9, 2026-12-24). Full reasoning at the end of the Night 9 section above. Carol applies the bar; this lane does not contact the owner.

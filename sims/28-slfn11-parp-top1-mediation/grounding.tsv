@@ -1,0 +1,123 @@
+team	model	label	text	confidence	start	end
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.946	0	6
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	PARP1	0.941	8	13
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	TOP1	0.944	15	19
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	talazoparib	0.966	21	32
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	olaparib	0.968	34	42
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	niraparib	0.974	44	53
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	irinotecan	0.943	55	65
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	SN-38	0.849	67	72
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	trametinib	0.943	74	84
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	selumetinib	0.956	86	97
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	cisplatin	0.895	99	108
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	oxaliplatin	0.960	110	121
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	mitomycin C	0.942	123	134
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	bleomycin	0.956	136	145
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	temozolomide	0.954	147	159
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.903	161	177
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	ifosfamide	0.960	179	189
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	dacarbazine	0.963	191	202
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.955	204	217
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.877	219	235
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	small cell lung cancer	0.924	237	259
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.955	261	266
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.952	268	272
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	SLFN11	0.947	0	6
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	PARP1	0.944	8	13
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TOP1	0.933	15	19
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.719	219	227
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	EWSR1	0.947	261	266
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	FLI1	0.948	268	272
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TE441T	0.927	274	280
+v3-synthetic-lethality	protein_detection_pubmed	protein	SLFN11	0.943	0	6
+v3-synthetic-lethality	protein_detection_pubmed	protein	PARP1	0.942	8	13
+v3-synthetic-lethality	protein_detection_pubmed	protein	TOP1	0.941	15	19
+v3-synthetic-lethality	protein_detection_pubmed	protein	CIC-DUX4	0.873	219	227
+v3-synthetic-lethality	protein_detection_pubmed	protein	EWSR1	0.933	261	266
+v3-synthetic-lethality	protein_detection_pubmed	protein	FLI1	0.935	268	272
+v1-lead	chemical_detection_pubmed	CHEM	SLFN11	0.751	0	6
+v1-lead	chemical_detection_pubmed	CHEM	talazoparib	0.932	21	32
+v1-lead	chemical_detection_pubmed	CHEM	olaparib	0.938	34	42
+v1-lead	chemical_detection_pubmed	CHEM	niraparib	0.941	44	53
+v1-lead	chemical_detection_pubmed	CHEM	irinotecan	0.939	55	65
+v1-lead	chemical_detection_pubmed	CHEM	SN-38	0.950	67	72
+v1-lead	chemical_detection_pubmed	CHEM	trametinib	0.933	74	84
+v1-lead	chemical_detection_pubmed	CHEM	selumetinib	0.934	86	97
+v1-lead	chemical_detection_pubmed	CHEM	cisplatin	0.940	99	108
+v1-lead	chemical_detection_pubmed	CHEM	oxaliplatin	0.938	110	121
+v1-lead	chemical_detection_pubmed	CHEM	mitomycin C	0.947	123	134
+v1-lead	chemical_detection_pubmed	CHEM	bleomycin	0.939	136	145
+v1-lead	chemical_detection_pubmed	CHEM	temozolomide	0.937	147	159
+v1-lead	chemical_detection_pubmed	CHEM	cyclophosphamide	0.942	161	177
+v1-lead	chemical_detection_pubmed	CHEM	ifosfamide	0.942	179	189
+v1-lead	chemical_detection_pubmed	CHEM	dacarbazine	0.939	191	202
+v1-lead	pharma_detection_superclinical	CHEM	talazoparib	0.948	21	32
+v1-lead	pharma_detection_superclinical	CHEM	olaparib	0.952	34	42
+v1-lead	pharma_detection_superclinical	CHEM	niraparib	0.953	44	53
+v1-lead	pharma_detection_superclinical	CHEM	irinotecan	0.947	55	65
+v1-lead	pharma_detection_superclinical	CHEM	SN-38	0.915	67	72
+v1-lead	pharma_detection_superclinical	CHEM	trametinib	0.953	74	84
+v1-lead	pharma_detection_superclinical	CHEM	selumetinib	0.952	86	97
+v1-lead	pharma_detection_superclinical	CHEM	cisplatin	0.945	99	108
+v1-lead	pharma_detection_superclinical	CHEM	oxaliplatin	0.949	110	121
+v1-lead	pharma_detection_superclinical	CHEM	mitomycin C	0.954	123	134
+v1-lead	pharma_detection_superclinical	CHEM	bleomycin	0.947	136	145
+v1-lead	pharma_detection_superclinical	CHEM	temozolomide	0.945	147	159
+v1-lead	pharma_detection_superclinical	CHEM	cyclophosphamide	0.949	161	177
+v1-lead	pharma_detection_superclinical	CHEM	ifosfamide	0.949	179	189
+v1-lead	pharma_detection_superclinical	CHEM	dacarbazine	0.948	191	202
+v1-lead	pharma_detection_superclinical	CHEM	CIC-DUX4	0.882	219	227
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.946	0	6
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	PARP1	0.941	8	13
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	TOP1	0.944	15	19
+v1-lead	oncology_detection_superclinical	Simple_chemical	talazoparib	0.966	21	32
+v1-lead	oncology_detection_superclinical	Simple_chemical	olaparib	0.968	34	42
+v1-lead	oncology_detection_superclinical	Simple_chemical	niraparib	0.974	44	53
+v1-lead	oncology_detection_superclinical	Simple_chemical	irinotecan	0.943	55	65
+v1-lead	oncology_detection_superclinical	Simple_chemical	SN-38	0.849	67	72
+v1-lead	oncology_detection_superclinical	Simple_chemical	trametinib	0.943	74	84
+v1-lead	oncology_detection_superclinical	Simple_chemical	selumetinib	0.956	86	97
+v1-lead	oncology_detection_superclinical	Simple_chemical	cisplatin	0.895	99	108
+v1-lead	oncology_detection_superclinical	Simple_chemical	oxaliplatin	0.960	110	121
+v1-lead	oncology_detection_superclinical	Simple_chemical	mitomycin C	0.942	123	134
+v1-lead	oncology_detection_superclinical	Simple_chemical	bleomycin	0.956	136	145
+v1-lead	oncology_detection_superclinical	Simple_chemical	temozolomide	0.954	147	159
+v1-lead	oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.903	161	177
+v1-lead	oncology_detection_superclinical	Simple_chemical	ifosfamide	0.960	179	189
+v1-lead	oncology_detection_superclinical	Simple_chemical	dacarbazine	0.963	191	202
+v1-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.955	204	217
+v1-lead	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.877	219	235
+v1-lead	oncology_detection_superclinical	Cancer	small cell lung cancer	0.924	237	259
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.955	261	266
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.952	268	272
+v4-lead	disease_detection_superclinical	DISEASE	Ewing sarcoma	0.966	204	217
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.941	228	235
+v4-lead	disease_detection_superclinical	DISEASE	small cell lung cancer	0.967	237	259
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.946	0	6
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	PARP1	0.941	8	13
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	TOP1	0.944	15	19
+v4-lead	oncology_detection_superclinical	Simple_chemical	talazoparib	0.966	21	32
+v4-lead	oncology_detection_superclinical	Simple_chemical	olaparib	0.968	34	42
+v4-lead	oncology_detection_superclinical	Simple_chemical	niraparib	0.974	44	53
+v4-lead	oncology_detection_superclinical	Simple_chemical	irinotecan	0.943	55	65
+v4-lead	oncology_detection_superclinical	Simple_chemical	SN-38	0.849	67	72
+v4-lead	oncology_detection_superclinical	Simple_chemical	trametinib	0.943	74	84
+v4-lead	oncology_detection_superclinical	Simple_chemical	selumetinib	0.956	86	97
+v4-lead	oncology_detection_superclinical	Simple_chemical	cisplatin	0.895	99	108
+v4-lead	oncology_detection_superclinical	Simple_chemical	oxaliplatin	0.960	110	121
+v4-lead	oncology_detection_superclinical	Simple_chemical	mitomycin C	0.942	123	134
+v4-lead	oncology_detection_superclinical	Simple_chemical	bleomycin	0.956	136	145
+v4-lead	oncology_detection_superclinical	Simple_chemical	temozolomide	0.954	147	159
+v4-lead	oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.903	161	177
+v4-lead	oncology_detection_superclinical	Simple_chemical	ifosfamide	0.960	179	189
+v4-lead	oncology_detection_superclinical	Simple_chemical	dacarbazine	0.963	191	202
+v4-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.955	204	217
+v4-lead	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.877	219	235
+v4-lead	oncology_detection_superclinical	Cancer	small cell lung cancer	0.924	237	259
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.955	261	266
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.952	268	272
+v4-lead	anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.962	204	217
+v4-lead	anatomy_detection_electramed	Anatomy	CIC-DUX4 sarcoma	0.954	219	235
+v4-lead	anatomy_detection_electramed	Anatomy	small cell lung cancer	0.886	237	259
+# teams: v3-synthetic-lethality, v1-lead, v4-lead (union); entities period-separated per the night-1 gotcha
+# entities submitted: 24; recognised: 24; NOT recognised: []
