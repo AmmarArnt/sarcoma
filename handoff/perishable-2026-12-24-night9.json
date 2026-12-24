@@ -1,0 +1,1080 @@
+{
+ "ENPP1 inhibitor": {
+  "query": "ENPP1",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT07933055",
+    "title": "Phase 1b/2 to Evaluate the Safety, Tolerability, and Efficacy of TXN10128 in Combination With T",
+    "status": "RECRUITING",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-11-12",
+    "conditions": [
+     "NSCLC (Non-small Cell Lung Cancer)"
+    ],
+    "interventions": [
+     "TXN10128"
+    ]
+   },
+   {
+    "nct": "NCT04686175",
+    "title": "Evaluation of Safety, Tolerability, and Efficacy of INZ-701 in Adults With ENPP1 Deficiency",
+    "status": "COMPLETED",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-10-27",
+    "conditions": [
+     "Ectonucleotide Pyrophosphatase/phosphodiesterase1 Deficiency",
+     "Autosomal Recessive Hypophosphatemic Rickets",
+     "Generalized Arterial Calcification of Infancy"
+    ],
+    "interventions": [
+     "INZ-701"
+    ]
+   },
+   {
+    "nct": "NCT07762001",
+    "title": "Study to Evaluate the Safety and Tolerability of AD-NP1 in Healthy Human Adult Volunteers",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2026-08-14",
+    "conditions": [
+     "Maximum Tolerated Dose",
+     "Dose Escalation"
+    ],
+    "interventions": [
+     "AD-NP1",
+     "Placebo"
+    ]
+   },
+   {
+    "nct": "NCT07473973",
+    "title": "ENERGY 2: Evaluation of the Efficacy and Safety of INZ-701 in Infants With ENPP1 Deficiency",
+    "status": "TERMINATED",
+    "phase": "PHASE3",
+    "last_update": "2026-09-29",
+    "conditions": [
+     "Ectonucleotide Pyrophosphatase/phosphodiesterase1 Deficiency",
+     "Autosomal Recessive Hypophosphatemic Rickets",
+     "Generalized Arterial Calcification of Infancy 1"
+    ],
+    "interventions": [
+     "INZ-701"
+    ]
+   },
+   {
+    "nct": "NCT05030831",
+    "title": "Evaluation of Safety, Tolerability, and Efficacy of INZ-701 in Adults With ABCC6 Deficiency Cau",
+    "status": "COMPLETED",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-10-13",
+    "conditions": [
+     "ATP-Binding Cassette Subfamily C Member 6 Deficiency",
+     "Pseudoxanthoma Elasticum",
+     "Generalized Arterial Calcification of Infancy"
+    ],
+    "interventions": [
+     "INZ-701"
+    ]
+   },
+   {
+    "nct": "NCT06462547",
+    "title": "ADAPT Study: Long-term Safety Study of INZ-701 in Patients With ENPP1 Deficiency and ABCC6 Defi",
+    "status": "TERMINATED",
+    "phase": "PHASE2",
+    "last_update": "2026-10-19",
+    "conditions": [
+     "Gene Mutations",
+     "Pseudoxanthoma Elasticum",
+     "Arterial Calcification",
+     "Ectonucleotide Pyrophosphatase/phosphodiesterase1 Deficiency"
+    ],
+    "interventions": [
+     "INZ-701"
+    ]
+   },
+   {
+    "nct": "NCT05734196",
+    "title": "The ENERGY Study: Evaluation of Safety and Tolerability of INZ-701 in Infants With ENPP1 Defici",
+    "status": "TERMINATED",
+    "phase": "PHASE1",
+    "last_update": "2026-10-15",
+    "conditions": [
+     "Ectonucleotide Pyrophosphatase/phosphodiesterase1 Deficiency",
+     "Autosomal Recessive Hypophosphatemic Rickets",
+     "Generalized Arterial Calcification of Infancy",
+     "ATP-Binding Cassette Subfamily C Member 6 Deficiency"
+    ],
+    "interventions": [
+     "INZ-701"
+    ]
+   },
+   {
+    "nct": "NCT06283589",
+    "title": "SEAPORT 1: Study of INZ-701 in Adults With Hemodialysis-Dependent End-Stage Kidney Disease",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2026-08-24",
+    "conditions": [
+     "Calciphylaxis"
+    ],
+    "interventions": [
+     "INZ-701"
+    ]
+   },
+   {
+    "nct": "NCT07175441",
+    "title": "Evaluation of RBS2418 in Combination With Tremelimumab Plus Durvalumab in Participants With Adv",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-04-24",
+    "conditions": [
+     "Advanced Unresectable Hepatocellular Carcinoma"
+    ],
+    "interventions": [
+     "RBS2418",
+     "STRIDE (durvalumab + tremelimumab)"
+    ]
+   },
+   {
+    "nct": "NCT07808164",
+    "title": "ENPP1/cGAS (EG) and FAP Expression Profiles in Solid Tumors: An Immunohistochemical Study in a ",
+    "status": "RECRUITING",
+    "phase": "",
+    "last_update": "2026-10-26",
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma",
+     "CRC (Colorectal Cancer)",
+     "Gastric Carcinoma",
+     "Breast Cancer"
+    ],
+    "interventions": [
+     "IHC analysis for ENPP1, cGAS, and FAP expression"
+    ]
+   },
+   {
+    "nct": "NCT06824064",
+    "title": "Evaluation of RBS2418 in Patients With Advanced, Metastatic, and Progressive Colorectal Cancer",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-11-25",
+    "conditions": [
+     "Metastatic Colorectal Cancer",
+     "Advanced Colorectal Cancer"
+    ],
+    "interventions": [
+     "RBS2418",
+     "Placebo"
+    ]
+   },
+   {
+    "nct": "NCT07745179",
+    "title": "Natural History Study: ENPP1 Deficiency or the Early-Onset Form of ABCC6 Deficiency",
+    "status": "COMPLETED",
+    "phase": "",
+    "last_update": "2026-08-04",
+    "conditions": [
+     "Ectonucleotide Pyrophosphatase/phosphodiesterase1 Deficiency",
+     "ATP-Binding Cassette Subfamily C Member 6 Deficiency",
+     "Generalized Arterial Calcification of Infancy",
+     "Autosomal Recessive Hypophosphatemic Rickets"
+    ],
+    "interventions": []
+   }
+  ]
+ },
+ "ENPP1 cancer": {
+  "query": "ENPP1 AND cancer",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT07933055",
+    "title": "Phase 1b/2 to Evaluate the Safety, Tolerability, and Efficacy of TXN10128 in Combination With T",
+    "status": "RECRUITING",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-11-12",
+    "conditions": [
+     "NSCLC (Non-small Cell Lung Cancer)"
+    ],
+    "interventions": [
+     "TXN10128"
+    ]
+   },
+   {
+    "nct": "NCT07175441",
+    "title": "Evaluation of RBS2418 in Combination With Tremelimumab Plus Durvalumab in Participants With Adv",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-04-24",
+    "conditions": [
+     "Advanced Unresectable Hepatocellular Carcinoma"
+    ],
+    "interventions": [
+     "RBS2418",
+     "STRIDE (durvalumab + tremelimumab)"
+    ]
+   },
+   {
+    "nct": "NCT07808164",
+    "title": "ENPP1/cGAS (EG) and FAP Expression Profiles in Solid Tumors: An Immunohistochemical Study in a ",
+    "status": "RECRUITING",
+    "phase": "",
+    "last_update": "2026-10-26",
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma",
+     "CRC (Colorectal Cancer)",
+     "Gastric Carcinoma",
+     "Breast Cancer"
+    ],
+    "interventions": [
+     "IHC analysis for ENPP1, cGAS, and FAP expression"
+    ]
+   },
+   {
+    "nct": "NCT06824064",
+    "title": "Evaluation of RBS2418 in Patients With Advanced, Metastatic, and Progressive Colorectal Cancer",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-11-25",
+    "conditions": [
+     "Metastatic Colorectal Cancer",
+     "Advanced Colorectal Cancer"
+    ],
+    "interventions": [
+     "RBS2418",
+     "Placebo"
+    ]
+   },
+   {
+    "nct": "NCT07944365",
+    "title": "Plasma Pyrophosphate Imbalance According to Phenotype and Bone Remodelling Alterations in Type ",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "",
+    "last_update": "2026-11-18",
+    "conditions": [
+     "Neurofibromatosis 1 (NF1)",
+     "Plexiform Neurofibromas (NFP)"
+    ],
+    "interventions": []
+   },
+   {
+    "nct": "NCT06091592",
+    "title": "The d\u0131agnost\u0131c Value of Serum autotax\u0131n Level \u0131n Colorectal Cancer",
+    "status": "COMPLETED",
+    "phase": "",
+    "last_update": "2023-10-19",
+    "conditions": [
+     "Colo-rectal Cancer"
+    ],
+    "interventions": [
+     "Serum autotax\u0131n levels"
+    ]
+   },
+   {
+    "nct": "NCT06063681",
+    "title": "A Study of SR-8541A (ENPPI Inhibitor) in Advanced/Metastatic Solid Tumors",
+    "status": "RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2025-06-08",
+    "conditions": [
+     "Advanced / Metastatic Solid Tumor"
+    ],
+    "interventions": [
+     "SR-8541A",
+     "Immune checkpoint inhibitor (ICI)"
+    ]
+   },
+   {
+    "nct": "NCT05978492",
+    "title": "A Study of TXN10128 in Subjects With Solid Tumors",
+    "status": "RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2025-04-24",
+    "conditions": [
+     "Locally Advanced (Unresectable) or Metastatic Solid Tumors"
+    ],
+    "interventions": [
+     "TXN10128",
+     "Irinotecan",
+     "Paclitaxel"
+    ]
+   },
+   {
+    "nct": "NCT05270213",
+    "title": "Evaluation of RBS2418 in Subjects With Advanced, Metastatic Solid Tumors",
+    "status": "RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2025-12-19",
+    "conditions": [
+     "Advanced Cancer"
+    ],
+    "interventions": [
+     "RBS2418",
+     "Pembrolizumab",
+     "Other approved anti-cancer therapy"
+    ]
+   },
+   {
+    "nct": "NCT06657755",
+    "title": "Evaluation of ENPP1 Expression and Immune Response in Bladder Cancer Patients",
+    "status": "COMPLETED",
+    "phase": "",
+    "last_update": "2024-10-24",
+    "conditions": [
+     "Bladder (Urothelial, Transitional Cell) Cancer"
+    ],
+    "interventions": [
+     "Immunohistochemistry"
+    ]
+   }
+  ]
+ },
+ "ENPP3 ADC": {
+  "query": "ENPP3",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT06178614",
+    "title": "A Study of JNJ-87890387 for Advanced Solid Tumors",
+    "status": "RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2026-12-18",
+    "conditions": [
+     "Neoplasms",
+     "Advanced Solid Tumors"
+    ],
+    "interventions": [
+     "JNJ-87890387"
+    ]
+   },
+   {
+    "nct": "NCT07564232",
+    "title": "Phase 1 Study Of LNK001 In Advanced Or Metastatic Clear Cell Renal Cell Carcinoma",
+    "status": "RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2026-10-09",
+    "conditions": [
+     "Clear Cell Renal Cell Carcinoma"
+    ],
+    "interventions": [
+     "Cyclophosphamide",
+     "Fludarabine",
+     "LNK001"
+    ]
+   }
+  ]
+ },
+ "CD73 sarcoma": {
+  "query": "NT5E OR CD73 AND sarcoma",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT03954704",
+    "title": "Study of Dalutrafusp Alfa (Formerly GS-1423) in Participants With Advanced Solid Tumors",
+    "status": "TERMINATED",
+    "phase": "PHASE1",
+    "last_update": "2023-11-21",
+    "conditions": [
+     "Advanced Solid Tumors"
+    ],
+    "interventions": [
+     "Dalutrafusp alfa",
+     "mFOLFOX6 Regimen",
+     "Dalutrafusp alfa"
+    ]
+   },
+   {
+    "nct": "NCT04262388",
+    "title": "A Multi-Cancer, Multi-State, Platform Study of Durvalumab (MEDI4736) and Oleclumab (MEDI9447) i",
+    "status": "WITHDRAWN",
+    "phase": "PHASE2",
+    "last_update": "2020-11-17",
+    "conditions": [
+     "Pancreatic Ductal Adenocarcinoma",
+     "Non-small Cell Lung Cancer",
+     "Squamous Cell Carcinoma of Head and Neck"
+    ],
+    "interventions": [
+     "Durvalumab",
+     "Oleclumab"
+    ]
+   },
+   {
+    "nct": "NCT05689853",
+    "title": "Study of AK119 Combined With AK112 in Patients With Advanced Solid Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-12-17",
+    "conditions": [
+     "Solid Tumor, Adult"
+    ],
+    "interventions": [
+     "AK119",
+     "AK112"
+    ]
+   },
+   {
+    "nct": "NCT06844110",
+    "title": "Application of 68GA-labeled CD73 Targeting Probe PET/CT Imaging in the Diagnosis of Malignant T",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "last_update": "2025-08-05",
+    "conditions": [
+     "Tumor Immunity"
+    ],
+    "interventions": [
+     "68GA-DOTA-dPNE"
+    ]
+   },
+   {
+    "nct": "NCT05246995",
+    "title": "A Phase I Study of IBI325 in Patients With Advanced Solid Tumor",
+    "status": "UNKNOWN",
+    "phase": "PHASE1",
+    "last_update": "2022-02-18",
+    "conditions": [
+     "Solid Tumor"
+    ],
+    "interventions": [
+     "IBI325+Sintilimab"
+    ]
+   },
+   {
+    "nct": "NCT05846867",
+    "title": "A Phase Ib/II Clinical Study on AK112 Combined or Not Combined With AK119 in pMMR/MSS Colorecta",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-03-04",
+    "conditions": [
+     "Colorectal Cancer"
+    ],
+    "interventions": [
+     "AK119",
+     "AK112",
+     "Oxaliplatin",
+     "Irinotecan"
+    ]
+   },
+   {
+    "nct": "NCT06056323",
+    "title": "A Study of HB0045 Injection in Patients With Advanced Solid Tumors",
+    "status": "UNKNOWN",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2023-10-23",
+    "conditions": [
+     "Solid Tumor, Adult"
+    ],
+    "interventions": [
+     "HB0045 Drug Product"
+    ]
+   },
+   {
+    "nct": "NCT02609048",
+    "title": "Study to Evaluate the Effects of Two Doses of Seladelpar (MBX-8025) in Subjects With Primary Bi",
+    "status": "TERMINATED",
+    "phase": "PHASE2",
+    "last_update": "2025-02-25",
+    "conditions": [
+     "Primary Biliary Cirrhosis (PBC)"
+    ],
+    "interventions": [
+     "Placebo Comparator",
+     "Experimental: Seladelpar 50 mg",
+     "Experimental: Seladelpar / MBX-8025 200 mg"
+    ]
+   },
+   {
+    "nct": "NCT07078435",
+    "title": "Innate Immunity, MIcrobiota and Inovative Treatments in Endometriosis",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "NA",
+    "last_update": "2025-09-02",
+    "conditions": [
+     "Endometriosis",
+     "Immunity",
+     "Microbiota"
+    ],
+    "interventions": [
+     "surgery (any volume) and / or pharmaceuticals treatment initiated or planned or only dynamic observation, in accordance with current clinical guidelines",
+     "Blood test",
+     "Stool samples",
+     "Stool samples"
+    ]
+   },
+   {
+    "nct": "NCT04668300",
+    "title": "Oleclumab and Durvalumab for the Treatment of Recurrent, Refractory, or Metastatic Sarcoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-11-03",
+    "conditions": [
+     "Metastatic Angiosarcoma",
+     "Metastatic Dedifferentiated Liposarcoma",
+     "Metastatic Osteosarcoma",
+     "Recurrent Angiosarcoma"
+    ],
+    "interventions": [
+     "Durvalumab",
+     "Oleclumab"
+    ]
+   },
+   {
+    "nct": "NCT00369421",
+    "title": "Diagnosis and Treatment of Patients With Inborn Errors of Metabolism",
+    "status": "RECRUITING",
+    "phase": "",
+    "last_update": "2026-12-21",
+    "conditions": [
+     "Arterial Calcification Due to Deficiency of CD73"
+    ],
+    "interventions": []
+   },
+   {
+    "nct": "NCT04423640",
+    "title": "Analysis of the Inflammatory Response and the Development of Humoral and Cellular Immunity in P",
+    "status": "UNKNOWN",
+    "phase": "",
+    "last_update": "2020-08-13",
+    "conditions": [
+     "SARS-CoV-2"
+    ],
+    "interventions": [
+     "Active COVID-19 disease"
+    ]
+   }
+  ]
+ },
+ "A2A antagonist sarcoma": {
+  "query": "adenosine A2A AND sarcoma",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT05886634",
+    "title": "A Study of Etrumadenant and Zimberelimab in People With Dedifferentiated Liposarcoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-10-22",
+    "conditions": [
+     "Dedifferentiated Liposarcoma",
+     "Soft Tissue Sarcoma",
+     "Sarcoma,Soft Tissue",
+     "Sarcoma"
+    ],
+    "interventions": [
+     "Etrumadenant",
+     "Zimberelimab"
+    ]
+   }
+  ]
+ },
+ "talazoparib Ewing": {
+  "query": "talazoparib AND Ewing",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT02116777",
+    "title": "Talazoparib and Temozolomide in Treating Younger Patients With Refractory or Recurrent Malignan",
+    "status": "COMPLETED",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2021-03-26",
+    "conditions": [
+     "Adult Solid Neoplasm",
+     "Childhood Solid Neoplasm",
+     "Recurrent Childhood Central Nervous System Neoplasm",
+     "Recurrent Ewing Sarcoma/Peripheral Primitive Neuroectodermal Tumor"
+    ],
+    "interventions": [
+     "Laboratory Biomarker Analysis",
+     "Pharmacological Study",
+     "Talazoparib",
+     "Temozolomide"
+    ]
+   },
+   {
+    "nct": "NCT04901702",
+    "title": "Study of Onivyde With Talazoparib or Temozolomide in Children With Recurrent Solid Tumors and E",
+    "status": "RECRUITING",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-05-19",
+    "conditions": [
+     "Recurrent Solid Tumor",
+     "Recurrent Ewing Sarcoma",
+     "Recurrent Hepatoblastoma",
+     "Recurrent Malignant Germ Cell Tumor"
+    ],
+    "interventions": [
+     "Onivyde",
+     "Talazoparib",
+     "Temozolomide"
+    ]
+   },
+   {
+    "nct": "NCT01286987",
+    "title": "Study of Talazoparib, a PARP Inhibitor, in Patients With Advanced or Recurrent Solid Tumors",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2019-01-10",
+    "conditions": [
+     "Advanced or Recurrent Solid Tumors",
+     "Breast Neoplasms",
+     "Ovarian Cancer, Epithelial",
+     "Ewing Sarcoma"
+    ],
+    "interventions": [
+     "Talazoparib"
+    ]
+   },
+   {
+    "nct": "NCT02392793",
+    "title": "Talazoparib Plus Irinotecan With or Without Temozolomide in Children With Refractory or Recurre",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2021-02-09",
+    "conditions": [
+     "Childhood Solid Tumors"
+    ],
+    "interventions": [
+     "Talazoparib",
+     "Irinotecan",
+     "Temozolomide",
+     "Filgrastim"
+    ]
+   }
+  ]
+ },
+ "olaparib sarcoma": {
+  "query": "olaparib AND sarcoma",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT04065269",
+    "title": "ATr Inhibitor in Combination With Olaparib/Durvalumab (MEDI4736) in Gynaecological Cancers With",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-02-20",
+    "conditions": [
+     "Gynaecological Cancers"
+    ],
+    "interventions": [
+     "Ceralasertib",
+     "Olaparib",
+     "Durvalumab"
+    ]
+   },
+   {
+    "nct": "NCT04076579",
+    "title": "Trabectedin in Combination With Olaparib in Advanced Unresectable or Metastatic Sarcoma",
+    "status": "COMPLETED",
+    "phase": "PHASE2",
+    "last_update": "2025-08-29",
+    "conditions": [
+     "Sarcoma",
+     "Sarcoma Metastatic"
+    ],
+    "interventions": [
+     "Olaparib",
+     "Trabectedin"
+    ]
+   },
+   {
+    "nct": "NCT03838744",
+    "title": "Randomized Trial in Advanced, Metastatic or Unresectable Soft Tissue Sarcoma After Failure of S",
+    "status": "COMPLETED",
+    "phase": "PHASE2",
+    "last_update": "2024-12-04",
+    "conditions": [
+     "Advanced Soft Tissue Sarcoma"
+    ],
+    "interventions": [
+     "Standard arm: Trabectedin in monotherapy",
+     "Experimental arm: Trabectedin + Olaparib"
+    ]
+   },
+   {
+    "nct": "NCT01858168",
+    "title": "Phase I Study of Olaparib and Temozolomide for Ewings Sarcoma or Rhabdoomyosarcoma",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2025-12-19",
+    "conditions": [
+     "Ewing Sarcoma",
+     "Rhabdomyosarcoma"
+    ],
+    "interventions": [
+     "Olaparib",
+     "Temozolomide",
+     "Irinotecan"
+    ]
+   },
+   {
+    "nct": "NCT03570437",
+    "title": "Does Cediranib With Paclitaxel, or Cediranib and Olaparib, Treat Advanced Endometrial Cancer Be",
+    "status": "UNKNOWN",
+    "phase": "PHASE2",
+    "last_update": "2022-03-02",
+    "conditions": [
+     "Carcinosarcoma",
+     "Endometrial Neoplasms"
+    ],
+    "interventions": [
+     "Paclitaxel",
+     "Cediranib",
+     "Olaparib"
+    ]
+   },
+   {
+    "nct": "NCT01042379",
+    "title": "I-SPY TRIAL: Neoadjuvant and Personalized Adaptive Novel Agents to Treat Breast Cancer",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-05-06",
+    "conditions": [
+     "Breast Neoplasms",
+     "Breast Cancer",
+     "Breast Tumors",
+     "Angiosarcoma"
+    ],
+    "interventions": [
+     "Standard Therapy",
+     "AMG 386 with or without Trastuzumab",
+     "AMG 479 (Ganitumab) plus Metformin",
+     "MK-2206 with or without Trastuzumab"
+    ]
+   },
+   {
+    "nct": "NCT06607692",
+    "title": "Study in Children and Adolescents of 177Lu-DOTATATE (Lutathera\u00ae) Combined With the PARP Inhibit",
+    "status": "RECRUITING",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-06-04",
+    "conditions": [
+     "Solid Tumor Cancer",
+     "Medulloblastoma",
+     "High Risk Neuroblastoma",
+     "High Grade Gliomas"
+    ],
+    "interventions": [
+     "Olaparib; 177Lu-DOTATATE"
+    ]
+   },
+   {
+    "nct": "NCT02693535",
+    "title": "TAPUR: Testing the Use of Food and Drug Administration (FDA) Approved Drugs That Target a Speci",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-09-22",
+    "conditions": [
+     "Lymphoma, Non-Hodgkin",
+     "Multiple Myeloma",
+     "Advanced Solid Tumors"
+    ],
+    "interventions": [
+     "Sunitinib (CLOSED TO ENROLLMENT)",
+     "Trastuzumab and Pertuzumab (CLOSED TO ENROLLMENT)",
+     "Vemurafenib and Cobimetinib (CLOSED TO ENROLLMENT)",
+     "Olaparib (CLOSED TO ENROLLMENT)"
+    ]
+   },
+   {
+    "nct": "NCT03880019",
+    "title": "A Phase II Clinical Trial Evaluating the Combination of Olaparib and Temozolomide for the Treat",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-12-01",
+    "conditions": [
+     "Stage III Uterine Corpus Leiomyosarcoma AJCC v8",
+     "Stage IV Uterine Corpus Leiomyosarcoma AJCC v8",
+     "Uterine Corpus Leiomyosarcoma"
+    ],
+    "interventions": [
+     "Computed Tomography",
+     "Core Biopsy",
+     "Magnetic Resonance Imaging",
+     "Olaparib"
+    ]
+   },
+   {
+    "nct": "NCT03851614",
+    "title": "Study of DNA Damage, Angiogenesis, and PD-L1 Inhibitors in Advanced Solid Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-10-05",
+    "conditions": [
+     "Mismatch Repair Proficient Colorectal Cancer",
+     "Pancreatic Adenocarcinoma",
+     "Leiomyosarcoma"
+    ],
+    "interventions": [
+     "Durvalumab",
+     "Olaparib",
+     "Cediranib"
+    ]
+   },
+   {
+    "nct": "NCT06116578",
+    "title": "Study Evaluating Pembrolizumab +/- Olaparib in TLS Positive Selected Resectable STS Followed by",
+    "status": "WITHDRAWN",
+    "phase": "PHASE2",
+    "last_update": "2025-12-01",
+    "conditions": [
+     "Cancer"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Pembrolizumab and Olaparib",
+     "Pembrolizumab adjuvant"
+    ]
+   },
+   {
+    "nct": "NCT02787642",
+    "title": "A Study of Olaparib With Concomitant Radiotherapy in Locally Advanced/Unresectable Soft-tissue ",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2026-02-25",
+    "conditions": [
+     "Soft-tissue Sarcoma"
+    ],
+    "interventions": [
+     "Olaparib",
+     "Concomitant Radiotherapy"
+    ]
+   }
+  ]
+ },
+ "irinotecan Ewing": {
+  "query": "irinotecan AND Ewing sarcoma",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT00004078",
+    "title": "Irinotecan in Treating Children With Refractory Solid Tumors",
+    "status": "COMPLETED",
+    "phase": "PHASE2",
+    "last_update": "2013-06-14",
+    "conditions": [
+     "Childhood Central Nervous System Germ Cell Tumor",
+     "Childhood Choroid Plexus Tumor",
+     "Childhood Craniopharyngioma",
+     "Childhood Grade I Meningioma"
+    ],
+    "interventions": [
+     "irinotecan hydrochloride"
+    ]
+   },
+   {
+    "nct": "NCT03709680",
+    "title": "Study Of Palbociclib Combined With Chemotherapy In Pediatric Patients With Recurrent/Refractory",
+    "status": "COMPLETED",
+    "phase": "PHASE2",
+    "last_update": "2026-10-07",
+    "conditions": [
+     "Ewing Sarcoma",
+     "Solid Tumors",
+     "Rhabdoid Tumor",
+     "Rhabdomyosarcoma"
+    ],
+    "interventions": [
+     "Palbociclib",
+     "Temozolomide",
+     "Irinotecan",
+     "Topotecan"
+    ]
+   },
+   {
+    "nct": "NCT02509234",
+    "title": "Trabectedin and Irinotecan for Refractory Pediatric Sarcomas",
+    "status": "UNKNOWN",
+    "phase": "",
+    "last_update": "2015-07-27",
+    "conditions": [
+     "Recurrent Childhood Soft Tissue Sarcoma",
+     "Recurrent Ewing Sarcoma",
+     "Recurrent Rhabdomyosarcoma"
+    ],
+    "interventions": [
+     "Combined chemotherapy with trabectedin followed by irinotecan"
+    ]
+   },
+   {
+    "nct": "NCT04238819",
+    "title": "A Study of Abemaciclib (LY2835219) in Combination With Other Anti-Cancer Treatments in Children",
+    "status": "COMPLETED",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-03-02",
+    "conditions": [
+     "Relapsed Solid Tumor",
+     "Refractory Solid Tumor"
+    ],
+    "interventions": [
+     "Abemaciclib",
+     "Irinotecan",
+     "Temozolomide",
+     "Dinutuximab"
+    ]
+   },
+   {
+    "nct": "NCT02085148",
+    "title": "A Phase I Dose Finding Study in Children With Solid Tumors Recurrent or Refractory to Standard ",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2024-04-22",
+    "conditions": [
+     "Pediatric Oncology"
+    ],
+    "interventions": [
+     "Regorafenib (BAY73-4506)",
+     "Vincristine (Cellcristin\u00ae)",
+     "Irinotecan (Irinotecan Cell pharm\u00ae)"
+    ]
+   },
+   {
+    "nct": "NCT04337177",
+    "title": "Flavored, Oral Irinotecan VAL-413 (Orotecan\u00ae) Given With Temozolomide for Treatment of Recurren",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2026-07-30",
+    "conditions": [
+     "Solid Tumors",
+     "Neuroblastoma",
+     "Rhabdomyosarcoma",
+     "Ewing Sarcoma"
+    ],
+    "interventions": [
+     "VAL-413",
+     "Temozolomide"
+    ]
+   },
+   {
+    "nct": "NCT06541262",
+    "title": "Silmitasertib (CX-4945) in Combination With Chemotherapy for Relapsed Refractory Solid Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE1,PHASE2",
+    "last_update": "2026-12-14",
+    "conditions": [
+     "Neuroblastoma",
+     "Ewing Sarcoma",
+     "Osteosarcoma",
+     "Rhabdomyosarcoma"
+    ],
+    "interventions": [
+     "Silmitasertib",
+     "Irinotecan",
+     "Temozolomide",
+     "Vincristine"
+    ]
+   },
+   {
+    "nct": "NCT06827717",
+    "title": "Phase II Study of Irinotecan Liposome (II) Combined With Temozolomide and Fluzoparib in Recurre",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2025-05-31",
+    "conditions": [
+     "Ewing Sarcoma"
+    ],
+    "interventions": [
+     "irinotecan liposome (II) + temozolomide + fluzoparib"
+    ]
+   },
+   {
+    "nct": "NCT07194044",
+    "title": "Metastatic Ewing's Trial Testing Schedule Enhancement to Improve Outcomes",
+    "status": "RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2026-09-25",
+    "conditions": [
+     "Metastatic Ewing Sarcoma"
+    ],
+    "interventions": [
+     "Vincristine",
+     "Doxorubicin",
+     "Cyclophosphamide",
+     "Ifosfamide"
+    ]
+   },
+   {
+    "nct": "NCT01858168",
+    "title": "Phase I Study of Olaparib and Temozolomide for Ewings Sarcoma or Rhabdoomyosarcoma",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2025-12-19",
+    "conditions": [
+     "Ewing Sarcoma",
+     "Rhabdomyosarcoma"
+    ],
+    "interventions": [
+     "Olaparib",
+     "Temozolomide",
+     "Irinotecan"
+    ]
+   },
+   {
+    "nct": "NCT07444918",
+    "title": "Liposomal Irinotecan, Vincristine, Temozolomide, and Anlotinib for R/R Pediatric Solid Tumors",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "PHASE2",
+    "last_update": "2026-03-03",
+    "conditions": [
+     "Relapsed or Refractory Pediatric Malignant Solid Tumors (Including Neuroblastoma, Rhabdomyosarcoma, Ewing Sarcoma, Osteosarcoma)"
+    ],
+    "interventions": [
+     "Liposomal Irinotecan, Vincristine, Temozolomide, and Optional Anlotinib"
+    ]
+   },
+   {
+    "nct": "NCT00101270",
+    "title": "Oxaliplatin and Irinotecan in Treating Young Patients With Refractory Solid Tumors or Lymphomas",
+    "status": "COMPLETED",
+    "phase": "PHASE1",
+    "last_update": "2013-06-05",
+    "conditions": [
+     "Childhood Burkitt Lymphoma",
+     "Childhood Central Nervous System Germ Cell Tumor",
+     "Childhood Diffuse Large Cell Lymphoma",
+     "Childhood Grade III Lymphomatoid Granulomatosis"
+    ],
+    "interventions": [
+     "irinotecan hydrochloride",
+     "oxaliplatin"
+    ]
+   }
+  ]
+ },
+ "PARP CIC-rearranged": {
+  "query": "PARP AND CIC-rearranged sarcoma",
+  "total": null,
+  "rows": []
+ },
+ "STING agonist sarcoma": {
+  "query": "STING agonist AND sarcoma",
+  "total": null,
+  "rows": [
+   {
+    "nct": "NCT06626633",
+    "title": "2321GCCC: CRD3874-SI in Patients With Relapsed/Refractory AML",
+    "status": "SUSPENDED",
+    "phase": "PHASE1",
+    "last_update": "2026-03-12",
+    "conditions": [
+     "Acute Myeloid Leukemia"
+    ],
+    "interventions": [
+     "CRD3874"
+    ]
+   },
+   {
+    "nct": "NCT06021626",
+    "title": "A Study of CRD3874-SI in People With Solid Tumors",
+    "status": "RECRUITING",
+    "phase": "PHASE1",
+    "last_update": "2026-09-21",
+    "conditions": [
+     "Sarcoma",
+     "Merkel Cell Carcinoma"
+    ],
+    "interventions": [
+     "CRD3874"
+    ]
+   }
+  ]
+ }
+}
