@@ -1,0 +1,1139 @@
+{
+  "sim": 35,
+  "night": 12,
+  "date": "2026-12-25",
+  "lead": "L-V4-FHV1 (a) + FH-N10.1 / L-RC-ALKYLATOR-CROSSLINK",
+  "question": "Does the SLFN11 -> directly-acting-alkylator/crosslinker association replicate on a source that is NOT CellMiner/NCI-60, and does it hold in sarcoma lines, which NCI-60 does not contain?",
+  "sources": {
+    "drug_response": "GDSC release 8.5 (Sanger/MGH)",
+    "expression": "DepMap Public 24Q4 (Broad)"
+  },
+  "independence_vs_nights_10_11": [
+    "provider",
+    "panel",
+    "assay",
+    "expression source"
+  ],
+  "what_it_cannot_do": [
+    "ifosfamide (no hepatic activation in a plate - arm (c) stays stalled)",
+    "anything about a person, a regimen or a treatment decision"
+  ],
+  "declared_choices": {
+    "z_within_drug": "per-DRUG_ID z of LN_IC50; centre=mean, scale=sd(ddof=0)",
+    "sign": "sensitivity = -z_within_drug (positive rho = SLFN11-high more sensitive)",
+    "general_sensitivity": "mean AND median, both reported",
+    "contrast": "Spearman rank correlation",
+    "class_summary": "median of per-compound rho (mean also printed)",
+    "adequacy_bar": "frac(LN_IC50 > ln(MAX_CONC)) < 0.50, anchored on night 4/9 observed 0.97-1.00",
+    "min_n_per_correlation": 15,
+    "detection_floor": "DepMap log2(TPM+1) floor 0.0; floor lines KEPT",
+    "multiple_testing": "none applied, none pre-registered",
+    "pseudocount": "not applicable - no ratio or log of a count anywhere in this script"
+  },
+  "cohort": {
+    "models_with_sanger_id_and_expr": 888,
+    "sarcoma_lineage_lines": 35,
+    "round_cell_lines": 11,
+    "slfn11_at_floor": 112
+  },
+  "results": {
+    "GDSC1": {
+      "n_curves": 333161,
+      "n_lines": 970,
+      "compounds": {
+        "11": {
+          "drug_name": "Paclitaxel",
+          "n_lines_with_expr": 257,
+          "frac_above_max_conc": 0.3165,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.0629,
+          "p_raw": 0.31501996542845107,
+          "rho_resid_mean": -0.1352,
+          "p_resid_mean": 0.030275926268204873,
+          "rho_resid_median": -0.1438,
+          "p_resid_median": 0.0211013093732264,
+          "n_sarcoma": 10,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2848,
+          "p_sarcoma": 0.4250381548921453
+        },
+        "88": {
+          "drug_name": "Entinostat",
+          "n_lines_with_expr": 251,
+          "frac_above_max_conc": 0.2411,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.1359,
+          "p_raw": 0.03131052848780321,
+          "rho_resid_mean": -0.0267,
+          "p_resid_mean": 0.6732424960119848,
+          "rho_resid_median": -0.0295,
+          "p_resid_median": 0.6413091013678246,
+          "n_sarcoma": 9,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.0833,
+          "p_sarcoma": 0.831214097710308
+        },
+        "133": {
+          "drug_name": "Doxorubicin",
+          "n_lines_with_expr": 653,
+          "frac_above_max_conc": 0.1402,
+          "adequate": true,
+          "class": "TOP2",
+          "rho_raw": 0.1719,
+          "p_raw": 9.978819035225427e-06,
+          "rho_resid_mean": 0.0855,
+          "p_resid_mean": 0.02884994804492931,
+          "rho_resid_median": 0.0853,
+          "p_resid_median": 0.029222341995510548,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2937,
+          "p_sarcoma": 0.14535314139478828
+        },
+        "134": {
+          "drug_name": "Etoposide",
+          "n_lines_with_expr": 658,
+          "frac_above_max_conc": 0.2537,
+          "adequate": true,
+          "class": "TOP2",
+          "rho_raw": 0.2631,
+          "p_raw": 6.9668451089083216e-12,
+          "rho_resid_mean": 0.2258,
+          "p_resid_mean": 4.727083499080094e-09,
+          "rho_resid_median": 0.2262,
+          "p_resid_median": 4.4230029948882474e-09,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.3231,
+          "p_sarcoma": 0.1151950060516776
+        },
+        "136": {
+          "drug_name": "Mitomycin-C",
+          "n_lines_with_expr": 652,
+          "frac_above_max_conc": 0.0138,
+          "adequate": true,
+          "class": "ALK_BIFUNC",
+          "rho_raw": 0.3128,
+          "p_raw": 2.8620240891570823e-16,
+          "rho_resid_mean": 0.2369,
+          "p_resid_mean": 9.127668654788576e-10,
+          "rho_resid_median": 0.2345,
+          "p_resid_median": 1.354365845307926e-09,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.63,
+          "p_sarcoma": 0.000737991673273227
+        },
+        "140": {
+          "drug_name": "Vinorelbine",
+          "n_lines_with_expr": 659,
+          "frac_above_max_conc": 0.2432,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.0555,
+          "p_raw": 0.15491226336587138,
+          "rho_resid_mean": -0.057,
+          "p_resid_mean": 0.14354559976552977,
+          "rho_resid_median": -0.0582,
+          "p_resid_median": 0.1357413046915748,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.3094,
+          "p_sarcoma": 0.1240296714301268
+        },
+        "272": {
+          "drug_name": "AR-42",
+          "n_lines_with_expr": 667,
+          "frac_above_max_conc": 0.1168,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.0764,
+          "p_raw": 0.04849696948460286,
+          "rho_resid_mean": -0.0407,
+          "p_resid_mean": 0.29366947788150743,
+          "rho_resid_median": -0.0398,
+          "p_resid_median": 0.30471917366411344,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2041,
+          "p_sarcoma": 0.3172533184570908
+        },
+        "274": {
+          "drug_name": "Belinostat",
+          "n_lines_with_expr": 660,
+          "frac_above_max_conc": 0.0824,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.0826,
+          "p_raw": 0.03396296384884363,
+          "rho_resid_mean": -0.0654,
+          "p_resid_mean": 0.09312783512991378,
+          "rho_resid_median": -0.0662,
+          "p_resid_median": 0.0891376030241086,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2062,
+          "p_sarcoma": 0.3123081399823765
+        },
+        "437": {
+          "drug_name": "Trichostatin A",
+          "n_lines_with_expr": 672,
+          "frac_above_max_conc": 0.0928,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": -0.0828,
+          "p_raw": 0.031956357671786985,
+          "rho_resid_mean": -0.1908,
+          "p_resid_mean": 6.250021193637712e-07,
+          "rho_resid_median": -0.1923,
+          "p_resid_median": 5.074008046440337e-07,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.1416,
+          "p_sarcoma": 0.4809949222674853
+        },
+        "438": {
+          "drug_name": "Panobinostat",
+          "n_lines_with_expr": 669,
+          "frac_above_max_conc": 0.0223,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.0075,
+          "p_raw": 0.8474261036427986,
+          "rho_resid_mean": -0.1141,
+          "p_resid_mean": 0.003132090616777717,
+          "rho_resid_median": -0.1155,
+          "p_resid_median": 0.0027830108913517366,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.1062,
+          "p_sarcoma": 0.5979507533864257
+        },
+        "1004": {
+          "drug_name": "Vinblastine",
+          "n_lines_with_expr": 686,
+          "frac_above_max_conc": 0.1258,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.1544,
+          "p_raw": 4.881809890349187e-05,
+          "rho_resid_mean": 0.0664,
+          "p_resid_mean": 0.08224404501142897,
+          "rho_resid_median": 0.0661,
+          "p_resid_median": 0.08363384549612586,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.1673,
+          "p_sarcoma": 0.40429895070397454
+        },
+        "1005": {
+          "drug_name": "Cisplatin",
+          "n_lines_with_expr": 687,
+          "frac_above_max_conc": 0.6756,
+          "adequate": false,
+          "class": "PLATINUM",
+          "rho_raw": 0.341,
+          "p_raw": 3.592655298923856e-20,
+          "rho_resid_mean": 0.2596,
+          "p_resid_mean": 4.7889503252857985e-12,
+          "rho_resid_median": 0.2569,
+          "p_resid_median": 8.19729264550433e-12,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.4878,
+          "p_sarcoma": 0.00985007989081777
+        },
+        "1007": {
+          "drug_name": "Docetaxel",
+          "n_lines_with_expr": 686,
+          "frac_above_max_conc": 0.3312,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.023,
+          "p_raw": 0.5473782813451631,
+          "rho_resid_mean": -0.0622,
+          "p_resid_mean": 0.10355258427457334,
+          "rho_resid_median": -0.063,
+          "p_resid_median": 0.0993865270726845,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.1044,
+          "p_sarcoma": 0.6043139444150958
+        },
+        "1012": {
+          "drug_name": "Vorinostat",
+          "n_lines_with_expr": 687,
+          "frac_above_max_conc": 0.1254,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.0836,
+          "p_raw": 0.028420624361631966,
+          "rho_resid_mean": -0.0269,
+          "p_resid_mean": 0.4815440564953187,
+          "rho_resid_median": -0.0278,
+          "p_resid_median": 0.46656008757438683,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": -0.0897,
+          "p_sarcoma": 0.6562071728031649
+        },
+        "1375": {
+          "drug_name": "Temozolomide",
+          "n_lines_with_expr": 657,
+          "frac_above_max_conc": 0.9844,
+          "adequate": false,
+          "class": "ALK_MONOFUNC",
+          "rho_raw": 0.2812,
+          "p_raw": 2.091607045840971e-13,
+          "rho_resid_mean": 0.2182,
+          "p_resid_mean": 1.602766782596537e-08,
+          "rho_resid_median": 0.2105,
+          "p_resid_median": 5.129154882904822e-08,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2561,
+          "p_sarcoma": 0.20671093550293484
+        },
+        "1386": {
+          "drug_name": "Doxorubicin",
+          "n_lines_with_expr": 678,
+          "frac_above_max_conc": 0.0206,
+          "adequate": true,
+          "class": "TOP2",
+          "rho_raw": 0.2221,
+          "p_raw": 5.061850348082609e-09,
+          "rho_resid_mean": 0.1576,
+          "p_resid_mean": 3.7494430324486254e-05,
+          "rho_resid_median": 0.1564,
+          "p_resid_median": 4.3009501926264685e-05,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.0318,
+          "p_sarcoma": 0.8774615811644544
+        },
+        "1490": {
+          "drug_name": "SN-38",
+          "n_lines_with_expr": 669,
+          "frac_above_max_conc": 0.2755,
+          "adequate": true,
+          "class": "TOP1",
+          "rho_raw": 0.3738,
+          "p_raw": 1.28625918965297e-23,
+          "rho_resid_mean": 0.3253,
+          "p_resid_mean": 5.902342174238376e-18,
+          "rho_resid_median": 0.3228,
+          "p_resid_median": 1.1017643481880625e-17,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2283,
+          "p_sarcoma": 0.25200446872034804
+        },
+        "1494": {
+          "drug_name": "SN-38",
+          "n_lines_with_expr": 691,
+          "frac_above_max_conc": 0.1269,
+          "adequate": true,
+          "class": "TOP1",
+          "rho_raw": 0.4923,
+          "p_raw": 1.863347374066017e-43,
+          "rho_resid_mean": 0.4764,
+          "p_resid_mean": 1.9604108745543585e-40,
+          "rho_resid_median": 0.4756,
+          "p_resid_median": 2.772644068049477e-40,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.4927,
+          "p_sarcoma": 0.009032326407367931
+        },
+        "1496": {
+          "drug_name": "Cisplatin",
+          "n_lines_with_expr": 676,
+          "frac_above_max_conc": 0.7378,
+          "adequate": false,
+          "class": "PLATINUM",
+          "rho_raw": 0.2276,
+          "p_raw": 2.1579773775985552e-09,
+          "rho_resid_mean": 0.154,
+          "p_resid_mean": 5.7733414399514945e-05,
+          "rho_resid_median": 0.1517,
+          "p_resid_median": 7.469836232773846e-05,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.5159,
+          "p_sarcoma": 0.006981509141080455
+        }
+      },
+      "partG_slfn11_vs_general_sensitivity": {
+        "mean": {
+          "n_lines": 713,
+          "rho": 0.1688,
+          "p": 5.871902226934558e-06
+        },
+        "median": {
+          "n_lines": 713,
+          "rho": 0.1628,
+          "p": 1.2556124387311516e-05
+        }
+      },
+      "partG_note": "POST-HOC, NOT PRE-REGISTERED. Sign convention: positive rho = SLFN11-high lines are generally MORE drug-sensitive. Night 11 measured this in NCI-60 and got -0.0073 (median) / +0.0080 (mean), i.e. NO confound. Compare directly."
+    },
+    "GDSC2": {
+      "n_curves": 242036,
+      "n_lines": 969,
+      "compounds": {
+        "1003": {
+          "drug_name": "Camptothecin",
+          "n_lines_with_expr": 713,
+          "frac_above_max_conc": 0.4659,
+          "adequate": true,
+          "class": "TOP1",
+          "rho_raw": 0.4852,
+          "p_raw": 2.1833627301818935e-43,
+          "rho_resid_mean": 0.5364,
+          "p_resid_mean": 2.329643921198177e-54,
+          "rho_resid_median": 0.5302,
+          "p_resid_median": 6.322034796329071e-53,
+          "n_sarcoma": 28,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.8254,
+          "p_sarcoma": 6.470573853180413e-08
+        },
+        "1004": {
+          "drug_name": "Vinblastine",
+          "n_lines_with_expr": 576,
+          "frac_above_max_conc": 0.2915,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.1301,
+          "p_raw": 0.001760771529762145,
+          "rho_resid_mean": -0.0091,
+          "p_resid_mean": 0.8277382026202973,
+          "rho_resid_median": -0.021,
+          "p_resid_median": 0.6148416249097587,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.6041,
+          "p_sarcoma": 0.001082527114122851
+        },
+        "1005": {
+          "drug_name": "Cisplatin",
+          "n_lines_with_expr": 590,
+          "frac_above_max_conc": 0.7592,
+          "adequate": false,
+          "class": "PLATINUM",
+          "rho_raw": 0.383,
+          "p_raw": 4.752968491082414e-22,
+          "rho_resid_mean": 0.4192,
+          "p_resid_mean": 1.6661424656198923e-26,
+          "rho_resid_median": 0.4152,
+          "p_resid_median": 5.481752639715013e-26,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.8489,
+          "p_sarcoma": 4.2333029443272186e-08
+        },
+        "1007": {
+          "drug_name": "Docetaxel",
+          "n_lines_with_expr": 712,
+          "frac_above_max_conc": 0.4664,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.116,
+          "p_raw": 0.001935314615633964,
+          "rho_resid_mean": -0.0071,
+          "p_resid_mean": 0.8497555786810592,
+          "rho_resid_median": -0.018,
+          "p_resid_median": 0.6324722120466345,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.6398,
+          "p_sarcoma": 0.00032609687589852824
+        },
+        "1012": {
+          "drug_name": "Vorinostat",
+          "n_lines_with_expr": 706,
+          "frac_above_max_conc": 0.2169,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.0409,
+          "p_raw": 0.2779535919588283,
+          "rho_resid_mean": -0.0992,
+          "p_resid_mean": 0.008325667033196506,
+          "rho_resid_median": -0.1085,
+          "p_resid_median": 0.0039050584517054277,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.188,
+          "p_sarcoma": 0.3476093793598721
+        },
+        "1080": {
+          "drug_name": "Paclitaxel",
+          "n_lines_with_expr": 705,
+          "frac_above_max_conc": 0.6138,
+          "adequate": false,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.1141,
+          "p_raw": 0.0024097109996230838,
+          "rho_resid_mean": -0.004,
+          "p_resid_mean": 0.9153035565370958,
+          "rho_resid_median": -0.0123,
+          "p_resid_median": 0.7435470044363275,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.6325,
+          "p_sarcoma": 0.0004005008240373748
+        },
+        "1088": {
+          "drug_name": "Irinotecan",
+          "n_lines_with_expr": 711,
+          "frac_above_max_conc": 0.5503,
+          "adequate": false,
+          "class": "TOP1",
+          "rho_raw": 0.4477,
+          "p_raw": 2.4430645551000626e-36,
+          "rho_resid_mean": 0.5021,
+          "p_resid_mean": 1.1105836792625582e-46,
+          "rho_resid_median": 0.4965,
+          "p_resid_median": 1.6277477487853422e-45,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.7766,
+          "p_sarcoma": 1.917492326658447e-06
+        },
+        "1089": {
+          "drug_name": "Oxaliplatin",
+          "n_lines_with_expr": 712,
+          "frac_above_max_conc": 0.789,
+          "adequate": false,
+          "class": "PLATINUM",
+          "rho_raw": 0.1594,
+          "p_raw": 1.932398895923963e-05,
+          "rho_resid_mean": 0.0896,
+          "p_resid_mean": 0.016789157405770437,
+          "rho_resid_median": 0.0782,
+          "p_resid_median": 0.03703759993897225,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.4432,
+          "p_sarcoma": 0.020585438574283535
+        },
+        "1375": {
+          "drug_name": "Temozolomide",
+          "n_lines_with_expr": 711,
+          "frac_above_max_conc": 0.9658,
+          "adequate": false,
+          "class": "ALK_MONOFUNC",
+          "rho_raw": 0.2318,
+          "p_raw": 3.9321251625544677e-10,
+          "rho_resid_mean": 0.2238,
+          "p_resid_mean": 1.6139830067285385e-09,
+          "rho_resid_median": 0.2162,
+          "p_resid_median": 5.730510547075427e-09,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.3309,
+          "p_sarcoma": 0.09182022632118975
+        },
+        "1494": {
+          "drug_name": "SN-38",
+          "n_lines_with_expr": 704,
+          "frac_above_max_conc": 0.5104,
+          "adequate": false,
+          "class": "TOP1",
+          "rho_raw": 0.4266,
+          "p_raw": 1.701804251970792e-32,
+          "rho_resid_mean": 0.4206,
+          "p_resid_mean": 1.4754217505521666e-31,
+          "rho_resid_median": 0.4107,
+          "p_resid_median": 4.990284511360561e-30,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.6752,
+          "p_sarcoma": 0.00011155620745014265
+        },
+        "1511": {
+          "drug_name": "Epirubicin",
+          "n_lines_with_expr": 705,
+          "frac_above_max_conc": 0.1962,
+          "adequate": true,
+          "class": "TOP2",
+          "rho_raw": 0.2741,
+          "p_raw": 1.2783913273183703e-13,
+          "rho_resid_mean": 0.2721,
+          "p_resid_mean": 1.9742457969250698e-13,
+          "rho_resid_median": 0.2632,
+          "p_resid_median": 1.2452890664332845e-12,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.5281,
+          "p_sarcoma": 0.004636342739224353
+        },
+        "1512": {
+          "drug_name": "Cyclophosphamide",
+          "n_lines_with_expr": 705,
+          "frac_above_max_conc": 1.0,
+          "adequate": false,
+          "class": "ALK_PRODRUG",
+          "rho_raw": 0.1593,
+          "p_raw": 2.1567240830414397e-05,
+          "rho_resid_mean": 0.0882,
+          "p_resid_mean": 0.019205478203369434,
+          "rho_resid_median": 0.0781,
+          "p_resid_median": 0.038078349271563845,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2228,
+          "p_sarcoma": 0.2639075173547517
+        },
+        "1593": {
+          "drug_name": "Entinostat",
+          "n_lines_with_expr": 661,
+          "frac_above_max_conc": 0.412,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.0784,
+          "p_raw": 0.04387899106722471,
+          "rho_resid_mean": -0.0313,
+          "p_resid_mean": 0.4214067794166778,
+          "rho_resid_median": -0.0407,
+          "p_resid_median": 0.296120748017829,
+          "n_sarcoma": 26,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.0072,
+          "p_sarcoma": 0.9722326499002789
+        },
+        "1806": {
+          "drug_name": "Oxaliplatin",
+          "n_lines_with_expr": 552,
+          "frac_above_max_conc": 0.8522,
+          "adequate": false,
+          "class": "PLATINUM",
+          "rho_raw": 0.1446,
+          "p_raw": 0.0006560859018317026,
+          "rho_resid_mean": 0.1101,
+          "p_resid_mean": 0.009612261679217842,
+          "rho_resid_median": 0.1001,
+          "p_resid_median": 0.01862882822856935,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.4185,
+          "p_sarcoma": 0.03735881098217249
+        },
+        "1808": {
+          "drug_name": "Topotecan",
+          "n_lines_with_expr": 552,
+          "frac_above_max_conc": 0.3054,
+          "adequate": true,
+          "class": "TOP1",
+          "rho_raw": 0.5111,
+          "p_raw": 4.573109502904106e-38,
+          "rho_resid_mean": 0.5394,
+          "p_resid_mean": 5.460843410322522e-43,
+          "rho_resid_median": 0.5314,
+          "p_resid_median": 1.4941380555502434e-41,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.7285,
+          "p_sarcoma": 3.646009878833882e-05
+        },
+        "1809": {
+          "drug_name": "Teniposide",
+          "n_lines_with_expr": 552,
+          "frac_above_max_conc": 0.378,
+          "adequate": true,
+          "class": "TOP2",
+          "rho_raw": 0.3515,
+          "p_raw": 1.7133298322152646e-17,
+          "rho_resid_mean": 0.4178,
+          "p_resid_mean": 9.839655626469491e-25,
+          "rho_resid_median": 0.4103,
+          "p_resid_median": 7.829800204536314e-24,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.6738,
+          "p_sarcoma": 0.0002217790889652634
+        },
+        "1810": {
+          "drug_name": "Mitoxantrone",
+          "n_lines_with_expr": 552,
+          "frac_above_max_conc": 0.4045,
+          "adequate": true,
+          "class": "TOP2",
+          "rho_raw": 0.3835,
+          "p_raw": 8.852652461778278e-21,
+          "rho_resid_mean": 0.4204,
+          "p_resid_mean": 4.824004678140978e-25,
+          "rho_resid_median": 0.4147,
+          "p_resid_median": 2.3704347408532502e-24,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.6377,
+          "p_sarcoma": 0.0006056281450803129
+        },
+        "1815": {
+          "drug_name": "Dacarbazine",
+          "n_lines_with_expr": 552,
+          "frac_above_max_conc": 0.9972,
+          "adequate": false,
+          "class": "ALK_MONOFUNC",
+          "rho_raw": 0.0444,
+          "p_raw": 0.29820672966512024,
+          "rho_resid_mean": -0.0691,
+          "p_resid_mean": 0.1048399789885271,
+          "rho_resid_median": -0.077,
+          "p_resid_median": 0.07059654100133496,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.2085,
+          "p_sarcoma": 0.31731661623634727
+        },
+        "1817": {
+          "drug_name": "Romidepsin",
+          "n_lines_with_expr": 552,
+          "frac_above_max_conc": 0.212,
+          "adequate": true,
+          "class": "NEG_HDAC",
+          "rho_raw": 0.0679,
+          "p_raw": 0.11101397338920839,
+          "rho_resid_mean": -0.0597,
+          "p_resid_mean": 0.1612229652782731,
+          "rho_resid_median": -0.0682,
+          "p_resid_median": 0.10968409204757809,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.1492,
+          "p_sarcoma": 0.4764922925149129
+        },
+        "1819": {
+          "drug_name": "Docetaxel",
+          "n_lines_with_expr": 517,
+          "frac_above_max_conc": 0.194,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.1185,
+          "p_raw": 0.006987381515050953,
+          "rho_resid_mean": 0.011,
+          "p_resid_mean": 0.8026031983890759,
+          "rho_resid_median": 0.0034,
+          "p_resid_median": 0.9383903768820787,
+          "n_sarcoma": 24,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.6417,
+          "p_sarcoma": 0.0007243804451471964
+        },
+        "1843": {
+          "drug_name": "LMP744",
+          "n_lines_with_expr": 552,
+          "frac_above_max_conc": 0.2469,
+          "adequate": true,
+          "class": "TOP1",
+          "rho_raw": 0.4411,
+          "p_raw": 1.1014576943056985e-27,
+          "rho_resid_mean": 0.4816,
+          "p_resid_mean": 2.1212820219517524e-33,
+          "rho_resid_median": 0.474,
+          "p_resid_median": 2.884046251586928e-32,
+          "n_sarcoma": 25,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.7838,
+          "p_sarcoma": 3.5659426821799514e-06
+        },
+        "2048": {
+          "drug_name": "Vinorelbine",
+          "n_lines_with_expr": 703,
+          "frac_above_max_conc": 0.3305,
+          "adequate": true,
+          "class": "NEG_TUBULIN",
+          "rho_raw": 0.1296,
+          "p_raw": 0.0005713186984739223,
+          "rho_resid_mean": 0.0157,
+          "p_resid_mean": 0.6783882730113961,
+          "rho_resid_median": 0.0058,
+          "p_resid_median": 0.8775407720807535,
+          "n_sarcoma": 27,
+          "p_floor_sarcoma": 0.0,
+          "rho_sarcoma": 0.395,
+          "p_sarcoma": 0.04144036620964704
+        }
+      },
+      "partG_slfn11_vs_general_sensitivity": {
+        "mean": {
+          "n_lines": 714,
+          "rho": 0.156,
+          "p": 2.83121941649832e-05
+        },
+        "median": {
+          "n_lines": 714,
+          "rho": 0.1598,
+          "p": 1.777192794678289e-05
+        }
+      },
+      "partG_note": "POST-HOC, NOT PRE-REGISTERED. Sign convention: positive rho = SLFN11-high lines are generally MORE drug-sensitive. Night 11 measured this in NCI-60 and got -0.0073 (median) / +0.0080 (mean), i.e. NO confound. Compare directly."
+    }
+  },
+  "verdicts": {
+    "GDSC1": {
+      "K-35-A0": {
+        "gate": "TOP1 positive control",
+        "class_median_rho": 0.4331,
+        "n_adequate_class_compounds": 2,
+        "n_compounds_sig_positive": 2,
+        "bar": "class median rho > 0 AND >= 3 compounds at p < 0.05",
+        "bar_attainable": false,
+        "passes": false,
+        "verdict": "FAIL -> ARM NOT TESTABLE **and the bar was UNREACHABLE BY CONSTRUCTION**: only 2 adequate TOP1 compound(s) exist in this arm, so no biology could satisfy a >=3-compound bar. Reported AS DECLARED, not re-cut."
+      },
+      "K-35-B1[raw]": {
+        "crosslinker_class_median_rho": 0.3128,
+        "n_compounds": 1,
+        "negative_control_band": 0.0795,
+        "fires": false,
+        "verdict": "does NOT fire - replicates on an independent source",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-B2[raw]": {
+        "crosslinker_class_median_rho": 0.3128,
+        "fires": false,
+        "verdict": "does NOT fire",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-C1[raw]": {
+        "monofunctional_class_median_rho": null,
+        "n_monofunctional": 0,
+        "crosslinker_class_median_rho": 0.3128,
+        "n_crosslinker": 1,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - one side of the partition has zero adequate compounds in this arm. The comparison requires both sides.",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-B1[resid_mean]": {
+        "crosslinker_class_median_rho": 0.2369,
+        "n_compounds": 1,
+        "negative_control_band": 0.0596,
+        "fires": false,
+        "verdict": "does NOT fire - replicates on an independent source",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-B2[resid_mean]": {
+        "crosslinker_class_median_rho": 0.2369,
+        "fires": false,
+        "verdict": "does NOT fire",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-C1[resid_mean]": {
+        "monofunctional_class_median_rho": null,
+        "n_monofunctional": 0,
+        "crosslinker_class_median_rho": 0.2369,
+        "n_crosslinker": 1,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - one side of the partition has zero adequate compounds in this arm. The comparison requires both sides.",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-B1[resid_median]": {
+        "crosslinker_class_median_rho": 0.2345,
+        "n_compounds": 1,
+        "negative_control_band": 0.0606,
+        "fires": false,
+        "verdict": "does NOT fire - replicates on an independent source",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-B2[resid_median]": {
+        "crosslinker_class_median_rho": 0.2345,
+        "fires": false,
+        "verdict": "does NOT fire",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "K-35-C1[resid_median]": {
+        "monofunctional_class_median_rho": null,
+        "n_monofunctional": 0,
+        "crosslinker_class_median_rho": 0.2345,
+        "n_crosslinker": 1,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - one side of the partition has zero adequate compounds in this arm. The comparison requires both sides.",
+        "gate_note": "\u26a0 ARM GATE FAILED (K-35-A0): this is REPORTED, and it supports NO verdict."
+      },
+      "negative_control_band_raw": 0.0795,
+      "reported_not_counted": [
+        {
+          "compound": "Cisplatin",
+          "class": "PLATINUM",
+          "frac_above_max_conc": 0.6756,
+          "rho_raw": 0.341,
+          "p_raw": 3.592655298923856e-20
+        },
+        {
+          "compound": "Temozolomide",
+          "class": "ALK_MONOFUNC",
+          "frac_above_max_conc": 0.9844,
+          "rho_raw": 0.2812,
+          "p_raw": 2.091607045840971e-13
+        },
+        {
+          "compound": "Cisplatin",
+          "class": "PLATINUM",
+          "frac_above_max_conc": 0.7378,
+          "rho_raw": 0.2276,
+          "p_raw": 2.1579773775985552e-09
+        }
+      ],
+      "K-35-D1": {
+        "detail": {
+          "TOP1": {
+            "class_median_rho_sarcoma": 0.3605,
+            "n_compounds": 2,
+            "n_compounds_sig": 1,
+            "strong_verdict_reachable": true,
+            "compounds": [
+              {
+                "compound": "SN-38",
+                "rho_sarcoma": 0.2283,
+                "p_sarcoma": 0.25200446872034804,
+                "n_sarcoma": 27,
+                "p_floor_sarcoma": 0.0
+              },
+              {
+                "compound": "SN-38",
+                "rho_sarcoma": 0.4927,
+                "p_sarcoma": 0.009032326407367931,
+                "n_sarcoma": 27,
+                "p_floor_sarcoma": 0.0
+              }
+            ]
+          },
+          "ALK_BIFUNC": {
+            "class_median_rho_sarcoma": 0.63,
+            "n_compounds": 1,
+            "n_compounds_sig": 1,
+            "strong_verdict_reachable": true,
+            "compounds": [
+              {
+                "compound": "Mitomycin-C",
+                "rho_sarcoma": 0.63,
+                "p_sarcoma": 0.000737991673273227,
+                "n_sarcoma": 25,
+                "p_floor_sarcoma": 0.0
+              }
+            ]
+          }
+        },
+        "fires": false,
+        "gate_note": "\u26a0 ARM GATE FAILED: reported, supports no verdict.",
+        "note": "DECLARED IN ADVANCE: n is small here. 'strong_verdict_reachable' now reports correctly (defect D2 fixed). Where it is false, this leg gives DIRECTION AND MAGNITUDE ONLY and no strong verdict follows."
+      },
+      "K-35-E1": {
+        "B1_by_estimator": {
+          "raw": false,
+          "resid_mean": false,
+          "resid_median": false
+        },
+        "C1_by_estimator": {
+          "raw": null,
+          "resid_mean": null,
+          "resid_median": null
+        },
+        "fires": false,
+        "verdict": "does NOT fire - verdicts are estimator-invariant here"
+      }
+    },
+    "GDSC2": {
+      "K-35-A0": {
+        "gate": "TOP1 positive control",
+        "class_median_rho": 0.4852,
+        "n_adequate_class_compounds": 3,
+        "n_compounds_sig_positive": 3,
+        "bar": "class median rho > 0 AND >= 3 compounds at p < 0.05",
+        "bar_attainable": true,
+        "passes": true,
+        "verdict": "PASS"
+      },
+      "K-35-B1[raw]": {
+        "crosslinker_class_median_rho": null,
+        "n_compounds": 0,
+        "negative_control_band": 0.124,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - zero adequate crosslinker compounds in this arm. An empty class cannot fire and cannot fail to fire.",
+        "gate_note": null
+      },
+      "K-35-B2[raw]": {
+        "fires": null,
+        "verdict": "NOT EVALUABLE - empty class",
+        "gate_note": null
+      },
+      "K-35-C1[raw]": {
+        "monofunctional_class_median_rho": null,
+        "n_monofunctional": 0,
+        "crosslinker_class_median_rho": null,
+        "n_crosslinker": 0,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - one side of the partition has zero adequate compounds in this arm. The comparison requires both sides.",
+        "gate_note": null
+      },
+      "K-35-B1[resid_mean]": {
+        "crosslinker_class_median_rho": null,
+        "n_compounds": 0,
+        "negative_control_band": 0.0597,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - zero adequate crosslinker compounds in this arm. An empty class cannot fire and cannot fail to fire.",
+        "gate_note": null
+      },
+      "K-35-B2[resid_mean]": {
+        "fires": null,
+        "verdict": "NOT EVALUABLE - empty class",
+        "gate_note": null
+      },
+      "K-35-C1[resid_mean]": {
+        "monofunctional_class_median_rho": null,
+        "n_monofunctional": 0,
+        "crosslinker_class_median_rho": null,
+        "n_crosslinker": 0,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - one side of the partition has zero adequate compounds in this arm. The comparison requires both sides.",
+        "gate_note": null
+      },
+      "K-35-B1[resid_median]": {
+        "crosslinker_class_median_rho": null,
+        "n_compounds": 0,
+        "negative_control_band": 0.0682,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - zero adequate crosslinker compounds in this arm. An empty class cannot fire and cannot fail to fire.",
+        "gate_note": null
+      },
+      "K-35-B2[resid_median]": {
+        "fires": null,
+        "verdict": "NOT EVALUABLE - empty class",
+        "gate_note": null
+      },
+      "K-35-C1[resid_median]": {
+        "monofunctional_class_median_rho": null,
+        "n_monofunctional": 0,
+        "crosslinker_class_median_rho": null,
+        "n_crosslinker": 0,
+        "fires": null,
+        "verdict": "NOT EVALUABLE - one side of the partition has zero adequate compounds in this arm. The comparison requires both sides.",
+        "gate_note": null
+      },
+      "negative_control_band_raw": 0.124,
+      "reported_not_counted": [
+        {
+          "compound": "Cisplatin",
+          "class": "PLATINUM",
+          "frac_above_max_conc": 0.7592,
+          "rho_raw": 0.383,
+          "p_raw": 4.752968491082414e-22
+        },
+        {
+          "compound": "Irinotecan",
+          "class": "TOP1",
+          "frac_above_max_conc": 0.5503,
+          "rho_raw": 0.4477,
+          "p_raw": 2.4430645551000626e-36
+        },
+        {
+          "compound": "Oxaliplatin",
+          "class": "PLATINUM",
+          "frac_above_max_conc": 0.789,
+          "rho_raw": 0.1594,
+          "p_raw": 1.932398895923963e-05
+        },
+        {
+          "compound": "Temozolomide",
+          "class": "ALK_MONOFUNC",
+          "frac_above_max_conc": 0.9658,
+          "rho_raw": 0.2318,
+          "p_raw": 3.9321251625544677e-10
+        },
+        {
+          "compound": "SN-38",
+          "class": "TOP1",
+          "frac_above_max_conc": 0.5104,
+          "rho_raw": 0.4266,
+          "p_raw": 1.701804251970792e-32
+        },
+        {
+          "compound": "Cyclophosphamide",
+          "class": "ALK_PRODRUG",
+          "frac_above_max_conc": 1.0,
+          "rho_raw": 0.1593,
+          "p_raw": 2.1567240830414397e-05
+        },
+        {
+          "compound": "Oxaliplatin",
+          "class": "PLATINUM",
+          "frac_above_max_conc": 0.8522,
+          "rho_raw": 0.1446,
+          "p_raw": 0.0006560859018317026
+        },
+        {
+          "compound": "Dacarbazine",
+          "class": "ALK_MONOFUNC",
+          "frac_above_max_conc": 0.9972,
+          "rho_raw": 0.0444,
+          "p_raw": 0.29820672966512024
+        }
+      ],
+      "K-35-D1": {
+        "detail": {
+          "TOP1": {
+            "class_median_rho_sarcoma": 0.7838,
+            "n_compounds": 3,
+            "n_compounds_sig": 3,
+            "strong_verdict_reachable": true,
+            "compounds": [
+              {
+                "compound": "Camptothecin",
+                "rho_sarcoma": 0.8254,
+                "p_sarcoma": 6.470573853180413e-08,
+                "n_sarcoma": 28,
+                "p_floor_sarcoma": 0.0
+              },
+              {
+                "compound": "Topotecan",
+                "rho_sarcoma": 0.7285,
+                "p_sarcoma": 3.646009878833882e-05,
+                "n_sarcoma": 25,
+                "p_floor_sarcoma": 0.0
+              },
+              {
+                "compound": "LMP744",
+                "rho_sarcoma": 0.7838,
+                "p_sarcoma": 3.5659426821799514e-06,
+                "n_sarcoma": 25,
+                "p_floor_sarcoma": 0.0
+              }
+            ]
+          }
+        },
+        "fires": false,
+        "gate_note": null,
+        "note": "DECLARED IN ADVANCE: n is small here. 'strong_verdict_reachable' now reports correctly (defect D2 fixed). Where it is false, this leg gives DIRECTION AND MAGNITUDE ONLY and no strong verdict follows."
+      },
+      "K-35-E1": {
+        "B1_by_estimator": {
+          "raw": null,
+          "resid_mean": null,
+          "resid_median": null
+        },
+        "C1_by_estimator": {
+          "raw": null,
+          "resid_mean": null,
+          "resid_median": null
+        },
+        "fires": null,
+        "verdict": "NOT EVALUABLE - no evaluable leg"
+      },
+      "K-35-F1": {
+        "compound": "Cyclophosphamide",
+        "adequate": false,
+        "frac_above_max_conc": 1.0,
+        "rho_raw": 0.1593,
+        "p_raw": 2.1567240830414397e-05,
+        "crosslinker_class_median_rho": null,
+        "fires": null,
+        "note": "ONE-DIRECTIONAL BY CONSTRUCTION: this check can only cast doubt on the run, never support the lead. Cyclophosphamide cannot be activated in a plate - and it reads 1.000 above max concentration here, i.e. INADEQUATE, which is itself the pharmacology of section 1 of the revised regimen-timing document."
+      }
+    }
+  },
+  "disclaimer": "Research simulation / hypothesis generation only. Not medical advice, not a diagnosis, not a testing or treatment recommendation."
+}

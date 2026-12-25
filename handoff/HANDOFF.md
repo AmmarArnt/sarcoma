@@ -51,6 +51,223 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 12 — 2026-12-25 (evening)
+
+**Tonight was not a research night first. Two carried owner decisions arrived and both are now CLOSED.**
+`protocol-v5` is **written** and is the headline catalog; `regimen-timing-analysis.md` is **revised to
+disease level, not retracted**. After those, research priority 1 was executed as **Sim 35** — it replicated
+the positive control on a genuinely independent provider, addressed a hard bound for the first time,
+**inverted a night-11 headline**, and **failed at the thing it was built for**. **One sim, four new register
+rows, NO kills, NO promotions, NO new ADR, and NOT ONE lead's confidence moved in either direction.**
+The two `OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) were **not re-run and are unchanged**.
+
+### ✅ BOTH CARRIED OWNER DECISIONS ARE CLOSED — night 13 must NOT re-list them as outstanding
+
+| Decision | Status | Where it landed |
+|---|---|---|
+| **1. Write `protocol-v5`** (ADR-0020 §3 user gate **lifted** by the owner 2026-12-25) | **DONE** | `simulation-output/protocol-v5.md`; README "Where to start", `CLAUDE.md` §0 + §7 and `CASE-BASELINE.md` §7/§9 all repointed; `findings-ranking.md` updated in the same change per ADR-0020 §5 |
+| **2. Revise `regimen-timing-analysis.md` to disease level** (owner chose revision over Carol's recommended retraction) | **DONE** | `simulation-output/supplementary-pulsed-adjunct/regimen-timing-analysis.md` — fully rewritten, carries a REVISION NOTICE recording the decision and what was kept vs **removed, not softened** |
+
+**Neither is open. Neither needs re-deciding.** The ADR-0020 gate was exercised, not changed — **no ADR was
+minted** for either (see "Decisions taken alone" below).
+
+### Input: NOTHING ingested (fifth consecutive night)
+
+18 archive.org hits, **all 18 dropped** — the same bulk machine-written "Second Medical Opinion (2027)"
+guide series as nights 8–11 (bladder sarcoma, Kaposi sarcoma, extraosseous Ewing; EN and ES). Excluded on
+both night-7 grounds: **no research content**, and **`SCOPE.md` boundary 5 (no second opinion)**. Logged in
+`handoff/input-triage.md`, which now also records that this is a **property of the input channel, not of the
+field** — and that it does **not** justify skipping the scan.
+
+### `protocol-v5` — what it is, and what it deliberately is not
+
+Written **incrementally over v4**, preserving v1–v4 as baselines (`CLAUDE.md` §0, ADR-0020 §3). It opens by
+saying, before anything else, that **v5 exists because v4 is misleading — NOT because anything cleared a
+breakthrough bar. Nothing has.** Verbatim from its opening box: *"If you came here looking for something to
+do, the honest answer is that v5 does not contain one."*
+
+- **§0 "What changed vs v4"** — 13 rows, including **everything that got weaker or was removed**: v4's Era
+  banner numbers superseded (D1 **0.311** ≈ D4 **0.306**); v4 Top-Level Finding **#1 REMOVED as out of
+  scope** (it screened an individual's own regimen); the **"Patient's Actual Self-Administered Regimen —
+  Assessment" section REMOVED**; the `DO NOT add during active chemo` row removed as a start/stop
+  instruction; Finding **#6 (NK missing-self) materially qualified** — the largest correction; #4 MCL1
+  still HOLD but marginally less dead (drop-out 99.1% → 91.3%); **M7 hyperthermia killed as the unqualified
+  claim**.
+- **§1** the three method corrections (ADR-0029 branch split with all seven gene triples quoted; ADR-0030
+  with the four reproduced deltas and an explicit statement that **night 8's figures stand and were never
+  retracted**; the pseudocount clarification).
+- **§2** the kills · **§3** every live lead **at its current confidence and no higher** · **§4** the two
+  `OWNER-READY` rows with all six mandatory cautions verbatim, `L-W1-K3` stated as a **NEGATIVE RESULT AND
+  DESIGN CONSTRAINT in its first sentence** · **§5** what a v4 reader gets wrong about the immune strategy ·
+  **§6** the chemo-sensitivity / *SLFN11* / alkylator thread, **absent from every prior protocol version**,
+  **plus §6.1, an addendum written later the same night once Sim 35 had run** · **§7** ten NCTs re-verified
+  live + `[VERIFY]` clearance · **§8** what v5 deliberately does NOT contain · **§9** what it could not
+  establish · **§10** forward hypotheses.
+- **NOTHING WAS PROMOTED.** `L-D1-MHCI` is recorded at **two** nights, not three. `L-RC-ENPP3` is
+  Ewing-selective only with its D1-transfer arm dead. `L-V4-FHV1` (a) is 0.80 on **one** independent night.
+  `L-D1-CAUSAL` is 0.45 with three non-optional cautions. `L-D1-MHCI-chromatin` stays **0.55** and may be
+  structurally un-promotable.
+
+**`protocol-v4.md` was NOT retro-edited** — it is a preserved Era-A baseline (ADR-0022). v5 declines to
+carry its individual-level sections and says so in §8. `findings-ranking.md`, by contrast, **was** fixed,
+because it is a maintained standing deliverable and ADR-0028 says the file that appears to permit an
+out-of-scope thing is the one that needs fixing.
+
+### `regimen-timing-analysis.md` — revised, and thin, and kept
+
+New title: **"Timed CYP3A4 Inhibition and Alkylator Prodrug Activation in Round-Cell Sarcoma Regimens."**
+**Kept:** the ifosfamide/cyclophosphamide activation pathway, the reversible-vs-mechanism-based inhibitor
+distinction, the enzyme-resynthesis arithmetic (CYP3A4 t½ ≈ 26–140 h), the Shoba 1998 caveat (the ~2000%
+figure is computed against a near-zero baseline and is **not** a universal multiplier), and the honest flag
+that **no human CYP3A4-inhibition half-life for thymoquinone has a direct citation**.
+**Removed, not softened:** every reference to an individual. *"the patient"*, *"this patient"* and the
+steelman of a specific person's behaviour are **gone** — verified by a forbidden-phrase grep, which returns
+only legitimate hits (quotations of what was removed).
+**New:** §1.1, an empirical corroboration from this lane's own data — **cyclophosphamide reads rho +0.0268,
+p = 0.858 in NCI-60 because no plate can activate it**, which is why the ifosfamide arm stalls.
+**§7 ends with a box stating plainly that the compliant document is thin, and why it is kept anyway.** That
+was the outcome the owner accepted in advance; it is not a surprise and must not be re-litigated.
+
+### Sim 35 — priority 1 executed: the source changed, and answered a different question
+
+`sims/35-slfn11-crosslinker-provider-independence/`. **GDSC release 8.5 (Sanger/MGH) × DepMap 24Q4
+expression (Broad)**, 888 models with both identifiers — independent of CellMiner/NCI-60 on **provider,
+panel, assay AND expression source simultaneously**. Six criteria pre-registered in the script docstring;
+estimator, thresholds and detection floor declared per ADR-0030; adequacy gate evaluated **FIRST**.
+
+**What it got.**
+
+1. **The positive control replicates emphatically on a different provider.** GDSC2 TOP1 class median
+   rho **+0.4852**, 3/3 adequate compounds significant (camptothecin +0.4852, p = 2.2 × 10⁻⁴³; topotecan
+   +0.5111; LMP744 +0.4411).
+2. **The "no sarcoma line of any kind" bound is addressed for the first time in eleven nights — and the
+   association is STRONGER in sarcoma.** 25–28 sarcoma-lineage lines, TOP1 class median **+0.7838**
+   (camptothecin **+0.8254**, p = 6.5 × 10⁻⁸, n = 28); mitomycin-C **+0.6300**, p = 7.4 × 10⁻⁴.
+   ⚠ **A subset of the same screen, not a replication cohort, and not pre-specified as one** · mostly
+   osteosarcoma / RMS / liposarcoma, **P2 at best** · 11 round-cell lines and **exactly one CIC-DUX4**,
+   which under ADR-0029 cannot be split. It retires one sentence — *"never measured in a sarcoma line"* —
+   and nothing else.
+3. **A night-11 headline is INVERTED.** The general-drug-sensitivity confound night 11 called the single
+   most valuable thing to check and reported **does not exist** reads **+0.1688/+0.1628 (GDSC1, n = 713)**
+   and **+0.1560/+0.1598 (GDSC2, n = 714)**, all p ≈ 10⁻⁵, against night 11's −0.0073/+0.0080, p ≈ 0.95
+   (NCI-60, n = 60). **Its absence is a property of NCI-60, not of *SLFN11*.** ⚠ **POST-HOC, not
+   pre-registered.** It does **not** refute the association, which survives residualisation in both panels
+   (GDSC2's TOP1 class *rises*, +0.4852 → +0.5302) — **what it removes is night 11's framing**, and it
+   inverts which statistic misleads: on GDSC the **raw** one does (tubulin controls +0.1240 raw, several
+   p < 0.05, vs −0.0073 residualised).
+
+**What it failed at, which is the thing it was built for.** The index claim is **directly-acting
+alkylators**, and **GDSC 8.5 contains exactly ONE adequately-screened interstrand crosslinker**
+(mitomycin-C). **Melphalan, bendamustine, chlorambucil, carmustine, lomustine, thiotepa, mechlorethamine,
+uracil mustard, procarbazine, streptozocin and ifosfamide are ALL ABSENT from the resource.** That one
+compound sits in the GDSC1 arm, whose positive-control gate **failed** — so its numbers (+0.3128 raw /
++0.2345 residualised, p = 2.9 × 10⁻¹⁶, against a negative band of 0.0795/0.0606) are reported **under a gate
+caveat and support no verdict**.
+
+**→ `L-V4-FHV1` arm (a) stays at 0.80 on ONE independent night and was deliberately NOT raised.** One
+compound is not a class. **The route left is published compound-activity data outside the two large panels
+— PDX pharmacology, or data that has to be generated — not another panel query.**
+
+Two more results from the same run:
+
+- **`FH-N10.1`'s falsifier cannot be run in GDSC either.** Temozolomide 0.966–0.984 and dacarbazine 0.997
+  above max concentration; the crosslinker side is empty in GDSC2. **NOT EVALUABLE in both arms** — two
+  resources, two different reasons, **no answer in either direction**, and `L-RC-ALKYLATOR-CROSSLINK` stays
+  at **0.30 for a second night**. Night 11 left it undecided by 0.0037; night 12 establishes GDSC cannot
+  decide it at all.
+- **`L-RC-PRODRUG-ARTEFACT`, the run's most instructive control.** Cyclophosphamide has
+  `frac_above_max_conc` = **1.000** — 100% of lines never reach IC50, reproducing nights 4 and 9 exactly —
+  **and still returns rho +0.1593 at p = 2.2 × 10⁻⁵** over 705 lines. **That is what a single significant
+  rho in these panels is worth without an adequacy gate in front of it.** Converges from the other direction
+  with the revised `regimen-timing-analysis.md` §1.1: **no plate has hepatic CYP activation.**
+
+### ⚠ Three disclosures the next night must not lose
+
+1. **Two FALSE "does NOT fire — replicates on an independent source" verdicts** in Sim 35's first execution,
+   produced by **empty compound classes**: a class median over zero compounds is `NaN`, and `NaN <= band`
+   is `False` in Python. **Had this not been caught, Sim 35 would have reported that the lead replicated on
+   an independent source on the strength of an empty set.** Fixed to return `NOT EVALUABLE` with
+   `fires: null`. **Recorded in `RESULTS.md` §5, not quietly corrected.**
+2. A **truthiness bug**: `(x or 1.0) < ALPHA` with an attainable p-floor of `0.0` evaluates `0.0 or 1.0`
+   to `1.0`, so legs whose strong verdict *was* reachable reported `strong_verdict_reachable: false`. Fixed
+   with an explicit `is not None`.
+3. **THRESHOLD DISCLOSURE EIGHT** — `K-35-A0`'s *"≥ 3 compounds at p < 0.05"* bar is **unreachable in GDSC1
+   by construction** (only 2 adequate TOP1 compounds exist there). Same class of error as night 11's ADD-1.
+   **Left exactly as declared and NOT re-cut**; GDSC1 reported as NOT TESTABLE under it, and the script now
+   prints `n_adequate_class_compounds` and `bar_attainable` so a **gate** failure is distinguishable from a
+   **biological** one.
+
+**No declared threshold was moved in any of these fixes.**
+
+### Verification run tonight (all live, this session)
+
+- **4 `[VERIFY]` PMIDs cleared** via `scripts/pubmed_fetch.py` (exit 0, 4/4 parsed, 0 retraction publication
+  types): **34413129**, **41883956**, **41620417**, **40560936**. **Two attribution corrections owed to
+  night 11** and made in v5 §7.1: (a) 34413129 does **not** say the high-*SLFN11* PDOX was *"rescued by
+  BCL-xL inhibition"* — BCL-xL inhibition increased TAL+IRN sensitivity **in SLFN11-positive resistant
+  tumour cells**; (b) 41883956 — **trabectedin IS named** for the salvage sub-cohort (n = 22); it is the
+  *neoadjuvant* agents that are not.
+- **10 NCTs re-queried live** on `clinicaltrials.gov/api/v2`. **One CHANGED: `NCT06403436` is now COMPLETED
+  (2026-07-06)**, where v4 recorded ACTIVE_NOT_RECRUITING. The other nine are as recorded.
+- ⚠ **Tazemetostat's 2026-03-09 US withdrawal was NOT re-verified** — a regulatory, not registry, fact. It
+  is carried with its original date and **explicitly flagged as not re-verified** in v5 §7.
+- **sha256 computed in-session for all five Sim 35 inputs.** The four shared with Sim 28 **match exactly** —
+  three independent recomputations across three nights now agree.
+- **Grounding: `openmed_ner.py --check` exit 0; `--team v1-lead` over `entities.txt` → exit 0, 123 spans.
+  EVERY named entity was recognised** (*SLFN11*, *MGMT*, *TOP1*, *PARP1*, *CYP3A4*, *CYP2B6*, mitomycin-C,
+  cisplatin, temozolomide, dacarbazine, cyclophosphamide, ifosfamide, camptothecin, talazoparib, olaparib,
+  vorinostat, romidepsin, Ewing sarcoma, CIC-DUX4 sarcoma). **None unrecognised.**
+
+### K1, eleventh night running
+
+**Immune-infiltrate data on the index phenotype does not exist.** Not modelled around, not approximated, not
+substituted. It is stated in `protocol-v5` §3.1 under the heading *"the one thing that has not moved in
+eleven nights"* and it is the reason several immune leads cannot rise however many panels are queried.
+
+### Decisions taken alone (the owner was asleep; nobody could be asked)
+
+1. **No new ADR was minted.** Exercising the ADR-0020 §3 user gate **is the gate working as designed**, not
+   a framework change; the SCOPE-driven revision is governed by **ADR-0028**; era handling by **ADR-0022**.
+   Minting an ADR for any of the three would be ADR inflation — the same reasoning night 11 applied to the
+   pseudocount clarification. **Next ADR number remains 0031.**
+2. **`protocol-v4.md` left untouched** as a preserved Era-A baseline; **`findings-ranking.md` fixed** as a
+   maintained deliverable.
+3. **`L-V4-FHV1` (a) not raised** despite a strong sarcoma result, for the reason given above.
+4. **Sim 35's post-hoc Part G reported as post-hoc**, in both `RESULTS.md` and the register, rather than
+   folded in as if it had been pre-registered.
+
+### What night 13 should do
+
+1. **PRIORITY 2 FIRST: a *NLRC5* perturbation in a sarcoma model.** **Not started tonight, not blocked.**
+   Un-searched: **ENCODE/ReMap perturbation registries, Connectivity Map / LINCS shRNA and overexpression
+   libraries, and Ewing/round-cell CRISPR-screen deposits beyond DepMap.** Eleven nights, five concordant
+   observational datasets, **not one functional test** — it is still the one move that settles the MHC-I
+   thread either way. PRISM and CTRP stay **named blocks** per ADR-0026.
+2. **`L-V4-FHV1` source change: do NOT query another large panel.** GDSC is now searched and recorded as
+   lacking the compounds. What remains is **published PDX / in-vivo pharmacology for melphalan and
+   bendamustine**, and `SLFN11 AND melphalan` / `SLFN11 AND bendamustine` each return **zero** PubMed
+   records, so this may have to be **generated rather than found** — say that if it is true.
+3. **Do NOT keep listing repositories for `L-D1-MHCI-chromatin`.** Night 11's verdict stands and night 12
+   did not touch it: a third independent night needs CIC-DUX4 repressive-mark chromatin outside the one
+   series, **night 8 verified it does not exist**, and that is a **real absence, not a search failure**.
+4. **Do not re-list the two owner decisions.** Both are closed (table at the top of this section).
+5. **Quote the three Sim 35 disclosures** if Sim 35 is cited at all, especially the empty-class false
+   "replicates" verdict.
+
+### Files written tonight
+
+`simulation-output/protocol-v5.md` (new) · `simulation-output/supplementary-pulsed-adjunct/regimen-timing-analysis.md`
+(rewritten) · `sims/35-slfn11-crosslinker-provider-independence/` (new: `run_sim35.py`, `RESULTS.md`,
+`MANIFEST.md`, `entities.txt`, `grounding.tsv`, `run_log.txt`, `sim35_verdict.json`,
+`slfn11_gdsc_rho_by_compound.csv`) · `simulation-output/leads-register.md` (+4 rows, night-12 status block)
+· `simulation-output/findings-ranking.md` (Group N) · `sims/00-INDEX.md` (Sim 35 row) ·
+`handoff/input-triage.md` (night-12 section) · `README.md`, `CLAUDE.md`, `CASE-BASELINE.md` (repointed to
+v5) · `handoff/HANDOFF.md` (this section).
+
+BREAKTHROUGH CANDIDATES: none
+
+---
+
 ## Night 11 — 2026-12-25
 
 **Tonight a route decomposed, a confound that the last night called the single most valuable thing to
@@ -1618,4 +1835,6 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 
 ---
 
-BREAKTHROUGH CANDIDATES: none (night 11, 2026-12-25). Full reasoning at the end of the Night 11 section above. Night 10 (2026-12-25) and night 9 (2026-12-24) were also NONE. Carol applies the bar; this lane does not contact the owner.
+Night 12 (2026-12-25, evening): no row reached high confidence on three or more independent nights; NOT ONE lead's confidence moved in either direction; `L-V4-FHV1` (a) was deliberately not raised; the two `OWNER-READY` rows were not re-run and are unchanged, and `L-W1-K3` is still a negative result and a design constraint. Full reasoning at the end of the Night 12 section above. Nights 11, 10 (both 2026-12-25) and 9 (2026-12-24) were also NONE. Carol applies the bar; this lane does not contact the owner.
+
+BREAKTHROUGH CANDIDATES: none

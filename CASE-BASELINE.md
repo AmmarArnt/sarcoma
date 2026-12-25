@@ -190,7 +190,7 @@ immunological-window argument** and the **§2 CIC-vs-Ewing comparator table** do
 on the refuted C7, the latter on the retracted C8 and on a non-commensurable comparison (RECIST in advanced
 disease vs histologic necrosis in localized bone). Those two stay **forward-lane**.
 
-> **Promotion into a `protocol-vN.md` remains user-gated (ADR-0020) and is not claimed here.**
+> **Promotion into a `protocol-vN.md` was user-gated (ADR-0020). ⚠ The owner LIFTED that gate on 2026-12-25 and `protocol-v5.md` was written against it that night** — not because anything cleared a breakthrough bar, but because `protocol-v4` is misleading and was still the headline document. **The `[VERIFY]` discipline in §2 of ADR-0020 is unaffected and still blocking.**
 
 This does **not** weaken the *case facts* in §2 (those come from the patient record, not the literature) —
 it constrains the *mechanistic interpretation* in §4 and §5a.
@@ -212,7 +212,7 @@ it constrains the *mechanistic interpretation* in §4 and §5a.
 |---|---|
 | What does the chemo response imply, and which immunotherapy vector/timing? | `simulation-output/chemosensitivity-ddr-cellstate-layer.md` (+ `sims/10-chemoresponse-cellstate/`) |
 | **What exactly was corrected on 2026-12-19, and why** | **`simulation-output/era-b-correction-record-2026-12.md`** (+ `sims/13-era-b-posterior-recalibration/`, `simulation-output/era-b-citation-verification-2026-12.md`) |
-| The full ranked hypothesis catalog (Era A — read via §5) | `simulation-output/protocol-v4.md` |
+| The full ranked hypothesis catalog | **`simulation-output/protocol-v5.md`** (2026-12-25, Era B — written against this file). Everything v5 does not touch is still `protocol-v4.md` (Era A — read via §5) |
 | Every finding scored on the three axes | `simulation-output/findings-ranking.md` |
 | Why the framework operates the way it does | `docs/adr/README.md` (ADR-0021, ADR-0022 are the Era-B records) |
 | How sessions and agent teams work | `CLAUDE.md` |

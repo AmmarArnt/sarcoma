@@ -1,0 +1,14 @@
+SLFN11 expression predicts sensitivity to DNA-damaging agents across cancer cell lines.
+Mitomycin-C is a bifunctional interstrand DNA crosslinker.
+Cisplatin and oxaliplatin are platinum DNA crosslinking agents.
+Temozolomide and dacarbazine are monofunctional DNA methylating agents.
+Cyclophosphamide and ifosfamide are oxazaphosphorine prodrugs activated by hepatic CYP3A4 and CYP2B6.
+Camptothecin, topotecan, irinotecan, SN-38 and LMP744 are topoisomerase I inhibitors.
+Doxorubicin, epirubicin, etoposide, teniposide and mitoxantrone act on topoisomerase II.
+Paclitaxel, docetaxel, vinblastine and vinorelbine are microtubule-targeting agents.
+Vorinostat, entinostat, belinostat, panobinostat and romidepsin are histone deacetylase inhibitors.
+MGMT reverses O6-methylguanine lesions produced by monofunctional methylating agents.
+Ewing sarcoma and CIC-DUX4 sarcoma are small round-cell sarcomas.
+Osteosarcoma, rhabdomyosarcoma, liposarcoma, leiomyosarcoma and synovial sarcoma are soft tissue and bone sarcomas.
+TOP1 and TOP2A are topoisomerase genes.
+PARP1 inhibition by talazoparib and olaparib depends on SLFN11 status in some models.

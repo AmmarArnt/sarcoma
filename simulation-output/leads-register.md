@@ -215,6 +215,92 @@ it to be reconstructed.
 | **L-RC-PARP-TOP1** | **PARP and TOP1 inhibitors are the most round-cell-selective compound classes in GDSC** | **11** (2026-12-25) | **0.70, DOWN from 0.75 — no computation changed; a paper did.** Basis: **PMID 34413129** (Mol Cancer Ther 2021) — *SLFN11* IHC in **220 children's tumours**, **90% of Ewing and 100% of DSRCT positive**, and *SLFN11* KO loses talazoparib/irinotecan sensitivity **in vitro and in vivo**. That is the strongest P1 support this lane has seen for the class. **And the same abstract reports NO association with outcome, and a high-*SLFN11* recurrent-Ewing PDOX that FAILED talazoparib + irinotecan, rescued by BCL-xL inhibition.** A positive biomarker that does not predict benefit in the relapsed setting is a caution the row did not previously carry | `Preclinical-Cell` (GDSC) + `Preclinical-Animal` `[VERIFY]` (the PDOX result is abstract-sourced) | **YES — data type** (published in vivo pharmacology rather than cell-line screens). Literature, not a new computation | ranking does not reproduce, or negative-control classes correlate as strongly — neither fired (nights 8–10) | `EXPLORING`, down-rated on the caution and **not** on the arithmetic. ⚠ **All four new PMIDs tonight are abstract-sourced and carry `[VERIFY]`; none may enter a protocol version until read against a live full source (ADR-0020).** Also new tonight and relevant to the lane rather than this row: **41883956** (*SLFN11* IHC in 242 STS, neoadjuvant ρ = 0.73, p = 0.016 — **agents not named in the abstract**, P2), **41620417** (*SLFN11* loss → *GPD2* → glycerophospholipid synthesis; FSG67 restores SN-38 sensitivity, P1), **40560936** (ATR inhibition + lurbinectedin in STS, P2) |
 | **L-RC-PSEUDOCOUNT** | **A pseudocount is part of a contrast statistic, and this lane did not treat it as a declarable free choice** | **11** (2026-12-25) | **0.95 that the reconciliation is right — a methodology constraint, not a biological lead.** Basis: Sim 29 (night 10) used pseudocount **+1**; Sim 32 (tonight) **declared +0.5**. The same gene in the same comparison therefore reads ***ENPP3* −6.673 vs −7.419 (0.746 apart)** and *ENPP1* **−5.004 vs −5.050** (0.046). Confirmed arithmetically: the divergence scales with how close the suppressed group sits to zero, so it is **largest exactly where this lane makes its branch-absence claims** | — (no tier: no biological claim) | **YES — assumption** (an explicit enumeration of a choice both nights left implicit) | — (not a lead; it is a constraint on how rows are written) | `EXPLORING` as a constraint. **ADR-0030 §1 already covers this — a pseudocount IS part of the contrast statistic — but nobody in this lane thought a pseudocount counted as a "name".** Decision taken tonight with no one available to consult, and recorded as a decision: **handled as a one-line clarification to this file's §0 and to `CLAUDE.md` §4, NOT as a new ADR**, to avoid ADR inflation for something an existing ADR already governs. ⚠ **No night-10 figure is retracted.** Both are correct computations of **different quantities**, exactly as ADR-0030 requires them to be read |
 
+| Lead | Claim | Night | Confidence + basis | Tier | Independent of prior night? | Kill criterion | Status |
+|---|---|---|---|---|---|---|---|
+| **L-V4-FHV1** | **FH-V.1 — *SLFN11* predicts sensitivity to ALKYLATORS** | **12** (2026-12-25) | **(a) 0.80, UNCHANGED — and the reason it did not move is the result.** Priority 1 (change the SOURCE) was executed on **GDSC 8.5 (Sanger/MGH) × DepMap 24Q4 (Broad)**, 888 lines, which is independent of CellMiner/NCI-60 on **provider, panel, assay and expression source**. **The positive control replicated emphatically: K-35-A0 PASSES in GDSC2**, TOP1 class median rho **+0.4852**, 3/3 adequate compounds at p < 1 × 10⁻²⁷ (camptothecin +0.4852, topotecan +0.5111, LMP744 +0.4411). **But the INDEX class could barely be tested: GDSC 8.5 contains exactly ONE adequately-screened interstrand crosslinker** (mitomycin-C, **+0.3128 raw / +0.2345 residualised**, p = 2.9 × 10⁻¹⁶ / 1.4 × 10⁻⁹ vs a negative-control band of 0.0795 / 0.0606) — **and it is in GDSC1, the arm whose gate FAILED.** **K-35-B1 is `NOT EVALUABLE` in GDSC2 (zero adequate crosslinkers)**. **(b) 0.10, unchanged. (c) ifosfamide: still no confidence assignable, ninth night** | (a) `Preclinical-Cell` (888-line pharmacogenomics) · (b) `Preclinical-Cell` · (c) — | **YES on every axis the register named — provider, panel, assay, expression source.** ⚠ **But the axis that matters for arm (a) is the COMPOUND SET, and GDSC does not have it:** melphalan, bendamustine, chlorambucil, carmustine, thiotepa, mechlorethamine, uracil mustard, procarbazine, streptozocin and ifosfamide are **ALL ABSENT from GDSC release 8.5** | no alkylator association while the assays have adequate dynamic range — **the adequacy condition failed for the class: one compound is not a class** | `EXPLORING`, **NOT raised and NOT lowered.** ⚠ **The hard bound is ADDRESSED, not removed: this run has 35 sarcoma-lineage lines (25–28 screened per compound) where NCI-60 has ZERO, and the TOP1 association is STRONGER in them — rho_sarcoma +0.7838, 3/3 significant; mitomycin-C +0.6300, p = 7.4 × 10⁻⁴.** The sentence *"never measured in a sarcoma line"* is retired. ⚠ **But it is a SUBSET of the same screen, not a replication cohort; mostly osteosarcoma/rhabdomyosarcoma/liposarcoma — P2 at best under ADR-0029 — with exactly ONE CIC-DUX4 line, which cannot be split.** ⚠ **The CD44-persister caveat applies in full** |
+| **L-V4-FHV1-CONFOUND-SOURCE** | **The general-drug-sensitivity confound that night 11 reported "does not exist" is a property of NCI-60, not of *SLFN11*** | **12** (2026-12-25) | **0.90 that the measurement is right — a methodology constraint, not a biological lead.** Basis: Spearman(*SLFN11*, per-line general drug sensitivity) reads **+0.1688 (mean) / +0.1628 (median), p = 5.9 × 10⁻⁶ / 1.3 × 10⁻⁵** in GDSC1 (n = 713) and **+0.1560 / +0.1598, p = 2.8 × 10⁻⁵ / 1.8 × 10⁻⁵** in GDSC2 (n = 714) — against night 11's **−0.0073 / +0.0080, p ≈ 0.95** in NCI-60 (n = 60). **Two panels, same quantity, opposite answers.** ⚠ **POST-HOC and NOT pre-registered** — added after the first execution because the negative controls moved from +0.12 raw to ≈ −0.01 residualised, the reverse of NCI-60 | — (no tier: no biological claim) | **YES — data** (a second panel for a quantity measured on only one) | — (not a lead; a constraint on how the rows above are written) | `EXPLORING` as a constraint. **The correction to carry: night 11's "the confound DOES NOT EXIST" must be written "the confound does not exist IN NCI-60."** ⚠ **It does NOT refute the association** — that survives residualisation in both GDSC arms, and GDSC2's TOP1 class actually **rises** (+0.4852 → +0.5302). What it removes is the framing that the confound is a non-issue. ⚠ **And it inverts which statistic is misleading: on GDSC the RAW statistic is, with the tubulin negative controls at +0.1240 raw (several at p < 0.05) and −0.0073 residualised** |
+| **L-RC-ALKYLATOR-CROSSLINK** | **FH-N10.1 — *SLFN11* sensitisation tracks INTERSTRAND-CROSSLINKING capacity, not alkylation per se** | **12** (2026-12-25) | **0.30, unchanged for the second consecutive night — and this time because the falsifier is NOT RUNNABLE on the new source either.** **K-35-C1 is `NOT EVALUABLE` in both GDSC arms:** the monofunctional methylators sit at **0.966–0.997 (temozolomide) and 0.997 (dacarbazine)** above max concentration, and the crosslinker side is empty in GDSC2. Night 10 asked for this partition in an independent resource; night 11 could only attempt it inside CellMiner (undecided by 0.0037); **night 12 establishes that GDSC cannot run it. Two resources, two different reasons, no answer** | `Mechanistic` / `Theoretical` | **YES — data** (a second resource), **and the finding is about the resource** | partition by functionality in an independent resource — **the resource cannot support the partition** | `EXPLORING`, forward lane only. **Nothing moved it in either direction and it must not be written as if something did.** ⚠ The named route left is **published compound-activity data outside the two big panels**, not another panel query |
+| **L-RC-PRODRUG-ARTEFACT** | **A compound that cannot be activated in a plate still returns a significant rho — which bounds what any single significant rho in these panels is worth** | **12** (2026-12-25) | **0.90.** Basis: **K-35-F1** — cyclophosphamide reads `frac_above_max_conc` = **1.000** (100% of lines never reach IC50, reproducing night 4 and night 9 exactly) **and still returns rho +0.1593 at p = 2.2 × 10⁻⁵** across 705 lines. Night 4 found the same thing on an **AUC** statistic (q = 1.7 × 10⁻⁴); this is a **rank** statistic, a different arm and a different expression source | `Preclinical-Cell` / `Established` (the prodrug pharmacology explaining it) | **YES — method** (rank vs AUC) **and data** (GDSC2 + DepMap vs night 4's) | — (a control, one-directional by construction: it can only cast doubt on a run, never support a lead) | `EXPLORING` as a constraint. **This is why the adequacy gate is evaluated FIRST and not alongside.** It also converges with the revised `regimen-timing-analysis.md` §1.1 from the other direction: **no plate has hepatic CYP activation**, so a correlation computed on an oxazaphosphorine's extrapolated fit is curve-fitting, not biology |
+
+> ### Night-12 status (2026-12-25, evening) — read before quoting any row in this file
+>
+> **One sim (35), four register rows, NO kills, NO promotions, NO new ADR, and NOTHING SENT TO THE
+> OWNER.** The two `OWNER-READY` rows — `L-W1-K3` and `L-V34-HLAB` — were **not re-run and are
+> unchanged**. **No lead's confidence moved in either direction**, which on this night is the honest
+> report rather than a quiet one. Night 12 first executed the **two owner decisions** this lane has
+> carried since night 7 and correctly refused to make for itself. **Both are now CLOSED and night 13
+> must not re-list them as outstanding.**
+>
+> **1. `protocol-v5` is WRITTEN (`simulation-output/protocol-v5.md`).** The ADR-0020 §3 user gate
+> was lifted by the owner. v5 is **incremental over v4**, preserves baselines v1–v4 unrewritten
+> (ADR-0022), and states up front exactly what changed **including everything weaker or retracted**.
+> **It exists because v4 is misleading, NOT because anything cleared a breakthrough bar — nothing
+> has, and v5 says so in its first paragraph.**
+>
+> **⚠ What v5 quotes from this file, and the ceiling it was held to.** Every row entered **at its
+> current confidence and no higher**: `L-D1-MHCI` 0.90 at **two** nights; `L-RC-ENPP3` as
+> **Ewing-selective** with its D1 arm **dead**; `L-V4-FHV1` (a) 0.80 on **one** independent night
+> from a panel with **no sarcoma line of any kind**; `L-D1-CAUSAL` 0.45 with its **three
+> non-optional cautions**; `L-D1-MHCI-chromatin` 0.55 and **structurally possibly un-promotable**;
+> `L-V34-NLRC5` 0.60 after two backwards nights. **The two `OWNER-READY` rows are reproduced with
+> all six of their mandatory cautions, and `L-W1-K3` is stated as a NEGATIVE RESULT AND A DESIGN
+> CONSTRAINT in the first sentence of its section**, as ADR-0026 requires.
+>
+> **2. `supplementary-pulsed-adjunct/regimen-timing-analysis.md` is REVISED to disease level, not
+> retracted** — the owner's choice, against the recommendation to retract, accepting that it may end
+> up thin. **It is thinner, and the document says so plainly rather than padding.** The CYP3A4
+> pharmacology is kept; **every reference to an individual is removed, not softened.**
+>
+> **⚠ TWO ATTRIBUTION CORRECTIONS OWED TO NIGHT 11, found by clearing its `[VERIFY]` tags against
+> live NCBI (2026-12-25).** All four night-11 PMIDs resolve, carry no retraction publication type,
+> and support what was attributed to them — with two exceptions that must be carried:
+> - **PMID 34413129:** night 11 wrote that the high-*SLFN11* recurrent-Ewing PDOX was *"rescued by
+>   BCL-xL inhibition"*. The abstract says BCL-xL inhibition increased TAL + IRN sensitivity **in
+>   *SLFN11*-positive resistant tumour cells** — **it does not say the PDOX itself was rescued.**
+> - **PMID 41883956:** night 11 wrote *"agents not named in the abstract"*. **Trabectedin IS named**
+>   for the salvage sub-cohort (n = 22); the **neoadjuvant** agents are not.
+>
+> **What the clearance does and does not do:** full text was **not** read. It clears claims wholly
+> contained in the abstract (ADR-0020 §2) and **nothing more** — any claim needing a figure, a
+> methods detail or a supplement stays `[VERIFY]` and none was made.
+>
+> **A decision taken with nobody available to consult, and recorded as a decision: NO new ADR was
+> minted tonight.** Exercising the ADR-0020 §3 user gate is the gate **working as designed**, not a
+> framework change; the SCOPE-driven revision is governed by **ADR-0028**; the era handling by
+> **ADR-0022**. Minting an ADR for any of the three would be ADR inflation, the same reasoning
+> night 11 applied to the pseudocount clarification.
+>
+> **PRIORITY 1 WAS EXECUTED (Sim 35) AND IS PARTLY MET — the part that was met is not the part the
+> lead needed most.** The source change itself worked: GDSC 8.5 × DepMap 24Q4 is independent of
+> CellMiner/NCI-60 on **provider, panel, assay and expression source**, and the **TOP1 positive
+> control replicated emphatically** (+0.4852, 3/3 at p < 1 × 10⁻²⁷) — **including, for the first time
+> in this lane's history, in SARCOMA LINES, where it is stronger** (rho_sarcoma +0.7838, 3/3
+> significant across 25–28 lines; NCI-60 has zero sarcoma lines). **But the index class could barely
+> be tested: GDSC release 8.5 contains exactly ONE adequately-screened interstrand crosslinker, and
+> it sits in the arm whose positive-control gate failed.** **So arm (a) does NOT get a second
+> independent night from this run and was deliberately not raised.**
+>
+> **⚠ THREE THINGS FROM SIM 35 THAT THE NEXT NIGHT MUST NOT GET WRONG.**
+> 1. **Night 11's "the confound does not exist" is SOURCE-SPECIFIC.** It does not exist in NCI-60
+>    (−0.0073 / +0.0080, p ≈ 0.95, n = 60); **it does exist in GDSC (+0.16 / +0.17, p ≈ 10⁻⁵,
+>    n ≈ 714).** Write it as *"does not exist in NCI-60"*. The association survives residualisation
+>    in both panels, so this deflates the framing and not the finding.
+> 2. **Sim 35's first execution emitted TWO FALSE "does NOT fire" verdicts**, from an empty class
+>    read as a pass (`NaN <= band` is `False`) and a Python truthiness bug (`0.0 or 1.0` → 1.0).
+>    **Both are recorded in `RESULTS.md` §5 rather than quietly corrected, because a false "does not
+>    fire" is the most dangerous output this lane can emit.** No declared threshold was moved.
+> 3. **Threshold disclosure number EIGHT: `K-35-A0`'s "≥ 3 compounds at p < 0.05" was UNREACHABLE in
+>    GDSC1 by construction** — only 2 adequate TOP1 compounds exist there. **Reported as declared and
+>    NOT re-cut**; the script now also prints `bar_attainable` so the nature of a gate failure is
+>    distinguishable from a biological one. **Same class of error as night 11's ADD-1.**
+>
+> **PRIORITY 2 WAS NOT STARTED.** A ***NLRC5* perturbation in a sarcoma model** — ENCODE/ReMap
+> perturbation registries, Connectivity Map / LINCS, and non-DepMap Ewing/round-cell CRISPR deposits
+> remain **unsearched**. It is **not blocked** and it is the first thing night 13 should do.
+>
+> **K1, for the ELEVENTH consecutive night: immune-infiltrate data on the index phenotype does not
+> exist.** Not "has not been found" — does not exist. **Nothing was modelled around it.**
+
 > ### Night-11 status (2026-12-25) — read before quoting any row above
 >
 > **Three sims (32, 33, 34), eleven register rows, three kills, one partial reversal of a kill,
@@ -272,7 +358,8 @@ it to be reconstructed.
 >
 > **`protocol-v5` remains gated and unwritten (ADR-0020), and SIX nights of results now sit
 > outside any protocol version** — nights 6–11. What is specifically waiting on it is listed in
-> tonight's `handoff/HANDOFF.md`.
+> tonight's `handoff/HANDOFF.md`. **⚠ SUPERSEDED on night 12 — see the night-12 block, which precedes the
+> night-11 block above; the gate was lifted and `protocol-v5.md` was written.**
 
 > ### Night-10 status (2026-12-25) — read before quoting any row above
 >
