@@ -1,0 +1,696 @@
+{
+  "sim": 30,
+  "night": 10,
+  "date": "2026-12-25",
+  "criteria": {
+    "K-30-A0": {
+      "statement": "cached inputs load and both SLFN11 round-cell medians night 9 reconciled are reproduced",
+      "slfn11_median_expression_lines": 6.4835,
+      "n": 27,
+      "slfn11_median_sanger_subset": 6.4578,
+      "n_sanger": 11,
+      "outcome": "PASSES"
+    },
+    "K-30-B1": {
+      "statement": "no combination of the three estimator choices reproduces all four of night 8's deltas within +/-0.02",
+      "grid": [
+        {
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": true,
+          "deltas": {
+            "GDSC1_Talazoparib": -1.8851,
+            "GDSC2_Talazoparib": -1.498,
+            "GDSC1_Olaparib": -1.3078,
+            "GDSC2_Olaparib": -1.465
+          },
+          "cells_matching": 4,
+          "matches_all_four": true
+        },
+        {
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": false,
+          "deltas": {
+            "GDSC1_Talazoparib": -1.8851,
+            "GDSC2_Talazoparib": -1.498,
+            "GDSC1_Olaparib": -1.3078,
+            "GDSC2_Olaparib": -1.465
+          },
+          "cells_matching": 4,
+          "matches_all_four": true
+        },
+        {
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": true,
+          "deltas": {
+            "GDSC1_Talazoparib": -1.4583,
+            "GDSC2_Talazoparib": -1.4438,
+            "GDSC1_Olaparib": -1.1282,
+            "GDSC2_Olaparib": -1.3582
+          },
+          "cells_matching": 0,
+          "matches_all_four": false
+        },
+        {
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": false,
+          "deltas": {
+            "GDSC1_Talazoparib": -1.4583,
+            "GDSC2_Talazoparib": -1.4438,
+            "GDSC1_Olaparib": -1.1282,
+            "GDSC2_Olaparib": -1.3582
+          },
+          "cells_matching": 0,
+          "matches_all_four": false
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": true,
+          "deltas": {
+            "GDSC1_Talazoparib": -2.0108,
+            "GDSC2_Talazoparib": -1.513,
+            "GDSC1_Olaparib": -1.356,
+            "GDSC2_Olaparib": -1.5076
+          },
+          "cells_matching": 1,
+          "matches_all_four": false
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": false,
+          "deltas": {
+            "GDSC1_Talazoparib": -2.0108,
+            "GDSC2_Talazoparib": -1.513,
+            "GDSC1_Olaparib": -1.356,
+            "GDSC2_Olaparib": -1.5076
+          },
+          "cells_matching": 1,
+          "matches_all_four": false
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": true,
+          "deltas": {
+            "GDSC1_Talazoparib": -1.5135,
+            "GDSC2_Talazoparib": -1.4798,
+            "GDSC1_Olaparib": -1.1837,
+            "GDSC2_Olaparib": -1.3942
+          },
+          "cells_matching": 0,
+          "matches_all_four": false
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": false,
+          "deltas": {
+            "GDSC1_Talazoparib": -1.5135,
+            "GDSC2_Talazoparib": -1.4798,
+            "GDSC1_Olaparib": -1.1837,
+            "GDSC2_Olaparib": -1.3942
+          },
+          "cells_matching": 0,
+          "matches_all_four": false
+        }
+      ],
+      "n_exact_matches": 2,
+      "n_partial_matches": 2,
+      "outcome": "does not fire"
+    },
+    "K-30-B2": {
+      "statement": "a combination counts only if it matches all four cells",
+      "partial_matches": [
+        {
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": true,
+          "cells_matching": 1
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": false,
+          "cells_matching": 1
+        }
+      ],
+      "outcome": "applied"
+    },
+    "K-30-C1": {
+      "statement": "top-5 selectivity identity changes, or daporinad's rank moves more than one decile, between estimators",
+      "rows": [
+        {
+          "arm": "GDSC1",
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": true,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "PARP_9482",
+            "SB52334",
+            "Linsitinib",
+            "Olaparib"
+          ],
+          "daporinad_rank": 33,
+          "daporinad_decile": 1
+        },
+        {
+          "arm": "GDSC1",
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": false,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "PARP_9482",
+            "SB52334",
+            "Linsitinib",
+            "Olaparib"
+          ],
+          "daporinad_rank": 33,
+          "daporinad_decile": 1
+        },
+        {
+          "arm": "GDSC1",
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": true,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "SB52334",
+            "Olaparib",
+            "Linsitinib",
+            "Rucaparib"
+          ],
+          "daporinad_rank": 37,
+          "daporinad_decile": 1
+        },
+        {
+          "arm": "GDSC1",
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": false,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "SB52334",
+            "Olaparib",
+            "Linsitinib",
+            "Rucaparib"
+          ],
+          "daporinad_rank": 37,
+          "daporinad_decile": 1
+        },
+        {
+          "arm": "GDSC1",
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": true,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "PARP_9482",
+            "SB52334",
+            "Linsitinib",
+            "PARP_0108"
+          ],
+          "daporinad_rank": 38,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC1",
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": false,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "PARP_9482",
+            "SB52334",
+            "Linsitinib",
+            "PARP_0108"
+          ],
+          "daporinad_rank": 38,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC1",
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": true,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "SB52334",
+            "Olaparib",
+            "Rucaparib",
+            "Linsitinib"
+          ],
+          "daporinad_rank": 36,
+          "daporinad_decile": 1
+        },
+        {
+          "arm": "GDSC1",
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": false,
+          "n_compounds": 375,
+          "top5": [
+            "Talazoparib",
+            "SB52334",
+            "Olaparib",
+            "Rucaparib",
+            "Linsitinib"
+          ],
+          "daporinad_rank": 36,
+          "daporinad_decile": 1
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": true,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Linsitinib",
+            "Schweinfurthin A"
+          ],
+          "daporinad_rank": 47,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": false,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Linsitinib",
+            "Schweinfurthin A"
+          ],
+          "daporinad_rank": 47,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": true,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Schweinfurthin A",
+            "Irinotecan"
+          ],
+          "daporinad_rank": 43,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": false,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Schweinfurthin A",
+            "Irinotecan"
+          ],
+          "daporinad_rank": 43,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": true,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Linsitinib",
+            "Schweinfurthin A"
+          ],
+          "daporinad_rank": 47,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": false,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Linsitinib",
+            "Schweinfurthin A"
+          ],
+          "daporinad_rank": 47,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": true,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Schweinfurthin A",
+            "Irinotecan"
+          ],
+          "daporinad_rank": 40,
+          "daporinad_decile": 2
+        },
+        {
+          "arm": "GDSC2",
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": false,
+          "n_compounds": 286,
+          "top5": [
+            "Talazoparib",
+            "Olaparib",
+            "Niraparib",
+            "Schweinfurthin A",
+            "Irinotecan"
+          ],
+          "daporinad_rank": 40,
+          "daporinad_decile": 2
+        }
+      ],
+      "top5_identity_constant": false,
+      "daporinad_decile_spread": {
+        "GDSC1": [
+          1,
+          2
+        ],
+        "GDSC2": [
+          2,
+          2
+        ]
+      },
+      "outcome": "FIRES"
+    },
+    "K-30-D1": {
+      "statement": "night 9's K-28-E1 TE441T direction is an estimator artefact",
+      "rows": [
+        {
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": true,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4313,
+              "ewing_ref": -1.4559,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.4689,
+              "ewing_ref": -1.459,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6157,
+              "ewing_ref": -1.3612,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.5775,
+              "ewing_ref": -1.0576,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2363,
+              "ewing_ref": -1.0775,
+              "te441t_less_sensitive": true
+            }
+          }
+        },
+        {
+          "gen_sens": "median",
+          "contrast": "median",
+          "dropna": false,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4313,
+              "ewing_ref": -1.4559,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.4689,
+              "ewing_ref": -1.459,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6157,
+              "ewing_ref": -1.3612,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.5775,
+              "ewing_ref": -1.0576,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2363,
+              "ewing_ref": -1.0775,
+              "te441t_less_sensitive": true
+            }
+          }
+        },
+        {
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": true,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4313,
+              "ewing_ref": -1.487,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.4689,
+              "ewing_ref": -1.3937,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6157,
+              "ewing_ref": -1.2907,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.5775,
+              "ewing_ref": -1.1376,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2363,
+              "ewing_ref": -0.8037,
+              "te441t_less_sensitive": true
+            }
+          }
+        },
+        {
+          "gen_sens": "median",
+          "contrast": "mean",
+          "dropna": false,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4313,
+              "ewing_ref": -1.487,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.4689,
+              "ewing_ref": -1.3937,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6157,
+              "ewing_ref": -1.2907,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.5775,
+              "ewing_ref": -1.1376,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2363,
+              "ewing_ref": -0.8037,
+              "te441t_less_sensitive": true
+            }
+          }
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": true,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4684,
+              "ewing_ref": -1.4097,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.506,
+              "ewing_ref": -1.4775,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6529,
+              "ewing_ref": -1.3292,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.6146,
+              "ewing_ref": -1.1123,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2735,
+              "ewing_ref": -1.1014,
+              "te441t_less_sensitive": true
+            }
+          }
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "median",
+          "dropna": false,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4684,
+              "ewing_ref": -1.4097,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.506,
+              "ewing_ref": -1.4775,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6529,
+              "ewing_ref": -1.3292,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.6146,
+              "ewing_ref": -1.1123,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2735,
+              "ewing_ref": -1.1014,
+              "te441t_less_sensitive": true
+            }
+          }
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": true,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4684,
+              "ewing_ref": -1.4818,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.506,
+              "ewing_ref": -1.3885,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6529,
+              "ewing_ref": -1.284,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.6146,
+              "ewing_ref": -1.1324,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2735,
+              "ewing_ref": -0.7985,
+              "te441t_less_sensitive": true
+            }
+          }
+        },
+        {
+          "gen_sens": "mean",
+          "contrast": "mean",
+          "dropna": false,
+          "less_sensitive": 5,
+          "tested": 5,
+          "detail": {
+            "GDSC2_Talazoparib": {
+              "te441t_z_resid": -0.4684,
+              "ewing_ref": -1.4818,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Olaparib": {
+              "te441t_z_resid": -0.506,
+              "ewing_ref": -1.3885,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Niraparib": {
+              "te441t_z_resid": -0.6529,
+              "ewing_ref": -1.284,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_Irinotecan": {
+              "te441t_z_resid": -0.6146,
+              "ewing_ref": -1.1324,
+              "te441t_less_sensitive": true
+            },
+            "GDSC2_SN-38": {
+              "te441t_z_resid": -0.2735,
+              "ewing_ref": -0.7985,
+              "te441t_less_sensitive": true
+            }
+          }
+        }
+      ],
+      "outcome": "does not fire"
+    }
+  }
+}

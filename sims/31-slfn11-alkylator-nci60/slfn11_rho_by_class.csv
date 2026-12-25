@@ -1,0 +1,107 @@
+class,nsc,drug,moa,status,rho,p,n_lines
+TOP1,94600,Camptothecin,TOP1,Clinical trial,0.6821,1.97e-09,60
+TOP1,609699,Topotecan hydrochloride,TOP1,FDA approved,0.6718,4.19e-09,60
+TOP1,673596,SN 38,TOP1,Clinical trial,0.6593,1.02e-08,60
+TOP1,100880,"21, monosodium salt 20(S)-Camptothecin sodium salt",TOP1,Clinical trial,0.6455,2.58e-08,60
+TOP1,603071,9-AMINO-20-(S)-camptothecin,TOP1,Clinical trial,0.6331,5.7e-08,60
+TOP1,759263,Topotecan hydrochloride,TOP1,FDA approved,0.6307,8.58e-08,59
+TOP1,629971,9-Amino-20-camptothecin,TOP1,Clinical trial,0.6257,8.99e-08,60
+TOP1,759878,Irinotecan hydrochloride,TOP1,FDA approved,0.6139,2.34e-07,59
+TOP1,107124,Hydroxycamptothecin,TOP1,Clinical trial,0.6027,3.49e-07,60
+TOP1,768112,Genz-644282,TOP1,Clinical trial,0.5753,2.85e-06,57
+TOP1,728073,Irinotecan,TOP1,FDA approved,0.5659,6.7e-06,55
+TOP1,706744,LMP-744 hydrochloride,TOP1,Clinical trial,0.5301,1.32e-05,60
+TOP1,616348,Irinotecan HCL,TOP1,FDA approved,0.4687,0.000159,60
+TOP1,725776,Indimitecan Hydrochloride,TOP1,Clinical trial,0.4584,0.000296,58
+TOP1,708298,Ar-67,TOP1,Clinical trial,0.3871,0.00225,60
+TOP1,710270,Cositecan,TOP1,Clinical trial,0.311,0.0165,59
+TOP1,359079,Rebeccamycin,TOP1,Clinical trial,0.2774,0.0319,60
+TOP2,279836,Mitoxantrone,TOP2,FDA approved,0.564,2.7e-06,60
+TOP2,249992,M-Amsa,TOP2,Clinical trial,0.5367,9.83e-06,60
+TOP2,122819,Teniposide,TOP2,FDA approved,0.5319,1.22e-05,60
+TOP2,154948,Amsacrine mesylate,TOP2,Clinical trial,0.531,2.15e-05,57
+TOP2,301739,Refador,TOP2,FDA approved,0.5275,1.48e-05,60
+TOP2,141540,Etoposide,TOP2,FDA approved,0.5001,4.73e-05,60
+TOP2,758667,Teniposide [usan],TOP2,FDA approved,0.4851,9.87e-05,59
+TOP2,141549,Amsacrine Hydrochloride,TOP2,Clinical trial,0.4563,0.000281,59
+TOP2,156303,Amsacrine mesylate,TOP2,Clinical trial,0.4497,0.000352,59
+TOP2,758255,Teniposide,TOP2,FDA approved,0.4385,0.000513,59
+TOP2,760764,Vosaroxin,TOP2,Clinical trial,0.4303,0.00067,59
+TOP2,246131,Valrubicin,TOP2,FDA approved,0.428,0.000805,58
+TOP2,757804,Etoposide,TOP2,FDA approved,0.4197,0.000937,59
+TOP2,83142,Antibiotics from Streptomyces coeruleorubidus,TOP2,FDA approved,0.3495,0.0062,60
+TOP2,759155,Doxorubicin,TOP2,FDA approved,0.3255,0.0119,59
+TOP2,256439,Idarubicin hydrochloride,TOP2,FDA approved,0.3229,0.0118,60
+TOP2,82151,Daunorubicin hydrochloride,TOP2,FDA approved,0.2795,0.0306,60
+TOP2,256942,Epirubicin HCL,TOP2,FDA approved,0.2702,0.0421,57
+TOP2,759195,Epirubicin hydrochloride,TOP2,FDA approved,0.2359,0.0721,59
+TOP2,123127,Doxorubicin hydrochloride,TOP2,FDA approved,0.2164,0.0968,60
+TOP2,756717,Daunorubicin,TOP2,FDA approved,0.2144,0.103,59
+TOP2,784722,Aldoxorubicin,TOP2,Clinical trial,0.1979,0.133,59
+TOP2,758251,Amonafide,TOP2,Clinical trial,0.0562,0.673,59
+TOP2,308847,Amonafide,TOP2,Clinical trial,0.0197,0.882,59
+TOP2,337766,Bisantrene hydrochloride,TOP2,Clinical trial,0.0029,0.983,60
+TOP2,208734,Aclacinomycin A,TOP2,Clinical trial,-0.0215,0.872,59
+AlkAg_direct,34462,Uracil mustard,A7|AlkAg,FDA approved,0.6752,3.27e-09,60
+AlkAg_direct,6396,Thiotepa,A7|AlkAg,FDA approved,0.6573,1.16e-08,60
+AlkAg_direct,3088,Chlorambucil,A7|AlkAg,FDA approved,0.6561,1.27e-08,60
+AlkAg_direct,8806,Melphalan,A7|AlkAg,FDA approved,0.5942,5.6e-07,60
+AlkAg_direct,25154,Pipobroman,A7|AlkAg,FDA approved,0.5148,2.57e-05,60
+AlkAg_direct,757098,Melphalan,A7|AlkAg,FDA approved,0.5103,6.88e-05,55
+AlkAg_direct,26980,Mitomycin,A2|AlkAg,FDA approved,0.4463,0.000352,60
+AlkAg_direct,138783,Bendamustine Hydrochloride,A2|A6|AlkAg,FDA approved,0.4283,0.0011,55
+AlkAg_direct,755880,Mitomycin,A2|AlkAg,FDA approved,0.3972,0.00184,59
+AlkAg_direct,56410,Porfiromycin,A7|AlkAg,Clinical trial,0.3804,0.00272,60
+AlkAg_direct,762,Nitrogen mustard hydrochloride,A7|AlkAg,FDA approved,0.2954,0.0219,60
+AlkAg_direct,77213,Procarbazine hydrochloride,A7|AlkAg,FDA approved,0.2838,0.0532,47
+AlkAg_direct,757087,Mechlorethamine,A7|AlkAg,FDA approved,0.2707,0.0399,58
+AlkAg_direct,85998,Streptozocin,A7|AlkAg,FDA approved,0.2639,0.067,49
+AlkAg_direct,409962,Carmustine,A7|AlkAg,FDA approved,0.2248,0.0841,60
+AlkAg_direct,79037,Lomustine,A6|AlkAg,FDA approved,0.212,0.107,59
+AlkAg_direct,45388,Dacarbazine,A7|AlkAg,FDA approved,0.1284,0.328,60
+AlkAg_direct,702294,Estramustine disodium phosphate,A7|TUBB|AlkAg,FDA approved,0.0554,0.7,51
+AlkAg_direct,683863,Irofulven,Apo|AlkAg|RDI,Clinical trial,-0.0258,0.847,58
+AlkAg_direct,89201,Estramustine,A7|TUBB|AlkAg,FDA approved,-0.0833,0.53,59
+AlkAg_direct,38721,Mitotane,A7|Ho|AlkAg|anti-Ho|CYP11A1,FDA approved,-0.232,0.121,46
+platinum,119875,Cisplatin,A7|AlkAg,FDA approved,0.5454,6.59e-06,60
+platinum,241240,Carboplatin,A7|AlkAg,FDA approved,0.5123,2.86e-05,60
+platinum,266046,Oxaliplatin,A7|AlkAg,FDA approved,0.0457,0.753,50
+neg_TUBB,758773,Verubulin,TUBB|Tu-frag,Clinical trial,0.2804,0.033,58
+neg_TUBB,758489,Indibulin,TUBB|Tu-frag|PK:PTK,Clinical trial,0.0615,0.659,54
+neg_TUBB,684363,Epothilone B,TUBB|Tu-stab,Clinical trial,0.0459,0.737,56
+neg_TUBB,759174,Vincristine sulfate,TUBB|Tu-frag,FDA approved,-0.0112,0.934,57
+neg_TUBB,759850,Docetaxel,TUBB|Tu-stab,FDA approved,-0.0361,0.79,57
+neg_TUBB,757384,Vinblastine sulfate,TUBB|Tu-frag,FDA approved,-0.045,0.742,56
+neg_TUBB,609395,Halichondrin B,TUBB,Clinical trial,-0.0479,0.719,59
+neg_TUBB,109874,Carbendazim,TUBB,Clinical trial,-0.0512,0.7,59
+neg_TUBB,67574,Vincristine sulfate,TUBB|Tu-frag,FDA approved,-0.0736,0.583,58
+neg_TUBB,756702,Colchicine,TUBB,FDA approved,-0.0813,0.544,58
+neg_TUBB,758488,Lexibulin,TUBB|Tu-frag|Tu-stab,Clinical trial,-0.0898,0.503,58
+neg_TUBB,778448,Ombrabulin,TUBB|Tu-frag,Clinical trial,-0.1247,0.364,55
+neg_TUBB,608210,Vinorelbine tartrate,TUBB|Tu-frag,FDA approved,-0.1284,0.341,57
+neg_TUBB,760087,Alocrest,TUBB|Tu-frag,FDA approved,-0.1827,0.174,57
+neg_TUBB,757,Colchicine,TUBB,FDA approved,-0.2202,0.117,52
+neg_TUBB,707389,Eribulin mesylate,TUBB,FDA approved,-0.2218,0.0885,60
+neg_TUBB,755386,Ispinesib,TUBB|CC|CDH16|KIF11|Kinesin|PK:YK,Clinical trial,-0.2306,0.0844,57
+neg_TUBB,789722,Litronesib,TUBB|CDH16|KIF11,Clinical trial,-0.2345,0.0739,59
+neg_TUBB,628503,Docetaxel,TUBB|Tu-stab,FDA approved,-0.237,0.105,48
+neg_TUBB,49842,Vinblastine sulfate,TUBB|Tu-frag,FDA approved,-0.2512,0.0528,60
+neg_TUBB,376128,Dolastatin 10,TUBB,Clinical trial,-0.2522,0.0773,50
+neg_TUBB,747973,Ixabepilone,TUBB|Tu-stab,FDA approved,-0.264,0.0561,53
+neg_TUBB,758645,Paclitaxel,TUBB|Tu-stab,FDA approved,-0.2719,0.0408,57
+neg_TUBB,125973,Paclitaxel,TUBB|Tu-stab,FDA approved,-0.2735,0.0345,60
+neg_HDAC,759852,Vorinostat,HDAC,FDA approved,0.2459,0.0628,58
+neg_HDAC,726630,Belinostat,HDAC,FDA approved,0.0646,0.627,59
+neg_HDAC,701852,Vorinostat,HDAC,FDA approved,-0.0188,0.888,59
+neg_HDAC,758774,Belinostat,HDAC,FDA approved,-0.0392,0.768,59
+neg_HDAC,759905,4SC-202,HDAC,Clinical trial,-0.0757,0.572,58
+neg_HDAC,706995,Entinostat,HDAC,Clinical trial,-0.0997,0.453,59
+neg_HDAC,764136,Abexinostat,HDAC,Clinical trial,-0.1031,0.437,59
+neg_HDAC,761190,Panobinostat,HDAC,FDA approved,-0.1171,0.377,59
+neg_HDAC,758249,Pracinostat,HDAC,Clinical trial,-0.1281,0.334,59
+neg_HDAC,760143,Mocetinostat,HDAC,Clinical trial,-0.1322,0.322,58
+neg_HDAC,754143,Romidepsin,HDAC,FDA approved,-0.1553,0.24,59
+neg_HDAC,756642,Entinostat,HDAC,Clinical trial,-0.1579,0.232,59
+neg_HDAC,767952,Ricolinostat,HDAC,Clinical trial,-0.1784,0.176,59
+neg_HDAC,759657,Quisinostat,HDAC,Clinical trial,-0.2457,0.0607,59
+neg_HDAC,630176,Romidepsin,HDAC,FDA approved,-0.2791,0.0308,60

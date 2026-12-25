@@ -1,0 +1,81 @@
+==============================================================================
+Sim 30 — reconciling K-28-A0: an estimator question, not a data question
+==============================================================================
+K-30-A0 (input adequacy) is evaluated FIRST and gates everything.
+
+  round-cell lines in Model.csv: 54
+  SLFN11 median over 27 lines with expression        = 6.4835 (night 9 / Sim 14 quote 6.51)
+  SLFN11 median over 11 with expression + Sanger ID = 6.4578 (night 9 quotes 6.4578)
+
+  >>> K-30-A0: PASSES
+  GDSC1: 333547 rows, 378 compounds, round-cell rows 8319
+  GDSC2: 242315 rows, 286 compounds, round-cell rows 6255
+
+==============================================================================
+K-30-B1 / B2 — eight estimators against night 8's four quoted deltas
+==============================================================================
+  bar = +/-0.02 (the bar K-28-A0 itself used)
+
+  gen_sens  contrast  dropna   G1 Talaz  G2 Talaz   G1 Olap   G2 Olap  match
+                                -1.8930   -1.5000   -1.3100   -1.4680   <- night 8
+  ------------------------------------------------------------------------
+  median    median    True      -1.8851   -1.4980   -1.3078   -1.4650  4/4 <== REPRODUCES NIGHT 8
+  median    median    False     -1.8851   -1.4980   -1.3078   -1.4650  4/4 <== REPRODUCES NIGHT 8
+  median    mean      True      -1.4583   -1.4438   -1.1282   -1.3582  0/4 
+  median    mean      False     -1.4583   -1.4438   -1.1282   -1.3582  0/4 
+  mean      median    True      -2.0108   -1.5130   -1.3560   -1.5076  1/4 
+  mean      median    False     -2.0108   -1.5130   -1.3560   -1.5076  1/4 
+  mean      mean      True      -1.5135   -1.4798   -1.1837   -1.3942  0/4 
+  mean      mean      False     -1.5135   -1.4798   -1.1837   -1.3942  0/4 
+
+  >>> K-30-B1 (no estimator reproduces night 8 -> the gap is NOT an estimator choice): does NOT fire
+  >>> K-30-B2 (specificity guard — partial matches do not count): 2 combination(s) matched 1-3/4 and are counted as NON-matches
+
+  The estimator night 8 used: gen_sens = MEDIAN, contrast = MEDIAN, dropna = True
+  The estimator night 9 (Sim 28) used: gen_sens = MEAN, contrast = MEAN, dropna = False
+
+==============================================================================
+K-30-C1 — does the estimator choice change the SCIENCE?
+         (night 8's unbiased selectivity scan, recomputed eight times)
+==============================================================================
+
+  --- GDSC1 ---
+    median/median/dropna=True  n=375  top5 = Talazoparib, PARP_9482, SB52334, Linsitinib, Olaparib   daporinad 33/375 (decile 1)
+    median/median/dropna=False n=375  top5 = Talazoparib, PARP_9482, SB52334, Linsitinib, Olaparib   daporinad 33/375 (decile 1)
+    median/mean  /dropna=True  n=375  top5 = Talazoparib, SB52334, Olaparib, Linsitinib, Rucaparib   daporinad 37/375 (decile 1)
+    median/mean  /dropna=False n=375  top5 = Talazoparib, SB52334, Olaparib, Linsitinib, Rucaparib   daporinad 37/375 (decile 1)
+    mean  /median/dropna=True  n=375  top5 = Talazoparib, PARP_9482, SB52334, Linsitinib, PARP_0108   daporinad 38/375 (decile 2)
+    mean  /median/dropna=False n=375  top5 = Talazoparib, PARP_9482, SB52334, Linsitinib, PARP_0108   daporinad 38/375 (decile 2)
+    mean  /mean  /dropna=True  n=375  top5 = Talazoparib, SB52334, Olaparib, Rucaparib, Linsitinib   daporinad 36/375 (decile 1)
+    mean  /mean  /dropna=False n=375  top5 = Talazoparib, SB52334, Olaparib, Rucaparib, Linsitinib   daporinad 36/375 (decile 1)
+
+  --- GDSC2 ---
+    median/median/dropna=True  n=286  top5 = Talazoparib, Olaparib, Niraparib, Linsitinib, Schweinfurthi   daporinad 47/286 (decile 2)
+    median/median/dropna=False n=286  top5 = Talazoparib, Olaparib, Niraparib, Linsitinib, Schweinfurthi   daporinad 47/286 (decile 2)
+    median/mean  /dropna=True  n=286  top5 = Talazoparib, Olaparib, Niraparib, Schweinfurthi, Irinotecan   daporinad 43/286 (decile 2)
+    median/mean  /dropna=False n=286  top5 = Talazoparib, Olaparib, Niraparib, Schweinfurthi, Irinotecan   daporinad 43/286 (decile 2)
+    mean  /median/dropna=True  n=286  top5 = Talazoparib, Olaparib, Niraparib, Linsitinib, Schweinfurthi   daporinad 47/286 (decile 2)
+    mean  /median/dropna=False n=286  top5 = Talazoparib, Olaparib, Niraparib, Linsitinib, Schweinfurthi   daporinad 47/286 (decile 2)
+    mean  /mean  /dropna=True  n=286  top5 = Talazoparib, Olaparib, Niraparib, Schweinfurthi, Irinotecan   daporinad 40/286 (decile 2)
+    mean  /mean  /dropna=False n=286  top5 = Talazoparib, Olaparib, Niraparib, Schweinfurthi, Irinotecan   daporinad 40/286 (decile 2)
+
+  top-5 identity constant within each arm across all eight estimators: False
+  daporinad decile spread per arm: {'GDSC1': (1, 2), 'GDSC2': (2, 2)} (bar: no more than one decile)
+
+  >>> K-30-C1 (the estimator choice changes the ranking conclusion): FIRES
+
+==============================================================================
+K-30-D1 — is night 9's TE441T direction an estimator artefact?
+==============================================================================
+  median/median/dropna=True   TE441T less sensitive than the Ewing reference in 5/5
+  median/median/dropna=False  TE441T less sensitive than the Ewing reference in 5/5
+  median/mean  /dropna=True   TE441T less sensitive than the Ewing reference in 5/5
+  median/mean  /dropna=False  TE441T less sensitive than the Ewing reference in 5/5
+  mean  /median/dropna=True   TE441T less sensitive than the Ewing reference in 5/5
+  mean  /median/dropna=False  TE441T less sensitive than the Ewing reference in 5/5
+  mean  /mean  /dropna=True   TE441T less sensitive than the Ewing reference in 5/5
+  mean  /mean  /dropna=False  TE441T less sensitive than the Ewing reference in 5/5
+
+  >>> K-30-D1 (the 5/5 direction flips under some estimator): does NOT fire
+
+Wrote sim30_verdict.json and selectivity_scan_by_estimator.csv

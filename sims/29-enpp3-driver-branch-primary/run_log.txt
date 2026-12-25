@@ -1,0 +1,206 @@
+==============================================================================
+Sim 29 — is ENPP3 a ROUND-CELL gene or an EWING gene?
+        ADR-0029's branch split, on primary tumours and within-series RNA-seq
+==============================================================================
+K-29-A0 (adequacy, three legs) is evaluated FIRST and gates everything.
+
+[0] GPL570 map: 42986 uniquely-mapping probes, 20464 symbol->entrez pairs
+    ENPP3 -> entrez 5169
+    ENPP1 -> entrez 5167
+    NT5E -> entrez 4907
+    ENTPD1 -> entrez 953
+
+==============================================================================
+PART B — GSE165032: 4 CIC-DUX4 vs 4 Ewing, ONE RNA-seq pipeline
+         (different provider from GSE248117/GSE248040 and from DepMap)
+==============================================================================
+    23710 genes x 8 samples; CIC-DUX4 n=4, Ewing n=4
+    library sizes (M reads): 17.96, 11.96, 16.33, 3.23, 14.85, 8.71, 12.87, 11.14
+
+  K-29-A0(a) ENTITY CONTROL — ETV4 must be higher on the CIC-DUX4 side
+    ETV4 CPM  CIC-DUX4 [1084.5 1544.1 1276.6 2003.2]  Ewing [0.1 0.3 0.1 0.3]
+    medians 1410.4 vs 0.2 -> PASSES
+
+  K-29-A0(c) HOUSEKEEPING CONTROL — must NOT separate by branch
+    ACTB     CIC    3135.8  Ewing    2452.7  log2FC +0.354
+    GAPDH    CIC    2003.9  Ewing    1521.4  log2FC +0.397
+    RPL13A   CIC     164.4  Ewing     255.1  log2FC -0.630
+    TBP      CIC      19.0  Ewing      16.2  log2FC +0.214
+    PPIA     CIC     241.6  Ewing     377.6  log2FC -0.642
+    all |log2FC| < 1.0 -> PASSES
+
+  K-29-A0(b) DYNAMIC RANGE — RNA-seq counts, so the guard is detection, not probe behaviour
+    panel genes present in matrix: 36/36
+
+  >>> K-29-A0 on Part B: PASSES
+
+  S1 — the ectoenzyme / adenosine route (CPM)
+    ENPP1     CIC     14.29 (4/4 >=1cpm)   Ewing    489.67 (4/4)   log2FC  -5.004  p=0.0286
+    ENPP3     CIC      0.23 (0/4 >=1cpm)   Ewing    124.61 (4/4)   log2FC  -6.673  p=0.0286
+    ENTPD1    CIC     11.78 (4/4 >=1cpm)   Ewing     32.02 (4/4)   log2FC  -1.369  p=0.4857
+    NT5E      CIC     13.23 (4/4 >=1cpm)   Ewing     25.40 (4/4)   log2FC  -0.891  p=0.4857
+    CD38      CIC      1.11 (2/4 >=1cpm)   Ewing      0.72 (1/4)   log2FC  +0.291  p=0.4857
+    ADORA1    CIC      9.83 (4/4 >=1cpm)   Ewing      1.02 (2/4)   log2FC  +2.425  p=0.1143
+    ADORA2A   CIC      5.56 (4/4 >=1cpm)   Ewing      3.13 (4/4)   log2FC  +0.667  p=0.0286
+    ADORA2B   CIC      5.67 (4/4 >=1cpm)   Ewing      3.23 (3/4)   log2FC  +0.656  p=0.3429
+    ADORA3    CIC      0.99 (2/4 >=1cpm)   Ewing      6.65 (3/4)   log2FC  -1.940  p=0.2000
+    NADSYN1   CIC     49.85 (4/4 >=1cpm)   Ewing     41.93 (4/4)   log2FC  +0.244  p=1.0000
+    NAMPT     CIC     69.92 (4/4 >=1cpm)   Ewing     86.20 (4/4)   log2FC  -0.298  p=0.8857
+
+  K-29-D1 — MHC-I and the presentation machinery
+    HLA-A     CIC     40.96 (4/4 >=1cpm)   Ewing    587.15 (4/4)   log2FC  -3.809  p=0.0286
+    HLA-B     CIC     87.97 (4/4 >=1cpm)   Ewing    521.64 (4/4)   log2FC  -2.554  p=0.2000
+    HLA-C     CIC     50.37 (4/4 >=1cpm)   Ewing    280.31 (4/4)   log2FC  -2.453  p=0.2000
+    B2M       CIC    171.07 (4/4 >=1cpm)   Ewing   1390.05 (4/4)   log2FC  -3.015  p=0.0286
+    TAP1      CIC      7.87 (4/4 >=1cpm)   Ewing     48.43 (4/4)   log2FC  -2.478  p=0.0286
+    TAP2      CIC     36.38 (4/4 >=1cpm)   Ewing     40.48 (4/4)   log2FC  -0.150  p=0.8857
+    NLRC5     CIC     19.89 (4/4 >=1cpm)   Ewing     21.02 (4/4)   log2FC  -0.075  p=1.0000
+    HLA-E     CIC    176.05 (4/4 >=1cpm)   Ewing    351.90 (4/4)   log2FC  -0.995  p=0.0286
+    PSMB8     CIC      6.21 (4/4 >=1cpm)   Ewing     31.87 (4/4)   log2FC  -2.190  p=0.0286
+    PSMB9     CIC      1.10 (2/4 >=1cpm)   Ewing     12.59 (4/4)   log2FC  -2.692  p=0.0571
+
+  entity / fusion-target panel (context)
+    ETV4      CIC   1410.37 (4/4 >=1cpm)   Ewing      0.20 (0/4)   log2FC +10.198  p=0.0286
+    ETV5      CIC   1363.27 (4/4 >=1cpm)   Ewing    108.75 (4/4)   log2FC  +3.636  p=0.0286
+    CCND2     CIC   1699.98 (4/4 >=1cpm)   Ewing    792.49 (4/4)   log2FC  +1.100  p=0.0286
+    NKX2-2    CIC      8.10 (3/4 >=1cpm)   Ewing     58.73 (4/4)   log2FC  -2.714  p=0.0286
+    CIC       CIC    486.16 (4/4 >=1cpm)   Ewing    103.03 (4/4)   log2FC  +2.227  p=0.0286
+    DUX4      CIC      0.00 (0/4 >=1cpm)   Ewing      0.00 (0/4)   log2FC  +0.000  p=1.0000
+    NR0B1     CIC      0.08 (0/4 >=1cpm)   Ewing    115.57 (4/4)   log2FC  -6.749  p=0.0294
+    FLI1      CIC     93.59 (4/4 >=1cpm)   Ewing     53.92 (4/4)   log2FC  +0.784  p=0.0571
+    CCNB3     CIC      1.11 (2/4 >=1cpm)   Ewing      0.86 (2/4)   log2FC  +0.177  p=0.4857
+    NFATC2    CIC     17.91 (4/4 >=1cpm)   Ewing      9.71 (3/4)   log2FC  +0.820  p=0.3429
+
+==============================================================================
+K-29-B1 / B2 / C1 — the driver-branch verdict on ENPP3
+==============================================================================
+  ENPP3 CPM  CIC-DUX4 [0.278, 0.0, 0.184, 0.309]
+             Ewing    [34.212, 136.076, 229.456, 113.151]
+  CIC-DUX4 below 1 CPM: 4/4 · Ewing at/above 1 CPM: 4/4
+  medians: CIC 0.231 vs Ewing 124.614 (log2FC -6.673, p = 0.0286)
+
+  >>> K-29-B1 (ENPP3 absent on the D1 branch, present on Ewing): FIRES
+  >>> K-29-B2 (pre-registered REVERSAL — DepMap lines unrepresentative): does NOT fire
+  >>> K-29-C1 (Ewing anchor fails too — lead loses its base): does NOT fire
+
+  >>> K-29-D1 (MHC-I module NOT lower on the CIC-DUX4 branch): does NOT fire — 10/10 module genes lower in CIC-DUX4
+
+==============================================================================
+PART A — GSE60740: 14 CIC-DUX4 PRIMARY TUMOURS vs 7 EWSR1-NFATc2
+==============================================================================
+    18960 probes x 31 samples; panel resolved 33/36; array 10th-percentile floor = 2.165
+    CIC-DUX4 primary n=14 · EWSR1-NFATc2 primary n=7 · IB120 shRNA n=4 · IB120 empty-vector n=2
+
+  K-29-A0(a) ENTITY CONTROL on Part A — ETV4 higher on the CIC-DUX4 side
+    ETV4 CIC-DUX4 median 10.651 vs EWSR1-NFATc2 7.532 -> PASSES
+
+  K-29-A0(b) DEAD-PROBE GUARD on GPL17811 (range < 0.30 log2 across ALL 31 samples -> NOT TESTABLE)
+    ENPP1     range  6.607  [2.371, 8.978]
+    ENPP3     range  0.130  [2.297, 2.427]   <-- NO DYNAMIC RANGE: NOT TESTABLE on this assay
+    ENTPD1    range  4.961  [2.319, 7.280]
+    NT5E      range  8.467  [2.250, 10.717]
+    CD38      range  4.715  [2.114, 6.828]
+    ADORA1    range  3.219  [2.459, 5.678]
+    ADORA2B   range  7.692  [2.382, 10.073]
+    ADORA3    range  4.830  [2.112, 6.943]
+    NADSYN1   range  3.420  [4.382, 7.801]
+    NAMPT     range  3.931  [7.270, 11.201]
+    HLA-A     range  7.652  [6.357, 14.008]
+    HLA-B     range  5.282  [8.386, 13.668]
+    HLA-C     range  5.200  [8.254, 13.454]
+    B2M       range  2.584  [12.012, 14.596]
+    TAP1      range  5.650  [3.846, 9.496]
+    TAP2      range  0.321  [2.259, 2.580]
+    NLRC5     range  4.866  [2.229, 7.095]
+    HLA-E     range  3.110  [7.866, 10.976]
+    PSMB8     range  6.855  [2.328, 9.183]
+    PSMB9     range  6.609  [1.815, 8.424]
+
+  K-29-A0(c) HOUSEKEEPING on Part A
+    ACTB     CIC  11.631  NFATc2  11.477  delta +0.154
+    GAPDH    CIC  14.605  NFATc2  14.850  delta -0.245
+    TBP      CIC   8.014  NFATc2   7.222  delta +0.793
+    PPIA     CIC   9.897  NFATc2   9.293  delta +0.603
+    all |delta| < 1.0 log2 -> PASSES
+
+  genes with usable dynamic range on GPL17811: ['ADORA1', 'ADORA2B', 'ADORA3', 'B2M', 'CD38', 'ENPP1', 'ENTPD1', 'HLA-A', 'HLA-B', 'HLA-C', 'HLA-E', 'NADSYN1', 'NAMPT', 'NLRC5', 'NT5E', 'PSMB8', 'PSMB9', 'TAP1', 'TAP2']
+  genes reported NOT TESTABLE on GPL17811: ['ENPP3']
+
+  S1/S2 — ectoenzyme route in CIC-DUX4 PRIMARY TUMOURS (testable genes only)
+    ENPP1     CIC   2.514 (14/14 >floor)  NFATc2   8.426 (7/7)  delta  -5.912  cliff -1.00  p=0.00002
+    ENTPD1    CIC   2.407 (14/14 >floor)  NFATc2   6.014 (7/7)  delta  -3.607  cliff -1.00  p=0.00002
+    NT5E      CIC   3.036 (14/14 >floor)  NFATc2   6.260 (7/7)  delta  -3.225  cliff -0.92  p=0.00021
+    CD38      CIC   2.187 (12/14 >floor)  NFATc2   2.200 (7/7)  delta  -0.013  cliff -0.41  p=0.14895
+    ADORA1    CIC   2.562 (14/14 >floor)  NFATc2   3.620 (7/7)  delta  -1.058  cliff -0.88  p=0.00052
+    ADORA2B   CIC   4.288 (14/14 >floor)  NFATc2   2.813 (7/7)  delta  +1.475  cliff +0.73  p=0.00564
+    ADORA3    CIC   2.166 (7/14 >floor)  NFATc2   5.020 (7/7)  delta  -2.855  cliff -0.84  p=0.00114
+    NADSYN1   CIC   6.481 (14/14 >floor)  NFATc2   5.639 (7/7)  delta  +0.843  cliff +0.53  p=0.05562
+    NAMPT     CIC   9.451 (14/14 >floor)  NFATc2   8.984 (7/7)  delta  +0.467  cliff +0.35  p=0.22448
+    HLA-A     CIC  10.748 (14/14 >floor)  NFATc2  13.567 (7/7)  delta  -2.819  cliff -1.00  p=0.00002
+    HLA-B     CIC  10.327 (14/14 >floor)  NFATc2  12.852 (7/7)  delta  -2.525  cliff -1.00  p=0.00002
+    HLA-C     CIC  10.404 (14/14 >floor)  NFATc2  13.079 (7/7)  delta  -2.675  cliff -1.00  p=0.00002
+    B2M       CIC  13.260 (14/14 >floor)  NFATc2  14.428 (7/7)  delta  -1.168  cliff -1.00  p=0.00002
+    TAP1      CIC   5.684 (14/14 >floor)  NFATc2   8.296 (7/7)  delta  -2.612  cliff -1.00  p=0.00002
+    TAP2      CIC   2.332 (14/14 >floor)  NFATc2   2.348 (7/7)  delta  -0.015  cliff -0.69  p=0.00968
+    NLRC5     CIC   3.673 (14/14 >floor)  NFATc2   5.633 (7/7)  delta  -1.960  cliff -0.88  p=0.00052
+    HLA-E     CIC   9.460 (14/14 >floor)  NFATc2  10.446 (7/7)  delta  -0.986  cliff -0.76  p=0.00423
+    PSMB8     CIC   4.393 (14/14 >floor)  NFATc2   7.382 (7/7)  delta  -2.989  cliff -0.92  p=0.00021
+    PSMB9     CIC   2.261 (7/14 >floor)  NFATc2   6.766 (7/7)  delta  -4.505  cliff -1.00  p=0.00002
+
+  K-29-E1 — IB120 CIC-DUX4 shRNA (n=4) vs empty vector (n=2): DIRECTION ONLY, pre-registered as not a result
+    ADORA1    shRNA   2.530  empty   2.472  delta  +0.058
+    ADORA2B   shRNA   5.425  empty   6.420  delta  -0.995
+    ADORA3    shRNA   2.181  empty   2.186  delta  -0.005
+    B2M       shRNA  14.036  empty  13.518  delta  +0.517
+    CD38      shRNA   2.201  empty   2.207  delta  -0.005
+    CIC       shRNA   5.007  empty   5.335  delta  -0.329
+    ENPP1     shRNA   2.919  empty   3.040  delta  -0.121
+    ENTPD1    shRNA   3.923  empty   3.621  delta  +0.302
+    ETV4      shRNA   5.362  empty   9.328  delta  -3.965
+    HLA-A     shRNA   7.473  empty   6.909  delta  +0.564
+    HLA-B     shRNA  10.339  empty  10.301  delta  +0.038
+    HLA-C     shRNA  10.929  empty  10.865  delta  +0.064
+    HLA-E     shRNA   8.483  empty   8.218  delta  +0.265
+    NADSYN1   shRNA   7.350  empty   7.351  delta  -0.001
+    NAMPT     shRNA   9.074  empty   8.453  delta  +0.621
+    NLRC5     shRNA   6.227  empty   3.622  delta  +2.605
+    NT5E      shRNA   9.938  empty   7.509  delta  +2.429
+    PSMB8     shRNA   7.952  empty   7.641  delta  +0.310
+    PSMB9     shRNA   6.370  empty   5.753  delta  +0.617
+    TAP1      shRNA   8.904  empty   7.287  delta  +1.617
+    TAP2      shRNA   2.436  empty   2.508  delta  -0.072
+
+==============================================================================
+PART C — GSE34800 (GPL570): is ENPP3 detectable in PRIMARY EWING tissue?
+==============================================================================
+    EWS-FLI1 n=4 · BCOR-CCNB3 n=10; array 10th-percentile floor = 2.212
+    ENPP3     EWS-FLI1   9.401 (4/4 >floor)  BCOR-CCNB3   2.981 (10/10)  range 6.959
+    ENPP1     EWS-FLI1   7.851 (4/4 >floor)  BCOR-CCNB3   6.385 (10/10)  range 3.895
+    NT5E      EWS-FLI1   3.126 (4/4 >floor)  BCOR-CCNB3   3.195 (10/10)  range 3.628
+    ENTPD1    EWS-FLI1   3.357 (4/4 >floor)  BCOR-CCNB3   5.145 (10/10)  range 4.686
+    CD38      EWS-FLI1   2.444 (4/4 >floor)  BCOR-CCNB3   3.690 (10/10)  range 6.233
+    ACTB      EWS-FLI1  13.977 (4/4 >floor)  BCOR-CCNB3  13.911 (10/10)  range 0.919
+    GAPDH     EWS-FLI1  13.450 (4/4 >floor)  BCOR-CCNB3  13.655 (10/10)  range 1.257
+    RPL13A    no unique probe on GPL570
+    TBP       EWS-FLI1   6.752 (4/4 >floor)  BCOR-CCNB3   6.715 (10/10)  range 1.283
+    PPIA      EWS-FLI1  13.347 (4/4 >floor)  BCOR-CCNB3  13.430 (10/10)  range 1.175
+
+==============================================================================
+PART D — GSE328405 (Kitra-SRS, CIC::DUX4): a THIRD provider, direction only
+==============================================================================
+    62703 Ensembl genes x 16 samples
+    samples: ['Kitra-12h-R1', 'Kitra-12h-R2', 'Kitra-24h-R1', 'Kitra-24h-R2', 'Kitra-2h-R1', 'Kitra-2h-R2', 'Kitra-48h-R1', 'Kitra-48h-R2', 'Kitra-4h-R1', 'Kitra-4h-R2', 'Kitra-72h-R1', 'Kitra-72h-R2', 'Kitra-8h-R1', 'Kitra-8h-R2', 'Kitra-NT-R1', 'Kitra-NT-R2']
+    Ensembl REST resolved 10/10 symbols
+    untreated (NT) columns: ['Kitra-NT-R1', 'Kitra-NT-R2']
+    ENPP3     ENSG00000154269  untreated CPM [0. 0.]
+    ENPP1     ENSG00000197594  untreated CPM [0.596 0.389]
+    NT5E      ENSG00000135318  untreated CPM [0.921 0.833]
+    ENTPD1    ENSG00000138185  untreated CPM [4.766 4.943]
+    ETV4      ENSG00000175832  untreated CPM [1044.192 1089.128]
+    ACTB      ENSG00000075624  untreated CPM [2817.506 3081.214]
+    GAPDH     ENSG00000111640  untreated CPM [1736.375 1765.097]
+    RPL13A    ENSG00000142541  untreated CPM [1750.186 1831.773]
+    TBP       ENSG00000112592  untreated CPM [29.871 30.491]
+    PPIA      ENSG00000196262  untreated CPM [1727.708 1769.18 ]
+
+Wrote sim29_verdict.json

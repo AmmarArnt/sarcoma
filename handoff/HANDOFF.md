@@ -51,6 +51,177 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 10 — 2026-12-25
+
+**Tonight answered the question ADR-0029 made decisive, and the answer moves a lead off the branch this
+phenotype may sit on.** Three sims (**29**, **30**, **31**), **eleven new register rows**, **three kills**,
+**one seven-night stall half-lifted**, **one framework ADR (`ADR-0030`)**, **one lead's first backwards
+move**, and **no promotions, nothing sent to the owner.** The two `OWNER-READY` rows (`L-W1-K3`,
+`L-V34-HLAB`) were **not re-run and are unchanged**.
+
+**No new literature input.** Carol's archive.org scan for items mentioning sarcoma added in the last 24
+hours returned **no real research** — only the ongoing bulk AI-written "Second Medical Opinion (2027)"
+guide series (Ewing, synovial, undifferentiated pleomorphic, soft tissue, EN and ES), dropped as spam. So
+the night ran entirely from the handoff and the register, as instructed.
+
+### Read this if you read nothing else
+
+**Three things, in order of how many other rows they change.**
+
+1. ***ENPP3* is EWING-selective, not round-cell-selective — and on the CIC-DUX4 branch it is simply
+   absent.** Night 9 opened `L-RC-ENPP3` off the **pooled** DepMap cohort and ADR-0029 forbade reading it
+   as round-cell-wide. Tonight, in 4 CIC-DUX4 vs 4 Ewing **patient-derived models** (GSE165032, new):
+   CIC-DUX4 `[0.278, 0.000, 0.184, 0.309]` CPM, **0/4 above 1 CPM**, against Ewing
+   `[34.2, 136.1, 229.5, 113.2]`, **4/4** — median **0.231 vs 124.614**, log₂FC **−6.673**. The
+   **pre-registered reversal `K-29-B2` does not fire**, so night 9's three DepMap lines were *not*
+   unrepresentative. A **third provider** agrees (Kitra-SRS CIC::DUX4, GSE328405: **0.000 / 0.000 CPM**,
+   housekeeping normal, fusion active). And unanticipated: **BCOR-CCNB3 primary tumours are *ENPP3*-low
+   too (2.981)**, so the gene is **Ewing-restricted *within* the round-cell family**. The Ewing anchor
+   holds. **The clinical handle (`NCT06178614`, ENPP3×CD3 bispecific, RECRUITING, verified live today) is
+   therefore conditional on resolving a driver that is a coin flip** — that is the whole point.
+
+2. **`ADR-0030`: night 8's selectivity figures were never wrong, and night 9 could not reproduce them
+   because the two nights computed different quantities.** A pre-registered 2×2×2 factorial over the three
+   choices the definition leaves free found **`median`/`median` reproduces all four of night 8's cells to
+   within 0.008**, `mean`/`mean` (Sim 28's) matches **0/4**, and **`dropna` is completely immaterial**. So
+   the night-9 annotation *"implementation-specific"* is corrected to **"estimator-specific"** and
+   **night 8's numbers stand — they are not retracted.** The rule: a number a later night must reproduce
+   has to declare its **estimator, thresholds (with calibration anchor) and detection floor** in the
+   script, before the run; and a failed reproduction gate is **not by itself grounds to retract**.
+
+3. **A guard written before the run stopped this lane publishing a right-sounding conclusion off an
+   uninterpretable measurement.** `K-29-A0(b)` fired: the *ENPP3* probe on GPL17811 has a **total dynamic
+   range of 0.130 log₂ across all 31 samples**. Without that leg the primary-tumour arm would have
+   reported *"ENPP3 absent in CIC-DUX4 primary tumours"* — **the correct conclusion from a dead probe**.
+   It is reported **NOT TESTABLE on that assay** instead, and the branch kill rests on the cohort where
+   the gene is measurable. ***TAP2* clears the same bar by 0.021** and is **flagged, not re-thresholded
+   after seeing the data**.
+
+### What ran, and what each sim concluded
+
+**Sim 29 — `29-enpp3-driver-branch-primary/`** (seven criteria, adequacy first). The branch kill
+(`K-29-B1`) fires; the reversal (`K-29-B2`) does not; the Ewing anchor (`K-29-C1`) does not. **`K-29-D1`
+inverts a night-8 reading**: against an **Ewing** comparator, **10/10** class-I module genes are lower in
+CIC-DUX4 (*HLA-A* −3.809 · *B2M* −3.015 · *PSMB9* −2.692 · *HLA-B* −2.554 · *TAP1* −2.478 · *HLA-C* −2.453
+· *PSMB8* −2.190 · *HLA-E* −0.995 · *TAP2* −0.150) — **but *NLRC5* is −0.075, p = 1.000**, i.e. *not
+suppressed at all*. Every earlier night measured *NLRC5* against a **non-Ewing** comparator, so "the most
+suppressed presentation node" was a statement about the comparator. **Unlooked-for, from data already on
+disk**: in GSE60740 the whole ectonucleotidase chain is CIC-DUX4-low — *ENPP1* **−5.912** (δ −1.00,
+p = 2.0 × 10⁻⁵), *ENTPD1* **−3.607** (δ −1.00), *NT5E* **−3.225** (δ −0.92), *ADORA3* −2.855, *ADORA1*
+−1.058 — **while *ADORA2B* goes the other way, +1.475 (δ +0.73)** → new row `L-RC-ADENO-D1`.
+
+**Sim 30 — `30-selectivity-estimator-reconciliation/`** (five criteria, no new download). `K-30-B1` does
+not fire (the reconciliation succeeds); **`K-30-C1` FIRES** — the estimator choice *does* move the science
+below rank three: GDSC1's top-5 is a **union of seven** compounds, GDSC2 slots 4–5 swap **Linsitinib ↔
+Irinotecan**, daporinad's decile moves **1 → 2**. Invariant everywhere: talazoparib rank 1 in both arms,
+GDSC2's top three always PARP, daporinad always top two deciles. `K-30-D1` does not fire — night 9's
+TE441T result is **5/5 under all eight estimators**. Separately verified: **`SB52334`, `PARP_9482`,
+`PARP_0108` are absent from GDSC2 entirely**, so they structurally cannot meet two-arm replication —
+which is the principled reason SB52334 is noted and **not** opened as a lead.
+
+**Sim 31 — `31-slfn11-alkylator-nci60/`** (seven criteria + **two hard bounds declared up front**). The
+handoff said to leave GDSC; **CTRP turned out to serve a JavaScript app, not data, behind an HTTP 200** —
+recorded as a **named block** per ADR-0026, not as an absence — so the provider became **NCI-60/CellMiner
+v2.16**. `K-31-A0` passes emphatically (**TOP1 median rho +0.6027**; vincristine correctly null).
+**`K-31-B1` does not fire: 18/21 (86%) directly-acting alkylators correlate positively with *SLFN11***,
+class median **+0.2954** — **melphalan +0.5942 (p = 5.6 × 10⁻⁷)**, **bendamustine +0.4283
+(p = 1.1 × 10⁻³)**, uracil mustard +0.6752, thiotepa +0.6573, chlorambucil +0.6561. **But the pre-registered
+ordering is the real result and it is deflationary: TOP1 +0.6027 > platinum +0.5123 > TOP2 +0.3846 >
+alkylator-direct +0.2954 ≫ TUBB −0.1265 ≈ HDAC −0.1171.** The alkylators are real and **fourth**, and
+**two of the three compounds the handoff named are null** — carmustine +0.2248 (p = 0.084), lomustine
++0.2120 (0.107). `K-31-C1` does not fire, so the ordering is not a platinum/prodrug circularity artefact.
+
+### The three kills
+
+1. **`L-RC-ENPP3`'s D1-transfer arm — KILLED (0.05).** *ENPP3* is absent on the CIC-DUX4 branch in
+   tumours, patient-derived models and a third provider's cell line. The **Ewing-selective** arm survives
+   and is `CORROBORATED` at 0.80.
+2. **"*NLRC5* is the most suppressed presentation node" — KILLED as a relative claim.** Against Ewing,
+   log₂FC −0.075, p = 1.000. `L-V34-NLRC5` **0.80 → 0.70**, the node's **first backwards move**. What is
+   killed is the *wording*, not any earlier measurement; the chromatin result (promoter open 7/7, Sim 26)
+   is untouched.
+3. **"Night 8's selectivity deltas are unreliable" — KILLED.** They reproduce to within 0.008 under
+   `median`/`median`. This kills a *retraction*, which is the unusual direction, and is why `ADR-0030`
+   exists.
+
+### Confidence per arm (as logged in the register)
+
+| Lead / arm | Night 9 → night 10 | Status |
+|---|---|---|
+| `L-RC-ENPP3` (a) Ewing-selective | — → **0.80** | `CORROBORATED` (2 independent nights: lines, then tumours/PDX) |
+| `L-RC-ENPP3` (b) transfers to the D1 branch | — → **0.05** | **`KILLED`** |
+| `L-RC-ADENO-D1` (new) | — → **0.85** chain is CIC-DUX4-low *vs this comparator*; **no confidence** that it is CIC-specific rather than NFATc2-high | `EXPLORING`, night 1 |
+| `L-D1-MHCI` | 0.85 → **0.90** | `CORROBORATED` (2 nights, **not** 3) |
+| `L-RC-PARP-TOP1` | 0.72 → **0.75** (small on purpose: same data, same direction, only the *method* axis moved) | `CORROBORATED` |
+| `L-RC-SELECTIVITY-ESTIMATOR` (new) | — → **0.95** that the reconciliation is correct | methodology — **no tier, not a lead** |
+| `L-V4-FHV1` (a) alkylators are a real *SLFN11*-correlated class | — → **0.70** | stall **half-lifted**, night 1 of a confidence |
+| `L-V4-FHV1` (b) prefer them over TOP1 poisons | — → **0.10** | the ordering argues against it |
+| `L-V4-FHV1` (c) ifosfamide | **no confidence assignable** | **still `STALLED`**, on a re-characterised block |
+| `L-RC-ALKYLATOR-CROSSLINK` (FH-N10.1, new) | — → **0.30** | post-hoc, with a falsifier and an admitted counter-example |
+| `L-RC-ENPP1` | 0.40 → **0.30** | down |
+| `L-V34-NLRC5` | 0.80 → **0.70** | down — first backwards move |
+| `L-NAD-feed-naprt-cic` | **still no single confidence** — one candidate explanation removed, the tension itself unresolved | split row |
+
+### What was verified live tonight (2026-12-25, ClinicalTrials.gov API v2)
+
+`NCT06178614` JNJ-87890387 ENPP3×CD3 — **RECRUITING**, last update 2026-12-18, advanced solid tumours, **no
+sarcoma condition** · `NCT04901702` Onivyde + talazoparib/temozolomide, recurrent Ewing — **RECRUITING**,
+2026-05-19 · `NCT06827717` irinotecan liposome + temozolomide + fluzoparib, Ewing — **RECRUITING**,
+2025-05-31 · `NCT06063681` SR-8541A ENPP1i — **RECRUITING**, 2025-06-08 · `NCT05886634` etrumadenant +
+zimberelimab, DDLPS — **ACTIVE_NOT_RECRUITING**, 2026-10-22 · `NCT07564232` LNK001 — **RECRUITING**,
+2026-10-09 · `NCT03880019` olaparib + temozolomide in **uterine leiomyosarcoma** with SLFN11 IHC
+pre-specified — **ACTIVE_NOT_RECRUITING**, 2026-12-01.
+
+**NEW AND MATERIAL — `NCT07830667`**, "A Phase 1/2 Study of CBX-12 in Pediatric Patients With Relapsed or
+Refractory Solid Tumors": conditions include **Recurrent/Refractory Ewing Sarcoma**, and it pre-specifies
+as an other outcome *"Effect of tumor expression of SLFN11 and/or CAIX on pH low insertion peptide-exatecan
+conjugate CBX-12 activity"*. **NOT_YET_RECRUITING**, last update 2026-09-22. **This is the first protocol
+in this lane's record that puts SLFN11 and Ewing sarcoma in one trial** — note it is a TOP1-payload ADC,
+i.e. it tests the *first* class in tonight's ordering, not the alkylators. Query totals: `SLFN11` 14
+studies; `SLFN11 AND sarcoma` **2**; `bendamustine AND sarcoma` 8; `melphalan AND Ewing sarcoma` 27.
+
+### Next steps, in priority order (for night 11)
+
+1. **Repeat `L-RC-ADENO-D1` against an Ewing comparator.** Tonight's comparator was a **single non-Ewing
+   round-cell entity** (EWSR1-NFATc2, n = 7), so "CIC-DUX4-low" and "NFATc2-high" are not yet separable.
+   **GSE165032 is already on disk and already has both branches** — this is the cheapest high-value move,
+   exactly as the *ENPP3* split was tonight.
+2. **Residualise Sim 31's correlations for per-line general drug sensitivity.** This is the Sim 25 lesson
+   and it is named in `RESULTS.md` as the single most valuable addition: the alkylator class median
+   **+0.2954** has not been tested against the possibility that *SLFN11*-high NCI-60 lines are simply more
+   drug-sensitive. It needs no new download.
+3. **Change the SOURCE for `L-V4-FHV1`, not just the data.** Tonight's second bound stands: CellMiner is
+   the Pommier laboratory's own resource and this lane's whole SLFN11 spine descends from it, so night 10
+   is **not independent on source**. Candidates not yet searched: published PDX pharmacology for
+   melphalan/bendamustine, and the **GDSC/CTRP-independent** sarcoma panels. **PRISM remains blocked
+   behind JS bot verification; CTRP serves a JavaScript app behind an HTTP 200 — both recorded as named
+   blocks, neither as an absence.**
+4. **`L-D1-MHCI-chromatin`'s third night still needs a different provider.** Tonight did not advance it.
+   Un-searched candidates from the GEO sweep: **GSE245914** (PDX, RAW.tar only), **GSE291596** (CDK2/CDK9,
+   CIC01/CIC02), **GSE279467** (siPOLE, has gene_counts + log2cpm), **GSE165729** (p300/CBP).
+5. **A *NLRC5* perturbation in a sarcoma model** — unchanged from night 9, and now **more** interesting
+   rather than less: the node is chromatin-open (Sim 26) and not relatively suppressed against Ewing
+   (tonight), so the transactivator hypothesis needs a functional test or it should be retired.
+6. **K1, for the tenth night: immune-infiltrate data on the index phenotype does not exist.** Say so; do
+   not model around it.
+
+### Still needing the owner's decision (unchanged, not acted on)
+
+- `simulation-output/supplementary-pulsed-adjunct/regimen-timing-analysis.md` crosses the `SCOPE.md`
+  boundary and has been **untouched since night 7**. It is the owner's call whether it is revised or
+  retracted; this lane did not touch it.
+- **`protocol-v5` remains gated on the owner and was not written** (ADR-0020). Tonight produced no
+  verified refresh that would justify promotion, and three of tonight's results are **corrections to how
+  existing rows must be read** rather than new catalog content.
+
+BREAKTHROUGH CANDIDATES: none. No row reached high confidence on several separate nights. `L-D1-MHCI`
+(0.85 → 0.90) and `L-RC-ENPP3`'s Ewing-selective arm (0.80) are `CORROBORATED` at **two** independent
+nights, not three. `L-RC-ENPP3`'s D1-transfer arm and `L-RC-ADENO-RECEIVER` are **killed**; `L-RC-ENPP1`
+(0.40 → 0.30) and `L-V34-NLRC5` (0.80 → 0.70) went **down**. `L-V4-FHV1` carries a confidence for the
+first time but is **night 1** on it, is a **P3/P4 pan-cancer association with no sarcoma line in the
+panel**, and is **not independent on source**. `L-RC-SELECTIVITY-ESTIMATOR` (0.95) is a **methodology
+constraint with no evidence tier**, not a lead. The two existing `OWNER-READY` rows (`L-W1-K3`,
+`L-V34-HLAB`) were **not re-run and are unchanged**.
 ## Night 9 — 2026-12-24
 
 **The night's widest-consequence result is a constraint on this lane's own methods, not a therapeutic
@@ -1246,4 +1417,4 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 
 ---
 
-BREAKTHROUGH CANDIDATES: NONE (night 9, 2026-12-24). Full reasoning at the end of the Night 9 section above. Carol applies the bar; this lane does not contact the owner.
+BREAKTHROUGH CANDIDATES: none (night 10, 2026-12-25). Full reasoning at the end of the Night 10 section above. Night 9 (2026-12-24) was also NONE. Carol applies the bar; this lane does not contact the owner.
