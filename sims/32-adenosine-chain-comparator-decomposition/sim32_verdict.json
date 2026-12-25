@@ -1,0 +1,2260 @@
+{
+  "sim": 32,
+  "night": 11,
+  "date": "2026-12-25",
+  "criteria": {
+    "K-32-A0": {
+      "statement": "entity control + dynamic range + housekeeping, all legs",
+      "detail": {
+        "entity_control": {
+          "A_GSE165032_ETV4": {
+            "cic_median": 1410.369,
+            "ewing_median": 0.202,
+            "pass": true
+          },
+          "B_GSE60740_ETV4": {
+            "pass": true
+          },
+          "C_GSE245914": {
+            "rows": {
+              "NR0B1": {
+                "ewing_median": 165.866,
+                "dsrct_median": 0.071,
+                "expected_higher": "ew",
+                "pass": true
+              },
+              "FLI1": {
+                "ewing_median": 75.205,
+                "dsrct_median": 20.838,
+                "expected_higher": "ew",
+                "pass": true
+              },
+              "WT1": {
+                "ewing_median": 0.335,
+                "dsrct_median": 75.013,
+                "expected_higher": "ds",
+                "pass": true
+              }
+            },
+            "pass": true
+          },
+          "D_GSE34800_CCNB3": {
+            "pass": true
+          },
+          "E_DepMap_NKX2-2": {
+            "pass": true
+          }
+        },
+        "dynamic_range": {},
+        "housekeeping": {
+          "A_GSE165032": {
+            "as_written_pass": true,
+            "as_written_offenders": [],
+            "by_classifier_pass": true,
+            "by_classifier_offenders": [],
+            "rows": [
+              {
+                "gene": "ACTB",
+                "cic_cpm": [
+                  1748.217,
+                  3343.009,
+                  3611.438,
+                  2928.542
+                ],
+                "ewing_cpm": [
+                  2895.051,
+                  2010.371,
+                  1115.667,
+                  2961.037
+                ],
+                "cic_median": 3135.775,
+                "ewing_median": 2452.711,
+                "log2fc": 0.354,
+                "cliffs_delta": 0.5,
+                "p_mannwhitney": 0.343,
+                "cic_above_bar": 4,
+                "ewing_above_bar": 4,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "GAPDH",
+                "cic_cpm": [
+                  2193.469,
+                  1814.277,
+                  2248.17,
+                  1631.537
+                ],
+                "ewing_cpm": [
+                  1321.791,
+                  2669.739,
+                  1721.0,
+                  1241.609
+                ],
+                "cic_median": 2003.873,
+                "ewing_median": 1521.395,
+                "log2fc": 0.397,
+                "cliffs_delta": 0.375,
+                "p_mannwhitney": 0.486,
+                "cic_above_bar": 4,
+                "ewing_above_bar": 4,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "RPL13A",
+                "cic_cpm": [
+                  178.535,
+                  150.34,
+                  268.33,
+                  150.261
+                ],
+                "ewing_cpm": [
+                  147.15,
+                  350.698,
+                  273.033,
+                  237.159
+                ],
+                "cic_median": 164.437,
+                "ewing_median": 255.096,
+                "log2fc": -0.632,
+                "cliffs_delta": -0.375,
+                "p_mannwhitney": 0.486,
+                "cic_above_bar": 4,
+                "ewing_above_bar": 4,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "TBP",
+                "cic_cpm": [
+                  24.885,
+                  22.827,
+                  15.125,
+                  10.821
+                ],
+                "ewing_cpm": [
+                  11.718,
+                  20.211,
+                  17.011,
+                  15.434
+                ],
+                "cic_median": 18.976,
+                "ewing_median": 16.222,
+                "log2fc": 0.22,
+                "cliffs_delta": 0.125,
+                "p_mannwhitney": 0.886,
+                "cic_above_bar": 4,
+                "ewing_above_bar": 4,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "PPIA",
+                "cic_cpm": [
+                  207.873,
+                  275.26,
+                  383.513,
+                  187.053
+                ],
+                "ewing_cpm": [
+                  222.644,
+                  399.617,
+                  458.058,
+                  355.604
+                ],
+                "cic_median": 241.567,
+                "ewing_median": 377.611,
+                "log2fc": -0.643,
+                "cliffs_delta": -0.625,
+                "p_mannwhitney": 0.2,
+                "cic_above_bar": 4,
+                "ewing_above_bar": 4,
+                "verdict": "NOT SUPPRESSED"
+              }
+            ]
+          },
+          "B_GSE60740": {
+            "as_written_pass": false,
+            "as_written_offenders": [
+              "TBP"
+            ],
+            "by_classifier_pass": false,
+            "by_classifier_offenders": [
+              "TBP"
+            ],
+            "rows": [
+              {
+                "gene": "ACTB",
+                "cic_median": 11.631,
+                "nfatc2_median": 11.477,
+                "delta_log2": 0.154,
+                "cliffs_delta": 0.204,
+                "p_mannwhitney": 0.488,
+                "range_log2": 3.353,
+                "cic_above_floor": 14,
+                "nfatc2_above_floor": 7,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "GAPDH",
+                "cic_median": 14.605,
+                "nfatc2_median": 14.85,
+                "delta_log2": -0.245,
+                "cliffs_delta": -0.714,
+                "p_mannwhitney": 0.01,
+                "range_log2": 1.034,
+                "cic_above_floor": 14,
+                "nfatc2_above_floor": 7,
+                "verdict": "EQUIVOCAL"
+              },
+              {
+                "gene": "RPL13A",
+                "status": "no unique probe"
+              },
+              {
+                "gene": "TBP",
+                "cic_median": 8.014,
+                "nfatc2_median": 7.222,
+                "delta_log2": 0.793,
+                "cliffs_delta": 0.918,
+                "p_mannwhitney": 0.000206,
+                "range_log2": 2.101,
+                "cic_above_floor": 14,
+                "nfatc2_above_floor": 7,
+                "verdict": "STRONGLY ELEVATED"
+              },
+              {
+                "gene": "PPIA",
+                "cic_median": 9.897,
+                "nfatc2_median": 9.293,
+                "delta_log2": 0.603,
+                "cliffs_delta": 0.694,
+                "p_mannwhitney": 0.00968,
+                "range_log2": 3.609,
+                "cic_above_floor": 14,
+                "nfatc2_above_floor": 7,
+                "verdict": "EQUIVOCAL"
+              }
+            ]
+          },
+          "C_GSE245914": {
+            "as_written_pass": false,
+            "as_written_offenders": [
+              "ACTB",
+              "GAPDH"
+            ],
+            "by_classifier_pass": true,
+            "by_classifier_offenders": [],
+            "rows": [
+              {
+                "gene": "ACTB",
+                "ewing_cpm": [
+                  3703.662,
+                  3280.112,
+                  2425.083
+                ],
+                "dsrct_cpm": [
+                  4332.008,
+                  5327.384,
+                  4229.007
+                ],
+                "ewing_median": 3280.112,
+                "dsrct_median": 4332.008,
+                "log2fc": -0.401,
+                "cliffs_delta": -1.0,
+                "p_mannwhitney": 0.1,
+                "ewing_above_bar": 3,
+                "dsrct_above_bar": 3,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "GAPDH",
+                "ewing_cpm": [
+                  3812.336,
+                  5482.676,
+                  3723.353
+                ],
+                "dsrct_cpm": [
+                  2390.332,
+                  936.292,
+                  528.751
+                ],
+                "ewing_median": 3812.336,
+                "dsrct_median": 936.292,
+                "log2fc": 2.025,
+                "cliffs_delta": 1.0,
+                "p_mannwhitney": 0.1,
+                "ewing_above_bar": 3,
+                "dsrct_above_bar": 3,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "RPL13A",
+                "ewing_cpm": [
+                  280.139,
+                  668.815,
+                  1229.838
+                ],
+                "dsrct_cpm": [
+                  435.957,
+                  138.933,
+                  152.996
+                ],
+                "ewing_median": 668.815,
+                "dsrct_median": 152.996,
+                "log2fc": 2.124,
+                "cliffs_delta": 0.778,
+                "p_mannwhitney": 0.2,
+                "ewing_above_bar": 3,
+                "dsrct_above_bar": 3,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "TBP",
+                "ewing_cpm": [
+                  16.707,
+                  18.582,
+                  20.096
+                ],
+                "dsrct_cpm": [
+                  28.467,
+                  20.314,
+                  15.136
+                ],
+                "ewing_median": 18.582,
+                "dsrct_median": 20.314,
+                "log2fc": -0.125,
+                "cliffs_delta": -0.333,
+                "p_mannwhitney": 0.7,
+                "ewing_above_bar": 3,
+                "dsrct_above_bar": 3,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "PPIA",
+                "ewing_cpm": [
+                  207.154,
+                  225.35,
+                  265.61
+                ],
+                "dsrct_cpm": [
+                  358.538,
+                  154.998,
+                  166.279
+                ],
+                "ewing_median": 225.35,
+                "dsrct_median": 166.279,
+                "log2fc": 0.437,
+                "cliffs_delta": 0.333,
+                "p_mannwhitney": 0.7,
+                "ewing_above_bar": 3,
+                "dsrct_above_bar": 3,
+                "verdict": "NOT SUPPRESSED"
+              }
+            ]
+          },
+          "D_GSE34800": {
+            "as_written_pass": true,
+            "as_written_offenders": [],
+            "by_classifier_pass": true,
+            "by_classifier_offenders": [],
+            "rows": [
+              {
+                "gene": "ACTB",
+                "ewsfli1_median": 13.977,
+                "bcor_median": 13.911,
+                "delta_log2": 0.067,
+                "cliffs_delta": 0.25,
+                "p_mannwhitney": 0.539,
+                "range_log2": 0.919,
+                "ewsfli1_above_floor": 4,
+                "bcor_above_floor": 10,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "GAPDH",
+                "ewsfli1_median": 13.45,
+                "bcor_median": 13.655,
+                "delta_log2": -0.205,
+                "cliffs_delta": -0.1,
+                "p_mannwhitney": 0.839,
+                "range_log2": 1.257,
+                "ewsfli1_above_floor": 4,
+                "bcor_above_floor": 10,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "RPL13A",
+                "status": "no unique probe"
+              },
+              {
+                "gene": "TBP",
+                "ewsfli1_median": 6.752,
+                "bcor_median": 6.715,
+                "delta_log2": 0.037,
+                "cliffs_delta": 0.05,
+                "p_mannwhitney": 0.945,
+                "range_log2": 1.283,
+                "ewsfli1_above_floor": 4,
+                "bcor_above_floor": 10,
+                "verdict": "NOT SUPPRESSED"
+              },
+              {
+                "gene": "PPIA",
+                "ewsfli1_median": 13.347,
+                "bcor_median": 13.43,
+                "delta_log2": -0.083,
+                "cliffs_delta": 0.05,
+                "p_mannwhitney": 0.945,
+                "range_log2": 1.175,
+                "ewsfli1_above_floor": 4,
+                "bcor_above_floor": 10,
+                "verdict": "NOT SUPPRESSED"
+              }
+            ]
+          }
+        }
+      },
+      "outcome": "FAILS"
+    },
+    "K-32-B1": {
+      "statement": "per gene: strongly suppressed vs EWSR1-NFATc2 but NOT suppressed vs Ewing -> night 10's collective 'whole route' wording is killed for that gene",
+      "rows": [
+        {
+          "gene": "ENPP1",
+          "vs_ewing_A": "STRONGLY SUPPRESSED",
+          "vs_nfatc2_B": "STRONGLY SUPPRESSED",
+          "delta_A": -1.0,
+          "delta_B": -1.0,
+          "comparator_kill_fires": false
+        },
+        {
+          "gene": "ENTPD1",
+          "vs_ewing_A": "NOT SUPPRESSED",
+          "vs_nfatc2_B": "STRONGLY SUPPRESSED",
+          "delta_A": -0.375,
+          "delta_B": -1.0,
+          "comparator_kill_fires": true
+        },
+        {
+          "gene": "NT5E",
+          "vs_ewing_A": "NOT SUPPRESSED",
+          "vs_nfatc2_B": "STRONGLY SUPPRESSED",
+          "delta_A": -0.375,
+          "delta_B": -0.918,
+          "comparator_kill_fires": true
+        },
+        {
+          "gene": "ENPP3",
+          "vs_ewing_A": "STRONGLY SUPPRESSED",
+          "vs_nfatc2_B": "NOT EVALUABLE",
+          "delta_A": -1.0,
+          "delta_B": null,
+          "comparator_kill_fires": false
+        },
+        {
+          "gene": "CD38",
+          "vs_ewing_A": "NOT SUPPRESSED",
+          "vs_nfatc2_B": "NOT SUPPRESSED",
+          "delta_A": 0.375,
+          "delta_B": -0.408,
+          "comparator_kill_fires": false
+        }
+      ],
+      "genes_fired": [
+        "ENTPD1",
+        "NT5E"
+      ],
+      "outcome": "FIRES"
+    },
+    "K-32-B2": {
+      "statement": "ENPP1, ENTPD1 and NT5E all strongly suppressed against BOTH comparators -> the night-10 row stands as written",
+      "outcome": "does not fire"
+    },
+    "K-32-C1": {
+      "statement": "ADORA2B is killed as a CIC-DUX4 elevation if it is not strongly elevated against an Ewing comparator",
+      "vs_ewing": {
+        "gene": "ADORA2B",
+        "cic_cpm": [
+          7.014,
+          2.425,
+          12.308,
+          4.329
+        ],
+        "ewing_cpm": [
+          2.896,
+          4.593,
+          3.573,
+          0.718
+        ],
+        "cic_median": 5.671,
+        "ewing_median": 3.234,
+        "log2fc": 0.725,
+        "cliffs_delta": 0.5,
+        "p_mannwhitney": 0.343,
+        "cic_above_bar": 4,
+        "ewing_above_bar": 3,
+        "verdict": "NOT SUPPRESSED"
+      },
+      "vs_nfatc2": {
+        "gene": "ADORA2B",
+        "cic_median": 4.288,
+        "nfatc2_median": 2.813,
+        "delta_log2": 1.475,
+        "cliffs_delta": 0.735,
+        "p_mannwhitney": 0.00564,
+        "range_log2": 7.692,
+        "cic_above_floor": 14,
+        "nfatc2_above_floor": 7,
+        "verdict": "EQUIVOCAL"
+      },
+      "outcome": "FIRES"
+    },
+    "K-32-D1": {
+      "statement": "the chain is strongly elevated in the Ewing/EWS-FLI1 arm of a cohort containing no CIC sample -> 'Ewing-high' is the more economical framing than 'CIC-low'",
+      "rows": [
+        {
+          "gene": "ENPP1",
+          "ewing_vs_dsrct_C": "NOT SUPPRESSED",
+          "ewsfli1_vs_bcor_D": "NOT SUPPRESSED",
+          "delta_C": 0.556,
+          "delta_D": 0.45,
+          "ewing_high": false
+        },
+        {
+          "gene": "ENPP3",
+          "ewing_vs_dsrct_C": "NOT SUPPRESSED",
+          "ewsfli1_vs_bcor_D": "STRONGLY ELEVATED",
+          "delta_C": 0.556,
+          "delta_D": 0.95,
+          "ewing_high": true
+        },
+        {
+          "gene": "ENTPD1",
+          "ewing_vs_dsrct_C": "NOT SUPPRESSED",
+          "ewsfli1_vs_bcor_D": "EQUIVOCAL",
+          "delta_C": -0.111,
+          "delta_D": -0.85,
+          "ewing_high": false
+        },
+        {
+          "gene": "NT5E",
+          "ewing_vs_dsrct_C": "NOT SUPPRESSED",
+          "ewsfli1_vs_bcor_D": "NOT SUPPRESSED",
+          "delta_C": -0.111,
+          "delta_D": 0.05,
+          "ewing_high": false
+        },
+        {
+          "gene": "CD38",
+          "ewing_vs_dsrct_C": "NOT SUPPRESSED",
+          "ewsfli1_vs_bcor_D": "NOT SUPPRESSED",
+          "delta_C": 1.0,
+          "delta_D": -0.7,
+          "ewing_high": false
+        },
+        {
+          "gene": "ADORA1",
+          "ewing_vs_dsrct_C": "NOT SUPPRESSED",
+          "ewsfli1_vs_bcor_D": "EQUIVOCAL",
+          "delta_C": 0.111,
+          "delta_D": 0.75,
+          "ewing_high": false
+        },
+        {
+          "gene": "ADORA2A",
+          "ewing_vs_dsrct_C": "NOT EVALUABLE",
+          "ewsfli1_vs_bcor_D": "NOT EVALUABLE",
+          "delta_C": null,
+          "delta_D": null,
+          "ewing_high": false
+        },
+        {
+          "gene": "ADORA2B",
+          "ewing_vs_dsrct_C": "NOT SUPPRESSED",
+          "ewsfli1_vs_bcor_D": "NOT SUPPRESSED",
+          "delta_C": 1.0,
+          "delta_D": 0.7,
+          "ewing_high": false
+        },
+        {
+          "gene": "ADORA3",
+          "ewing_vs_dsrct_C": "NOT EVALUABLE",
+          "ewsfli1_vs_bcor_D": "NOT EVALUABLE",
+          "delta_C": null,
+          "delta_D": null,
+          "ewing_high": false
+        }
+      ],
+      "genes_ewing_high": [
+        "ENPP3"
+      ],
+      "power_caveat": "Part C (3 vs 3) cannot return a strong verdict at p < 0.05 (exact floor 0.1); K-32-D1 is decided by Part D alone and Part C contributes direction and magnitude only",
+      "outcome": "FIRES"
+    },
+    "K-32-E1": {
+      "statement": "the DepMap 3-vs-24 direction disagrees with GSE165032's for ENPP1 or ENPP3 -> the cell-line layer is not a valid third read",
+      "rows": [
+        {
+          "gene": "ENPP1",
+          "sign_tissue_A": -1.0,
+          "sign_depmap_E": -1.0,
+          "agree": true
+        },
+        {
+          "gene": "ENPP3",
+          "sign_tissue_A": -1.0,
+          "sign_depmap_E": -1.0,
+          "agree": true
+        }
+      ],
+      "outcome": "does not fire"
+    }
+  },
+  "parts": {
+    "A_GSE165032": {
+      "accession": "GSE165032",
+      "assay": "bulk RNA-seq, one counts matrix",
+      "comparator": "Ewing sarcoma patient-derived models",
+      "n_cic": 4,
+      "n_ewing": 4,
+      "library_sizes": [
+        17962868,
+        11959586,
+        16330616,
+        3234374,
+        14848788,
+        8708342,
+        12873914,
+        11144407
+      ],
+      "chain": [
+        {
+          "gene": "ENPP1",
+          "cic_cpm": [
+            11.746,
+            22.91,
+            16.84,
+            5.874
+          ],
+          "ewing_cpm": [
+            403.804,
+            575.54,
+            1091.432,
+            246.491
+          ],
+          "cic_median": 14.293,
+          "ewing_median": 489.672,
+          "log2fc": -5.05,
+          "cliffs_delta": -1.0,
+          "p_mannwhitney": 0.0286,
+          "cic_above_bar": 4,
+          "ewing_above_bar": 4,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "ENPP3",
+          "cic_cpm": [
+            0.278,
+            0.0,
+            0.184,
+            0.309
+          ],
+          "ewing_cpm": [
+            34.212,
+            136.076,
+            229.456,
+            113.151
+          ],
+          "cic_median": 0.231,
+          "ewing_median": 124.614,
+          "log2fc": -7.419,
+          "cliffs_delta": -1.0,
+          "p_mannwhitney": 0.0286,
+          "cic_above_bar": 0,
+          "ewing_above_bar": 4,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "ENTPD1",
+          "cic_cpm": [
+            13.361,
+            5.937,
+            52.601,
+            10.203
+          ],
+          "ewing_cpm": [
+            89.233,
+            28.593,
+            8.7,
+            35.444
+          ],
+          "cic_median": 11.782,
+          "ewing_median": 32.019,
+          "log2fc": -1.405,
+          "cliffs_delta": -0.375,
+          "p_mannwhitney": 0.486,
+          "cic_above_bar": 4,
+          "ewing_above_bar": 4,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "NT5E",
+          "cic_cpm": [
+            5.4,
+            24.248,
+            21.065,
+            2.473
+          ],
+          "ewing_cpm": [
+            32.595,
+            28.364,
+            1.942,
+            22.433
+          ],
+          "cic_median": 13.232,
+          "ewing_median": 25.398,
+          "log2fc": -0.915,
+          "cliffs_delta": -0.375,
+          "p_mannwhitney": 0.486,
+          "cic_above_bar": 4,
+          "ewing_above_bar": 4,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "CD38",
+          "cic_cpm": [
+            5.233,
+            0.753,
+            0.98,
+            1.237
+          ],
+          "ewing_cpm": [
+            3.031,
+            0.459,
+            0.0,
+            0.987
+          ],
+          "cic_median": 1.108,
+          "ewing_median": 0.723,
+          "log2fc": 0.395,
+          "cliffs_delta": 0.375,
+          "p_mannwhitney": 0.486,
+          "cic_above_bar": 2,
+          "ewing_above_bar": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA1",
+          "cic_cpm": [
+            12.247,
+            15.803,
+            1.102,
+            7.42
+          ],
+          "ewing_cpm": [
+            1.953,
+            0.689,
+            0.0,
+            1.346
+          ],
+          "cic_median": 9.834,
+          "ewing_median": 1.017,
+          "log2fc": 2.768,
+          "cliffs_delta": 0.75,
+          "p_mannwhitney": 0.114,
+          "cic_above_bar": 4,
+          "ewing_above_bar": 2,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA2A",
+          "cic_cpm": [
+            4.12,
+            5.184,
+            5.94,
+            9.894
+          ],
+          "ewing_cpm": [
+            3.704,
+            3.215,
+            2.33,
+            3.051
+          ],
+          "cic_median": 5.562,
+          "ewing_median": 3.133,
+          "log2fc": 0.739,
+          "cliffs_delta": 1.0,
+          "p_mannwhitney": 0.0286,
+          "cic_above_bar": 4,
+          "ewing_above_bar": 4,
+          "verdict": "STRONGLY ELEVATED"
+        },
+        {
+          "gene": "ADORA2B",
+          "cic_cpm": [
+            7.014,
+            2.425,
+            12.308,
+            4.329
+          ],
+          "ewing_cpm": [
+            2.896,
+            4.593,
+            3.573,
+            0.718
+          ],
+          "cic_median": 5.671,
+          "ewing_median": 3.234,
+          "log2fc": 0.725,
+          "cliffs_delta": 0.5,
+          "p_mannwhitney": 0.343,
+          "cic_above_bar": 4,
+          "ewing_above_bar": 3,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA3",
+          "cic_cpm": [
+            1.058,
+            0.669,
+            2.266,
+            0.928
+          ],
+          "ewing_cpm": [
+            34.346,
+            2.526,
+            0.854,
+            10.768
+          ],
+          "cic_median": 0.993,
+          "ewing_median": 6.647,
+          "log2fc": -2.259,
+          "cliffs_delta": -0.625,
+          "p_mannwhitney": 0.2,
+          "cic_above_bar": 2,
+          "ewing_above_bar": 3,
+          "verdict": "NOT SUPPRESSED"
+        }
+      ],
+      "housekeeping": {
+        "as_written_pass": true,
+        "as_written_offenders": [],
+        "by_classifier_pass": true,
+        "by_classifier_offenders": [],
+        "rows": [
+          {
+            "gene": "ACTB",
+            "cic_cpm": [
+              1748.217,
+              3343.009,
+              3611.438,
+              2928.542
+            ],
+            "ewing_cpm": [
+              2895.051,
+              2010.371,
+              1115.667,
+              2961.037
+            ],
+            "cic_median": 3135.775,
+            "ewing_median": 2452.711,
+            "log2fc": 0.354,
+            "cliffs_delta": 0.5,
+            "p_mannwhitney": 0.343,
+            "cic_above_bar": 4,
+            "ewing_above_bar": 4,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "GAPDH",
+            "cic_cpm": [
+              2193.469,
+              1814.277,
+              2248.17,
+              1631.537
+            ],
+            "ewing_cpm": [
+              1321.791,
+              2669.739,
+              1721.0,
+              1241.609
+            ],
+            "cic_median": 2003.873,
+            "ewing_median": 1521.395,
+            "log2fc": 0.397,
+            "cliffs_delta": 0.375,
+            "p_mannwhitney": 0.486,
+            "cic_above_bar": 4,
+            "ewing_above_bar": 4,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "RPL13A",
+            "cic_cpm": [
+              178.535,
+              150.34,
+              268.33,
+              150.261
+            ],
+            "ewing_cpm": [
+              147.15,
+              350.698,
+              273.033,
+              237.159
+            ],
+            "cic_median": 164.437,
+            "ewing_median": 255.096,
+            "log2fc": -0.632,
+            "cliffs_delta": -0.375,
+            "p_mannwhitney": 0.486,
+            "cic_above_bar": 4,
+            "ewing_above_bar": 4,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "TBP",
+            "cic_cpm": [
+              24.885,
+              22.827,
+              15.125,
+              10.821
+            ],
+            "ewing_cpm": [
+              11.718,
+              20.211,
+              17.011,
+              15.434
+            ],
+            "cic_median": 18.976,
+            "ewing_median": 16.222,
+            "log2fc": 0.22,
+            "cliffs_delta": 0.125,
+            "p_mannwhitney": 0.886,
+            "cic_above_bar": 4,
+            "ewing_above_bar": 4,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "PPIA",
+            "cic_cpm": [
+              207.873,
+              275.26,
+              383.513,
+              187.053
+            ],
+            "ewing_cpm": [
+              222.644,
+              399.617,
+              458.058,
+              355.604
+            ],
+            "cic_median": 241.567,
+            "ewing_median": 377.611,
+            "log2fc": -0.643,
+            "cliffs_delta": -0.625,
+            "p_mannwhitney": 0.2,
+            "cic_above_bar": 4,
+            "ewing_above_bar": 4,
+            "verdict": "NOT SUPPRESSED"
+          }
+        ]
+      },
+      "power": {
+        "n_a": 4,
+        "n_b": 4,
+        "p_floor": 0.02857,
+        "strong_verdict_reachable": true
+      },
+      "independence": "NOT an independent night \u2014 these numbers were computed inside night 10's Sim 29 and never applied to L-RC-ADENO-D1"
+    },
+    "B_GSE60740": {
+      "accession": "GSE60740",
+      "platform": "GPL17811",
+      "comparator": "EWSR1-NFATc2 primary tumours",
+      "n_cic": 14,
+      "n_nfatc2": 7,
+      "array_floor_10pct": 2.165,
+      "chain": [
+        {
+          "gene": "ENPP1",
+          "cic_median": 2.514,
+          "nfatc2_median": 8.426,
+          "delta_log2": -5.912,
+          "cliffs_delta": -1.0,
+          "p_mannwhitney": 1.72e-05,
+          "range_log2": 6.607,
+          "cic_above_floor": 14,
+          "nfatc2_above_floor": 7,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "ENPP3",
+          "status": "NOT TESTABLE on this assay (dead probe)",
+          "range_log2": 0.13
+        },
+        {
+          "gene": "ENTPD1",
+          "cic_median": 2.407,
+          "nfatc2_median": 6.014,
+          "delta_log2": -3.607,
+          "cliffs_delta": -1.0,
+          "p_mannwhitney": 1.72e-05,
+          "range_log2": 4.961,
+          "cic_above_floor": 14,
+          "nfatc2_above_floor": 7,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "NT5E",
+          "cic_median": 3.036,
+          "nfatc2_median": 6.26,
+          "delta_log2": -3.225,
+          "cliffs_delta": -0.918,
+          "p_mannwhitney": 0.000206,
+          "range_log2": 8.467,
+          "cic_above_floor": 14,
+          "nfatc2_above_floor": 7,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "CD38",
+          "cic_median": 2.187,
+          "nfatc2_median": 2.2,
+          "delta_log2": -0.013,
+          "cliffs_delta": -0.408,
+          "p_mannwhitney": 0.149,
+          "range_log2": 4.715,
+          "cic_above_floor": 12,
+          "nfatc2_above_floor": 7,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA1",
+          "cic_median": 2.562,
+          "nfatc2_median": 3.62,
+          "delta_log2": -1.058,
+          "cliffs_delta": -0.878,
+          "p_mannwhitney": 0.000516,
+          "range_log2": 3.219,
+          "cic_above_floor": 14,
+          "nfatc2_above_floor": 7,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "ADORA2A",
+          "status": "no unique probe"
+        },
+        {
+          "gene": "ADORA2B",
+          "cic_median": 4.288,
+          "nfatc2_median": 2.813,
+          "delta_log2": 1.475,
+          "cliffs_delta": 0.735,
+          "p_mannwhitney": 0.00564,
+          "range_log2": 7.692,
+          "cic_above_floor": 14,
+          "nfatc2_above_floor": 7,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "ADORA3",
+          "cic_median": 2.166,
+          "nfatc2_median": 5.02,
+          "delta_log2": -2.855,
+          "cliffs_delta": -0.837,
+          "p_mannwhitney": 0.00114,
+          "range_log2": 4.83,
+          "cic_above_floor": 7,
+          "nfatc2_above_floor": 7,
+          "verdict": "EQUIVOCAL"
+        }
+      ],
+      "housekeeping": {
+        "as_written_pass": false,
+        "as_written_offenders": [
+          "TBP"
+        ],
+        "by_classifier_pass": false,
+        "by_classifier_offenders": [
+          "TBP"
+        ],
+        "rows": [
+          {
+            "gene": "ACTB",
+            "cic_median": 11.631,
+            "nfatc2_median": 11.477,
+            "delta_log2": 0.154,
+            "cliffs_delta": 0.204,
+            "p_mannwhitney": 0.488,
+            "range_log2": 3.353,
+            "cic_above_floor": 14,
+            "nfatc2_above_floor": 7,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "GAPDH",
+            "cic_median": 14.605,
+            "nfatc2_median": 14.85,
+            "delta_log2": -0.245,
+            "cliffs_delta": -0.714,
+            "p_mannwhitney": 0.01,
+            "range_log2": 1.034,
+            "cic_above_floor": 14,
+            "nfatc2_above_floor": 7,
+            "verdict": "EQUIVOCAL"
+          },
+          {
+            "gene": "RPL13A",
+            "status": "no unique probe"
+          },
+          {
+            "gene": "TBP",
+            "cic_median": 8.014,
+            "nfatc2_median": 7.222,
+            "delta_log2": 0.793,
+            "cliffs_delta": 0.918,
+            "p_mannwhitney": 0.000206,
+            "range_log2": 2.101,
+            "cic_above_floor": 14,
+            "nfatc2_above_floor": 7,
+            "verdict": "STRONGLY ELEVATED"
+          },
+          {
+            "gene": "PPIA",
+            "cic_median": 9.897,
+            "nfatc2_median": 9.293,
+            "delta_log2": 0.603,
+            "cliffs_delta": 0.694,
+            "p_mannwhitney": 0.00968,
+            "range_log2": 3.609,
+            "cic_above_floor": 14,
+            "nfatc2_above_floor": 7,
+            "verdict": "EQUIVOCAL"
+          }
+        ]
+      },
+      "power": {
+        "n_a": 14,
+        "n_b": 7,
+        "p_floor": 1.72e-05,
+        "strong_verdict_reachable": true
+      }
+    },
+    "C_GSE245914": {
+      "accession": "GSE245914",
+      "assay": "bulk RNA-seq, per-sample featureCounts (GRCh38.p13)",
+      "comparator": "DSRCT (EWSR1::WT1) PDX",
+      "n_ewing": 3,
+      "n_dsrct": 3,
+      "library_sizes": [
+        44831309,
+        48919359,
+        35729085,
+        35198459,
+        36477939,
+        42085998
+      ],
+      "n_genes": 44613,
+      "chain": [
+        {
+          "gene": "ENPP1",
+          "ewing_cpm": [
+            163.056,
+            4.906,
+            13.826
+          ],
+          "dsrct_cpm": [
+            1.364,
+            6.771,
+            6.819
+          ],
+          "ewing_median": 13.826,
+          "dsrct_median": 6.771,
+          "log2fc": 0.978,
+          "cliffs_delta": 0.556,
+          "p_mannwhitney": 0.4,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 3,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ENPP3",
+          "ewing_cpm": [
+            6.402,
+            0.225,
+            43.074
+          ],
+          "dsrct_cpm": [
+            0.085,
+            0.795,
+            3.018
+          ],
+          "ewing_median": 6.402,
+          "dsrct_median": 0.795,
+          "log2fc": 2.414,
+          "cliffs_delta": 0.556,
+          "p_mannwhitney": 0.4,
+          "ewing_above_bar": 2,
+          "dsrct_above_bar": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ENTPD1",
+          "ewing_cpm": [
+            32.343,
+            12.858,
+            39.772
+          ],
+          "dsrct_cpm": [
+            28.155,
+            15.461,
+            177.565
+          ],
+          "ewing_median": 32.343,
+          "dsrct_median": 28.155,
+          "log2fc": 0.197,
+          "cliffs_delta": -0.111,
+          "p_mannwhitney": 1.0,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 3,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "NT5E",
+          "ewing_cpm": [
+            27.169,
+            2.555,
+            0.0
+          ],
+          "dsrct_cpm": [
+            44.377,
+            1.371,
+            0.309
+          ],
+          "ewing_median": 2.555,
+          "dsrct_median": 1.371,
+          "log2fc": 0.708,
+          "cliffs_delta": -0.111,
+          "p_mannwhitney": 1.0,
+          "ewing_above_bar": 2,
+          "dsrct_above_bar": 2,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "CD38",
+          "ewing_cpm": [
+            9.368,
+            2.003,
+            0.336
+          ],
+          "dsrct_cpm": [
+            0.142,
+            0.082,
+            0.19
+          ],
+          "ewing_median": 2.003,
+          "dsrct_median": 0.142,
+          "log2fc": 1.963,
+          "cliffs_delta": 1.0,
+          "p_mannwhitney": 0.1,
+          "ewing_above_bar": 2,
+          "dsrct_above_bar": 0,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA1",
+          "ewing_cpm": [
+            0.112,
+            13.819,
+            0.056
+          ],
+          "dsrct_cpm": [
+            0.114,
+            5.044,
+            0.024
+          ],
+          "ewing_median": 0.112,
+          "dsrct_median": 0.114,
+          "log2fc": -0.005,
+          "cliffs_delta": 0.111,
+          "p_mannwhitney": 1.0,
+          "ewing_above_bar": 1,
+          "dsrct_above_bar": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA2A",
+          "status": "BELOW DETECTION BAR in this series",
+          "max_cpm": 0.252
+        },
+        {
+          "gene": "ADORA2B",
+          "ewing_cpm": [
+            1.896,
+            13.696,
+            1.679
+          ],
+          "dsrct_cpm": [
+            0.994,
+            1.124,
+            0.38
+          ],
+          "ewing_median": 1.896,
+          "dsrct_median": 0.994,
+          "log2fc": 0.681,
+          "cliffs_delta": 1.0,
+          "p_mannwhitney": 0.1,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA3",
+          "status": "BELOW DETECTION BAR in this series",
+          "max_cpm": 0.095
+        }
+      ],
+      "mhc_i": [
+        {
+          "gene": "HLA-A",
+          "ewing_cpm": [
+            263.142,
+            3.557,
+            9.208
+          ],
+          "dsrct_cpm": [
+            0.938,
+            2.166,
+            15.326
+          ],
+          "ewing_median": 9.208,
+          "dsrct_median": 2.166,
+          "log2fc": 1.865,
+          "cliffs_delta": 0.556,
+          "p_mannwhitney": 0.4,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 2,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "HLA-B",
+          "ewing_cpm": [
+            12.692,
+            11.856,
+            12.063
+          ],
+          "dsrct_cpm": [
+            1.761,
+            39.037,
+            0.998
+          ],
+          "ewing_median": 12.063,
+          "dsrct_median": 1.761,
+          "log2fc": 2.474,
+          "cliffs_delta": 0.333,
+          "p_mannwhitney": 0.7,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 2,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "HLA-C",
+          "ewing_cpm": [
+            2.208,
+            11.795,
+            1.707
+          ],
+          "dsrct_cpm": [
+            0.369,
+            21.054,
+            2.091
+          ],
+          "ewing_median": 2.208,
+          "dsrct_median": 2.091,
+          "log2fc": 0.064,
+          "cliffs_delta": 0.111,
+          "p_mannwhitney": 1.0,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 2,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "B2M",
+          "ewing_cpm": [
+            169.881,
+            7.829,
+            86.624
+          ],
+          "dsrct_cpm": [
+            8.552,
+            38.708,
+            15.373
+          ],
+          "ewing_median": 86.624,
+          "dsrct_median": 15.373,
+          "log2fc": 2.456,
+          "cliffs_delta": 0.333,
+          "p_mannwhitney": 0.7,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 3,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "TAP1",
+          "status": "BELOW DETECTION BAR in this series",
+          "max_cpm": 0.027
+        },
+        {
+          "gene": "TAP2",
+          "status": "BELOW DETECTION BAR in this series",
+          "max_cpm": 0.756
+        },
+        {
+          "gene": "NLRC5",
+          "ewing_cpm": [
+            2.632,
+            8.565,
+            12.987
+          ],
+          "dsrct_cpm": [
+            1.222,
+            9.704,
+            1.188
+          ],
+          "ewing_median": 8.565,
+          "dsrct_median": 1.222,
+          "log2fc": 2.397,
+          "cliffs_delta": 0.556,
+          "p_mannwhitney": 0.4,
+          "ewing_above_bar": 3,
+          "dsrct_above_bar": 3,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "HLA-E",
+          "status": "BELOW DETECTION BAR in this series",
+          "max_cpm": 0.0
+        },
+        {
+          "gene": "PSMB8",
+          "status": "BELOW DETECTION BAR in this series",
+          "max_cpm": 0.0
+        },
+        {
+          "gene": "PSMB9",
+          "status": "BELOW DETECTION BAR in this series",
+          "max_cpm": 0.0
+        }
+      ],
+      "housekeeping": {
+        "as_written_pass": false,
+        "as_written_offenders": [
+          "ACTB",
+          "GAPDH"
+        ],
+        "by_classifier_pass": true,
+        "by_classifier_offenders": [],
+        "rows": [
+          {
+            "gene": "ACTB",
+            "ewing_cpm": [
+              3703.662,
+              3280.112,
+              2425.083
+            ],
+            "dsrct_cpm": [
+              4332.008,
+              5327.384,
+              4229.007
+            ],
+            "ewing_median": 3280.112,
+            "dsrct_median": 4332.008,
+            "log2fc": -0.401,
+            "cliffs_delta": -1.0,
+            "p_mannwhitney": 0.1,
+            "ewing_above_bar": 3,
+            "dsrct_above_bar": 3,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "GAPDH",
+            "ewing_cpm": [
+              3812.336,
+              5482.676,
+              3723.353
+            ],
+            "dsrct_cpm": [
+              2390.332,
+              936.292,
+              528.751
+            ],
+            "ewing_median": 3812.336,
+            "dsrct_median": 936.292,
+            "log2fc": 2.025,
+            "cliffs_delta": 1.0,
+            "p_mannwhitney": 0.1,
+            "ewing_above_bar": 3,
+            "dsrct_above_bar": 3,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "RPL13A",
+            "ewing_cpm": [
+              280.139,
+              668.815,
+              1229.838
+            ],
+            "dsrct_cpm": [
+              435.957,
+              138.933,
+              152.996
+            ],
+            "ewing_median": 668.815,
+            "dsrct_median": 152.996,
+            "log2fc": 2.124,
+            "cliffs_delta": 0.778,
+            "p_mannwhitney": 0.2,
+            "ewing_above_bar": 3,
+            "dsrct_above_bar": 3,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "TBP",
+            "ewing_cpm": [
+              16.707,
+              18.582,
+              20.096
+            ],
+            "dsrct_cpm": [
+              28.467,
+              20.314,
+              15.136
+            ],
+            "ewing_median": 18.582,
+            "dsrct_median": 20.314,
+            "log2fc": -0.125,
+            "cliffs_delta": -0.333,
+            "p_mannwhitney": 0.7,
+            "ewing_above_bar": 3,
+            "dsrct_above_bar": 3,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "PPIA",
+            "ewing_cpm": [
+              207.154,
+              225.35,
+              265.61
+            ],
+            "dsrct_cpm": [
+              358.538,
+              154.998,
+              166.279
+            ],
+            "ewing_median": 225.35,
+            "dsrct_median": 166.279,
+            "log2fc": 0.437,
+            "cliffs_delta": 0.333,
+            "p_mannwhitney": 0.7,
+            "ewing_above_bar": 3,
+            "dsrct_above_bar": 3,
+            "verdict": "NOT SUPPRESSED"
+          }
+        ]
+      },
+      "power": {
+        "n_a": 3,
+        "n_b": 3,
+        "p_floor": 0.1,
+        "strong_verdict_reachable": false
+      },
+      "note": "NEW TO THIS REPOSITORY; contains no CIC-DUX4 sample"
+    },
+    "D_GSE34800": {
+      "accession": "GSE34800",
+      "platform": "GPL570",
+      "comparator": "BCOR-CCNB3 primary tumours",
+      "n_ewsfli1": 4,
+      "n_bcor": 10,
+      "array_floor_10pct": 2.212,
+      "chain": [
+        {
+          "gene": "ENPP1",
+          "ewsfli1_median": 7.851,
+          "bcor_median": 6.385,
+          "delta_log2": 1.467,
+          "cliffs_delta": 0.45,
+          "p_mannwhitney": 0.24,
+          "range_log2": 3.895,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ENPP3",
+          "ewsfli1_median": 9.401,
+          "bcor_median": 2.981,
+          "delta_log2": 6.42,
+          "cliffs_delta": 0.95,
+          "p_mannwhitney": 0.004,
+          "range_log2": 6.959,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "STRONGLY ELEVATED"
+        },
+        {
+          "gene": "ENTPD1",
+          "ewsfli1_median": 3.357,
+          "bcor_median": 5.145,
+          "delta_log2": -1.788,
+          "cliffs_delta": -0.85,
+          "p_mannwhitney": 0.014,
+          "range_log2": 4.686,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "NT5E",
+          "ewsfli1_median": 3.126,
+          "bcor_median": 3.195,
+          "delta_log2": -0.068,
+          "cliffs_delta": 0.05,
+          "p_mannwhitney": 0.945,
+          "range_log2": 3.628,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "CD38",
+          "ewsfli1_median": 2.444,
+          "bcor_median": 3.69,
+          "delta_log2": -1.246,
+          "cliffs_delta": -0.7,
+          "p_mannwhitney": 0.0539,
+          "range_log2": 6.233,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA1",
+          "ewsfli1_median": 3.023,
+          "bcor_median": 2.966,
+          "delta_log2": 0.057,
+          "cliffs_delta": 0.75,
+          "p_mannwhitney": 0.036,
+          "range_log2": 0.703,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "ADORA2A",
+          "status": "no unique probe"
+        },
+        {
+          "gene": "ADORA2B",
+          "ewsfli1_median": 3.072,
+          "bcor_median": 2.074,
+          "delta_log2": 0.998,
+          "cliffs_delta": 0.7,
+          "p_mannwhitney": 0.0539,
+          "range_log2": 2.574,
+          "ewsfli1_above_floor": 2,
+          "bcor_above_floor": 0,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA3",
+          "status": "NOT TESTABLE on this assay (dead probe)",
+          "range_log2": 0.065
+        }
+      ],
+      "mhc_i": [
+        {
+          "gene": "HLA-A",
+          "ewsfli1_median": 12.07,
+          "bcor_median": 10.907,
+          "delta_log2": 1.163,
+          "cliffs_delta": 0.8,
+          "p_mannwhitney": 0.024,
+          "range_log2": 2.67,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "HLA-B",
+          "ewsfli1_median": 11.126,
+          "bcor_median": 9.997,
+          "delta_log2": 1.129,
+          "cliffs_delta": 0.7,
+          "p_mannwhitney": 0.0539,
+          "range_log2": 3.236,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "HLA-C",
+          "ewsfli1_median": 11.035,
+          "bcor_median": 10.043,
+          "delta_log2": 0.991,
+          "cliffs_delta": 0.85,
+          "p_mannwhitney": 0.014,
+          "range_log2": 3.245,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "B2M",
+          "ewsfli1_median": 14.098,
+          "bcor_median": 13.225,
+          "delta_log2": 0.873,
+          "cliffs_delta": 0.95,
+          "p_mannwhitney": 0.004,
+          "range_log2": 1.707,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "STRONGLY ELEVATED"
+        },
+        {
+          "gene": "TAP1",
+          "ewsfli1_median": 7.07,
+          "bcor_median": 4.917,
+          "delta_log2": 2.153,
+          "cliffs_delta": 1.0,
+          "p_mannwhitney": 0.002,
+          "range_log2": 4.083,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "STRONGLY ELEVATED"
+        },
+        {
+          "gene": "TAP2",
+          "ewsfli1_median": 5.85,
+          "bcor_median": 5.314,
+          "delta_log2": 0.536,
+          "cliffs_delta": 0.45,
+          "p_mannwhitney": 0.24,
+          "range_log2": 2.435,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "NLRC5",
+          "ewsfli1_median": 3.869,
+          "bcor_median": 3.882,
+          "delta_log2": -0.014,
+          "cliffs_delta": -0.1,
+          "p_mannwhitney": 0.839,
+          "range_log2": 2.928,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "HLA-E",
+          "ewsfli1_median": 10.743,
+          "bcor_median": 9.779,
+          "delta_log2": 0.965,
+          "cliffs_delta": 0.85,
+          "p_mannwhitney": 0.014,
+          "range_log2": 1.87,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "PSMB8",
+          "ewsfli1_median": 6.059,
+          "bcor_median": 5.359,
+          "delta_log2": 0.7,
+          "cliffs_delta": 0.6,
+          "p_mannwhitney": 0.106,
+          "range_log2": 3.541,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "PSMB9",
+          "ewsfli1_median": 5.432,
+          "bcor_median": 3.459,
+          "delta_log2": 1.973,
+          "cliffs_delta": 0.65,
+          "p_mannwhitney": 0.0759,
+          "range_log2": 3.311,
+          "ewsfli1_above_floor": 4,
+          "bcor_above_floor": 10,
+          "verdict": "NOT SUPPRESSED"
+        }
+      ],
+      "housekeeping": {
+        "as_written_pass": true,
+        "as_written_offenders": [],
+        "by_classifier_pass": true,
+        "by_classifier_offenders": [],
+        "rows": [
+          {
+            "gene": "ACTB",
+            "ewsfli1_median": 13.977,
+            "bcor_median": 13.911,
+            "delta_log2": 0.067,
+            "cliffs_delta": 0.25,
+            "p_mannwhitney": 0.539,
+            "range_log2": 0.919,
+            "ewsfli1_above_floor": 4,
+            "bcor_above_floor": 10,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "GAPDH",
+            "ewsfli1_median": 13.45,
+            "bcor_median": 13.655,
+            "delta_log2": -0.205,
+            "cliffs_delta": -0.1,
+            "p_mannwhitney": 0.839,
+            "range_log2": 1.257,
+            "ewsfli1_above_floor": 4,
+            "bcor_above_floor": 10,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "RPL13A",
+            "status": "no unique probe"
+          },
+          {
+            "gene": "TBP",
+            "ewsfli1_median": 6.752,
+            "bcor_median": 6.715,
+            "delta_log2": 0.037,
+            "cliffs_delta": 0.05,
+            "p_mannwhitney": 0.945,
+            "range_log2": 1.283,
+            "ewsfli1_above_floor": 4,
+            "bcor_above_floor": 10,
+            "verdict": "NOT SUPPRESSED"
+          },
+          {
+            "gene": "PPIA",
+            "ewsfli1_median": 13.347,
+            "bcor_median": 13.43,
+            "delta_log2": -0.083,
+            "cliffs_delta": 0.05,
+            "p_mannwhitney": 0.945,
+            "range_log2": 1.175,
+            "ewsfli1_above_floor": 4,
+            "bcor_above_floor": 10,
+            "verdict": "NOT SUPPRESSED"
+          }
+        ]
+      },
+      "power": {
+        "n_a": 4,
+        "n_b": 10,
+        "p_floor": 0.001998,
+        "strong_verdict_reachable": true
+      },
+      "note": "contains no CIC-DUX4 sample"
+    },
+    "E_DepMap": {
+      "release": "DepMap 24Q4 OmicsExpressionProteinCodingGenesTPMLogp1",
+      "n_cic": 3,
+      "n_ewing": 24,
+      "cic_lines": [
+        "TE441T",
+        "NCCCDS1X1C1",
+        "NCCCDS1X3C1"
+      ],
+      "rows": [
+        {
+          "gene": "ENPP1",
+          "cic_values": [
+            0.275,
+            0.903,
+            0.07
+          ],
+          "cic_median": 0.275,
+          "ewing_median": 3.205,
+          "delta_log2": -2.93,
+          "cliffs_delta": -0.917,
+          "p_mannwhitney": 0.00479,
+          "n_cic_below_ewing_median": 3,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "ENPP3",
+          "cic_values": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cic_median": 0.0,
+          "ewing_median": 2.888,
+          "delta_log2": -2.888,
+          "cliffs_delta": -1.0,
+          "p_mannwhitney": 0.00613,
+          "n_cic_below_ewing_median": 3,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "ENTPD1",
+          "cic_values": [
+            0.669,
+            0.903,
+            0.585
+          ],
+          "cic_median": 0.669,
+          "ewing_median": 1.731,
+          "delta_log2": -1.062,
+          "cliffs_delta": -1.0,
+          "p_mannwhitney": 0.00616,
+          "n_cic_below_ewing_median": 3,
+          "verdict": "STRONGLY SUPPRESSED"
+        },
+        {
+          "gene": "NT5E",
+          "cic_values": [
+            1.208,
+            0.0,
+            0.014
+          ],
+          "cic_median": 0.014,
+          "ewing_median": 0.338,
+          "delta_log2": -0.324,
+          "cliffs_delta": -0.431,
+          "p_mannwhitney": 0.247,
+          "n_cic_below_ewing_median": 2,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "CD38",
+          "cic_values": [
+            1.753,
+            0.322,
+            0.189
+          ],
+          "cic_median": 0.322,
+          "ewing_median": 0.077,
+          "delta_log2": 0.245,
+          "cliffs_delta": 0.806,
+          "p_mannwhitney": 0.0275,
+          "n_cic_below_ewing_median": 0,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "ADORA1",
+          "cic_values": [
+            1.884,
+            1.454,
+            0.705
+          ],
+          "cic_median": 1.454,
+          "ewing_median": 0.118,
+          "delta_log2": 1.336,
+          "cliffs_delta": 0.806,
+          "p_mannwhitney": 0.0275,
+          "n_cic_below_ewing_median": 0,
+          "verdict": "EQUIVOCAL"
+        },
+        {
+          "gene": "ADORA2A",
+          "cic_values": [
+            0.895,
+            0.536,
+            1.007
+          ],
+          "cic_median": 0.895,
+          "ewing_median": 0.815,
+          "delta_log2": 0.08,
+          "cliffs_delta": -0.028,
+          "p_mannwhitney": 0.969,
+          "n_cic_below_ewing_median": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA2B",
+          "cic_values": [
+            2.705,
+            1.774,
+            0.623
+          ],
+          "cic_median": 1.774,
+          "ewing_median": 1.281,
+          "delta_log2": 0.493,
+          "cliffs_delta": 0.139,
+          "p_mannwhitney": 0.743,
+          "n_cic_below_ewing_median": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ADORA3",
+          "cic_values": [
+            0.0,
+            0.0,
+            0.014
+          ],
+          "cic_median": 0.0,
+          "ewing_median": 0.0,
+          "delta_log2": 0.0,
+          "cliffs_delta": 0.222,
+          "p_mannwhitney": 0.289,
+          "n_cic_below_ewing_median": 0,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "ACTB",
+          "cic_values": [
+            11.103,
+            10.508,
+            11.221
+          ],
+          "cic_median": 11.103,
+          "ewing_median": 11.064,
+          "delta_log2": 0.039,
+          "cliffs_delta": -0.139,
+          "p_mannwhitney": 0.743,
+          "n_cic_below_ewing_median": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "GAPDH",
+          "cic_values": [
+            12.085,
+            11.332,
+            11.505
+          ],
+          "cic_median": 11.505,
+          "ewing_median": 11.963,
+          "delta_log2": -0.458,
+          "cliffs_delta": -0.528,
+          "p_mannwhitney": 0.162,
+          "n_cic_below_ewing_median": 2,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "RPL13A",
+          "cic_values": [
+            11.375,
+            12.764,
+            12.389
+          ],
+          "cic_median": 12.389,
+          "ewing_median": 11.641,
+          "delta_log2": 0.748,
+          "cliffs_delta": 0.611,
+          "p_mannwhitney": 0.101,
+          "n_cic_below_ewing_median": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "TBP",
+          "cic_values": [
+            5.121,
+            3.706,
+            4.064
+          ],
+          "cic_median": 4.064,
+          "ewing_median": 4.016,
+          "delta_log2": 0.048,
+          "cliffs_delta": 0.056,
+          "p_mannwhitney": 0.914,
+          "n_cic_below_ewing_median": 1,
+          "verdict": "NOT SUPPRESSED"
+        },
+        {
+          "gene": "PPIA",
+          "cic_values": [
+            11.645,
+            11.78,
+            12.133
+          ],
+          "cic_median": 11.78,
+          "ewing_median": 12.079,
+          "delta_log2": -0.299,
+          "cliffs_delta": -0.194,
+          "p_mannwhitney": 0.635,
+          "n_cic_below_ewing_median": 2,
+          "verdict": "NOT SUPPRESSED"
+        }
+      ],
+      "adr_0029_note": "n = 3 is a DIRECTION; p at the 24-vs-3 Mann-Whitney floor (3.4e-4) means complete separation, not a precise probability"
+    },
+    "F_GSE328405": {
+      "accession": "GSE328405",
+      "rows": [
+        {
+          "gene": "ENPP1",
+          "ensembl": "ENSG00000197594",
+          "untreated_cpm": [
+            0.596,
+            0.389
+          ],
+          "median_cpm": 0.492,
+          "above_bar": 0
+        },
+        {
+          "gene": "ENPP3",
+          "ensembl": "ENSG00000154269",
+          "untreated_cpm": [
+            0.0,
+            0.0
+          ],
+          "median_cpm": 0.0,
+          "above_bar": 0
+        },
+        {
+          "gene": "ENTPD1",
+          "ensembl": "ENSG00000138185",
+          "untreated_cpm": [
+            4.766,
+            4.943
+          ],
+          "median_cpm": 4.854,
+          "above_bar": 2
+        },
+        {
+          "gene": "NT5E",
+          "ensembl": "ENSG00000135318",
+          "untreated_cpm": [
+            0.921,
+            0.833
+          ],
+          "median_cpm": 0.877,
+          "above_bar": 0
+        },
+        {
+          "gene": "CD38",
+          "ensembl": "ENSG00000004468",
+          "untreated_cpm": [
+            0.0,
+            0.0
+          ],
+          "median_cpm": 0.0,
+          "above_bar": 0
+        },
+        {
+          "gene": "ADORA1",
+          "ensembl": "ENSG00000163485",
+          "untreated_cpm": [
+            0.271,
+            0.528
+          ],
+          "median_cpm": 0.4,
+          "above_bar": 0
+        },
+        {
+          "gene": "ADORA2A",
+          "ensembl": "ENSG00000128271",
+          "untreated_cpm": [
+            0.0,
+            0.0
+          ],
+          "median_cpm": 0.0,
+          "above_bar": 0
+        },
+        {
+          "gene": "ADORA2B",
+          "ensembl": "ENSG00000170425",
+          "untreated_cpm": [
+            5.741,
+            7.637
+          ],
+          "median_cpm": 6.689,
+          "above_bar": 2
+        },
+        {
+          "gene": "ADORA3",
+          "ensembl": "ENSG00000282608",
+          "untreated_cpm": [
+            0.0,
+            0.0
+          ],
+          "median_cpm": 0.0,
+          "above_bar": 0
+        },
+        {
+          "gene": "ETV4",
+          "ensembl": "ENSG00000175832",
+          "untreated_cpm": [
+            1044.192,
+            1089.128
+          ],
+          "median_cpm": 1066.66,
+          "above_bar": 2
+        },
+        {
+          "gene": "ACTB",
+          "ensembl": "ENSG00000075624",
+          "untreated_cpm": [
+            2817.506,
+            3081.214
+          ],
+          "median_cpm": 2949.36,
+          "above_bar": 2
+        },
+        {
+          "gene": "GAPDH",
+          "ensembl": "ENSG00000111640",
+          "untreated_cpm": [
+            1736.375,
+            1765.097
+          ],
+          "median_cpm": 1750.736,
+          "above_bar": 2
+        },
+        {
+          "gene": "RPL13A",
+          "ensembl": "ENSG00000142541",
+          "untreated_cpm": [
+            1750.186,
+            1831.773
+          ],
+          "median_cpm": 1790.979,
+          "above_bar": 2
+        },
+        {
+          "gene": "TBP",
+          "ensembl": "ENSG00000112592",
+          "untreated_cpm": [
+            29.871,
+            30.491
+          ],
+          "median_cpm": 30.181,
+          "above_bar": 2
+        },
+        {
+          "gene": "PPIA",
+          "ensembl": "ENSG00000196262",
+          "untreated_cpm": [
+            1727.708,
+            1769.18
+          ],
+          "median_cpm": 1748.444,
+          "above_bar": 2
+        }
+      ],
+      "status": "direction only, no criterion attached"
+    }
+  },
+  "declared_free_choices": {
+    "estimator": "group summary = MEDIAN over samples (linear CPM for RNA-seq, log2 intensity for arrays); contrast = log2((medA+0.5)/(medB+0.5)) for RNA-seq, medA-medB for arrays; effect size = Cliff's delta on raw per-sample values; p = two-sided Mann-Whitney U",
+    "thresholds": {
+      "expressed_bar_cpm": 1.0,
+      "expressed_bar_anchor": "Sim 29's declared bar on GSE165032",
+      "strong_suppression": "Cliff's delta <= -0.9 AND p<0.05",
+      "strong_suppression_anchor": "delta -1.00 = complete separation, the value night 10 quoted for ENPP1 and ENTPD1",
+      "not_suppressed": "|delta| < 0.5 OR p > 0.05",
+      "equivocal_band": "between the two, counts for neither side"
+    },
+    "detection_floor": {
+      "array": "total range < 0.3 log2 across ALL samples -> NOT TESTABLE on that assay",
+      "array_floor": "series' own 10th percentile",
+      "rnaseq": "max CPM across all samples < 1.0 -> below the detection bar in that series"
+    }
+  },
+  "independence_note": "Part A re-derives numbers night 10's Sim 29 already computed and did not apply to this row: it is a REGISTER-MAINTENANCE CORRECTION, NOT an independent night. Parts C, D, E are the independent work."
+}

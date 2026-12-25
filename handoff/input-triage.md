@@ -90,6 +90,34 @@ in scope and should be ingested rather than pattern-matched to this exclusion.
 
 ---
 
+## Night 11 — 2026-12-25: archive.org scan, 18 hits, all 18 dropped
+
+**Verdict: EXCLUDE, all eighteen.** Carol's scan for items mentioning sarcoma added to archive.org in
+the last 24 hours returned **18 items, every one of them the same bulk machine-written "Second Medical
+Opinion (2027)" guide series** already excluded under Item 2 and under night 7 — this cycle covering
+**bladder sarcoma, Kaposi sarcoma and extraosseous Ewing sarcoma**, in **English and Spanish**, under
+`-guide` / `-info` suffixes and bare identifiers. **No real research in the batch.**
+
+Both night-7 grounds apply unchanged, either sufficient on its own: (1) no research content, no
+evidence tier, no verifiable identifier; (2) **`SCOPE.md` boundary 5** — second-opinion / individual-care
+material is outside this repository regardless of quality (ADR-0028).
+
+**So night 11, like nights 8, 9 and 10, ran entirely from `handoff/HANDOFF.md` and
+`simulation-output/leads-register.md`.** Nothing from this scan entered the evidence base.
+
+> **Backlog note (recorded now rather than left implicit):** nights **8, 9 and 10** each reported the
+> same verdict on the same series in their `HANDOFF.md` sections but **did not add a row here**. Those
+> three scans — Ewing, synovial, undifferentiated pleomorphic, soft-tissue, EN and ES — are
+> **EXCLUDE on the same two grounds**, logged retrospectively in this one line so the count is honest
+> rather than silently missing.
+
+**The standing night-7 note still holds and is not weakened:** genuine **extraosseous Ewing sarcoma**
+literature is on-topic under Era-B weighting (`CASE-BASELINE.md` §5a). Tonight's batch contains an
+extraosseous-Ewing *title*, and it is excluded for being a machine-written patient guide, **not for its
+topic**. Do not pattern-match a real paper to this exclusion.
+
+---
+
 ## Night 7 — 2026-12-23: archive.org scan, 6 hits, all 6 dropped
 
 **Verdict: EXCLUDE, all six** — and the reason is now **two-fold**, where previously it was one.

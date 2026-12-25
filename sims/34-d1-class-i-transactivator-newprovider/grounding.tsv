@@ -1,0 +1,59 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.949	0	5
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9	0.907	61	110
+oncology_detection_superclinical	Organism	ETV4 ETV5	0.923	153	162
+oncology_detection_superclinical	Gene_or_gene_product	DUSP6	0.490	163	168
+oncology_detection_superclinical	Organism	6	0.864	167	168
+oncology_detection_superclinical	Gene_or_gene_product	CCND2 SPRY4	0.932	169	180
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.950	195	203
+oncology_detection_superclinical	Gene_or_gene_product	ACTB GAPDH RPL13A TBP PPIA	0.859	218	244
+oncology_detection_superclinical	Gene_or_gene_product	MYC NPM1 NCL CDK2 CDK9 CCNE1	0.876	276	304
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.953	339	343
+oncology_detection_superclinical	Gene_or_gene_product	ENPP1 ENPP3 ENTPD1 NT5E CD38 ADORA2B	0.930	387	423
+oncology_detection_superclinical	Gene_or_gene_product	adenosine receptor	0.716	447	465
+oncology_detection_superclinical	Simple_chemical	iP300w	0.934	473	479
+oncology_detection_superclinical	Gene_or_gene_product	p300 CBP bromodomain	0.711	485	505
+oncology_detection_superclinical	Simple_chemical	Tagtociclib	0.964	540	551
+oncology_detection_superclinical	Gene_or_gene_product	CDK2	0.930	557	561
+oncology_detection_superclinical	Gene_or_gene_product	CDK9	0.937	566	570
+oncology_detection_superclinical	Simple_chemical	Tazemetostat	0.953	604	616
+oncology_detection_superclinical	Gene_or_gene_product	EZH2	0.944	623	627
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.913	662	678
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.952	683	696
+oncology_detection_superclinical	Cancer	small round cell sarcomas	0.883	701	726
+genome_detection_bioclinical	GENE/PROTEIN	NLRC5	0.946	0	5
+genome_detection_bioclinical	GENE/PROTEIN	class-I	0.516	13	20
+genome_detection_bioclinical	GENE/PROTEIN	HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9	0.900	61	110
+genome_detection_bioclinical	GENE/PROTEIN	MHC	0.763	120	123
+genome_detection_bioclinical	GENE/PROTEIN	ETV4 ETV5 DUSP6 CCND2 SPRY4	0.886	153	180
+genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4 target genes	0.836	195	216
+genome_detection_bioclinical	GENE/PROTEIN	ACTB GAPDH RPL13A TBP PPIA	0.896	218	244
+genome_detection_bioclinical	GENE/PROTEIN	MYC NPM1 NCL CDK2 CDK9 CCNE1	0.916	276	304
+genome_detection_bioclinical	GENE/PROTEIN	ENPP1 ENPP3 ENTPD1 NT5E CD38 ADORA2B	0.924	387	423
+genome_detection_bioclinical	GENE/PROTEIN	adenosine receptor	0.923	447	465
+genome_detection_bioclinical	GENE/PROTEIN	iP300w	0.950	473	479
+genome_detection_bioclinical	GENE/PROTEIN	p300 CBP bromodomain	0.925	485	505
+genome_detection_bioclinical	GENE/PROTEIN	Tagtociclib	0.952	540	551
+genome_detection_bioclinical	GENE/PROTEIN	CDK2	0.952	557	561
+genome_detection_bioclinical	GENE/PROTEIN	CDK9	0.950	566	570
+genome_detection_bioclinical	GENE/PROTEIN	EZH2	0.949	623	627
+protein_detection_pubmed	protein	NLRC5	0.936	0	5
+protein_detection_pubmed	protein_familiy_or_group	class-I	0.778	13	20
+protein_detection_pubmed	protein	HLA-A	0.499	61	66
+protein_detection_pubmed	protein_enum	HLA-B	0.329	67	72
+protein_detection_pubmed	protein	HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9	0.832	73	110
+protein_detection_pubmed	protein_familiy_or_group	MHC class-I	0.954	120	131
+protein_detection_pubmed	protein	ETV4 ETV5 DUSP6 CCND2 SPRY4	0.934	153	180
+protein_detection_pubmed	protein	CIC-DUX4	0.893	195	203
+protein_detection_pubmed	protein	RPL13A	0.844	229	235
+protein_detection_pubmed	protein	PPIA	0.503	240	244
+protein_detection_pubmed	protein	MYC NPM1 NCL CDK2 CDK9 CCNE1	0.929	276	304
+protein_detection_pubmed	protein	POLE	0.917	339	343
+protein_detection_pubmed	protein	ENPP1 ENPP3 ENTPD1 NT5E CD38 ADORA2B	0.918	387	423
+protein_detection_pubmed	protein_familiy_or_group	ectoenzyme	0.872	432	442
+protein_detection_pubmed	protein_familiy_or_group	adenosine receptor	0.918	447	465
+protein_detection_pubmed	protein	iP300w	0.555	473	479
+protein_detection_pubmed	protein	p300 CBP	0.915	485	493
+protein_detection_pubmed	protein	CDK2	0.932	557	561
+protein_detection_pubmed	protein	CDK9	0.926	566	570
+protein_detection_pubmed	protein	EZH2	0.933	623	627

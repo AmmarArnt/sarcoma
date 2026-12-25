@@ -1,0 +1,11 @@
+NLRC5 is the class-I transactivator and the node under test.
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 form the MHC class-I presentation module.
+ETV4 ETV5 DUSP6 CCND2 SPRY4 are canonical CIC-DUX4 target genes.
+ACTB GAPDH RPL13A TBP PPIA are the housekeeping controls.
+MYC NPM1 NCL CDK2 CDK9 CCNE1 are the tagtociclib action panel.
+POLE is the knockdown target in the siPOLE arm.
+ENPP1 ENPP3 ENTPD1 NT5E CD38 ADORA2B are the ectoenzyme and adenosine receptor panel.
+iP300w is a p300 CBP bromodomain inhibitor used at 0.3 micromolar.
+Tagtociclib is a CDK2 and CDK9 inhibitor used at 200 nanomolar.
+Tazemetostat is an EZH2 inhibitor referenced from Sim 17.
+CIC-DUX4 sarcoma and Ewing sarcoma are small round cell sarcomas.

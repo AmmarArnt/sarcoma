@@ -1,0 +1,244 @@
+========================================================================================
+Sim 33 — does SLFN11's alkylator association survive removal of per-line
+         GENERAL drug sensitivity? (the Sim 25 lesson, applied to NCI-60)
+========================================================================================
+HARD BOUND B1: no sarcoma line of any kind in NCI-60. P3/P4, and residualisation
+               cannot change that.
+HARD BOUND B2: same SOURCE as night 10 (Pommier laboratory). Independent on METHOD
+               and DIRECTION only. The handoff's priority 3 is NOT addressed here.
+DECLARED (ADR-0030): general sensitivity computed BOTH ways (median and mean);
+  confound removed by partial Spearman on ranks, checked against OLS-residual
+  Spearman; class summary = median of member rhos; negative band RECOMPUTED.
+K-33-A0 (three legs) is evaluated FIRST and gates everything.
+
+[0] activity 26572 compounds x 62 lines; expression 23808 genes; 60 lines in both
+
+========================================================================================
+K-33-A0 — ADEQUACY (three legs)
+========================================================================================
+  (a) SLFN11 log2(FPKM+1) across 60 lines: min 0.000 median 0.910 max 3.900; range 3.900
+      -> dynamic-range guard (>= 2.0): PASSES
+
+  (b) THE CONFOUND, MEASURED BEFORE IT IS REMOVED (never computed in this lane before):
+      Spearman(SLFN11, general sensitivity[median]) = -0.0073  p = 0.9556   (gs range -0.590 .. +0.770)
+      Spearman(SLFN11, general sensitivity[mean]) = +0.0080  p = 0.9517   (gs range -0.635 .. +0.876)
+      Read this first: it bounds how much residualisation CAN change.
+
+----------------------------------------------------------------------------------------
+GENERAL-SENSITIVITY ESTIMATOR: median
+----------------------------------------------------------------------------------------
+
+  --- TOP1 (positive control) [median]: 17 compounds · median rho RAW +0.6027 -> PARTIAL +0.6515  (attenuation -8.1% of magnitude)
+      Topotecan hydrochloride              raw +0.6718 -> partial +0.7343 (p=3.62e-11, ols +0.6934) n=60
+      Camptothecin                         raw +0.6821 -> partial +0.7197 (p=1.34e-10, ols +0.6656) n=60
+      9-AMINO-20-(S)-camptothecin          raw +0.6331 -> partial +0.6963 (p=9.15e-10, ols +0.6627) n=60
+      SN 38                                raw +0.6593 -> partial +0.6933 (p=1.16e-09, ols +0.6564) n=60
+      Irinotecan hydrochloride             raw +0.6139 -> partial +0.6928 (p=1.69e-09, ols +0.6754) n=59
+      Topotecan hydrochloride              raw +0.6307 -> partial +0.6890 (p=2.25e-09, ols +0.6382) n=59
+      21, monosodium salt 20(S)-Camptothec raw +0.6455 -> partial +0.6797 (p=3.24e-09, ols +0.6506) n=60
+      9-Amino-20-camptothecin              raw +0.6257 -> partial +0.6687 (p=7.12e-09, ols +0.6744) n=60
+      Hydroxycamptothecin                  raw +0.6027 -> partial +0.6515 (p=2.29e-08, ols +0.6471) n=60
+      Genz-644282                          raw +0.5753 -> partial +0.6154 (p=4.49e-07, ols +0.5663) n=57
+      ... and 7 more (full list in the verdict JSON)
+
+  --- TOP2 [median]: 26 compounds · median rho RAW +0.3846 -> PARTIAL +0.4448  (attenuation -15.7% of magnitude)
+      Mitoxantrone                         raw +0.5640 -> partial +0.6000 (p=5.11e-07, ols +0.5859) n=60
+      Teniposide                           raw +0.5319 -> partial +0.5984 (p=5.58e-07, ols +0.5534) n=60
+      M-Amsa                               raw +0.5367 -> partial +0.5719 (p=2.23e-06, ols +0.5801) n=60
+      Refador                              raw +0.5275 -> partial +0.5711 (p=2.32e-06, ols +0.5772) n=60
+      Etoposide                            raw +0.5001 -> partial +0.5583 (p=4.34e-06, ols +0.5753) n=60
+      Amsacrine mesylate                   raw +0.5310 -> partial +0.5540 (p=9.46e-06, ols +0.5415) n=57
+      Teniposide [usan]                    raw +0.4851 -> partial +0.5380 (p=1.33e-05, ols +0.5458) n=59
+      Amsacrine Hydrochloride              raw +0.4563 -> partial +0.4929 (p=8.46e-05, ols +0.4467) n=59
+      Teniposide                           raw +0.4385 -> partial +0.4896 (p=9.59e-05, ols +0.4379) n=59
+      Etoposide                            raw +0.4197 -> partial +0.4840 (p=0.000118, ols +0.4458) n=59
+      ... and 16 more (full list in the verdict JSON)
+
+  --- platinums [median]: 3 compounds · median rho RAW +0.5123 -> PARTIAL +0.5370  (attenuation -4.8% of magnitude)
+      Cisplatin                            raw +0.5454 -> partial +0.5898 (p=8.85e-07, ols +0.5708) n=60
+      Carboplatin                          raw +0.5123 -> partial +0.5370 (p=1.16e-05, ols +0.5358) n=60
+      Oxaliplatin                          raw +0.0457 -> partial +0.0380 (p=0.796, ols -0.0068) n=50
+
+  --- AlkAg, DIRECTLY-ACTING [median]: 21 compounds · median rho RAW +0.2954 -> PARTIAL +0.3620  (attenuation -22.5% of magnitude)
+      Uracil mustard                       raw +0.6752 -> partial +0.7754 (p=5.59e-13, ols +0.7719) n=60
+      Chlorambucil                         raw +0.6561 -> partial +0.7679 (p=1.27e-12, ols +0.7617) n=60
+      Thiotepa                             raw +0.6573 -> partial +0.7124 (p=2.48e-10, ols +0.7200) n=60
+      Melphalan                            raw +0.5942 -> partial +0.6982 (p=7.9e-10, ols +0.6783) n=60
+      Melphalan                            raw +0.5103 -> partial +0.5922 (p=2.39e-06, ols +0.6001) n=55
+      Pipobroman                           raw +0.5148 -> partial +0.5621 (p=3.62e-06, ols +0.5979) n=60
+      Mitomycin                            raw +0.4463 -> partial +0.4626 (p=0.000225, ols +0.4572) n=60
+      Bendamustine Hydrochloride           raw +0.4283 -> partial +0.4347 (p=0.00102, ols +0.4595) n=55
+      Mitomycin                            raw +0.3972 -> partial +0.4082 (p=0.00147, ols +0.3683) n=59
+      Porfiromycin                         raw +0.3804 -> partial +0.4008 (p=0.00166, ols +0.4028) n=60
+      ... and 11 more (full list in the verdict JSON)
+
+  --- TUBB (negative control) [median]: 24 compounds · median rho RAW -0.1265 -> PARTIAL -0.1231  (attenuation +2.7% of magnitude)
+      Verubulin                            raw +0.2804 -> partial +0.2905 (p=0.0284, ols +0.1943) n=58
+      Indibulin                            raw +0.0615 -> partial +0.1066 (p=0.447, ols +0.1701) n=54
+      Epothilone B                         raw +0.0459 -> partial +0.0452 (p=0.743, ols +0.1446) n=56
+      Vincristine sulfate                  raw -0.0112 -> partial -0.0059 (p=0.965, ols +0.0319) n=57
+      Docetaxel                            raw -0.0361 -> partial -0.0316 (p=0.817, ols +0.0877) n=57
+      Vinblastine sulfate                  raw -0.0450 -> partial -0.0342 (p=0.804, ols -0.0149) n=56
+      Halichondrin B                       raw -0.0479 -> partial -0.0422 (p=0.753, ols +0.0989) n=59
+      Carbendazim                          raw -0.0512 -> partial -0.0672 (p=0.616, ols -0.0604) n=59
+      Vincristine sulfate                  raw -0.0736 -> partial -0.0733 (p=0.588, ols +0.0572) n=58
+      Colchicine                           raw -0.0813 -> partial -0.0808 (p=0.55, ols +0.0249) n=58
+      ... and 14 more (full list in the verdict JSON)
+
+  --- HDAC (negative control) [median]: 15 compounds · median rho RAW -0.1171 -> PARTIAL -0.1239  (attenuation -5.8% of magnitude)
+      Vorinostat                           raw +0.2459 -> partial +0.2625 (p=0.0486, ols +0.2354) n=58
+      Belinostat                           raw +0.0646 -> partial +0.0863 (p=0.519, ols +0.0766) n=59
+      Vorinostat                           raw -0.0188 -> partial -0.0165 (p=0.902, ols -0.0440) n=59
+      Belinostat                           raw -0.0392 -> partial -0.0398 (p=0.767, ols -0.0393) n=59
+      4SC-202                              raw -0.0757 -> partial -0.0887 (p=0.512, ols -0.0945) n=58
+      Abexinostat                          raw -0.1031 -> partial -0.1047 (p=0.434, ols -0.1103) n=59
+      Entinostat                           raw -0.0997 -> partial -0.1087 (p=0.417, ols -0.1658) n=59
+      Panobinostat                         raw -0.1171 -> partial -0.1239 (p=0.354, ols -0.1409) n=59
+      Pracinostat                          raw -0.1281 -> partial -0.1278 (p=0.339, ols -0.1342) n=59
+      Mocetinostat                         raw -0.1322 -> partial -0.1441 (p=0.285, ols -0.2035) n=58
+      ... and 5 more (full list in the verdict JSON)
+
+----------------------------------------------------------------------------------------
+GENERAL-SENSITIVITY ESTIMATOR: mean
+----------------------------------------------------------------------------------------
+
+  --- TOP1 (positive control) [mean]: 17 compounds · median rho RAW +0.6027 -> PARTIAL +0.6436  (attenuation -6.8% of magnitude)
+      Topotecan hydrochloride              raw +0.6718 -> partial +0.7283 (p=6.29e-11, ols +0.6936) n=60
+      Camptothecin                         raw +0.6821 -> partial +0.7076 (p=3.72e-10, ols +0.6567) n=60
+      SN 38                                raw +0.6593 -> partial +0.6864 (p=1.96e-09, ols +0.6569) n=60
+      Irinotecan hydrochloride             raw +0.6139 -> partial +0.6858 (p=2.84e-09, ols +0.6714) n=59
+      9-AMINO-20-(S)-camptothecin          raw +0.6331 -> partial +0.6812 (p=2.89e-09, ols +0.6581) n=60
+      Topotecan hydrochloride              raw +0.6307 -> partial +0.6804 (p=4.21e-09, ols +0.6342) n=59
+      21, monosodium salt 20(S)-Camptothec raw +0.6455 -> partial +0.6708 (p=6.14e-09, ols +0.6413) n=60
+      9-Amino-20-camptothecin              raw +0.6257 -> partial +0.6591 (p=1.39e-08, ols +0.6556) n=60
+      Hydroxycamptothecin                  raw +0.6027 -> partial +0.6436 (p=3.83e-08, ols +0.6346) n=60
+      Genz-644282                          raw +0.5753 -> partial +0.6102 (p=5.95e-07, ols +0.5401) n=57
+      ... and 7 more (full list in the verdict JSON)
+
+  --- TOP2 [mean]: 26 compounds · median rho RAW +0.3846 -> PARTIAL +0.4297  (attenuation -11.7% of magnitude)
+      Mitoxantrone                         raw +0.5640 -> partial +0.5956 (p=6.49e-07, ols +0.5732) n=60
+      Teniposide                           raw +0.5319 -> partial +0.5921 (p=7.84e-07, ols +0.5115) n=60
+      Refador                              raw +0.5275 -> partial +0.5658 (p=3.02e-06, ols +0.5634) n=60
+      M-Amsa                               raw +0.5367 -> partial +0.5636 (p=3.35e-06, ols +0.5737) n=60
+      Amsacrine mesylate                   raw +0.5310 -> partial +0.5525 (p=1.01e-05, ols +0.5369) n=57
+      Etoposide                            raw +0.5001 -> partial +0.5523 (p=5.77e-06, ols +0.5648) n=60
+      Teniposide [usan]                    raw +0.4851 -> partial +0.5346 (p=1.54e-05, ols +0.5046) n=59
+      Amsacrine Hydrochloride              raw +0.4563 -> partial +0.4907 (p=9.21e-05, ols +0.4258) n=59
+      Teniposide                           raw +0.4385 -> partial +0.4874 (p=0.000104, ols +0.4029) n=59
+      Etoposide                            raw +0.4197 -> partial +0.4827 (p=0.000124, ols +0.4320) n=59
+      ... and 16 more (full list in the verdict JSON)
+
+  --- platinums [mean]: 3 compounds · median rho RAW +0.5123 -> PARTIAL +0.5299  (attenuation -3.4% of magnitude)
+      Cisplatin                            raw +0.5454 -> partial +0.5807 (p=1.43e-06, ols +0.5447) n=60
+      Carboplatin                          raw +0.5123 -> partial +0.5299 (p=1.59e-05, ols +0.4968) n=60
+      Oxaliplatin                          raw +0.0457 -> partial +0.0254 (p=0.862, ols -0.0242) n=50
+
+  --- AlkAg, DIRECTLY-ACTING [mean]: 21 compounds · median rho RAW +0.2954 -> PARTIAL +0.3417  (attenuation -15.7% of magnitude)
+      Uracil mustard                       raw +0.6752 -> partial +0.7545 (p=5.17e-12, ols +0.7420) n=60
+      Chlorambucil                         raw +0.6561 -> partial +0.7461 (p=1.19e-11, ols +0.7193) n=60
+      Thiotepa                             raw +0.6573 -> partial +0.7032 (p=5.28e-10, ols +0.6682) n=60
+      Melphalan                            raw +0.5942 -> partial +0.6711 (p=6e-09, ols +0.6498) n=60
+      Melphalan                            raw +0.5103 -> partial +0.5799 (p=4.33e-06, ols +0.5843) n=55
+      Pipobroman                           raw +0.5148 -> partial +0.5507 (p=6.21e-06, ols +0.5632) n=60
+      Mitomycin                            raw +0.4463 -> partial +0.4568 (p=0.000276, ols +0.4550) n=60
+      Bendamustine Hydrochloride           raw +0.4283 -> partial +0.4321 (p=0.0011, ols +0.4426) n=55
+      Mitomycin                            raw +0.3972 -> partial +0.4045 (p=0.00163, ols +0.3436) n=59
+      Porfiromycin                         raw +0.3804 -> partial +0.3929 (p=0.00208, ols +0.3856) n=60
+      ... and 11 more (full list in the verdict JSON)
+
+  --- TUBB (negative control) [mean]: 24 compounds · median rho RAW -0.1265 -> PARTIAL -0.1264  (attenuation +0.1% of magnitude)
+      Verubulin                            raw +0.2804 -> partial +0.2885 (p=0.0295, ols +0.1950) n=58
+      Indibulin                            raw +0.0615 -> partial +0.0944 (p=0.501, ols +0.1256) n=54
+      Epothilone B                         raw +0.0459 -> partial +0.0432 (p=0.754, ols +0.1455) n=56
+      Vincristine sulfate                  raw -0.0112 -> partial -0.0100 (p=0.941, ols +0.0067) n=57
+      Docetaxel                            raw -0.0361 -> partial -0.0346 (p=0.8, ols +0.0613) n=57
+      Vinblastine sulfate                  raw -0.0450 -> partial -0.0372 (p=0.788, ols -0.0150) n=56
+      Halichondrin B                       raw -0.0479 -> partial -0.0459 (p=0.733, ols +0.0941) n=59
+      Carbendazim                          raw -0.0512 -> partial -0.0710 (p=0.596, ols -0.0814) n=59
+      Vincristine sulfate                  raw -0.0736 -> partial -0.0769 (p=0.57, ols +0.0706) n=58
+      Colchicine                           raw -0.0813 -> partial -0.0850 (p=0.53, ols +0.0195) n=58
+      ... and 14 more (full list in the verdict JSON)
+
+  --- HDAC (negative control) [mean]: 15 compounds · median rho RAW -0.1171 -> PARTIAL -0.1290  (attenuation -10.2% of magnitude)
+      Vorinostat                           raw +0.2459 -> partial +0.2544 (p=0.0561, ols +0.2237) n=58
+      Belinostat                           raw +0.0646 -> partial +0.0745 (p=0.578, ols +0.0364) n=59
+      Vorinostat                           raw -0.0188 -> partial -0.0221 (p=0.869, ols -0.0611) n=59
+      Belinostat                           raw -0.0392 -> partial -0.0482 (p=0.719, ols -0.0421) n=59
+      4SC-202                              raw -0.0757 -> partial -0.0949 (p=0.482, ols -0.0907) n=58
+      Abexinostat                          raw -0.1031 -> partial -0.1093 (p=0.414, ols -0.1029) n=59
+      Entinostat                           raw -0.0997 -> partial -0.1121 (p=0.402, ols -0.1639) n=59
+      Pracinostat                          raw -0.1281 -> partial -0.1290 (p=0.334, ols -0.1250) n=59
+      Panobinostat                         raw -0.1171 -> partial -0.1306 (p=0.328, ols -0.1392) n=59
+      Mocetinostat                         raw -0.1322 -> partial -0.1525 (p=0.257, ols -0.1957) n=58
+      ... and 5 more (full list in the verdict JSON)
+
+  (c) POSITIVE CONTROL AFTER RESIDUALISATION [median]: TOP1 median partial rho +0.6515 · negative band [-0.1239, -0.1231] -> PASSES
+
+  (c) POSITIVE CONTROL AFTER RESIDUALISATION [mean]: TOP1 median partial rho +0.6436 · negative band [-0.1290, -0.1264] -> PASSES
+
+  >>> K-33-A0: PASSES
+
+========================================================================================
+K-33-B1 / B2 / C1 / D1 — the verdicts
+========================================================================================
+
+  [median] AlkAg-direct: 21 compounds, 18 positive (86%); class median rho +0.2954 -> +0.3620; band [-0.1239, -0.1231] -> OUTSIDE
+        K-33-B1 does NOT fire
+        ordering after residualisation: TOP1 +0.6515 > platinum +0.5370 > TOP2 +0.4448 > AlkAg_direct +0.3620
+
+  [mean] AlkAg-direct: 21 compounds, 18 positive (86%); class median rho +0.2954 -> +0.3417; band [-0.1290, -0.1264] -> OUTSIDE
+        K-33-B1 does NOT fire
+        ordering after residualisation: TOP1 +0.6436 > platinum +0.5299 > TOP2 +0.4297 > AlkAg_direct +0.3417
+
+  >>> K-33-B1 (FH-V.1(a) killed by the confound): does NOT fire
+  >>> K-33-C1 (the night-10 ordering changes under residualisation): does NOT fire
+      night 10's ordering: TOP1 > platinum > TOP2 > AlkAg_direct
+  >>> K-33-D1 (the verdict depends on the general-sensitivity estimator): does NOT fire
+
+========================================================================================
+K-33-E1 — the FH-N10.1 falsifier: does MGMT explain more than functionality?
+========================================================================================
+  MGMT log2(FPKM+1): min 0.000 median 2.646 max 5.848; range 5.848
+  partition declared before the run: bifunctional 10 · monofunctional 5 · unassigned 6
+    unassigned (reported, not forced into a group): ['Porfiromycin', 'Nitrogen mustard hydrochloride', 'Estramustine disodium phosphate', 'Irofulven', 'Estramustine', 'Mitotane']
+
+  SLFN11 partial rho:  bifunctional median +0.5772 · monofunctional +0.2847 -> separation 0.2925
+  MGMT raw rho:        bifunctional median +0.1636 · monofunctional -0.1252 -> separation 0.2888
+    bifunctional:
+      Uracil mustard                     SLFN11 partial +0.7754  MGMT 0.1751
+      Chlorambucil                       SLFN11 partial +0.7679  MGMT 0.1864
+      Thiotepa                           SLFN11 partial +0.7124  MGMT 0.1737
+      Melphalan                          SLFN11 partial +0.6982  MGMT 0.219
+      Melphalan                          SLFN11 partial +0.5922  MGMT 0.1168
+      Pipobroman                         SLFN11 partial +0.5621  MGMT 0.1534
+      Mitomycin                          SLFN11 partial +0.4626  MGMT 0.0679
+      Bendamustine Hydrochloride         SLFN11 partial +0.4347  MGMT 0.0136
+      Mitomycin                          SLFN11 partial +0.4082  MGMT 0.0199
+      Mechlorethamine                    SLFN11 partial +0.3090  MGMT 0.2668
+    monofunctional:
+      Carmustine                         SLFN11 partial +0.3133  MGMT -0.2254
+      Lomustine                          SLFN11 partial +0.3036  MGMT -0.1252
+      Procarbazine hydrochloride         SLFN11 partial +0.2847  MGMT -0.2221
+      Streptozocin                       SLFN11 partial +0.2713  MGMT -0.0865
+      Dacarbazine                        SLFN11 partial +0.1372  MGMT 0.0952
+
+  >>> K-33-E1 (MGMT separates the functional groups at least as well as SLFN11 -> FH-N10.1 dies): does NOT fire
+      BOUND: this is the SAME resource night 10 used. Falsifier (i) asked for an INDEPENDENT compound-activity resource and PRISM/CTRP remain named blocks,
+      so this is a within-resource test of a pre-declared partition, not the replication that falsifier asked for.
+
+========================================================================================
+S1 — the three agents the register names individually, before and after
+========================================================================================
+  NSC 8806     Melphalan      raw +0.5942 (p=5.6e-07) -> partial [median] +0.6982 (p=7.9e-10) · [mean] +0.6711
+  NSC 138783   Bendamustine   raw +0.4283 (p=0.0011) -> partial [median] +0.4347 (p=0.00102) · [mean] +0.4321
+  NSC 409962   Carmustine     raw +0.2248 (p=0.0841) -> partial [median] +0.3133 (p=0.0157) · [mean] +0.3000
+
+========================================================================================
+S2 — the published VDC/IE protocol's other agents, as literature context only
+     (about a published protocol; NOT about any individual — SCOPE.md)
+========================================================================================
+  NSC 141540   Etoposide                    [TOP2] raw +0.5001 -> partial +0.5583 (p=4.34e-06)
+  NSC 123127   Doxorubicin hydrochloride    [TOP2] raw +0.2164 -> partial +0.2459 (p=0.0605)
+  NSC 67574    Vincristine sulfate          [TUBB|Tu-frag] raw -0.0736 -> partial -0.0733 (p=0.588)
+
+Wrote sim33_verdict.json and slfn11_partial_rho_by_class.csv

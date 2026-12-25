@@ -1,0 +1,20 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	melphalan bendamustine carmustine lomustine uracil mustard thiotepa chlorambucil
+mechlorethamine mitomycin C porfiromycin pipobroman streptozocin dacarbazine
+temozolomide procarbazine cyclophosphamide ifosfamide cisplatin carboplatin oxaliplatin
+camptothecin topotecan irinotecan SN-38 etoposide teniposide mitoxantrone doxorubicin
+vincristine	0.862	50	393
+pharma_detection_superclinical	CHEM	melphalan bendamustine carmustine lomustine uracil mustard thiotepa chlorambucil
+mechlorethamine mitomycin C porfiromycin pipobroman streptozocin dacarbazine
+temozolomide procarbazine cyclophosphamide ifosfamide cisplatin carboplatin oxaliplatin
+camptothecin topotecan irinotecan SN-38 etoposide teniposide mitoxantrone doxorubicin
+vincristine vorinostat panobinostat talazoparib olaparib	0.934	50	438
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11 MGMT BRCA1 PARP1 TOP1 TOP2A HDAC TUBB GPD2	0.855	0	49
+oncology_detection_superclinical	Simple_chemical	melphalan bendamustine carmustine lomustine uracil mustard thiotepa chlorambucil
+mechlorethamine mitomycin C porfiromycin pipobroman streptozocin dacarbazine
+temozolomide procarbazine cyclophosphamide ifosfamide cisplatin carboplatin oxaliplatin
+camptothecin topotecan irinotecan	0.856	50	329
+oncology_detection_superclinical	Organism	SN-38	0.264	330	335
+oncology_detection_superclinical	Simple_chemical	etoposide teniposide mitoxantrone doxorubicin
+vincristine vorinostat panobinostat talazoparib olaparib	0.861	336	438
+oncology_detection_superclinical	Cancer	Ewing sarcoma soft tissue sarcoma clear cell renal cell carcinoma	0.750	439	504

@@ -51,6 +51,207 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 11 — 2026-12-25
+
+**Tonight a route decomposed, a confound that the last night called the single most valuable thing to
+check turned out not to exist, and a kill was partly reversed.** Three sims (**32**, **33**, **34**),
+**eleven new register rows**, **three kills**, **one partial reversal of a night-9 kill**, **no new ADR**
+(one existing ADR clarified instead), and **no promotions, nothing sent to the owner.** The two
+`OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) were **not re-run and are unchanged**.
+
+**Tonight's archive.org input was NOTHING.** 18 items, every one a bulk machine-written "Second Medical
+Opinion (2027)" patient guide (bladder sarcoma, Kaposi sarcoma, extraosseous Ewing sarcoma; EN and ES;
+`-guide` / `-info` / bare identifier slugs), all excluded on both night-7 grounds — no research content,
+and `SCOPE.md` boundary 5 (no second opinion). Logged in `handoff/input-triage.md`, which **also now
+records retrospectively that nights 8, 9 and 10 reported the same verdict in this file and never added a
+row there.** The night ran entirely from the handoff and the register, as instructed.
+
+### Read this if you read nothing else
+
+**Four things, in order of how many other rows they change.**
+
+1. **The adenosine route decomposes into one gene.** Night 10 read the whole ectoenzyme chain as
+   suppressed on the CIC-DUX4 branch — measured against **EWSR1-NFATc2 only**. A suppression claim with
+   one comparator cannot tell "low here" from "high there", so Sim 32 re-ran the panel against **five**
+   comparators. Against **Ewing** (GSE165032, 4 v 4): ***ENPP1* −5.050, Cliff's δ −1.000, p = 0.0286** —
+   holds. But ***ENTPD1* −1.405, δ −0.375, p = 0.486** and ***NT5E* −0.915, δ −0.375, p = 0.486** — they
+   **do not separate at all**. `K-32-B1` fired on both, and the pre-registered reversal `K-32-B2` did
+   **not**, so this is not an artefact of the new cohort. **Write `L-RC-ADENO-D1` as an *ENPP1* claim. The
+   phrase "the whole adenosine-generating route is suppressed" is retired.** Night 10's ***ADORA2B***
+   observation also fails to replicate (δ +0.500, p = 0.343), and **no new lead is opened for *ADORA2A***,
+   which separates in one assay and reads 0.000 CPM in another.
+
+2. **`L-V4-FHV1`'s confound does not exist — and removing it makes the result stronger.** Night 10 named
+   residualisation for per-line general drug sensitivity as the single most valuable addition a second
+   night could make, because every alkylator correlation might simply have meant "*SLFN11*-high NCI-60
+   lines are more drug-sensitive". Measured, as pre-registered, **before** removal:
+   **Spearman(*SLFN11*, general sensitivity) = −0.0073** (median estimator, p = 0.956) / **+0.0080**
+   (mean, p = 0.952). Residualising then **raises every class**: TOP1 +0.6027 → **+0.6515**, platinum →
+   +0.5370, TOP2 → +0.4448, **directly-acting alkylators +0.2954 → +0.3620**, negative controls flat.
+   **The class ordering TOP1 > platinum > TOP2 > AlkAg is preserved exactly under both estimators.**
+   (a) goes **0.70 → 0.80**. ⚠ **The hard bounds are untouched by a better statistic: NCI-60 has no
+   sarcoma line of any kind (P3/P4), and this is the same source as night 10 — priority 3 was not met.**
+
+3. **Suppressing CIC-DUX4 activity DOES raise the class-I module, which partly reverses night 9's kill of
+   `L-D1-CAUSAL`.** In GSE165729 (0.3 µM iP300w, a p300/CBP inhibitor — a provider, method and modality
+   all new to this lane) the fusion-target control passes **5/5** with ***ETV4* 655.7 → 4.1 FPKM
+   (−7.023 log₂)**, and the class-I module median rises **+0.2895** at 24 h — *B2M* +1.371,
+   *PSMB9* +1.402, *TAP1* +1.144 — with **neither control arm reproducing it** (tagtociclib −0.086×,
+   siPOLE +0.356×). Night 9's `KILLED` row is **kept verbatim** and the conflict is named rather than
+   smoothed; confidence moves 0.20 → 0.45. ⚠ **Three cautions travel with it and none is optional:**
+   the rise may be **compositional** (housekeeping falls −1.301 log₂ in a within-sample unit, so
+   "MHC-I rises" and "MHC-I is spared while everything else falls" are not separable here); the drift
+   control **cannot fire** when its reference collapses (ADD-3); and **iP300w is not a clean fusion
+   removal** — p300/CBP inhibition is pleiotropic and the housekeeping collapse is the proof.
+
+4. ***NLRC5* is LOW in this family, not LOWEST — second backwards night running.** Flat in a **fifth**
+   comparator (EWS-FLI1 vs BCOR-CCNB3 primary tumours, δ −0.100, p = 0.839) while *B2M* (δ +0.950) and
+   *TAP1* (δ +1.000) separate strongly **in the same samples**; and in the six DMSO samples of **CIC01 and
+   CIC02** it is **third**-lowest (*PSMB9* 0.749 < *PSMB8* 1.360 < *NLRC5* 2.483 CPM). It is also the
+   **only** module member to fall when the driver program is suppressed (−0.488) — though at 1.092 → 0.492
+   FPKM, **at and below the detection floor**, so that is a weak fire and is written as one.
+   **0.70 → 0.60.**
+
+### Priority 4 — met on the provider axis, and not on the claim
+
+The task was explicit: ***`L-D1-MHCI-chromatin`'s third night needs a DIFFERENT provider***, and not to
+re-run the same provider to manufacture one. Three series new to this repository were run — **GSE165729**,
+**GSE291596** (CIC01/CIC02), **GSE279467** — and **none is GSE248040/GSE248117**. But **all three are
+expression series and the row's premise is about chromatin**, so the premise was not tested tonight and
+**the row is deliberately not promoted**. It stays `CORROBORATED` at 0.55.
+
+**The honest statement, which the next night should not try to work around: this row may be structurally
+un-promotable on current public data.** A third independent night needs CIC-DUX4 **repressive-mark**
+chromatin outside that one series, and **night 8 verified it does not exist**. That is the ifosfamide
+category — a real absence, not a search failure. Stop listing repositories for it.
+
+### Priority 5 — a *NLRC5* perturbation in a sarcoma model: searched, not found, NOT retired
+
+Per ADR-0026 this is recorded as a claim about the search, not about the world. **Searched by name:** the
+night's GEO sweep for CIC-DUX4 / CIC-rearranged expression and perturbation series, and the three series
+above, all read. **Not found:** no *NLRC5* knockdown, knockout, overexpression or degradation arm in any
+sarcoma model in any of them. **Not searched:** ENCODE/ReMap perturbation registries, Connectivity
+Map / LINCS shRNA and overexpression libraries, and Ewing/round-cell CRISPR-screen deposits beyond DepMap.
+**The hypothesis is not retired** — tonight added two falsifying *observations* and no functional test,
+which is still the one move that would settle it either way. Full provenance:
+`sims/34-d1-class-i-transactivator-newprovider/RESULTS.md` §7.
+
+### Priority 6 — K1, for the tenth consecutive night
+
+**Immune-infiltrate data on the index phenotype does not exist.** Not "has not been found" — does not
+exist. Nothing tonight changes it, **nothing was modelled around it**, and the most that can be said
+remains night 8's bound (`L-W1-K1-bound`: cytotoxic lymphocytes are present in the round-cell family, one
+rung down the Directness ladder, which bounds K1 rather than resolving it).
+
+### Three threshold disclosures — the lane's running count is now seven
+
+ADR-0030 governs *declaring* free choices. None of tonight's three was caught by declaring alone, which is
+the point worth carrying: **declaring is provenance, not robustness.**
+
+- **ADD-1 (Sim 32).** The declared `p < 0.05` is **unreachable at 3 v 3** — the exact two-sided
+  Mann-Whitney floor is **0.1** — so Part C could not have returned a strong verdict for any gene.
+  `K-32-D1` is therefore decided by **Part D alone**, and Part C reports direction and magnitude only.
+  The script now prints each leg's attainable floor and whether a strong verdict is reachable at all.
+- **ADD-2 (Sim 32).** The housekeeping gate (|Cliff's δ| ≥ 0.90) **failed in two legs for opposite
+  reasons**: a genuine rank separation in leg B (*TBP* δ +0.918, p = 2.1 × 10⁻⁴) and near-
+  unsatisfiability in leg C, where at 3 v 3 **every** non-overlapping split gives δ = ±1.000. Reported
+  **both ways**, and neither formulation was picked. ⚠ **Night 10 used a MAGNITUDE bar and passed; mine
+  is a RANK bar and does not — both are true of the same data.**
+- **ADD-3 (Sim 34).** `K-34-B2`, the drift control, **cannot fire when its housekeeping reference
+  collapses.** Anchored to night 9 (housekeeping −0.2356), it met housekeeping at **−1.301**, where even a
+  module median of −0.99 would have "passed". **Not re-cut after the fact** — reported as declared, with
+  the reading given both ways.
+
+### The pseudocount finding, and the decision taken about it
+
+Night 10's Sim 29 used pseudocount **+1**; tonight's Sim 32 **declared +0.5**. The same *ENPP3* comparison
+therefore reads **−6.673 vs −7.419** (0.746 apart) and *ENPP1* −5.004 vs −5.050 (0.046) — and **the
+divergence is largest exactly where this lane makes its branch-*absence* claims**, because it scales with
+how close the suppressed group sits to zero.
+
+**ADR-0030 §1 already covers this** — a pseudocount *is* part of the contrast statistic — but nobody in
+this lane thought a pseudocount counted as a "name". **Decision taken with nobody available to consult, and
+recorded as a decision: handled as a one-line clarification to `leads-register.md` §0 and `CLAUDE.md` §4,
+NOT as a new ADR**, to avoid ADR inflation for something an existing ADR governs. **No night-10 figure is
+retracted** — the two are correct computations of different quantities, which is exactly how ADR-0030
+requires them to be read.
+
+### Two owner decisions still outstanding — untouched tonight, as instructed
+
+1. **`simulation-output/supplementary-pulsed-adjunct/regimen-timing-analysis.md`** crosses the `SCOPE.md`
+   boundary and has been untouched since night 7. **Whether it is revised or retracted is the owner's
+   call**, and nothing in this lane should pre-empt it.
+2. **`protocol-v5` stays gated and unwritten (ADR-0020).** **Six nights of results now sit outside any
+   protocol version — nights 6 through 11.** What is specifically waiting on it:
+   - the `L-V34-HLAB` `OWNER-READY` row and its three mandatory cautions (night 6);
+   - the whole chemosensitivity/alkylator thread — `L-V4-FHV1` (a) at 0.80 and the FH-N10.1 partition —
+     which **no protocol version mentions at all**;
+   - every ADR-0029 branch-split correction (`L-RC-ENPP3` Ewing-only, `L-RC-ENPP1`, tonight's
+     `L-RC-ADENO-D1` decomposition), which means **`protocol-v4`'s adenosine and ectoenzyme content is
+     wrong on the D1 branch and is still being read**;
+   - the `L-V34-NLRC5` down-rating across nights 10–11, which contradicts how the transactivator node is
+     described in the V3/V4 material.
+   **This is a statement of what is pending, not a request to write it.**
+
+### What the next night should do, in priority order
+
+1. **`L-RC-ADENO-D1`'s *ENPP1* half now needs a comparator that is not a round-cell sarcoma.** Three
+   comparators agree it is D1-low, but all three are within the round-cell family, so "D1-low" and
+   "mesenchymal-low" are not yet separable. A normal-mesenchyme or non-round-cell sarcoma baseline would
+   settle it, and GTEx or a DepMap non-round-cell sarcoma panel can supply one tonight with no download.
+2. **Resolve whether Sim 34 arm A's module rise is compositional or absolute.** This is the single
+   largest gap in tonight's strongest positive. Any CIC-DUX4 perturbation series with spike-in or
+   cell-number normalisation would decide it; failing that, a **ratio-of-ratios against a second
+   housekeeping set chosen for compositional stability** is a cheap partial check.
+3. **`L-D1-CAUSAL` needs a second night, and it is now the better-placed row of the pair.** Unlike
+   `L-D1-MHCI-chromatin` it does **not** require chromatin, so the data exists: any further CIC-DUX4
+   perturbation series with an expression readout is a candidate. **GSE291596 and GSE279467 were used as
+   controls tonight and are now spent as independent providers for this row.**
+4. **Priority 3 from night 10 is still open and was NOT met tonight.** `L-V4-FHV1` has had two nights on
+   **CellMiner/NCI-60**, the Pommier laboratory's own resource, from which this repo's whole *SLFN11*
+   spine descends. **Not searched yet: NCI-ALMANAC, published PDX pharmacology for melphalan and
+   bendamustine.** ⚠ And a finding that bounds the search: **`SLFN11 AND melphalan` and
+   `SLFN11 AND bendamustine` each return ZERO PubMed records** — independent replication for those two
+   cannot be found by searching harder; it has to be generated.
+5. **Read the four new PMIDs against live full sources.** All are abstract-sourced and carry `[VERIFY]`:
+   **34413129** (the most consequential — P1, in vivo, and it cuts **both** ways), **41883956**,
+   **41620417**, **40560936**. None may enter a protocol version until read (ADR-0020).
+6. **Do not re-run Sim 32's leg B or Sim 34's arm B to "fix" their failed controls.** Leg B's
+   housekeeping failure and arm B's non-acting drug are **reported results**, not bugs; re-running them
+   with a looser gate would be exactly the threshold-shopping the last seven disclosures are about.
+
+### Files written tonight
+
+- `sims/32-adenosine-chain-comparator-decomposition/` — script, `RESULTS.md`, `MANIFEST.md`,
+  `entities.txt`, `grounding.tsv` (23 spans), `run_log.txt`, `sim32_verdict.json`
+- `sims/33-slfn11-general-sensitivity-residualisation/` — ditto (19 spans) +
+  `slfn11_partial_rho_by_class.csv`
+- `sims/34-d1-class-i-transactivator-newprovider/` — ditto (58 spans) + `sim34_verdict.json`
+- `simulation-output/leads-register.md` — eleven night-11 rows, a night-11 status block, and the §0
+  pseudocount clarification
+- `simulation-output/findings-ranking.md` — Group M (ADR-0009 maintenance rule)
+- `sims/00-INDEX.md`, `CLAUDE.md` §4, `handoff/input-triage.md`
+
+### Verification run tonight
+
+`scripts/openmed_ner.py --check` → **exit 0** (weights cached, Hub HTTP 200); grounding ran for all three
+sims. `eutils.ncbi.nlm.nih.gov`, `clinicaltrials.gov/api/v2/version` and `ftp.ncbi.nlm.nih.gov/geo/` all
+reachable. **Five live PubMed queries** logged in Sim 33's `MANIFEST.md` for ADR-0026 provenance. **All
+sha256 values in all three manifests were computed in this session** — including Sim 33's two, which were
+**fabricated on the first draft, caught, and re-hashed from the actual files** (they match Sim 31's
+recorded values). Sim 32's remote Ensembl lookup is recorded as an identifier resolution with **no
+checksum, and the reason stated** (ADR-0027). Trial statuses were **not** re-verified tonight; night 10's
+live checks are same-day and stand, and are **perishable from 2026-12-26**.
+
+BREAKTHROUGH CANDIDATES: none. No row reached high confidence on three or more independent nights
+tonight. The nearest misses and why each is a miss: `L-RC-ENPP3` (a) at 0.85 looks like a third night but
+**its strongest leg re-uses night 10's series (GSE34800)**, so it is not three independent nights and is
+deliberately not counted as one; `L-D1-MHCI-chromatin` is `CORROBORATED` at **two** nights and tonight's
+new provider tested its *prediction*, not its *premise*; `L-V4-FHV1` (a) rose to 0.80 on a second night
+from **the same source**; `L-D1-CAUSAL` rose 0.20 → 0.45 but is **one night in the positive direction
+against one in the negative**. The two existing `OWNER-READY` rows — `L-W1-K3` and `L-V34-HLAB` — were
+**not re-run and are unchanged**. Carol applies the bar; this lane does not contact the owner.
+
 ## Night 10 — 2026-12-25
 
 **Tonight answered the question ADR-0029 made decisive, and the answer moves a lead off the branch this
@@ -1417,4 +1618,4 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 
 ---
 
-BREAKTHROUGH CANDIDATES: none (night 10, 2026-12-25). Full reasoning at the end of the Night 10 section above. Night 9 (2026-12-24) was also NONE. Carol applies the bar; this lane does not contact the owner.
+BREAKTHROUGH CANDIDATES: none (night 11, 2026-12-25). Full reasoning at the end of the Night 11 section above. Night 10 (2026-12-25) and night 9 (2026-12-24) were also NONE. Carol applies the bar; this lane does not contact the owner.
