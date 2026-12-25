@@ -1,0 +1,17 @@
+arm,gen_sens,contrast,dropna,n_compounds,top5,daporinad_rank,daporinad_decile
+GDSC1,median,median,True,375,"['Talazoparib', 'PARP_9482', 'SB52334', 'Linsitinib', 'Olaparib']",33,1
+GDSC1,median,median,False,375,"['Talazoparib', 'PARP_9482', 'SB52334', 'Linsitinib', 'Olaparib']",33,1
+GDSC1,median,mean,True,375,"['Talazoparib', 'SB52334', 'Olaparib', 'Linsitinib', 'Rucaparib']",37,1
+GDSC1,median,mean,False,375,"['Talazoparib', 'SB52334', 'Olaparib', 'Linsitinib', 'Rucaparib']",37,1
+GDSC1,mean,median,True,375,"['Talazoparib', 'PARP_9482', 'SB52334', 'Linsitinib', 'PARP_0108']",38,2
+GDSC1,mean,median,False,375,"['Talazoparib', 'PARP_9482', 'SB52334', 'Linsitinib', 'PARP_0108']",38,2
+GDSC1,mean,mean,True,375,"['Talazoparib', 'SB52334', 'Olaparib', 'Rucaparib', 'Linsitinib']",36,1
+GDSC1,mean,mean,False,375,"['Talazoparib', 'SB52334', 'Olaparib', 'Rucaparib', 'Linsitinib']",36,1
+GDSC2,median,median,True,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Linsitinib', 'Schweinfurthin A']",47,2
+GDSC2,median,median,False,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Linsitinib', 'Schweinfurthin A']",47,2
+GDSC2,median,mean,True,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Schweinfurthin A', 'Irinotecan']",43,2
+GDSC2,median,mean,False,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Schweinfurthin A', 'Irinotecan']",43,2
+GDSC2,mean,median,True,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Linsitinib', 'Schweinfurthin A']",47,2
+GDSC2,mean,median,False,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Linsitinib', 'Schweinfurthin A']",47,2
+GDSC2,mean,mean,True,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Schweinfurthin A', 'Irinotecan']",40,2
+GDSC2,mean,mean,False,286,"['Talazoparib', 'Olaparib', 'Niraparib', 'Schweinfurthin A', 'Irinotecan']",40,2

@@ -1,0 +1,133 @@
+# Sim 30 grounding — OpenMed NER, union of three teams (v1-lead, v3-synthetic-lethality, v4-lead), 2026-12-25
+# entities = 24; recognised = 24; not recognised = []
+# entities.txt is period-separated (night-1 gotcha). Grounding is NOT fact-checking and NOT evidence tiering.
+v1-lead	model	label	text	confidence	start	end
+v1-lead	chemical_detection_pubmed	CHEM	Talazoparib	0.924	0	11
+v1-lead	chemical_detection_pubmed	CHEM	Olaparib	0.923	13	21
+v1-lead	chemical_detection_pubmed	CHEM	Niraparib	0.924	23	32
+v1-lead	chemical_detection_pubmed	CHEM	Rucaparib	0.930	34	43
+v1-lead	chemical_detection_pubmed	CHEM	Irinotecan	0.942	45	55
+v1-lead	chemical_detection_pubmed	CHEM	SN-38	0.950	57	62
+v1-lead	chemical_detection_pubmed	CHEM	Daporinad	0.929	64	73
+v1-lead	chemical_detection_pubmed	CHEM	FK866	0.938	75	80
+v1-lead	chemical_detection_pubmed	CHEM	APO866	0.937	82	88
+v1-lead	chemical_detection_pubmed	CHEM	Linsitinib	0.943	90	100
+v1-lead	chemical_detection_pubmed	CHEM	SB52334	0.942	102	109
+v1-lead	chemical_detection_pubmed	CHEM	Schweinfurthin A	0.946	111	127
+v1-lead	chemical_detection_pubmed	CHEM	Pemetrexed	0.942	129	139
+v1-lead	pharma_detection_superclinical	CHEM	Talazoparib	0.945	0	11
+v1-lead	pharma_detection_superclinical	CHEM	Olaparib	0.954	13	21
+v1-lead	pharma_detection_superclinical	CHEM	Niraparib	0.944	23	32
+v1-lead	pharma_detection_superclinical	CHEM	Rucaparib	0.946	34	43
+v1-lead	pharma_detection_superclinical	CHEM	Irinotecan	0.946	45	55
+v1-lead	pharma_detection_superclinical	CHEM	SN-38	0.898	57	62
+v1-lead	pharma_detection_superclinical	CHEM	Daporinad	0.857	64	73
+v1-lead	pharma_detection_superclinical	CHEM	FK866	0.950	75	80
+v1-lead	pharma_detection_superclinical	CHEM	APO866	0.943	82	88
+v1-lead	pharma_detection_superclinical	CHEM	Linsitinib	0.945	90	100
+v1-lead	pharma_detection_superclinical	CHEM	SB52334	0.931	102	109
+v1-lead	pharma_detection_superclinical	CHEM	Schweinfurthin A	0.897	111	127
+v1-lead	pharma_detection_superclinical	CHEM	Pemetrexed	0.933	129	139
+v1-lead	pharma_detection_superclinical	CHEM	CIC-DUX4	0.596	206	214
+v1-lead	pharma_detection_superclinical	CHEM	TE441T	0.933	250	256
+v1-lead	oncology_detection_superclinical	Simple_chemical	Talazoparib	0.967	0	11
+v1-lead	oncology_detection_superclinical	Simple_chemical	Olaparib	0.965	13	21
+v1-lead	oncology_detection_superclinical	Simple_chemical	Niraparib	0.967	23	32
+v1-lead	oncology_detection_superclinical	Simple_chemical	Rucaparib	0.965	34	43
+v1-lead	oncology_detection_superclinical	Simple_chemical	Irinotecan	0.947	45	55
+v1-lead	oncology_detection_superclinical	Simple_chemical	SN-38	0.887	57	62
+v1-lead	oncology_detection_superclinical	Simple_chemical	Daporinad	0.956	64	73
+v1-lead	oncology_detection_superclinical	Simple_chemical	FK866	0.936	75	80
+v1-lead	oncology_detection_superclinical	Simple_chemical	APO866	0.950	82	88
+v1-lead	oncology_detection_superclinical	Simple_chemical	Linsitinib	0.954	90	100
+v1-lead	oncology_detection_superclinical	Simple_chemical	SB52334	0.904	102	109
+v1-lead	oncology_detection_superclinical	Simple_chemical	Schweinfurthin A	0.929	111	127
+v1-lead	oncology_detection_superclinical	Simple_chemical	Pemetrexed	0.735	129	139
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.950	141	147
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.957	149	154
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	PARP1	0.948	156	161
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	PARP2	0.952	163	168
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	TOP1	0.947	170	174
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	IGF1R	0.956	176	181
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	TGFBR1	0.945	183	189
+v1-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.943	191	204
+v1-lead	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.894	206	222
+v1-lead	oncology_detection_superclinical	Cancer	small round cell sarcoma	0.930	224	248
+v1-lead	oncology_detection_superclinical	Cancer	TE441T	0.713	250	256
+v3-synthetic-lethality	model	label	text	confidence	start	end
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Talazoparib	0.967	0	11
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Olaparib	0.965	13	21
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Niraparib	0.967	23	32
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Rucaparib	0.965	34	43
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Irinotecan	0.947	45	55
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	SN-38	0.887	57	62
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Daporinad	0.956	64	73
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	FK866	0.936	75	80
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	APO866	0.950	82	88
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Linsitinib	0.954	90	100
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	SB52334	0.904	102	109
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Schweinfurthin A	0.929	111	127
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	Pemetrexed	0.735	129	139
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.950	141	147
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.957	149	154
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	PARP1	0.948	156	161
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	PARP2	0.952	163	168
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	TOP1	0.947	170	174
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	IGF1R	0.956	176	181
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	TGFBR1	0.945	183	189
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.943	191	204
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.894	206	222
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	small round cell sarcoma	0.930	224	248
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	TE441T	0.713	250	256
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	FK866	0.483	75	80
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	APO866	0.883	82	88
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	Schweinfurthin A	0.847	111	127
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	SLFN11	0.945	141	147
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NAMPT	0.900	149	154
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	PARP1	0.919	156	161
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	PARP2	0.945	163	168
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TOP1	0.934	170	174
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	IGF1R	0.934	176	181
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TGFBR1	0.955	183	189
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.596	206	214
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TE441T	0.916	250	256
+v3-synthetic-lethality	protein_detection_pubmed	protein	SLFN11	0.944	141	147
+v3-synthetic-lethality	protein_detection_pubmed	protein	NAMPT	0.943	149	154
+v3-synthetic-lethality	protein_detection_pubmed	protein	PARP1	0.942	156	161
+v3-synthetic-lethality	protein_detection_pubmed	protein	PARP2	0.941	163	168
+v3-synthetic-lethality	protein_detection_pubmed	protein	TOP1	0.941	170	174
+v3-synthetic-lethality	protein_detection_pubmed	protein	IGF1R	0.938	176	181
+v3-synthetic-lethality	protein_detection_pubmed	protein	TGFBR1	0.935	183	189
+v3-synthetic-lethality	protein_detection_pubmed	protein	CIC-DUX4	0.892	206	214
+v4-lead	model	label	text	confidence	start	end
+v4-lead	disease_detection_superclinical	DISEASE	Ewing sarcoma	0.953	191	204
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.932	215	222
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.852	241	248
+v4-lead	oncology_detection_superclinical	Simple_chemical	Talazoparib	0.967	0	11
+v4-lead	oncology_detection_superclinical	Simple_chemical	Olaparib	0.965	13	21
+v4-lead	oncology_detection_superclinical	Simple_chemical	Niraparib	0.967	23	32
+v4-lead	oncology_detection_superclinical	Simple_chemical	Rucaparib	0.965	34	43
+v4-lead	oncology_detection_superclinical	Simple_chemical	Irinotecan	0.947	45	55
+v4-lead	oncology_detection_superclinical	Simple_chemical	SN-38	0.887	57	62
+v4-lead	oncology_detection_superclinical	Simple_chemical	Daporinad	0.956	64	73
+v4-lead	oncology_detection_superclinical	Simple_chemical	FK866	0.936	75	80
+v4-lead	oncology_detection_superclinical	Simple_chemical	APO866	0.950	82	88
+v4-lead	oncology_detection_superclinical	Simple_chemical	Linsitinib	0.954	90	100
+v4-lead	oncology_detection_superclinical	Simple_chemical	SB52334	0.904	102	109
+v4-lead	oncology_detection_superclinical	Simple_chemical	Schweinfurthin A	0.929	111	127
+v4-lead	oncology_detection_superclinical	Simple_chemical	Pemetrexed	0.735	129	139
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.950	141	147
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.957	149	154
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	PARP1	0.948	156	161
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	PARP2	0.952	163	168
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	TOP1	0.947	170	174
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	IGF1R	0.956	176	181
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	TGFBR1	0.945	183	189
+v4-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.943	191	204
+v4-lead	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.894	206	222
+v4-lead	oncology_detection_superclinical	Cancer	small round cell sarcoma	0.930	224	248
+v4-lead	oncology_detection_superclinical	Cancer	TE441T	0.713	250	256
+v4-lead	anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.938	191	204
+v4-lead	anatomy_detection_electramed	Anatomy	CIC-DUX4 sarcoma	0.948	206	222
+v4-lead	anatomy_detection_electramed	Anatomy	small round cell sarcoma	0.961	224	248
+v4-lead	anatomy_detection_electramed	Anatomy	TE441T	0.735	250	256

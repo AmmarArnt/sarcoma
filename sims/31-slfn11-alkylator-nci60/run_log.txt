@@ -1,0 +1,147 @@
+==============================================================================
+Sim 31 — FH-V.1: does SLFN11 predict ALKYLATOR sensitivity? (NCI-60/CellMiner)
+==============================================================================
+HARD BOUND B1: NCI-60 has NO round-cell sarcoma line. Lineage selectivity is
+               NOT testable here and is not attempted. This is a gene-drug test.
+HARD BOUND B2: CellMiner is the laboratory the SLFN11 spine descends from.
+               Independent on data and method; NOT independent on source.
+K-31-A0 (positive control) is evaluated FIRST and gates everything.
+
+[0] activity: 26572 compounds x 62 lines (CellMiner v2.16, 2026-10-28)
+    metadata columns: ['NSC # b', 'Drug name', 'Clinical status g', 'Mechanism of action c', 'PubChem SID', 'SMILES d']
+[0] expression: 23808 genes x 60 lines, log2(FPKM+1)
+[0] lines common to both tables: 60
+
+[S2] SLFN11 log2(FPKM+1) across 60 lines: min 0.000  q1 0.057  median 0.910  q3 2.041  max 3.900
+     lines at/near zero (<0.5): 26/60  — real dynamic range, which the correlation depends on
+
+==============================================================================
+K-31-A0 — POSITIVE CONTROL: does the established SLFN11 association reproduce?
+==============================================================================
+
+  --- TOP1 (positive control): 17 compounds with usable data, median rho = +0.6027
+      Camptothecin                             rho +0.6821  p=1.97e-09   n=60  [Clinical trial]
+      Topotecan hydrochloride                  rho +0.6718  p=4.19e-09   n=60  [FDA approved]
+      SN 38                                    rho +0.6593  p=1.02e-08   n=60  [Clinical trial]
+      21, monosodium salt 20(S)-Camptothecin s rho +0.6455  p=2.58e-08   n=60  [Clinical trial]
+      9-AMINO-20-(S)-camptothecin              rho +0.6331  p=5.7e-08    n=60  [Clinical trial]
+      Topotecan hydrochloride                  rho +0.6307  p=8.58e-08   n=59  [FDA approved]
+      9-Amino-20-camptothecin                  rho +0.6257  p=8.99e-08   n=60  [Clinical trial]
+      Irinotecan hydrochloride                 rho +0.6139  p=2.34e-07   n=59  [FDA approved]
+      Hydroxycamptothecin                      rho +0.6027  p=3.49e-07   n=60  [Clinical trial]
+      Genz-644282                              rho +0.5753  p=2.85e-06   n=57  [Clinical trial]
+      Irinotecan                               rho +0.5659  p=6.7e-06    n=55  [FDA approved]
+      LMP-744 hydrochloride                    rho +0.5301  p=1.32e-05   n=60  [Clinical trial]
+      ... and 5 more (full list in the verdict JSON)
+
+  --- TOP2 (context): 26 compounds with usable data, median rho = +0.3846
+      Mitoxantrone                             rho +0.5640  p=2.7e-06    n=60  [FDA approved]
+      M-Amsa                                   rho +0.5367  p=9.83e-06   n=60  [Clinical trial]
+      Teniposide                               rho +0.5319  p=1.22e-05   n=60  [FDA approved]
+      Amsacrine mesylate                       rho +0.5310  p=2.15e-05   n=57  [Clinical trial]
+      Refador                                  rho +0.5275  p=1.48e-05   n=60  [FDA approved]
+      Etoposide                                rho +0.5001  p=4.73e-05   n=60  [FDA approved]
+      Teniposide [usan]                        rho +0.4851  p=9.87e-05   n=59  [FDA approved]
+      Amsacrine Hydrochloride                  rho +0.4563  p=0.000281   n=59  [Clinical trial]
+      Amsacrine mesylate                       rho +0.4497  p=0.000352   n=59  [Clinical trial]
+      Teniposide                               rho +0.4385  p=0.000513   n=59  [FDA approved]
+      Vosaroxin                                rho +0.4303  p=0.00067    n=59  [Clinical trial]
+      Valrubicin                               rho +0.4280  p=0.000805   n=58  [FDA approved]
+      ... and 14 more (full list in the verdict JSON)
+
+  --- TUBB (negative control): 24 compounds with usable data, median rho = -0.1265
+      Verubulin                                rho +0.2804  p=0.033      n=58  [Clinical trial]
+      Indibulin                                rho +0.0615  p=0.659      n=54  [Clinical trial]
+      Epothilone B                             rho +0.0459  p=0.737      n=56  [Clinical trial]
+      Vincristine sulfate                      rho -0.0112  p=0.934      n=57  [FDA approved]
+      Docetaxel                                rho -0.0361  p=0.79       n=57  [FDA approved]
+      Vinblastine sulfate                      rho -0.0450  p=0.742      n=56  [FDA approved]
+      Halichondrin B                           rho -0.0479  p=0.719      n=59  [Clinical trial]
+      Carbendazim                              rho -0.0512  p=0.7        n=59  [Clinical trial]
+      Vincristine sulfate                      rho -0.0736  p=0.583      n=58  [FDA approved]
+      Colchicine                               rho -0.0813  p=0.544      n=58  [FDA approved]
+      Lexibulin                                rho -0.0898  p=0.503      n=58  [Clinical trial]
+      Ombrabulin                               rho -0.1247  p=0.364      n=55  [Clinical trial]
+      ... and 12 more (full list in the verdict JSON)
+
+  --- HDAC (negative control): 15 compounds with usable data, median rho = -0.1171
+      Vorinostat                               rho +0.2459  p=0.0628     n=58  [FDA approved]
+      Belinostat                               rho +0.0646  p=0.627      n=59  [FDA approved]
+      Vorinostat                               rho -0.0188  p=0.888      n=59  [FDA approved]
+      Belinostat                               rho -0.0392  p=0.768      n=59  [FDA approved]
+      4SC-202                                  rho -0.0757  p=0.572      n=58  [Clinical trial]
+      Entinostat                               rho -0.0997  p=0.453      n=59  [Clinical trial]
+      Abexinostat                              rho -0.1031  p=0.437      n=59  [Clinical trial]
+      Panobinostat                             rho -0.1171  p=0.377      n=59  [FDA approved]
+      Pracinostat                              rho -0.1281  p=0.334      n=59  [Clinical trial]
+      Mocetinostat                             rho -0.1322  p=0.322      n=58  [Clinical trial]
+      Romidepsin                               rho -0.1553  p=0.24       n=59  [FDA approved]
+      Entinostat                               rho -0.1579  p=0.232      n=59  [Clinical trial]
+      ... and 3 more (full list in the verdict JSON)
+
+  TOP1 median rho +0.6027 · negative-control band [-0.1265, -0.1171]
+  >>> K-31-A0: PASSES
+
+==============================================================================
+K-31-A1 — PRODRUG GUARD (evaluated BEFORE the alkylator verdict)
+==============================================================================
+  NSC 26271    Cyclophosphamide     rho +0.0268  p=0.858  n=47
+  NSC 109724   Ifosfamide           rho +0.3449  p=0.0132  n=51
+
+==============================================================================
+K-31-B1 / B2 / C1 — the alkylator verdict
+==============================================================================
+
+  --- AlkAg, DIRECTLY-ACTING (platinums and prodrugs excluded): 21 compounds with usable data, median rho = +0.2954
+      Uracil mustard                           rho +0.6752  p=3.27e-09   n=60  [FDA approved]
+      Thiotepa                                 rho +0.6573  p=1.16e-08   n=60  [FDA approved]
+      Chlorambucil                             rho +0.6561  p=1.27e-08   n=60  [FDA approved]
+      Melphalan                                rho +0.5942  p=5.6e-07    n=60  [FDA approved]
+      Pipobroman                               rho +0.5148  p=2.57e-05   n=60  [FDA approved]
+      Melphalan                                rho +0.5103  p=6.88e-05   n=55  [FDA approved]
+      Mitomycin                                rho +0.4463  p=0.000352   n=60  [FDA approved]
+      Bendamustine Hydrochloride               rho +0.4283  p=0.0011     n=55  [FDA approved]
+      Mitomycin                                rho +0.3972  p=0.00184    n=59  [FDA approved]
+      Porfiromycin                             rho +0.3804  p=0.00272    n=60  [Clinical trial]
+      Nitrogen mustard hydrochloride           rho +0.2954  p=0.0219     n=60  [FDA approved]
+      Procarbazine hydrochloride               rho +0.2838  p=0.0532     n=47  [FDA approved]
+      ... and 9 more (full list in the verdict JSON)
+
+  --- platinums (reported separately, K-31-C1): 3 compounds with usable data, median rho = +0.5123
+      Cisplatin                                rho +0.5454  p=6.59e-06   n=60  [FDA approved]
+      Carboplatin                              rho +0.5123  p=2.86e-05   n=60  [FDA approved]
+      Oxaliplatin                              rho +0.0457  p=0.753      n=50  [FDA approved]
+
+  --- AlkAg with platinums and prodrugs PUT BACK (circularity check): 26 compounds with usable data, median rho = +0.3201
+      Uracil mustard                           rho +0.6752  p=3.27e-09   n=60  [FDA approved]
+      Thiotepa                                 rho +0.6573  p=1.16e-08   n=60  [FDA approved]
+      Chlorambucil                             rho +0.6561  p=1.27e-08   n=60  [FDA approved]
+      Melphalan                                rho +0.5942  p=5.6e-07    n=60  [FDA approved]
+      Cisplatin                                rho +0.5454  p=6.59e-06   n=60  [FDA approved]
+      Pipobroman                               rho +0.5148  p=2.57e-05   n=60  [FDA approved]
+      Carboplatin                              rho +0.5123  p=2.86e-05   n=60  [FDA approved]
+      Melphalan                                rho +0.5103  p=6.88e-05   n=55  [FDA approved]
+      Mitomycin                                rho +0.4463  p=0.000352   n=60  [FDA approved]
+      Bendamustine Hydrochloride               rho +0.4283  p=0.0011     n=55  [FDA approved]
+      Mitomycin                                rho +0.3972  p=0.00184    n=59  [FDA approved]
+      Porfiromycin                             rho +0.3804  p=0.00272    n=60  [Clinical trial]
+      ... and 14 more (full list in the verdict JSON)
+
+  directly-acting alkylators: 21 compounds, 18 with positive rho (86%), class median +0.2954
+  negative-control band [-0.1265, -0.1171] — class median OUTSIDE it
+
+  >>> K-31-B1 (FH-V.1 kill — no alkylator association at all): does NOT fire
+  >>> K-31-B2 (discrimination — AlkAg at/below the negative band while TOP1 is high, i.e. the TRANSFER fails): does NOT fire
+      class medians  TOP1 +0.6027 · TOP2 +0.3846 · AlkAg-direct +0.2954 · platinum +0.5123 · TUBB -0.1265 · HDAC -0.1171
+  >>> K-31-C1 (the AlkAg verdict is circular — it flips when platinums/prodrugs are put back): does NOT fire
+      AlkAg-direct median +0.2954 vs AlkAg-with-platinum-and-prodrug +0.3201
+
+==============================================================================
+S1 — where the rest of the published VDC/IE protocol's agents sit
+     (literature context about a published protocol; NOT about any individual)
+==============================================================================
+  NSC 141540   Etoposide                    [TOP2] rho +0.5001  p=4.73e-05
+  NSC 123127   Doxorubicin hydrochloride    [TOP2] rho +0.2164  p=0.0968
+  NSC 67574    Vincristine sulfate          [TUBB|Tu-frag] rho -0.0736  p=0.583
+
+Wrote sim31_verdict.json and slfn11_rho_by_class.csv

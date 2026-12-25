@@ -1,0 +1,256 @@
+# Sim 29 grounding — OpenMed NER, union of three teams (v3-synthetic-lethality, v4-lead, v1-lead), 2026-12-25
+# entities = 46; recognised = 45; not recognised = ['antigen presentation']
+# entities.txt is period-separated: newline-separated input makes NER read the list as running text and merge spans (night-1 gotcha).
+# Grounding confirms the names are recognised biomedical terms. It is NOT fact-checking and NOT evidence tiering.
+v3-synthetic-lethality	model	label	text	confidence	start	end
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ENPP3	0.946	0	5
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ENPP1	0.951	7	12
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ENTPD1	0.953	14	20
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NT5E	0.944	22	26
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	CD38	0.939	28	32
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ADORA1	0.948	34	40
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ADORA2A	0.955	42	49
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ADORA2B	0.952	51	58
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ADORA3	0.954	60	66
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NADSYN1	0.958	68	75
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.958	77	82
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.945	84	89
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.954	91	96
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.942	98	103
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	B2M	0.940	105	108
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.942	110	114
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.944	116	120
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.954	122	127
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.958	129	134
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.959	136	141
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.956	143	148
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ETV4	0.910	150	154
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ETV5	0.833	156	160
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	CCND2	0.951	162	167
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.954	169	173
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	2	0.953	174	175
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	CIC	0.879	177	180
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.951	182	186
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NR0B1	0.948	188	193
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.953	195	199
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	CCNB3	0.950	201	206
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NFATC2	0.950	208	214
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ACTB	0.946	216	220
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	GAPDH	0.947	222	227
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	RPL13A	0.955	229	235
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	TBP	0.939	237	240
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	PPIA	0.925	242	246
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.853	248	264
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.924	266	279
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.855	281	286
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.902	287	293
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	sarcoma	0.296	294	301
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	BCOR-CCNB3 sarcoma	0.795	303	321
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	small round cell sarcoma	0.929	323	347
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	adenosine	0.879	349	358
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ectonucleotide	0.497	360	374
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	5	0.952	392	393
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	nucleotidase	0.901	395	407
+v3-synthetic-lethality	oncology_detection_superclinical	Cellular_component	MHC	0.352	409	412
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ENPP3	0.940	0	5
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ENPP1	0.945	7	12
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ENTPD1	0.943	14	20
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NT5E	0.915	22	26
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CD38	0.938	28	32
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ADORA1	0.937	34	40
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ADORA2A	0.888	42	49
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ADORA2B	0.938	51	58
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ADORA3	0.941	60	66
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NADSYN1	0.947	68	75
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NAMPT	0.885	77	82
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	HLA-A	0.932	84	89
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	HLA-B	0.948	91	96
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	HLA-C. B2M	0.925	98	108
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TAP1	0.931	110	114
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TAP2	0.915	116	120
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NLRC5	0.932	122	127
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	HLA-E	0.940	129	134
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	PSMB8	0.918	136	141
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	PSMB9	0.946	143	148
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ETV4	0.846	150	154
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ETV5	0.874	156	160
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CCND2	0.938	162	167
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NKX2-2	0.588	169	175
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CIC. DUX4	0.731	177	186
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NR0B1	0.946	188	193
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	FLI1	0.939	195	199
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CCNB3	0.942	201	206
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NFATC2	0.944	208	214
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ACTB	0.944	216	220
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	GAPDH	0.949	222	227
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	RPL13A	0.942	229	235
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	TBP	0.932	237	240
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	PPIA	0.909	242	246
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.725	248	256
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	EWSR1	0.911	281	286
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NFATc2	0.830	287	293
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	BCOR-CCNB3	0.919	303	313
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	ectonucleotide pyrophosphatase. 5'-nucleotidase	0.953	360	407
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	MHC class I. antigen	0.890	409	429
+v3-synthetic-lethality	protein_detection_pubmed	protein	ENPP3	0.944	0	5
+v3-synthetic-lethality	protein_detection_pubmed	protein	ENPP1	0.945	7	12
+v3-synthetic-lethality	protein_detection_pubmed	protein	ENTPD1	0.944	14	20
+v3-synthetic-lethality	protein_detection_pubmed	protein	NT5E	0.938	22	26
+v3-synthetic-lethality	protein_detection_pubmed	protein	CD38	0.938	28	32
+v3-synthetic-lethality	protein_detection_pubmed	protein	ADORA1	0.941	34	40
+v3-synthetic-lethality	protein_detection_pubmed	protein	ADORA2A	0.945	42	49
+v3-synthetic-lethality	protein_detection_pubmed	protein	ADORA2B	0.952	51	58
+v3-synthetic-lethality	protein_detection_pubmed	protein	ADORA3	0.948	60	66
+v3-synthetic-lethality	protein_detection_pubmed	protein	NADSYN1	0.947	68	75
+v3-synthetic-lethality	protein_detection_pubmed	protein	NAMPT	0.943	77	82
+v3-synthetic-lethality	protein_detection_pubmed	protein	HLA-A	0.934	84	89
+v3-synthetic-lethality	protein_detection_pubmed	protein	HLA-B	0.934	91	96
+v3-synthetic-lethality	protein_detection_pubmed	protein	HLA-C	0.939	98	103
+v3-synthetic-lethality	protein_detection_pubmed	protein	B2M	0.938	105	108
+v3-synthetic-lethality	protein_detection_pubmed	protein	TAP1	0.938	110	114
+v3-synthetic-lethality	protein_detection_pubmed	protein	TAP2	0.937	116	120
+v3-synthetic-lethality	protein_detection_pubmed	protein	NLRC5	0.936	122	127
+v3-synthetic-lethality	protein_detection_pubmed	protein	HLA-E	0.933	129	134
+v3-synthetic-lethality	protein_detection_pubmed	protein	PSMB8	0.939	136	141
+v3-synthetic-lethality	protein_detection_pubmed	protein	PSMB9	0.941	143	148
+v3-synthetic-lethality	protein_detection_pubmed	protein	ETV4	0.944	150	154
+v3-synthetic-lethality	protein_detection_pubmed	protein	ETV5	0.942	156	160
+v3-synthetic-lethality	protein_detection_pubmed	protein	CCND2	0.940	162	167
+v3-synthetic-lethality	protein_detection_pubmed	protein	NKX2	0.934	169	173
+v3-synthetic-lethality	protein_detection_pubmed	protein	2	0.933	174	175
+v3-synthetic-lethality	protein_detection_pubmed	protein	CIC	0.889	177	180
+v3-synthetic-lethality	protein_detection_pubmed	protein	DUX4	0.934	182	186
+v3-synthetic-lethality	protein_detection_pubmed	protein	NR0B1	0.940	188	193
+v3-synthetic-lethality	protein_detection_pubmed	protein	FLI1	0.940	195	199
+v3-synthetic-lethality	protein_detection_pubmed	protein	CCNB3	0.938	201	206
+v3-synthetic-lethality	protein_detection_pubmed	protein	NFATC2	0.936	208	214
+v3-synthetic-lethality	protein_detection_pubmed	protein	ACTB	0.919	216	220
+v3-synthetic-lethality	protein_detection_pubmed	protein	GAPDH	0.918	222	227
+v3-synthetic-lethality	protein_detection_pubmed	protein	RPL13A	0.939	229	235
+v3-synthetic-lethality	protein_detection_pubmed	protein	TBP	0.928	237	240
+v3-synthetic-lethality	protein_detection_pubmed	protein	PPIA	0.919	242	246
+v3-synthetic-lethality	protein_detection_pubmed	protein	CIC-DUX4	0.931	248	256
+v3-synthetic-lethality	protein_detection_pubmed	protein	EWSR1	0.932	281	286
+v3-synthetic-lethality	protein_detection_pubmed	protein	NFATc2	0.935	287	293
+v3-synthetic-lethality	protein_detection_pubmed	protein	BCOR-CCNB3	0.933	303	313
+v3-synthetic-lethality	protein_detection_pubmed	protein	ectonucleotide pyrophosphatase	0.930	360	390
+v3-synthetic-lethality	protein_detection_pubmed	protein	5	0.934	392	393
+v3-synthetic-lethality	protein_detection_pubmed	protein	nucleotidase	0.908	395	407
+v3-synthetic-lethality	protein_detection_pubmed	protein_familiy_or_group	MHC class I	0.957	409	420
+v4-lead	model	label	text	confidence	start	end
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.921	257	264
+v4-lead	disease_detection_superclinical	DISEASE	Ewing sarcoma	0.950	266	279
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.930	294	301
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.928	314	321
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.856	340	347
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ENPP3	0.946	0	5
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ENPP1	0.951	7	12
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ENTPD1	0.953	14	20
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NT5E	0.944	22	26
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	CD38	0.939	28	32
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA1	0.948	34	40
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA2A	0.955	42	49
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA2B	0.952	51	58
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA3	0.954	60	66
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NADSYN1	0.958	68	75
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.958	77	82
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.945	84	89
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.954	91	96
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.942	98	103
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	B2M	0.940	105	108
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.942	110	114
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.944	116	120
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.954	122	127
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.958	129	134
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.959	136	141
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.956	143	148
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ETV4	0.910	150	154
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ETV5	0.833	156	160
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	CCND2	0.951	162	167
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.954	169	173
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	2	0.953	174	175
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	CIC	0.879	177	180
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.951	182	186
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NR0B1	0.948	188	193
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.953	195	199
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	CCNB3	0.950	201	206
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NFATC2	0.950	208	214
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ACTB	0.946	216	220
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	GAPDH	0.947	222	227
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	RPL13A	0.955	229	235
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	TBP	0.939	237	240
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	PPIA	0.925	242	246
+v4-lead	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.853	248	264
+v4-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.924	266	279
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.855	281	286
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.902	287	293
+v4-lead	oncology_detection_superclinical	Cancer	sarcoma	0.296	294	301
+v4-lead	oncology_detection_superclinical	Cancer	BCOR-CCNB3 sarcoma	0.795	303	321
+v4-lead	oncology_detection_superclinical	Cancer	small round cell sarcoma	0.929	323	347
+v4-lead	oncology_detection_superclinical	Simple_chemical	adenosine	0.879	349	358
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ectonucleotide	0.497	360	374
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	5	0.952	392	393
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	nucleotidase	0.901	395	407
+v4-lead	oncology_detection_superclinical	Cellular_component	MHC	0.352	409	412
+v4-lead	anatomy_detection_electramed	Anatomy	NKX2	0.801	169	173
+v4-lead	anatomy_detection_electramed	Anatomy	CIC-DUX4 sarcoma	0.952	248	264
+v4-lead	anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.946	266	279
+v4-lead	anatomy_detection_electramed	Anatomy	EWSR1-NFATc2 sarcoma	0.888	281	301
+v4-lead	anatomy_detection_electramed	Anatomy	BCOR-CCNB3 sarcoma	0.959	303	321
+v4-lead	anatomy_detection_electramed	Anatomy	small round cell sarcoma	0.912	323	347
+v1-lead	model	label	text	confidence	start	end
+v1-lead	chemical_detection_pubmed	CHEM	adenosine	0.943	349	358
+v1-lead	chemical_detection_pubmed	CHEM	ectonucleotide	0.847	360	374
+v1-lead	pharma_detection_superclinical	CHEM	PSMB8	0.518	136	141
+v1-lead	pharma_detection_superclinical	CHEM	PSMB9	0.647	143	148
+v1-lead	pharma_detection_superclinical	CHEM	adenosine	0.948	349	358
+v1-lead	pharma_detection_superclinical	CHEM	ectonucleotide	0.931	360	374
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ENPP3	0.946	0	5
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ENPP1	0.951	7	12
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ENTPD1	0.953	14	20
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NT5E	0.944	22	26
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	CD38	0.939	28	32
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA1	0.948	34	40
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA2A	0.955	42	49
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA2B	0.952	51	58
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ADORA3	0.954	60	66
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NADSYN1	0.958	68	75
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NAMPT	0.958	77	82
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.945	84	89
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.954	91	96
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.942	98	103
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	B2M	0.940	105	108
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.942	110	114
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.944	116	120
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.954	122	127
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.958	129	134
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.959	136	141
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.956	143	148
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ETV4	0.910	150	154
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ETV5	0.833	156	160
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	CCND2	0.951	162	167
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.954	169	173
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	2	0.953	174	175
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	CIC	0.879	177	180
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.951	182	186
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NR0B1	0.948	188	193
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.953	195	199
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	CCNB3	0.950	201	206
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NFATC2	0.950	208	214
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ACTB	0.946	216	220
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	GAPDH	0.947	222	227
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	RPL13A	0.955	229	235
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	TBP	0.939	237	240
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	PPIA	0.925	242	246
+v1-lead	oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.853	248	264
+v1-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma	0.924	266	279
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.855	281	286
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.902	287	293
+v1-lead	oncology_detection_superclinical	Cancer	sarcoma	0.296	294	301
+v1-lead	oncology_detection_superclinical	Cancer	BCOR-CCNB3 sarcoma	0.795	303	321
+v1-lead	oncology_detection_superclinical	Cancer	small round cell sarcoma	0.929	323	347
+v1-lead	oncology_detection_superclinical	Simple_chemical	adenosine	0.879	349	358
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ectonucleotide	0.497	360	374
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	5	0.952	392	393
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	nucleotidase	0.901	395	407
+v1-lead	oncology_detection_superclinical	Cellular_component	MHC	0.352	409	412
