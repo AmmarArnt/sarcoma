@@ -1,0 +1,176 @@
+========================================================================================
+Sim 34 — does REMOVING CIC-DUX4 ACTIVITY release the MHC-I module?
+         L-D1-MHCI-chromatin's third night, in three NEW providers
+========================================================================================
+DECLARED (ADR-0030): replicate summary = MEAN (linear); contrast = log2 mean ratio
+  with PSEUDOCOUNT +1, declared; module summary = MEDIAN over genes.
+  Specificity margin +0.3 log2 above housekeeping (anchor: night 9 K-26-D1).
+  Control bar 80% of arm A's rise — A DECLARED JUDGEMENT CALL, not calibrated.
+K-34-A0 (perturbation action, housekeeping, detection floor) is evaluated FIRST.
+
+[0] Ensembl REST resolved 37/37 panel symbols (no accession hardcoded)
+
+========================================================================================
+ARM A — GSE165729: 0.3 uM iP300w (p300/CBP inhibitor) in CIC-DUX4 sarcoma cells
+        3 untreated · 3 at 4 h · 3 at 24 h   [THE CAUSAL ARM]
+========================================================================================
+    columns: ['Control Rep1 FPKM', 'Control Rep2 FPKM', 'Control Rep3 FPKM', '4hr Rep1 FPKM', '4hr Rep2 FPKM', '4hr Rep3 FPKM', '24hr Rep1 FPKM', '24hr Rep2 FPKM', '24hr Rep3 FPKM']
+    control n=3 · 4 h n=3 · 24 h n=3; panel resolved 37/37
+
+  K-34-A0(a) PERTURBATION-ACTION CONTROL — does iP300w suppress the fusion program?
+    ETV4     control   655.695  treated     4.050  log2FC  -7.023  p=0.1
+    ETV5     control  1586.241  treated   218.483  log2FC  -2.854  p=0.1
+    DUSP6    control    18.587  treated     3.737  log2FC  -2.048  p=0.1
+    CCND2    control    93.150  treated    25.432  log2FC  -1.833  p=0.1
+    SPRY4    control    38.860  treated     4.159  log2FC  -2.950  p=0.1
+    -> fusion-target panel @24h: median log2FC over 5 scored genes = -2.8540
+    5/5 canonical CIC-DUX4 targets down > 0.5 log2 at 24 h -> PASSES
+
+  K-34-A0(b) HOUSEKEEPING CONTROL @24h
+    ACTB     control  3684.964  treated  1283.799  log2FC  -1.520  p=0.1
+    GAPDH    control  1524.785  treated   682.691  log2FC  -1.158  p=0.1
+    RPL13A   control 13078.924  treated  5307.527  log2FC  -1.301  p=0.1
+    TBP      control    19.263  treated    19.674  log2FC  +0.029  p=0.7
+    PPIA     control  2215.512  treated   657.211  log2FC  -1.752  p=0.1
+    -> housekeeping @24h: median log2FC over 5 scored genes = -1.3010
+
+  THE CLASS-I MODULE @24h (the criterion arm):
+    HLA-A    control    12.896  treated    12.830  log2FC  -0.007  p=0.7
+    HLA-B    control    85.183  treated    65.675  log2FC  -0.370  p=0.4
+    HLA-C    control     6.374  treated     5.116  log2FC  -0.270  p=0.1
+    B2M      control   533.768  treated  1382.484  log2FC  +1.371  p=0.1
+    TAP1     control     1.534  treated     4.600  log2FC  +1.144  p=0.1
+    TAP2     control    14.712  treated    14.809  log2FC  +0.009  p=1
+    NLRC5    control     1.092  treated     0.492  log2FC  -0.488  p=0.7
+    HLA-E    control    50.902  treated    76.048  log2FC  +0.570  p=0.1
+    PSMB8    control     2.121  treated     3.945  log2FC  +0.664  p=0.4
+    PSMB9    control     0.647  treated     3.353  log2FC  +1.402  p=0.1
+    -> class-I module @24h: median log2FC over 10 scored genes = +0.2895
+
+  S1 — the same module at 4 h (kinetics, secondary):
+    HLA-A    control    12.896  treated     9.645  log2FC  -0.384  p=0.7
+    HLA-B    control    85.183  treated    81.924  log2FC  -0.056  p=0.7
+    HLA-C    control     6.374  treated     3.498  log2FC  -0.713  p=0.1
+    B2M      control   533.768  treated   433.031  log2FC  -0.301  p=0.7
+    TAP1     control     1.534  treated     2.071  log2FC  +0.277  p=0.4
+    TAP2     control    14.712  treated    14.944  log2FC  +0.021  p=1
+    NLRC5    control     1.092  treated     0.557  log2FC  -0.427  p=0.7
+    HLA-E    control    50.902  treated    57.162  log2FC  +0.164  p=0.1
+    PSMB8    control     2.121  treated     1.186  log2FC  -0.514  p=0.7
+    PSMB9    control     0.647  treated     2.005  log2FC  +0.867  p=0.4
+    -> class-I module @4h: median log2FC over 10 scored genes = -0.1785
+
+  S2 — the ectoenzyme panel in this CIC-DUX4 line @24h (secondary):
+    ENPP1    control     0.540  treated     0.926  log2FC  +0.322  p=0.7
+    ENPP3    control     0.000  treated     0.630  log2FC  +0.705  p=0.0636
+    ENTPD1   control     0.634  treated     0.264  log2FC  -0.371  p=0.4
+    NT5E     control     1.021  treated     1.443  log2FC  +0.274  p=0.4
+    CD38     control     0.986  treated     0.332  log2FC  -0.576  p=0.184
+    ADORA2B  control     1.546  treated     1.309  log2FC  -0.141  p=0.4
+    -> ectoenzyme @24h: median log2FC over 6 scored genes = +0.0665
+
+========================================================================================
+ARM B — GSE291596: tagtociclib 200 nM vs DMSO in CIC01 and CIC02
+        two CIC-rearranged lines NEW to this repo   [SPECIFICITY CONTROL + baseline]
+========================================================================================
+    samples: ['RNA-C1', 'RNA-C2', 'RNA-C3', 'RNA-C4', 'RNA-C5', 'RNA-C6', 'RNA-C7', 'RNA-C8', 'RNA-C9', 'RNA-C10', 'RNA-C11', 'RNA-C12']
+    57500 Ensembl genes; library sizes [26852508, 34499908, 29132364, 28615687, 28650496, 29193092, 25902992, 27585167, 25363268, 33759455, 27053582, 26209538]; panel resolved 37/37
+    DMSO n=6 · tagtociclib n=6
+
+  K-34-A0(a) PERTURBATION-ACTION CONTROL — does tagtociclib move the MYC panel?
+    MYC      control   239.184  treated   217.539  log2FC  -0.136  p=0.1797
+    NPM1     control  1450.645  treated  1464.935  log2FC  +0.014  p=0.5887
+    NCL      control  1138.915  treated  1166.135  log2FC  +0.034  p=0.6991
+    CDK2     control    58.148  treated    63.576  log2FC  +0.127  p=0.1797
+    CDK9     control    52.511  treated    57.286  log2FC  +0.123  p=0.1797
+    CCNE1    control   156.002  treated   207.723  log2FC  +0.411  p=0.1797
+    -> MYC panel: median log2FC over 6 scored genes = +0.0785
+    -> any MYC-panel member moving > 0.5 log2: FAILS
+
+  K-34-A0(b) HOUSEKEEPING CONTROL
+    ACTB     control  3981.857  treated  3644.401  log2FC  -0.128  p=0.3095
+    GAPDH    control  3300.503  treated  3291.897  log2FC  -0.004  p=0.5887
+    RPL13A   control  4161.031  treated  3852.650  log2FC  -0.111  p=0.2403
+    TBP      control    17.839  treated    17.908  log2FC  +0.005  p=0.9372
+    PPIA     control  1051.277  treated  1076.367  log2FC  +0.034  p=0.5887
+    -> housekeeping: median log2FC over 5 scored genes = -0.0040
+
+  THE CLASS-I MODULE under tagtociclib (specificity control):
+    HLA-A    control    12.712  treated    11.327  log2FC  -0.154  p=0.3939
+    HLA-B    control   331.490  treated   308.430  log2FC  -0.104  p=0.3095
+    HLA-C    control    99.228  treated    97.800  log2FC  -0.021  p=0.4848
+    B2M      control   360.486  treated   372.384  log2FC  +0.047  p=0.5887
+    TAP1     control    10.038  treated     9.817  log2FC  -0.029  p=0.5887
+    TAP2     control    21.255  treated    23.611  log2FC  +0.145  p=0.5887
+    NLRC5    control     2.483  treated     2.118  log2FC  -0.160  p=0.132
+    HLA-E    control   268.573  treated   285.720  log2FC  +0.089  p=0.3939
+    PSMB8    control     1.360  treated     1.305  log2FC  -0.034  p=0.8182
+    PSMB9    control     0.749  treated     0.850  log2FC  +0.081  p=0.8182
+    -> class-I module: median log2FC over 10 scored genes = -0.0250
+
+  K-34-E1 — BASELINE module ordering in the six DMSO samples of CIC01 + CIC02:
+    PSMB9         0.749 CPM
+    PSMB8         1.360 CPM
+    NLRC5         2.483 CPM
+    TAP1         10.038 CPM
+    HLA-A        12.712 CPM
+    TAP2         21.255 CPM
+    HLA-C        99.228 CPM
+    HLA-E       268.573 CPM
+    HLA-B       331.490 CPM
+    B2M         360.486 CPM
+    two lowest: ['PSMB9', 'PSMB8']
+    >>> K-34-E1 (NLRC5 is NOT among the two lowest): FIRES
+
+========================================================================================
+ARM C — GSE279467: POLE-targeting vs non-targeting siRNA in NCC-CDS1-X1-C1
+        [SECOND SPECIFICITY CONTROL — a replication gene, not the fusion]
+========================================================================================
+    columns: ['X1_control_1', 'X1_control_2', 'X1_siPOLE_1', 'X1_siPOLE_2']; control n=2 · siPOLE n=2; 62703 genes; library sizes [18314385, 16794740, 15410585, 18810203]; panel resolved 37/37
+
+  K-34-A0(a) PERTURBATION-ACTION CONTROL — is POLE actually knocked down?
+    POLE     control  2024.703  treated  1375.409  log2FC  -0.558  p=0.3333
+    -> POLE: median log2FC over 1 scored genes = -0.5580
+    -> POLE down > 0.5 log2: PASSES
+
+  K-34-A0(b) HOUSEKEEPING CONTROL
+    ACTB     control  7083.235  treated  6479.640  log2FC  -0.128  p=0.3333
+    GAPDH    control  2126.964  treated  1905.716  log2FC  -0.158  p=0.3333
+    RPL13A   control  2801.575  treated  2617.894  log2FC  -0.098  p=0.3333
+    TBP      control    30.965  treated    31.825  log2FC  +0.038  p=1
+    PPIA     control  1447.436  treated  1301.244  log2FC  -0.153  p=0.3333
+    -> housekeeping: median log2FC over 5 scored genes = -0.1280
+
+  THE CLASS-I MODULE under siPOLE (specificity control):
+    HLA-A    control    15.931  treated    15.399  log2FC  -0.046  p=1
+    HLA-B    control     5.807  treated     9.834  log2FC  +0.671  p=0.3333
+    HLA-C    max    0.532 across all samples -> BELOW DETECTION BAR (<1.0), EXCLUDED from the module median
+    B2M      control   185.901  treated   187.883  log2FC  +0.015  p=1
+    TAP1     control     9.484  treated    17.706  log2FC  +0.835  p=0.3333
+    TAP2     control    15.055  treated    17.036  log2FC  +0.168  p=0.3333
+    NLRC5    control     2.481  treated     3.028  log2FC  +0.211  p=0.3333
+    HLA-E    control   190.294  treated   204.519  log2FC  +0.103  p=0.3333
+    PSMB8    control     6.797  treated     6.792  log2FC  -0.001  p=1
+    PSMB9    control     1.978  treated     2.125  log2FC  +0.070  p=0.6667
+    -> class-I module: median log2FC over 9 scored genes = +0.1030
+
+========================================================================================
+CRITERIA
+========================================================================================
+
+K-34-A0: arm A action True · arm B action False · arm C action True
+  housekeeping medians: A -1.3010 · B -0.0040 · C -0.1280
+  >>> K-34-A0 (arms A and C, which carry the criteria): PASSES
+
+  >>> K-34-B1 (suppressing CIC-DUX4 does NOT release the class-I module): does NOT fire
+      arm A class-I module median log2FC @24h = +0.2895
+  >>> K-34-B2 (the rise is not module-SPECIFIC — within 0.3 log2 of housekeeping): does NOT fire
+      module +0.2895 - housekeeping -1.3010 = +1.5905
+  >>> K-34-C1 (NLRC5 does NOT lead the module — below its median): FIRES
+      NLRC5 log2FC -0.488 vs module median +0.2895
+  >>> K-34-D1 (a non-fusion-directed control raises the module >= 80% as much as arm A): does NOT fire
+      arm A +0.2895 · arm B (tagtociclib) -0.0250 · arm C (siPOLE) +0.1030; ratios {'B_tagtociclib': -0.0864, 'C_siPOLE': 0.3558}
+
+  S1 kinetics: class-I module median log2FC 4 h -0.1785 -> 24 h +0.2895  (larger at 24 h, consistent with a transcriptional release)
+
+Wrote sim34_verdict.json

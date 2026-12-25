@@ -224,6 +224,12 @@ Conventions for a new sim:
   choices are enumerable, enumerate them (Sim 30: `median`/`median` reproduced night 8's four cells to
   within 0.008 where `mean`/`mean` matched 0/4). Declaring is provenance, not robustness: where the choice
   moves a conclusion, report that as its own finding.
+  **A pseudocount is part of the contrast statistic (clarification, 2026-12-25, night 11).** ADR-0030 §1
+  already covers it, but this lane did not read it that way: Sim 29 used `+1`, Sim 32 declared `+0.5`, and
+  the same *ENPP3* comparison reads **−6.673 vs −7.419**. The divergence is largest exactly where a
+  branch-*absence* claim is made, because it scales with how close the suppressed group sits to zero. Write
+  `log2((med_A + 0.5)/(med_B + 0.5))`, never "log₂ fold change" — and a differing pseudocount is **a
+  different quantity, not a failed reproduction**.
 - Write `RESULTS.md` (real numbers + honest limitations), `entities.txt`, and `grounding.tsv` (§5).
 - Add a row to `sims/00-INDEX.md` and update `findings-ranking.md` in the same change when the result is
   worth comparing (ADR-0009).

@@ -1,0 +1,24 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	ENPP1 ENPP3 ENTPD1 NT5E CD38 ADORA1 ADORA2A ADORA2B ADORA3
+HLA-A HLA-B HLA-C B2M TAP1 TAP2 NLRC5 HLA-E PSMB8 PSMB9	0.913	0	114
+oncology_detection_superclinical	Organism	ETV4 ETV5	0.791	115	124
+oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.937	125	129
+oncology_detection_superclinical	Gene_or_gene_product	2 NR0B1 FLI1 WT1 CCNB3 NFATC2 CIC DUX4	0.822	130	168
+oncology_detection_superclinical	Gene_or_gene_product	ACTB GAPDH RPL13A TBP PPIA	0.863	169	195
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma Ewing sarcoma desmoplastic small round cell tumour BCOR-CCNB3 sarcoma	0.775	196	282
+oncology_detection_superclinical	Simple_chemical	adenosine ATP AMP	0.555	283	300
+genome_detection_bioclinical	GENE/PROTEIN	ENPP1 ENPP3 ENTPD1 NT5E CD38 ADORA1 ADORA2A ADORA2B ADORA3
+HLA-A HLA-B HLA-C B2M TAP1 TAP2 NLRC5 HLA-E	0.877	0	102
+genome_detection_bioclinical	GENE/PROTEIN	NKX2-2 NR0B1 FLI1 WT1 CCNB3 NFATC2 CIC DUX4
+ACTB GAPDH RPL13A TBP PPIA
+CIC-DUX4	0.863	125	204
+genome_detection_bioclinical	GENE/PROTEIN	BCOR-CCNB3	0.822	264	274
+genome_detection_bioclinical	GENE/PROTEIN	adenosine ATP AMP	0.665	283	300
+protein_detection_pubmed	protein	ENPP1 ENPP3 ENTPD1 NT5E CD38 ADORA1 ADORA2A ADORA2B	0.845	0	51
+protein_detection_pubmed	protein	3
+HLA-A HLA-B HLA-C B2M TAP1 TAP2 NLRC5 HLA-E PSMB8 PSMB9
+ETV4 ETV5 NKX2	0.864	57	129
+protein_detection_pubmed	protein	2 NR0B1 FLI1 WT1 CCNB3 NFATC2	0.931	130	159
+protein_detection_pubmed	protein	ACTB GAPDH RPL13A TBP PPIA
+CIC-DUX4	0.866	169	204
+protein_detection_pubmed	protein	BCOR-CCNB3	0.931	264	274

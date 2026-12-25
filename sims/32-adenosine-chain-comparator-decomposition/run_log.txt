@@ -1,0 +1,260 @@
+======================================================================================
+Sim 32 — is the ectoenzyme chain CIC-DUX4-LOW, or is it EWING-HIGH?
+         the comparator decomposition L-RC-ADENO-D1 has never had
+======================================================================================
+DECLARED (ADR-0030): group summary = MEDIAN; contrast = log2 median ratio (+0.5 CPM) /
+  median difference on arrays; effect size = Cliff's delta; p = two-sided Mann-Whitney.
+  Strongly suppressed = delta <= -0.9 AND p < 0.05. Not suppressed = |delta| < 0.5 OR p > 0.05. Between = EQUIVOCAL.
+  Detection: RNA-seq max < 1.0 CPM -> below bar; array range < 0.3 log2 -> NOT TESTABLE.
+K-32-A0 (adequacy, three legs) is evaluated FIRST and gates everything.
+
+⚠ PART A IS A REGISTER-MAINTENANCE CORRECTION, NOT AN INDEPENDENT NIGHT: night 10's
+  Sim 29 already computed these numbers inside the ENPP3 run and never applied them
+  to this row. Parts C, D and E are tonight's independent work.
+
+[0] GPL570 map: 42986 uniquely-mapping probes
+
+======================================================================================
+PART A — GSE165032: 4 CIC-DUX4 vs 4 EWING patient-derived models, one pipeline
+         (the comparator the night-10 row never used)
+======================================================================================
+    samples: ['CIC-DUX4_sarcoma_1', 'CIC-DUX4_sarcoma_2', 'CIC-DUX4_sarcoma_3', 'CIC-DUX4_sarcoma_4', 'Ewing_sarcoma_1', 'Ewing_sarcoma_2', 'Ewing_sarcoma_3', 'Ewing_sarcoma_4']
+    CIC-DUX4 n=4 · Ewing n=4; library sizes [17962868, 11959586, 16330616, 3234374, 14848788, 8708342, 12873914, 11144407]
+
+  K-32-A0(a) ENTITY CONTROL — ETV4 higher on the CIC-DUX4 side
+    ETV4 CIC-DUX4 median 1410.37 CPM vs Ewing 0.20 -> PASSES
+  ADD-1 POWER DECLARATION for PART A (GSE165032): n = 4 vs 4; attainable two-sided Mann-Whitney p floor = 0.02857
+        -> a 'STRONGLY SUPPRESSED/ELEVATED' verdict is REACHABLE at the declared p < 0.05
+
+  K-32-A0(c) HOUSEKEEPING CONTROL
+    ACTB     cic  3135.775 (4/4)  ewing  2452.711 (4/4)  log2FC  +0.354  delta +0.500  p=0.3429   NOT SUPPRESSED
+    GAPDH    cic  2003.873 (4/4)  ewing  1521.395 (4/4)  log2FC  +0.397  delta +0.375  p=0.4857   NOT SUPPRESSED
+    RPL13A   cic   164.437 (4/4)  ewing   255.096 (4/4)  log2FC  -0.632  delta -0.375  p=0.4857   NOT SUPPRESSED
+    TBP      cic    18.976 (4/4)  ewing    16.222 (4/4)  log2FC  +0.220  delta +0.125  p=0.8857   NOT SUPPRESSED
+    PPIA     cic   241.567 (4/4)  ewing   377.611 (4/4)  log2FC  -0.643  delta -0.625  p=0.2   NOT SUPPRESSED
+    -> gate AS WRITTEN (|delta| >= 0.90): PASSES
+    -> gate under the DECLARED CLASSIFIER (delta AND p): PASSES
+
+  the chain and the receptors, CIC-DUX4 vs EWING:
+    ENPP1    cic    14.293 (4/4)  ewing   489.672 (4/4)  log2FC  -5.050  delta -1.000  p=0.02857   STRONGLY SUPPRESSED
+    ENPP3    cic     0.231 (0/4)  ewing   124.614 (4/4)  log2FC  -7.419  delta -1.000  p=0.02857   STRONGLY SUPPRESSED
+    ENTPD1   cic    11.782 (4/4)  ewing    32.019 (4/4)  log2FC  -1.405  delta -0.375  p=0.4857   NOT SUPPRESSED
+    NT5E     cic    13.232 (4/4)  ewing    25.398 (4/4)  log2FC  -0.915  delta -0.375  p=0.4857   NOT SUPPRESSED
+    CD38     cic     1.108 (2/4)  ewing     0.723 (1/4)  log2FC  +0.395  delta +0.375  p=0.4857   NOT SUPPRESSED
+    ADORA1   cic     9.834 (4/4)  ewing     1.017 (2/4)  log2FC  +2.768  delta +0.750  p=0.1143   NOT SUPPRESSED
+    ADORA2A  cic     5.562 (4/4)  ewing     3.133 (4/4)  log2FC  +0.739  delta +1.000  p=0.02857   STRONGLY ELEVATED
+    ADORA2B  cic     5.671 (4/4)  ewing     3.234 (3/4)  log2FC  +0.725  delta +0.500  p=0.3429   NOT SUPPRESSED
+    ADORA3   cic     0.993 (2/4)  ewing     6.647 (3/4)  log2FC  -2.259  delta -0.625  p=0.2   NOT SUPPRESSED
+
+======================================================================================
+PART B — GSE60740: 14 CIC-DUX4 vs 7 EWSR1-NFATc2 PRIMARY TUMOURS
+         (night 10's own comparator, recomputed under the same declared estimators)
+======================================================================================
+    18960 probes x 31 samples; CIC-DUX4 n=14 · EWSR1-NFATc2 n=7; 10th-pct floor = 2.165
+
+  K-32-A0(a) ENTITY CONTROL — ETV4 higher on the CIC-DUX4 side
+    ETV4 CIC-DUX4 10.651 vs NFATc2 7.532 -> PASSES
+  ADD-1 POWER DECLARATION for PART B (GSE60740): n = 14 vs 7; attainable two-sided Mann-Whitney p floor = 1.72e-05
+        -> a 'STRONGLY SUPPRESSED/ELEVATED' verdict is REACHABLE at the declared p < 0.05
+
+  K-32-A0(c) HOUSEKEEPING CONTROL
+    ACTB     cic   11.631 (14/14)  nfatc2   11.477 (7/7)  delta  +0.154  cliff +0.204  p=0.488   NOT SUPPRESSED
+    GAPDH    cic   14.605 (14/14)  nfatc2   14.850 (7/7)  delta  -0.245  cliff -0.714  p=0.01003   EQUIVOCAL
+    TBP      cic    8.014 (14/14)  nfatc2    7.222 (7/7)  delta  +0.793  cliff +0.918  p=0.0002064   STRONGLY ELEVATED
+    PPIA     cic    9.897 (14/14)  nfatc2    9.293 (7/7)  delta  +0.603  cliff +0.694  p=0.009684   EQUIVOCAL
+    -> gate AS WRITTEN (|delta| >= 0.90): FAILS on TBP
+    -> gate under the DECLARED CLASSIFIER (delta AND p): FAILS on TBP
+
+  the chain and the receptors, CIC-DUX4 vs EWSR1-NFATc2:
+    ENPP1    cic    2.514 (14/14)  nfatc2    8.426 (7/7)  delta  -5.912  cliff -1.000  p=1.72e-05   STRONGLY SUPPRESSED
+    ENPP3    range 0.130 log2 across all 31 samples -> NOT TESTABLE on this assay (never 'absent')
+    ENTPD1   cic    2.407 (14/14)  nfatc2    6.014 (7/7)  delta  -3.607  cliff -1.000  p=1.72e-05   STRONGLY SUPPRESSED
+    NT5E     cic    3.036 (14/14)  nfatc2    6.260 (7/7)  delta  -3.225  cliff -0.918  p=0.0002064   STRONGLY SUPPRESSED
+    CD38     cic    2.187 (12/14)  nfatc2    2.200 (7/7)  delta  -0.013  cliff -0.408  p=0.149   NOT SUPPRESSED
+    ADORA1   cic    2.562 (14/14)  nfatc2    3.620 (7/7)  delta  -1.058  cliff -0.878  p=0.000516   EQUIVOCAL
+    ADORA2B  cic    4.288 (14/14)  nfatc2    2.813 (7/7)  delta  +1.475  cliff +0.735  p=0.005642   EQUIVOCAL
+    ADORA3   cic    2.166 (7/14)  nfatc2    5.020 (7/7)  delta  -2.855  cliff -0.837  p=0.001135   EQUIVOCAL
+
+======================================================================================
+PART C — GSE245914 (NEW PROVIDER): 3 EWING PDX vs 3 DSRCT PDX, one pipeline
+         a third round-cell entity, and NO CIC SAMPLE IS IN THIS COMPARISON
+======================================================================================
+    samples: ['1-ES-PDX-1', '2-ES-PDX-2', '3-ES-PDX-3', '4-DSRCT-PDX-1', '5-DSRCT-PDX-2', '6-DSRCT-PDX-3']
+    Ewing PDX n=3 · DSRCT PDX n=3; library sizes [44831309, 48919359, 35729085, 35198459, 36477939, 42085998]; 44613 genes
+
+  K-32-A0(a) ENTITY CONTROL — NR0B1/FLI1 higher in Ewing AND WT1 higher in DSRCT
+    NR0B1   Ewing    165.87 CPM · DSRCT      0.07 CPM  (expect ew higher) -> PASSES
+    FLI1    Ewing     75.20 CPM · DSRCT     20.84 CPM  (expect ew higher) -> PASSES
+    WT1     Ewing      0.33 CPM · DSRCT     75.01 CPM  (expect ds higher) -> PASSES
+    -> Part C entity control PASSES
+  ADD-1 POWER DECLARATION for PART C (GSE245914): n = 3 vs 3; attainable two-sided Mann-Whitney p floor = 0.1
+        -> a 'STRONGLY SUPPRESSED/ELEVATED' verdict is UNREACHABLE — this leg is DIRECTION AND MAGNITUDE ONLY at the declared p < 0.05
+
+  K-32-A0(c) HOUSEKEEPING CONTROL
+    ACTB     ewing  3280.112 (3/3)  dsrct  4332.008 (3/3)  log2FC  -0.401  delta -1.000  p=0.1   NOT SUPPRESSED
+    GAPDH    ewing  3812.336 (3/3)  dsrct   936.292 (3/3)  log2FC  +2.025  delta +1.000  p=0.1   NOT SUPPRESSED
+    RPL13A   ewing   668.815 (3/3)  dsrct   152.996 (3/3)  log2FC  +2.124  delta +0.778  p=0.2   NOT SUPPRESSED
+    TBP      ewing    18.582 (3/3)  dsrct    20.314 (3/3)  log2FC  -0.125  delta -0.333  p=0.7   NOT SUPPRESSED
+    PPIA     ewing   225.350 (3/3)  dsrct   166.279 (3/3)  log2FC  +0.437  delta +0.333  p=0.7   NOT SUPPRESSED
+    -> gate AS WRITTEN (|delta| >= 0.90): FAILS on ACTB, GAPDH
+    -> gate under the DECLARED CLASSIFIER (delta AND p): PASSES
+
+  the chain and the receptors, EWING vs DSRCT (note the direction: Ewing FIRST,
+  so a POSITIVE delta means Ewing-high — which is what K-32-D1 tests):
+    ENPP1    ewing    13.826 (3/3)  dsrct     6.771 (3/3)  log2FC  +0.978  delta +0.556  p=0.4   NOT SUPPRESSED
+    ENPP3    ewing     6.402 (2/3)  dsrct     0.795 (1/3)  log2FC  +2.414  delta +0.556  p=0.4   NOT SUPPRESSED
+    ENTPD1   ewing    32.343 (3/3)  dsrct    28.155 (3/3)  log2FC  +0.197  delta -0.111  p=1   NOT SUPPRESSED
+    NT5E     ewing     2.555 (2/3)  dsrct     1.371 (2/3)  log2FC  +0.708  delta -0.111  p=1   NOT SUPPRESSED
+    CD38     ewing     2.003 (2/3)  dsrct     0.142 (0/3)  log2FC  +1.963  delta +1.000  p=0.1   NOT SUPPRESSED
+    ADORA1   ewing     0.112 (1/3)  dsrct     0.114 (1/3)  log2FC  -0.005  delta +0.111  p=1   NOT SUPPRESSED
+    ADORA2A  max    0.252 CPM across all samples -> BELOW DETECTION BAR (<1.0), not reported as 'lower in' anything
+    ADORA2B  ewing     1.896 (3/3)  dsrct     0.994 (1/3)  log2FC  +0.681  delta +1.000  p=0.1   NOT SUPPRESSED
+    ADORA3   max    0.095 CPM across all samples -> BELOW DETECTION BAR (<1.0), not reported as 'lower in' anything
+
+  S1 — the MHC-I module in the same two arms (secondary, no kill):
+    HLA-A    ewing     9.208 (3/3)  dsrct     2.166 (2/3)  log2FC  +1.865  delta +0.556  p=0.4   NOT SUPPRESSED
+    HLA-B    ewing    12.063 (3/3)  dsrct     1.761 (2/3)  log2FC  +2.474  delta +0.333  p=0.7   NOT SUPPRESSED
+    HLA-C    ewing     2.208 (3/3)  dsrct     2.091 (2/3)  log2FC  +0.064  delta +0.111  p=1   NOT SUPPRESSED
+    B2M      ewing    86.624 (3/3)  dsrct    15.373 (3/3)  log2FC  +2.456  delta +0.333  p=0.7   NOT SUPPRESSED
+    TAP1     max    0.027 CPM across all samples -> BELOW DETECTION BAR (<1.0), not reported as 'lower in' anything
+    TAP2     max    0.756 CPM across all samples -> BELOW DETECTION BAR (<1.0), not reported as 'lower in' anything
+    NLRC5    ewing     8.565 (3/3)  dsrct     1.222 (3/3)  log2FC  +2.397  delta +0.556  p=0.4   NOT SUPPRESSED
+    HLA-E    max    0.000 CPM across all samples -> BELOW DETECTION BAR (<1.0), not reported as 'lower in' anything
+    PSMB8    max    0.000 CPM across all samples -> BELOW DETECTION BAR (<1.0), not reported as 'lower in' anything
+    PSMB9    max    0.000 CPM across all samples -> BELOW DETECTION BAR (<1.0), not reported as 'lower in' anything
+
+======================================================================================
+PART D — GSE34800: 4 EWS-FLI1 vs 10 BCOR-CCNB3 PRIMARY TUMOURS (second platform)
+         a fourth entity, again with NO CIC SAMPLE
+======================================================================================
+    EWS-FLI1 n=4 · BCOR-CCNB3 n=10; 10th-pct floor = 2.212
+
+  K-32-A0(a) ENTITY CONTROL — CCNB3 higher in the BCOR arm
+    CCNB3 BCOR-CCNB3 12.040 vs EWS-FLI1 2.256 -> PASSES
+  ADD-1 POWER DECLARATION for PART D (GSE34800): n = 4 vs 10; attainable two-sided Mann-Whitney p floor = 0.001998
+        -> a 'STRONGLY SUPPRESSED/ELEVATED' verdict is REACHABLE at the declared p < 0.05
+
+  K-32-A0(c) HOUSEKEEPING CONTROL
+    ACTB     ewsfli1   13.977 (4/4)  bcor   13.911 (10/10)  delta  +0.067  cliff +0.250  p=0.5395   NOT SUPPRESSED
+    GAPDH    ewsfli1   13.450 (4/4)  bcor   13.655 (10/10)  delta  -0.205  cliff -0.100  p=0.8392   NOT SUPPRESSED
+    TBP      ewsfli1    6.752 (4/4)  bcor    6.715 (10/10)  delta  +0.037  cliff +0.050  p=0.9451   NOT SUPPRESSED
+    PPIA     ewsfli1   13.347 (4/4)  bcor   13.430 (10/10)  delta  -0.083  cliff +0.050  p=0.9451   NOT SUPPRESSED
+    -> gate AS WRITTEN (|delta| >= 0.90): PASSES
+    -> gate under the DECLARED CLASSIFIER (delta AND p): PASSES
+
+  the chain and the receptors, EWS-FLI1 vs BCOR-CCNB3 (Ewing arm FIRST):
+    ENPP1    ewsfli1    7.851 (4/4)  bcor    6.385 (10/10)  delta  +1.467  cliff +0.450  p=0.2398   NOT SUPPRESSED
+    ENPP3    ewsfli1    9.401 (4/4)  bcor    2.981 (10/10)  delta  +6.420  cliff +0.950  p=0.003996   STRONGLY ELEVATED
+    ENTPD1   ewsfli1    3.357 (4/4)  bcor    5.145 (10/10)  delta  -1.788  cliff -0.850  p=0.01399   EQUIVOCAL
+    NT5E     ewsfli1    3.126 (4/4)  bcor    3.195 (10/10)  delta  -0.068  cliff +0.050  p=0.9451   NOT SUPPRESSED
+    CD38     ewsfli1    2.444 (4/4)  bcor    3.690 (10/10)  delta  -1.246  cliff -0.700  p=0.05395   NOT SUPPRESSED
+    ADORA1   ewsfli1    3.023 (4/4)  bcor    2.966 (10/10)  delta  +0.057  cliff +0.750  p=0.03596   EQUIVOCAL
+    ADORA2B  ewsfli1    3.072 (2/4)  bcor    2.074 (0/10)  delta  +0.998  cliff +0.700  p=0.05395   NOT SUPPRESSED
+    ADORA3   range 0.065 log2 across all 14 samples -> NOT TESTABLE on this assay (never 'absent')
+
+  S1 — the MHC-I module in the same two arms (secondary, no kill):
+    HLA-A    ewsfli1   12.070 (4/4)  bcor   10.907 (10/10)  delta  +1.163  cliff +0.800  p=0.02398   EQUIVOCAL
+    HLA-B    ewsfli1   11.126 (4/4)  bcor    9.997 (10/10)  delta  +1.129  cliff +0.700  p=0.05395   NOT SUPPRESSED
+    HLA-C    ewsfli1   11.035 (4/4)  bcor   10.043 (10/10)  delta  +0.991  cliff +0.850  p=0.01399   EQUIVOCAL
+    B2M      ewsfli1   14.098 (4/4)  bcor   13.225 (10/10)  delta  +0.873  cliff +0.950  p=0.003996   STRONGLY ELEVATED
+    TAP1     ewsfli1    7.070 (4/4)  bcor    4.917 (10/10)  delta  +2.153  cliff +1.000  p=0.001998   STRONGLY ELEVATED
+    TAP2     ewsfli1    5.850 (4/4)  bcor    5.314 (10/10)  delta  +0.536  cliff +0.450  p=0.2398   NOT SUPPRESSED
+    NLRC5    ewsfli1    3.869 (4/4)  bcor    3.882 (10/10)  delta  -0.014  cliff -0.100  p=0.8392   NOT SUPPRESSED
+    HLA-E    ewsfli1   10.743 (4/4)  bcor    9.779 (10/10)  delta  +0.965  cliff +0.850  p=0.01399   EQUIVOCAL
+    PSMB8    ewsfli1    6.059 (4/4)  bcor    5.359 (10/10)  delta  +0.700  cliff +0.600  p=0.1059   NOT SUPPRESSED
+    PSMB9    ewsfli1    5.432 (4/4)  bcor    3.459 (10/10)  delta  +1.973  cliff +0.650  p=0.07592   NOT SUPPRESSED
+
+======================================================================================
+PART E — DepMap 24Q4: 3 CIC-DUX4 vs 24 EWING lines (ADR-0029 split, values
+         given individually as that ADR requires)
+======================================================================================
+    expression available for 3 CIC-DUX4 and 24 Ewing lines
+    CIC-DUX4 lines: ['TE441T', 'NCCCDS1X1C1', 'NCCCDS1X3C1']
+
+  K-32-A0(a) ENTITY CONTROL — NKX2-2 higher in the Ewing lines
+    NKX2-2 Ewing median 5.181 vs CIC-DUX4 0.000 -> PASSES
+
+  the chain, the receptors and the housekeeping controls (log2(TPM+1); three CIC values individually):
+    ENPP1    CIC [0.275, 0.903, 0.07]  median  0.275 · Ewing median  3.205  delta  -2.930  cliff -0.917  p=0.004786   STRONGLY SUPPRESSED
+    ENPP3    CIC [0.0, 0.0, 0.0]  median  0.000 · Ewing median  2.888  delta  -2.888  cliff -1.000  p=0.006133   STRONGLY SUPPRESSED
+    ENTPD1   CIC [0.669, 0.903, 0.585]  median  0.669 · Ewing median  1.731  delta  -1.062  cliff -1.000  p=0.006157   STRONGLY SUPPRESSED
+    NT5E     CIC [1.208, 0.0, 0.014]  median  0.014 · Ewing median  0.338  delta  -0.324  cliff -0.431  p=0.2471   NOT SUPPRESSED
+    CD38     CIC [1.753, 0.322, 0.189]  median  0.322 · Ewing median  0.077  delta  +0.245  cliff +0.806  p=0.02746   EQUIVOCAL
+    ADORA1   CIC [1.884, 1.454, 0.705]  median  1.454 · Ewing median  0.118  delta  +1.336  cliff +0.806  p=0.02753   EQUIVOCAL
+    ADORA2A  CIC [0.895, 0.536, 1.007]  median  0.895 · Ewing median  0.815  delta  +0.080  cliff -0.028  p=0.9692   NOT SUPPRESSED
+    ADORA2B  CIC [2.705, 1.774, 0.623]  median  1.774 · Ewing median  1.281  delta  +0.493  cliff +0.139  p=0.7432   NOT SUPPRESSED
+    ADORA3   CIC [0.0, 0.0, 0.014]  median  0.000 · Ewing median  0.000  delta  +0.000  cliff +0.222  p=0.2891   NOT SUPPRESSED
+    ACTB     CIC [11.103, 10.508, 11.221]  median 11.103 · Ewing median 11.064  delta  +0.039  cliff -0.139  p=0.7432   NOT SUPPRESSED
+    GAPDH    CIC [12.085, 11.332, 11.505]  median 11.505 · Ewing median 11.963  delta  -0.458  cliff -0.528  p=0.1621   NOT SUPPRESSED
+    RPL13A   CIC [11.375, 12.764, 12.389]  median 12.389 · Ewing median 11.641  delta  +0.748  cliff +0.611  p=0.1005   NOT SUPPRESSED
+    TBP      CIC [5.121, 3.706, 4.064]  median  4.064 · Ewing median  4.016  delta  +0.048  cliff +0.056  p=0.9135   NOT SUPPRESSED
+    PPIA     CIC [11.645, 11.78, 12.133]  median 11.780 · Ewing median 12.079  delta  -0.299  cliff -0.194  p=0.6345   NOT SUPPRESSED
+
+======================================================================================
+PART F — GSE328405 Kitra-SRS CIC::DUX4, untreated: absolute levels, DIRECTION ONLY
+======================================================================================
+    62703 Ensembl genes x 16 samples; Ensembl REST resolved 15/15 symbols
+    untreated (NT) columns: ['Kitra-NT-R1', 'Kitra-NT-R2']
+    ENPP1    ENSG00000197594  CPM [0.596, 0.389]  (0/2 >= 1.0)
+    ENPP3    ENSG00000154269  CPM [0.0, 0.0]  (0/2 >= 1.0)
+    ENTPD1   ENSG00000138185  CPM [4.766, 4.943]  (2/2 >= 1.0)
+    NT5E     ENSG00000135318  CPM [0.921, 0.833]  (0/2 >= 1.0)
+    CD38     ENSG00000004468  CPM [0.0, 0.0]  (0/2 >= 1.0)
+    ADORA1   ENSG00000163485  CPM [0.271, 0.528]  (0/2 >= 1.0)
+    ADORA2A  ENSG00000128271  CPM [0.0, 0.0]  (0/2 >= 1.0)
+    ADORA2B  ENSG00000170425  CPM [5.741, 7.637]  (2/2 >= 1.0)
+    ADORA3   ENSG00000282608  CPM [0.0, 0.0]  (0/2 >= 1.0)
+    ETV4     ENSG00000175832  CPM [1044.192, 1089.128]  (2/2 >= 1.0)
+    ACTB     ENSG00000075624  CPM [2817.506, 3081.214]  (2/2 >= 1.0)
+    GAPDH    ENSG00000111640  CPM [1736.375, 1765.097]  (2/2 >= 1.0)
+    RPL13A   ENSG00000142541  CPM [1750.186, 1831.773]  (2/2 >= 1.0)
+    TBP      ENSG00000112592  CPM [29.871, 30.491]  (2/2 >= 1.0)
+    PPIA     ENSG00000196262  CPM [1727.708, 1769.18]  (2/2 >= 1.0)
+
+======================================================================================
+CRITERIA
+======================================================================================
+
+K-32-A0 ADEQUACY: entity controls A True B True C True D True E True; housekeeping A True B False C True D True
+  >>> K-32-A0: FAILS
+
+  -> At least one leg is uninterpretable. Criteria below are reported for the
+     legs that passed only; see the verdict JSON for which.
+  ENPP1    vs EWING: STRONGLY SUPPRESSED  | vs NFATc2: STRONGLY SUPPRESSED  | B1 -
+  ENTPD1   vs EWING: NOT SUPPRESSED       | vs NFATc2: STRONGLY SUPPRESSED  | B1 FIRES
+  NT5E     vs EWING: NOT SUPPRESSED       | vs NFATc2: STRONGLY SUPPRESSED  | B1 FIRES
+  ENPP3    vs EWING: STRONGLY SUPPRESSED  | vs NFATc2: NOT EVALUABLE        | B1 -
+  CD38     vs EWING: NOT SUPPRESSED       | vs NFATc2: NOT SUPPRESSED       | B1 -
+
+  >>> K-32-B1 (comparator kill — strongly suppressed vs NFATc2 but NOT vs Ewing): FIRES  ['ENTPD1', 'NT5E']
+  >>> K-32-B2 (pre-registered reversal — all three core genes suppressed vs BOTH comparators): does NOT fire
+
+  >>> K-32-C1 (ADORA2B is not a CIC-DUX4 elevation against an Ewing comparator): FIRES
+      ADORA2B vs Ewing: log2FC 0.725 delta 0.5 p 0.343 -> NOT SUPPRESSED
+      (night 10 vs NFATc2: +1.475, delta +0.73; this run vs NFATc2: 1.475, delta 0.735)
+  ENPP1    Ewing-vs-DSRCT: NOT SUPPRESSED       | EWSFLI1-vs-BCOR: NOT SUPPRESSED       | -
+  ENPP3    Ewing-vs-DSRCT: NOT SUPPRESSED       | EWSFLI1-vs-BCOR: STRONGLY ELEVATED    | EWING-HIGH
+  ENTPD1   Ewing-vs-DSRCT: NOT SUPPRESSED       | EWSFLI1-vs-BCOR: EQUIVOCAL            | -
+  NT5E     Ewing-vs-DSRCT: NOT SUPPRESSED       | EWSFLI1-vs-BCOR: NOT SUPPRESSED       | -
+  CD38     Ewing-vs-DSRCT: NOT SUPPRESSED       | EWSFLI1-vs-BCOR: NOT SUPPRESSED       | -
+  ADORA1   Ewing-vs-DSRCT: NOT SUPPRESSED       | EWSFLI1-vs-BCOR: EQUIVOCAL            | -
+  ADORA2A  Ewing-vs-DSRCT: NOT EVALUABLE        | EWSFLI1-vs-BCOR: NOT EVALUABLE        | -
+  ADORA2B  Ewing-vs-DSRCT: NOT SUPPRESSED       | EWSFLI1-vs-BCOR: NOT SUPPRESSED       | -
+  ADORA3   Ewing-vs-DSRCT: NOT EVALUABLE        | EWSFLI1-vs-BCOR: NOT EVALUABLE        | -
+
+  >>> K-32-D1 (the chain is EWING-HIGH in a cohort with NO CIC sample): FIRES  ['ENPP3']
+      ADD-1 CAVEAT, decisive for how this is read: Part C's p floor is 0.1 at 3 vs 3, so a STRONGLY ELEVATED verdict is UNREACHABLE there. K-32-D1 is therefore decided by PART D alone; Part C contributes direction and
+      magnitude only. Part C medians, Ewing/DSRCT ratio, reported for that purpose:
+        ENPP1    Ewing    13.826 · DSRCT     6.771 CPM  log2FC  +0.978  delta +0.556
+        ENPP3    Ewing     6.402 · DSRCT     0.795 CPM  log2FC  +2.414  delta +0.556
+        ENTPD1   Ewing    32.343 · DSRCT    28.155 CPM  log2FC  +0.197  delta -0.111
+        NT5E     Ewing     2.555 · DSRCT     1.371 CPM  log2FC  +0.708  delta -0.111
+        CD38     Ewing     2.003 · DSRCT     0.142 CPM  log2FC  +1.963  delta +1.000
+        ADORA1   Ewing     0.112 · DSRCT     0.114 CPM  log2FC  -0.005  delta +0.111
+        ADORA2B  Ewing     1.896 · DSRCT     0.994 CPM  log2FC  +0.681  delta +1.000
+  ENPP1    direction in GSE165032 -1 vs DepMap -1 -> agree
+  ENPP3    direction in GSE165032 -1 vs DepMap -1 -> agree
+
+  >>> K-32-E1 (cell-line layer discordant with tissue on ENPP1/ENPP3): does NOT fire
+
+Wrote sim32_verdict.json

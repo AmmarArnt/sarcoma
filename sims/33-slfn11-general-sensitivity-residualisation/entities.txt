@@ -1,0 +1,7 @@
+SLFN11 MGMT BRCA1 PARP1 TOP1 TOP2A HDAC TUBB GPD2
+melphalan bendamustine carmustine lomustine uracil mustard thiotepa chlorambucil
+mechlorethamine mitomycin C porfiromycin pipobroman streptozocin dacarbazine
+temozolomide procarbazine cyclophosphamide ifosfamide cisplatin carboplatin oxaliplatin
+camptothecin topotecan irinotecan SN-38 etoposide teniposide mitoxantrone doxorubicin
+vincristine vorinostat panobinostat talazoparib olaparib
+Ewing sarcoma soft tissue sarcoma clear cell renal cell carcinoma

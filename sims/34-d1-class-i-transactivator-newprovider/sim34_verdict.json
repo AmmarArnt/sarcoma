@@ -1,0 +1,795 @@
+{
+  "sim": 34,
+  "night": 11,
+  "date": "2026-12-25",
+  "criteria": {
+    "K-34-A0": {
+      "statement": "perturbation-action control per arm + housekeeping + detection floor",
+      "arm_A_pass": true,
+      "arm_B_pass": false,
+      "arm_C_pass": true,
+      "housekeeping_medians": {
+        "A": -1.301,
+        "B": -0.004,
+        "C": -0.128
+      },
+      "outcome": "PASSES"
+    },
+    "K-34-B1": {
+      "statement": "arm A class-I module median log2FC <= 0 at 24 h with the drug-action control passed -> FH-N6.1 loses its causal leg",
+      "class_i_median_24h": 0.2895,
+      "action_control_pass": true,
+      "outcome": "does not fire"
+    },
+    "K-34-B2": {
+      "statement": "arm A module median minus housekeeping median < +0.3 log2 -> indistinguishable from global drift",
+      "module_minus_housekeeping": 1.5905,
+      "anchor": "night 9 K-26-D1 (siQ -0.0343, siS +0.3126)",
+      "outcome": "does not fire"
+    },
+    "K-34-C1": {
+      "statement": "NLRC5's log2FC is below the module median in arm A at 24 h",
+      "nlrc5_log2fc": -0.488,
+      "module_median": 0.2895,
+      "outcome": "FIRES"
+    },
+    "K-34-D1": {
+      "statement": "tagtociclib or siPOLE raises the class-I module to >= 80% of arm A's rise -> arm A is a generic response",
+      "module_medians": {
+        "A_iP300w_24h": 0.2895,
+        "B_tagtociclib": -0.025,
+        "C_siPOLE": 0.103
+      },
+      "ratios_to_arm_A": {
+        "B_tagtociclib": -0.0864,
+        "C_siPOLE": 0.3558
+      },
+      "outcome": "does not fire"
+    },
+    "K-34-E1": {
+      "statement": "NLRC5 is not among the two lowest-expressed module members in GSE291596's six DMSO samples",
+      "baseline_ordering": [
+        {
+          "gene": "PSMB9",
+          "dmso_mean_cpm": 0.749
+        },
+        {
+          "gene": "PSMB8",
+          "dmso_mean_cpm": 1.36
+        },
+        {
+          "gene": "NLRC5",
+          "dmso_mean_cpm": 2.483
+        },
+        {
+          "gene": "TAP1",
+          "dmso_mean_cpm": 10.038
+        },
+        {
+          "gene": "HLA-A",
+          "dmso_mean_cpm": 12.712
+        },
+        {
+          "gene": "TAP2",
+          "dmso_mean_cpm": 21.255
+        },
+        {
+          "gene": "HLA-C",
+          "dmso_mean_cpm": 99.228
+        },
+        {
+          "gene": "HLA-E",
+          "dmso_mean_cpm": 268.573
+        },
+        {
+          "gene": "HLA-B",
+          "dmso_mean_cpm": 331.49
+        },
+        {
+          "gene": "B2M",
+          "dmso_mean_cpm": 360.486
+        }
+      ],
+      "two_lowest": [
+        "PSMB9",
+        "PSMB8"
+      ],
+      "outcome": "FIRES"
+    }
+  },
+  "arms": {
+    "A_GSE165729": {
+      "accession": "GSE165729",
+      "perturbation": "0.3 uM iP300w (p300/CBP inhibitor)",
+      "design": "3 untreated / 3 at 4 h / 3 at 24 h, FPKM with gene symbols",
+      "fusion_targets_24h": [
+        {
+          "gene": "ETV4",
+          "control_mean": 655.695,
+          "treated_mean": 4.05,
+          "log2fc": -7.023,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "ETV5",
+          "control_mean": 1586.241,
+          "treated_mean": 218.483,
+          "log2fc": -2.854,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "DUSP6",
+          "control_mean": 18.587,
+          "treated_mean": 3.737,
+          "log2fc": -2.048,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "CCND2",
+          "control_mean": 93.15,
+          "treated_mean": 25.432,
+          "log2fc": -1.833,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "SPRY4",
+          "control_mean": 38.86,
+          "treated_mean": 4.159,
+          "log2fc": -2.95,
+          "p_mannwhitney": 0.1
+        }
+      ],
+      "n_targets_down": 5,
+      "action_control_pass": true,
+      "housekeeping_24h": [
+        {
+          "gene": "ACTB",
+          "control_mean": 3684.964,
+          "treated_mean": 1283.799,
+          "log2fc": -1.52,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "GAPDH",
+          "control_mean": 1524.785,
+          "treated_mean": 682.691,
+          "log2fc": -1.158,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "RPL13A",
+          "control_mean": 13078.924,
+          "treated_mean": 5307.527,
+          "log2fc": -1.301,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "TBP",
+          "control_mean": 19.263,
+          "treated_mean": 19.674,
+          "log2fc": 0.029,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "PPIA",
+          "control_mean": 2215.512,
+          "treated_mean": 657.211,
+          "log2fc": -1.752,
+          "p_mannwhitney": 0.1
+        }
+      ],
+      "housekeeping_median_log2fc": -1.301,
+      "class_i_24h": [
+        {
+          "gene": "HLA-A",
+          "control_mean": 12.896,
+          "treated_mean": 12.83,
+          "log2fc": -0.007,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "HLA-B",
+          "control_mean": 85.183,
+          "treated_mean": 65.675,
+          "log2fc": -0.37,
+          "p_mannwhitney": 0.4
+        },
+        {
+          "gene": "HLA-C",
+          "control_mean": 6.374,
+          "treated_mean": 5.116,
+          "log2fc": -0.27,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "B2M",
+          "control_mean": 533.768,
+          "treated_mean": 1382.484,
+          "log2fc": 1.371,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "TAP1",
+          "control_mean": 1.534,
+          "treated_mean": 4.6,
+          "log2fc": 1.144,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "TAP2",
+          "control_mean": 14.712,
+          "treated_mean": 14.809,
+          "log2fc": 0.009,
+          "p_mannwhitney": 1.0
+        },
+        {
+          "gene": "NLRC5",
+          "control_mean": 1.092,
+          "treated_mean": 0.492,
+          "log2fc": -0.488,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "HLA-E",
+          "control_mean": 50.902,
+          "treated_mean": 76.048,
+          "log2fc": 0.57,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "PSMB8",
+          "control_mean": 2.121,
+          "treated_mean": 3.945,
+          "log2fc": 0.664,
+          "p_mannwhitney": 0.4
+        },
+        {
+          "gene": "PSMB9",
+          "control_mean": 0.647,
+          "treated_mean": 3.353,
+          "log2fc": 1.402,
+          "p_mannwhitney": 0.1
+        }
+      ],
+      "class_i_median_log2fc_24h": 0.2895,
+      "class_i_4h": [
+        {
+          "gene": "HLA-A",
+          "control_mean": 12.896,
+          "treated_mean": 9.645,
+          "log2fc": -0.384,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "HLA-B",
+          "control_mean": 85.183,
+          "treated_mean": 81.924,
+          "log2fc": -0.056,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "HLA-C",
+          "control_mean": 6.374,
+          "treated_mean": 3.498,
+          "log2fc": -0.713,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "B2M",
+          "control_mean": 533.768,
+          "treated_mean": 433.031,
+          "log2fc": -0.301,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "TAP1",
+          "control_mean": 1.534,
+          "treated_mean": 2.071,
+          "log2fc": 0.277,
+          "p_mannwhitney": 0.4
+        },
+        {
+          "gene": "TAP2",
+          "control_mean": 14.712,
+          "treated_mean": 14.944,
+          "log2fc": 0.021,
+          "p_mannwhitney": 1.0
+        },
+        {
+          "gene": "NLRC5",
+          "control_mean": 1.092,
+          "treated_mean": 0.557,
+          "log2fc": -0.427,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "HLA-E",
+          "control_mean": 50.902,
+          "treated_mean": 57.162,
+          "log2fc": 0.164,
+          "p_mannwhitney": 0.1
+        },
+        {
+          "gene": "PSMB8",
+          "control_mean": 2.121,
+          "treated_mean": 1.186,
+          "log2fc": -0.514,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "PSMB9",
+          "control_mean": 0.647,
+          "treated_mean": 2.005,
+          "log2fc": 0.867,
+          "p_mannwhitney": 0.4
+        }
+      ],
+      "class_i_median_log2fc_4h": -0.1785,
+      "ectoenzyme_24h": [
+        {
+          "gene": "ENPP1",
+          "control_mean": 0.54,
+          "treated_mean": 0.926,
+          "log2fc": 0.322,
+          "p_mannwhitney": 0.7
+        },
+        {
+          "gene": "ENPP3",
+          "control_mean": 0.0,
+          "treated_mean": 0.63,
+          "log2fc": 0.705,
+          "p_mannwhitney": 0.0636
+        },
+        {
+          "gene": "ENTPD1",
+          "control_mean": 0.634,
+          "treated_mean": 0.264,
+          "log2fc": -0.371,
+          "p_mannwhitney": 0.4
+        },
+        {
+          "gene": "NT5E",
+          "control_mean": 1.021,
+          "treated_mean": 1.443,
+          "log2fc": 0.274,
+          "p_mannwhitney": 0.4
+        },
+        {
+          "gene": "CD38",
+          "control_mean": 0.986,
+          "treated_mean": 0.332,
+          "log2fc": -0.576,
+          "p_mannwhitney": 0.184
+        },
+        {
+          "gene": "ADORA2B",
+          "control_mean": 1.546,
+          "treated_mean": 1.309,
+          "log2fc": -0.141,
+          "p_mannwhitney": 0.4
+        }
+      ],
+      "caveat": "GEO's Sample_source_name field labels the nine samples NCC-CDS-X1..X9, which reads as nine lines but the Sample_title field reads as three conditions x three replicates of ONE experiment. Treated here as 3x3 replicates per the titles; the ambiguity is recorded, not resolved."
+    },
+    "B_GSE291596": {
+      "accession": "GSE291596",
+      "perturbation": "tagtociclib 200 nM (CDK2/CDK9) vs DMSO",
+      "lines": [
+        "CIC01",
+        "CIC02"
+      ],
+      "n_dmso": 6,
+      "n_tag": 6,
+      "library_sizes": [
+        26852508,
+        34499908,
+        29132364,
+        28615687,
+        28650496,
+        29193092,
+        25902992,
+        27585167,
+        25363268,
+        33759455,
+        27053582,
+        26209538
+      ],
+      "myc_panel": [
+        {
+          "gene": "MYC",
+          "control_mean": 239.184,
+          "treated_mean": 217.539,
+          "log2fc": -0.136,
+          "p_mannwhitney": 0.18
+        },
+        {
+          "gene": "NPM1",
+          "control_mean": 1450.645,
+          "treated_mean": 1464.935,
+          "log2fc": 0.014,
+          "p_mannwhitney": 0.589
+        },
+        {
+          "gene": "NCL",
+          "control_mean": 1138.915,
+          "treated_mean": 1166.135,
+          "log2fc": 0.034,
+          "p_mannwhitney": 0.699
+        },
+        {
+          "gene": "CDK2",
+          "control_mean": 58.148,
+          "treated_mean": 63.576,
+          "log2fc": 0.127,
+          "p_mannwhitney": 0.18
+        },
+        {
+          "gene": "CDK9",
+          "control_mean": 52.511,
+          "treated_mean": 57.286,
+          "log2fc": 0.123,
+          "p_mannwhitney": 0.18
+        },
+        {
+          "gene": "CCNE1",
+          "control_mean": 156.002,
+          "treated_mean": 207.723,
+          "log2fc": 0.411,
+          "p_mannwhitney": 0.18
+        }
+      ],
+      "action_control_pass": false,
+      "housekeeping": [
+        {
+          "gene": "ACTB",
+          "control_mean": 3981.857,
+          "treated_mean": 3644.401,
+          "log2fc": -0.128,
+          "p_mannwhitney": 0.31
+        },
+        {
+          "gene": "GAPDH",
+          "control_mean": 3300.503,
+          "treated_mean": 3291.897,
+          "log2fc": -0.004,
+          "p_mannwhitney": 0.589
+        },
+        {
+          "gene": "RPL13A",
+          "control_mean": 4161.031,
+          "treated_mean": 3852.65,
+          "log2fc": -0.111,
+          "p_mannwhitney": 0.24
+        },
+        {
+          "gene": "TBP",
+          "control_mean": 17.839,
+          "treated_mean": 17.908,
+          "log2fc": 0.005,
+          "p_mannwhitney": 0.937
+        },
+        {
+          "gene": "PPIA",
+          "control_mean": 1051.277,
+          "treated_mean": 1076.367,
+          "log2fc": 0.034,
+          "p_mannwhitney": 0.589
+        }
+      ],
+      "housekeeping_median_log2fc": -0.004,
+      "class_i": [
+        {
+          "gene": "HLA-A",
+          "control_mean": 12.712,
+          "treated_mean": 11.327,
+          "log2fc": -0.154,
+          "p_mannwhitney": 0.394
+        },
+        {
+          "gene": "HLA-B",
+          "control_mean": 331.49,
+          "treated_mean": 308.43,
+          "log2fc": -0.104,
+          "p_mannwhitney": 0.31
+        },
+        {
+          "gene": "HLA-C",
+          "control_mean": 99.228,
+          "treated_mean": 97.8,
+          "log2fc": -0.021,
+          "p_mannwhitney": 0.485
+        },
+        {
+          "gene": "B2M",
+          "control_mean": 360.486,
+          "treated_mean": 372.384,
+          "log2fc": 0.047,
+          "p_mannwhitney": 0.589
+        },
+        {
+          "gene": "TAP1",
+          "control_mean": 10.038,
+          "treated_mean": 9.817,
+          "log2fc": -0.029,
+          "p_mannwhitney": 0.589
+        },
+        {
+          "gene": "TAP2",
+          "control_mean": 21.255,
+          "treated_mean": 23.611,
+          "log2fc": 0.145,
+          "p_mannwhitney": 0.589
+        },
+        {
+          "gene": "NLRC5",
+          "control_mean": 2.483,
+          "treated_mean": 2.118,
+          "log2fc": -0.16,
+          "p_mannwhitney": 0.132
+        },
+        {
+          "gene": "HLA-E",
+          "control_mean": 268.573,
+          "treated_mean": 285.72,
+          "log2fc": 0.089,
+          "p_mannwhitney": 0.394
+        },
+        {
+          "gene": "PSMB8",
+          "control_mean": 1.36,
+          "treated_mean": 1.305,
+          "log2fc": -0.034,
+          "p_mannwhitney": 0.818
+        },
+        {
+          "gene": "PSMB9",
+          "control_mean": 0.749,
+          "treated_mean": 0.85,
+          "log2fc": 0.081,
+          "p_mannwhitney": 0.818
+        }
+      ],
+      "class_i_median_log2fc": -0.025,
+      "baseline_dmso_ordering": [
+        {
+          "gene": "PSMB9",
+          "dmso_mean_cpm": 0.749
+        },
+        {
+          "gene": "PSMB8",
+          "dmso_mean_cpm": 1.36
+        },
+        {
+          "gene": "NLRC5",
+          "dmso_mean_cpm": 2.483
+        },
+        {
+          "gene": "TAP1",
+          "dmso_mean_cpm": 10.038
+        },
+        {
+          "gene": "HLA-A",
+          "dmso_mean_cpm": 12.712
+        },
+        {
+          "gene": "TAP2",
+          "dmso_mean_cpm": 21.255
+        },
+        {
+          "gene": "HLA-C",
+          "dmso_mean_cpm": 99.228
+        },
+        {
+          "gene": "HLA-E",
+          "dmso_mean_cpm": 268.573
+        },
+        {
+          "gene": "HLA-B",
+          "dmso_mean_cpm": 331.49
+        },
+        {
+          "gene": "B2M",
+          "dmso_mean_cpm": 360.486
+        }
+      ],
+      "role": "specificity control (not fusion-directed) + a fourth CIC baseline cohort"
+    },
+    "C_GSE279467": {
+      "accession": "GSE279467",
+      "perturbation": "POLE-targeting vs non-targeting siRNA",
+      "line": "NCC-CDS1-X1-C1 (CIC::DUX4+ patient-derived)",
+      "n_control": 2,
+      "n_si": 2,
+      "library_sizes": [
+        18314385,
+        16794740,
+        15410585,
+        18810203
+      ],
+      "pole": [
+        {
+          "gene": "POLE",
+          "control_mean": 2024.703,
+          "treated_mean": 1375.409,
+          "log2fc": -0.558,
+          "p_mannwhitney": 0.333
+        }
+      ],
+      "action_control_pass": true,
+      "housekeeping": [
+        {
+          "gene": "ACTB",
+          "control_mean": 7083.235,
+          "treated_mean": 6479.64,
+          "log2fc": -0.128,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "GAPDH",
+          "control_mean": 2126.964,
+          "treated_mean": 1905.716,
+          "log2fc": -0.158,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "RPL13A",
+          "control_mean": 2801.575,
+          "treated_mean": 2617.894,
+          "log2fc": -0.098,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "TBP",
+          "control_mean": 30.965,
+          "treated_mean": 31.825,
+          "log2fc": 0.038,
+          "p_mannwhitney": 1.0
+        },
+        {
+          "gene": "PPIA",
+          "control_mean": 1447.436,
+          "treated_mean": 1301.244,
+          "log2fc": -0.153,
+          "p_mannwhitney": 0.333
+        }
+      ],
+      "housekeeping_median_log2fc": -0.128,
+      "class_i": [
+        {
+          "gene": "HLA-A",
+          "control_mean": 15.931,
+          "treated_mean": 15.399,
+          "log2fc": -0.046,
+          "p_mannwhitney": 1.0
+        },
+        {
+          "gene": "HLA-B",
+          "control_mean": 5.807,
+          "treated_mean": 9.834,
+          "log2fc": 0.671,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "HLA-C",
+          "status": "below detection bar",
+          "max": 0.532
+        },
+        {
+          "gene": "B2M",
+          "control_mean": 185.901,
+          "treated_mean": 187.883,
+          "log2fc": 0.015,
+          "p_mannwhitney": 1.0
+        },
+        {
+          "gene": "TAP1",
+          "control_mean": 9.484,
+          "treated_mean": 17.706,
+          "log2fc": 0.835,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "TAP2",
+          "control_mean": 15.055,
+          "treated_mean": 17.036,
+          "log2fc": 0.168,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "NLRC5",
+          "control_mean": 2.481,
+          "treated_mean": 3.028,
+          "log2fc": 0.211,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "HLA-E",
+          "control_mean": 190.294,
+          "treated_mean": 204.519,
+          "log2fc": 0.103,
+          "p_mannwhitney": 0.333
+        },
+        {
+          "gene": "PSMB8",
+          "control_mean": 6.797,
+          "treated_mean": 6.792,
+          "log2fc": -0.001,
+          "p_mannwhitney": 1.0
+        },
+        {
+          "gene": "PSMB9",
+          "control_mean": 1.978,
+          "treated_mean": 2.125,
+          "log2fc": 0.07,
+          "p_mannwhitney": 0.667
+        }
+      ],
+      "class_i_median_log2fc": 0.103,
+      "role": "second specificity control"
+    }
+  },
+  "declared_free_choices": {
+    "estimator": "per-group summary = MEAN of replicates on the linear scale; contrast = log2((mean_treated + 1)/(mean_control + 1)) with the PSEUDOCOUNT DECLARED AS +1 (Sim 32 \u00a78); module summary = MEDIAN of member genes' log2FC",
+    "thresholds": {
+      "module_specificity_margin": 0.3,
+      "module_specificity_anchor": "night 9 K-26-D1: siQ arm -0.0343, siS arm +0.3126 \u2014 +0.30 separates those two arms",
+      "control_bar": 0.8,
+      "control_bar_anchor": "NONE \u2014 declared judgement call, not calibrated",
+      "drug_action": ">= 3/5 fusion targets down > 0.5 log2",
+      "drug_action_anchor": "Sim 17's drug-action control used the same 0.5 log2 bar"
+    },
+    "detection_floor": "max across all samples of a series < 1.0 (CPM or FPKM) -> below the detection bar, EXCLUDED from the module median"
+  },
+  "provider_note": "GSE165729, GSE291596 and GSE279467 are ALL NEW to this repository and none is GSE248040/GSE248117, the series nights 6 and 9 both used. The provider axis moves tonight.",
+  "secondary": {
+    "S1_kinetics": {
+      "class_i_4h": -0.1785,
+      "class_i_24h": 0.2895,
+      "larger_at_24h": true
+    },
+    "S2_ectoenzyme_armA": [
+      {
+        "gene": "ENPP1",
+        "control_mean": 0.54,
+        "treated_mean": 0.926,
+        "log2fc": 0.322,
+        "p_mannwhitney": 0.7
+      },
+      {
+        "gene": "ENPP3",
+        "control_mean": 0.0,
+        "treated_mean": 0.63,
+        "log2fc": 0.705,
+        "p_mannwhitney": 0.0636
+      },
+      {
+        "gene": "ENTPD1",
+        "control_mean": 0.634,
+        "treated_mean": 0.264,
+        "log2fc": -0.371,
+        "p_mannwhitney": 0.4
+      },
+      {
+        "gene": "NT5E",
+        "control_mean": 1.021,
+        "treated_mean": 1.443,
+        "log2fc": 0.274,
+        "p_mannwhitney": 0.4
+      },
+      {
+        "gene": "CD38",
+        "control_mean": 0.986,
+        "treated_mean": 0.332,
+        "log2fc": -0.576,
+        "p_mannwhitney": 0.184
+      },
+      {
+        "gene": "ADORA2B",
+        "control_mean": 1.546,
+        "treated_mean": 1.309,
+        "log2fc": -0.141,
+        "p_mannwhitney": 0.4
+      }
+    ]
+  }
+}
