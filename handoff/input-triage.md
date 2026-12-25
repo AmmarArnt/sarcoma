@@ -90,6 +90,32 @@ in scope and should be ingested rather than pattern-matched to this exclusion.
 
 ---
 
+## Night 12 — 2026-12-25 (evening): archive.org scan, 18 hits, all 18 dropped
+
+**Verdict: EXCLUDE, all eighteen — the same series as night 11, a second consecutive night.** Carol's
+scan returned **18 items, every one the bulk machine-written "Second Medical Opinion (2027)" guide
+series**: **bladder sarcoma, Kaposi sarcoma and extraosseous Ewing sarcoma**, in **English and Spanish**,
+under `-guide` / `-info` suffixes and bare identifiers. **No real research in the batch.**
+
+Both night-7 grounds apply unchanged, either sufficient on its own: (1) no research content, no evidence
+tier, no verifiable identifier; (2) **`SCOPE.md` boundary 5** — second-opinion / individual-care material
+is outside this repository regardless of quality (ADR-0028).
+
+**Night 12 therefore ran entirely from `handoff/HANDOFF.md`, `simulation-output/leads-register.md` and
+the two owner decisions carried into it.** Nothing from this scan entered the evidence base.
+
+> **Observation worth carrying rather than repeating:** this is the **fifth consecutive night** (8, 9,
+> 10, 11, 12) on which the scan returned nothing but this one machine-generated series. That is now a
+> property of the input channel, not of the field. It does **not** justify skipping the scan — a real
+> paper would be worth more than every night's research combined — but a night that reports "18 items,
+> all the guide series" needs no further analysis beyond this row.
+
+**The standing night-7 note still holds:** genuine **extraosseous Ewing sarcoma** literature is on-topic
+under Era-B weighting (`CASE-BASELINE.md` §5a). Tonight's batch again contains an extraosseous-Ewing
+*title*, excluded for being a machine-written patient guide, **not for its topic**.
+
+---
+
 ## Night 11 — 2026-12-25: archive.org scan, 18 hits, all 18 dropped
 
 **Verdict: EXCLUDE, all eighteen.** Carol's scan for items mentioning sarcoma added to archive.org in
