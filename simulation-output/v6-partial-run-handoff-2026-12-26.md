@@ -1,8 +1,10 @@
 # Run 6 — partial dispatch of `v1-lead` and `v3-lead` (2026-12-26)
 
 **Status: STOPPED MID-RUN on a session usage limit. This is not a finished vector run and not a catalog
-release.** Four specialist files were completed and are committed; three were not written, and **neither lead
-summary exists**. Nothing here has been reconciled by a lead.
+release.** **Five** specialist files were completed and are committed; two were not written, and **neither
+lead summary exists**. Nothing here has been reconciled by a lead.
+
+**V1's specialist tier is COMPLETE (3 of 3)** — it needs only its lead summary. V3 is 2 of 4.
 
 This file is the handoff state. It is written here, next to the run-6 output, **deliberately not** into
 `handoff/HANDOFF.md` or `simulation-output/leads-register.md` — see §6.
@@ -23,7 +25,7 @@ This file is the handoff state. It is written here, next to the run-6 output, **
 |---|---|---|---|
 | `v1-lead` | Bioavailability | `v1-rate-limiting/v6/bioavailability.md` | **FINISHED** (reported in full) |
 | `v1-lead` | Supplement | `v1-rate-limiting/v6/compound-pharmacology.md` | **FINISHED** (file complete; no agent report received) |
-| `v1-lead` | Food | `v1-rate-limiting/v6/food-sources.md` | **NOT WRITTEN** |
+| `v1-lead` | Food | `v1-rate-limiting/v6/food-sources.md` | **FINISHED** (landed during shutdown; reported in full) |
 | `v1-lead` | — | `v1-rate-limiting/v1-summary-v6.md` | **NOT WRITTEN** |
 | `v3-lead` | Epigenetic Therapy | `v3-hot-patching/v6/epigenetic-reprogramming.md` | **FINISHED** (file complete; no agent report received) |
 | `v3-lead` | Differentiation Therapy | `v3-hot-patching/v6/differentiation-therapy.md` | **FINISHED** (landed during shutdown; no agent report received) |
@@ -95,6 +97,25 @@ ECG paper.
 `v1-rate-limiting/v6/compound-pharmacology.md` §1 carries its own parallel citation-integrity findings against
 the Era-A v3 files, and likewise states it did not edit them.
 
+**Independently corroborated by a third specialist.** The Food specialist separately checked the PMIDs in
+`v1-summary-v3.md` against live NCBI and found **six** that resolve to unrelated papers — and **five of its six
+corrections match the Bioavailability specialist's list exactly**, having been reached by a different agent
+from a different file:
+
+| Wrong PMID | Resolves to | Correct PMID |
+|---|---|---|
+| 21593198 | an ECG paper | 21816223 |
+| 18539765 | a palliative-care paper | 18950181 |
+| 20674321 | a *Candida* immunity paper | 20638827 |
+| 11763884 | a pharmacy-postcards paper | 11712783 |
+| 8693961 | a Japanese urology paper | 9816216 |
+| 18612170 | a plant-botany paper | 18505970 |
+
+Two independent agents converging on the same corrections means **this defect is real and reproducible, not one
+agent's retrieval error.** It also means the defect spans at least `v1-summary-v3.md` and the
+`bioavailability.md` files. ATBC and CARET, which carried no PMIDs in v3, are now verified as **8127329** and
+**8602180**.
+
 ## 4. Scope audit — done by the dispatcher, because no lead reconciliation happened
 
 The leads were stopped before reconciling, so the `SCOPE.md` enforcement duty assigned to them was not
@@ -105,11 +126,16 @@ exercised by them. I ran it directly over all three surviving files:
   refers to a *drug product's* marketing status or a *trial arm*, never an instruction to a person.
 - **Era-A "[PATIENT TAKING]" construct / `currently taking` / `his|her regimen`:** **absent.**
 - **Per-person helping/neutral/harmful verdicts** (`safe for him|her|them|the patient`): **absent.**
-- **Nothing needed striking in the new files.** Note though that the Differentiation specialist reports the
-  **June 2026-06-14 predecessor file contained a "Patient Regimen Assessment" section with "this patient's"
-  framing** — a genuine `SCOPE.md` violation in Era-A work. It correctly **did not reproduce it** and recorded
-  it as superseded rather than silently dropping it. Era-A files were not edited (ADR-0025 §1), so **that
-  violation still stands in the June file** and is worth an owner-level decision alongside §3.
+- **Nothing needed striking in the new files.** But **two specialists independently report that the Era-A June
+  files they superseded contained real `SCOPE.md` violations**, which they correctly did not reproduce and
+  recorded as superseded:
+  - **Differentiation:** the June file's **"Patient Regimen Assessment"** section, "this patient's" framing
+    around juicing, supplements and upcoming chemotherapy, per-component **"neutral / helpful" ratings**, and a
+    timing flag ("raise before/while starting high-dose ifosfamide") — `SCOPE.md` boundaries 1, 3, 4 and 5.
+  - **Food:** a **"Patient Case Anchor"**, `[PATIENT TAKING]` tags, and a forward hypothesis about
+    **sequencing compounds against a treatment window** — boundaries 1, 3 and 4.
+  - Era-A files are not edited (ADR-0025 §1), so **those violations still stand in the June files.** This is a
+    pattern across the Era-A V1/V3 tier, not one file, and it is an owner-level decision alongside §3.
 - The Bioavailability specialist additionally self-reports moving trial doses out
   of table cells into one prose paragraph (§4.2) so no reader can read a dose column down — which is the
   `SCOPE.md` "cited as literature, never as a column" rule applied correctly.
@@ -147,10 +173,11 @@ standing where it is. Flagged rather than resolved unilaterally.
 ## 7. How to resume
 
 1. Re-cut from `origin/main` **after night 15 lands**, and re-apply this branch's three specialist files.
-2. Re-dispatch `v1-lead` with only the **Food** specialist outstanding, and `v3-lead` with
-   **PROTAC/ASO** and **Synthetic Lethality** outstanding. The four finished files should be handed to their
-   leads as completed input, **not regenerated** — their live verifications are stamped 2026-12-26 and
-   regenerating them would both cost the tokens again and lose the verification record.
+2. **`v1-lead` needs no specialist re-run at all** — all three of its files are done. Re-dispatch it only to
+   reconcile and write `v1-summary-v6.md`. Re-dispatch `v3-lead` with **PROTAC/ASO** and **Synthetic
+   Lethality** outstanding. The five finished files should be handed to their leads as completed input,
+   **not regenerated** — their live verifications are stamped 2026-12-26 and regenerating them would both cost
+   the tokens again and lose the verification record.
 3. Both leads still owe their reconciliation and their consolidated summary, including the
    `MHC-I Upregulation Candidates` top section for V3 (its framing blocks are already drafted in the
    epigenetic file and can be carried verbatim).

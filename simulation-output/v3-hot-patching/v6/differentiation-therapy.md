@@ -36,10 +36,10 @@ and which every cell-panel number in this repository is **systematically biased 
 | **Retinoids in CIC-DUX4 / CIC-rearranged sarcoma** | **NO CHANGE — still zero.** | Nothing. PubMed query `(retinoic OR retinoid OR retinol OR ATRA OR tretinoin OR "vitamin D" OR calcitriol OR butyrate) AND (CIC-DUX4 OR "CIC::DUX4" OR "CIC-rearranged" OR "CIC rearranged" OR "CIC-NUTM1" OR "CIC::NUTM1" OR "CIC-fusion")`, run 2026-12-26 with **no date limit and no abstract requirement**, returned **0 records**. *(A claim about that query in PubMed — Europe PMC, bioRxiv/medRxiv and Cellosaurus/DepMap annotation not searched.)* | — |
 | **Retinoids in Ewing / round-cell family** | **NO CHANGE in primary data.** | No new Ewing- or round-cell-specific retinoid paper in the window (35 retinoid-and-tumour records in the window were screened by title: neuroblastoma, AML, Kaposi, case reports, formulation papers; screening was by title, so an abstract-only mention could be missed). | **Fenretinide / Ewing** (PMID 17700534, 2008): cell death is **EWS-FLI1-dependent** — a fusion-contingent result. **RA + rhabdomyosarcoma xenograft MRD model** (PMID 21755593, 2012): a **null**. **Synovial sarcoma** (PMID 39550391, 2024): EZH2i + ATRA. **RA in Ewing SK-ES-1** (PMID 38785514) is the same paper June cited as PMC11119684 — now with its concentrations read (5–10 µM) and a **CD99-rises-with-RA** observation that matters for the persister caveat. |
 | **Retinoids in other solid tumours (transfer anchor)** | **Strengthened as a contrast, not as support.** | PMID 42940006 (2026): 13-cis-RA in relapsed/refractory neuroblastoma — an unanchored cohort comparison, **imprecise, inconclusive** (EFS HR 0.92, 95% CI 0.31–2.73; OS HR 1.95, 95% CI 0.46–8.20). PMID 42978914 (2026 review): ATRA's immune effects in solid tumours are **context-dependent, "mixed clinical results"**. | **The one randomized retinoid result in a solid-tumour MRD setting** — high-risk neuroblastoma, 13-cis-RA after consolidation (PMID 10519894, 1999): 3-year EFS 46±6% vs 29±5%, P=0.027. |
-| **Retinoid trials (registry)** | **Two new-to-file sarcoma registrations.** | `NCT07355855` (ATRA + VAC, **rhabdomyosarcoma**) started 2026-09-10 and is **RECRUITING** (first posted 2026-01-21, so not new to the world). | `NCT06528769` (ATRA + cemiplimab, **leiomyosarcoma**) RECRUITING. **Neither is Ewing/round-cell/CIC.** See §6. |
+| **Retinoid trials (registry)** | **Two new-to-file sarcoma registrations.** | `NCT07355855` (ATRA + VAC, **rhabdomyosarcoma**) started 2026-09-10 and is **RECRUITING** (first posted 2026-01-21, so not new to the world). | `NCT06528769` (ATRA + cemiplimab, **leiomyosarcoma**) RECRUITING. **Neither is Ewing/round-cell/CIC.** See §9. |
 | **Vitamin D** | **MATERIALLY CHANGED — the high-dose arm is now two RCT nulls plus one phase-3 null.** | **SOLARIS** (JAMA 2026, PMID 42545685), phase 3, n = 455, first-line metastatic colorectal: high-dose vs standard-dose vitamin D3 added to chemotherapy — median PFS 11.8 vs 10.3 months, 1-sided log-rank P = .25; ORR and OS not different; **primary endpoint not met.** PMID 43014140 (2026): UK-Biobank emulation — inverse association with cancer mortality **only in insufficient/deficient**, none in replete. PMID 42417469 (2026): a 42-patient preoperative RCT changed immune-cell composition but **tumour VDR expression fell** and the spatial profile was "predominantly repressive". | **ViDMe** (PMID 38913652, 2024): high-dose D3 in resected melanoma, relapse-free survival HR 1.27 (0.79–2.03), P = 0.32. **D-Health** (PMID 40096917, 2025): no effect on cancer incidence, HR 1.02 (0.95–1.10). **VITAL** (PMID 30415629, 2019). June's "high-dose trials generally null or marginal" was **uncited**; it now has citations. |
 | **β-carotene / vitamin A** | **NO CHANGE.** Harm signal re-verified against the primary abstracts (ATBC PMID 8127329; CARET PMID 8602180; ATBC tar/nicotine analysis PMID 29889248; 18-year post-trial follow-up PMID 24338499). Nothing in the window overturns it. | SELECT post-intervention analysis (PMID 42581651, 2026; month unresolved): selenium arm — higher long-term risk for Hodgkin lymphoma, multiple myeloma, ALS from few cases; **reinforces "selenium's narrow window"**. | — |
-| **Butyrate** | **CHANGED — a documented pro-metastatic signal in a bone sarcoma, and the "1–13 µM" figure is withdrawn.** | PMID 42575284 (2026, RCT, n = 28): SCFA delivered to the **small intestine** gives higher circulating SCFA than the **same dose to the colon** — i.e. colonic fermentation is the *low*-systemic-exposure route. | **PMID 40759300** (2025): intratumoral-microbiome butyrate **promotes pulmonary metastasis in osteosarcoma** (migration via Wnt/β-catenin in U2OS/143B/MG-63; accelerated metastasis in vivo). PMID 38827233 / 40274191 / 40498116: the plasma data that replace June's figure (§4). |
+| **Butyrate** | **CHANGED — a documented pro-metastatic signal in a bone sarcoma, and the "1–13 µM" figure is withdrawn.** | PMID 42575284 (2026, RCT, n = 28): SCFA delivered to the **small intestine** gives higher circulating SCFA than the **same dose to the colon** — i.e. colonic fermentation is the *low*-systemic-exposure route. | **PMID 40759300** (2025): intratumoral-microbiome butyrate **promotes pulmonary metastasis in osteosarcoma** (migration via Wnt/β-catenin in U2OS/143B/MG-63; accelerated metastasis in vivo). PMID 38827233 / 40274191 / 40498116: the plasma data that replace June's figure (§7). |
 | **Differentiation + epigenetic combinations** | **Modest additions; no round-cell retinoid combination exists.** | PMID 42962070 (2026): tazemetostat + entinostat sustains tumour GD2 in Ewing/osteosarcoma xenografts for GD2-CAR-T control — a **differentiation-adjacent antigen readout, not differentiation, and not MHC-I**. PMID 43173910 (2026): HDACi + ATRA in primary non-APL AML marrow — **modest, donor-dependent CD11b rise; the authors state it does not establish restored retinoid signalling**. | PMID 34654445 (Ewing class-I HDAC, 2021), PMID 37858275 (RMS EZH2i + RA), PMID 39550391 (synovial). |
 
 **Net statement, one line:** *the June conclusion stands — differentiation therapy has no evidentiary bridge to this
@@ -53,14 +53,14 @@ documented pro-metastatic signal in a bone sarcoma.*
 
 | # | What the June file did | Status | What still stands |
 |---|---|---|---|
-| 1 | **Section 5 "Patient Regimen Assessment"** and sentences throughout about "this patient's" juicing, supplements and upcoming chemotherapy; ratings of "neutral / helpful" per component; a timing-relevant interaction flag ("raise before/while starting high-dose ifosfamide") | **Superseded — out of scope under `SCOPE.md` boundaries 1, 3, 4, 5. Not reproduced in any form here.** Its pharmacology is carried only as disease-level literature (§7). | The underlying published pharmacology (retinoid/vitamin D interaction with CYP3A4, ATBC/CARET) is restated in §2–§3 and §7 without reference to any person. |
-| 2 | "Plasma butyrate ~1–13 µM" | **Withdrawn.** June itself recorded that it came "from aggregated search summaries" with no pinned primary source. It is not carried. | The qualitative colon-to-blood gap stands and is now quantified from pinned sources (§4). |
+| 1 | **Section 5 "Patient Regimen Assessment"** and sentences throughout about "this patient's" juicing, supplements and upcoming chemotherapy; ratings of "neutral / helpful" per component; a timing-relevant interaction flag ("raise before/while starting high-dose ifosfamide") | **Superseded — out of scope under `SCOPE.md` boundaries 1, 3, 4, 5. Not reproduced in any form here.** Its pharmacology is carried only as disease-level literature (§5–§7). | The underlying published pharmacology (retinoid/vitamin D interaction with CYP3A4, ATBC/CARET) is restated in §4–§7 without reference to any person. |
+| 2 | "Plasma butyrate ~1–13 µM" | **Withdrawn.** June itself recorded that it came "from aggregated search summaries" with no pinned primary source. It is not carried. | The qualitative colon-to-blood gap stands and is now quantified from pinned sources (§7). |
 | 3 | "ATRA at clinically-achievable concentrations (~1 µM)", cited to PMC5399637 | **Not reproduced.** PMC5399637 was not re-retrieved this session. The figure pinned this run: **peak plasma 28.6–513 nM** (wide inter-patient range) in 14 children with APL at a reduced dose schedule, which the authors call "the lower range of those considered effective in vitro" (PMID 12652617). Adult values not retrieved. Treat "~1 µM" as `[VERIFY]`. | The qualitative point (pharmacologic ATRA ≫ dietary retinoid) stands. |
-| 4 | "High-dose vitamin D trials in cancer … generally shown null or marginal results" — **no citation** | Now cited (§0, §3). | Direction unchanged. |
-| 5 | Section 3b "if replete, continued supplementation is most honestly Neutral" | The *mechanistic* sentence survives (receptor saturation); **the "Neutral for a person" label is removed** (SCOPE boundary 1). Replaced by a population-level statement: randomized high-dose trials in cancer have not shown benefit (§3). | The deficiency-vs-supplement distinction. |
+| 4 | "High-dose vitamin D trials in cancer … generally shown null or marginal results" — **no citation** | Now cited (§0, §6). | Direction unchanged. |
+| 5 | Section 3b "if replete, continued supplementation is most honestly Neutral" | The *mechanistic* sentence survives (receptor saturation); **the "Neutral for a person" label is removed** (SCOPE boundary 1). Replaced by a population-level statement: randomized high-dose trials in cancer have not shown benefit (§6). | The deficiency-vs-supplement distinction. |
 | 6 | Thymoquinone / black-cumin-oil and sulforaphane-juicing sections | **Not carried.** They belonged to the removed regimen section. The June thymoquinone CYP3A4 claim rested on a lower-confidence secondary source (an Academia.edu PDF) and a conflicting isolated-compound finding; I did **not** re-examine it. Treat as `[VERIFY]`; it is a V1 / Epigenetic-specialist matter. | — |
 | 7 | PMC identifiers without PMIDs | Mapped this run via `pubmed_fetch.py`: PMC11119684 → **PMID 38785514**; PMC10588044 → **PMID 37858275**; PMC10203545 → **PMID 37228489**. | The papers and their claims. |
-| 8 | "Ewing RA data: RA reduced SOX2 / increased p21" | **Stands** (PMID 38785514; entailment 0.988 against the abstract). **Omission corrected:** the same paper reports **CD99 rises with RA** (10 µM) — see §3-case-fit. | — |
+| 8 | "Ewing RA data: RA reduced SOX2 / increased p21" | **Stands** (PMID 38785514; entailment 0.988 against the abstract). **Omission corrected:** the same paper reports **CD99 rises with RA** (10 µM) — see §2. | — |
 
 ---
 
@@ -93,7 +93,7 @@ disease). That is the single strongest argument for the strategy class in a post
    CD99-high is the marker of the chemo-sensitive bulk that every established line over-represents. So a retinoid screen
    run on those lines can show the drug moving cells *toward the state the lines already are*, and says nothing about the
    CD44-high / CD99-low compartment. **No retinoid or vitamin D experiment was found in any persister-enriched
-   round-cell model** (searched: PubMed 2026-12-26, queries in §9; Europe PMC and preprint servers not searched).
+   round-cell model** (searched: PubMed 2026-12-26, queries in §0 and §13; Europe PMC and preprint servers not searched).
 3. **Retinoid response is chromatin-gated.** In non-APL AML, retinoic-acid response elements "remain closed by
    chromatin-based repression" and HDACi + ATRA produced only modest, donor-dependent CD11b gains (PMID 43173910, 2026).
    A reversible-epigenetic reservoir is, by definition, a state with different chromatin accessibility; whether its RAREs
@@ -115,12 +115,12 @@ all** (ADR-0029 — see §8); and any retinoid or vitamin D response in a persis
 on the P0–P4 ladder, **no P0 here**; any claim computed against the pooled DepMap round-cell set and not split by
 branch would read as **Ewing / P1** (ADR-0029) — none of the entries below rests on a pooled-DepMap computation.*
 
-| Rank | Entry | Mechanism (molecular) | Tier | Directness | Fusion tag (checked, §8) | Cross-vector | Key source |
+| Rank | Entry | Mechanism (molecular) | Tier | Directness | Fusion tag (checked, §10) | Cross-vector | Key source |
 |---|---|---|---|---|---|---|---|
 | 1 | **Vitamin D — deficiency correction** (host-level) | Restores 25-OH-D substrate for local CYP27B1 → 1,25(OH)₂D → VDR/RXR on VDREs (p21/p27, differentiation genes); effect expected only where substrate is limiting | Mechanistic + Dietary-Observational | **P4** (host-level; sarcoma data are cell/animal; PMID 43014140 is carcinoma epidemiology) | **fusion-agnostic by construction** (host exposure; no tumour-expression claim made) | V4 (NK/T cell) | PMID 43014140, 42417469 |
 | 2 | **Vitamin D — high-dose supplementation** | Same axis pushed past replete; receptor-saturation argument | Clinical-Trial (**negative**) | **P3–P4** (carcinoma / melanoma RCTs) | fusion-agnostic by construction | V4 | **PMID 42545685 (SOLARIS)**, 38913652, 40096917 |
 | 3 | **ATRA / RAR agonism, as a strategy class** (not dietary) | RARα ligand-binding displaces corepressor on PML-RARA in APL; in solid tumours acts via RAR/RXR transcription, p21 induction, stemness suppression | Established (APL) / Theoretical (this phenotype) | APL **P4**; Ewing SK-ES-1 **P1 (Ewing branch only)**; RMS **P1**; neuroblastoma **P3**; synovial **P2** | **UNCHECKED on CIC-DUX4 branch** — treat as Ewing/P1 | V3 only (+ V4 via interferon, RMS) | PMID 20929432, 38785514, 21755593, 10519894 |
-| 4 | **Fenretinide** (synthetic retinoid; ROS-dependent death, not differentiation) | ROS from mitochondrial complex II → dynamin-dependent cell death in fusion-positive RMS; in Ewing, death **attenuated when EWS-FLI1 is knocked down** (p38 MAPK) | Preclinical-Cell | **P1 (Ewing, EWS-FLI1+ only)** | **fusion-confirmed only** (EWS-FLI1; not EWS-ERG) | V3 (ROS axis → persister GPX4 point, §5-FH) | PMID 17700534, 32144381 |
+| 4 | **Fenretinide** (synthetic retinoid; ROS-dependent death, not differentiation) | ROS from mitochondrial complex II → dynamin-dependent cell death in fusion-positive RMS; in Ewing, death **attenuated when EWS-FLI1 is knocked down** (p38 MAPK) | Preclinical-Cell | **P1 (Ewing, EWS-FLI1+ only)** | **fusion-confirmed only** (EWS-FLI1; not EWS-ERG) | V3 (ROS axis → persister GPX4 point — see FH-1 and §2) | PMID 17700534, 32144381 |
 | 5 | **Dietary vitamin A / β-carotene** — whole-food | BCO1 cleavage → retinal → RA; provitamin A, regulated and saturable | Dietary-Observational | **P4** | fusion-agnostic by construction | — | PMID 8127329, 8602180 (contrast) |
 | 6 | **Isolated β-carotene ± retinyl palmitate supplements** | Same substrate, supraphysiologic, isolated; proposed pro-oxidant / smoke-context mechanism | **Clinical-Trial — documented HARM in smokers / asbestos-exposed** | P4 | fusion-agnostic by construction | V2 | PMID 8127329, 8602180, 29889248, 24338499 |
 | 7 | **Butyrate (dietary-fibre fermentation)** | Class I/IIa HDAC inhibition at ≥0.1 mM; colonic fermentation product; GPR43/109A signalling | Preclinical-Cell / Preclinical-Animal; **pro-metastatic signal in osteosarcoma** | **P2** (osteosarcoma cell/animal) / **P4** for systemic exposure | fusion-agnostic by construction; **tumour-intrinsic response UNCHECKED** | V4 (microbiome), V3 | PMID 29363375, 40759300, 38827233 |
@@ -359,7 +359,7 @@ induced an **interferon-pathway** programme in RMS (PMID 37858275), mechanistica
 EZH2 complex, EZH2i + ATRA → senescence (PMID 39550391; **depends on an SS18-SSX-driven PRAME, so fusion-confirmed only**);
 non-APL AML: HDACi + ATRA modest (PMID 43173910). **For the index phenotype the relevant question is not whether these
 combinations work elsewhere but whether the retinoid axis is expressed and its chromatin open in either driver branch —
-unmeasured (§10, FH-2).**
+unmeasured (§10, FH-2 in §11).**
 
 **A named interaction the orchestrator should see.** `protocol-v5.md` §0 row 6 carries **p300/CBP inhibition** as the most
 direct still-accessible MHC-I bridge. RAR/RXR transcription depends on **p300/CBP as coactivators** (textbook nuclear-
@@ -378,7 +378,7 @@ Sources and what each returned. A read that returned an error is a **block**, no
 | **Tretinoin (ATRA) oral capsules** — US | openFDA `drug/label.json` (index last updated 2026-12-25) and `drug/drugsfda.json` (last updated 2026-12-22) | **Approved, generic capsules.** Labels read: Glenmark (effective 2026-01-30), Major Pharmaceuticals (2026-05-26), Bryant Ranch (2024-07-16). Indication (as returned, truncated): induction of remission in adults and paediatric patients ≥1 year with **acute promyelocytic leukaemia** characterised by t(15;17) or PML/RARα expression, in patients refractory to / relapsed from anthracycline chemotherapy or for whom anthracycline is contraindicated. `drugsfda` returned ANDA 201687 (PH Health) and ANDA 208279 (Glenmark) for capsules; **no brand NDA row surfaced in that query** `[not searched further]`. | **Established for APL only.** No sarcoma indication. |
 | **Tretinoin — EU** | EMA site (`ema.europa.eu/en/search`) | **BLOCK — HTTP 403 Forbidden.** No EMA read obtained. Not searched: EMA EPAR pages by direct slug, national competent-authority registries. | **`[VERIFY]`** — no EMA/EU claim made. |
 | **Isotretinoin** — US | openFDA `drug/label.json` | Labels read (effective 2024-06-26; 2026-02-13): indicated for **severe recalcitrant nodular acne**; **no oncology indication on the labels returned.** Neuroblastoma use (PMID 10519894) is a trial context, not a label statement I verified. | Established (acne); oncologic use **not** labelled in what was read. |
-| **Fenretinide** — US | openFDA `drug/drugsfda.json`, `generic_name:"fenretinide"` | `NOT_FOUND` — **no FDA application returned for that name.** This is a search statement, not proof of absence; CBER/biologics are irrelevant here. | Investigational. F5-class for this phenotype. |
+| **Fenretinide** — US | openFDA `drug/drugsfda.json`, `generic_name:"fenretinide"` | `NOT_FOUND` — **no FDA application returned for that name.** This is a search statement, not proof of absence; CBER/biologics are irrelevant here. | Investigational as far as these reads go; **no sarcoma/Ewing trial of fenretinide was returned** by the CT.gov queries below. No F-band asserted. |
 | **Calcitriol** — US | openFDA `drug/label.json` | Oral calcitriol labels (effective 2024-12-12 … 2025-11-13) open with **secondary hyperparathyroidism / metabolic bone disease in renal failure**; **no oncology indication seen in the fragment read** (full label not read). | Established (non-oncology). |
 | **`NCT07355855`** — ATRA + VAC, intermediate-to-high-risk **rhabdomyosarcoma** (Fudan University), phase 2, est. n = 106, ages 14–60, previously untreated | `clinicaltrials.gov/api/v2/studies/NCT07355855` | **RECRUITING**; first posted 2026-01-21; start 2026-09-10; last update posted **2026-11-27**. | **F2** for RMS; **not Ewing / round-cell / CIC** — P1 transfer only. |
 | **`NCT06528769`** — ATRA + cemiplimab, advanced **leiomyosarcoma**, phase 2, est. n = 16 | same API | **RECRUITING**; start 2025-09-10; last update **2026-10-01**. | F2; P2 (different sarcoma lineage). |
@@ -394,8 +394,10 @@ Sources and what each returned. A read that returned an error is a **block**, no
 
 The DepMap round-cell set is **24 Ewing + 3 CIC-DUX4 lines pooled**, and on three consecutive nights a "round-cell"
 node proved **absent on the CIC-DUX4 branch** (7/7 lane-claimed genes; 0/5 housekeeping controls). **No pooled-DepMap
-computation was run in this refresh** (no cached DepMap in this worktree; a fresh download was out of scope for a
-literature refresh — recorded as **NOT RUN**). The checks below are therefore **literature-level**:
+computation was run in this refresh** (a search for `sims/*/data` directories in this worktree and in the main checkout
+found only `sims/09-condensate-llps/data`, i.e. no cached DepMap expression table; a fresh download was out of scope for
+a literature refresh — recorded as **NOT RUN**; a broader filesystem search for other DepMap copies was interrupted and
+is **not** a claim that none exists). The checks below are therefore **literature-level**:
 
 | Entry | What was checked | Result |
 |---|---|---|
@@ -424,8 +426,8 @@ not the **28.6–513 nM** pharmacologic range (PMID 12652617). *Mechanistic basi
 in RMS; RA raising CD99 (the bulk marker) in SK-ES-1; closed RAREs in non-APL AML (PMID 43173910); a reversible-
 epigenetic reservoir has no reason to be RARE-open. `Theoretical`.
 *Design.* Derive a persister-enriched population from an Ewing line **and** from a CIC-DUX4 line (separately — ADR-0029),
-by drug-tolerance selection with a standard alkylator exposure (not the FH investigator's choice of agent to be declared
-in the protocol); define state by **CD44 / CD99 sorting** and a cycling reporter; treat with RA at **28 nM, 100 nM, 500
+by drug-tolerance selection with an alkylator exposure (agent and schedule to be declared in the protocol before the
+run); define state by **CD44 / CD99 sorting** and a cycling reporter; treat with RA at **28 nM, 100 nM, 500
 nM and 5 µM**, ± an HDACi; withdraw drug; quantify **cycling re-entry over a fixed washout** (EdU / reporter) and
 **clonogenic recovery**. Free choices to declare *before* the run (ADR-0030): estimator = **median over biological
 replicates per branch**; contrast = `log2((median_RA + 0.5)/(median_vehicle + 0.5))` on re-entry fraction (pseudocount
@@ -479,7 +481,7 @@ concentration — which would limit the osteosarcoma signal to that lineage. *Wh
 2. **Whether the persister reservoir is retinoid- or VDR-responsive**, or whether its RAREs/VDREs are accessible. Not measured
    anywhere I could find; every cell-panel number is from the CD99-high bulk.
 3. **RAR/RXR/VDR/CYP26/CYP24A1/PRAME expression on the CIC-DUX4 branch.** The ADR-0029 branch-split was **NOT RUN** (no
-   cached DepMap in this worktree; download out of scope). The retinoid axis is therefore **unchecked**, not "fusion-
+   cached DepMap table found under `sims/*/data`; download out of scope). The retinoid axis is therefore **unchecked**, not "fusion-
    agnostic".
 4. **EMA/EU status of tretinoin.** The EMA page returned **HTTP 403**; no EU claim is made. `[VERIFY]`
 5. **A pinned butyrate-alone plasma concentration.** ≈4 µM is an **upper bound derived by subtraction** from a total-SCFA
@@ -514,7 +516,7 @@ concentration — which would limit the osteosarcoma signal to that lineage. *Wh
 | ClinicalTrials.gov API v2 | **RAN**; results in §9. |
 | openFDA label + drugsfda | **RAN**; results in §9. |
 | EMA | **BLOCKED (HTTP 403)** — recorded as a block. |
-| ADR-0029 branch-split (DepMap) | **NOT RUN** — no cached data; out of scope; designed in FH-2. |
+| ADR-0029 branch-split (DepMap) | **NOT RUN** — no cached DepMap table found under `sims/*/data` (worktree or main checkout); out of scope; designed in FH-2. |
 
 ---
 
