@@ -1,0 +1,204 @@
+
+============================================================================================
+PART B — GSE202852: siNLRC5 vs siCT in EndoC-betaH1, 6 paired replicates, +/- IFNa
+============================================================================================
+loaded 60237 genes x 48 samples
+replicates: ['exp166', 'exp169', 'exp175', 'exp179', 'exp182', 'exp185']
+conditions: ['IFN-24h', 'IFN-8h', 'NT-24h', 'NT-8h']
+
+--- condition IFN-24h  (6 paired replicates) ---
+attainable two-sided Wilcoxon p floor at n=6: 0.03125
+K-36-A0 adequacy  NLRC5: {'gene': 'NLRC5', 'status': 'OK', 'ctrl_median_tpm': 26.55802, 'median_d': -0.5417819471641685, 'p': 0.03125, 'n_neg': 6}
+K-36-A0 -> PASSES (condition EVALUABLE)
+K-36-A1 housekeeping median |d| = 0.0111 over 7 genes -> threshold T = 0.2000
+  class-I module:
+    HLA-A     d=-0.7882  p=0.03125  ctrl=4759.7 TPM  neg 6/6
+    HLA-B     d=-1.3352  p=0.03125  ctrl=1266.1 TPM  neg 6/6
+    HLA-C     d=-0.7137  p=0.03125  ctrl=2177.0 TPM  neg 6/6
+    HLA-E     d=-1.0425  p=0.03125  ctrl=819.6 TPM  neg 6/6
+    B2M       d=-0.4803  p=0.03125  ctrl=14825.7 TPM  neg 6/6
+    TAP1      d=-0.9220  p=0.03125  ctrl=345.1 TPM  neg 6/6
+    TAP2      d=-0.6107  p=0.03125  ctrl=115.3 TPM  neg 6/6
+    PSMB8     d=-0.8307  p=0.03125  ctrl=324.3 TPM  neg 6/6
+    PSMB9     d=-1.0383  p=0.03125  ctrl=197.7 TPM  neg 6/6
+  class-II:
+    HLA-DRA   BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DRB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPA1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DMA   BELOW FLOOR  ctrl=0.236 TPM
+    CD74      d=-0.3673  p=0.03125  ctrl=865.8 TPM  neg 6/6
+    CIITA     BELOW FLOOR  ctrl=0.355 TPM
+  IFN non-class-I:
+    MX1       d=-0.1309  p=0.03125  ctrl=1461.2 TPM  neg 6/6
+    OAS1      d=-0.1932  p=0.03125  ctrl=906.4 TPM  neg 6/6
+    ISG15     d=-0.2388  p=0.43750  ctrl=1402.9 TPM  neg 5/6
+    IFIT1     d=-0.0787  p=0.03125  ctrl=370.5 TPM  neg 6/6
+    STAT1     d=-0.0118  p=0.43750  ctrl=1040.8 TPM  neg 4/6
+    IRF1      d=-0.1831  p=0.03125  ctrl=74.3 TPM  neg 6/6
+  housekeeping:
+    ACTB      d=+0.0735  p=0.03125  ctrl=1449.2 TPM  neg 0/6
+    GAPDH     d=-0.0490  p=0.43750  ctrl=2125.5 TPM  neg 5/6
+    TBP       d=-0.0099  p=0.68750  ctrl=17.9 TPM  neg 3/6
+    RPLP0     d=-0.0111  p=0.84375  ctrl=1288.0 TPM  neg 3/6
+    PPIA      d=-0.0084  p=0.84375  ctrl=2282.0 TPM  neg 3/6
+    HPRT1     d=+0.0123  p=1.00000  ctrl=91.2 TPM  neg 3/6
+    SDHA      d=-0.0093  p=0.84375  ctrl=90.2 TPM  neg 4/6
+  PANEL MEDIANS  class-I -0.8307 (n=9)   class-II -0.3673 (n=1)   IFN-non-classI -0.1570 (n=6)   housekeeping -0.0093
+K-36-B1 (module does NOT fall => FIRES): module -0.8307 vs -T -0.2000 -> does not fire
+K-36-C1 (class-II falls as hard => FIRES): does not fire
+K-36-E1 null: module median sits at the 0.00th percentile of 10000 random 9-gene panels (pool n=15312) -> does not fire
+
+--- condition IFN-8h  (6 paired replicates) ---
+attainable two-sided Wilcoxon p floor at n=6: 0.03125
+K-36-A0 adequacy  NLRC5: {'gene': 'NLRC5', 'status': 'OK', 'ctrl_median_tpm': 81.6167705, 'median_d': -0.3403447729712639, 'p': 0.0625, 'n_neg': 5}
+K-36-A0 -> FAILS (condition NOT EVALUABLE)
+K-36-A1 housekeeping median |d| = 0.0648 over 7 genes -> threshold T = 0.2000
+  class-I module:
+    HLA-A     d=-0.1572  p=0.03125  ctrl=1881.4 TPM  neg 6/6
+    HLA-B     d=-0.3165  p=0.03125  ctrl=367.1 TPM  neg 6/6
+    HLA-C     d=-0.1376  p=0.03125  ctrl=1178.0 TPM  neg 6/6
+    HLA-E     d=-0.2693  p=0.03125  ctrl=1107.9 TPM  neg 6/6
+    B2M       d=-0.1164  p=0.31250  ctrl=7622.4 TPM  neg 5/6
+    TAP1      d=-0.1690  p=0.03125  ctrl=857.3 TPM  neg 6/6
+    TAP2      d=-0.0895  p=0.15625  ctrl=375.6 TPM  neg 5/6
+    PSMB8     d=-0.1840  p=0.03125  ctrl=724.4 TPM  neg 6/6
+    PSMB9     d=-0.1952  p=0.03125  ctrl=586.7 TPM  neg 6/6
+  class-II:
+    HLA-DRA   BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DRB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPA1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DMA   BELOW FLOOR  ctrl=0.216 TPM
+    CD74      d=-0.3135  p=0.03125  ctrl=682.2 TPM  neg 6/6
+    CIITA     BELOW FLOOR  ctrl=0.526 TPM
+  IFN non-class-I:
+    MX1       d=-0.0808  p=0.43750  ctrl=2619.1 TPM  neg 5/6
+    OAS1      d=-0.0429  p=0.68750  ctrl=1192.0 TPM  neg 4/6
+    ISG15     d=-0.1096  p=0.03125  ctrl=2230.7 TPM  neg 6/6
+    IFIT1     d=-0.0091  p=0.84375  ctrl=465.8 TPM  neg 3/6
+    STAT1     d=+0.1143  p=0.03125  ctrl=1502.9 TPM  neg 0/6
+    IRF1      d=-0.2118  p=0.03125  ctrl=102.4 TPM  neg 6/6
+  housekeeping:
+    ACTB      d=+0.1128  p=0.03125  ctrl=1804.1 TPM  neg 0/6
+    GAPDH     d=-0.0648  p=0.03125  ctrl=2280.7 TPM  neg 6/6
+    TBP       d=+0.0807  p=0.09375  ctrl=18.1 TPM  neg 1/6
+    RPLP0     d=-0.0784  p=0.03125  ctrl=1602.7 TPM  neg 6/6
+    PPIA      d=-0.0084  p=0.68750  ctrl=2372.4 TPM  neg 3/6
+    HPRT1     d=+0.0398  p=0.68750  ctrl=103.1 TPM  neg 2/6
+    SDHA      d=-0.0549  p=0.06250  ctrl=105.4 TPM  neg 5/6
+  PANEL MEDIANS  class-I -0.1690 (n=9)   class-II -0.3135 (n=1)   IFN-non-classI -0.0618 (n=6)   housekeeping -0.0084
+K-36-B1 (module does NOT fall => FIRES): module -0.1690 vs -T -0.2000 -> FIRES   [verdict not used: condition NOT EVALUABLE]
+K-36-C1 (class-II falls as hard => FIRES): FIRES
+K-36-E1 null: module median sits at the 0.08th percentile of 10000 random 9-gene panels (pool n=15002) -> does not fire
+
+--- condition NT-24h  (6 paired replicates) ---
+attainable two-sided Wilcoxon p floor at n=6: 0.03125
+K-36-A0 adequacy  NLRC5: {'gene': 'NLRC5', 'status': 'BELOW FLOOR', 'ctrl_median_tpm': 0.483031, 'median_d': -0.10353220009256338}
+K-36-A0 -> FAILS (condition NOT EVALUABLE)
+K-36-A1 housekeeping median |d| = 0.0294 over 7 genes -> threshold T = 0.2000
+  class-I module:
+    HLA-A     d=-0.0715  p=0.03125  ctrl=929.6 TPM  neg 6/6
+    HLA-B     d=-0.6098  p=0.03125  ctrl=5.6 TPM  neg 6/6
+    HLA-C     d=-0.2509  p=0.03125  ctrl=60.7 TPM  neg 6/6
+    HLA-E     d=-0.1119  p=0.03125  ctrl=130.3 TPM  neg 6/6
+    B2M       d=-0.1560  p=0.06250  ctrl=2135.0 TPM  neg 5/6
+    TAP1      d=-0.3294  p=0.03125  ctrl=5.3 TPM  neg 6/6
+    TAP2      d=-0.0062  p=1.00000  ctrl=4.0 TPM  neg 3/6
+    PSMB8     d=-0.3140  p=0.03125  ctrl=12.3 TPM  neg 6/6
+    PSMB9     BELOW FLOOR  ctrl=0.824 TPM
+  class-II:
+    HLA-DRA   BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DRB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPA1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DMA   BELOW FLOOR  ctrl=0.261 TPM
+    CD74      d=-0.4002  p=0.03125  ctrl=483.8 TPM  neg 6/6
+    CIITA     BELOW FLOOR  ctrl=0.240 TPM
+  IFN non-class-I:
+    MX1       d=+0.1064  p=0.68750  ctrl=1.6 TPM  neg 2/6
+    OAS1      d=-0.3486  p=0.03125  ctrl=13.6 TPM  neg 6/6
+    ISG15     d=-0.0626  p=0.43750  ctrl=2.4 TPM  neg 4/6
+    IFIT1     BELOW FLOOR  ctrl=0.820 TPM
+    STAT1     d=+0.1179  p=0.03125  ctrl=49.9 TPM  neg 0/6
+    IRF1      d=-0.0601  p=0.06250  ctrl=13.0 TPM  neg 5/6
+  housekeeping:
+    ACTB      d=+0.1041  p=0.03125  ctrl=1529.2 TPM  neg 0/6
+    GAPDH     d=-0.0684  p=0.43750  ctrl=2159.9 TPM  neg 5/6
+    TBP       d=-0.0248  p=0.31250  ctrl=19.5 TPM  neg 4/6
+    RPLP0     d=-0.0294  p=0.68750  ctrl=1980.4 TPM  neg 4/6
+    PPIA      d=+0.0287  p=1.00000  ctrl=2643.3 TPM  neg 2/6
+    HPRT1     d=-0.0293  p=0.68750  ctrl=106.3 TPM  neg 4/6
+    SDHA      d=-0.0385  p=0.43750  ctrl=96.6 TPM  neg 3/6
+  PANEL MEDIANS  class-I -0.2034 (n=8)   class-II -0.4002 (n=1)   IFN-non-classI -0.0601 (n=5)   housekeeping -0.0293
+K-36-B1 (module does NOT fall => FIRES): module -0.2034 vs -T -0.2000 -> does not fire   [verdict not used: condition NOT EVALUABLE]
+K-36-C1 (class-II falls as hard => FIRES): FIRES
+K-36-E1 null: module median sits at the 0.05th percentile of 10000 random 8-gene panels (pool n=15273) -> does not fire
+
+--- condition NT-8h  (6 paired replicates) ---
+attainable two-sided Wilcoxon p floor at n=6: 0.03125
+K-36-A0 adequacy  NLRC5: {'gene': 'NLRC5', 'status': 'BELOW FLOOR', 'ctrl_median_tpm': 0.6885105, 'median_d': -0.07925173471621194}
+K-36-A0 -> FAILS (condition NOT EVALUABLE)
+K-36-A1 housekeeping median |d| = 0.0307 over 7 genes -> threshold T = 0.2000
+  class-I module:
+    HLA-A     d=-0.0404  p=0.03125  ctrl=896.3 TPM  neg 6/6
+    HLA-B     d=-0.2780  p=0.03125  ctrl=6.0 TPM  neg 6/6
+    HLA-C     d=-0.1808  p=0.03125  ctrl=60.2 TPM  neg 6/6
+    HLA-E     d=-0.1030  p=0.03125  ctrl=137.6 TPM  neg 6/6
+    B2M       d=-0.0659  p=0.03125  ctrl=1955.4 TPM  neg 6/6
+    TAP1      d=-0.4516  p=0.03125  ctrl=5.7 TPM  neg 6/6
+    TAP2      d=+0.0185  p=1.00000  ctrl=4.7 TPM  neg 3/6
+    PSMB8     d=-0.2857  p=0.03125  ctrl=13.4 TPM  neg 6/6
+    PSMB9     d=-0.3313  p=0.31250  ctrl=1.3 TPM  neg 4/6
+  class-II:
+    HLA-DRA   BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DRB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPA1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DPB1  BELOW FLOOR  ctrl=0.000 TPM
+    HLA-DMA   BELOW FLOOR  ctrl=0.229 TPM
+    CD74      d=-0.3160  p=0.03125  ctrl=486.3 TPM  neg 6/6
+    CIITA     BELOW FLOOR  ctrl=0.265 TPM
+  IFN non-class-I:
+    MX1       d=-0.1347  p=0.56250  ctrl=2.3 TPM  neg 4/6
+    OAS1      d=-0.4436  p=0.03125  ctrl=15.1 TPM  neg 6/6
+    ISG15     d=-0.5095  p=0.09375  ctrl=4.9 TPM  neg 5/6
+    IFIT1     BELOW FLOOR  ctrl=0.705 TPM
+    STAT1     d=+0.0256  p=0.31250  ctrl=52.7 TPM  neg 2/6
+    IRF1      d=-0.0952  p=0.09375  ctrl=14.3 TPM  neg 5/6
+  housekeeping:
+    ACTB      d=+0.1023  p=0.03125  ctrl=2050.9 TPM  neg 0/6
+    GAPDH     d=-0.0143  p=0.84375  ctrl=2271.3 TPM  neg 4/6
+    TBP       d=+0.0561  p=0.09375  ctrl=20.0 TPM  neg 1/6
+    RPLP0     d=-0.0307  p=0.09375  ctrl=2016.8 TPM  neg 5/6
+    PPIA      d=+0.0134  p=1.00000  ctrl=2534.6 TPM  neg 2/6
+    HPRT1     d=-0.0067  p=0.84375  ctrl=108.5 TPM  neg 3/6
+    SDHA      d=+0.0336  p=0.06250  ctrl=98.3 TPM  neg 1/6
+  PANEL MEDIANS  class-I -0.1808 (n=9)   class-II -0.3160 (n=1)   IFN-non-classI -0.1347 (n=5)   housekeeping +0.0134
+K-36-B1 (module does NOT fall => FIRES): module -0.1808 vs -T -0.2000 -> FIRES   [verdict not used: condition NOT EVALUABLE]
+K-36-C1 (class-II falls as hard => FIRES): FIRES
+K-36-E1 null: module median sits at the 0.02th percentile of 10000 random 9-gene panels (pool n=15314) -> does not fire
+
+K-36-D1 NOT EVALUABLE (evaluable baseline conditions: []; IFNa: ['IFN-24h'])
+
+============================================================================================
+PART C — LINCS L1000 CRISPR-KO CD signatures for NLRC5, 10 human cancer lines
+============================================================================================
+K-36-F0 adequacy: gene space 12327 genes; NLRC5 present in gene space: False; module genes present 9/9: ['HLA-A', 'HLA-B', 'HLA-C', 'HLA-E', 'B2M', 'TAP1', 'TAP2', 'PSMB8', 'PSMB9']
+  -> the self-knockout adequacy control CANNOT be run in Part C (declared in the docstring)
+  A375     (melanoma              ) module CD median -0.00398  hk -0.00105  null p10 -0.00397 (n=15)  pctile  13.3  SUPPORTS
+  A549     (lung cancer           ) module CD median -0.00511  hk -0.00046  null p10 -0.00802 (n=15)  pctile  20.0  --
+  AGS      (gastric adenocarcinoma) module CD median -0.00300  hk -0.00370  null p10 -0.00406 (n=15)  pctile  20.0  --
+  BICR6    (carcinoma             ) module CD median +0.00654  hk -0.00023  null p10 -0.00017 (n=15)  pctile  80.0  --
+  ES2      (ovarian carcinoma     ) module CD median -0.00183  hk +0.00139  null p10 -0.00768 (n=15)  pctile  46.7  --
+  HT29     (colon adenocarcinoma  ) module CD median +0.01135  hk -0.00247  null p10 -0.01170 (n=15)  pctile  80.0  --
+  MCF7     (breast adenocarcinoma ) module CD median +0.00239  hk -0.00099  null p10 -0.00457 (n=15)  pctile  46.7  --
+  PC3      (prostate adenocarcinom) module CD median +0.00184  hk -0.00075  null p10 -0.00782 (n=15)  pctile  73.3  --
+  U251MG   (astrocytoma           ) module CD median -0.00164  hk +0.00196  null p10 -0.00330 (n=15)  pctile  26.7  --
+  YAPC     (pancreatic carcinoma  ) module CD median +0.00258  hk +0.00139  null p10 -0.00789 (n=15)  pctile  60.0  --
+
+K-36-F1 (fewer than 7/10 lines support => FIRES): 1/10 support -> FIRES
+  secondary read: module median is negative in 5/10 lines, two-sided sign test p = 1.0000 (median across lines +0.00010)
+
+K-36-G1 cross-part direction: Part B -1 vs Part C +1 -> FIRES (parts disagree)
+
+wrote sim36_verdict.json

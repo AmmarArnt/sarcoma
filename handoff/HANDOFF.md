@@ -51,6 +51,201 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 13 — 2026-12-26
+
+**Two sims (36, 37), six register rows, ONE kill, ONE lead up, ONE lead down, NO new ADR, NO
+promotions, and NOTHING SENT TO THE OWNER.** The two `OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) were
+**not re-run and are unchanged**. **The two owner decisions night 12 closed are NOT re-listed here —
+neither is open and neither needs re-deciding.**
+
+**Branch `AmmarArnt/nightly-research-n13`, cut fresh from `origin/main` at `e4a3b5a`** (night 12,
+PR #55). Numbering taken from `origin/main` after `git fetch`: **sims 36 and 37**; next free ADR
+**0031** (0030 is the highest on `main`; **none was written tonight**). Shipped as
+**[PR #56](https://github.com/AmmarArnt/sarcoma/pull/56)**, opened against `main` and **not merged by
+me** — only the owner approves or merges.
+
+> **`SCOPE.md` was checked against tonight's two planned lanes BEFORE the night was planned.** Both are
+> inside the boundary: a gene-knockdown transcriptional readout in cell lines, and a renormalisation of
+> an existing cell-line expression series. Neither touches an individual, a regimen, a dose or a
+> timing. No lane needed re-framing.
+
+### Input: NOTHING ingested (sixth consecutive night)
+
+18 archive.org hits, **all 18 dropped** — the same bulk machine-written "Second Medical Opinion (2027)"
+guide series as nights 8–12, excluded on both night-7 grounds (no research content; `SCOPE.md`
+boundary 5). Logged in `handoff/input-triage.md`. The night ran from this file and the register, and
+its literature contact was **outbound** instead: **31 live registry/PubMed queries** recorded in
+`sims/36-nlrc5-perturbation-functional/partA_searches.json`.
+
+### Read this if you read nothing else
+
+**1. The criterion this lane has recorded as "STILL never tested" on ten consecutive nights was
+executed tonight, and it did not fire — in a cell that is not a sarcoma.**
+
+`L-V34-NLRC5`'s kill criterion since night 6 is *"NLRC5 is not required for the TAP1/PSMB9 arm."*
+Night 12 made the functional test priority 1 and named three registries never searched. **All three
+were searched. LINCS L1000 holds *NLRC5* CRISPR knockouts in ten human cancer lines, and GEO holds
+GSE202852 — EndoC-βH1, siNLRC5 vs siCT, 6 paired biological replicates, 2 (NT/IFNα) × 2 (8 h/24 h),
+48 samples.**
+
+In the one condition where the knockdown is verifiable (**IFNα 24 h**; `K-36-A0` passes, *NLRC5*
+**−0.5418**, p = 0.03125 — the attainable floor at n = 6 — 6/6 negative), **all nine class-I module
+genes fall with 6/6 sign agreement each**: *HLA-B* **−1.335**, *HLA-E* −1.043, ***PSMB9* −1.038**,
+***TAP1* −0.922**, *PSMB8* −0.831, *HLA-A* −0.788, *HLA-C* −0.714, *TAP2* −0.611, *B2M* −0.480.
+**Module median −0.8307 against a housekeeping panel at 0.0111, at the 0.00th percentile of 10,000
+random nine-gene panels.** It is **not** a general interferon collapse — the IFN non-class-I panel
+moves **−0.157** and *STAT1* is **flat**.
+
+**`L-V34-NLRC5` goes 0.60 → 0.65 and no further.** Three bounds, none optional:
+- **EndoC-βH1 is a pancreatic β-cell line — P3 at best, arguably P4 — and there is no *NLRC5*
+  perturbation in ANY sarcoma model** in ENCODE, LINCS or GEO as searched. **The sarcoma claim is
+  still untested; a positive off-lineage does not make it tested.** It is written as a **separate
+  row** (`L-V34-NLRC5-FUNC`) so the two can never be conflated.
+- **Three of four conditions were NOT EVALUABLE** and the reason is itself the finding: without IFNα
+  *NLRC5* reads **0.483 / 0.689 TPM, below the 1.0 floor**. You cannot knock down what is not
+  expressed. So what was shown is that *NLRC5* is required to **sustain an IFN-INDUCED** module;
+  **`K-36-D1` is NOT EVALUABLE and the IFN-low question is open in both directions.**
+- **The ten-line CRISPR arm does not reproduce it: `K-36-F1` FIRED at 1/10 lines.** See point 3.
+
+**2. This lane's strongest causal positive fell, on its own caution. `L-D1-CAUSAL` 0.45 → 0.25.**
+
+Night 11 flagged the compositional worry and called discharging it the **single largest gap in its
+strongest positive**; night 12 did not touch it. **Night 11's numbers reproduce to the fourth
+decimal** (`K-37-A0` passes: class-I **+0.2895**, housekeeping **−1.3010**, *ETV4* **−7.0228**).
+**But `K-37-B1` FIRES.** Measured with a within-sample **percentile rank**, invariant to exactly the
+artefact night 11 warned about, the module rises **+1.403 percentile points against a declared +2.000
+bar**; the replicate panel medians interleave (63.20 / 53.71 / 59.80 → 57.63 / 60.52 / 60.14) and the
+**3 v 3 Mann-Whitney p = 1.0000**. A post-hoc **expression-matched** null agrees: the 10-gene module
+reads **66.7** against a ≥ 90 bar.
+
+⚠ **And night 11's caution was anchored to the wrong reference.** Its five housekeeping genes sit at
+the **9.52nd percentile** of the transcriptome-wide contrast — but against an expression-matched null
+they are **completely ordinary (within-decile percentile 51.8)**, four of the five being top-decile
+genes under a p300/CBP inhibitor. **A caution can be right to raise and wrong to measure that way.**
+
+**What survives is narrower and is a direction, not a result** (`L-D1-LOADING-SPLIT`, 0.50): within
+matched expression classes the **peptide-loading / immunoproteasome arm sits +46.5 percentile points
+above the classical heavy chains** (81.6 vs 35.0). **Neither panel clears the declared ≥ 90 bar**, and
+**only *PSMB9* clears it individually (94.39)**; ***TAP1* misses by 0.94 (89.06) and is flagged, NOT
+re-thresholded.**
+
+**3. A constraint that bounds a whole resource for this lane** (`L-L1000-XPR-SELFCONTROL`, 0.90).
+
+`K-36-F1` fired while `K-36-B1` did not, so a post-hoc control asked the obvious question: **does an
+L1000 CRISPR-KO signature register its own knocked-out gene?** Across the **133 of 150** line-matched
+null signatures whose KO'd gene is in the 12,327-gene space — **80 distinct genes, 10 cell lines** —
+the **median self-percentile is 49.7**, where **50 is what zero sensitivity looks like**; **17/133
+(12.8%)** in the bottom decile against 10% expected (one-sided binomial **p = 0.1757**); Wilcoxon
+**p = 0.504**. Both readings are given: CRISPR frameshifts need not reduce the transcript (biology),
+**and** whichever the cause, **this arm has no demonstrated sensitivity to the perturbation it is
+built on**, with module effect sizes (±0.005) at the CD statistic's resolution floor.
+**`K-36-F1` is reported as FIRED, as declared, and was NOT re-cut** — what changes is how much it may
+mean. **Any future LINCS-CRISPR claim in this register must carry this row.**
+
+### ⚠ Disclosures the next night must not lose
+
+1. **Three new threshold / method disclosures; the lane's running count is now ELEVEN.**
+   **NINE** — `K-37-C1` is **unpowered by construction**: FPKM pins the median-of-ratios size factor
+   to exactly **1.00000**, so the leg could not move anything; it "does not fire" arithmetically, not
+   biologically. **TEN** — percentile rank is **compressed at both ends** (*ACTB* at the 99.80th
+   percentile cannot show a fall), which is why the expression-matched leg exists and why Leg 1 alone
+   would have been over-read in both directions. **ELEVEN** — `K-36-D1` is a criterion **whose
+   comparison does not exist in the data**: a baseline-vs-induced test cannot run when the gene is
+   expressed only in the induced state. **No declared threshold was moved in any of them.**
+2. **Published checksums did not match the bytes served, 20/20 — and the transfer was intact.** For
+   every *NLRC5* LINCS signature the **sha256 and md5 in the SigCom metadata differ from the file
+   received**, while the **in-session md5 equals the S3 ETag for 20/20** and `Content-Length` matches.
+   The published values describe some other serialisation. **Had they been transcribed the manifest
+   would have asserted bytes this session never received** — ADR-0027 earning its keep.
+3. **Both post-hoc legs are labelled post-hoc everywhere** — in `RESULTS.md`, in the verdict JSONs
+   (`"post_hoc": true, "pre_registered": false`) and in the register rows.
+4. **`K-36-C1` rests on ONE scorable gene** (*CD74*): EndoC-βH1 expresses no MHC class II at all
+   (*HLA-DRA*/*DRB1*/*DPA1*/*DPB1* at **0.000 TPM**). It is a weak "does not fire" and is written as one.
+
+### Verification run tonight (all live, this session)
+
+- **Network egress at session start:** `encodeproject.org` 200 · NCBI E-utilities 200 ·
+  `maayanlab.cloud/sigcom-lincs` 200 · `clue.io` 200 · `remap.univ-amu.fr` 200 ·
+  `ebi.ac.uk/biostudies` 200 · `lincs-dcic.s3.amazonaws.com` 200 · GEO FTP-over-HTTPS 200.
+  **ReMap `byTarget=NLRC5` → HTTP 500** (the *RFX5* control returns a full record) and a combined
+  **`A673 × CRISPR Knockout`** SigCom query → **HTTP 504**: both recorded as **named blocks, not
+  absences** (ADR-0026).
+- **All sha256 computed in-session** for every file on disk. Sim 37's single input checksum
+  **matches Sim 34's manifest** — a second independent recomputation across two nights.
+- **Grounding: `openmed_ner.py --check` exit 0** (nine model weights cached, Hub 200). Three teams
+  (`v4-lead`, `v3-synthetic-lethality`, `v1-lead`) over each sim's `entities.txt` → **exit 0** each;
+  **249 spans (Sim 36, 47/49 entities recognised)** and **236 spans (Sim 37, 45/47)**. The four
+  unrecognised are *"CRISPR knockout"*, *"antigen presentation"*, *"peptide loading complex"* and
+  *"p300 CBP inhibitor"* — technique/process phrases, not named entities. **No score was invented.**
+- **`scripts/pubmed_fetch.py` run live** (4 PMIDs found, 4 parsed, 0 without abstract).
+- ⚠ **NO trial or regulatory status was verified tonight and none is quoted as feasibility.** Night
+  12's ClinicalTrials.gov checks (2026-12-25) are **perishable from 2026-12-26** — i.e. **now** — and
+  must be re-queried before any external use. The tazemetostat 2026-03-09 withdrawal is still carried
+  **unre-verified**, as night 12 flagged.
+
+### K1, twelfth night running
+
+**Immune-infiltrate data on the index phenotype does not exist.** Not modelled around, not
+approximated, not substituted. It is also **the reason tonight's positive cannot be read as an
+immune-visibility claim for this phenotype**: a transactivator dependence measured in an
+interferon-high β-cell line says nothing about an infiltrate nobody has measured.
+
+### Decisions taken alone (the owner was asleep; nobody could be asked)
+
+1. **No new ADR.** `L-L1000-XPR-SELFCONTROL` is a resource-sensitivity constraint, and the
+   adequacy-gate-first discipline it generalises is already standard practice in every sim here, with
+   provenance governed by ADR-0026/0027 and declaration by ADR-0030. Minting one would be ADR
+   inflation — the same reasoning nights 11 and 12 applied. **Next ADR number remains 0031.**
+2. **`K-36-F1` and `K-37-B1` left FIRED as declared.** Neither was re-cut after the post-hoc legs
+   explained them.
+3. **`L-V34-NLRC5` raised by only 0.05** despite its long-standing criterion failing to fire, for the
+   three bounds above. **The mechanistic claim was split into its own row rather than folded in.**
+4. **`L-D1-CAUSAL` lowered rather than annotated.** Night 11's row is kept verbatim and the conflict is
+   named, as night 11 did with night 9's kill.
+
+### What night 14 should do, in priority order
+
+1. **The one cheap move that could make tonight's positive on-lineage: re-probe whether LINCS has any
+   CRISPR-KO signature in A673 at all.** A673 (Ewing) **is** in LINCS with 200 records returned, **all
+   `Chemical`** — and the combined `A673 × CRISPR Knockout` query **504'd rather than returning zero**.
+   If CRISPR-KO signatures exist for A673, the whole class-I module can be read there for *any* KO'd
+   gene, which is the nearest thing to a round-cell functional test available. **Do not report it as
+   an absence until the 504 is resolved.**
+2. **`L-V34-NLRC5-FUNC` needs a second cell context, and one exists.** GEO's `NLRC5 AND (knockdown OR
+   knockout OR …)` returns **58 series**; tonight used one. **GSE159377** (human endothelial, n = 6)
+   and **GSE203385** (the single-cell half of tonight's study, n = 68) are named and unused.
+   ⚠ GSE203385's suppl directory **404'd** tonight — a block, not an absence.
+3. **`L-D1-LOADING-SPLIT` needs a CIC-DUX4 perturbation series none of nights 11–13 touched.**
+   GSE165729, GSE291596 and GSE279467 are all spent. If no such series exists, **say so with the
+   search recorded** — do not re-run a spent one to manufacture a second night.
+4. **Read the two new PMIDs against live full sources** — both `[VERIFY]`, neither may enter a protocol
+   version until read (ADR-0020): **41383594** (*"Epigenetic control of antigen presentation failure in
+   osteosarcoma"* — a **sarcoma** antigen-presentation paper, and the closest thing to on-lineage
+   literature this thread has) and **40820374**.
+5. **Do NOT keep listing repositories for `L-D1-MHCI-chromatin`.** Unchanged from night 12: night 8
+   verified the repressive-mark chromatin does not exist; it is a real absence, not a search failure.
+6. **`L-V4-FHV1`: do not query another large panel.** Unchanged from night 12 — GDSC and NCI-60 are
+   both recorded as lacking the compounds, and `SLFN11 AND melphalan` / `SLFN11 AND bendamustine`
+   return **zero** PubMed records. The route left is published PDX / in-vivo pharmacology, or data that
+   has to be generated.
+7. **Re-verify trial status before quoting any feasibility band.** Night 12's checks expired today.
+
+### Files written tonight
+
+`sims/36-nlrc5-perturbation-functional/` (new: `fetch_sim36.py`, `partA_search_provenance.py`,
+`run_sim36.py`, `addendum_sim36_partD.py`, `RESULTS.md`, `MANIFEST.md`, `entities.txt`,
+`grounding.tsv`, `run_log.txt`, `run_log_partA.txt`, `run_log_partD.txt`, `partA_searches.json`,
+`sim36_verdict.json`, `sim36_partD_verdict.json`) · `sims/37-compositional-vs-absolute-module/` (new:
+`run_sim37.py`, `addendum_sim37_leg4.py`, `RESULTS.md`, `MANIFEST.md`, `entities.txt`,
+`grounding.tsv`, `run_log.txt`, `run_log_leg4.txt`, `sim37_verdict.json`, `sim37_leg4_verdict.json`) ·
+`simulation-output/leads-register.md` (+6 rows, night-13 status block) ·
+`simulation-output/findings-ranking.md` (Group O) · `sims/00-INDEX.md` (sims 36, 37) ·
+`handoff/input-triage.md` (night-13 section) · `handoff/HANDOFF.md` (this section).
+
+BREAKTHROUGH CANDIDATES: none
+
+---
+
 ## Night 12 — 2026-12-25 (evening)
 
 **Tonight was not a research night first. Two carried owner decisions arrived and both are now CLOSED.**

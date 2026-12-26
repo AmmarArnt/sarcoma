@@ -1,0 +1,249 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.960	273	286
+disease_detection_superclinical	DISEASE	sarcoma	0.945	297	304
+disease_detection_superclinical	DISEASE	round cell sarcoma	0.726	306	324
+disease_detection_superclinical	DISEASE	osteosarcoma	0.926	326	338
+disease_detection_superclinical	DISEASE	melanoma	0.865	340	348
+disease_detection_superclinical	DISEASE	lung cancer	0.964	350	361
+disease_detection_superclinical	DISEASE	gastric adenocarcinoma	0.953	363	385
+disease_detection_superclinical	DISEASE	ovarian carcinoma	0.948	387	404
+disease_detection_superclinical	DISEASE	colon adenocarcinoma	0.936	406	426
+disease_detection_superclinical	DISEASE	breast adenocarcinoma	0.933	428	449
+disease_detection_superclinical	DISEASE	prostate adenocarcinoma	0.940	451	474
+disease_detection_superclinical	DISEASE	astrocytoma	0.952	476	487
+disease_detection_superclinical	DISEASE	pancreatic carcinoma	0.956	489	509
+disease_detection_superclinical	DISEASE	type 1 diabetes	0.954	511	526
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.960	0	5
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.957	7	12
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.941	14	19
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.932	21	26
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.947	28	33
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.925	35	38
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.946	40	44
+oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.928	46	50
+oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.953	52	57
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.948	59	64
+oncology_detection_superclinical	Gene_or_gene_product	CIITA	0.881	66	71
+oncology_detection_superclinical	Gene_or_gene_product	CD74	0.920	73	77
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRA	0.954	79	86
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRB1	0.954	88	96
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DPA1	0.953	98	106
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DPB1	0.952	108	116
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DMA	0.938	118	125
+oncology_detection_superclinical	Gene_or_gene_product	MX1	0.934	127	130
+oncology_detection_superclinical	Gene_or_gene_product	OAS1	0.949	132	136
+oncology_detection_superclinical	Gene_or_gene_product	ISG15	0.956	138	143
+oncology_detection_superclinical	Gene_or_gene_product	IFIT1	0.956	145	150
+oncology_detection_superclinical	Gene_or_gene_product	STAT1	0.948	152	157
+oncology_detection_superclinical	Gene_or_gene_product	IRF1	0.952	159	163
+oncology_detection_superclinical	Gene_or_gene_product	RFX5	0.942	165	169
+oncology_detection_superclinical	Gene_or_gene_product	ACTB	0.955	171	175
+oncology_detection_superclinical	Gene_or_gene_product	GAPDH	0.944	177	182
+oncology_detection_superclinical	Gene_or_gene_product	TBP	0.947	184	187
+oncology_detection_superclinical	Gene_or_gene_product	RPLP0	0.959	189	194
+oncology_detection_superclinical	Gene_or_gene_product	PPIA	0.933	196	200
+oncology_detection_superclinical	Gene_or_gene_product	HPRT1	0.954	202	207
+oncology_detection_superclinical	Gene_or_gene_product	SDHA	0.721	209	213
+oncology_detection_superclinical	Gene_or_gene_product	interferon alpha	0.956	215	231
+oncology_detection_superclinical	Gene_or_gene_product	small interfering RNA	0.763	233	254
+oncology_detection_superclinical	Gene_or_gene_product	CRISPR	0.892	256	262
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.965	273	286
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.921	288	304
+oncology_detection_superclinical	Cancer	round cell sarcoma	0.933	306	324
+oncology_detection_superclinical	Cancer	osteosarcoma	0.868	326	338
+oncology_detection_superclinical	Cancer	melanoma	0.800	340	348
+oncology_detection_superclinical	Cancer	lung cancer	0.883	350	361
+oncology_detection_superclinical	Cancer	gastric adenocarcinoma	0.878	363	385
+oncology_detection_superclinical	Cancer	ovarian carcinoma	0.860	387	404
+oncology_detection_superclinical	Cancer	colon adenocarcinoma	0.942	406	426
+oncology_detection_superclinical	Cancer	breast adenocarcinoma	0.862	428	449
+oncology_detection_superclinical	Cancer	prostate adenocarcinoma	0.875	451	474
+oncology_detection_superclinical	Cancer	astrocytoma	0.935	476	487
+oncology_detection_superclinical	Cancer	pancreatic carcinoma	0.840	489	509
+oncology_detection_superclinical	Cell	pancreatic beta cell	0.967	528	548
+oncology_detection_superclinical	Gene_or_gene_product	major histocompatibility complex class I	0.924	550	590
+anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.965	273	286
+anatomy_detection_electramed	Anatomy	CIC-DUX4 sarcoma	0.966	288	304
+anatomy_detection_electramed	Anatomy	round cell sarcoma	0.927	306	324
+anatomy_detection_electramed	Anatomy	osteosarcoma	0.917	326	338
+anatomy_detection_electramed	Anatomy	melanoma	0.774	340	348
+anatomy_detection_electramed	Anatomy	lung cancer	0.927	350	361
+anatomy_detection_electramed	Anatomy	gastric adenocarcinoma	0.963	363	385
+anatomy_detection_electramed	Anatomy	ovarian carcinoma	0.931	387	404
+anatomy_detection_electramed	Anatomy	colon adenocarcinoma	0.962	406	426
+anatomy_detection_electramed	Anatomy	breast adenocarcinoma	0.959	428	449
+anatomy_detection_electramed	Anatomy	prostate adenocarcinoma	0.957	451	474
+anatomy_detection_electramed	Anatomy	astrocytoma	0.937	476	487
+anatomy_detection_electramed	Anatomy	pancreatic carcinoma	0.932	489	509
+anatomy_detection_electramed	Anatomy	pancreatic beta cell	0.966	528	548
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.960	0	5
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.957	7	12
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.941	14	19
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.932	21	26
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.947	28	33
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.925	35	38
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.946	40	44
+oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.928	46	50
+oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.953	52	57
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.948	59	64
+oncology_detection_superclinical	Gene_or_gene_product	CIITA	0.881	66	71
+oncology_detection_superclinical	Gene_or_gene_product	CD74	0.920	73	77
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRA	0.954	79	86
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRB1	0.954	88	96
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DPA1	0.953	98	106
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DPB1	0.952	108	116
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DMA	0.938	118	125
+oncology_detection_superclinical	Gene_or_gene_product	MX1	0.934	127	130
+oncology_detection_superclinical	Gene_or_gene_product	OAS1	0.949	132	136
+oncology_detection_superclinical	Gene_or_gene_product	ISG15	0.956	138	143
+oncology_detection_superclinical	Gene_or_gene_product	IFIT1	0.956	145	150
+oncology_detection_superclinical	Gene_or_gene_product	STAT1	0.948	152	157
+oncology_detection_superclinical	Gene_or_gene_product	IRF1	0.952	159	163
+oncology_detection_superclinical	Gene_or_gene_product	RFX5	0.942	165	169
+oncology_detection_superclinical	Gene_or_gene_product	ACTB	0.955	171	175
+oncology_detection_superclinical	Gene_or_gene_product	GAPDH	0.944	177	182
+oncology_detection_superclinical	Gene_or_gene_product	TBP	0.947	184	187
+oncology_detection_superclinical	Gene_or_gene_product	RPLP0	0.959	189	194
+oncology_detection_superclinical	Gene_or_gene_product	PPIA	0.933	196	200
+oncology_detection_superclinical	Gene_or_gene_product	HPRT1	0.954	202	207
+oncology_detection_superclinical	Gene_or_gene_product	SDHA	0.721	209	213
+oncology_detection_superclinical	Gene_or_gene_product	interferon alpha	0.956	215	231
+oncology_detection_superclinical	Gene_or_gene_product	small interfering RNA	0.763	233	254
+oncology_detection_superclinical	Gene_or_gene_product	CRISPR	0.892	256	262
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.965	273	286
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.921	288	304
+oncology_detection_superclinical	Cancer	round cell sarcoma	0.933	306	324
+oncology_detection_superclinical	Cancer	osteosarcoma	0.868	326	338
+oncology_detection_superclinical	Cancer	melanoma	0.800	340	348
+oncology_detection_superclinical	Cancer	lung cancer	0.883	350	361
+oncology_detection_superclinical	Cancer	gastric adenocarcinoma	0.878	363	385
+oncology_detection_superclinical	Cancer	ovarian carcinoma	0.860	387	404
+oncology_detection_superclinical	Cancer	colon adenocarcinoma	0.942	406	426
+oncology_detection_superclinical	Cancer	breast adenocarcinoma	0.862	428	449
+oncology_detection_superclinical	Cancer	prostate adenocarcinoma	0.875	451	474
+oncology_detection_superclinical	Cancer	astrocytoma	0.935	476	487
+oncology_detection_superclinical	Cancer	pancreatic carcinoma	0.840	489	509
+oncology_detection_superclinical	Cell	pancreatic beta cell	0.967	528	548
+oncology_detection_superclinical	Gene_or_gene_product	major histocompatibility complex class I	0.924	550	590
+genome_detection_bioclinical	GENE/PROTEIN	NLRC5	0.828	0	5
+genome_detection_bioclinical	GENE/PROTEIN	HLA-A	0.923	7	12
+genome_detection_bioclinical	GENE/PROTEIN	HLA-B	0.909	14	19
+genome_detection_bioclinical	GENE/PROTEIN	HLA-C	0.874	21	26
+genome_detection_bioclinical	GENE/PROTEIN	HLA-E. B2M	0.845	28	38
+genome_detection_bioclinical	GENE/PROTEIN	TAP1	0.934	40	44
+genome_detection_bioclinical	GENE/PROTEIN	TAP2	0.931	46	50
+genome_detection_bioclinical	GENE/PROTEIN	PSMB8	0.953	52	57
+genome_detection_bioclinical	GENE/PROTEIN	PSMB9	0.938	59	64
+genome_detection_bioclinical	GENE/PROTEIN	CIITA	0.812	66	71
+genome_detection_bioclinical	GENE/PROTEIN	CD74	0.937	73	77
+genome_detection_bioclinical	GENE/PROTEIN	HLA-DRA	0.938	79	86
+genome_detection_bioclinical	GENE/PROTEIN	HLA-DRB1	0.936	88	96
+genome_detection_bioclinical	GENE/PROTEIN	HLA-DPA1	0.935	98	106
+genome_detection_bioclinical	GENE/PROTEIN	HLA-DPB1	0.935	108	116
+genome_detection_bioclinical	GENE/PROTEIN	HLA-DMA. MX1	0.903	118	130
+genome_detection_bioclinical	GENE/PROTEIN	OAS1	0.920	132	136
+genome_detection_bioclinical	GENE/PROTEIN	ISG15	0.933	138	143
+genome_detection_bioclinical	GENE/PROTEIN	IFIT1	0.943	145	150
+genome_detection_bioclinical	GENE/PROTEIN	STAT1	0.949	152	157
+genome_detection_bioclinical	GENE/PROTEIN	IRF1	0.944	159	163
+genome_detection_bioclinical	GENE/PROTEIN	RFX5	0.939	165	169
+genome_detection_bioclinical	GENE/PROTEIN	ACTB	0.939	171	175
+genome_detection_bioclinical	GENE/PROTEIN	GAPDH	0.940	177	182
+genome_detection_bioclinical	GENE/PROTEIN	TBP	0.945	184	187
+genome_detection_bioclinical	GENE/PROTEIN	RPLP0	0.946	189	194
+genome_detection_bioclinical	GENE/PROTEIN	PPIA	0.932	196	200
+genome_detection_bioclinical	GENE/PROTEIN	HPRT1	0.932	202	207
+genome_detection_bioclinical	GENE/PROTEIN	SDHA	0.613	209	213
+genome_detection_bioclinical	GENE/PROTEIN	interferon alpha	0.906	215	231
+genome_detection_bioclinical	GENE/PROTEIN	small interfering RNA	0.862	233	254
+genome_detection_bioclinical	GENE/PROTEIN	CRISPR	0.940	256	262
+genome_detection_bioclinical	GENE/PROTEIN	major histocompatibility complex class I. antigen	0.878	550	599
+protein_detection_pubmed	protein	NLRC5	0.937	0	5
+protein_detection_pubmed	protein	HLA-A	0.888	7	12
+protein_detection_pubmed	protein	HLA-B	0.847	14	19
+protein_detection_pubmed	protein	HLA-C	0.912	21	26
+protein_detection_pubmed	protein	HLA-E	0.934	28	33
+protein_detection_pubmed	protein	B2M	0.935	35	38
+protein_detection_pubmed	protein	TAP1	0.923	40	44
+protein_detection_pubmed	protein	TAP2	0.907	46	50
+protein_detection_pubmed	protein	PSMB8	0.778	52	57
+protein_detection_pubmed	protein	PSMB9	0.846	59	64
+protein_detection_pubmed	protein	CIITA	0.937	66	71
+protein_detection_pubmed	protein	CD74	0.937	73	77
+protein_detection_pubmed	protein_familiy_or_group	HLA-DRA	0.866	79	86
+protein_detection_pubmed	protein	HLA-DRB1	0.876	88	96
+protein_detection_pubmed	protein	HLA-DPA1	0.941	98	106
+protein_detection_pubmed	protein	HLA-DPB1	0.938	108	116
+protein_detection_pubmed	protein	HLA-DMA	0.929	118	125
+protein_detection_pubmed	protein	MX1	0.936	127	130
+protein_detection_pubmed	protein	OAS1	0.943	132	136
+protein_detection_pubmed	protein	ISG15	0.877	138	143
+protein_detection_pubmed	protein	IFIT1	0.945	145	150
+protein_detection_pubmed	protein	STAT1	0.945	152	157
+protein_detection_pubmed	protein	IRF1	0.944	159	163
+protein_detection_pubmed	protein	RFX5	0.940	165	169
+protein_detection_pubmed	protein	ACTB	0.920	171	175
+protein_detection_pubmed	protein	GAPDH	0.917	177	182
+protein_detection_pubmed	protein	TBP	0.928	184	187
+protein_detection_pubmed	protein	RPLP0	0.938	189	194
+protein_detection_pubmed	protein	PPIA	0.914	196	200
+protein_detection_pubmed	protein	HPRT1	0.938	202	207
+protein_detection_pubmed	protein	SDHA	0.934	209	213
+protein_detection_pubmed	protein_familiy_or_group	interferon alpha	0.940	215	231
+protein_detection_pubmed	protein	CIC-DUX4	0.666	288	296
+protein_detection_pubmed	protein_familiy_or_group	major histocompatibility complex class I	0.949	550	590
+model	label	text	confidence	start	end
+pharma_detection_superclinical	CHEM	CIITA	0.832	66	71
+pharma_detection_superclinical	CHEM	CD74	0.936	73	77
+pharma_detection_superclinical	CHEM	ACTB	0.766	171	175
+pharma_detection_superclinical	CHEM	SDHA	0.955	209	213
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.960	0	5
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.957	7	12
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.941	14	19
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.932	21	26
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.947	28	33
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.925	35	38
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.946	40	44
+oncology_detection_superclinical	Gene_or_gene_product	TAP2	0.928	46	50
+oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.953	52	57
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.948	59	64
+oncology_detection_superclinical	Gene_or_gene_product	CIITA	0.881	66	71
+oncology_detection_superclinical	Gene_or_gene_product	CD74	0.920	73	77
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRA	0.954	79	86
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRB1	0.954	88	96
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DPA1	0.953	98	106
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DPB1	0.952	108	116
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DMA	0.938	118	125
+oncology_detection_superclinical	Gene_or_gene_product	MX1	0.934	127	130
+oncology_detection_superclinical	Gene_or_gene_product	OAS1	0.949	132	136
+oncology_detection_superclinical	Gene_or_gene_product	ISG15	0.956	138	143
+oncology_detection_superclinical	Gene_or_gene_product	IFIT1	0.956	145	150
+oncology_detection_superclinical	Gene_or_gene_product	STAT1	0.948	152	157
+oncology_detection_superclinical	Gene_or_gene_product	IRF1	0.952	159	163
+oncology_detection_superclinical	Gene_or_gene_product	RFX5	0.942	165	169
+oncology_detection_superclinical	Gene_or_gene_product	ACTB	0.955	171	175
+oncology_detection_superclinical	Gene_or_gene_product	GAPDH	0.944	177	182
+oncology_detection_superclinical	Gene_or_gene_product	TBP	0.947	184	187
+oncology_detection_superclinical	Gene_or_gene_product	RPLP0	0.959	189	194
+oncology_detection_superclinical	Gene_or_gene_product	PPIA	0.933	196	200
+oncology_detection_superclinical	Gene_or_gene_product	HPRT1	0.954	202	207
+oncology_detection_superclinical	Gene_or_gene_product	SDHA	0.721	209	213
+oncology_detection_superclinical	Gene_or_gene_product	interferon alpha	0.956	215	231
+oncology_detection_superclinical	Gene_or_gene_product	small interfering RNA	0.763	233	254
+oncology_detection_superclinical	Gene_or_gene_product	CRISPR	0.892	256	262
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.965	273	286
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.921	288	304
+oncology_detection_superclinical	Cancer	round cell sarcoma	0.933	306	324
+oncology_detection_superclinical	Cancer	osteosarcoma	0.868	326	338
+oncology_detection_superclinical	Cancer	melanoma	0.800	340	348
+oncology_detection_superclinical	Cancer	lung cancer	0.883	350	361
+oncology_detection_superclinical	Cancer	gastric adenocarcinoma	0.878	363	385
+oncology_detection_superclinical	Cancer	ovarian carcinoma	0.860	387	404
+oncology_detection_superclinical	Cancer	colon adenocarcinoma	0.942	406	426
+oncology_detection_superclinical	Cancer	breast adenocarcinoma	0.862	428	449
+oncology_detection_superclinical	Cancer	prostate adenocarcinoma	0.875	451	474
+oncology_detection_superclinical	Cancer	astrocytoma	0.935	476	487
+oncology_detection_superclinical	Cancer	pancreatic carcinoma	0.840	489	509
+oncology_detection_superclinical	Cell	pancreatic beta cell	0.967	528	548
+oncology_detection_superclinical	Gene_or_gene_product	major histocompatibility complex class I	0.924	550	590

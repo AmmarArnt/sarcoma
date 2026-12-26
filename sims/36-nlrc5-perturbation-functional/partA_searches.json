@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-26",
+ "night": 13,
+ "searches": [
+  {
+   "resource": "ENCODE",
+   "query": "Experiment target.label=NLRC5",
+   "n": null,
+   "outcome": "QUERY FAILED: HTTP Error 404: Not Found",
+   "note": ""
+  },
+  {
+   "resource": "ENCODE",
+   "query": "Experiment searchTerm=NLRC5",
+   "n": null,
+   "outcome": "QUERY FAILED: HTTP Error 404: Not Found",
+   "note": ""
+  },
+  {
+   "resource": "ENCODE",
+   "query": "Experiment all shRNA RNA-seq experiments",
+   "n": 668,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "ENCODE",
+   "query": "Experiment all CRISPR RNA-seq experiments",
+   "n": 470,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "ENCODE",
+   "query": "Experiment searchTerm=Ewing",
+   "n": 38,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "ENCODE",
+   "query": "Experiment searchTerm=sarcoma",
+   "n": 34,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "ENCODE",
+   "query": "Target searchTerm=NLRC5",
+   "n": null,
+   "outcome": "QUERY FAILED: HTTP Error 404: Not Found",
+   "note": ""
+  },
+  {
+   "resource": "ReMap 2022",
+   "query": "byTarget NLRC5 (human)",
+   "n": null,
+   "outcome": "QUERY FAILED: HTTP Error 500: Internal Server Error",
+   "note": "recorded as a NAMED BLOCK, not as an absence"
+  },
+  {
+   "resource": "ReMap 2022",
+   "query": "byTarget RFX5 (human, control)",
+   "n": null,
+   "outcome": "queried",
+   "note": "response: {\"target\":\"RFX5\",\"species\":{\"tax_id\":\"9606\",\"tax_name\":\"Homo sapiens\"},\"informations\":{\"full_name\":\"regulatory factor X5\",\"description\":\"A lack of MHC-II expres"
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "signatures where meta.pert_name=\"NLRC5\"",
+   "n": 21,
+   "outcome": "FOUND",
+   "note": "pert_types ['CRISPR Knockout']; cell lines ['A375', 'A549', 'AGS', 'BICR6', 'ES2', 'HT29', 'MCF7', 'PC3', 'U251MG', 'YAPC'] \u2014 NONE is a sarcoma line. No shRNA-KD and no overexpression/ORF signature for NLRC5 was returned."
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"A673\"",
+   "n": 1,
+   "outcome": "present",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"SKNMC\"",
+   "n": 0,
+   "outcome": "absent",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"RDES\"",
+   "n": 0,
+   "outcome": "absent",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"TC71\"",
+   "n": 0,
+   "outcome": "absent",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"SJCRH30\"",
+   "n": 0,
+   "outcome": "absent",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"RD\"",
+   "n": 0,
+   "outcome": "absent",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"SAOS2\"",
+   "n": 0,
+   "outcome": "absent",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"U2OS\"",
+   "n": 1,
+   "outcome": "present",
+   "note": ""
+  },
+  {
+   "resource": "SigCom LINCS (L1000)",
+   "query": "any signature where meta.cell_line=\"HT1080\"",
+   "n": 0,
+   "outcome": "absent",
+   "note": ""
+  },
+  {
+   "resource": "GEO (gds)",
+   "query": "NLRC5 AND (knockdown OR knockout OR siRNA OR shRNA OR overexpression)",
+   "n": 58,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "GEO (gds)",
+   "query": "NLRC5 AND sarcoma",
+   "n": 0,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "GEO (gds)",
+   "query": "NLRC5 AND (Ewing OR CIC-DUX4 OR CIC-rearranged OR round cell)",
+   "n": 0,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "GEO (gds)",
+   "query": "(NLRC5) AND Homo sapiens[Organism]",
+   "n": 67,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "GEO (gds)",
+   "query": "(CRISPR screen) AND (Ewing sarcoma)",
+   "n": 28,
+   "outcome": "queried",
+   "note": "fitness screens: a fitness readout cannot test a transcriptional module"
+  },
+  {
+   "resource": "GEO (gds)",
+   "query": "(CRISPR screen) AND (CIC-DUX4 OR CIC-rearranged)",
+   "n": 0,
+   "outcome": "queried",
+   "note": "fitness screens: a fitness readout cannot test a transcriptional module"
+  },
+  {
+   "resource": "GEO (gds)",
+   "query": "(CRISPR) AND (round cell sarcoma)",
+   "n": 37,
+   "outcome": "queried",
+   "note": "fitness screens: a fitness readout cannot test a transcriptional module"
+  },
+  {
+   "resource": "PubMed",
+   "query": "NLRC5 AND sarcoma",
+   "n": 4,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "PubMed",
+   "query": "NLRC5 AND (Ewing OR CIC-DUX4)",
+   "n": 0,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "PubMed",
+   "query": "NLRC5 AND (knockdown OR knockout) AND (HLA OR MHC class I)",
+   "n": 28,
+   "outcome": "queried",
+   "note": ""
+  },
+  {
+   "resource": "CMap / clue.io",
+   "query": "L1000 level-5 CRISPR (xpr) via clue.io API",
+   "n": null,
+   "outcome": "NAMED BLOCK \u2014 requires an account API key; not queried this session",
+   "note": "ADR-0026: a block, not an absence. SigCom LINCS served the same signatures openly."
+  },
+  {
+   "resource": "DepMap PRISM",
+   "query": "PRISM Repurposing",
+   "n": null,
+   "outcome": "NAMED BLOCK \u2014 JS bot gate, ninth night",
+   "note": "carried unchanged from nights 4-12; not re-probed tonight"
+  }
+ ]
+}

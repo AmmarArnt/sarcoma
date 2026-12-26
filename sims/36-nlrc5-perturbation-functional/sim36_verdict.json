@@ -1,0 +1,1138 @@
+{
+ "sim": 36,
+ "night": 13,
+ "date": "2026-12-26",
+ "criteria": {
+  "K-36-G1_fires": "True"
+ },
+ "parts": {
+  "B": {
+   "conditions": {
+    "IFN-24h": {
+     "n_pairs": 6,
+     "p_floor": 0.03125,
+     "evaluable": true,
+     "nlrc5": {
+      "gene": "NLRC5",
+      "status": "OK",
+      "ctrl_median_tpm": 26.55802,
+      "median_d": -0.5417819471641685,
+      "p": 0.03125,
+      "n_neg": 6
+     },
+     "hk_drift": 0.011052770137507923,
+     "threshold_T": 0.2,
+     "module_median_d": -0.8307452676243426,
+     "module_n": 9,
+     "class_ii_median_d": -0.36728284378527054,
+     "ifn_nonclassI_median_d": -0.1569833963887175,
+     "module_null_percentile": 0.0,
+     "K-36-B1_fires": false,
+     "K-36-C1_fires": false,
+     "K-36-E1_fires": false,
+     "genes": {
+      "module": [
+       {
+        "gene": "HLA-A",
+        "status": "OK",
+        "ctrl_median_tpm": 4759.721642500001,
+        "median_d": -0.7881930335439056,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-B",
+        "status": "OK",
+        "ctrl_median_tpm": 1266.068497,
+        "median_d": -1.3351744281543962,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-C",
+        "status": "OK",
+        "ctrl_median_tpm": 2177.000473,
+        "median_d": -0.7137110293692539,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-E",
+        "status": "OK",
+        "ctrl_median_tpm": 819.5883180000001,
+        "median_d": -1.0424787064395682,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "B2M",
+        "status": "OK",
+        "ctrl_median_tpm": 14825.733091,
+        "median_d": -0.4803191319108894,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "TAP1",
+        "status": "OK",
+        "ctrl_median_tpm": 345.1295295,
+        "median_d": -0.9220483679483804,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "TAP2",
+        "status": "OK",
+        "ctrl_median_tpm": 115.312956,
+        "median_d": -0.6106998140361313,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "PSMB8",
+        "status": "OK",
+        "ctrl_median_tpm": 324.29365199999995,
+        "median_d": -0.8307452676243426,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "PSMB9",
+        "status": "OK",
+        "ctrl_median_tpm": 197.6810665,
+        "median_d": -1.038333438888452,
+        "p": 0.03125,
+        "n_neg": 6
+       }
+      ],
+      "class_ii": [
+       {
+        "gene": "HLA-DRA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DRB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DPA1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DPB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DMA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.23562149999999998,
+        "median_d": 0.14087131015486526
+       },
+       {
+        "gene": "CD74",
+        "status": "OK",
+        "ctrl_median_tpm": 865.8381535,
+        "median_d": -0.36728284378527054,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "CIITA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.3551385,
+        "median_d": -0.07470347751495822
+       }
+      ],
+      "ifn": [
+       {
+        "gene": "MX1",
+        "status": "OK",
+        "ctrl_median_tpm": 1461.1742199999999,
+        "median_d": -0.1309112481731285,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "OAS1",
+        "status": "OK",
+        "ctrl_median_tpm": 906.391934,
+        "median_d": -0.19319111075678502,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "ISG15",
+        "status": "OK",
+        "ctrl_median_tpm": 1402.922834,
+        "median_d": -0.23876388474791244,
+        "p": 0.4375,
+        "n_neg": 5
+       },
+       {
+        "gene": "IFIT1",
+        "status": "OK",
+        "ctrl_median_tpm": 370.5003985,
+        "median_d": -0.078690411519416,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "STAT1",
+        "status": "OK",
+        "ctrl_median_tpm": 1040.8445675,
+        "median_d": -0.01175155650904536,
+        "p": 0.4375,
+        "n_neg": 4
+       },
+       {
+        "gene": "IRF1",
+        "status": "OK",
+        "ctrl_median_tpm": 74.34506350000001,
+        "median_d": -0.1830555446043065,
+        "p": 0.03125,
+        "n_neg": 6
+       }
+      ],
+      "housekeeping": [
+       {
+        "gene": "ACTB",
+        "status": "OK",
+        "ctrl_median_tpm": 1449.218405,
+        "median_d": 0.07353337227360447,
+        "p": 0.03125,
+        "n_neg": 0
+       },
+       {
+        "gene": "GAPDH",
+        "status": "OK",
+        "ctrl_median_tpm": 2125.4719485,
+        "median_d": -0.04904798410770146,
+        "p": 0.4375,
+        "n_neg": 5
+       },
+       {
+        "gene": "TBP",
+        "status": "OK",
+        "ctrl_median_tpm": 17.9048525,
+        "median_d": -0.009879052627480806,
+        "p": 0.6875,
+        "n_neg": 3
+       },
+       {
+        "gene": "RPLP0",
+        "status": "OK",
+        "ctrl_median_tpm": 1288.023335,
+        "median_d": -0.011052770137507923,
+        "p": 0.84375,
+        "n_neg": 3
+       },
+       {
+        "gene": "PPIA",
+        "status": "OK",
+        "ctrl_median_tpm": 2282.0112625,
+        "median_d": -0.00840159608268701,
+        "p": 0.84375,
+        "n_neg": 3
+       },
+       {
+        "gene": "HPRT1",
+        "status": "OK",
+        "ctrl_median_tpm": 91.21998400000001,
+        "median_d": 0.012255432274201826,
+        "p": 1.0,
+        "n_neg": 3
+       },
+       {
+        "gene": "SDHA",
+        "status": "OK",
+        "ctrl_median_tpm": 90.1678535,
+        "median_d": -0.009270448168649432,
+        "p": 0.84375,
+        "n_neg": 4
+       }
+      ]
+     }
+    },
+    "IFN-8h": {
+     "n_pairs": 6,
+     "p_floor": 0.03125,
+     "evaluable": false,
+     "nlrc5": {
+      "gene": "NLRC5",
+      "status": "OK",
+      "ctrl_median_tpm": 81.6167705,
+      "median_d": -0.3403447729712639,
+      "p": 0.0625,
+      "n_neg": 5
+     },
+     "hk_drift": 0.06483102683339602,
+     "threshold_T": 0.2,
+     "module_median_d": -0.16897207112341467,
+     "module_n": 9,
+     "class_ii_median_d": -0.3134573320266326,
+     "ifn_nonclassI_median_d": -0.06184695723688156,
+     "module_null_percentile": 0.08,
+     "K-36-B1_fires": true,
+     "K-36-C1_fires": true,
+     "K-36-E1_fires": false,
+     "genes": {
+      "module": [
+       {
+        "gene": "HLA-A",
+        "status": "OK",
+        "ctrl_median_tpm": 1881.3747309999999,
+        "median_d": -0.15724665016892714,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-B",
+        "status": "OK",
+        "ctrl_median_tpm": 367.138141,
+        "median_d": -0.3164518723821416,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-C",
+        "status": "OK",
+        "ctrl_median_tpm": 1177.9732585,
+        "median_d": -0.13763665123051835,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-E",
+        "status": "OK",
+        "ctrl_median_tpm": 1107.9419385,
+        "median_d": -0.2693325998541032,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "B2M",
+        "status": "OK",
+        "ctrl_median_tpm": 7622.445574,
+        "median_d": -0.11639417278574932,
+        "p": 0.3125,
+        "n_neg": 5
+       },
+       {
+        "gene": "TAP1",
+        "status": "OK",
+        "ctrl_median_tpm": 857.331224,
+        "median_d": -0.16897207112341467,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "TAP2",
+        "status": "OK",
+        "ctrl_median_tpm": 375.616892,
+        "median_d": -0.0895454136547189,
+        "p": 0.15625,
+        "n_neg": 5
+       },
+       {
+        "gene": "PSMB8",
+        "status": "OK",
+        "ctrl_median_tpm": 724.4193945,
+        "median_d": -0.18395655357643453,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "PSMB9",
+        "status": "OK",
+        "ctrl_median_tpm": 586.653784,
+        "median_d": -0.1951655005260391,
+        "p": 0.03125,
+        "n_neg": 6
+       }
+      ],
+      "class_ii": [
+       {
+        "gene": "HLA-DRA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DRB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DPA1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.015396856350916753
+       },
+       {
+        "gene": "HLA-DPB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DMA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.21600049999999998,
+        "median_d": -0.2090745914722938
+       },
+       {
+        "gene": "CD74",
+        "status": "OK",
+        "ctrl_median_tpm": 682.210913,
+        "median_d": -0.3134573320266326,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "CIITA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.5262235,
+        "median_d": -0.2759398421240317
+       }
+      ],
+      "ifn": [
+       {
+        "gene": "MX1",
+        "status": "OK",
+        "ctrl_median_tpm": 2619.1048405,
+        "median_d": -0.08078771249355435,
+        "p": 0.4375,
+        "n_neg": 5
+       },
+       {
+        "gene": "OAS1",
+        "status": "OK",
+        "ctrl_median_tpm": 1192.0341675,
+        "median_d": -0.042906201980208766,
+        "p": 0.6875,
+        "n_neg": 4
+       },
+       {
+        "gene": "ISG15",
+        "status": "OK",
+        "ctrl_median_tpm": 2230.6901795000003,
+        "median_d": -0.1096485802319317,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "IFIT1",
+        "status": "OK",
+        "ctrl_median_tpm": 465.8416105,
+        "median_d": -0.009103402934790665,
+        "p": 0.84375,
+        "n_neg": 3
+       },
+       {
+        "gene": "STAT1",
+        "status": "OK",
+        "ctrl_median_tpm": 1502.906895,
+        "median_d": 0.11433151924428836,
+        "p": 0.03125,
+        "n_neg": 0
+       },
+       {
+        "gene": "IRF1",
+        "status": "OK",
+        "ctrl_median_tpm": 102.38040000000001,
+        "median_d": -0.211792403727175,
+        "p": 0.03125,
+        "n_neg": 6
+       }
+      ],
+      "housekeeping": [
+       {
+        "gene": "ACTB",
+        "status": "OK",
+        "ctrl_median_tpm": 1804.1021395,
+        "median_d": 0.11275380531336418,
+        "p": 0.03125,
+        "n_neg": 0
+       },
+       {
+        "gene": "GAPDH",
+        "status": "OK",
+        "ctrl_median_tpm": 2280.6532305,
+        "median_d": -0.06483102683339602,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "TBP",
+        "status": "OK",
+        "ctrl_median_tpm": 18.1287245,
+        "median_d": 0.08067250945995541,
+        "p": 0.09375,
+        "n_neg": 1
+       },
+       {
+        "gene": "RPLP0",
+        "status": "OK",
+        "ctrl_median_tpm": 1602.7336384999999,
+        "median_d": -0.07841241022211992,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "PPIA",
+        "status": "OK",
+        "ctrl_median_tpm": 2372.416139,
+        "median_d": -0.008358154993398485,
+        "p": 0.6875,
+        "n_neg": 3
+       },
+       {
+        "gene": "HPRT1",
+        "status": "OK",
+        "ctrl_median_tpm": 103.05326450000001,
+        "median_d": 0.03979127553914087,
+        "p": 0.6875,
+        "n_neg": 2
+       },
+       {
+        "gene": "SDHA",
+        "status": "OK",
+        "ctrl_median_tpm": 105.441885,
+        "median_d": -0.05494756127927684,
+        "p": 0.0625,
+        "n_neg": 5
+       }
+      ]
+     }
+    },
+    "NT-24h": {
+     "n_pairs": 6,
+     "p_floor": 0.03125,
+     "evaluable": false,
+     "nlrc5": {
+      "gene": "NLRC5",
+      "status": "BELOW FLOOR",
+      "ctrl_median_tpm": 0.483031,
+      "median_d": -0.10353220009256338
+     },
+     "hk_drift": 0.029352849028905746,
+     "threshold_T": 0.2,
+     "module_median_d": -0.20343875533921935,
+     "module_n": 8,
+     "class_ii_median_d": -0.40017373937266465,
+     "ifn_nonclassI_median_d": -0.06008953620944214,
+     "module_null_percentile": 0.05,
+     "K-36-B1_fires": false,
+     "K-36-C1_fires": true,
+     "K-36-E1_fires": false,
+     "genes": {
+      "module": [
+       {
+        "gene": "HLA-A",
+        "status": "OK",
+        "ctrl_median_tpm": 929.5715534999999,
+        "median_d": -0.07145128527472872,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-B",
+        "status": "OK",
+        "ctrl_median_tpm": 5.567149499999999,
+        "median_d": -0.6098247822856127,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-C",
+        "status": "OK",
+        "ctrl_median_tpm": 60.665021499999995,
+        "median_d": -0.25088617600836344,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-E",
+        "status": "OK",
+        "ctrl_median_tpm": 130.2898815,
+        "median_d": -0.11191195661346484,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "B2M",
+        "status": "OK",
+        "ctrl_median_tpm": 2135.034675,
+        "median_d": -0.15599133467007525,
+        "p": 0.0625,
+        "n_neg": 5
+       },
+       {
+        "gene": "TAP1",
+        "status": "OK",
+        "ctrl_median_tpm": 5.3324300000000004,
+        "median_d": -0.32940782809439273,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "TAP2",
+        "status": "OK",
+        "ctrl_median_tpm": 3.9812785,
+        "median_d": -0.00615714054304628,
+        "p": 1.0,
+        "n_neg": 3
+       },
+       {
+        "gene": "PSMB8",
+        "status": "OK",
+        "ctrl_median_tpm": 12.319697999999999,
+        "median_d": -0.3140301591320957,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "PSMB9",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.8240495000000001,
+        "median_d": -0.24660875286507639
+       }
+      ],
+      "class_ii": [
+       {
+        "gene": "HLA-DRA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DRB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DPA1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DPB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DMA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.2606095,
+        "median_d": -0.07532784752460714
+       },
+       {
+        "gene": "CD74",
+        "status": "OK",
+        "ctrl_median_tpm": 483.8155455,
+        "median_d": -0.40017373937266465,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "CIITA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.240365,
+        "median_d": -0.00908609858611694
+       }
+      ],
+      "ifn": [
+       {
+        "gene": "MX1",
+        "status": "OK",
+        "ctrl_median_tpm": 1.5792730000000001,
+        "median_d": 0.10639612087939396,
+        "p": 0.6875,
+        "n_neg": 2
+       },
+       {
+        "gene": "OAS1",
+        "status": "OK",
+        "ctrl_median_tpm": 13.56255,
+        "median_d": -0.3486186670399871,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "ISG15",
+        "status": "OK",
+        "ctrl_median_tpm": 2.3593385,
+        "median_d": -0.06257615624647278,
+        "p": 0.4375,
+        "n_neg": 4
+       },
+       {
+        "gene": "IFIT1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.819539,
+        "median_d": -0.05132626066972327
+       },
+       {
+        "gene": "STAT1",
+        "status": "OK",
+        "ctrl_median_tpm": 49.945679,
+        "median_d": 0.11790329907273883,
+        "p": 0.03125,
+        "n_neg": 0
+       },
+       {
+        "gene": "IRF1",
+        "status": "OK",
+        "ctrl_median_tpm": 12.9709475,
+        "median_d": -0.06008953620944214,
+        "p": 0.0625,
+        "n_neg": 5
+       }
+      ],
+      "housekeeping": [
+       {
+        "gene": "ACTB",
+        "status": "OK",
+        "ctrl_median_tpm": 1529.245053,
+        "median_d": 0.10407932225855976,
+        "p": 0.03125,
+        "n_neg": 0
+       },
+       {
+        "gene": "GAPDH",
+        "status": "OK",
+        "ctrl_median_tpm": 2159.9492665,
+        "median_d": -0.06841736546205418,
+        "p": 0.4375,
+        "n_neg": 5
+       },
+       {
+        "gene": "TBP",
+        "status": "OK",
+        "ctrl_median_tpm": 19.5227365,
+        "median_d": -0.024800880824315478,
+        "p": 0.3125,
+        "n_neg": 4
+       },
+       {
+        "gene": "RPLP0",
+        "status": "OK",
+        "ctrl_median_tpm": 1980.395801,
+        "median_d": -0.029352849028905746,
+        "p": 0.6875,
+        "n_neg": 4
+       },
+       {
+        "gene": "PPIA",
+        "status": "OK",
+        "ctrl_median_tpm": 2643.2920235,
+        "median_d": 0.02865872976116584,
+        "p": 1.0,
+        "n_neg": 2
+       },
+       {
+        "gene": "HPRT1",
+        "status": "OK",
+        "ctrl_median_tpm": 106.33124000000001,
+        "median_d": -0.029321404226549618,
+        "p": 0.6875,
+        "n_neg": 4
+       },
+       {
+        "gene": "SDHA",
+        "status": "OK",
+        "ctrl_median_tpm": 96.605241,
+        "median_d": -0.038459051925569955,
+        "p": 0.4375,
+        "n_neg": 3
+       }
+      ]
+     }
+    },
+    "NT-8h": {
+     "n_pairs": 6,
+     "p_floor": 0.03125,
+     "evaluable": false,
+     "nlrc5": {
+      "gene": "NLRC5",
+      "status": "BELOW FLOOR",
+      "ctrl_median_tpm": 0.6885105,
+      "median_d": -0.07925173471621194
+     },
+     "hk_drift": 0.030687112624181053,
+     "threshold_T": 0.2,
+     "module_median_d": -0.18075764287838864,
+     "module_n": 9,
+     "class_ii_median_d": -0.3159874762569344,
+     "ifn_nonclassI_median_d": -0.13465710966941244,
+     "module_null_percentile": 0.02,
+     "K-36-B1_fires": true,
+     "K-36-C1_fires": true,
+     "K-36-E1_fires": false,
+     "genes": {
+      "module": [
+       {
+        "gene": "HLA-A",
+        "status": "OK",
+        "ctrl_median_tpm": 896.2802555000001,
+        "median_d": -0.040374498220740254,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-B",
+        "status": "OK",
+        "ctrl_median_tpm": 6.0036185,
+        "median_d": -0.27803528866022054,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-C",
+        "status": "OK",
+        "ctrl_median_tpm": 60.1766645,
+        "median_d": -0.18075764287838864,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "HLA-E",
+        "status": "OK",
+        "ctrl_median_tpm": 137.635309,
+        "median_d": -0.10299453171381187,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "B2M",
+        "status": "OK",
+        "ctrl_median_tpm": 1955.4061080000001,
+        "median_d": -0.06594087520116111,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "TAP1",
+        "status": "OK",
+        "ctrl_median_tpm": 5.6550455,
+        "median_d": -0.4516475624552754,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "TAP2",
+        "status": "OK",
+        "ctrl_median_tpm": 4.696723,
+        "median_d": 0.018534759514597925,
+        "p": 1.0,
+        "n_neg": 3
+       },
+       {
+        "gene": "PSMB8",
+        "status": "OK",
+        "ctrl_median_tpm": 13.350083999999999,
+        "median_d": -0.2856509480007131,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "PSMB9",
+        "status": "OK",
+        "ctrl_median_tpm": 1.348063,
+        "median_d": -0.33130771574377355,
+        "p": 0.3125,
+        "n_neg": 4
+       }
+      ],
+      "class_ii": [
+       {
+        "gene": "HLA-DRA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DRB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DPA1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DPB1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.0,
+        "median_d": 0.0
+       },
+       {
+        "gene": "HLA-DMA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.229069,
+        "median_d": -0.09431455862394147
+       },
+       {
+        "gene": "CD74",
+        "status": "OK",
+        "ctrl_median_tpm": 486.348963,
+        "median_d": -0.3159874762569344,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "CIITA",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.2651615,
+        "median_d": -0.010283024335968926
+       }
+      ],
+      "ifn": [
+       {
+        "gene": "MX1",
+        "status": "OK",
+        "ctrl_median_tpm": 2.2731185,
+        "median_d": -0.13465710966941244,
+        "p": 0.5625,
+        "n_neg": 4
+       },
+       {
+        "gene": "OAS1",
+        "status": "OK",
+        "ctrl_median_tpm": 15.1246425,
+        "median_d": -0.4435708281403158,
+        "p": 0.03125,
+        "n_neg": 6
+       },
+       {
+        "gene": "ISG15",
+        "status": "OK",
+        "ctrl_median_tpm": 4.8785955,
+        "median_d": -0.5095436465224887,
+        "p": 0.09375,
+        "n_neg": 5
+       },
+       {
+        "gene": "IFIT1",
+        "status": "BELOW FLOOR",
+        "ctrl_median_tpm": 0.7047875,
+        "median_d": -0.035116442385041094
+       },
+       {
+        "gene": "STAT1",
+        "status": "OK",
+        "ctrl_median_tpm": 52.6504465,
+        "median_d": 0.025605330280480832,
+        "p": 0.3125,
+        "n_neg": 2
+       },
+       {
+        "gene": "IRF1",
+        "status": "OK",
+        "ctrl_median_tpm": 14.284405,
+        "median_d": -0.09517714755011258,
+        "p": 0.09375,
+        "n_neg": 5
+       }
+      ],
+      "housekeeping": [
+       {
+        "gene": "ACTB",
+        "status": "OK",
+        "ctrl_median_tpm": 2050.8997275,
+        "median_d": 0.10234921992085609,
+        "p": 0.03125,
+        "n_neg": 0
+       },
+       {
+        "gene": "GAPDH",
+        "status": "OK",
+        "ctrl_median_tpm": 2271.2727985,
+        "median_d": -0.014337092414427512,
+        "p": 0.84375,
+        "n_neg": 4
+       },
+       {
+        "gene": "TBP",
+        "status": "OK",
+        "ctrl_median_tpm": 20.001482,
+        "median_d": 0.05613371945377321,
+        "p": 0.09375,
+        "n_neg": 1
+       },
+       {
+        "gene": "RPLP0",
+        "status": "OK",
+        "ctrl_median_tpm": 2016.815652,
+        "median_d": -0.030687112624181053,
+        "p": 0.09375,
+        "n_neg": 5
+       },
+       {
+        "gene": "PPIA",
+        "status": "OK",
+        "ctrl_median_tpm": 2534.6237715,
+        "median_d": 0.013362987131754874,
+        "p": 1.0,
+        "n_neg": 2
+       },
+       {
+        "gene": "HPRT1",
+        "status": "OK",
+        "ctrl_median_tpm": 108.46998049999999,
+        "median_d": -0.006716196147302667,
+        "p": 0.84375,
+        "n_neg": 3
+       },
+       {
+        "gene": "SDHA",
+        "status": "OK",
+        "ctrl_median_tpm": 98.2978325,
+        "median_d": 0.033646996707570154,
+        "p": 0.0625,
+        "n_neg": 1
+       }
+      ]
+     }
+    }
+   },
+   "K-36-D1": null
+  },
+  "C": {
+   "nlrc5_in_l1000_gene_space": false,
+   "module_genes_present": [
+    "HLA-A",
+    "HLA-B",
+    "HLA-C",
+    "HLA-E",
+    "B2M",
+    "TAP1",
+    "TAP2",
+    "PSMB8",
+    "PSMB9"
+   ],
+   "per_line": {
+    "A375": {
+     "n_wells": 2,
+     "module_median_cd": -0.003979415,
+     "housekeeping_median_cd": -0.00105257,
+     "n_null": 15,
+     "null_p10": -0.003972038,
+     "percentile_in_null": 13.333333333333334,
+     "supports": true,
+     "disease": "melanoma"
+    },
+    "A549": {
+     "n_wells": 2,
+     "module_median_cd": -0.00511304,
+     "housekeeping_median_cd": -0.0004564600000000001,
+     "n_null": 15,
+     "null_p10": -0.00802163,
+     "percentile_in_null": 20.0,
+     "supports": false,
+     "disease": "lung cancer"
+    },
+    "AGS": {
+     "n_wells": 2,
+     "module_median_cd": -0.0030003449999999997,
+     "housekeeping_median_cd": -0.003699025,
+     "n_null": 15,
+     "null_p10": -0.004061058,
+     "percentile_in_null": 20.0,
+     "supports": false,
+     "disease": "gastric adenocarcinoma"
+    },
+    "BICR6": {
+     "n_wells": 2,
+     "module_median_cd": 0.00654395,
+     "housekeeping_median_cd": -0.00023108,
+     "n_null": 15,
+     "null_p10": -0.00016616,
+     "percentile_in_null": 80.0,
+     "supports": false,
+     "disease": "carcinoma"
+    },
+    "ES2": {
+     "n_wells": 2,
+     "module_median_cd": -0.0018318999999999996,
+     "housekeeping_median_cd": 0.0013943700000000002,
+     "n_null": 15,
+     "null_p10": -0.007684562000000001,
+     "percentile_in_null": 46.666666666666664,
+     "supports": false,
+     "disease": "ovarian carcinoma"
+    },
+    "HT29": {
+     "n_wells": 2,
+     "module_median_cd": 0.011349725,
+     "housekeeping_median_cd": -0.002466845,
+     "n_null": 15,
+     "null_p10": -0.011699818,
+     "percentile_in_null": 80.0,
+     "supports": false,
+     "disease": "colon adenocarcinoma"
+    },
+    "MCF7": {
+     "n_wells": 2,
+     "module_median_cd": 0.002393935,
+     "housekeeping_median_cd": -0.000987865,
+     "n_null": 15,
+     "null_p10": -0.004568298,
+     "percentile_in_null": 46.666666666666664,
+     "supports": false,
+     "disease": "breast adenocarcinoma"
+    },
+    "PC3": {
+     "n_wells": 2,
+     "module_median_cd": 0.0018427749999999998,
+     "housekeeping_median_cd": -0.000745405,
+     "n_null": 15,
+     "null_p10": -0.00782212,
+     "percentile_in_null": 73.33333333333333,
+     "supports": false,
+     "disease": "prostate adenocarcinoma"
+    },
+    "U251MG": {
+     "n_wells": 2,
+     "module_median_cd": -0.0016393099999999997,
+     "housekeeping_median_cd": 0.001961165,
+     "n_null": 15,
+     "null_p10": -0.003297222,
+     "percentile_in_null": 26.666666666666668,
+     "supports": false,
+     "disease": "astrocytoma"
+    },
+    "YAPC": {
+     "n_wells": 2,
+     "module_median_cd": 0.00257768,
+     "housekeeping_median_cd": 0.0013888099999999999,
+     "n_null": 15,
+     "null_p10": -0.007889357999999999,
+     "percentile_in_null": 60.0,
+     "supports": false,
+     "disease": "pancreatic carcinoma"
+    }
+   },
+   "n_support": 1,
+   "K-36-F1_fires": true,
+   "sign_test_n_negative": 5,
+   "sign_test_p": 1.0,
+   "median_across_lines": 0.00010173250000000006
+  }
+ }
+}

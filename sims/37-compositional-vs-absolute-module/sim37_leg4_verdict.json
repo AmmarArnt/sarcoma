@@ -1,0 +1,388 @@
+{
+ "post_hoc": true,
+ "pre_registered": false,
+ "panels": {
+  "CLASS-I MODULE (all 10)": {
+   "median_within_decile_percentile": 66.69928471134983,
+   "genes": [
+    {
+     "gene": "HLA-A",
+     "decile": 6,
+     "baseline_fpkm": 12.895986024810318,
+     "percentile_delta": 0.6593937199161104,
+     "within_decile_percentile": 50.65640561339973,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "HLA-B",
+     "decile": 9,
+     "baseline_fpkm": 85.18262538459643,
+     "percentile_delta": -2.3403195871621847,
+     "within_decile_percentile": 29.81900452488688,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "HLA-C",
+     "decile": 5,
+     "baseline_fpkm": 6.374169468684307,
+     "percentile_delta": -3.595732802196977,
+     "within_decile_percentile": 35.03847894975102,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "B2M",
+     "decile": 9,
+     "baseline_fpkm": 533.767883172107,
+     "percentile_delta": 1.3640547432589614,
+     "within_decile_percentile": 81.08597285067873,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "TAP1",
+     "decile": 3,
+     "baseline_fpkm": 1.5339637533315533,
+     "percentile_delta": 14.366333197531425,
+     "within_decile_percentile": 89.06037221970041,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "TAP2",
+     "decile": 6,
+     "baseline_fpkm": 14.71166936582749,
+     "percentile_delta": 1.4425180691986128,
+     "within_decile_percentile": 53.825260298777735,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "NLRC5",
+     "decile": 2,
+     "baseline_fpkm": 1.0923296818766033,
+     "percentile_delta": -3.708146605706702,
+     "within_decile_percentile": 42.8700769578995,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "HLA-E",
+     "decile": 8,
+     "baseline_fpkm": 50.90158145055161,
+     "percentile_delta": 5.2042309839602865,
+     "within_decile_percentile": 82.07333635129017,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "PSMB8",
+     "decile": 3,
+     "baseline_fpkm": 2.1208356978064757,
+     "percentile_delta": 9.267725921566857,
+     "within_decile_percentile": 79.57330912392192,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "PSMB9",
+     "decile": 2,
+     "baseline_fpkm": 0.647374939613183,
+     "percentile_delta": 18.846287326663944,
+     "within_decile_percentile": 94.38660027161612,
+     "verdict": "ABOVE its expression class"
+    }
+   ]
+  },
+  "LOADING sub-panel": {
+   "median_within_decile_percentile": 81.57965460098444,
+   "genes": [
+    {
+     "gene": "TAP1",
+     "decile": 3,
+     "baseline_fpkm": 1.5339637533315533,
+     "percentile_delta": 14.366333197531425,
+     "within_decile_percentile": 89.06037221970041,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "TAP2",
+     "decile": 6,
+     "baseline_fpkm": 14.71166936582749,
+     "percentile_delta": 1.4425180691986128,
+     "within_decile_percentile": 53.825260298777735,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "PSMB8",
+     "decile": 3,
+     "baseline_fpkm": 2.1208356978064757,
+     "percentile_delta": 9.267725921566857,
+     "within_decile_percentile": 79.57330912392192,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "PSMB9",
+     "decile": 2,
+     "baseline_fpkm": 0.647374939613183,
+     "percentile_delta": 18.846287326663944,
+     "within_decile_percentile": 94.38660027161612,
+     "verdict": "ABOVE its expression class"
+    },
+    {
+     "gene": "B2M",
+     "decile": 9,
+     "baseline_fpkm": 533.767883172107,
+     "percentile_delta": 1.3640547432589614,
+     "within_decile_percentile": 81.08597285067873,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "HLA-E",
+     "decile": 8,
+     "baseline_fpkm": 50.90158145055161,
+     "percentile_delta": 5.2042309839602865,
+     "within_decile_percentile": 82.07333635129017,
+     "verdict": "indistinguishable"
+    }
+   ]
+  },
+  "HEAVY-CHAIN sub-panel": {
+   "median_within_decile_percentile": 35.03847894975102,
+   "genes": [
+    {
+     "gene": "HLA-A",
+     "decile": 6,
+     "baseline_fpkm": 12.895986024810318,
+     "percentile_delta": 0.6593937199161104,
+     "within_decile_percentile": 50.65640561339973,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "HLA-B",
+     "decile": 9,
+     "baseline_fpkm": 85.18262538459643,
+     "percentile_delta": -2.3403195871621847,
+     "within_decile_percentile": 29.81900452488688,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "HLA-C",
+     "decile": 5,
+     "baseline_fpkm": 6.374169468684307,
+     "percentile_delta": -3.595732802196977,
+     "within_decile_percentile": 35.03847894975102,
+     "verdict": "indistinguishable"
+    }
+   ]
+  },
+  "HOUSEKEEPING (night 11's anchor)": {
+   "median_within_decile_percentile": 51.76470588235295,
+   "genes": [
+    {
+     "gene": "ACTB",
+     "decile": 9,
+     "baseline_fpkm": 3684.9641968933697,
+     "percentile_delta": -0.21426523621987315,
+     "within_decile_percentile": 51.76470588235295,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "GAPDH",
+     "decile": 9,
+     "baseline_fpkm": 1524.7850933318998,
+     "percentile_delta": -0.220300876676788,
+     "within_decile_percentile": 51.53846153846153,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "RPL13A",
+     "decile": 9,
+     "baseline_fpkm": 13078.92371520518,
+     "percentile_delta": -0.015089101142237382,
+     "within_decile_percentile": 57.466063348416284,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "TBP",
+     "decile": 7,
+     "baseline_fpkm": 19.262570758505433,
+     "percentile_delta": 0.8510253044226204,
+     "within_decile_percentile": 52.91987324581259,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "PPIA",
+     "decile": 9,
+     "baseline_fpkm": 2215.51224311865,
+     "percentile_delta": -0.4209859218686631,
+     "within_decile_percentile": 47.601809954751126,
+     "verdict": "indistinguishable"
+    }
+   ]
+  },
+  "SECOND STABLE SET (20)": {
+   "median_within_decile_percentile": 58.12217194570135,
+   "genes": [
+    {
+     "gene": "RPL13A",
+     "decile": 9,
+     "baseline_fpkm": 13078.92371520518,
+     "percentile_delta": -0.015089101142237382,
+     "within_decile_percentile": 57.466063348416284,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "RPS18",
+     "decile": 9,
+     "baseline_fpkm": 6116.501381723403,
+     "percentile_delta": 0.009053460685365167,
+     "within_decile_percentile": 59.18552036199095,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "RPL37A",
+     "decile": 9,
+     "baseline_fpkm": 4490.574444483086,
+     "percentile_delta": 0.01810692137070191,
+     "within_decile_percentile": 59.502262443438916,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "RPLP1",
+     "decile": 9,
+     "baseline_fpkm": 3748.4093187976937,
+     "percentile_delta": 0.03319602251292508,
+     "within_decile_percentile": 59.95475113122172,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "RPS29",
+     "decile": 9,
+     "baseline_fpkm": 548.1743058374063,
+     "percentile_delta": -0.7484194166553522,
+     "within_decile_percentile": 42.71493212669683,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "EEF1A1",
+     "decile": 9,
+     "baseline_fpkm": 13279.500860505466,
+     "percentile_delta": 0.0,
+     "within_decile_percentile": 58.77828054298643,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "EIF4A2",
+     "decile": 9,
+     "baseline_fpkm": 1106.7689005584216,
+     "percentile_delta": 0.39382553981261026,
+     "within_decile_percentile": 68.3710407239819,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "UBC",
+     "decile": 9,
+     "baseline_fpkm": 924.733906943624,
+     "percentile_delta": 0.42249483198285986,
+     "within_decile_percentile": 68.82352941176471,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "UBB",
+     "decile": 9,
+     "baseline_fpkm": 2734.5402307310433,
+     "percentile_delta": 0.17805139347848353,
+     "within_decile_percentile": 63.438914027149316,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "PGK1",
+     "decile": 9,
+     "baseline_fpkm": 696.3361887947161,
+     "percentile_delta": -0.585457124319106,
+     "within_decile_percentile": 45.339366515837106,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "TPI1",
+     "decile": 9,
+     "baseline_fpkm": 1540.6055477602702,
+     "percentile_delta": -0.25047907896126276,
+     "within_decile_percentile": 50.99547511312217,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "ALDOA",
+     "decile": 9,
+     "baseline_fpkm": 882.4894860140083,
+     "percentile_delta": -0.12071280913798432,
+     "within_decile_percentile": 54.11764705882353,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "ENO1",
+     "decile": 9,
+     "baseline_fpkm": 1797.3683349003334,
+     "percentile_delta": -1.3052072488042086,
+     "within_decile_percentile": 37.737556561085974,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "LDHA",
+     "decile": 9,
+     "baseline_fpkm": 1457.3475920563767,
+     "percentile_delta": -0.7997223605389934,
+     "within_decile_percentile": 42.126696832579185,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "PKM",
+     "decile": 9,
+     "baseline_fpkm": 1109.8663682979675,
+     "percentile_delta": -0.1282573597090675,
+     "within_decile_percentile": 53.98190045248869,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "VCP",
+     "decile": 9,
+     "baseline_fpkm": 267.23907151753633,
+     "percentile_delta": 0.161453382222021,
+     "within_decile_percentile": 63.07692307692307,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "CANX",
+     "decile": 9,
+     "baseline_fpkm": 858.5138344558169,
+     "percentile_delta": 0.4768155960949514,
+     "within_decile_percentile": 69.63800904977376,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "CALR",
+     "decile": 9,
+     "baseline_fpkm": 1538.0745725000568,
+     "percentile_delta": -0.2851840115884272,
+     "within_decile_percentile": 50.40723981900452,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "HSPA8",
+     "decile": 9,
+     "baseline_fpkm": 2433.983298810947,
+     "percentile_delta": -0.02112474159913802,
+     "within_decile_percentile": 57.23981900452488,
+     "verdict": "indistinguishable"
+    },
+    {
+     "gene": "YWHAZ",
+     "decile": 9,
+     "baseline_fpkm": 663.9383569652733,
+     "percentile_delta": 0.5507521916919416,
+     "within_decile_percentile": 70.99547511312217,
+     "verdict": "indistinguishable"
+    }
+   ]
+  }
+ },
+ "split": {
+  "loading_median": 81.57965460098444,
+  "heavy_median": 35.03847894975102,
+  "difference": 46.541175651233424
+ }
+}
