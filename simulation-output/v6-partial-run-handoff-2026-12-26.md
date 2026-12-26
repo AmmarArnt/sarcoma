@@ -62,6 +62,19 @@ indications withdrawn 2026-03-09, never approved for any round-cell sarcoma"):
 conditions the entire EZH2i line in this vector — which is the line the MHC-I bridge was built on. This needs
 a lead's judgement before it reaches any catalog text. It is recorded here, not acted on.
 
+### 2a. A second, independent conflict with `protocol-v5` — p300/CBP vs retinoids
+
+Reported by the Differentiation specialist (its §11, FH-2) and **also unreconciled**: p300/CBP inhibition and
+retinoids are expected to **antagonise** each other, because RAR/RXR transcription uses p300/CBP as a
+coactivator. **`protocol-v5` carries p300/CBP inhibition as its top MHC-I bridge**, so if this holds, the
+catalog's leading bridge is in tension with the retinoid differentiation track.
+
+The specialist is explicit that the mechanism is textbook, that it offers **no direct citation**, and that
+**no source tests it** — so this is `Mechanistic` at best and belongs in the forward lane, not in catalog
+text. Two separate threads now bear on `protocol-v5`'s MHC-I bridge from opposite directions (EZH2i class
+safety in §2, p300/CBP–retinoid antagonism here). Neither is resolved and neither should move the catalog
+without a lead.
+
 ## 3. Citation integrity — twelve defective Era-A PMIDs (recorded, NOT fixed)
 
 The Bioavailability specialist checked every Era-A PMID in its scope against live NCBI on 2026-12-26.
@@ -92,7 +105,12 @@ exercised by them. I ran it directly over all three surviving files:
   refers to a *drug product's* marketing status or a *trial arm*, never an instruction to a person.
 - **Era-A "[PATIENT TAKING]" construct / `currently taking` / `his|her regimen`:** **absent.**
 - **Per-person helping/neutral/harmful verdicts** (`safe for him|her|them|the patient`): **absent.**
-- **Nothing needed striking.** The Bioavailability specialist additionally self-reports moving trial doses out
+- **Nothing needed striking in the new files.** Note though that the Differentiation specialist reports the
+  **June 2026-06-14 predecessor file contained a "Patient Regimen Assessment" section with "this patient's"
+  framing** — a genuine `SCOPE.md` violation in Era-A work. It correctly **did not reproduce it** and recorded
+  it as superseded rather than silently dropping it. Era-A files were not edited (ADR-0025 §1), so **that
+  violation still stands in the June file** and is worth an owner-level decision alongside §3.
+- The Bioavailability specialist additionally self-reports moving trial doses out
   of table cells into one prose paragraph (§4.2) so no reader can read a dose column down — which is the
   `SCOPE.md` "cited as literature, never as a column" rule applied correctly.
 - All three files close with a no-medical-advice statement routing regimen questions to the treating
