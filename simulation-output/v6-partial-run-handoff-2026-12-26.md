@@ -1,10 +1,11 @@
 # Run 6 — partial dispatch of `v1-lead` and `v3-lead` (2026-12-26)
 
 **Status: STOPPED MID-RUN on a session usage limit. This is not a finished vector run and not a catalog
-release.** **Five** specialist files were completed and are committed; two were not written, and **neither
-lead summary exists**. Nothing here has been reconciled by a lead.
+release.** **All seven specialist files completed** and are committed. **Neither lead summary exists**, and
+**nothing here has been reconciled by a lead** — which is the whole of what is missing.
 
-**V1's specialist tier is COMPLETE (3 of 3)** — it needs only its lead summary. V3 is 2 of 4.
+**V1 is 3 of 3 and V3 is 4 of 4.** Every specialist finished; both leads were stopped before reconciling. So
+the remaining work is exactly two reconciliation passes — no specialist needs re-running.
 
 This file is the handoff state. It is written here, next to the run-6 output, **deliberately not** into
 `handoff/HANDOFF.md` or `simulation-output/leads-register.md` — see §6.
@@ -29,8 +30,8 @@ This file is the handoff state. It is written here, next to the run-6 output, **
 | `v1-lead` | — | `v1-rate-limiting/v1-summary-v6.md` | **NOT WRITTEN** |
 | `v3-lead` | Epigenetic Therapy | `v3-hot-patching/v6/epigenetic-reprogramming.md` | **FINISHED** (file complete; no agent report received) |
 | `v3-lead` | Differentiation Therapy | `v3-hot-patching/v6/differentiation-therapy.md` | **FINISHED** (landed during shutdown; no agent report received) |
-| `v3-lead` | PROTAC / ASO | `v3-hot-patching/v6/clinical-experimental.md` | **NOT WRITTEN** |
-| `v3-lead` | Synthetic Lethality | `v3-hot-patching/v6/synthetic-lethality.md` | **NOT WRITTEN** |
+| `v3-lead` | PROTAC / ASO | `v3-hot-patching/v6/clinical-experimental.md` | **FINISHED** (landed during shutdown; reported in full) |
+| `v3-lead` | Synthetic Lethality | `v3-hot-patching/v6/synthetic-lethality.md` | **FINISHED** (landed during shutdown; no agent report received) |
 | `v3-lead` | — | `v3-hot-patching/v3-summary-v6.md` | **NOT WRITTEN** |
 
 All four completed files end with their proper closing matter and were checked as complete rather than
@@ -76,6 +77,45 @@ The specialist is explicit that the mechanism is textbook, that it offers **no d
 text. Two separate threads now bear on `protocol-v5`'s MHC-I bridge from opposite directions (EZH2i class
 safety in §2, p300/CBP–retinoid antagonism here). Neither is resolved and neither should move the catalog
 without a lead.
+
+### 2b. The tazemetostat withdrawal DATE in our own files is wrong
+
+The PROTAC/ASO specialist pinned the primary regulatory record, and it does not say what `CLAUDE.md` and
+`.claude/agents/v3-lead.md` say:
+
+- **Federal Register 2026-12367 (91 FR 37120, 2026-06-22):** FDA approval withdrawn **"as of June 22, 2026"**;
+  Epizyme notified FDA on **2026-03-06**.
+- **2026-03-09**, the date carried throughout this repository, is **Ipsen's market-withdrawal announcement**,
+  not the FDA withdrawal. They are two different events roughly three months apart, and our files conflate them.
+- **"Worldwide" is overstated.** HUTCHMED (2026-03-09, China/HK/Macau) and Eisai (2026-03-19, Japan) acted separately.
+- openFDA **lags** the Federal Register: `drugsfda` reads "Discontinued" with no 2026 withdrawal submission, the
+  label is still effective 20260429 **with both indications present**, and NDC `marketing_end` is 20290430. An
+  openFDA-only check would have missed the withdrawal entirely.
+- **EMA:** orphan designation withdrawn April 2026; no EU marketing authorisation found. **This contradicts
+  `translational-feasibility-layer.md`, which carries "F3 (EU)".** The specialist did not edit that layer.
+
+This corrects a standing statement in `CLAUDE.md`, so it needs an owner-level decision rather than a quiet
+edit. Separately, the 18/318 SPM figure is **only partly verified** — PMID 42599162 supports *5.7% vs none*,
+not the 18/318 numerator.
+
+### 2c. BET and EZH2 dependence in CIC-DUX4 rests on a misattributed citation
+
+The most consequential of six defects the PROTAC/ASO specialist found in its own June file: **PMC10814785
+(PMID 38275898) contains zero mentions of BRD4, EZH2 or CDK4**, checked by full-text grep. The June file cited
+it for BET/EZH2/CDK4 dependence in CIC-DUX4. **That dependence claim is therefore unsupported**, and the
+specialist downgraded it. Likewise **dCBP-1 was misattributed** to PMC8511258 (which is iP300w, zero mentions
+of dCBP or degrader), so June's Forward Hypothesis 2 is **retracted**.
+
+This matters beyond V3: BET and CDK4 are V1's rationale too. Recorded, not fixed; Era-A files untouched.
+
+### 2d. One registered trial does name this phenotype
+
+**`NCT06414434` (BTX-A51), ACTIVE_NOT_RECRUITING**, registered 2024-05-07 — the only registered trial found
+naming **CIC-rearranged sarcoma** as a target. New to the file, not new to the world. Also newly cited:
+**PMID 40093518** (BT-O2C, a published CIC::DUX4 p300 degrader) and **PMID 41299516** (p300/CBP restores MHC-I
+in a CIC::DUX4 mouse model) — the latter an independent experimental statement in the same direction as
+`L-D1-CAUSAL`, though it does **not** rescue that row's in-silico number, which the specialist correctly
+carried at 0.25 (night 13) rather than +0.2895.
 
 ## 3. Citation integrity — twelve defective Era-A PMIDs (recorded, NOT fixed)
 
@@ -134,8 +174,11 @@ exercised by them. I ran it directly over all three surviving files:
     timing flag ("raise before/while starting high-dose ifosfamide") — `SCOPE.md` boundaries 1, 3, 4 and 5.
   - **Food:** a **"Patient Case Anchor"**, `[PATIENT TAKING]` tags, and a forward hypothesis about
     **sequencing compounds against a treatment window** — boundaries 1, 3 and 4.
-  - Era-A files are not edited (ADR-0025 §1), so **those violations still stand in the June files.** This is a
-    pattern across the Era-A V1/V3 tier, not one file, and it is an owner-level decision alongside §3.
+  - **PROTAC/ASO** (its defect D5): June §4's **"Practical implication for this patient"**, plus **a quoted
+    valemetostat trial dose** in an actionable form — phenotype-not-person, and no dose a reader can act on.
+  - Era-A files are not edited (ADR-0025 §1), so **those violations still stand in the June files.** **Three
+    of the seven specialists independently found one in the file they superseded** — this is a pattern across
+    the Era-A V1/V3 tier, not one file, and it is an owner-level decision alongside §3.
 - The Bioavailability specialist additionally self-reports moving trial doses out
   of table cells into one prose paragraph (§4.2) so no reader can read a dose column down — which is the
   `SCOPE.md` "cited as literature, never as a column" rule applied correctly.
@@ -173,11 +216,11 @@ standing where it is. Flagged rather than resolved unilaterally.
 ## 7. How to resume
 
 1. Re-cut from `origin/main` **after night 15 lands**, and re-apply this branch's three specialist files.
-2. **`v1-lead` needs no specialist re-run at all** — all three of its files are done. Re-dispatch it only to
-   reconcile and write `v1-summary-v6.md`. Re-dispatch `v3-lead` with **PROTAC/ASO** and **Synthetic
-   Lethality** outstanding. The five finished files should be handed to their leads as completed input,
-   **not regenerated** — their live verifications are stamped 2026-12-26 and regenerating them would both cost
-   the tokens again and lose the verification record.
+2. **Neither lead needs any specialist re-run** — all seven files are done. Re-dispatch each lead **only to
+   reconcile and write its summary** (`v1-summary-v6.md`, `v3-summary-v6.md`), handing it the finished files
+   as completed input. **Do not regenerate them**: their live verifications are stamped 2026-12-26 and
+   regenerating would cost the tokens again and destroy the verification record. This is the cheap half of the
+   run — the expensive half is already paid for.
 3. Both leads still owe their reconciliation and their consolidated summary, including the
    `MHC-I Upregulation Candidates` top section for V3 (its framing blocks are already drafted in the
    epigenetic file and can be carried verbatim).
