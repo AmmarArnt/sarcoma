@@ -60,7 +60,9 @@ neither is open and neither needs re-deciding.**
 
 **Branch `AmmarArnt/nightly-research-n13`, cut fresh from `origin/main` at `e4a3b5a`** (night 12,
 PR #55). Numbering taken from `origin/main` after `git fetch`: **sims 36 and 37**; next free ADR
-**0031** (0030 is the highest on `main`; **none was written tonight**).
+**0031** (0030 is the highest on `main`; **none was written tonight**). Shipped as
+**[PR #56](https://github.com/AmmarArnt/sarcoma/pull/56)**, opened against `main` and **not merged by
+me** — only the owner approves or merges.
 
 > **`SCOPE.md` was checked against tonight's two planned lanes BEFORE the night was planned.** Both are
 > inside the boundary: a gene-knockdown transcriptional readout in cell lines, and a renormalisation of
