@@ -1,0 +1,86 @@
+== PART A: SigCom LINCS CRISPR-Knockout availability by cell line ==
+   A.0 the contested query `A673 x CRISPR Knockout`, 4x
+       attempt 1: status=200 n=0 (10.3 s)
+       attempt 2: status=200 n=0 (12.3 s)
+       attempt 3: status=200 n=0 (10.3 s)
+       attempt 4: status=200 n=0 (11.5 s)
+       -> consistent: every attempt returned 200
+   A.1 positive-side census of pert_type='CRISPR Knockout' (pages of 200, stop after 20 barren pages, cap 120)
+       page 0: n=200 new_lines=2 total_lines=2 (1.5 s)
+       page 1: n=200 new_lines=1 total_lines=3 (1.2 s)
+       page 2: n=200 new_lines=1 total_lines=4 (1.4 s)
+       page 5: n=200 new_lines=3 total_lines=7 (2.0 s)
+       page 6: n=200 new_lines=1 total_lines=8 (0.7 s)
+       page 7: n=200 new_lines=1 total_lines=9 (0.9 s)
+       page 9: n=200 new_lines=1 total_lines=10 (2.2 s)
+       page 10: n=200 new_lines=1 total_lines=11 (0.7 s)
+       page 14: n=200 new_lines=1 total_lines=12 (0.7 s)
+       page 15: n=200 new_lines=7 total_lines=19 (2.3 s)
+       page 19: n=200 new_lines=0 total_lines=19 (2.1 s)
+       page 23: n=200 new_lines=1 total_lines=20 (3.2 s)
+       page 29: n=200 new_lines=0 total_lines=20 (3.3 s)
+       page 39: n=200 new_lines=0 total_lines=20 (0.7 s)
+       census ended: SATURATED — 20 consecutive pages added no new cell line
+       8800 records, 20 distinct cell lines: ['<<missing cell_line field>>', 'A375', 'A549', 'AGS', 'BICR6', 'DANG', 'DLD1', 'ES2', 'HCC44', 'HS944T', 'HT29', 'HUH751', 'IPC298', 'LCLC103H', 'MCF7', 'NPC', 'PC3', 'SNU761', 'U251MG', 'YAPC']
+       A673 present in census: False
+   A.2 per-line corroboration — the ten gate lines Sim 36 used (fast-fail, 20s, 1 try; blocks recorded as blocks)
+   A375       status=200 n=5
+   A549       status=200 n=5
+   AGS        status=200 n=5
+   BICR6      status=200 n=5
+   ES2        status=200 n=5
+   HT29       status=200 n=5
+   MCF7       status=200 n=5
+   PC3        status=200 n=5
+   U251MG     status=200 n=5
+   YAPC       status=200 n=5
+   A.3 round-cell / sarcoma lines, by name (corroboration only)
+   A673       CRISPR-KO n=0 (status 200)   any-pert n<=25: 25 types={'Chemical': 25}
+   SKNMC      CRISPR-KO n=0 (status 200)   any-pert n<=25: None types={}
+   SK-N-MC    CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   TC71       CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   TC-71      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   RDES       CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   RD-ES      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   A4573      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   CHLA10     CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   CHLA-10    CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   CHLA9      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   EWS502     CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   EW8        CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   TTC466     CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   SKES1      CRISPR-KO n=None (status None)   any-pert n<=25: 25 types={'Chemical': 25}
+   SK-ES-1    CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   TE441T     CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   TE-441-T   CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   IB120      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   KITRASRS   CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   U2OS       CRISPR-KO n=None (status None)   any-pert n<=25: 25 types={'Overexpression': 25}
+   SJSA1      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   SAOS2      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   HT1080     CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   RD         CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   RH30       CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   RH41       CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   A204       CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   SW872      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+   MESSA      CRISPR-KO n=None (status None)   any-pert n<=25: None types={}
+
+== PARTS B/C: GEO ==
+  GSE159377_gene_exp_with_symbol.xls.gz  3975931 B  sha256 961c3524d3df0761...
+  GSE159377_family.soft.gz  2306 B  sha256 6fcb140535206135...
+  GSE233194_TDM_DESeq2_log2_plus1_normalized_count.csv.gz  396123 B  sha256 a31f3d1af8fe1a22...
+  GSE233194_TDMa_DESeq2_log2_plus1_normalized_count.csv.gz  399230 B  sha256 1fdf2e69cc13dc80...
+  GSE233194_VIVO_DESeq2_log2_plus1_normalized_count.csv.gz  737611 B  sha256 0184548c39c453c7...
+  GSE233194_family.soft.gz  3205 B  sha256 329dd064999d6231...
+
+== PART D: GSE203385 re-probe (night-13 handoff calls it 'the single-cell half, n = 68, named and unused') ==
+   GSE203385 status=200  suppl dir -> 404
+   !Series_relation = SuperSeries of: GSE202852
+   !Series_relation = SuperSeries of: GSE203384
+   !Series_relation = SuperSeries of: GSE203430
+   !Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA839721
+   GSE203384: ['!Series_overall_design = Comparative gene expression profiling analysis of scRNA-seq data for Islets-like cells exposed, or not, to IFNa']
+   GSE203430: ['!Series_overall_design = Comparative gene expression profiling analysis of RNA-seq data for iPSC-derived islets-like cells exposed, or not, to IFNa']
+
+wrote provenance.json

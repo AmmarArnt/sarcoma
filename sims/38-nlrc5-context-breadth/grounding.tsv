@@ -1,0 +1,59 @@
+team	model	label	text	confidence	start	end
+v1-lead	chemical_detection_pubmed	CHEM	PPIA	0.942	201	205
+v1-lead	chemical_detection_pubmed	CHEM	3-methylcholanthrene	0.944	454	474
+v1-lead	pharma_detection_superclinical	CHEM	PSMB8	0.517	76	81
+v1-lead	pharma_detection_superclinical	CHEM	PSMB9 Psmb8 Psmb9	0.486	82	99
+v1-lead	pharma_detection_superclinical	CHEM	A673 SK-ES-1	0.885	284	296
+v1-lead	pharma_detection_superclinical	CHEM	CIC-rearranged	0.933	342	356
+v1-lead	pharma_detection_superclinical	CHEM	3-methylcholanthrene	0.96	454	474
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NLRC5 Nlrc5	0.946	0	11
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-A HLA-B HLA-C HLA-E B2M B2m TAP1 TAP2	0.794	24	65
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	PSMB8 PSMB9	0.566	76	87
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	Psmb8 Psmb9 H2	0.766	88	102
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	K1 H2	0.899	103	108
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	D1 H2	0.828	109	114
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	T23 CD74 Cd74 STAT1 Stat1 IFIT1 IFIT3 MX1 OAS1 Oas1a ISG15 IRF9 ACTB GAPDH RPL13A TBP PPIA PTPRC CD3E CD8A VEGFA interferon alpha	0.905	115	244
+v1-lead	oncology_detection_superclinical	Cell	HUVEC endothelial cell B16F10 melanoma A673 SK-ES-1	0.902	245	296
+v1-lead	oncology_detection_superclinical	Cancer	U2OS Ewing sarcoma osteosarcoma fibrosarcoma CIC-rearranged sarcoma	0.865	297	364
+v1-lead	oncology_detection_superclinical	Simple_chemical	3	0.927	454	455
+v1-lead	oncology_detection_superclinical	Simple_chemical	methylcholanthrene	0.955	456	474
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NLRC5 Nlrc5	0.946	0	11
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	HLA-A HLA-B HLA-C HLA-E B2M B2m TAP1 TAP2	0.794	24	65
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	PSMB8 PSMB9	0.566	76	87
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	Psmb8 Psmb9 H2	0.766	88	102
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	K1 H2	0.899	103	108
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	D1 H2	0.828	109	114
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	T23 CD74 Cd74 STAT1 Stat1 IFIT1 IFIT3 MX1 OAS1 Oas1a ISG15 IRF9 ACTB GAPDH RPL13A TBP PPIA PTPRC CD3E CD8A VEGFA interferon alpha	0.905	115	244
+v3-synthetic-lethality	oncology_detection_superclinical	Cell	HUVEC endothelial cell B16F10 melanoma A673 SK-ES-1	0.902	245	296
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	U2OS Ewing sarcoma osteosarcoma fibrosarcoma CIC-rearranged sarcoma	0.865	297	364
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	3	0.927	454	455
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	methylcholanthrene	0.955	456	474
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NLRC5 Nlrc5 CIITA Ciita HLA-A HLA-B HLA-C HLA-E B2M B2m TAP1 TAP2 Tap1 Tap2 PSMB8 PSMB9 Psmb8 Psmb9 H2-K1 H2-D1 H2-T23 CD74 Cd74 STAT1 Stat1 IFIT1 IFIT3 MX1 OAS1 Oas1a ISG15 IRF9 ACTB GAPDH RPL13A TBP PPIA PTPRC CD3E CD8A VEGFA interferon alpha	0.878	0	244
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	U2OS	0.924	297	301
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CIC-rearranged sarcoma MHC class I antigen presentation immunoproteasome CRISPR	0.888	342	421
+v3-synthetic-lethality	protein_detection_pubmed	protein	NLRC5 Nlrc5 CIITA Ciita HLA-A HLA-B HLA-C HLA-E B2M B2m TAP1 TAP2 Tap1 Tap2	0.899	0	75
+v3-synthetic-lethality	protein_detection_pubmed	protein_complex	2 PSMB8 PSMB9 Psmb8 Psmb9	0.902	74	99
+v3-synthetic-lethality	protein_detection_pubmed	protein	CD74 Cd74 STAT1 Stat1 IFIT1 IFIT3 MX1 OAS1 Oas1a ISG15 IRF9 ACTB GAPDH RPL13A TBP PPIA PTPRC CD3E CD8A VEGFA	0.935	119	227
+v3-synthetic-lethality	protein_detection_pubmed	protein_familiy_or_group	interferon alpha	0.593	228	244
+v3-synthetic-lethality	protein_detection_pubmed	protein	CIC-rearranged	0.811	342	356
+v3-synthetic-lethality	protein_detection_pubmed	protein_familiy_or_group	MHC class I	0.957	365	376
+v4-lead	disease_detection_superclinical	DISEASE	melanoma	0.943	275	283
+v4-lead	disease_detection_superclinical	DISEASE	U2OS Ewing sarcoma osteosarcoma fibrosarcoma	0.888	297	341
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.946	357	364
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NLRC5 Nlrc5	0.946	0	11
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	HLA-A HLA-B HLA-C HLA-E B2M B2m TAP1 TAP2	0.794	24	65
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	PSMB8 PSMB9	0.566	76	87
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	Psmb8 Psmb9 H2	0.766	88	102
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	K1 H2	0.899	103	108
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	D1 H2	0.828	109	114
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	T23 CD74 Cd74 STAT1 Stat1 IFIT1 IFIT3 MX1 OAS1 Oas1a ISG15 IRF9 ACTB GAPDH RPL13A TBP PPIA PTPRC CD3E CD8A VEGFA interferon alpha	0.905	115	244
+v4-lead	oncology_detection_superclinical	Cell	HUVEC endothelial cell B16F10 melanoma A673 SK-ES-1	0.902	245	296
+v4-lead	oncology_detection_superclinical	Cancer	U2OS Ewing sarcoma osteosarcoma fibrosarcoma CIC-rearranged sarcoma	0.865	297	364
+v4-lead	oncology_detection_superclinical	Simple_chemical	3	0.927	454	455
+v4-lead	oncology_detection_superclinical	Simple_chemical	methylcholanthrene	0.955	456	474
+v4-lead	anatomy_detection_electramed	Anatomy	NLRC5 Nlrc5	0.579	0	11
+v4-lead	anatomy_detection_electramed	Anatomy	HLA-C	0.53	36	41
+v4-lead	anatomy_detection_electramed	Anatomy	H2-K1 H2-D1 H2-T23 CD74	0.855	100	123
+v4-lead	anatomy_detection_electramed	Anatomy	PTPRC CD3E CD8A	0.607	206	221
+v4-lead	anatomy_detection_electramed	Anatomy	HUVEC endothelial cell B16F10 melanoma A673 SK-ES-1	0.939	245	296
+v4-lead	anatomy_detection_electramed	Anatomy	Ewing sarcoma osteosarcoma fibrosarcoma CIC-rearranged sarcoma	0.909	302	364

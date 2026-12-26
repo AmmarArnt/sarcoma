@@ -1,0 +1,51 @@
+loaded: GSE295623 (16703, 21), GSE295624 (15811, 9), GSE248116 (55765, 10)
+GSE248116 columns: ['L3_CDS1_CTRL_Rep1', 'L3_CDS1_CIC_DUX4_KDQ_Rep1', 'L3_CDS1_CIC_DUX4_KDS_Rep1', 'L4_CDS2_CTRL_Rep1', 'L4_CDS2_CIC_DUX4_KDQ_Rep1', 'L4_CDS2_CIC_DUX4_KDS_Rep1', 'CDS2_Degrader_Exp_A_control', 'CDS2_Degrader_Exp_A_100_mM', 'CDS2_Degrader_Exp_B_control', 'CDS2_Degrader_Exp_B_100_mM']
+
+==============================================================================
+ARM A (GSE295623, 293T, May-2024 batch)  (CIC::DUX4 INTRODUCED (gain of function))  ctrl=['A1', 'A2', 'A3']  treat=['B1', 'B2', 'B3']
+==============================================================================
+  K-39-A0 NOT EVALUABLE (no scored targets)   targets median=None  (bar +2.0)
+      ETV4       9.1615  below floor
+      ETV5       8.3479  below floor
+      DUSP6      5.4331  below floor
+      SPRY4      9.3323  below floor
+
+==============================================================================
+ARM B (GSE295624, 293T, April-2023 batch)  (CIC::DUX4 INTRODUCED (gain of function))  ctrl=['A1', 'A2', 'A3']  treat=['D1', 'D2', 'D3']
+==============================================================================
+  K-39-A0 NOT EVALUABLE (no scored targets)   targets median=None  (bar +2.0)
+      ETV4       8.2086  below floor
+      ETV5       7.9441  below floor
+      DUSP6      6.0929  below floor
+      SPRY4      8.9696  below floor
+
+==============================================================================
+ARM C1 (GSE248116, CDS1 sarcoma line, shRNA CIC-DUX4 KD)  (CIC-DUX4 REMOVED (shRNA, loss of function))  ctrl=['L3_CDS1_CTRL_Rep1']  treat=['L3_CDS1_CIC_DUX4_KDQ_Rep1', 'L3_CDS1_CIC_DUX4_KDS_Rep1']
+==============================================================================
+  K-39-A0 FAILS -> ARM NOT EVALUABLE   targets median=-1.3284  (bar -2.0)
+      ETV4      -1.9622  scored
+      ETV5      -2.2499  scored
+      DUSP6      1.1087  scored
+      SPRY4     -0.6946  scored
+
+==============================================================================
+ARM C2 (GSE248116, CDS2 sarcoma line, shRNA CIC-DUX4 KD)  (CIC-DUX4 REMOVED (shRNA, loss of function))  ctrl=['L4_CDS2_CTRL_Rep1']  treat=['L4_CDS2_CIC_DUX4_KDQ_Rep1', 'L4_CDS2_CIC_DUX4_KDS_Rep1']
+==============================================================================
+  K-39-A0 FAILS -> ARM NOT EVALUABLE   targets median=-1.4729  (bar -2.0)
+      ETV4      -1.4155  scored
+      ETV5      -1.5304  scored
+      DUSP6     -1.1971  scored
+      SPRY4     -1.5952  scored
+
+==============================================================================
+ARM C3 (GSE248116, CDS2, p300 DEGRADER)  (CIC-DUX4 activity removed (p300 DEGRADER, loss of function))  ctrl=['CDS2_Degrader_Exp_A_control', 'CDS2_Degrader_Exp_B_control']  treat=['CDS2_Degrader_Exp_A_100_mM', 'CDS2_Degrader_Exp_B_100_mM']
+==============================================================================
+  K-39-A0 FAILS -> ARM NOT EVALUABLE   targets median=-0.6411  (bar -2.0)
+      ETV4      -1.4533  scored
+      ETV5      -0.4424  scored
+      DUSP6     -0.0794  scored
+      SPRY4     -0.8397  scored
+
+K-39-E1 NOT EVALUABLE — a gain-of-function arm did not reach the separation statistic  (A=None, B=None)
+
+wrote sim39_verdict.json

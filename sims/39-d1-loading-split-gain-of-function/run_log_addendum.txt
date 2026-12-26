@@ -1,0 +1,196 @@
+
+==============================================================================
+ARM A — GSE295623, 293T, May-2024 batch
+  CIC::DUX4 INTRODUCED (gain of function)   ctrl=['A1', 'A2', 'A3']  treat=['B1', 'B2', 'B3']
+==============================================================================
+  K-39-A0 (as written, floor on control) -> NOT EVALUABLE BY CONSTRUCTION in a gain-of-function arm  median=None n_scored=0
+  K-39-A0' (amended, floor on treated) -> PASSES  median=8.7547  full_sign=True
+      ETV4    ctrl=  -1.2608 treat=   7.9007 d=   9.1615 scored
+      ETV5    ctrl=   0.0745 treat=   8.4225 d=   8.3479 scored
+      DUSP6   ctrl=   -0.159 treat=   5.2741 d=   5.4331 scored
+      SPRY4   ctrl=  -3.1983 treat=    6.134 d=   9.3323 scored
+  raw loading        median=-0.1249 n_scored=4
+      TAP1    ctrl=   4.7782 treat=    4.577 d=  -0.2011 scored
+      TAP2    ctrl=   5.1438 treat=   5.0868 d=   -0.057 scored
+      PSMB8   ctrl=        - treat=        - d=        - ABSENT FROM TABLE
+      PSMB9   ctrl=  -0.1209 treat=   0.1126 d=   0.2336 below floor
+      B2M     ctrl=   7.1496 treat=   7.1363 d=  -0.0133 scored
+      HLA-E   ctrl=   6.0189 treat=   5.8262 d=  -0.1927 scored
+  raw heavy          median=-0.0355 n_scored=3
+      HLA-A   ctrl=   7.1222 treat=   7.0866 d=  -0.0355 scored
+      HLA-B   ctrl=   6.5028 treat=   6.4149 d=  -0.0879 scored
+      HLA-C   ctrl=   7.6031 treat=   7.5852 d=   -0.018 scored
+  raw housekeeping   median=0.0831 n_scored=5
+      ACTB    ctrl=  11.0788 treat=  11.2349 d=   0.1561 scored
+      GAPDH   ctrl=  11.1022 treat=   11.165 d=   0.0628 scored
+      RPL13A  ctrl=  10.1902 treat=  10.2733 d=   0.0831 scored
+      TBP     ctrl=   5.7848 treat=   6.0007 d=    0.216 scored
+      PPIA    ctrl=  10.1332 treat=  10.1246 d=  -0.0087 scored
+  K-39-D1 does not fire  (hk median 0.0831)
+    loading        median within-decile pct = 35.34 (n=4)
+        TAP1    {'within_decile_percentile': 21.66, 'decile': 4, 'ctrl_median': 4.7782, 'contrast': -0.2011}
+        TAP2    {'within_decile_percentile': 50.12, 'decile': 4, 'ctrl_median': 5.1438, 'contrast': -0.057}
+        PSMB8   {'within_decile_percentile': None, 'note': 'absent or at/below detection floor'}
+        PSMB9   {'within_decile_percentile': None, 'note': 'absent or at/below detection floor'}
+        B2M     {'within_decile_percentile': 49.02, 'decile': 8, 'ctrl_median': 7.1496, 'contrast': -0.0133}
+        HLA-E   {'within_decile_percentile': 16.81, 'decile': 6, 'ctrl_median': 6.0189, 'contrast': -0.1927}
+    heavy          median within-decile pct = 34.87 (n=3)
+        HLA-A   {'within_decile_percentile': 41.91, 'decile': 8, 'ctrl_median': 7.1222, 'contrast': -0.0355}
+        HLA-B   {'within_decile_percentile': 33.07, 'decile': 7, 'ctrl_median': 6.5028, 'contrast': -0.0879}
+        HLA-C   {'within_decile_percentile': 34.87, 'decile': 9, 'ctrl_median': 7.6031, 'contrast': -0.018}
+    housekeeping   median within-decile pct = 71.31 (n=5)
+        ACTB    {'within_decile_percentile': 87.49, 'decile': 9, 'ctrl_median': 11.0788, 'contrast': 0.1561}
+        GAPDH   {'within_decile_percentile': 64.58, 'decile': 9, 'ctrl_median': 11.1022, 'contrast': 0.0628}
+        RPL13A  {'within_decile_percentile': 71.31, 'decile': 9, 'ctrl_median': 10.1902, 'contrast': 0.0831}
+        TBP     {'within_decile_percentile': 89.13, 'decile': 6, 'ctrl_median': 5.7848, 'contrast': 0.216}
+        PPIA    {'within_decile_percentile': 38.47, 'decile': 9, 'ctrl_median': 10.1332, 'contrast': -0.0087}
+    null(loading) {'n_draws': 10000, 'panel_size': 4, 'observed': 35.34, 'percentile_of_observed_in_null': 22.71, 'null_median': 50.1}
+    null(heavy) {'n_draws': 10000, 'panel_size': 3, 'observed': 34.87, 'percentile_of_observed_in_null': 27.51, 'null_median': 50.27}
+  K-39-B1 FIRES — the split is not reproduced in this arm  (separation 0.47, bar 20.0, predicted sign -1)
+  K-39-C1 does not fire 
+
+==============================================================================
+ARM B — GSE295624, 293T, April-2023 batch
+  CIC::DUX4 INTRODUCED (gain of function)   ctrl=['A1', 'A2', 'A3']  treat=['D1', 'D2', 'D3']
+==============================================================================
+  K-39-A0 (as written, floor on control) -> NOT EVALUABLE BY CONSTRUCTION in a gain-of-function arm  median=None n_scored=0
+  K-39-A0' (amended, floor on treated) -> PASSES  median=8.0763  full_sign=True
+      ETV4    ctrl=  -0.6995 treat=   7.5091 d=   8.2086 scored
+      ETV5    ctrl=  -0.0925 treat=   7.8516 d=   7.9441 scored
+      DUSP6   ctrl=  -1.2106 treat=   4.8824 d=   6.0929 scored
+      SPRY4   ctrl=  -3.4938 treat=   5.4758 d=   8.9696 scored
+  raw loading        median=-0.0812 n_scored=4
+      TAP1    ctrl=   5.0887 treat=   4.8569 d=  -0.2318 scored
+      TAP2    ctrl=   5.1501 treat=   5.1399 d=  -0.0103 scored
+      PSMB8   ctrl=        - treat=        - d=        - ABSENT FROM TABLE
+      PSMB9   ctrl=  -0.3771 treat=  -0.7744 d=  -0.3973 below floor
+      B2M     ctrl=   7.1036 treat=   7.1067 d=   0.0032 scored
+      HLA-E   ctrl=   6.2257 treat=   6.0737 d=  -0.1521 scored
+  raw heavy          median=-0.1407 n_scored=3
+      HLA-A   ctrl=   7.5209 treat=   7.3802 d=  -0.1407 scored
+      HLA-B   ctrl=   6.8251 treat=   6.6397 d=  -0.1854 scored
+      HLA-C   ctrl=   8.2043 treat=   8.0746 d=  -0.1297 scored
+  raw housekeeping   median=-0.0875 n_scored=5
+      ACTB    ctrl=  11.4125 treat=  11.4756 d=    0.063 scored
+      GAPDH   ctrl=  11.4673 treat=  11.3093 d=   -0.158 scored
+      RPL13A  ctrl=  10.2963 treat=  10.2074 d=  -0.0889 scored
+      TBP     ctrl=   5.2748 treat=   5.6134 d=   0.3387 scored
+      PPIA    ctrl=  10.3479 treat=  10.2604 d=  -0.0875 scored
+  K-39-D1 does not fire  (hk median -0.0875)
+    loading        median within-decile pct = 33.58 (n=4)
+        TAP1    {'within_decile_percentile': 10.66, 'decile': 4, 'ctrl_median': 5.0887, 'contrast': -0.2318}
+        TAP2    {'within_decile_percentile': 52.09, 'decile': 5, 'ctrl_median': 5.1501, 'contrast': -0.0103}
+        PSMB8   {'within_decile_percentile': None, 'note': 'absent or at/below detection floor'}
+        PSMB9   {'within_decile_percentile': None, 'note': 'absent or at/below detection floor'}
+        B2M     {'within_decile_percentile': 62.51, 'decile': 8, 'ctrl_median': 7.1036, 'contrast': 0.0032}
+        HLA-E   {'within_decile_percentile': 15.07, 'decile': 7, 'ctrl_median': 6.2257, 'contrast': -0.1521}
+    heavy          median within-decile pct = 13.02 (n=3)
+        HLA-A   {'within_decile_percentile': 13.02, 'decile': 9, 'ctrl_median': 7.5209, 'contrast': -0.1407}
+        HLA-B   {'within_decile_percentile': 8.37, 'decile': 8, 'ctrl_median': 6.8251, 'contrast': -0.1854}
+        HLA-C   {'within_decile_percentile': 16.18, 'decile': 9, 'ctrl_median': 8.2043, 'contrast': -0.1297}
+    housekeeping   median within-decile pct = 30.78 (n=5)
+        ACTB    {'within_decile_percentile': 85.08, 'decile': 9, 'ctrl_median': 11.4125, 'contrast': 0.063}
+        GAPDH   {'within_decile_percentile': 9.87, 'decile': 9, 'ctrl_median': 11.4673, 'contrast': -0.158}
+        RPL13A  {'within_decile_percentile': 29.91, 'decile': 9, 'ctrl_median': 10.2963, 'contrast': -0.0889}
+        TBP     {'within_decile_percentile': 94.79, 'decile': 5, 'ctrl_median': 5.2748, 'contrast': 0.3387}
+        PPIA    {'within_decile_percentile': 30.78, 'decile': 9, 'ctrl_median': 10.3479, 'contrast': -0.0875}
+    null(loading) {'n_draws': 10000, 'panel_size': 4, 'observed': 33.58, 'percentile_of_observed_in_null': 20.54, 'null_median': 50.28}
+    null(heavy) {'n_draws': 10000, 'panel_size': 3, 'observed': 13.02, 'percentile_of_observed_in_null': 4.56, 'null_median': 49.72}
+  K-39-B1 FIRES — the split is not reproduced in this arm  (separation 20.56, bar 20.0, predicted sign -1)
+  K-39-C1 does not fire 
+
+------------------------------------------------------------------------------
+POST-HOC DESCRIPTIVE — ARM C1 — GSE248116, CDS1, shRNA CIC-DUX4 KD
+  NOT EVALUABLE at the declared K-39-A0 bar; the bar was NOT re-cut.
+------------------------------------------------------------------------------
+  targets        median=-1.3284 (n=4)
+      ETV4    d=  -1.9622  scored
+      ETV5    d=  -2.2499  scored
+      DUSP6   d=   1.1087  scored
+      SPRY4   d=  -0.6946  scored
+  loading        median=-0.0433 (n=6)
+      TAP1    d=  -0.3239  scored
+      TAP2    d=  -0.6689  scored
+      PSMB8   d=   0.4284  scored
+      PSMB9   d=  -0.0181  scored
+      B2M     d=    0.841  scored
+      HLA-E   d=  -0.0684  scored
+  heavy          median=0.8945 (n=3)
+      HLA-A   d=   0.5081  scored
+      HLA-B   d=   1.0552  scored
+      HLA-C   d=   0.8945  scored
+  housekeeping   median=-0.7002 (n=5)
+      ACTB    d=  -0.7002  scored
+      GAPDH   d=  -1.1842  scored
+      RPL13A  d=  -0.1816  scored
+      TBP     d=   -0.213  scored
+      PPIA    d=    -1.61  scored
+    loading        within-decile pct = 56.39 (n=6)
+    heavy          within-decile pct = 87.58 (n=3)
+    separation (NOT a result) = -31.19
+
+------------------------------------------------------------------------------
+POST-HOC DESCRIPTIVE — ARM C2 — GSE248116, CDS2, shRNA CIC-DUX4 KD
+  NOT EVALUABLE at the declared K-39-A0 bar; the bar was NOT re-cut.
+------------------------------------------------------------------------------
+  targets        median=-1.4729 (n=4)
+      ETV4    d=  -1.4155  scored
+      ETV5    d=  -1.5304  scored
+      DUSP6   d=  -1.1971  scored
+      SPRY4   d=  -1.5952  scored
+  loading        median=0.3627 (n=5)
+      TAP1    d=   0.8379  scored
+      TAP2    d=  -0.1109  scored
+      PSMB8   d=   0.8867  scored
+      PSMB9   d=   0.1336  below floor
+      B2M     d=   0.3627  scored
+      HLA-E   d=    0.345  scored
+  heavy          median=0.4094 (n=1)
+      HLA-A   d=   0.4094  scored
+      HLA-B   d=    0.476  below floor
+      HLA-C   d=  -0.1073  below floor
+  housekeeping   median=-0.1578 (n=5)
+      ACTB    d=  -0.0918  scored
+      GAPDH   d=  -0.6396  scored
+      RPL13A  d=  -0.1578  scored
+      TBP     d=  -0.1139  scored
+      PPIA    d=  -1.0642  scored
+    loading        within-decile pct = 83.71 (n=5)
+    heavy          within-decile pct = 69.14 (n=1)
+    separation (NOT a result) = 14.57
+
+------------------------------------------------------------------------------
+POST-HOC DESCRIPTIVE — ARM C3 — GSE248116, CDS2, p300 DEGRADER
+  NOT EVALUABLE at the declared K-39-A0 bar; the bar was NOT re-cut.
+------------------------------------------------------------------------------
+  targets        median=-0.6411 (n=4)
+      ETV4    d=  -1.4533  scored
+      ETV5    d=  -0.4424  scored
+      DUSP6   d=  -0.0794  scored
+      SPRY4   d=  -0.8397  scored
+  loading        median=0.7259 (n=4)
+      TAP1    d=   2.0596  scored
+      TAP2    d=  -0.0382  scored
+      PSMB8   d=   0.6098  below floor
+      PSMB9   d=   0.4797  below floor
+      B2M     d=   1.2309  scored
+      HLA-E   d=   0.2209  scored
+  heavy          median=0.0175 (n=2)
+      HLA-A   d=   0.1881  below floor
+      HLA-B   d=  -0.0142  scored
+      HLA-C   d=   0.0493  scored
+  housekeeping   median=-0.2089 (n=5)
+      ACTB    d=   0.1775  scored
+      GAPDH   d=  -0.6364  scored
+      RPL13A  d=  -0.3717  scored
+      TBP     d=  -0.0381  scored
+      PPIA    d=  -0.2089  scored
+    loading        within-decile pct = 84.42 (n=4)
+    heavy          within-decile pct = 40.05 (n=2)
+    separation (NOT a result) = 44.37
+
+K-39-E1 does not fire — the two batches agree in sign  (A=0.47, B=20.56)
+
+ETV4 engagement: {'tonight': {'A': 9.1615, 'B': 8.2086, 'C1': -1.9622, 'C2': -1.4155, 'C3': -1.4533}, 'night_11_and_13_iP300w_GSE165729': -7.0228, 'caveat': 'DIFFERENT providers, cell lines and units — NOT a controlled comparison. Reported because an order-of-magnitude gap would mean the night-11/13 axis rests on a single modality.'}
+
+wrote sim39_addendum_verdict.json

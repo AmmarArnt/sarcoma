@@ -1,0 +1,924 @@
+{
+ "sim": 38,
+ "addendum": "arm C re-evaluated in its true (GAIN-of-function) direction",
+ "night": 14,
+ "date": "2026-12-26",
+ "seed": 20261226,
+ "post_hoc": true,
+ "pre_registered": false,
+ "defect_recorded": "run_sim38.py pre-registered GSE233194 as a CRISPR KNOCKOUT and gated arm C on Nlrc5 FALLING. The series is 'Targeted demethylation and ACTIVATION of NLRC5'. Nlrc5 RISES +1.911 / +3.662 / +2.691 with full sign agreement and K-38-C0 FAILED in all three arms. That verdict stands in sim38_verdict.json and is not overwritten. K-38-D1 is direction-blind for the same reason and its FIRED verdict in these arms means the reverse of what it was built to mean; it was NOT re-cut.",
+ "arms": {
+  "TDM": {
+   "arm": "C/TDM",
+   "ctrl": [
+    "TDM_sgScramble_1",
+    "TDM_sgScramble_2"
+   ],
+   "treat": [
+    "TDM_sgNlrc5_1",
+    "TDM_sgNlrc5_2"
+   ],
+   "post_hoc": true,
+   "G-38-C0'": {
+    "row": {
+     "gene": "Nlrc5",
+     "ctrl_median": 4.18,
+     "treat_median": 6.0909,
+     "contrast": 1.9109,
+     "status": "scored",
+     "sign_agreement": 4,
+     "n_pairs": 4,
+     "full_sign_agreement": true
+    },
+    "result": "PASSES \u2014 activation verified"
+   },
+   "panels": {
+    "class-I module": {
+     "genes": [
+      {
+       "gene": "H2-K1",
+       "status": "ABSENT FROM TABLE"
+      },
+      {
+       "gene": "H2-D1",
+       "ctrl_median": 11.3822,
+       "treat_median": 11.7669,
+       "contrast": 0.3847,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "B2m",
+       "ctrl_median": 11.6078,
+       "treat_median": 11.8902,
+       "contrast": 0.2824,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tap1",
+       "ctrl_median": 8.3133,
+       "treat_median": 8.6209,
+       "contrast": 0.3076,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tap2",
+       "ctrl_median": 7.1003,
+       "treat_median": 7.4614,
+       "contrast": 0.3612,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Psmb8",
+       "status": "ABSENT FROM TABLE"
+      },
+      {
+       "gene": "Psmb9",
+       "ctrl_median": 5.2745,
+       "treat_median": 6.0756,
+       "contrast": 0.8011,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      }
+     ],
+     "median_contrast": 0.3612,
+     "n_scored": 5,
+     "n_full_sign": 5
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "Actb",
+       "ctrl_median": 15.5975,
+       "treat_median": 15.6193,
+       "contrast": 0.0217,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Gapdh",
+       "ctrl_median": 16.4768,
+       "treat_median": 16.4523,
+       "contrast": -0.0245,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Rpl13a",
+       "ctrl_median": 8.4032,
+       "treat_median": 8.473,
+       "contrast": 0.0698,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tbp",
+       "ctrl_median": 8.7096,
+       "treat_median": 8.6961,
+       "contrast": -0.0135,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Ppia",
+       "ctrl_median": 14.9155,
+       "treat_median": 14.9442,
+       "contrast": 0.0287,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      }
+     ],
+     "median_contrast": 0.0217,
+     "n_scored": 5,
+     "n_full_sign": 1
+    },
+    "IFN non-class-I": {
+     "genes": [
+      {
+       "gene": "Ifit1",
+       "ctrl_median": 7.9465,
+       "treat_median": 8.1439,
+       "contrast": 0.1975,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Ifit3",
+       "ctrl_median": 7.5063,
+       "treat_median": 7.885,
+       "contrast": 0.3787,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Mx1",
+       "ctrl_median": 6.0227,
+       "treat_median": 6.237,
+       "contrast": 0.2144,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Oas1a",
+       "ctrl_median": 9.0234,
+       "treat_median": 9.1678,
+       "contrast": 0.1444,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Isg15",
+       "ctrl_median": 8.6953,
+       "treat_median": 9.0845,
+       "contrast": 0.3892,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Irf9",
+       "ctrl_median": 8.9916,
+       "treat_median": 9.128,
+       "contrast": 0.1365,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      }
+     ],
+     "median_contrast": 0.206,
+     "n_scored": 6,
+     "n_full_sign": 0
+    }
+   },
+   "other": [
+    {
+     "gene": "Stat1",
+     "ctrl_median": 7.944,
+     "treat_median": 8.3516,
+     "contrast": 0.4076,
+     "status": "scored",
+     "sign_agreement": 4,
+     "n_pairs": 4,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "Nlrc5",
+     "ctrl_median": 4.18,
+     "treat_median": 6.0909,
+     "contrast": 1.9109,
+     "status": "scored",
+     "sign_agreement": 4,
+     "n_pairs": 4,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "Ciita",
+     "status": "ABSENT FROM TABLE"
+    },
+    {
+     "gene": "Cd74",
+     "status": "ABSENT FROM TABLE"
+    },
+    {
+     "gene": "H2-T23",
+     "status": "ABSENT FROM TABLE"
+    }
+   ],
+   "null": {
+    "n_draws": 10000,
+    "panel_size": 5,
+    "n_pool": 13126,
+    "observed": 0.3612,
+    "percentile_of_observed_in_null": 99.7,
+    "null_median": 0.0014
+   },
+   "G-38-C1'": {
+    "module_median": 0.3612,
+    "housekeeping_median": 0.0217,
+    "module_minus_housekeeping": 0.3395,
+    "bar": 0.3,
+    "result": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 is SUFFICIENT to raise the class-I module in this context"
+   },
+   "G-38-D1'": {
+    "module": 0.3612,
+    "ifn_non_classI": 0.206,
+    "result": "does not fire \u2014 the module rises further than the IFN programme"
+   }
+  },
+  "TDMa": {
+   "arm": "C/TDMa",
+   "ctrl": [
+    "TDMa_sgScramble_1",
+    "TDMa_sgScramble_2"
+   ],
+   "treat": [
+    "TDMa_sgNlrc5_1",
+    "TDMa_sgNlrc5_2"
+   ],
+   "post_hoc": true,
+   "G-38-C0'": {
+    "row": {
+     "gene": "Nlrc5",
+     "ctrl_median": 7.9571,
+     "treat_median": 11.6187,
+     "contrast": 3.6616,
+     "status": "scored",
+     "sign_agreement": 4,
+     "n_pairs": 4,
+     "full_sign_agreement": true
+    },
+    "result": "PASSES \u2014 activation verified"
+   },
+   "panels": {
+    "class-I module": {
+     "genes": [
+      {
+       "gene": "H2-K1",
+       "status": "ABSENT FROM TABLE"
+      },
+      {
+       "gene": "H2-D1",
+       "ctrl_median": 7.0287,
+       "treat_median": 11.9076,
+       "contrast": 4.879,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "B2m",
+       "ctrl_median": 12.8281,
+       "treat_median": 14.2398,
+       "contrast": 1.4117,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tap1",
+       "ctrl_median": 8.0484,
+       "treat_median": 10.1345,
+       "contrast": 2.0861,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tap2",
+       "ctrl_median": 5.985,
+       "treat_median": 5.7899,
+       "contrast": -0.1952,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Psmb8",
+       "status": "ABSENT FROM TABLE"
+      },
+      {
+       "gene": "Psmb9",
+       "ctrl_median": 5.2112,
+       "treat_median": 8.7676,
+       "contrast": 3.5565,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      }
+     ],
+     "median_contrast": 2.0861,
+     "n_scored": 5,
+     "n_full_sign": 4
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "Actb",
+       "ctrl_median": 15.5281,
+       "treat_median": 15.2646,
+       "contrast": -0.2635,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Gapdh",
+       "ctrl_median": 16.132,
+       "treat_median": 16.4282,
+       "contrast": 0.2962,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Rpl13a",
+       "ctrl_median": 8.3583,
+       "treat_median": 8.4278,
+       "contrast": 0.0695,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Tbp",
+       "ctrl_median": 8.4686,
+       "treat_median": 8.4162,
+       "contrast": -0.0524,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Ppia",
+       "ctrl_median": 15.0438,
+       "treat_median": 14.7684,
+       "contrast": -0.2754,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      }
+     ],
+     "median_contrast": -0.0524,
+     "n_scored": 5,
+     "n_full_sign": 3
+    },
+    "IFN non-class-I": {
+     "genes": [
+      {
+       "gene": "Ifit1",
+       "ctrl_median": 8.0238,
+       "treat_median": 6.8375,
+       "contrast": -1.1863,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Ifit3",
+       "ctrl_median": 8.3865,
+       "treat_median": 6.5789,
+       "contrast": -1.8076,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Mx1",
+       "ctrl_median": 6.6053,
+       "treat_median": 5.9686,
+       "contrast": -0.6367,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Oas1a",
+       "ctrl_median": 7.249,
+       "treat_median": 3.301,
+       "contrast": -3.9481,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Isg15",
+       "ctrl_median": 8.199,
+       "treat_median": 6.134,
+       "contrast": -2.065,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Irf9",
+       "ctrl_median": 8.4419,
+       "treat_median": 6.813,
+       "contrast": -1.6289,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4,
+       "full_sign_agreement": true
+      }
+     ],
+     "median_contrast": -1.7183,
+     "n_scored": 6,
+     "n_full_sign": 6
+    }
+   },
+   "other": [
+    {
+     "gene": "Stat1",
+     "ctrl_median": 7.8189,
+     "treat_median": 6.3969,
+     "contrast": -1.422,
+     "status": "scored",
+     "sign_agreement": 4,
+     "n_pairs": 4,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "Nlrc5",
+     "ctrl_median": 7.9571,
+     "treat_median": 11.6187,
+     "contrast": 3.6616,
+     "status": "scored",
+     "sign_agreement": 4,
+     "n_pairs": 4,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "Ciita",
+     "status": "ABSENT FROM TABLE"
+    },
+    {
+     "gene": "Cd74",
+     "status": "ABSENT FROM TABLE"
+    },
+    {
+     "gene": "H2-T23",
+     "status": "ABSENT FROM TABLE"
+    }
+   ],
+   "null": {
+    "n_draws": 10000,
+    "panel_size": 5,
+    "n_pool": 13262,
+    "observed": 2.0861,
+    "percentile_of_observed_in_null": 100.0,
+    "null_median": -0.0029
+   },
+   "G-38-C1'": {
+    "module_median": 2.0861,
+    "housekeeping_median": -0.0524,
+    "module_minus_housekeeping": 2.1385,
+    "bar": 0.3,
+    "result": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 is SUFFICIENT to raise the class-I module in this context"
+   },
+   "G-38-D1'": {
+    "module": 2.0861,
+    "ifn_non_classI": -1.7183,
+    "result": "does not fire, AND IN THE STRONGEST FORM \u2014 the IFN programme moves the OPPOSITE WAY while the class-I module rises; this cannot be an interferon bystander effect"
+   }
+  },
+  "VIVO": {
+   "arm": "C/VIVO",
+   "ctrl": [
+    "VIVO_sgScramble_1",
+    "VIVO_sgScramble_2",
+    "VIVO_sgScramble_3",
+    "VIVO_sgScramble_4"
+   ],
+   "treat": [
+    "VIVO_sgNlrc5_1",
+    "VIVO_sgNlrc5_2",
+    "VIVO_sgNlrc5_3",
+    "VIVO_sgNlrc5_4"
+   ],
+   "post_hoc": true,
+   "G-38-C0'": {
+    "row": {
+     "gene": "Nlrc5",
+     "ctrl_median": 9.2444,
+     "treat_median": 11.9354,
+     "contrast": 2.691,
+     "status": "scored",
+     "sign_agreement": 16,
+     "n_pairs": 16,
+     "full_sign_agreement": true
+    },
+    "result": "PASSES \u2014 activation verified"
+   },
+   "panels": {
+    "class-I module": {
+     "genes": [
+      {
+       "gene": "H2-K1",
+       "ctrl_median": 9.3849,
+       "treat_median": 11.7732,
+       "contrast": 2.3883,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "H2-D1",
+       "ctrl_median": 10.1867,
+       "treat_median": 14.8835,
+       "contrast": 4.6968,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "B2m",
+       "ctrl_median": 14.4122,
+       "treat_median": 16.4268,
+       "contrast": 2.0145,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tap1",
+       "ctrl_median": 11.2717,
+       "treat_median": 13.4411,
+       "contrast": 2.1694,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tap2",
+       "ctrl_median": 9.1277,
+       "treat_median": 10.8592,
+       "contrast": 1.7315,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Psmb8",
+       "ctrl_median": 8.7402,
+       "treat_median": 11.6441,
+       "contrast": 2.9039,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Psmb9",
+       "ctrl_median": 10.1453,
+       "treat_median": 12.3845,
+       "contrast": 2.2392,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      }
+     ],
+     "median_contrast": 2.2392,
+     "n_scored": 7,
+     "n_full_sign": 7
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "Actb",
+       "ctrl_median": 15.651,
+       "treat_median": 15.5868,
+       "contrast": -0.0642,
+       "status": "scored",
+       "sign_agreement": 10,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Gapdh",
+       "ctrl_median": 17.268,
+       "treat_median": 16.9025,
+       "contrast": -0.3654,
+       "status": "scored",
+       "sign_agreement": 15,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Rpl13a",
+       "ctrl_median": 8.1002,
+       "treat_median": 7.441,
+       "contrast": -0.6592,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Tbp",
+       "ctrl_median": 8.1832,
+       "treat_median": 8.2916,
+       "contrast": 0.1084,
+       "status": "scored",
+       "sign_agreement": 11,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Ppia",
+       "ctrl_median": 15.1396,
+       "treat_median": 14.7774,
+       "contrast": -0.3623,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      }
+     ],
+     "median_contrast": -0.3623,
+     "n_scored": 5,
+     "n_full_sign": 2
+    },
+    "IFN non-class-I": {
+     "genes": [
+      {
+       "gene": "Ifit1",
+       "ctrl_median": 7.6367,
+       "treat_median": 7.7956,
+       "contrast": 0.1589,
+       "status": "scored",
+       "sign_agreement": 10,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Ifit3",
+       "ctrl_median": 9.3138,
+       "treat_median": 10.5857,
+       "contrast": 1.2719,
+       "status": "scored",
+       "sign_agreement": 13,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Mx1",
+       "ctrl_median": 7.5992,
+       "treat_median": 8.7953,
+       "contrast": 1.1961,
+       "status": "scored",
+       "sign_agreement": 14,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Oas1a",
+       "ctrl_median": 8.7722,
+       "treat_median": 9.7237,
+       "contrast": 0.9515,
+       "status": "scored",
+       "sign_agreement": 16,
+       "n_pairs": 16,
+       "full_sign_agreement": true
+      },
+      {
+       "gene": "Isg15",
+       "ctrl_median": 8.377,
+       "treat_median": 9.5556,
+       "contrast": 1.1787,
+       "status": "scored",
+       "sign_agreement": 13,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      },
+      {
+       "gene": "Irf9",
+       "ctrl_median": 9.0915,
+       "treat_median": 9.4753,
+       "contrast": 0.3838,
+       "status": "scored",
+       "sign_agreement": 15,
+       "n_pairs": 16,
+       "full_sign_agreement": false
+      }
+     ],
+     "median_contrast": 1.0651,
+     "n_scored": 6,
+     "n_full_sign": 1
+    }
+   },
+   "other": [
+    {
+     "gene": "Stat1",
+     "ctrl_median": 8.641,
+     "treat_median": 10.471,
+     "contrast": 1.8301,
+     "status": "scored",
+     "sign_agreement": 16,
+     "n_pairs": 16,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "Nlrc5",
+     "ctrl_median": 9.2444,
+     "treat_median": 11.9354,
+     "contrast": 2.691,
+     "status": "scored",
+     "sign_agreement": 16,
+     "n_pairs": 16,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "Ciita",
+     "ctrl_median": 6.2537,
+     "treat_median": 8.075,
+     "contrast": 1.8213,
+     "status": "scored",
+     "sign_agreement": 16,
+     "n_pairs": 16,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "Cd74",
+     "ctrl_median": 11.2218,
+     "treat_median": 13.908,
+     "contrast": 2.6862,
+     "status": "scored",
+     "sign_agreement": 16,
+     "n_pairs": 16,
+     "full_sign_agreement": true
+    },
+    {
+     "gene": "H2-T23",
+     "ctrl_median": 8.7123,
+     "treat_median": 13.1905,
+     "contrast": 4.4782,
+     "status": "scored",
+     "sign_agreement": 16,
+     "n_pairs": 16,
+     "full_sign_agreement": true
+    }
+   ],
+   "null": {
+    "n_draws": 10000,
+    "panel_size": 7,
+    "n_pool": 14862,
+    "observed": 2.2392,
+    "percentile_of_observed_in_null": 100.0,
+    "null_median": 0.0093
+   },
+   "G-38-C1'": {
+    "module_median": 2.2392,
+    "housekeeping_median": -0.3623,
+    "module_minus_housekeeping": 2.6015,
+    "bar": 0.3,
+    "result": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 is SUFFICIENT to raise the class-I module in this context"
+   },
+   "G-38-D1'": {
+    "module": 2.2392,
+    "ifn_non_classI": 1.0651,
+    "result": "does not fire \u2014 the module rises further than the IFN programme"
+   },
+   "G-38-E1": {
+    "immune_markers": [
+     {
+      "gene": "Ptprc",
+      "ctrl_median": 7.2487,
+      "treat_median": 9.0615,
+      "contrast": 1.8128,
+      "status": "scored",
+      "sign_agreement": 16,
+      "n_pairs": 16,
+      "full_sign_agreement": true
+     },
+     {
+      "gene": "Cd3e",
+      "ctrl_median": 2.8926,
+      "treat_median": 5.3741,
+      "contrast": 2.4815,
+      "status": "scored",
+      "sign_agreement": 16,
+      "n_pairs": 16,
+      "full_sign_agreement": true
+     },
+     {
+      "gene": "Cd8a",
+      "ctrl_median": 3.9202,
+      "treat_median": 7.1206,
+      "contrast": 3.2004,
+      "status": "scored",
+      "sign_agreement": 16,
+      "n_pairs": 16,
+      "full_sign_agreement": true
+     }
+    ],
+    "immune_median": 2.4815,
+    "module_median": 2.2392,
+    "note": "criterion kept VERBATIM from the pre-registration; it is one-directional by construction",
+    "result": "FIRES \u2014 immune content moves further than the module; this arm is CONFOUNDED BY COMPOSITION and is excluded from any claim"
+   }
+  }
+ },
+ "summary": {
+  "TDM": {
+   "Nlrc5": 1.9109,
+   "module": 0.3612,
+   "housekeeping": 0.0217,
+   "ifn_non_classI": 0.206,
+   "module_null_percentile": 99.7,
+   "G-38-C1'": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 i",
+   "G-38-D1'": "does not fire \u2014 the module rises further than the IFN progra"
+  },
+  "TDMa": {
+   "Nlrc5": 3.6616,
+   "module": 2.0861,
+   "housekeeping": -0.0524,
+   "ifn_non_classI": -1.7183,
+   "module_null_percentile": 100.0,
+   "G-38-C1'": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 i",
+   "G-38-D1'": "does not fire, AND IN THE STRONGEST FORM \u2014 the IFN programme"
+  },
+  "VIVO": {
+   "Nlrc5": 2.691,
+   "module": 2.2392,
+   "housekeeping": -0.3623,
+   "ifn_non_classI": 1.0651,
+   "module_null_percentile": 100.0,
+   "G-38-C1'": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 i",
+   "G-38-D1'": "does not fire \u2014 the module rises further than the IFN progra"
+  }
+ },
+ "reading": "POST-HOC. Sim 36 (night 13) showed the class-I module FALLS when NLRC5 is knocked down in an IFN-induced human beta-cell. These three arms show the module RISES when Nlrc5 is activated in a mouse melanoma. Together that is necessity and sufficiency in two directions, two species and three cell contexts \u2014 but the sufficiency half is POST-HOC here, the in-vivo arm is composition-confounded (G-38-E1 fired), and NONE of it is a sarcoma cell."
+}

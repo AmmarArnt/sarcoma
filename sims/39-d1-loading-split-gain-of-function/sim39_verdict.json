@@ -1,0 +1,409 @@
+{
+ "sim": 39,
+ "night": 14,
+ "date": "2026-12-26",
+ "question": "L-D1-LOADING-SPLIT night 2 \u2014 night 13's falsifier, run in untouched series and in the opposite perturbation direction",
+ "declared_before_run": {
+  "estimator": "per-gene contrast = difference of GROUP MEDIANS on the provider log2 scale; per-panel aggregation = MEDIAN; rank statistic = within-expression-decile percentile rank (10 equal-count deciles by control-group median)",
+  "pseudocount": "arms A/B: NONE applied by this script (provider logCPM, provider's own pseudocount unknown). arm C: +1 on the CPM scale, i.e. log2(CPM+1). BOTH ARE DIFFERENT QUANTITIES from Sim 32's +0.5 and Sim 36's log2((kd+0.5)/(ct+0.5)) and must not be compared numerically to either",
+  "detection_floor": {
+   "arms_A_B_logCPM": 1.0,
+   "arm_C_CPM": 1.0,
+   "applied_to": "control-group median",
+   "handling": "excluded from deciles and from panels; a panel with <2 scored genes is NOT EVALUABLE"
+  },
+  "thresholds": {
+   "K-39-A0 action bar": 2.0,
+   "K-39-B1 separation bar (signed, percentile points)": 20.0,
+   "K-39-D1 housekeeping drift bar": 1.0
+  },
+  "panels": {
+   "loading": [
+    "TAP1",
+    "TAP2",
+    "PSMB8",
+    "PSMB9",
+    "B2M",
+    "HLA-E"
+   ],
+   "heavy": [
+    "HLA-A",
+    "HLA-B",
+    "HLA-C"
+   ],
+   "housekeeping": [
+    "ACTB",
+    "GAPDH",
+    "RPL13A",
+    "TBP",
+    "PPIA"
+   ],
+   "targets": [
+    "ETV4",
+    "ETV5",
+    "DUSP6",
+    "SPRY4"
+   ]
+  },
+  "peek_disclosure": "The CIC-DUX4 TARGET panel in arms A/B was read before this pre-registration was written (ETV4 +9.162 / +8.209); the K-39-A0 bar is therefore NOT blind. The class-I module, the housekeeping panel and all of arm C were not read beforehand; K-39-B1/C1/D1/E1 are blind."
+ },
+ "arms": {
+  "A": {
+   "arm": "A (GSE295623, 293T, May-2024 batch)",
+   "direction": "CIC::DUX4 INTRODUCED (gain of function)",
+   "ctrl_columns": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "treat_columns": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "detection_floor": 1.0,
+   "predicted_separation_sign": -1,
+   "notes": [
+    "293T = human embryonic kidney, NOT a sarcoma cell: P4 on the Directness ladder.",
+    "Provider logCPM; the provider's own pseudocount is unknown to this script."
+   ],
+   "K-39-A0": {
+    "gate": "action/adequacy control",
+    "target_panel": {
+     "panel": "CIC-DUX4 canonical targets",
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": -1.2608,
+       "treat_median": 7.9007,
+       "contrast": 9.1615,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": 0.0745,
+       "treat_median": 8.4225,
+       "contrast": 8.3479,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": -0.159,
+       "treat_median": 5.2741,
+       "contrast": 5.4331,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": -3.1983,
+       "treat_median": 6.134,
+       "contrast": 9.3323,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      }
+     ],
+     "n_scored": 0,
+     "median_contrast": null,
+     "verdict": "NOT EVALUABLE (fewer than 2 genes above floor)"
+    },
+    "detail": {},
+    "result": "NOT EVALUABLE (no scored targets)"
+   },
+   "verdict": "ARM NOT EVALUABLE \u2014 adequacy gate did not pass"
+  },
+  "B": {
+   "arm": "B (GSE295624, 293T, April-2023 batch)",
+   "direction": "CIC::DUX4 INTRODUCED (gain of function)",
+   "ctrl_columns": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "treat_columns": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "detection_floor": 1.0,
+   "predicted_separation_sign": -1,
+   "notes": [
+    "Independent BATCH of the same contrast from the same laboratory: independent on batch, CORRELATED on provider and cell background."
+   ],
+   "K-39-A0": {
+    "gate": "action/adequacy control",
+    "target_panel": {
+     "panel": "CIC-DUX4 canonical targets",
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": -0.6995,
+       "treat_median": 7.5091,
+       "contrast": 8.2086,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": -0.0925,
+       "treat_median": 7.8516,
+       "contrast": 7.9441,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": -1.2106,
+       "treat_median": 4.8824,
+       "contrast": 6.0929,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": -3.4938,
+       "treat_median": 5.4758,
+       "contrast": 8.9696,
+       "status": "below floor",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      }
+     ],
+     "n_scored": 0,
+     "median_contrast": null,
+     "verdict": "NOT EVALUABLE (fewer than 2 genes above floor)"
+    },
+    "detail": {},
+    "result": "NOT EVALUABLE (no scored targets)"
+   },
+   "verdict": "ARM NOT EVALUABLE \u2014 adequacy gate did not pass"
+  },
+  "C1": {
+   "arm": "C1 (GSE248116, CDS1 sarcoma line, shRNA CIC-DUX4 KD)",
+   "direction": "CIC-DUX4 REMOVED (shRNA, loss of function)",
+   "ctrl_columns": [
+    "L3_CDS1_CTRL_Rep1"
+   ],
+   "treat_columns": [
+    "L3_CDS1_CIC_DUX4_KDQ_Rep1",
+    "L3_CDS1_CIC_DUX4_KDS_Rep1"
+   ],
+   "detection_floor": 1.0,
+   "predicted_separation_sign": 1,
+   "notes": [
+    "n = 1 control vs 2 shRNAs: a DIRECTION at best, no replicate-level statistic is reachable and none is offered.",
+    "CORRELATED ON STUDY with GSE248040/GSE248117, used for chromatin on nights 6 and 9."
+   ],
+   "K-39-A0": {
+    "gate": "action/adequacy control",
+    "target_panel": {
+     "panel": "CIC-DUX4 canonical targets",
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": 10.0069,
+       "treat_median": 8.0446,
+       "contrast": -1.9622,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": 10.1056,
+       "treat_median": 7.8556,
+       "contrast": -2.2499,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": 6.2792,
+       "treat_median": 7.3878,
+       "contrast": 1.1087,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": 8.2442,
+       "treat_median": 7.5496,
+       "contrast": -0.6946,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "n_scored": 4,
+     "median_contrast": -1.3284
+    },
+    "detail": {
+     "median_contrast": -1.3284,
+     "bar": 2.0,
+     "expected_direction": "DOWN",
+     "full_sign_agreement": true
+    },
+    "result": "FAILS -> ARM NOT EVALUABLE"
+   },
+   "verdict": "ARM NOT EVALUABLE \u2014 adequacy gate did not pass"
+  },
+  "C2": {
+   "arm": "C2 (GSE248116, CDS2 sarcoma line, shRNA CIC-DUX4 KD)",
+   "direction": "CIC-DUX4 REMOVED (shRNA, loss of function)",
+   "ctrl_columns": [
+    "L4_CDS2_CTRL_Rep1"
+   ],
+   "treat_columns": [
+    "L4_CDS2_CIC_DUX4_KDQ_Rep1",
+    "L4_CDS2_CIC_DUX4_KDS_Rep1"
+   ],
+   "detection_floor": 1.0,
+   "predicted_separation_sign": 1,
+   "notes": [
+    "n = 1 control vs 2 shRNAs \u2014 direction only."
+   ],
+   "K-39-A0": {
+    "gate": "action/adequacy control",
+    "target_panel": {
+     "panel": "CIC-DUX4 canonical targets",
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": 10.5574,
+       "treat_median": 9.1419,
+       "contrast": -1.4155,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": 10.5063,
+       "treat_median": 8.9759,
+       "contrast": -1.5304,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": 7.0265,
+       "treat_median": 5.8294,
+       "contrast": -1.1971,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": 8.0955,
+       "treat_median": 6.5003,
+       "contrast": -1.5952,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "n_scored": 4,
+     "median_contrast": -1.4729
+    },
+    "detail": {
+     "median_contrast": -1.4729,
+     "bar": 2.0,
+     "expected_direction": "DOWN",
+     "full_sign_agreement": true
+    },
+    "result": "FAILS -> ARM NOT EVALUABLE"
+   },
+   "verdict": "ARM NOT EVALUABLE \u2014 adequacy gate did not pass"
+  },
+  "C3": {
+   "arm": "C3 (GSE248116, CDS2, p300 DEGRADER)",
+   "direction": "CIC-DUX4 activity removed (p300 DEGRADER, loss of function)",
+   "ctrl_columns": [
+    "CDS2_Degrader_Exp_A_control",
+    "CDS2_Degrader_Exp_B_control"
+   ],
+   "treat_columns": [
+    "CDS2_Degrader_Exp_A_100_mM",
+    "CDS2_Degrader_Exp_B_100_mM"
+   ],
+   "detection_floor": 1.0,
+   "predicted_separation_sign": 1,
+   "notes": [
+    "A DEGRADER, where nights 11 and 13 used the catalytic inhibitor iP300w \u2014 a different modality on the same node, in a different cell line.",
+    "n = 2 vs 2."
+   ],
+   "K-39-A0": {
+    "gate": "action/adequacy control",
+    "target_panel": {
+     "panel": "CIC-DUX4 canonical targets",
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": 10.773,
+       "treat_median": 9.3196,
+       "contrast": -1.4533,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": 10.7162,
+       "treat_median": 10.2738,
+       "contrast": -0.4424,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": 7.3066,
+       "treat_median": 7.2272,
+       "contrast": -0.0794,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": 7.401,
+       "treat_median": 6.5613,
+       "contrast": -0.8397,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4
+      }
+     ],
+     "n_scored": 4,
+     "median_contrast": -0.6411
+    },
+    "detail": {
+     "median_contrast": -0.6411,
+     "bar": 2.0,
+     "expected_direction": "DOWN",
+     "full_sign_agreement": false
+    },
+    "result": "FAILS -> ARM NOT EVALUABLE"
+   },
+   "verdict": "ARM NOT EVALUABLE \u2014 adequacy gate did not pass"
+  }
+ },
+ "K-39-E1": {
+  "result": "NOT EVALUABLE \u2014 a gain-of-function arm did not reach the separation statistic",
+  "A": null,
+  "B": null
+ }
+}

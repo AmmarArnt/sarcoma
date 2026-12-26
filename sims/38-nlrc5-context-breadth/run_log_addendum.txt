@@ -1,0 +1,129 @@
+
+==============================================================================
+ARM C/TDM re-read as GAIN of function  (POST-HOC)
+  ctrl=['TDM_sgScramble_1', 'TDM_sgScramble_2']
+  treat=['TDM_sgNlrc5_1', 'TDM_sgNlrc5_2']
+==============================================================================
+  G-38-C0' PASSES — activation verified  Nlrc5 4.18 -> 6.0909 (d=1.9109, sign 4/4)
+  class-I module    median=0.3612 n=5/7 full-sign=5/5
+      H2-K1   d=        - sign=-/- ABSENT FROM TABLE
+      H2-D1   d=   0.3847 sign=4/4 scored
+      B2m     d=   0.2824 sign=4/4 scored
+      Tap1    d=   0.3076 sign=4/4 scored
+      Tap2    d=   0.3612 sign=4/4 scored
+      Psmb8   d=        - sign=-/- ABSENT FROM TABLE
+      Psmb9   d=   0.8011 sign=4/4 scored
+  housekeeping      median=0.0217 n=5/5 full-sign=1/5
+      Actb    d=   0.0217 sign=3/4 scored
+      Gapdh   d=  -0.0245 sign=2/4 scored
+      Rpl13a  d=   0.0698 sign=4/4 scored
+      Tbp     d=  -0.0135 sign=2/4 scored
+      Ppia    d=   0.0287 sign=3/4 scored
+  IFN non-class-I   median=0.206 n=6/6 full-sign=0/6
+      Ifit1   d=   0.1975 sign=2/4 scored
+      Ifit3   d=   0.3787 sign=3/4 scored
+      Mx1     d=   0.2144 sign=2/4 scored
+      Oas1a   d=   0.1444 sign=3/4 scored
+      Isg15   d=   0.3892 sign=3/4 scored
+      Irf9    d=   0.1365 sign=2/4 scored
+  null: {'n_draws': 10000, 'panel_size': 5, 'n_pool': 13126, 'observed': 0.3612, 'percentile_of_observed_in_null': 99.7, 'null_median': 0.0014}
+  G-38-C1' does not fire — the module rises above the bar, i.e. NLRC5 is SUFFICIENT to raise the class-I module in this context  (module 0.3612 - hk 0.0217 = 0.3395, bar +0.3)
+  G-38-D1' does not fire — the module rises further than the IFN programme  (module 0.3612 vs IFN 0.206)
+
+==============================================================================
+ARM C/TDMa re-read as GAIN of function  (POST-HOC)
+  ctrl=['TDMa_sgScramble_1', 'TDMa_sgScramble_2']
+  treat=['TDMa_sgNlrc5_1', 'TDMa_sgNlrc5_2']
+==============================================================================
+  G-38-C0' PASSES — activation verified  Nlrc5 7.9571 -> 11.6187 (d=3.6616, sign 4/4)
+  class-I module    median=2.0861 n=5/7 full-sign=4/5
+      H2-K1   d=        - sign=-/- ABSENT FROM TABLE
+      H2-D1   d=    4.879 sign=4/4 scored
+      B2m     d=   1.4117 sign=4/4 scored
+      Tap1    d=   2.0861 sign=4/4 scored
+      Tap2    d=  -0.1952 sign=3/4 scored
+      Psmb8   d=        - sign=-/- ABSENT FROM TABLE
+      Psmb9   d=   3.5565 sign=4/4 scored
+  housekeeping      median=-0.0524 n=5/5 full-sign=3/5
+      Actb    d=  -0.2635 sign=4/4 scored
+      Gapdh   d=   0.2962 sign=4/4 scored
+      Rpl13a  d=   0.0695 sign=2/4 scored
+      Tbp     d=  -0.0524 sign=3/4 scored
+      Ppia    d=  -0.2754 sign=4/4 scored
+  IFN non-class-I   median=-1.7183 n=6/6 full-sign=6/6
+      Ifit1   d=  -1.1863 sign=4/4 scored
+      Ifit3   d=  -1.8076 sign=4/4 scored
+      Mx1     d=  -0.6367 sign=4/4 scored
+      Oas1a   d=  -3.9481 sign=4/4 scored
+      Isg15   d=   -2.065 sign=4/4 scored
+      Irf9    d=  -1.6289 sign=4/4 scored
+  null: {'n_draws': 10000, 'panel_size': 5, 'n_pool': 13262, 'observed': 2.0861, 'percentile_of_observed_in_null': 100.0, 'null_median': -0.0029}
+  G-38-C1' does not fire — the module rises above the bar, i.e. NLRC5 is SUFFICIENT to raise the class-I module in this context  (module 2.0861 - hk -0.0524 = 2.1385, bar +0.3)
+  G-38-D1' does not fire, AND IN THE STRONGEST FORM — the IFN programme moves the OPPOSITE WAY while the class-I module rises; this cannot be an interferon bystander effect  (module 2.0861 vs IFN -1.7183)
+
+==============================================================================
+ARM C/VIVO re-read as GAIN of function  (POST-HOC)
+  ctrl=['VIVO_sgScramble_1', 'VIVO_sgScramble_2', 'VIVO_sgScramble_3', 'VIVO_sgScramble_4']
+  treat=['VIVO_sgNlrc5_1', 'VIVO_sgNlrc5_2', 'VIVO_sgNlrc5_3', 'VIVO_sgNlrc5_4']
+==============================================================================
+  G-38-C0' PASSES — activation verified  Nlrc5 9.2444 -> 11.9354 (d=2.691, sign 16/16)
+  class-I module    median=2.2392 n=7/7 full-sign=7/7
+      H2-K1   d=   2.3883 sign=16/16 scored
+      H2-D1   d=   4.6968 sign=16/16 scored
+      B2m     d=   2.0145 sign=16/16 scored
+      Tap1    d=   2.1694 sign=16/16 scored
+      Tap2    d=   1.7315 sign=16/16 scored
+      Psmb8   d=   2.9039 sign=16/16 scored
+      Psmb9   d=   2.2392 sign=16/16 scored
+  housekeeping      median=-0.3623 n=5/5 full-sign=2/5
+      Actb    d=  -0.0642 sign=10/16 scored
+      Gapdh   d=  -0.3654 sign=15/16 scored
+      Rpl13a  d=  -0.6592 sign=16/16 scored
+      Tbp     d=   0.1084 sign=11/16 scored
+      Ppia    d=  -0.3623 sign=16/16 scored
+  IFN non-class-I   median=1.0651 n=6/6 full-sign=1/6
+      Ifit1   d=   0.1589 sign=10/16 scored
+      Ifit3   d=   1.2719 sign=13/16 scored
+      Mx1     d=   1.1961 sign=14/16 scored
+      Oas1a   d=   0.9515 sign=16/16 scored
+      Isg15   d=   1.1787 sign=13/16 scored
+      Irf9    d=   0.3838 sign=15/16 scored
+  null: {'n_draws': 10000, 'panel_size': 7, 'n_pool': 14862, 'observed': 2.2392, 'percentile_of_observed_in_null': 100.0, 'null_median': 0.0093}
+  G-38-C1' does not fire — the module rises above the bar, i.e. NLRC5 is SUFFICIENT to raise the class-I module in this context  (module 2.2392 - hk -0.3623 = 2.6015, bar +0.3)
+  G-38-D1' does not fire — the module rises further than the IFN programme  (module 2.2392 vs IFN 1.0651)
+  G-38-E1 FIRES — immune content moves further than the module; this arm is CONFOUNDED BY COMPOSITION and is excluded from any claim (immune 2.4815 vs module 2.2392)
+
+SUMMARY
+{
+ "TDM": {
+  "Nlrc5": 1.9109,
+  "module": 0.3612,
+  "housekeeping": 0.0217,
+  "ifn_non_classI": 0.206,
+  "module_null_percentile": 99.7,
+  "G-38-C1'": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 i",
+  "G-38-D1'": "does not fire \u2014 the module rises further than the IFN progra"
+ },
+ "TDMa": {
+  "Nlrc5": 3.6616,
+  "module": 2.0861,
+  "housekeeping": -0.0524,
+  "ifn_non_classI": -1.7183,
+  "module_null_percentile": 100.0,
+  "G-38-C1'": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 i",
+  "G-38-D1'": "does not fire, AND IN THE STRONGEST FORM \u2014 the IFN programme"
+ },
+ "VIVO": {
+  "Nlrc5": 2.691,
+  "module": 2.2392,
+  "housekeeping": -0.3623,
+  "ifn_non_classI": 1.0651,
+  "module_null_percentile": 100.0,
+  "G-38-C1'": "does not fire \u2014 the module rises above the bar, i.e. NLRC5 i",
+  "G-38-D1'": "does not fire \u2014 the module rises further than the IFN progra"
+ }
+}
+
+POST-HOC. Sim 36 (night 13) showed the class-I module FALLS when NLRC5 is knocked down in an IFN-induced human beta-cell. These three arms show the module RISES when Nlrc5 is activated in a mouse melanoma. Together that is necessity and sufficiency in two directions, two species and three cell contexts — but the sufficiency half is POST-HOC here, the in-vivo arm is composition-confounded (G-38-E1 fired), and NONE of it is a sarcoma cell.
+
+wrote sim38_addendum_verdict.json

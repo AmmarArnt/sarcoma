@@ -90,6 +90,39 @@ in scope and should be ingested rather than pattern-matched to this exclusion.
 
 ---
 
+## Night 14 — 2026-12-26 (second run of the day): archive.org scan, 18 hits, all 18 dropped
+
+**Verdict: EXCLUDE, all 18. SEVENTH consecutive night with nothing ingested.**
+
+| Field | Value |
+|---|---|
+| Scan | archive.org advanced search, items mentioning sarcoma added **2026-12-25 → 2026-12-26** |
+| Hits | **18** |
+| What they are | The same bulk machine-written **"Second Medical Opinion (2027)"** patient-guide series as nights 8–13 — bladder sarcoma, Kaposi sarcoma, extraosseous Ewing sarcoma, in English and Spanish, several near-identical copies of each |
+| Ingested | **0** |
+| Grounds | Both night-7 grounds, unchanged and either sufficient alone: **(1) no research content** — no data, no method, no citable primary source, no verifiable identifier; **(2) `SCOPE.md` boundary 5 — no second opinion** (ADR-0028). The series' own framing is the thing the boundary forbids |
+
+**The channel observation is repeated because it is the useful part, not because it is new: this is a
+property of the input channel, not of the field.** A 24-hour archive.org window keyed on the word
+"sarcoma" is dominated by bulk-generated patient guides, and that says nothing about whether real work
+was published in the same window. **It does not justify skipping the scan**, which costs little and is
+the only external-input channel this lane has.
+
+**The standing night-7 note still holds and is not weakened:** genuine **extraosseous Ewing sarcoma**
+literature is on-topic under Era-B weighting (`CASE-BASELINE.md` §5a). Tonight's batch again contains an
+extraosseous-Ewing *title*, and it is excluded for being a machine-written patient guide, **not for its
+topic. Do not pattern-match a real paper to this exclusion.**
+
+Night 14 therefore ran **entirely from `handoff/HANDOFF.md` and `simulation-output/leads-register.md`**,
+and its literature contact was **outbound and query-driven**: live SigCom LINCS metadata queries
+(`sims/38-nlrc5-context-breadth/provenance.json`), a 4-query live GEO sweep
+(`sims/39-d1-loading-split-gain-of-function/searches.json`), live NCBI E-utilities, live openFDA and
+live ClinicalTrials.gov v2. **Both `[VERIFY]` PMIDs night 13 surfaced were read against live sources
+tonight** — **41383594** cleared in full from PMC (and found to be an **osteosarcoma-only mini-review**,
+not on-lineage) and **40820374** cleared **at abstract level only**, its full text returning **HTTP 403 at
+both the DOI and the publisher** with no open copy in Europe PMC.
+
+---
 ## Night 13 — 2026-12-26: archive.org scan, 18 hits, all 18 dropped
 
 **Verdict: EXCLUDE, all 18. Sixth consecutive night with nothing ingested.**
