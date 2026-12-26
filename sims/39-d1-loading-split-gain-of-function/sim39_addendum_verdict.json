@@ -1,0 +1,1801 @@
+{
+ "sim": 39,
+ "addendum": "amended adequacy gate + post-hoc arm-C description",
+ "night": 14,
+ "date": "2026-12-26",
+ "seed": 20261226,
+ "amendment_declared_before_run": "K-39-A0 as written applied the detection floor to the CONTROL group for the CIC-DUX4 target panel, which in a GAIN-of-function arm is the group where those genes are supposed to be absent. The as-written verdict is kept. K-39-A0' applies the floor to the TREATED group for gain-of-function arms only; bar and all downstream thresholds UNCHANGED. Arm C is NOT rescued and its bar was NOT re-cut.",
+ "arms": {
+  "A": {
+   "arm": "ARM A \u2014 GSE295623, 293T, May-2024 batch",
+   "direction": "CIC::DUX4 INTRODUCED (gain of function)",
+   "ctrl_columns": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "treat_columns": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "detection_floor": 1.0,
+   "predicted_separation_sign": -1,
+   "notes": [
+    "293T = human embryonic kidney, NOT a sarcoma cell: P4 on the Directness ladder.",
+    "Provider logCPM; the provider's own pseudocount is unknown to this script."
+   ],
+   "K-39-A0_as_written": {
+    "floor_applied_to": "control group",
+    "targets": [
+     {
+      "gene": "ETV4",
+      "ctrl_median": -1.2608,
+      "treat_median": 7.9007,
+      "contrast": 9.1615,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": -1.2608,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "ETV5",
+      "ctrl_median": 0.0745,
+      "treat_median": 8.4225,
+      "contrast": 8.3479,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": 0.0745,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "DUSP6",
+      "ctrl_median": -0.159,
+      "treat_median": 5.2741,
+      "contrast": 5.4331,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": -0.159,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "SPRY4",
+      "ctrl_median": -3.1983,
+      "treat_median": 6.134,
+      "contrast": 9.3323,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": -3.1983,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     }
+    ],
+    "median_contrast": null,
+    "n_scored": 0,
+    "result": "NOT EVALUABLE BY CONSTRUCTION in a gain-of-function arm"
+   },
+   "K-39-A0_amended": {
+    "floor_applied_to": "treated group",
+    "bar": 2.0,
+    "expected_direction": "UP",
+    "targets": [
+     {
+      "gene": "ETV4",
+      "ctrl_median": -1.2608,
+      "treat_median": 7.9007,
+      "contrast": 9.1615,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 7.9007,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "ETV5",
+      "ctrl_median": 0.0745,
+      "treat_median": 8.4225,
+      "contrast": 8.3479,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 8.4225,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "DUSP6",
+      "ctrl_median": -0.159,
+      "treat_median": 5.2741,
+      "contrast": 5.4331,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 5.2741,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "SPRY4",
+      "ctrl_median": -3.1983,
+      "treat_median": 6.134,
+      "contrast": 9.3323,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 6.134,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     }
+    ],
+    "median_contrast": 8.7547,
+    "n_scored": 4,
+    "full_sign_agreement": true,
+    "result": "PASSES"
+   },
+   "raw": {
+    "loading": {
+     "genes": [
+      {
+       "gene": "TAP1",
+       "ctrl_median": 4.7782,
+       "treat_median": 4.577,
+       "contrast": -0.2011,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 4.7782,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "TAP2",
+       "ctrl_median": 5.1438,
+       "treat_median": 5.0868,
+       "contrast": -0.057,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.1438,
+       "status": "scored",
+       "sign_agreement": 6,
+       "n_pairs": 9
+      },
+      {
+       "gene": "PSMB8",
+       "status": "ABSENT FROM TABLE"
+      },
+      {
+       "gene": "PSMB9",
+       "ctrl_median": -0.1209,
+       "treat_median": 0.1126,
+       "contrast": 0.2336,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": -0.1209,
+       "status": "below floor",
+       "sign_agreement": 6,
+       "n_pairs": 9
+      },
+      {
+       "gene": "B2M",
+       "ctrl_median": 7.1496,
+       "treat_median": 7.1363,
+       "contrast": -0.0133,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.1496,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 9
+      },
+      {
+       "gene": "HLA-E",
+       "ctrl_median": 6.0189,
+       "treat_median": 5.8262,
+       "contrast": -0.1927,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.0189,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      }
+     ],
+     "median_contrast": -0.1249,
+     "n_scored": 4,
+     "verdict": null
+    },
+    "heavy": {
+     "genes": [
+      {
+       "gene": "HLA-A",
+       "ctrl_median": 7.1222,
+       "treat_median": 7.0866,
+       "contrast": -0.0355,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.1222,
+       "status": "scored",
+       "sign_agreement": 7,
+       "n_pairs": 9
+      },
+      {
+       "gene": "HLA-B",
+       "ctrl_median": 6.5028,
+       "treat_median": 6.4149,
+       "contrast": -0.0879,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.5028,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "HLA-C",
+       "ctrl_median": 7.6031,
+       "treat_median": 7.5852,
+       "contrast": -0.018,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.6031,
+       "status": "scored",
+       "sign_agreement": 6,
+       "n_pairs": 9
+      }
+     ],
+     "median_contrast": -0.0355,
+     "n_scored": 3,
+     "verdict": null
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "ACTB",
+       "ctrl_median": 11.0788,
+       "treat_median": 11.2349,
+       "contrast": 0.1561,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.0788,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "GAPDH",
+       "ctrl_median": 11.1022,
+       "treat_median": 11.165,
+       "contrast": 0.0628,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.1022,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "RPL13A",
+       "ctrl_median": 10.1902,
+       "treat_median": 10.2733,
+       "contrast": 0.0831,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.1902,
+       "status": "scored",
+       "sign_agreement": 8,
+       "n_pairs": 9
+      },
+      {
+       "gene": "TBP",
+       "ctrl_median": 5.7848,
+       "treat_median": 6.0007,
+       "contrast": 0.216,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.7848,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "PPIA",
+       "ctrl_median": 10.1332,
+       "treat_median": 10.1246,
+       "contrast": -0.0087,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.1332,
+       "status": "scored",
+       "sign_agreement": 6,
+       "n_pairs": 9
+      }
+     ],
+     "median_contrast": 0.0831,
+     "n_scored": 5,
+     "verdict": null
+    }
+   },
+   "K-39-D1": {
+    "housekeeping_median": 0.0831,
+    "bar": 1.0,
+    "result": "does not fire"
+   },
+   "rank": {
+    "n_genes_above_floor": 12789,
+    "panels": {
+     "loading": {
+      "per_gene": {
+       "TAP1": {
+        "within_decile_percentile": 21.66,
+        "decile": 4,
+        "ctrl_median": 4.7782,
+        "contrast": -0.2011
+       },
+       "TAP2": {
+        "within_decile_percentile": 50.12,
+        "decile": 4,
+        "ctrl_median": 5.1438,
+        "contrast": -0.057
+       },
+       "PSMB8": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "PSMB9": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "B2M": {
+        "within_decile_percentile": 49.02,
+        "decile": 8,
+        "ctrl_median": 7.1496,
+        "contrast": -0.0133
+       },
+       "HLA-E": {
+        "within_decile_percentile": 16.81,
+        "decile": 6,
+        "ctrl_median": 6.0189,
+        "contrast": -0.1927
+       }
+      },
+      "n_scored": 4,
+      "median_within_decile_percentile": 35.34,
+      "verdict": null
+     },
+     "heavy": {
+      "per_gene": {
+       "HLA-A": {
+        "within_decile_percentile": 41.91,
+        "decile": 8,
+        "ctrl_median": 7.1222,
+        "contrast": -0.0355
+       },
+       "HLA-B": {
+        "within_decile_percentile": 33.07,
+        "decile": 7,
+        "ctrl_median": 6.5028,
+        "contrast": -0.0879
+       },
+       "HLA-C": {
+        "within_decile_percentile": 34.87,
+        "decile": 9,
+        "ctrl_median": 7.6031,
+        "contrast": -0.018
+       }
+      },
+      "n_scored": 3,
+      "median_within_decile_percentile": 34.87,
+      "verdict": null
+     },
+     "housekeeping": {
+      "per_gene": {
+       "ACTB": {
+        "within_decile_percentile": 87.49,
+        "decile": 9,
+        "ctrl_median": 11.0788,
+        "contrast": 0.1561
+       },
+       "GAPDH": {
+        "within_decile_percentile": 64.58,
+        "decile": 9,
+        "ctrl_median": 11.1022,
+        "contrast": 0.0628
+       },
+       "RPL13A": {
+        "within_decile_percentile": 71.31,
+        "decile": 9,
+        "ctrl_median": 10.1902,
+        "contrast": 0.0831
+       },
+       "TBP": {
+        "within_decile_percentile": 89.13,
+        "decile": 6,
+        "ctrl_median": 5.7848,
+        "contrast": 0.216
+       },
+       "PPIA": {
+        "within_decile_percentile": 38.47,
+        "decile": 9,
+        "ctrl_median": 10.1332,
+        "contrast": -0.0087
+       }
+      },
+      "n_scored": 5,
+      "median_within_decile_percentile": 71.31,
+      "verdict": null
+     }
+    },
+    "null": {
+     "loading": {
+      "n_draws": 10000,
+      "panel_size": 4,
+      "observed": 35.34,
+      "percentile_of_observed_in_null": 22.71,
+      "null_median": 50.1
+     },
+     "heavy": {
+      "n_draws": 10000,
+      "panel_size": 3,
+      "observed": 34.87,
+      "percentile_of_observed_in_null": 27.51,
+      "null_median": 50.27
+     }
+    }
+   },
+   "K-39-B1": {
+    "loading_pct": 35.34,
+    "heavy_pct": 34.87,
+    "separation": 0.47,
+    "bar": 20.0,
+    "predicted_sign": -1,
+    "result": "FIRES \u2014 the split is not reproduced in this arm"
+   },
+   "K-39-C1": {
+    "inconsistent_panels": [],
+    "result": "does not fire"
+   }
+  },
+  "B": {
+   "arm": "ARM B \u2014 GSE295624, 293T, April-2023 batch",
+   "direction": "CIC::DUX4 INTRODUCED (gain of function)",
+   "ctrl_columns": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "treat_columns": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "detection_floor": 1.0,
+   "predicted_separation_sign": -1,
+   "notes": [
+    "Independent BATCH, same laboratory: independent on batch, CORRELATED on provider and cell background."
+   ],
+   "K-39-A0_as_written": {
+    "floor_applied_to": "control group",
+    "targets": [
+     {
+      "gene": "ETV4",
+      "ctrl_median": -0.6995,
+      "treat_median": 7.5091,
+      "contrast": 8.2086,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": -0.6995,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "ETV5",
+      "ctrl_median": -0.0925,
+      "treat_median": 7.8516,
+      "contrast": 7.9441,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": -0.0925,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "DUSP6",
+      "ctrl_median": -1.2106,
+      "treat_median": 4.8824,
+      "contrast": 6.0929,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": -1.2106,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "SPRY4",
+      "ctrl_median": -3.4938,
+      "treat_median": 5.4758,
+      "contrast": 8.9696,
+      "floor_anchor_group": "control",
+      "floor_anchor_value": -3.4938,
+      "status": "below floor",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     }
+    ],
+    "median_contrast": null,
+    "n_scored": 0,
+    "result": "NOT EVALUABLE BY CONSTRUCTION in a gain-of-function arm"
+   },
+   "K-39-A0_amended": {
+    "floor_applied_to": "treated group",
+    "bar": 2.0,
+    "expected_direction": "UP",
+    "targets": [
+     {
+      "gene": "ETV4",
+      "ctrl_median": -0.6995,
+      "treat_median": 7.5091,
+      "contrast": 8.2086,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 7.5091,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "ETV5",
+      "ctrl_median": -0.0925,
+      "treat_median": 7.8516,
+      "contrast": 7.9441,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 7.8516,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "DUSP6",
+      "ctrl_median": -1.2106,
+      "treat_median": 4.8824,
+      "contrast": 6.0929,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 4.8824,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     },
+     {
+      "gene": "SPRY4",
+      "ctrl_median": -3.4938,
+      "treat_median": 5.4758,
+      "contrast": 8.9696,
+      "floor_anchor_group": "treated",
+      "floor_anchor_value": 5.4758,
+      "status": "scored",
+      "sign_agreement": 9,
+      "n_pairs": 9
+     }
+    ],
+    "median_contrast": 8.0763,
+    "n_scored": 4,
+    "full_sign_agreement": true,
+    "result": "PASSES"
+   },
+   "raw": {
+    "loading": {
+     "genes": [
+      {
+       "gene": "TAP1",
+       "ctrl_median": 5.0887,
+       "treat_median": 4.8569,
+       "contrast": -0.2318,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.0887,
+       "status": "scored",
+       "sign_agreement": 7,
+       "n_pairs": 9
+      },
+      {
+       "gene": "TAP2",
+       "ctrl_median": 5.1501,
+       "treat_median": 5.1399,
+       "contrast": -0.0103,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.1501,
+       "status": "scored",
+       "sign_agreement": 6,
+       "n_pairs": 9
+      },
+      {
+       "gene": "PSMB8",
+       "status": "ABSENT FROM TABLE"
+      },
+      {
+       "gene": "PSMB9",
+       "ctrl_median": -0.3771,
+       "treat_median": -0.7744,
+       "contrast": -0.3973,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": -0.3771,
+       "status": "below floor",
+       "sign_agreement": 5,
+       "n_pairs": 9
+      },
+      {
+       "gene": "B2M",
+       "ctrl_median": 7.1036,
+       "treat_median": 7.1067,
+       "contrast": 0.0032,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.1036,
+       "status": "scored",
+       "sign_agreement": 5,
+       "n_pairs": 9
+      },
+      {
+       "gene": "HLA-E",
+       "ctrl_median": 6.2257,
+       "treat_median": 6.0737,
+       "contrast": -0.1521,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.2257,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      }
+     ],
+     "median_contrast": -0.0812,
+     "n_scored": 4,
+     "verdict": null
+    },
+    "heavy": {
+     "genes": [
+      {
+       "gene": "HLA-A",
+       "ctrl_median": 7.5209,
+       "treat_median": 7.3802,
+       "contrast": -0.1407,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.5209,
+       "status": "scored",
+       "sign_agreement": 8,
+       "n_pairs": 9
+      },
+      {
+       "gene": "HLA-B",
+       "ctrl_median": 6.8251,
+       "treat_median": 6.6397,
+       "contrast": -0.1854,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.8251,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "HLA-C",
+       "ctrl_median": 8.2043,
+       "treat_median": 8.0746,
+       "contrast": -0.1297,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 8.2043,
+       "status": "scored",
+       "sign_agreement": 8,
+       "n_pairs": 9
+      }
+     ],
+     "median_contrast": -0.1407,
+     "n_scored": 3,
+     "verdict": null
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "ACTB",
+       "ctrl_median": 11.4125,
+       "treat_median": 11.4756,
+       "contrast": 0.063,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.4125,
+       "status": "scored",
+       "sign_agreement": 7,
+       "n_pairs": 9
+      },
+      {
+       "gene": "GAPDH",
+       "ctrl_median": 11.4673,
+       "treat_median": 11.3093,
+       "contrast": -0.158,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.4673,
+       "status": "scored",
+       "sign_agreement": 9,
+       "n_pairs": 9
+      },
+      {
+       "gene": "RPL13A",
+       "ctrl_median": 10.2963,
+       "treat_median": 10.2074,
+       "contrast": -0.0889,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.2963,
+       "status": "scored",
+       "sign_agreement": 6,
+       "n_pairs": 9
+      },
+      {
+       "gene": "TBP",
+       "ctrl_median": 5.2748,
+       "treat_median": 5.6134,
+       "contrast": 0.3387,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.2748,
+       "status": "scored",
+       "sign_agreement": 8,
+       "n_pairs": 9
+      },
+      {
+       "gene": "PPIA",
+       "ctrl_median": 10.3479,
+       "treat_median": 10.2604,
+       "contrast": -0.0875,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.3479,
+       "status": "scored",
+       "sign_agreement": 8,
+       "n_pairs": 9
+      }
+     ],
+     "median_contrast": -0.0875,
+     "n_scored": 5,
+     "verdict": null
+    }
+   },
+   "K-39-D1": {
+    "housekeeping_median": -0.0875,
+    "bar": 1.0,
+    "result": "does not fire"
+   },
+   "rank": {
+    "n_genes_above_floor": 12670,
+    "panels": {
+     "loading": {
+      "per_gene": {
+       "TAP1": {
+        "within_decile_percentile": 10.66,
+        "decile": 4,
+        "ctrl_median": 5.0887,
+        "contrast": -0.2318
+       },
+       "TAP2": {
+        "within_decile_percentile": 52.09,
+        "decile": 5,
+        "ctrl_median": 5.1501,
+        "contrast": -0.0103
+       },
+       "PSMB8": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "PSMB9": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "B2M": {
+        "within_decile_percentile": 62.51,
+        "decile": 8,
+        "ctrl_median": 7.1036,
+        "contrast": 0.0032
+       },
+       "HLA-E": {
+        "within_decile_percentile": 15.07,
+        "decile": 7,
+        "ctrl_median": 6.2257,
+        "contrast": -0.1521
+       }
+      },
+      "n_scored": 4,
+      "median_within_decile_percentile": 33.58,
+      "verdict": null
+     },
+     "heavy": {
+      "per_gene": {
+       "HLA-A": {
+        "within_decile_percentile": 13.02,
+        "decile": 9,
+        "ctrl_median": 7.5209,
+        "contrast": -0.1407
+       },
+       "HLA-B": {
+        "within_decile_percentile": 8.37,
+        "decile": 8,
+        "ctrl_median": 6.8251,
+        "contrast": -0.1854
+       },
+       "HLA-C": {
+        "within_decile_percentile": 16.18,
+        "decile": 9,
+        "ctrl_median": 8.2043,
+        "contrast": -0.1297
+       }
+      },
+      "n_scored": 3,
+      "median_within_decile_percentile": 13.02,
+      "verdict": null
+     },
+     "housekeeping": {
+      "per_gene": {
+       "ACTB": {
+        "within_decile_percentile": 85.08,
+        "decile": 9,
+        "ctrl_median": 11.4125,
+        "contrast": 0.063
+       },
+       "GAPDH": {
+        "within_decile_percentile": 9.87,
+        "decile": 9,
+        "ctrl_median": 11.4673,
+        "contrast": -0.158
+       },
+       "RPL13A": {
+        "within_decile_percentile": 29.91,
+        "decile": 9,
+        "ctrl_median": 10.2963,
+        "contrast": -0.0889
+       },
+       "TBP": {
+        "within_decile_percentile": 94.79,
+        "decile": 5,
+        "ctrl_median": 5.2748,
+        "contrast": 0.3387
+       },
+       "PPIA": {
+        "within_decile_percentile": 30.78,
+        "decile": 9,
+        "ctrl_median": 10.3479,
+        "contrast": -0.0875
+       }
+      },
+      "n_scored": 5,
+      "median_within_decile_percentile": 30.78,
+      "verdict": null
+     }
+    },
+    "null": {
+     "loading": {
+      "n_draws": 10000,
+      "panel_size": 4,
+      "observed": 33.58,
+      "percentile_of_observed_in_null": 20.54,
+      "null_median": 50.28
+     },
+     "heavy": {
+      "n_draws": 10000,
+      "panel_size": 3,
+      "observed": 13.02,
+      "percentile_of_observed_in_null": 4.56,
+      "null_median": 49.72
+     }
+    }
+   },
+   "K-39-B1": {
+    "loading_pct": 33.58,
+    "heavy_pct": 13.02,
+    "separation": 20.56,
+    "bar": 20.0,
+    "predicted_sign": -1,
+    "result": "FIRES \u2014 the split is not reproduced in this arm"
+   },
+   "K-39-C1": {
+    "inconsistent_panels": [],
+    "result": "does not fire"
+   }
+  },
+  "C1": {
+   "arm": "ARM C1 \u2014 GSE248116, CDS1, shRNA CIC-DUX4 KD",
+   "status": "NOT EVALUABLE at the declared bar \u2014 POST-HOC DESCRIPTIVE ONLY, not a result, not a night on any lead",
+   "post_hoc": true,
+   "pre_registered": false,
+   "notes": [
+    "n = 1 control vs 2 shRNAs; no replicate-level statistic is reachable.",
+    "CORRELATED ON STUDY with GSE248040/GSE248117 (nights 6, 9 \u2014 chromatin)."
+   ],
+   "panels": {
+    "targets": {
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": 10.0069,
+       "treat_median": 8.0446,
+       "contrast": -1.9622,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.0069,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": 10.1056,
+       "treat_median": 7.8556,
+       "contrast": -2.2499,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.1056,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": 6.2792,
+       "treat_median": 7.3878,
+       "contrast": 1.1087,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.2792,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": 8.2442,
+       "treat_median": 7.5496,
+       "contrast": -0.6946,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 8.2442,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": -1.3284,
+     "n_scored": 4
+    },
+    "loading": {
+     "genes": [
+      {
+       "gene": "TAP1",
+       "ctrl_median": 6.5526,
+       "treat_median": 6.2287,
+       "contrast": -0.3239,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.5526,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "TAP2",
+       "ctrl_median": 5.7651,
+       "treat_median": 5.0962,
+       "contrast": -0.6689,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.7651,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "PSMB8",
+       "ctrl_median": 2.7387,
+       "treat_median": 3.1671,
+       "contrast": 0.4284,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 2.7387,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "PSMB9",
+       "ctrl_median": 2.5483,
+       "treat_median": 2.5302,
+       "contrast": -0.0181,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 2.5483,
+       "status": "scored",
+       "sign_agreement": 1,
+       "n_pairs": 2
+      },
+      {
+       "gene": "B2M",
+       "ctrl_median": 8.0444,
+       "treat_median": 8.8854,
+       "contrast": 0.841,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 8.0444,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "HLA-E",
+       "ctrl_median": 8.2112,
+       "treat_median": 8.1428,
+       "contrast": -0.0684,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 8.2112,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": -0.0433,
+     "n_scored": 6
+    },
+    "heavy": {
+     "genes": [
+      {
+       "gene": "HLA-A",
+       "ctrl_median": 4.402,
+       "treat_median": 4.91,
+       "contrast": 0.5081,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 4.402,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "HLA-B",
+       "ctrl_median": 5.3881,
+       "treat_median": 6.4433,
+       "contrast": 1.0552,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.3881,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "HLA-C",
+       "ctrl_median": 3.1666,
+       "treat_median": 4.0611,
+       "contrast": 0.8945,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 3.1666,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": 0.8945,
+     "n_scored": 3
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "ACTB",
+       "ctrl_median": 11.8671,
+       "treat_median": 11.1669,
+       "contrast": -0.7002,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.8671,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "GAPDH",
+       "ctrl_median": 11.5448,
+       "treat_median": 10.3606,
+       "contrast": -1.1842,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.5448,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "RPL13A",
+       "ctrl_median": 10.8038,
+       "treat_median": 10.6223,
+       "contrast": -0.1816,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.8038,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "TBP",
+       "ctrl_median": 4.5979,
+       "treat_median": 4.3848,
+       "contrast": -0.213,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 4.5979,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "PPIA",
+       "ctrl_median": 10.3876,
+       "treat_median": 8.7775,
+       "contrast": -1.61,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.3876,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": -0.7002,
+     "n_scored": 5
+    }
+   },
+   "rank": {
+    "n_genes_above_floor": 14171,
+    "panels": {
+     "loading": {
+      "per_gene": {
+       "TAP1": {
+        "within_decile_percentile": 38.96,
+        "decile": 8,
+        "ctrl_median": 6.5526,
+        "contrast": -0.3239
+       },
+       "TAP2": {
+        "within_decile_percentile": 14.04,
+        "decile": 7,
+        "ctrl_median": 5.7651,
+        "contrast": -0.6689
+       },
+       "PSMB8": {
+        "within_decile_percentile": 72.62,
+        "decile": 2,
+        "ctrl_median": 2.7387,
+        "contrast": 0.4284
+       },
+       "PSMB9": {
+        "within_decile_percentile": 46.79,
+        "decile": 2,
+        "ctrl_median": 2.5483,
+        "contrast": -0.0181
+       },
+       "B2M": {
+        "within_decile_percentile": 96.61,
+        "decile": 9,
+        "ctrl_median": 8.0444,
+        "contrast": 0.841
+       },
+       "HLA-E": {
+        "within_decile_percentile": 65.98,
+        "decile": 9,
+        "ctrl_median": 8.2112,
+        "contrast": -0.0684
+       }
+      },
+      "n_scored": 6,
+      "median_within_decile_percentile": 56.39
+     },
+     "heavy": {
+      "per_gene": {
+       "HLA-A": {
+        "within_decile_percentile": 81.65,
+        "decile": 4,
+        "ctrl_median": 4.402,
+        "contrast": 0.5081
+       },
+       "HLA-B": {
+        "within_decile_percentile": 95.91,
+        "decile": 6,
+        "ctrl_median": 5.3881,
+        "contrast": 1.0552
+       },
+       "HLA-C": {
+        "within_decile_percentile": 87.58,
+        "decile": 2,
+        "ctrl_median": 3.1666,
+        "contrast": 0.8945
+       }
+      },
+      "n_scored": 3,
+      "median_within_decile_percentile": 87.58
+     }
+    }
+   },
+   "separation_if_it_had_been_evaluable": -31.19
+  },
+  "C2": {
+   "arm": "ARM C2 \u2014 GSE248116, CDS2, shRNA CIC-DUX4 KD",
+   "status": "NOT EVALUABLE at the declared bar \u2014 POST-HOC DESCRIPTIVE ONLY, not a result, not a night on any lead",
+   "post_hoc": true,
+   "pre_registered": false,
+   "notes": [
+    "n = 1 control vs 2 shRNAs."
+   ],
+   "panels": {
+    "targets": {
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": 10.5574,
+       "treat_median": 9.1419,
+       "contrast": -1.4155,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.5574,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": 10.5063,
+       "treat_median": 8.9759,
+       "contrast": -1.5304,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.5063,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": 7.0265,
+       "treat_median": 5.8294,
+       "contrast": -1.1971,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.0265,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": 8.0955,
+       "treat_median": 6.5003,
+       "contrast": -1.5952,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 8.0955,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": -1.4729,
+     "n_scored": 4
+    },
+    "loading": {
+     "genes": [
+      {
+       "gene": "TAP1",
+       "ctrl_median": 1.7589,
+       "treat_median": 2.5969,
+       "contrast": 0.8379,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 1.7589,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "TAP2",
+       "ctrl_median": 3.7656,
+       "treat_median": 3.6548,
+       "contrast": -0.1109,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 3.7656,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "PSMB8",
+       "ctrl_median": 1.0146,
+       "treat_median": 1.9013,
+       "contrast": 0.8867,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 1.0146,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "PSMB9",
+       "ctrl_median": 0.3278,
+       "treat_median": 0.4614,
+       "contrast": 0.1336,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 0.3278,
+       "status": "below floor",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "B2M",
+       "ctrl_median": 6.9684,
+       "treat_median": 7.3311,
+       "contrast": 0.3627,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.9684,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "HLA-E",
+       "ctrl_median": 6.7026,
+       "treat_median": 7.0476,
+       "contrast": 0.345,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 6.7026,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": 0.3627,
+     "n_scored": 5
+    },
+    "heavy": {
+     "genes": [
+      {
+       "gene": "HLA-A",
+       "ctrl_median": 1.5245,
+       "treat_median": 1.9339,
+       "contrast": 0.4094,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 1.5245,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "HLA-B",
+       "ctrl_median": 0.5037,
+       "treat_median": 0.9797,
+       "contrast": 0.476,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 0.5037,
+       "status": "below floor",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "HLA-C",
+       "ctrl_median": 0.3213,
+       "treat_median": 0.214,
+       "contrast": -0.1073,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 0.3213,
+       "status": "below floor",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": 0.4094,
+     "n_scored": 1
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "ACTB",
+       "ctrl_median": 11.6511,
+       "treat_median": 11.5593,
+       "contrast": -0.0918,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.6511,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "GAPDH",
+       "ctrl_median": 10.9963,
+       "treat_median": 10.3567,
+       "contrast": -0.6396,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.9963,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "RPL13A",
+       "ctrl_median": 10.4947,
+       "treat_median": 10.3369,
+       "contrast": -0.1578,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.4947,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "TBP",
+       "ctrl_median": 4.8584,
+       "treat_median": 4.7445,
+       "contrast": -0.1139,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 4.8584,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      },
+      {
+       "gene": "PPIA",
+       "ctrl_median": 10.0439,
+       "treat_median": 8.9797,
+       "contrast": -1.0642,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.0439,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 2
+      }
+     ],
+     "median_contrast": -0.1578,
+     "n_scored": 5
+    }
+   },
+   "rank": {
+    "n_genes_above_floor": 14676,
+    "panels": {
+     "loading": {
+      "per_gene": {
+       "TAP1": {
+        "within_decile_percentile": 83.79,
+        "decile": 1,
+        "ctrl_median": 1.7589,
+        "contrast": 0.8379
+       },
+       "TAP2": {
+        "within_decile_percentile": 31.81,
+        "decile": 3,
+        "ctrl_median": 3.7656,
+        "contrast": -0.1109
+       },
+       "PSMB8": {
+        "within_decile_percentile": 87.06,
+        "decile": 0,
+        "ctrl_median": 1.0146,
+        "contrast": 0.8867
+       },
+       "PSMB9": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "B2M": {
+        "within_decile_percentile": 83.71,
+        "decile": 8,
+        "ctrl_median": 6.9684,
+        "contrast": 0.3627
+       },
+       "HLA-E": {
+        "within_decile_percentile": 82.96,
+        "decile": 8,
+        "ctrl_median": 6.7026,
+        "contrast": 0.345
+       }
+      },
+      "n_scored": 5,
+      "median_within_decile_percentile": 83.71
+     },
+     "heavy": {
+      "per_gene": {
+       "HLA-A": {
+        "within_decile_percentile": 69.14,
+        "decile": 0,
+        "ctrl_median": 1.5245,
+        "contrast": 0.4094
+       },
+       "HLA-B": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "HLA-C": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       }
+      },
+      "n_scored": 1,
+      "median_within_decile_percentile": 69.14
+     }
+    }
+   },
+   "separation_if_it_had_been_evaluable": 14.57
+  },
+  "C3": {
+   "arm": "ARM C3 \u2014 GSE248116, CDS2, p300 DEGRADER",
+   "status": "NOT EVALUABLE at the declared bar \u2014 POST-HOC DESCRIPTIVE ONLY, not a result, not a night on any lead",
+   "post_hoc": true,
+   "pre_registered": false,
+   "notes": [
+    "A DEGRADER; nights 11/13 used the catalytic inhibitor iP300w. n = 2 vs 2."
+   ],
+   "panels": {
+    "targets": {
+     "genes": [
+      {
+       "gene": "ETV4",
+       "ctrl_median": 10.773,
+       "treat_median": 9.3196,
+       "contrast": -1.4533,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.773,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "ETV5",
+       "ctrl_median": 10.7162,
+       "treat_median": 10.2738,
+       "contrast": -0.4424,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.7162,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "DUSP6",
+       "ctrl_median": 7.3066,
+       "treat_median": 7.2272,
+       "contrast": -0.0794,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.3066,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      },
+      {
+       "gene": "SPRY4",
+       "ctrl_median": 7.401,
+       "treat_median": 6.5613,
+       "contrast": -0.8397,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.401,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4
+      }
+     ],
+     "median_contrast": -0.6411,
+     "n_scored": 4
+    },
+    "loading": {
+     "genes": [
+      {
+       "gene": "TAP1",
+       "ctrl_median": 1.887,
+       "treat_median": 3.9467,
+       "contrast": 2.0596,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 1.887,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "TAP2",
+       "ctrl_median": 4.3133,
+       "treat_median": 4.2751,
+       "contrast": -0.0382,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 4.3133,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      },
+      {
+       "gene": "PSMB8",
+       "ctrl_median": 0.5841,
+       "treat_median": 1.1939,
+       "contrast": 0.6098,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 0.5841,
+       "status": "below floor",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "PSMB9",
+       "ctrl_median": 0.1431,
+       "treat_median": 0.6229,
+       "contrast": 0.4797,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 0.1431,
+       "status": "below floor",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "B2M",
+       "ctrl_median": 7.239,
+       "treat_median": 8.4699,
+       "contrast": 1.2309,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.239,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "HLA-E",
+       "ctrl_median": 7.1481,
+       "treat_median": 7.369,
+       "contrast": 0.2209,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 7.1481,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      }
+     ],
+     "median_contrast": 0.7259,
+     "n_scored": 4
+    },
+    "heavy": {
+     "genes": [
+      {
+       "gene": "HLA-A",
+       "ctrl_median": 0.2519,
+       "treat_median": 0.44,
+       "contrast": 0.1881,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 0.2519,
+       "status": "below floor",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      },
+      {
+       "gene": "HLA-B",
+       "ctrl_median": 1.5949,
+       "treat_median": 1.5808,
+       "contrast": -0.0142,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 1.5949,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      },
+      {
+       "gene": "HLA-C",
+       "ctrl_median": 1.8839,
+       "treat_median": 1.9332,
+       "contrast": 0.0493,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 1.8839,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      }
+     ],
+     "median_contrast": 0.0175,
+     "n_scored": 2
+    },
+    "housekeeping": {
+     "genes": [
+      {
+       "gene": "ACTB",
+       "ctrl_median": 11.9755,
+       "treat_median": 12.153,
+       "contrast": 0.1775,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.9755,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "GAPDH",
+       "ctrl_median": 11.7723,
+       "treat_median": 11.1359,
+       "contrast": -0.6364,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 11.7723,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "RPL13A",
+       "ctrl_median": 10.8331,
+       "treat_median": 10.4614,
+       "contrast": -0.3717,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.8331,
+       "status": "scored",
+       "sign_agreement": 4,
+       "n_pairs": 4
+      },
+      {
+       "gene": "TBP",
+       "ctrl_median": 5.0084,
+       "treat_median": 4.9704,
+       "contrast": -0.0381,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 5.0084,
+       "status": "scored",
+       "sign_agreement": 3,
+       "n_pairs": 4
+      },
+      {
+       "gene": "PPIA",
+       "ctrl_median": 10.5741,
+       "treat_median": 10.3652,
+       "contrast": -0.2089,
+       "floor_anchor_group": "control",
+       "floor_anchor_value": 10.5741,
+       "status": "scored",
+       "sign_agreement": 2,
+       "n_pairs": 4
+      }
+     ],
+     "median_contrast": -0.2089,
+     "n_scored": 5
+    }
+   },
+   "rank": {
+    "n_genes_above_floor": 14245,
+    "panels": {
+     "loading": {
+      "per_gene": {
+       "TAP1": {
+        "within_decile_percentile": 97.19,
+        "decile": 1,
+        "ctrl_median": 1.887,
+        "contrast": 2.0596
+       },
+       "TAP2": {
+        "within_decile_percentile": 28.98,
+        "decile": 4,
+        "ctrl_median": 4.3133,
+        "contrast": -0.0382
+       },
+       "PSMB8": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "PSMB9": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "B2M": {
+        "within_decile_percentile": 99.09,
+        "decile": 9,
+        "ctrl_median": 7.239,
+        "contrast": 1.2309
+       },
+       "HLA-E": {
+        "within_decile_percentile": 71.65,
+        "decile": 9,
+        "ctrl_median": 7.1481,
+        "contrast": 0.2209
+       }
+      },
+      "n_scored": 4,
+      "median_within_decile_percentile": 84.42
+     },
+     "heavy": {
+      "per_gene": {
+       "HLA-A": {
+        "within_decile_percentile": null,
+        "note": "absent or at/below detection floor"
+       },
+       "HLA-B": {
+        "within_decile_percentile": 39.44,
+        "decile": 0,
+        "ctrl_median": 1.5949,
+        "contrast": -0.0142
+       },
+       "HLA-C": {
+        "within_decile_percentile": 40.66,
+        "decile": 1,
+        "ctrl_median": 1.8839,
+        "contrast": 0.0493
+       }
+      },
+      "n_scored": 2,
+      "median_within_decile_percentile": 40.05
+     }
+    }
+   },
+   "separation_if_it_had_been_evaluable": 44.37
+  }
+ },
+ "K-39-E1": {
+  "A_separation": 0.47,
+  "B_separation": 20.56,
+  "result": "does not fire \u2014 the two batches agree in sign"
+ },
+ "etv4_engagement_across_modalities": {
+  "tonight": {
+   "A": 9.1615,
+   "B": 8.2086,
+   "C1": -1.9622,
+   "C2": -1.4155,
+   "C3": -1.4533
+  },
+  "night_11_and_13_iP300w_GSE165729": -7.0228,
+  "caveat": "DIFFERENT providers, cell lines and units \u2014 NOT a controlled comparison. Reported because an order-of-magnitude gap would mean the night-11/13 axis rests on a single modality."
+ }
+}

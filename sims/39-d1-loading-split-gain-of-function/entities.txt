@@ -1,0 +1,49 @@
+CIC-DUX4
+CIC::DUX4
+CIC
+DUX4
+ATXN1::DUX4
+CIC::NUTM1
+NUTM1
+LEUTX
+ETV4
+ETV5
+DUSP6
+SPRY4
+CCND2
+HLA-A
+HLA-B
+HLA-C
+HLA-E
+B2M
+TAP1
+TAP2
+PSMB8
+PSMB9
+ACTB
+GAPDH
+RPL13A
+TBP
+PPIA
+NLRC5
+p300
+CBP
+EP300
+CREBBP
+iP300w
+p300 degrader
+tagtociclib
+POLE
+293T
+HEK293
+CDS1
+CDS2
+Ewing sarcoma
+CIC-rearranged sarcoma
+small round cell sarcoma
+MHC class I
+antigen presentation
+immunoproteasome
+peptide loading complex
+short hairpin RNA
+small interfering RNA

@@ -1,0 +1,92 @@
+team	model	label	text	confidence	start	end
+v1-lead	chemical_detection_pubmed	CHEM	CIC-DUX4	0.923	0	8
+v1-lead	chemical_detection_pubmed	CHEM	DUX4	0.923	14	18
+v1-lead	chemical_detection_pubmed	CHEM	DUX4	0.919	35	39
+v1-lead	chemical_detection_pubmed	CHEM	tagtociclib	0.941	217	228
+v1-lead	pharma_detection_superclinical	CHEM	CIC-DUX4	0.69	0	8
+v1-lead	pharma_detection_superclinical	CHEM	LEUTX	0.801	57	62
+v1-lead	pharma_detection_superclinical	CHEM	DUSP6	0.822	73	78
+v1-lead	pharma_detection_superclinical	CHEM	tagtociclib POLE	0.808	217	233
+v1-lead	pharma_detection_superclinical	CHEM	CIC-rearranged	0.917	270	284
+v1-lead	oncology_detection_superclinical	Cell	CIC-DUX4 CIC	0.672	0	12
+v1-lead	oncology_detection_superclinical	Cell	DUX4	0.574	14	18
+v1-lead	oncology_detection_superclinical	Cell	DUX4	0.375	23	27
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	ATXN1	0.95	28	33
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.837	35	39
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NUTM1 NUTM1	0.912	45	56
+v1-lead	oncology_detection_superclinical	Simple_chemical	LEUTX	0.802	57	62
+v1-lead	oncology_detection_superclinical	Organism	ETV4 ETV5	0.731	63	72
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	DUSP6 SPRY4 CCND2 HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 ACTB GAPDH RPL13A	0.878	73	158
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	NLRC5 p300	0.758	168	178
+v1-lead	oncology_detection_superclinical	Organism	EP300	0.627	183	188
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	CREBBP	0.951	189	195
+v1-lead	oncology_detection_superclinical	Organism	iP300w	0.699	196	202
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	p300	0.917	203	207
+v1-lead	oncology_detection_superclinical	Simple_chemical	tagtociclib	0.579	217	228
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	POLE	0.875	229	233
+v1-lead	oncology_detection_superclinical	Organism	293T HEK293	0.742	234	245
+v1-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma CIC-rearranged sarcoma small round cell sarcoma	0.932	256	317
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	MHC class I antigen	0.829	318	337
+v3-synthetic-lethality	oncology_detection_superclinical	Cell	CIC-DUX4 CIC	0.672	0	12
+v3-synthetic-lethality	oncology_detection_superclinical	Cell	DUX4	0.574	14	18
+v3-synthetic-lethality	oncology_detection_superclinical	Cell	DUX4	0.375	23	27
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	ATXN1	0.95	28	33
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.837	35	39
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NUTM1 NUTM1	0.912	45	56
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	LEUTX	0.802	57	62
+v3-synthetic-lethality	oncology_detection_superclinical	Organism	ETV4 ETV5	0.731	63	72
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	DUSP6 SPRY4 CCND2 HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 ACTB GAPDH RPL13A	0.878	73	158
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	NLRC5 p300	0.758	168	178
+v3-synthetic-lethality	oncology_detection_superclinical	Organism	EP300	0.627	183	188
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	CREBBP	0.951	189	195
+v3-synthetic-lethality	oncology_detection_superclinical	Organism	iP300w	0.699	196	202
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	p300	0.917	203	207
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	tagtociclib	0.579	217	228
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	POLE	0.875	229	233
+v3-synthetic-lethality	oncology_detection_superclinical	Organism	293T HEK293	0.742	234	245
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	Ewing sarcoma CIC-rearranged sarcoma small round cell sarcoma	0.932	256	317
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	MHC class I antigen	0.829	318	337
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4 CIC	0.813	0	12
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	DUX4 CIC DUX4 ATXN1	0.727	14	33
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	DUX4 CIC	0.843	35	43
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	NUTM1 NUTM1 LEUTX ETV4 ETV5 DUSP6 SPRY4 CCND2 HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 ACTB GAPDH RPL13A TBP PPIA NLRC5 p300 CBP EP300 CREBBP iP300w p300	0.896	45	207
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CDS1 CDS2 Ewing	0.829	246	261
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	CIC-rearranged sarcoma	0.883	270	292
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	MHC class I antigen presentation immunoproteasome peptide loading complex short hairpin RNA	0.78	318	409
+v3-synthetic-lethality	protein_detection_pubmed	protein	CIC-DUX4	0.929	0	8
+v3-synthetic-lethality	protein_detection_pubmed	protein	DUX4	0.923	14	18
+v3-synthetic-lethality	protein_detection_pubmed	protein	DUX4 ATXN1	0.911	23	33
+v3-synthetic-lethality	protein_detection_pubmed	protein	DUX4	0.929	35	39
+v3-synthetic-lethality	protein_detection_pubmed	protein	NUTM1 NUTM1 LEUTX	0.896	45	62
+v3-synthetic-lethality	protein_detection_pubmed	protein	ETV5 DUSP6 SPRY4 CCND2 HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2	0.846	68	128
+v3-synthetic-lethality	protein_detection_pubmed	protein_complex	2 PSMB8 PSMB9	0.836	127	140
+v3-synthetic-lethality	protein_detection_pubmed	protein	ACTB GAPDH RPL13A TBP	0.924	141	162
+v3-synthetic-lethality	protein_detection_pubmed	protein	NLRC5 p300 CBP EP300 CREBBP iP300w p300	0.92	168	207
+v3-synthetic-lethality	protein_detection_pubmed	protein	CIC-rearranged	0.737	270	284
+v3-synthetic-lethality	protein_detection_pubmed	protein_familiy_or_group	MHC class I	0.955	318	329
+v3-synthetic-lethality	protein_detection_pubmed	protein_complex	loading complex	0.548	376	391
+v4-lead	disease_detection_superclinical	DISEASE	Ewing sarcoma	0.955	256	269
+v4-lead	disease_detection_superclinical	DISEASE	sarcoma	0.936	285	292
+v4-lead	disease_detection_superclinical	DISEASE	round cell sarcoma	0.662	299	317
+v4-lead	oncology_detection_superclinical	Cell	CIC-DUX4 CIC	0.672	0	12
+v4-lead	oncology_detection_superclinical	Cell	DUX4	0.574	14	18
+v4-lead	oncology_detection_superclinical	Cell	DUX4	0.375	23	27
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	ATXN1	0.95	28	33
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.837	35	39
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NUTM1 NUTM1	0.912	45	56
+v4-lead	oncology_detection_superclinical	Simple_chemical	LEUTX	0.802	57	62
+v4-lead	oncology_detection_superclinical	Organism	ETV4 ETV5	0.731	63	72
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	DUSP6 SPRY4 CCND2 HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 ACTB GAPDH RPL13A	0.878	73	158
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	NLRC5 p300	0.758	168	178
+v4-lead	oncology_detection_superclinical	Organism	EP300	0.627	183	188
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	CREBBP	0.951	189	195
+v4-lead	oncology_detection_superclinical	Organism	iP300w	0.699	196	202
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	p300	0.917	203	207
+v4-lead	oncology_detection_superclinical	Simple_chemical	tagtociclib	0.579	217	228
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	POLE	0.875	229	233
+v4-lead	oncology_detection_superclinical	Organism	293T HEK293	0.742	234	245
+v4-lead	oncology_detection_superclinical	Cancer	Ewing sarcoma CIC-rearranged sarcoma small round cell sarcoma	0.932	256	317
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	MHC class I antigen	0.829	318	337
+v4-lead	anatomy_detection_electramed	Anatomy	5	0.513	71	72
+v4-lead	anatomy_detection_electramed	Anatomy	CCND2 HLA-A	0.812	85	96
+v4-lead	anatomy_detection_electramed	Anatomy	CDS2 Ewing sarcoma CIC-rearranged sarcoma small round cell sarcoma	0.853	251	317

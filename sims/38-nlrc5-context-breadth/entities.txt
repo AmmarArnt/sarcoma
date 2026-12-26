@@ -1,0 +1,59 @@
+NLRC5
+Nlrc5
+CIITA
+Ciita
+HLA-A
+HLA-B
+HLA-C
+HLA-E
+B2M
+B2m
+TAP1
+TAP2
+Tap1
+Tap2
+PSMB8
+PSMB9
+Psmb8
+Psmb9
+H2-K1
+H2-D1
+H2-T23
+CD74
+Cd74
+STAT1
+Stat1
+IFIT1
+IFIT3
+MX1
+OAS1
+Oas1a
+ISG15
+IRF9
+ACTB
+GAPDH
+RPL13A
+TBP
+PPIA
+PTPRC
+CD3E
+CD8A
+VEGFA
+interferon alpha
+HUVEC
+endothelial cell
+B16F10
+melanoma
+A673
+SK-ES-1
+U2OS
+Ewing sarcoma
+osteosarcoma
+fibrosarcoma
+CIC-rearranged sarcoma
+MHC class I
+antigen presentation
+immunoproteasome
+CRISPR knockout
+targeted demethylation
+3-methylcholanthrene

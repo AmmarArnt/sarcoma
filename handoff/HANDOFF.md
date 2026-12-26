@@ -51,6 +51,347 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 14 — 2026-12-26 (second run of the day; the 1 AM automation already ran night 13)
+
+**Two sims (38, 39), NINE register rows, ONE kill, TWO leads up, ONE lead sharply down, NO new ADR, NO
+promotions, and NOTHING SENT TO THE OWNER.** The two `OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) were
+**not re-run and are unchanged**. **The two owner decisions night 12 closed are NOT re-listed here —
+neither is open.** Night 13's `K-36-F1` and `K-37-B1` were **not re-cut** and are quoted as they fired.
+
+**Branch `AmmarArnt/nightly-research-n14`, cut fresh from `origin/main` at `f39f6c9`** (night 13,
+PR #56, squash-merged). Numbering taken from `origin/main` after `git fetch` and re-checked, not trusted
+from the dispatch: **sims 38 and 39**; next free ADR **0031** (0030 is the highest on `main`; **none was
+written tonight — see "Decisions taken alone"**).
+
+> **`SCOPE.md` was read in full and checked against tonight's three planned lanes BEFORE the night was
+> planned** (ADR-0028). All three are inside the boundary: a gene-knockdown / gene-activation
+> transcriptional readout in cell lines, a renormalisation-and-expression contrast between transfected
+> cell lines, and a registry availability census. **None touches an individual, a regimen, a dose or a
+> timing. No lane needed re-framing.**
+
+### Input: NOTHING ingested (SEVENTH consecutive night)
+
+18 archive.org hits for `sarcoma` added 2026-12-25 → 2026-12-26, **all 18 dropped** — the same bulk
+machine-written "Second Medical Opinion (2027)" guide series as nights 8–13 (bladder sarcoma, Kaposi
+sarcoma, extraosseous Ewing, English + Spanish near-duplicates), excluded on both night-7 grounds (no
+research content; `SCOPE.md` boundary 5). Logged as the night-14 section of `handoff/input-triage.md`.
+**This is a property of the input channel, not of the field, and it does not justify skipping the scan.**
+Genuine extraosseous-Ewing literature remains on-topic and **must not be pattern-matched to the
+exclusion**. The night's literature contact was **outbound**: live SigCom LINCS, a 4-query live GEO
+sweep, live NCBI E-utilities, live PMC, live openFDA and live ClinicalTrials.gov v2.
+
+### Read this if you read nothing else
+
+**1. A 504 that blocked night 13 is resolved — by abandoning the question's framing, not by re-asking
+it.** Night 13's `A673 × CRISPR Knockout` query **cannot be settled from the negative side at all: the
+identical request returned BOTH `HTTP 200 []` (< 1 s, twice, in ad-hoc probes) AND `HTTP 504`
+(60.3–60.4 s, four times, in-script) within one session.** An empty body from an endpoint that
+intermittently 504s on that query is as likely to be a failed enumeration as an answer, and under
+ADR-0026 it is not a verified zero. So Sim 38 answered from the **positive side**: a census of the
+**entire** `pert_type = "CRISPR Knockout"` universe under a stopping rule declared before the run (pages
+of 200, stop after 20 consecutive pages adding no new cell line, hard cap 120, a run ending on the cap
+reported **unsaturated**). It **SATURATED** at page 44 — **8,800 signatures, 19 named cell lines**:
+`A375 · A549 · AGS · BICR6 · DANG · DLD1 · ES2 · HCC44 · HS944T · HT29 · HUH751 · IPC298 · LCLC103H ·
+MCF7 · NPC · PC3 · SNU761 · U251MG · YAPC`. **A673 is absent. Not one sarcoma line of any kind is in
+it.** In the **same run** the adequacy gate passed **10/10** (every Sim-36 *NLRC5*-KO line returns
+records at HTTP 200 under the identical query shape) **and `A673 × CRISPR Knockout` returned n = 0 at
+HTTP 200**. **Three routes, one answer. `L-V34-NLRC5-SARCOMA-GAP` 0.80 → 0.90.**
+
+⚠ **The first execution of that census ended BLOCKED at page 42 with a 504 after 8,400 records and 17
+lines — i.e. UNSATURATED, exactly as the declared rule required it to be reported — and is preserved as
+`run_log_fetch_attempt1.txt`. The verdict rests on the saturated second run and the unsaturated one is
+not hidden.** ⚠ **28 of 30 per-line corroboration queries BLOCKED at a 20 s fast-fail and are recorded
+as blocks, never as zeroes.** ⚠ **And the other half of the route is closed from the positive side too:
+the unfiltered `pert_name = NLRC5` query returns 21 signatures, EVERY ONE CRISPR-KO — so no *NLRC5*
+overexpression and no *NLRC5* shRNA signature exists in SigCom at all. U2OS (osteosarcoma) carries 25
+records, all `Overexpression`, so the perturbation TYPE exists for a sarcoma line while the GENE does
+not. Night 15 must not chase `U2OS × NLRC5 overexpression`.**
+
+**2. THE CORRECTION NIGHT 14 OWES NIGHT 13 — and it is the most important line in this section.** Both
+`[VERIFY]` PMIDs were read live, and one of them makes night 13's sarcoma-gap wording wrong as it stood.
+
+- **PMID 40820374** — *"Essential Role of NLRC5 in Cancer Immune Surveillance and Cancer Immunoediting"*,
+  **Scand J Immunol 2025;102(2)**, DOI `10.1111/sji.70047`, **no PMC**. Primary data: ***Nlrc5*^−/− mice
+  develop MCA-induced endogenous FIBROSARCOMA at higher incidence and growth rate with significantly
+  reduced survival**; *Nlrc5*^−/− and *Rag1*^−/− tumour lines are efficiently controlled in
+  immunocompetent hosts (non-immunoedited) where *Nlrc5*^+/+ lines progress unhindered; the
+  granzyme-mediated cytolytic pathway is enriched in *Nlrc5*^+/+ tumours. **This IS a sarcoma, with a
+  functional *NLRC5* perturbation, and an in-vivo immune phenotype** — mouse, chemically induced,
+  fibrosarcoma not round-cell, **P2/P3, `Preclinical-Animal`**. ⚠ **FULL TEXT PAYWALLED: DOI → HTTP 403,
+  Wiley onlinelibrary → HTTP 403; Europe PMC confirms the record (hitCount 1) with no open full text.
+  `[VERIFY]` is CLEARED FOR ABSTRACT-LEVEL CLAIMS ONLY — anything beyond the abstract stays `[VERIFY]`
+  and may not enter a protocol version (ADR-0020).**
+- **So the wording is narrowed:** what does not exist is a ***NLRC5* perturbation with a transcriptional
+  readout in a sarcoma model IN A PUBLIC REPOSITORY.** It is **not** true that no sarcoma-lineage
+  functional *NLRC5* evidence exists. **Night 13's bound was RIGHT about the registries and OVERSTATED
+  about the field.**
+- **PMID 41383594** — *"Epigenetic control of antigen presentation failure in osteosarcoma…"*,
+  **Front Immunol 2025**, DOI `10.3389/fimmu.2025.1728091`, **PMC12689928**, publication types **Journal
+  Article, Review**. Full text read from PMC in session (157,920 bytes): **ZERO mentions of Ewing, round
+  cell, round-cell, CIC (the one "CIC" hit is the software package *Cicero*), DUX4 or rhabdomyosarcoma;
+  37 mentions of *NLRC5*.** It is **osteosarcoma-only, P2 at best, a different sarcoma lineage, and
+  secondary rather than primary.** Night 13's *"closest thing to on-lineage literature"* **overstates
+  it**. What it does do, which is not nothing: it independently names the **HLA class I / *NLRC5* /
+  interferon** axis and **PRC2** as the convergent target, and cautions about *"scheduling that preserves
+  interferon signaling"* — which maps directly onto Sim 36's finding that *NLRC5* sits below the
+  detection floor without IFNα. **`[VERIFY]` CLEARED (full text read).**
+
+**3. Priority 2 came back in two pieces and neither is the piece that was asked for.** The second
+**human** context — **GSE159377**, HUVEC, siNLRC5 vs siNC, VEGFA-165, **no interferon of any kind**,
+n = 3 v 3 — **FAILED its adequacy gate**: *NLRC5* falls **10.4587 → 9.8034 (−0.6553)** at **7/9 sign
+agreement, not full** (one knockdown replicate at 10.812 sits above two controls at 10.444 / 10.459).
+`K-38-B0` fails, the arm is **NOT EVALUABLE**, and a weak knockdown is not a licence to read the module.
+**But the informative part is why it matters anyway: *NLRC5* reads 10.4587 with NO interferon at all,
+far above the 1.0 floor — so Sim 36's blocker (the gene at 0.483 / 0.689 TPM without IFNα, which made 3
+of its 4 arms unevaluable) DOES NOT APPLY in endothelium. The IFN-low question is now blocked by REAGENT
+QUALITY, not by the detection floor — a different and more tractable block.** Everything computed
+downstream of the failed gate (module +0.1079, housekeeping +0.2169, module − hk −0.109 against a −0.30
+bar — which *would have* fired; *HLA-B* +0.554, *HLA-C* +0.711, *B2M* +0.788 all rising; module at the
+81.74th null percentile; *STAT1* +0.044 flat) is recorded in `L-V34-NLRC5-IFNLOW` **explicitly as
+not-evidence** and **may not be quoted as a result**. ⚠ **At n = 3 v 3 the two-sided Mann-Whitney floor
+is p = 0.1, so no p-value could reach significance by construction; none is offered.** ⚠ **The
+provider's scale was VERIFIED, not assumed: `G2_vs_G1_log2FoldChange` equals the difference of group
+means on the per-sample columns to 4.1 × 10⁻⁸ over 31,782 rows, while the linear hypothesis errs by
+28.98.**
+
+**4. A third context arrived through my own error, running the other way — and it is the night's one
+positive.** I pre-registered **GSE233194** as a CRISPR **knockout** from its one-line `overall_design`
+("scramble sgRNA or Nlrc5 targeting sgRNA"); its **title** is *"Targeted demethylation and **ACTIVATION**
+of NLRC5."* **`K-38-C0` FAILED 3/3 — the adequacy gate caught it, which is the gate working.** Re-read
+**post-hoc** as the gain-of-function experiment it is, it is the **sufficiency half** of Sim 36's
+necessity result:
+
+| Arm | *Nlrc5* Δ | class-I module | housekeeping | module − hk | IFN non-class-I | module null pct |
+|---|---|---|---|---|---|---|
+| TDM (2 v 2) | **+1.911** | +0.361 | +0.022 | +0.339 | +0.206 | 99.70 |
+| TDMa (2 v 2) | **+3.662** | **+2.086** | −0.052 | +2.139 | **−1.718** | 100.00 |
+| VIVO (4 v 4) | **+2.691** | +2.239 | −0.362 | +2.602 | +1.065 | 100.00 |
+
+**The decisive arm is TDMa: the interferon programme moves the OPPOSITE WAY — *Oas1a* −3.948,
+*Isg15* −2.065, *Ifit3* −1.808, *Irf9* −1.629, *Ifit1* −1.186, *Mx1* −0.637, 6/6 full sign agreement,
+*Stat1* −1.422 — WHILE the class-I module rises +2.086. No interferon bystander effect can produce
+that.** Per gene in TDMa: *H2-D1* **+4.879**, *Psmb9* **+3.556**, *Tap1* **+2.086**, *B2m* +1.412,
+*Tap2* −0.195 (the lone exception). **`L-V34-NLRC5-FUNC` 0.85 → 0.88 ONLY**, for four reasons: the arm
+is **post-hoc**; **B16F10 mouse melanoma is P4**; **`K-38-E1` FIRES in the VIVO arm** (immune-cell
+markers +2.4815 vs module +2.2392 — blind, pre-registered, one-directional), so **the in-vivo arm is
+CONFOUNDED BY COMPOSITION and is excluded from the claim**, costing the row its only in-vivo leg; and
+the second **human** context failed its gate. ⚠ *H2-K1* and *Psmb8* are absent from both in-vitro tables
+(5/7 module genes scored). ⚠ **The parent `L-V34-NLRC5` is UNCHANGED at 0.65 and was not re-run.**
+
+**5. The lead night 13 opened is refuted — by its own pre-registered falsifier, in the series its own
+row demanded.** `L-D1-LOADING-SPLIT` asked for a CIC-DUX4 perturbation series none of nights 11–13
+touched. **GSE295623 / GSE295624 (HEK293T, HA-CIC::DUX4 vs empty vector) are that series, and
+`K-39-B1` FIRES in both arms.** Arm A: loading panel within-decile percentile **35.34** vs heavy chains
+**34.87** — separation **+0.47** where ≤ **−20.0** was required, i.e. **the two panels are the same**,
+the falsifier in its most literal form. Arm B: loading **33.58** vs heavy **13.02**, separation
+**+20.56 — right magnitude, WRONG SIGN**, the heavy chains falling further. Empirical nulls: A loading
+22.71st / heavy 27.51st; B loading 20.54th / **heavy 4.56th** — the only unusual value, and it sits
+**against** the lead. **`L-D1-LOADING-SPLIT` 0.50 → 0.20.**
+
+⚠ **THE BOUND THAT CAPS THE REFUTATION, and the reason it is 0.20 and not 0.05: HEK293T DOES NOT EXPRESS
+THE IMMUNOPROTEASOME.** *PSMB8* is **absent from both expression tables entirely**; *PSMB9*'s control
+median is **−0.121 / −0.377 logCPM, below the declared floor**. Night 13's loading panel had ***PSMB9* at
+94.39 — the only gene to clear its ≥ 90 bar** — with *TAP1* at 89.06. **Tonight's panel contains neither
+of the top two.** So the refutation covers *TAP1* / *TAP2* / *B2M* / *HLA-E* against the heavy chains and
+is **silent on the immunoproteasome half**. ⚠ **`K-39-D1` does NOT fire (housekeeping median +0.083 /
+−0.088) — the FIRST CIC-DUX4 perturbation series in this lane where the compositional confound that
+wrecked nights 11 and 13 is ABSENT (night 11's iP300w housekeeping median was −1.301). The raw leg is
+usable and agrees with the rank leg, which is why the refutation counts at all.** ⚠ **`K-39-E1` "does
+not fire" is a WEAK does-not-fire: +0.47 and +20.56 agree in sign only because +0.47 is a hair from
+flipping. Recorded, not banked.**
+
+**6. Two findings worth more than the arm that produced them.** Sim 39 arm C (GSE248116) **failed
+`K-39-A0` on the merits** (target medians −1.328 / −1.473 / −0.641 against the −2.000 bar); **the bar was
+NOT re-cut**, the arm is reported `"post_hoc": true, "pre_registered": false`, NOT EVALUABLE, and is
+**not a night on any lead**. But two things fell out of it:
+- ***ETV4* engagement differs ~5× by modality** — iP300w **−7.023** (nights 11/13) vs shRNA
+  **−1.962 / −1.416** and p300 **degrader −1.453**. **Explicitly NOT a controlled comparison** (different
+  series, cells, scales, providers) — but it is **night 11's caution 3 arriving with a number**, and a
+  reason to stop treating "CIC-DUX4 suppressed" as one condition (`L-D1-ETV4-DEPTH`, 0.25).
+- **A night-9 anomaly reconciles.** Night 9 flagged *ETV4* going **UP** in both siRNA arms of GSE248040
+  (H3K27ac, **+0.667 / +1.350**). **GSE248116 is the EXPRESSION half of the same study with the same two
+  reagents (Q and S)**, and there *ETV4* goes **DOWN (−1.962 / −1.416)**. **H3K27ac and transcript
+  disagree within one study on one perturbation. Neither night is retracted** — the assays measure
+  different things and this lane has treated them as interchangeable.
+
+**7. GEO is now enumerated for the CIC-DUX4 perturbation question (`L-D1-GEO-EXHAUSTED`, 0.85).** Four
+live queries (counts **20 / 18 / 12 / 11**), **27 series enumerated, 18 unused by this lane**, against a
+declared 12-series `SPENT` list. **The only human, CIC::DUX4-perturbing, expression-readout series left
+were GSE295623, GSE295624 and GSE248116 — all three used tonight.** The rest fail on a named axis:
+**GSE295625 is ATXN1::DUX4** (a different fusion); **GSE279546 (C2C12), GSE269295 (NIH/3T3),
+GSE241369/241371, GSE328406/328407 and GSE90978 are MOUSE** — no human *HLA*; **GSE276299 / GSE289017 /
+GSE289137 are METHYLATION ARRAYS.** ⚠ **Phrased as a claim about the SEARCH, never about the world. NOT
+SEARCHED, named as such: ArrayExpress/BioStudies, SRA, EGA, non-public consortium data.**
+
+### Every threshold / method disclosure tonight — the running count goes ELEVEN → SIXTEEN
+
+**None of tonight's five is arithmetic.** Nights 5 and 7 were arithmetic; night 8's were power and
+effect-size; night 12's were an unreachable minimum and two false verdicts; night 13's were an unpowered
+leg, a compressed statistic and a baseline-vs-induced impossibility. **Tonight's are all about where a
+criterion is SITED and what it silently ASSUMES.**
+
+- **TWELVE — `K-39-A0` was NOT EVALUABLE BY CONSTRUCTION, and it is my own error.** I applied the single
+  declared floor to the **control** group for the CIC-DUX4 target panel, but in a **gain-of-function**
+  design those targets are *supposed* to be absent in empty vector (*ETV4* EV median **−1.261 logCPM**).
+  **Amended as `K-39-A0'`: the floor moves to the TREATED group for gain-of-function arms only; the bar
+  and every downstream threshold are UNCHANGED.** It then **PASSES both batches** — arm A targets median
+  **+8.755** (*ETV4* +9.162, *ETV5* +8.348, *SPRY4* +9.332, *DUSP6* +5.433), arm B **+8.076**, full 9/9
+  sign agreement on every gene. **Both evaluations are kept**, the same discipline as night 8's
+  `K-24-B1`. **The rule: an adequacy gate must be sited on the side of the contrast where the gene is
+  EXPECTED to be expressed.**
+- **THIRTEEN — `K-38-C0` pre-registered the WRONG PERTURBATION DIRECTION.** A criterion that assumes a
+  direction must **declare** it, and the direction must come from the series **title and protocol**, not
+  from a one-line `overall_design`. **Reported FAILED 3/3 as declared and not re-cut.**
+- **FOURTEEN — `K-38-D1` is DIRECTION-BLIND** as a consequence: it fires when the IFN panel sits at or
+  below the module, which is correct for a knockdown and the **opposite** of correct for a gain of
+  function. **Reported FIRED 3/3 as declared, with the inversion stated explicitly.** The post-hoc
+  re-read `G-38-D1'` flips the sign and nothing else.
+- **FIFTEEN — and this one has the longest reach: `MIN_PANEL_GENES = 2` PASSED (4 genes scored) while the
+  panel's COMPOSITION changed out from under the comparison.** *PSMB8* absent and *PSMB9* below floor in
+  293T means **night 13's top two loading genes were both gone**, and a panel-**size** minimum cannot see
+  that. **A panel-size minimum does not protect against the specific genes that carried the prior result
+  dropping out.** **No threshold was moved on this** — it is written down so the next panel comparison
+  declares **gene-level**, not count-level, adequacy.
+- **SIXTEEN — computing the full downstream panel statistics AFTER an adequacy gate has failed is a
+  disclosable practice, and it is disclosed.** Sim 38 arm B's module / housekeeping / null numbers were
+  computed and are recorded **labelled as not-evidence**, so a later night need not recompute them. The
+  risk is obvious — a reader can lift a number out of a NOT EVALUABLE arm — and the mitigation is that
+  every one of them carries the label in the same sentence.
+
+**Provenance disclosures, counted separately** (as night 13 counted its checksum finding separately):
+**(a)** the census's first execution ended **UNSATURATED** and is preserved rather than discarded;
+**(b)** the **`200 []` vs `504`** inconsistency on one request is recorded as an **out-of-script**
+observation because the script's provenance captured only the four 504s; **(c)** the LINCS census is
+**not byte-reproducible** and `RESULTS.md` §10 says so.
+
+### K1 — THIRTEENTH consecutive night
+
+**K1 — whether the L-W1 premise applies to the INDEX phenotype — is unresolved, and nothing tonight
+touched it.** `L-W1-K1-bound` is a bound at **P1** (cytotoxic lymphocytes present in 7/7 Ewing tumours),
+**not a resolution**. **It needs immune-infiltrate data on the index phenotype, which does not exist.
+Say so; do not model around it.** It also bounds tonight's one positive: a transactivator **sufficiency**
+result in mouse melanoma says nothing about an infiltrate nobody has measured in this phenotype.
+
+### Decisions taken alone (the owner was asleep; the mandate forbids stopping to ask)
+
+1. **No ADR minted.** Next free number remains **0031**. Two candidates were considered and both
+   declined: the **positive-side-census pattern** for distinguishing a registry absence from a registry
+   block is **already governed by ADR-0026** (it is an application of "a named block is not an absence",
+   not a new rule), and the **gate-siting rule** is **already governed by ADR-0030 §1** (the free choices
+   must be declared before the run; *where* a floor is applied is one of them). Nights 11, 12 and 13 each
+   declined to mint one for the same reason. **Both are recorded as register rows
+   (`L-METHOD-GATE-SITING`) and here instead.**
+2. **`CLAUDE.md`'s tazemetostat date was NOT edited** — see the next section. The substance is supported
+   and the date is not corroborated, and night 14 cannot establish the correct one.
+3. **GSE203384 / GSE203430 supplementary files were deliberately NOT downloaded** — a 1.7 GB `.h5ad` to
+   confirm a design stated plainly in its own metadata. **Stated, not implied.**
+4. **Sim 39 arm C was kept in the write-up as post-hoc descriptive rather than deleted**, because its
+   *ETV4* numbers reconcile a night-9 anomaly — while being explicitly excluded from every verdict.
+5. **Night 13's `sims/00-INDEX.md` rows were MOVED, verbatim, not rewritten.** They were not missing:
+   they had been appended to the **"Forward / next runnable steps"** bullet list with **no night heading
+   and no table header**, so they rendered as orphaned pipe-rows. Night 14 drafted its own paraphrase of
+   both and **discarded it** — rewriting another night's record of its own run is worse than a misplaced
+   heading. The index now carries a note saying exactly this. ⚠ **The transferable part: night 13's
+   handoff listed `sims/00-INDEX.md (sims 36, 37)` under "Files written tonight", which was true of the
+   diff and false of the document. A file-touched list is not a placement check.**
+
+### Perishable status re-verified live (2026-12-26) — and it does not fully corroborate our own note
+
+| Endpoint | What it returned |
+|---|---|
+| openFDA `drug/drugsfda.json` | **NDA211723, sponsor EPIZYME INC, product TAZVERIK → marketing_status "Discontinued"**; last approved submission **SUPPL 5, AP 2024-08-13** (also SUPPL 4 AP 2023-11-16, ORIG 1 AP 2020-01-23). **No 2026 withdrawal submission in this API** |
+| openFDA `drug/label.json` | 1 result, **TAZVERIK, effective_time 20260429**, still listing **BOTH** indications (epithelioid sarcoma; EZH2-mutant R/R follicular lymphoma) |
+| openFDA `drug/ndc.json` | `TAZVERIK 72607-100`, NDA, marketing start 2020-01-23, **marketing_end_date 2029-04-30** — a forward-dated listing expiry, **not** a withdrawal; plus bulk-ingredient entry `50384-4000` |
+| ClinicalTrials.gov v2 | **NCT04225429** (EA, epithelioid sarcoma) **NO_LONGER_AVAILABLE** (upd 2026-07-02) · **NCT03874455** (EA, solid tumours) **NO_LONGER_AVAILABLE** (2026-07-02) · **NCT02875548** (long-term safety) **TERMINATED** (2026-10-28) · **NCT04204941** (+ doxorubicin frontline) **TERMINATED** (2026-01-07) · **NCT05023655** (ARID1A ph II) **TERMINATED** (2026-12-10) · NCT02601950 COMPLETED · NCT03213665 COMPLETED · NCT05407441 ACTIVE_NOT_RECRUITING · NCT03155620 ACTIVE_NOT_RECRUITING · NCT04537715 COMPLETED |
+
+**The honest conclusion: the SUBSTANCE of `CLAUDE.md`'s note — tazemetostat is no longer a live US
+option — is SUPPORTED** (Drugs@FDA "Discontinued", both expanded-access programmes closed 2026-07-02,
+long-term safety terminated 2026-10-28). **The DATE "2026-03-09" and the characterisation "its US
+indications were withdrawn" are NOT corroborated by any of the four endpoints queried, and openFDA still
+serves a 2026-04-29 label with both indications intact — inconsistent with a March-2026 indication
+withdrawal unless the label index is stale. Recorded and flagged; NOT edited.** ⚠ Separately verified:
+**NCT07854639** is *"A Prospective Clinical Study of Zeprumetosta in Patients With Relapsed or Refractory
+Cutaneous T-Cell Lymphoma"*, **PHASE2, NOT_YET_RECRUITING** (upd 2026-10-02) — **not a sarcoma study, and
+it changes no feasibility band here.** Its mechanism was **not** independently verified; only the
+`-metostat` stem suggests EZH2i and **that is not asserted**.
+
+### Grounding (§5)
+
+`scripts/openmed_ner.py --check` → **exit 0** ("grounding runnable offline (all weights cached)", Hub
+HTTP 200). **Sim 38**: teams `v4-lead`, `v3-synthetic-lethality`, `v1-lead`, **exit 0 each** → **58
+spans, 58/59 entities recognised**; the miss is **"targeted demethylation"**, a technique phrase.
+**Sim 39**: the same three teams, **exit 0 each** → **91 spans, 48/49 recognised**; the miss is **"small
+interfering RNA"**. **No score was invented.** ⚠ **The coverage audit was initially wrong (21/49, then
+15/49) because embedded newlines in the TSV text field broke the CSV parse; it was re-run from `--format
+jsonl` and audited by character offset. Recorded, not quietly fixed.** Grounding is **not**
+fact-checking: it cannot tell you a series is an activation study rather than a knockout — reading its
+title does (`docs/09`).
+
+### What night 15 should do, in priority order
+
+1. **`L-V34-NLRC5-FUNC` still has no HUMAN second context, and the route to one is now specific rather
+   than exploratory.** GEO's *NLRC5*-knockdown query returns **58 series**; nights 13 and 14 have used
+   **two** (GSE202852, GSE159377) and eliminated a third (GSE203385, a data-less SuperSeries). **Enumerate
+   the remaining 55 with their organism, assay and perturbation before downloading anything** — night 14
+   lost an arm to a series whose *title* contradicted the `overall_design` line it was queued on.
+   **Require: human, a verifiable knockdown or knockout, and an expression readout. Do NOT re-use
+   GSE202852 or GSE159377.**
+2. **Settle the immunoproteasome half of `L-D1-LOADING-SPLIT`, or retire the row.** Tonight's refutation
+   is **silent** on *PSMB8*/*PSMB9* because 293T does not express them, and **GEO is enumerated**
+   (`L-D1-GEO-EXHAUSTED`) — so this cannot be another GEO series. The options are: **(a)** a CIC-DUX4
+   perturbation series in **ArrayExpress/BioStudies or SRA**, neither searched; **(b)** re-ask the
+   question in a cell that **does** express the immunoproteasome, which means abandoning the 293T
+   comparison rather than extending it; **(c)** retire the row at 0.20 and say the split was a
+   single-series direction. **Any of the three is an acceptable night. Manufacturing a second night out
+   of a spent series is not.**
+3. **The *NLRC5* sufficiency result needs a species that is not mouse, or a cell that is not melanoma.**
+   Tonight's positive is **P4** and **post-hoc**. **Do not re-run GSE233194** — it is spent in both
+   directions. A human CRISPRa or ORF *NLRC5* dataset would be the clean second night; **SigCom is closed
+   for it** (21 signatures, all CRISPR-KO), so this is a GEO/ArrayExpress question.
+4. **Read PMID 40820374's full text if any route to it exists** — institutional access, an author copy, or
+   a preprint. Everything beyond its abstract is still `[VERIFY]` and **may not enter a protocol
+   version** (ADR-0020). **It is the only sarcoma-lineage functional *NLRC5* evidence this lane has
+   located, so what it actually measured matters.**
+5. **Re-verify trial and regulatory status before quoting any feasibility band.** Tonight's checks
+   (2026-12-26) expire tomorrow. **And decide what to do about the tazemetostat date**: either find a
+   source for 2026-03-09 or re-word `CLAUDE.md`'s note to what the endpoints support ("Drugs@FDA
+   Discontinued; expanded access closed 2026-07-02"). **Night 14 deliberately did neither.**
+
+### Do NOT do these (carried forward, still binding)
+
+- **Do not re-probe LINCS for A673 CRISPR-KO, and do not chase `U2OS × NLRC5 overexpression`.** Both are
+  closed **from the positive side** tonight — a verified absence, not a search failure.
+- **Do not re-run GSE165729, GSE291596, GSE279467, GSE295623, GSE295624, GSE248116, GSE202852,
+  GSE159377 or GSE233194.** All spent.
+- **Do not keep listing repositories for `L-D1-MHCI-chromatin`.** Night 8 verified the repressive-mark
+  chromatin does not exist.
+- **`L-V4-FHV1`: do not query another large panel.** GDSC and NCI-60 both lack the compounds; the route
+  left is published PDX / in-vivo pharmacology or data that has to be generated.
+- **Do not re-list the two owner decisions night 12 closed**, and **do not retro-edit a preserved Era-A
+  artifact** (ADR-0022).
+- **Do not re-cut a kill criterion after a post-hoc leg explains it.** Report it as it fired.
+
+### Files written tonight
+
+`sims/38-nlrc5-context-breadth/` (new: `fetch_sim38.py`, `run_sim38.py`, `addendum_sim38_direction.py`,
+`RESULTS.md`, `MANIFEST.md`, `entities.txt`, `grounding.tsv`, `provenance.json`, `sim38_verdict.json`,
+`sim38_addendum_verdict.json`, `run_log_fetch.txt`, **`run_log_fetch_attempt1.txt`** — the preserved
+unsaturated census — `run_log.txt`, `run_log_addendum.txt`) ·
+`sims/39-d1-loading-split-gain-of-function/` (new: `fetch_sim39.py`, `run_sim39.py`,
+`addendum_sim39_amended_gate.py`, `RESULTS.md`, `MANIFEST.md`, `entities.txt`, `grounding.tsv`,
+`provenance.json`, `searches.json`, `sim39_verdict.json`, `sim39_addendum_verdict.json`,
+`run_log_fetch.txt`, `run_log.txt`, `run_log_addendum.txt`) ·
+`simulation-output/leads-register.md` (+9 rows, night-14 status block) ·
+`simulation-output/findings-ranking.md` (Group P, one new Top-picks row, "Last updated" bumped) ·
+`sims/00-INDEX.md` (**sims 38, 39 added; night 13's misfiled 36/37 rows moved verbatim under a proper
+heading**) · `handoff/input-triage.md` (night-14 section) · `handoff/HANDOFF.md` (this section).
+
+**Zero download failures in either sim. Every sha256 computed in-session from the bytes received; none
+copied from a landing page (ADR-0027, golden rule 1).**
+
+BREAKTHROUGH CANDIDATES: none
+
+---
 ## Night 13 — 2026-12-26
 
 **Two sims (36, 37), six register rows, ONE kill, ONE lead up, ONE lead down, NO new ADR, NO
@@ -2030,6 +2371,6 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 
 ---
 
-Night 12 (2026-12-25, evening): no row reached high confidence on three or more independent nights; NOT ONE lead's confidence moved in either direction; `L-V4-FHV1` (a) was deliberately not raised; the two `OWNER-READY` rows were not re-run and are unchanged, and `L-W1-K3` is still a negative result and a design constraint. Full reasoning at the end of the Night 12 section above. Nights 11, 10 (both 2026-12-25) and 9 (2026-12-24) were also NONE. Carol applies the bar; this lane does not contact the owner.
+Night 14 (2026-12-26, second run of the day): no row reached high confidence on three or more independent nights. Tonight's two headlines are **a verified absence** (the LINCS CRISPR-KO arm holds no sarcoma line of any kind) and **a refutation of this lane's own one-night-old claim** (`L-D1-LOADING-SPLIT` 0.50 → 0.20, and the refutation is silent on the immunoproteasome half because HEK293T does not express it). The one positive — *NLRC5* activation raising the class-I module while the interferon programme falls — is **post-hoc, in mouse melanoma (P4), and its in-vivo arm is excluded by a pre-registered confound**, so `L-V34-NLRC5-FUNC` moved 0.85 → **0.88 only**. The two `OWNER-READY` rows were not re-run and are unchanged, and `L-W1-K3` is still a negative result and a design constraint. Full reasoning in the Night 14 section above. Nights 13, 12, 11, 10 and 9 were also NONE. Carol applies the bar; this lane does not contact the owner.
 
 BREAKTHROUGH CANDIDATES: none

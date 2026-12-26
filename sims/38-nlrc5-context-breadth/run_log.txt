@@ -1,0 +1,159 @@
+ARM B scale verification: {'max_abs_error_if_columns_are_log2': 4.1e-08, 'max_abs_error_if_columns_are_linear': 28.9834, 'conclusion': "the provider's per-sample columns ARE already log2 — its own log2FoldChange equals the difference of group means on them", 'n_rows': 31782}
+
+==============================================================================
+ARM B — GSE159377, HUVEC, siNLRC5 vs siNC, VEGFA-165, NO INTERFERON (the IFN-LOW condition Sim 36 could not evaluate)
+  ctrl=['siNC_1', 'siNC_2', 'siNC_3']
+  treat=['siNLRC5_1', 'siNLRC5_2', 'siNLRC5_3']
+==============================================================================
+  GATE NLRC5: ctrl=10.4587 treat=9.8034 d=-0.6553 sign=7/9
+  GATE -> FAILS — knockdown UNVERIFIED: falls by -0.6553 but sign agreement is only 7/9, not full. ARM NOT EVALUABLE.
+  class-I module    median=0.1079  n_scored=9/9  full-sign 0/9
+      HLA-A    ctrl=  15.2366 treat=  15.1954 d=  -0.0412 sign=5/9  scored
+      HLA-B    ctrl=  15.0222 treat=  15.5758 d=   0.5536 sign=6/9  scored
+      HLA-C    ctrl=  13.8127 treat=  14.5238 d=   0.7111 sign=6/9  scored
+      HLA-E    ctrl=  15.3952 treat=  15.5031 d=   0.1079 sign=6/9  scored
+      B2M      ctrl=  15.3655 treat=  16.1534 d=   0.7879 sign=8/9  scored
+      TAP1     ctrl=  12.3498 treat=  12.3206 d=  -0.0291 sign=5/9  scored
+      TAP2     ctrl=  11.9162 treat=   11.861 d=  -0.0552 sign=8/9  scored
+      PSMB8    ctrl=   11.669 treat=  11.5555 d=  -0.1136 sign=5/9  scored
+      PSMB9    ctrl=  10.0402 treat=  10.2749 d=   0.2348 sign=7/9  scored
+  housekeeping      median=0.2169  n_scored=5/5  full-sign 0/5
+      ACTB     ctrl=  16.3419 treat=  16.7515 d=   0.4096 sign=7/9  scored
+      GAPDH    ctrl=  17.0278 treat=  17.1991 d=   0.1713 sign=8/9  scored
+      RPL13A   ctrl=  16.0827 treat=  16.2995 d=   0.2169 sign=7/9  scored
+      TBP      ctrl=    9.171 treat=   9.2514 d=   0.0804 sign=6/9  scored
+      PPIA     ctrl=  14.9665 treat=  15.2773 d=   0.3108 sign=7/9  scored
+  IFN non-class-I   median=0.2047  n_scored=6/6  full-sign 1/6
+      IFIT1    ctrl=  12.2277 treat=  12.4015 d=   0.1738 sign=5/9  scored
+      IFIT3    ctrl=  11.3841 treat=  11.3689 d=  -0.0152 sign=4/9  scored
+      MX1      ctrl=  13.8989 treat=   14.316 d=   0.4171 sign=6/9  scored
+      OAS1     ctrl=  11.8387 treat=  12.0992 d=   0.2605 sign=7/9  scored
+      ISG15    ctrl=  14.2849 treat=  14.5205 d=   0.2356 sign=7/9  scored
+      IRF9     ctrl=   9.8692 treat=   9.4325 d=  -0.4367 sign=9/9  scored
+  [other] STAT1    d=   0.0439  scored
+  [other] NLRC5    d=  -0.6553  scored
+  [other] CIITA    d=  -0.0813  scored
+  [other] CD74     d=    0.247  scored
+  null: {'n_draws': 10000, 'panel_size': 9, 'n_pool': 22433, 'observed': 0.1079, 'percentile_of_observed_in_null': 81.74, 'null_median': -0.0718}
+  MODULE CRITERION -> NOT EVALUABLE — the adequacy gate did not pass, so the module reading carries no information about NLRC5 dependence  (module 0.1079 - hk 0.2169 = -0.109, bar -0.3)
+  K-38-D1 does not fire — the effect is class-I-specific (module 0.1079 vs IFN-non-classI 0.2047)
+
+ARM C/TDM: (13133, 4), columns=['TDM_sgScramble_1', 'TDM_sgScramble_2', 'TDM_sgNlrc5_1', 'TDM_sgNlrc5_2']
+
+==============================================================================
+ARM C/TDM — GSE233194, mouse B16F10 TDM, sgNlrc5 vs sgScramble
+  ctrl=['TDM_sgScramble_1', 'TDM_sgScramble_2']
+  treat=['TDM_sgNlrc5_1', 'TDM_sgNlrc5_2']
+==============================================================================
+  GATE Nlrc5: ctrl=4.18 treat=6.0909 d=1.9109 sign=4/4
+  GATE -> FAILS — the gene does not fall (1.9109). ARM NOT EVALUABLE.
+  class-I module    median=0.3612  n_scored=5/7  full-sign 5/5
+      H2-K1    ctrl=        - treat=        - d=        - sign=-/-  ABSENT FROM TABLE
+      H2-D1    ctrl=  11.3822 treat=  11.7669 d=   0.3847 sign=4/4  scored
+      B2m      ctrl=  11.6078 treat=  11.8902 d=   0.2824 sign=4/4  scored
+      Tap1     ctrl=   8.3133 treat=   8.6209 d=   0.3076 sign=4/4  scored
+      Tap2     ctrl=   7.1003 treat=   7.4614 d=   0.3612 sign=4/4  scored
+      Psmb8    ctrl=        - treat=        - d=        - sign=-/-  ABSENT FROM TABLE
+      Psmb9    ctrl=   5.2745 treat=   6.0756 d=   0.8011 sign=4/4  scored
+  housekeeping      median=0.0217  n_scored=5/5  full-sign 1/5
+      Actb     ctrl=  15.5975 treat=  15.6193 d=   0.0217 sign=3/4  scored
+      Gapdh    ctrl=  16.4768 treat=  16.4523 d=  -0.0245 sign=2/4  scored
+      Rpl13a   ctrl=   8.4032 treat=    8.473 d=   0.0698 sign=4/4  scored
+      Tbp      ctrl=   8.7096 treat=   8.6961 d=  -0.0135 sign=2/4  scored
+      Ppia     ctrl=  14.9155 treat=  14.9442 d=   0.0287 sign=3/4  scored
+  IFN non-class-I   median=0.206  n_scored=6/6  full-sign 0/6
+      Ifit1    ctrl=   7.9465 treat=   8.1439 d=   0.1975 sign=2/4  scored
+      Ifit3    ctrl=   7.5063 treat=    7.885 d=   0.3787 sign=3/4  scored
+      Mx1      ctrl=   6.0227 treat=    6.237 d=   0.2144 sign=2/4  scored
+      Oas1a    ctrl=   9.0234 treat=   9.1678 d=   0.1444 sign=3/4  scored
+      Isg15    ctrl=   8.6953 treat=   9.0845 d=   0.3892 sign=3/4  scored
+      Irf9     ctrl=   8.9916 treat=    9.128 d=   0.1365 sign=2/4  scored
+  [other] Stat1    d=   0.4076  scored
+  [other] Nlrc5    d=   1.9109  scored
+  [other] Ciita    d=        -  ABSENT FROM TABLE
+  [other] Cd74     d=        -  ABSENT FROM TABLE
+  [other] H2-T23   d=        -  ABSENT FROM TABLE
+  null: {'n_draws': 10000, 'panel_size': 5, 'n_pool': 13126, 'observed': 0.3612, 'percentile_of_observed_in_null': 99.63, 'null_median': -0.0009}
+  MODULE CRITERION -> NOT EVALUABLE — the adequacy gate did not pass, so the module reading carries no information about NLRC5 dependence  (module 0.3612 - hk 0.0217 = 0.3395, bar -0.3)
+  K-38-D1 FIRES — the whole interferon programme moves as much as the class-I module; not a class-I-specific effect (module 0.3612 vs IFN-non-classI 0.206)
+
+ARM C/TDMa: (13273, 4), columns=['TDMa_sgScramble_1', 'TDMa_sgScramble_2', 'TDMa_sgNlrc5_1', 'TDMa_sgNlrc5_2']
+
+==============================================================================
+ARM C/TDMa — GSE233194, mouse B16F10 TDMa, sgNlrc5 vs sgScramble
+  ctrl=['TDMa_sgScramble_1', 'TDMa_sgScramble_2']
+  treat=['TDMa_sgNlrc5_1', 'TDMa_sgNlrc5_2']
+==============================================================================
+  GATE Nlrc5: ctrl=7.9571 treat=11.6187 d=3.6616 sign=4/4
+  GATE -> FAILS — the gene does not fall (3.6616). ARM NOT EVALUABLE.
+  class-I module    median=2.0861  n_scored=5/7  full-sign 4/5
+      H2-K1    ctrl=        - treat=        - d=        - sign=-/-  ABSENT FROM TABLE
+      H2-D1    ctrl=   7.0287 treat=  11.9076 d=    4.879 sign=4/4  scored
+      B2m      ctrl=  12.8281 treat=  14.2398 d=   1.4117 sign=4/4  scored
+      Tap1     ctrl=   8.0484 treat=  10.1345 d=   2.0861 sign=4/4  scored
+      Tap2     ctrl=    5.985 treat=   5.7899 d=  -0.1952 sign=3/4  scored
+      Psmb8    ctrl=        - treat=        - d=        - sign=-/-  ABSENT FROM TABLE
+      Psmb9    ctrl=   5.2112 treat=   8.7676 d=   3.5565 sign=4/4  scored
+  housekeeping      median=-0.0524  n_scored=5/5  full-sign 3/5
+      Actb     ctrl=  15.5281 treat=  15.2646 d=  -0.2635 sign=4/4  scored
+      Gapdh    ctrl=   16.132 treat=  16.4282 d=   0.2962 sign=4/4  scored
+      Rpl13a   ctrl=   8.3583 treat=   8.4278 d=   0.0695 sign=2/4  scored
+      Tbp      ctrl=   8.4686 treat=   8.4162 d=  -0.0524 sign=3/4  scored
+      Ppia     ctrl=  15.0438 treat=  14.7684 d=  -0.2754 sign=4/4  scored
+  IFN non-class-I   median=-1.7183  n_scored=6/6  full-sign 6/6
+      Ifit1    ctrl=   8.0238 treat=   6.8375 d=  -1.1863 sign=4/4  scored
+      Ifit3    ctrl=   8.3865 treat=   6.5789 d=  -1.8076 sign=4/4  scored
+      Mx1      ctrl=   6.6053 treat=   5.9686 d=  -0.6367 sign=4/4  scored
+      Oas1a    ctrl=    7.249 treat=    3.301 d=  -3.9481 sign=4/4  scored
+      Isg15    ctrl=    8.199 treat=    6.134 d=   -2.065 sign=4/4  scored
+      Irf9     ctrl=   8.4419 treat=    6.813 d=  -1.6289 sign=4/4  scored
+  [other] Stat1    d=   -1.422  scored
+  [other] Nlrc5    d=   3.6616  scored
+  [other] Ciita    d=        -  ABSENT FROM TABLE
+  [other] Cd74     d=        -  ABSENT FROM TABLE
+  [other] H2-T23   d=        -  ABSENT FROM TABLE
+  null: {'n_draws': 10000, 'panel_size': 5, 'n_pool': 13262, 'observed': 2.0861, 'percentile_of_observed_in_null': 100.0, 'null_median': -0.0022}
+  MODULE CRITERION -> NOT EVALUABLE — the adequacy gate did not pass, so the module reading carries no information about NLRC5 dependence  (module 2.0861 - hk -0.0524 = 2.1385, bar -0.3)
+  K-38-D1 FIRES — the whole interferon programme moves as much as the class-I module; not a class-I-specific effect (module 2.0861 vs IFN-non-classI -1.7183)
+
+ARM C/VIVO: (14915, 8), columns=['VIVO_sgScramble_1', 'VIVO_sgScramble_2', 'VIVO_sgScramble_3', 'VIVO_sgScramble_4', 'VIVO_sgNlrc5_1', 'VIVO_sgNlrc5_2', 'VIVO_sgNlrc5_3', 'VIVO_sgNlrc5_4']
+
+==============================================================================
+ARM C/VIVO — GSE233194, mouse B16F10 VIVO, sgNlrc5 vs sgScramble
+  ctrl=['VIVO_sgScramble_1', 'VIVO_sgScramble_2', 'VIVO_sgScramble_3', 'VIVO_sgScramble_4']
+  treat=['VIVO_sgNlrc5_1', 'VIVO_sgNlrc5_2', 'VIVO_sgNlrc5_3', 'VIVO_sgNlrc5_4']
+==============================================================================
+  GATE Nlrc5: ctrl=9.2444 treat=11.9354 d=2.691 sign=16/16
+  GATE -> FAILS — the gene does not fall (2.691). ARM NOT EVALUABLE.
+  class-I module    median=2.2392  n_scored=7/7  full-sign 7/7
+      H2-K1    ctrl=   9.3849 treat=  11.7732 d=   2.3883 sign=16/16  scored
+      H2-D1    ctrl=  10.1867 treat=  14.8835 d=   4.6968 sign=16/16  scored
+      B2m      ctrl=  14.4122 treat=  16.4268 d=   2.0145 sign=16/16  scored
+      Tap1     ctrl=  11.2717 treat=  13.4411 d=   2.1694 sign=16/16  scored
+      Tap2     ctrl=   9.1277 treat=  10.8592 d=   1.7315 sign=16/16  scored
+      Psmb8    ctrl=   8.7402 treat=  11.6441 d=   2.9039 sign=16/16  scored
+      Psmb9    ctrl=  10.1453 treat=  12.3845 d=   2.2392 sign=16/16  scored
+  housekeeping      median=-0.3623  n_scored=5/5  full-sign 2/5
+      Actb     ctrl=   15.651 treat=  15.5868 d=  -0.0642 sign=10/16  scored
+      Gapdh    ctrl=   17.268 treat=  16.9025 d=  -0.3654 sign=15/16  scored
+      Rpl13a   ctrl=   8.1002 treat=    7.441 d=  -0.6592 sign=16/16  scored
+      Tbp      ctrl=   8.1832 treat=   8.2916 d=   0.1084 sign=11/16  scored
+      Ppia     ctrl=  15.1396 treat=  14.7774 d=  -0.3623 sign=16/16  scored
+  IFN non-class-I   median=1.0651  n_scored=6/6  full-sign 1/6
+      Ifit1    ctrl=   7.6367 treat=   7.7956 d=   0.1589 sign=10/16  scored
+      Ifit3    ctrl=   9.3138 treat=  10.5857 d=   1.2719 sign=13/16  scored
+      Mx1      ctrl=   7.5992 treat=   8.7953 d=   1.1961 sign=14/16  scored
+      Oas1a    ctrl=   8.7722 treat=   9.7237 d=   0.9515 sign=16/16  scored
+      Isg15    ctrl=    8.377 treat=   9.5556 d=   1.1787 sign=13/16  scored
+      Irf9     ctrl=   9.0915 treat=   9.4753 d=   0.3838 sign=15/16  scored
+  [other] Stat1    d=   1.8301  scored
+  [other] Nlrc5    d=    2.691  scored
+  [other] Ciita    d=   1.8213  scored
+  [other] Cd74     d=   2.6862  scored
+  [other] H2-T23   d=   4.4782  scored
+  null: {'n_draws': 10000, 'panel_size': 7, 'n_pool': 14862, 'observed': 2.2392, 'percentile_of_observed_in_null': 100.0, 'null_median': 0.0051}
+  MODULE CRITERION -> NOT EVALUABLE — the adequacy gate did not pass, so the module reading carries no information about NLRC5 dependence  (module 2.2392 - hk -0.3623 = 2.6015, bar -0.3)
+  K-38-D1 FIRES — the whole interferon programme moves as much as the class-I module; not a class-I-specific effect (module 2.2392 vs IFN-non-classI 1.0651)
+  K-38-E1 FIRES — immune content moves further than the module; the in-vivo module reading is CONFOUNDED BY COMPOSITION (immune 2.4815 vs module 2.2392)
+
+wrote sim38_verdict.json

@@ -1,0 +1,289 @@
+{
+ "access_date": "2026-12-26",
+ "queries": [
+  {
+   "count": "20",
+   "db": "gds",
+   "http_status": 200,
+   "ids": [
+    "200328407",
+    "200328406",
+    "200328405",
+    "200291596",
+    "200279546",
+    "200279467",
+    "200269295",
+    "200248117",
+    "200248116",
+    "200248040",
+    "200245914",
+    "200241371",
+    "200241370",
+    "200241369",
+    "200221131",
+    "200206039",
+    "200165032",
+    "200165729",
+    "200090978",
+    "200060740"
+   ],
+   "term": "(\"CIC-DUX4\"[All Fields] OR \"CIC::DUX4\"[All Fields] OR \"CIC DUX4\"[All Fields]) AND \"gse\"[Filter]"
+  },
+  {
+   "count": "18",
+   "db": "gds",
+   "http_status": 200,
+   "ids": [
+    "200328407",
+    "200328406",
+    "200328405",
+    "200291596",
+    "200295625",
+    "200295624",
+    "200295623",
+    "200279546",
+    "200279467",
+    "200269295",
+    "200248117",
+    "200248116",
+    "200245914",
+    "200241371",
+    "200241369",
+    "200206039",
+    "200165032",
+    "200165729"
+   ],
+   "term": "(CIC[All Fields] AND DUX4[All Fields]) AND \"expression profiling by high throughput sequencing\"[DataSet Type]"
+  },
+  {
+   "count": "12",
+   "db": "gds",
+   "http_status": 200,
+   "ids": [
+    "200291596",
+    "200289017",
+    "200289137",
+    "200276299",
+    "200248117",
+    "200248116",
+    "200248040",
+    "200241371",
+    "200241370",
+    "200241369",
+    "200217874",
+    "200090978"
+   ],
+   "term": "(\"CIC-rearranged\"[All Fields] OR \"CIC rearranged\"[All Fields]) AND \"gse\"[Filter]"
+  },
+  {
+   "count": "11",
+   "db": "gds",
+   "http_status": 200,
+   "ids": [
+    "200328407",
+    "200328406",
+    "200328405",
+    "200291596",
+    "200279467",
+    "200248117",
+    "200248116",
+    "200221131",
+    "200165032",
+    "200090978",
+    "200060740"
+   ],
+   "term": "(CIC[All Fields] AND DUX4[All Fields]) AND (knockdown[All Fields] OR siRNA[All Fields] OR shRNA[All Fields] OR degron[All Fields] OR inhibitor[All Fields] OR degrader[All Fields]) AND \"gse\"[Filter]"
+  }
+ ],
+ "series": {
+  "GSE165032": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 8,
+   "status_in_this_repo": "nights 10, 11 (patient-derived models)",
+   "taxon": "Homo sapiens",
+   "title": "Integrated molecular characterization of patient-derived models reveals therapeutic strategies for treating CIC-DUX4 sarcoma."
+  },
+  "GSE165729": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 9,
+   "status_in_this_repo": "night 11 + 13 (iP300w expression) \u2014 SPENT",
+   "taxon": "Homo sapiens",
+   "title": "Suppression of the CIC-DUX4 oncogene through p300/CBP inhibition"
+  },
+  "GSE206039": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 45,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus; Danio rerio",
+   "title": "VGLL2-NCOA2 leverages developmental programs for pediatric sarcomagenesis"
+  },
+  "GSE217874": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 17,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "Malignant progression of an ancestral bone marrow clone harboring a CIC-NUTM2A fusion in isolated myeloid sarcoma"
+  },
+  "GSE221131": {
+   "gdstype": "Expression profiling by array",
+   "n_samples": 12,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "Gene expression profile of Human synovial sarcoma cell lines treated with a PI3K inhibitor"
+  },
+  "GSE241369": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 10,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "Expression of the CIC-DUX4 fusion oncoprotein mirrors human CIC-rearranged sarcoma in a transgenic mouse model (RNA-Seq)"
+  },
+  "GSE241370": {
+   "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+   "n_samples": 6,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "Expression of the CIC-DUX4 fusion oncoprotein mirrors human CIC-rearranged sarcoma in a transgenic mouse model (ChIP-Seq)"
+  },
+  "GSE241371": {
+   "gdstype": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "n_samples": 16,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "Expression of the CIC-DUX4 fusion oncoprotein mirrors human CIC-rearranged sarcoma in a transgenic mouse model"
+  },
+  "GSE245914": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 6,
+   "status_in_this_repo": "night 11 (PDX)",
+   "taxon": "Homo sapiens",
+   "title": "RNA-sequencing of PDX from small round cell sarcomas"
+  },
+  "GSE248040": {
+   "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+   "n_samples": 44,
+   "status_in_this_repo": "nights 6, 9 (chromatin)",
+   "taxon": "Homo sapiens",
+   "title": "CIC-DUX4 chromatin profiling reveals new epigenetic dependencies and actionable therpaeutic targets in CIC-rearranged sarcomas [ChIP-seq]"
+  },
+  "GSE248116": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 10,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "CIC-DUX4 chromatin profiling reveals new epigenetic dependencies and actionable therpaeutic targets in CIC-rearranged sarcomas [RNA-seq]"
+  },
+  "GSE248117": {
+   "gdstype": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+   "n_samples": 54,
+   "status_in_this_repo": "named night 6 (chromatin)",
+   "taxon": "Homo sapiens",
+   "title": "CIC-DUX4 chromatin profiling reveals new epigenetic dependencies and actionable therpaeutic targets in CIC-rearranged sarcomas"
+  },
+  "GSE269295": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 6,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "The Capicua C1 Domain is Required for Full Activity of the CIC::DUX4 Fusion Oncoprotein"
+  },
+  "GSE276299": {
+   "gdstype": "Methylation profiling by genome tiling array",
+   "n_samples": 950,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "Comparison of DNA Methylation Based Classification Models for Precision Diagnostics of Central Nervous System Tumors"
+  },
+  "GSE279467": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 4,
+   "status_in_this_repo": "night 11 (POLE) \u2014 SPENT",
+   "taxon": "Homo sapiens",
+   "title": "The CIC::DUX4 oncoprotein maintains DNA integrity through direct regulation of the catalytic subunit of DNA polymerase epsilon (POLE)."
+  },
+  "GSE279546": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 6,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "The Capicua C1 Domain is Required for Full Activity of the CIC::DUX4 Fusion Oncoprotein."
+  },
+  "GSE289017": {
+   "gdstype": "Methylation profiling by genome tiling array",
+   "n_samples": 570,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "Preclinical Pediatric Molecular Analysis for Therapy Choice (MATCH)"
+  },
+  "GSE289137": {
+   "gdstype": "Methylation profiling by genome tiling array",
+   "n_samples": 687,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "crossNN is an explainable framework for cross-platform DNA methylation-based classification of tumors"
+  },
+  "GSE291596": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 12,
+   "status_in_this_repo": "night 11 (CDK2/CDK9) \u2014 SPENT",
+   "taxon": "Homo sapiens",
+   "title": "Co-targeting CDK2 and CDK9 inhibits MYC oncogenic programs and has anti-tumor effects in CIC-rearranged sarcoma"
+  },
+  "GSE295623": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 21,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "First Generation Tools for the Modeling of Capicua-Family Fusion Oncoprotein-Driven Cancers (May 2024 Dataset)"
+  },
+  "GSE295624": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 9,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "First Generation Tools for the Modeling of Capicua-Family Fusion Oncoprotein-Driven Cancers (April 2023 Dataset)"
+  },
+  "GSE295625": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 6,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Homo sapiens",
+   "title": "First Generation Tools for the Modeling of Capicua-Family Fusion Oncoprotein-Driven Cancers (February 2025 Dataset)"
+  },
+  "GSE328405": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 16,
+   "status_in_this_repo": "night 11 (Kitra-SRS ENPP3)",
+   "taxon": "Homo sapiens",
+   "title": "Targeting CIC::DUX4 sarcoma with Minnelide in a dual recombinase-initiated genetically engineered mouse model [MinnTimecourse_BulkRNAseq]"
+  },
+  "GSE328406": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 10,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "Targeting CIC::DUX4 sarcoma with Minnelide in a dual recombinase-initiated genetically engineered mouse model [dFLEx_BulkRNAseq]"
+  },
+  "GSE328407": {
+   "gdstype": "Expression profiling by high throughput sequencing",
+   "n_samples": 2,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "Targeting CIC::DUX4 sarcoma with Minnelide in a dual recombinase-initiated genetically engineered mouse model [dFLEx_snRNAseq]"
+  },
+  "GSE60740": {
+   "gdstype": "Expression profiling by array",
+   "n_samples": 31,
+   "status_in_this_repo": "nights 5, 10 (primary tumours)",
+   "taxon": "Homo sapiens",
+   "title": "Expression profiles of Ewing family of tumors authenticate distinct molecular entities"
+  },
+  "GSE90978": {
+   "gdstype": "Expression profiling by array",
+   "n_samples": 20,
+   "status_in_this_repo": "NOT PREVIOUSLY USED",
+   "taxon": "Mus musculus",
+   "title": "Gene expression profiles of mouse CIC-DUX4 sarcoma"
+  }
+ }
+}

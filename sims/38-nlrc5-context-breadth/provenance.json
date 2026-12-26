@@ -1,0 +1,930 @@
+{
+ "access_date": "2026-12-26",
+ "failures": [],
+ "part_a_lincs": {
+  "census": {
+   "a673_in_census": false,
+   "cell_line_counts": {
+    "<<missing cell_line field>>": 3122,
+    "A375": 691,
+    "A549": 1137,
+    "AGS": 402,
+    "BICR6": 472,
+    "DANG": 1,
+    "DLD1": 69,
+    "ES2": 860,
+    "HCC44": 164,
+    "HS944T": 3,
+    "HT29": 7,
+    "HUH751": 22,
+    "IPC298": 3,
+    "LCLC103H": 1,
+    "MCF7": 65,
+    "NPC": 5,
+    "PC3": 911,
+    "SNU761": 201,
+    "U251MG": 384,
+    "YAPC": 280
+   },
+   "ended_because": "SATURATED \u2014 20 consecutive pages added no new cell line",
+   "page_log": [
+    {
+     "http_status": 200,
+     "latency_s": 1.5,
+     "n": 200,
+     "new_cell_lines": 2,
+     "page": 0
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.2,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 1
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.4,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 2
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 3
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.3,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 4
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.0,
+     "n": 200,
+     "new_cell_lines": 3,
+     "page": 5
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 6
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.9,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 7
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.9,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 8
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.2,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 9
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 10
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 11
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.4,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 12
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 13
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 14
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.3,
+     "n": 200,
+     "new_cell_lines": 7,
+     "page": 15
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.8,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 16
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 17
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 18
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.1,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 19
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.6,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 20
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.9,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 21
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.8,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 22
+    },
+    {
+     "http_status": 200,
+     "latency_s": 3.2,
+     "n": 200,
+     "new_cell_lines": 1,
+     "page": 23
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.0,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 24
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.0,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 25
+    },
+    {
+     "http_status": 200,
+     "latency_s": 3.3,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 26
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.0,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 27
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.8,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 28
+    },
+    {
+     "http_status": 200,
+     "latency_s": 3.3,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 29
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.9,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 30
+    },
+    {
+     "http_status": 200,
+     "latency_s": 3.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 31
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.8,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 32
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.4,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 33
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 34
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.8,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 35
+    },
+    {
+     "http_status": 200,
+     "latency_s": 2.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 36
+    },
+    {
+     "http_status": 200,
+     "latency_s": 1.3,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 37
+    },
+    {
+     "http_status": 200,
+     "latency_s": 3.8,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 38
+    },
+    {
+     "http_status": 200,
+     "latency_s": 0.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 39
+    },
+    {
+     "http_status": 200,
+     "latency_s": 8.1,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 40
+    },
+    {
+     "http_status": 200,
+     "latency_s": 6.7,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 41
+    },
+    {
+     "http_status": 200,
+     "latency_s": 3.1,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 42
+    },
+    {
+     "http_status": 200,
+     "latency_s": 4.8,
+     "n": 200,
+     "new_cell_lines": 0,
+     "page": 43
+    }
+   ],
+   "pages_fetched": 44,
+   "records_sampled": 8800,
+   "stopping_rule": {
+    "max_pages": 120,
+    "page": 200,
+    "stop_pages": 20
+   }
+  },
+  "contested_query_attempts": [
+   {
+    "attempt": 1,
+    "error": null,
+    "http_status": 200,
+    "latency_s": 10.3,
+    "n_records": 0
+   },
+   {
+    "attempt": 2,
+    "error": null,
+    "http_status": 200,
+    "latency_s": 12.3,
+    "n_records": 0
+   },
+   {
+    "attempt": 3,
+    "error": null,
+    "http_status": 200,
+    "latency_s": 10.3,
+    "n_records": 0
+   },
+   {
+    "attempt": 4,
+    "error": null,
+    "http_status": 200,
+    "latency_s": 11.5,
+    "n_records": 0
+   }
+  ],
+  "contested_query_verdict": "consistent: every attempt returned 200",
+  "gate": {
+   "A375": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "A549": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "AGS": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "BICR6": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "ES2": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "HT29": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "MCF7": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "PC3": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "U251MG": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   },
+   "YAPC": {
+    "error": null,
+    "http_status": 200,
+    "n_records_capped_at_5": 5,
+    "reading": "records returned"
+   }
+  },
+  "notes": [],
+  "roundcell": {
+   "A204": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "A4573": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "A673": {
+    "any_pert": {
+     "error": null,
+     "http_status": 200,
+     "n_records_capped_at_25": 25,
+     "pert_type_counts": {
+      "Chemical": 25
+     }
+    },
+    "crispr_ko": {
+     "error": null,
+     "http_status": 200,
+     "n_records": 0,
+     "reading": "empty response"
+    }
+   },
+   "CHLA-10": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "CHLA10": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "CHLA9": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "EW8": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "EWS502": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "HT1080": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "IB120": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "KITRASRS": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "MESSA": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "RD": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "RD-ES": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "RDES": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "RH30": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "RH41": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "SAOS2": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "SJSA1": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "SK-ES-1": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "SK-N-MC": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "SKES1": {
+    "any_pert": {
+     "error": null,
+     "http_status": 200,
+     "n_records_capped_at_25": 25,
+     "pert_type_counts": {
+      "Chemical": 25
+     }
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "SKNMC": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": null,
+     "http_status": 200,
+     "n_records": 0,
+     "reading": "empty response"
+    }
+   },
+   "SW872": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "TC-71": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "TC71": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "TE-441-T": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "TE441T": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "TTC466": {
+    "any_pert": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records_capped_at_25": null,
+     "pert_type_counts": {}
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   },
+   "U2OS": {
+    "any_pert": {
+     "error": null,
+     "http_status": 200,
+     "n_records_capped_at_25": 25,
+     "pert_type_counts": {
+      "Overexpression": 25
+     }
+    },
+    "crispr_ko": {
+     "error": "TimeoutError('The read operation timed out')",
+     "http_status": null,
+     "n_records": null,
+     "reading": "BLOCKED \u2014 not an absence (ADR-0026)"
+    }
+   }
+  }
+ },
+ "part_bc_geo": {
+  "GSE159377_family.soft.gz": {
+   "bytes": 2306,
+   "sha256_computed_in_session": "6fcb1405352061351104524b135f5429b161247a17f190704950ccf537e017b2",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE159nnn/GSE159377/soft/GSE159377_family.soft.gz"
+  },
+  "GSE159377_gene_exp_with_symbol.xls.gz": {
+   "bytes": 3975931,
+   "sha256_computed_in_session": "961c3524d3df0761ff538475225d9f480ef2031c50aca18d6d820d642cc818c0",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE159nnn/GSE159377/suppl/GSE159377_gene_exp_with_symbol.xls.gz"
+  },
+  "GSE233194_TDM_DESeq2_log2_plus1_normalized_count.csv.gz": {
+   "bytes": 396123,
+   "sha256_computed_in_session": "a31f3d1af8fe1a223e883862f7818ccc87df9499b32d76df78a791aabde2d511",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233194/suppl/GSE233194_TDM_DESeq2_log2_%2B1_normalized_count.csv.gz"
+  },
+  "GSE233194_TDMa_DESeq2_log2_plus1_normalized_count.csv.gz": {
+   "bytes": 399230,
+   "sha256_computed_in_session": "1fdf2e69cc13dc80c4e2bdb613bde922ac24d860ca4b469e73b6e39994b2a3f7",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233194/suppl/GSE233194_TDMa_DESeq2_log2_%2B1_normalized_count.csv.gz"
+  },
+  "GSE233194_VIVO_DESeq2_log2_plus1_normalized_count.csv.gz": {
+   "bytes": 737611,
+   "sha256_computed_in_session": "0184548c39c453c791000d50d423b2229feec078f9baec762dabd7758e0d30bb",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233194/suppl/GSE233194_VIVO_DESeq2_log2_%2B1_normalized_count.csv.gz"
+  },
+  "GSE233194_family.soft.gz": {
+   "bytes": 3205,
+   "sha256_computed_in_session": "329dd064999d62312e8c4baf1554827cb970d6ca673fabfc5630e342e0275545",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233194/soft/GSE233194_family.soft.gz"
+  }
+ },
+ "part_d_gse203385": {
+  "http_status": 200,
+  "series_relation": [
+   "!Series_relation = SuperSeries of: GSE202852",
+   "!Series_relation = SuperSeries of: GSE203384",
+   "!Series_relation = SuperSeries of: GSE203430",
+   "!Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA839721"
+  ],
+  "series_type": [
+   "!Series_type = Expression profiling by high throughput sequencing"
+  ],
+  "subseries": {
+   "GSE203384": {
+    "http_status": 200,
+    "overall_design": [
+     "!Series_overall_design = Comparative gene expression profiling analysis of scRNA-seq data for Islets-like cells exposed, or not, to IFNa"
+    ]
+   },
+   "GSE203430": {
+    "http_status": 200,
+    "overall_design": [
+     "!Series_overall_design = Comparative gene expression profiling analysis of RNA-seq data for iPSC-derived islets-like cells exposed, or not, to IFNa"
+    ]
+   }
+  },
+  "suppl_dir_http_status": 404
+ }
+}

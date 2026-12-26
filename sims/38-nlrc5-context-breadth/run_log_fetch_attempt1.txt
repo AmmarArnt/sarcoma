@@ -1,0 +1,32 @@
+== PART A: SigCom LINCS CRISPR-Knockout availability by cell line ==
+   A.0 the contested query `A673 x CRISPR Knockout`, 4x
+       attempt 1: status=504 n=None (60.4 s)  <- HTTPError 504
+       attempt 2: status=504 n=None (60.4 s)  <- HTTPError 504
+       attempt 3: status=504 n=None (60.3 s)  <- HTTPError 504
+       attempt 4: status=504 n=None (60.4 s)  <- HTTPError 504
+       -> consistent: every attempt returned 504
+   A.1 positive-side census of pert_type='CRISPR Knockout' (pages of 200, stop after 20 barren pages, cap 120)
+       page 0: n=200 new_lines=4 total_lines=4 (13.2 s)
+       page 3: n=200 new_lines=1 total_lines=5 (30.3 s)
+       page 4: n=200 new_lines=1 total_lines=6 (0.8 s)
+       page 6: n=200 new_lines=1 total_lines=7 (0.8 s)
+       page 7: n=200 new_lines=1 total_lines=8 (0.8 s)
+       page 8: n=200 new_lines=1 total_lines=9 (6.7 s)
+       page 9: n=200 new_lines=0 total_lines=9 (20.7 s)
+       page 12: n=200 new_lines=1 total_lines=10 (0.7 s)
+       page 13: n=200 new_lines=1 total_lines=11 (4.2 s)
+       page 14: n=200 new_lines=4 total_lines=15 (17.0 s)
+       page 19: n=200 new_lines=0 total_lines=15 (0.9 s)
+       page 20: n=200 new_lines=1 total_lines=16 (1.0 s)
+       page 28: n=200 new_lines=1 total_lines=17 (23.3 s)
+       page 29: n=200 new_lines=0 total_lines=17 (0.8 s)
+       page 34: n=200 new_lines=1 total_lines=18 (4.1 s)
+       page 39: n=200 new_lines=0 total_lines=18 (1.0 s)
+       page 42: BLOCKED status=504 HTTPError 504
+       census ended: BLOCKED at page 42 (status 504) — census is UNSATURATED
+       8400 records, 18 distinct cell lines: ['<<missing cell_line field>>', 'A375', 'A549', 'AGS', 'BICR6', 'DANG', 'ES2', 'HCC1806', 'HCC44', 'HS944T', 'HT29', 'IPC298', 'LCLC103H', 'MCF7', 'PC3', 'SNU761', 'U251MG', 'YAPC']
+       A673 present in census: False
+   A.2 per-line corroboration — the ten gate lines Sim 36 used
+   A375       status=504 n=None
+   A549       status=504 n=None
+   AGS        status=200 n=5
