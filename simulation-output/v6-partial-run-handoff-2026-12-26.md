@@ -108,6 +108,37 @@ of dCBP or degrader), so June's Forward Hypothesis 2 is **retracted**.
 
 This matters beyond V3: BET and CDK4 are V1's rationale too. Recorded, not fixed; Era-A files untouched.
 
+### 2c-bis. "CDK4 is driver-robust" no longer holds as written — and that is a V1 claim
+
+`CLAUDE.md` and `.claude/agents/v1-lead.md` both carry that V1's throttle and cell-cycle targets "were found
+largely driver-robust (Sim 8)". The Synthetic-Lethality specialist **withdraws that for CDK4**: CDK4 is
+expressed on both branches, but on the CIC branch **`CCND2` and `CCNE1` sit above the Ewing maximum, `CDK6` is
+at the assay floor in all three CIC-DUX4 lines, and `RB1` is lower.** A CIC-branch CDK4 dependency is
+therefore **unmeasured**, not robust.
+
+The hard constraint underneath it: **none of the three CIC-DUX4 lines is in the DepMap CRISPR matrix at all
+(n = 0)**, so *every* CRISPR number in this vector is an Ewing-proxy **P1** number. Reported as a **block, not
+a zero** (ADR-0026) — DepMap PRISM and CTRP are access blocks; Project Score/Sanger, BioGRID ORCS, GEO custom
+screens and bioRxiv were not searched.
+
+Provenance is good: the run **reproduced Sim 2's nine Ewing means to within 0.005** and its file checksums
+match the `sims/02` and `sims/14` manifests. It also declares a comparator difference from v5 (selectivity
+computed against all lines *including* Ewing) as **a different quantity, not a failed reproduction** —
+exactly the ADR-0030 discipline.
+
+### 2c-ter. A standing layer's "reservoir-disjoint" framing is not supported for GPX4
+
+**GPX4 is a dependency in 27/27 Ewing lines** (mean −1.569, selectivity −0.736) — and those are the **bulk,
+CD99-high** lines. So the reservoir-disjoint framing in **ADR-0021 / `chemosensitivity-ddr-cellstate-layer.md`
+FH-10.2 is not supported for GPX4**, which was supposed to be the persister-selective arm against CDK4/6i on
+the bulk. The specialist asks that the layer's wording be tagged `[VERIFY]` and is explicit that **the layer
+is not retracted**. It did not edit the layer.
+
+Also of note, as a worked example of the research-assist boundary holding: June's claim of "limited in vivo
+effect of palbociclib" is **withdrawn** because the only retrievable abstract (PMID 28404587) says palbociclib
+*blocked* mouse CDS growth — and the `entail` model had scored the opposite claim as entailed (0.67). The
+specialist caught it by **re-reading the abstract**, which is precisely what `docs/12`'s boundary requires.
+
 ### 2d. One registered trial does name this phenotype
 
 **`NCT06414434` (BTX-A51), ACTIVE_NOT_RECRUITING**, registered 2024-05-07 — the only registered trial found
@@ -227,6 +258,14 @@ standing where it is. Flagged rather than resolved unilaterally.
 4. Re-verify anything perishable again if resumption slips past a few days — the 2026-12-26 stamps are the
    whole point of the refresh and they decay.
 5. Decide, separately and at owner level, what to do about the twelve defective Era-A PMIDs in §3.
+6. **Seven candidate lead-register items** are named by the Synthetic-Lethality specialist for a later night to
+   triage (it did **not** write them to the register, per this dispatch's limits): the transcription-machinery
+   family; MCL1/BCL2L1 state-contingency; GPX4 bulk-dependency vs the persister framing; CAMPFIRE and the
+   phase-2 CDK4/6i results; the PARP + irinotecan ORR; the EWS::FLI1–DHX9 mechanism vs SLFN11 mediation; and
+   CCNE1/CCND2/POLE expression on the CIC-DUX4 branch. Each needs the normal multi-night independence test
+   before it means anything.
+7. **Two specialists independently tagged the tazemetostat `2026-03-09` date `[VERIFY]`** before §2b pinned
+   the Federal Register. Treat §2b as the live answer and re-verify rather than carrying either date forward.
 
 ---
 

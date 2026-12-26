@@ -225,8 +225,9 @@ biological interest. Forward-lane items are in §7 and are never pruned by this 
   `CDK2 inhibitor` × sarcoma returned one WITHDRAWN breast/ovarian study). CDK9: `NCT05159518` PRT2527 (advanced solid tumours incl.
   sarcoma) **COMPLETED 2023-12-11**. Minnelide: nine registered studies, none in sarcoma. **Feasibility F3 (BTX-A51, a trial that
   names the disease) / F4–F5 for the rest.** `[re-verify]`. R-reason for the closed ones: not determined from the registry.
-- **Dietary modulator.** **None identified.** Minnelide's parent compound is a plant natural product with a narrow therapeutic
-  window `[VERIFY — general pharmacology, not re-sourced this session]`; "plant-derived" must not be read as "safe".
+- **Dietary modulator.** **None identified.** The Minnelide abstract states the drug "has already been demonstrated to be safe in clinical trials" (PMID 42302177, authors' statement; I did not verify the
+  trial record — nine registered studies, none in sarcoma). Minnelide is a prodrug of a plant-derived natural product (triptolide, `[VERIFY — general pharmacology, not re-sourced]`);
+  "plant-derived" must not be read as "safe" or as a dietary route.
 - **Driver contingency.** Defined on CIC::DUX4 and CIC::NUTM1 (**D1, D2**); the MYC-transcription logic is *plausibly* general but
   **untested outside CIC-rearranged models and Ewing-side ecteinascidin work**. Applies to D4/D5 only by extrapolation.
 - **What would kill it.** A CDS/CIC model in which the class shows no window over normal proliferating cells; a CIC-DUX4-negative
@@ -326,9 +327,11 @@ biological interest. Forward-lane items are in §7 and are never pruned by this 
   BH3 profile. This is §7 FH-SL3.
 - **Feasibility — the dominant fact, new today.**
   - **S64315 phase 1 in myeloid malignancies (`NCT02979366`; n = 38): 7 DLTs including increased cardiac biomarkers (n = 3), decreased
-    ejection fraction (n = 1) and hepatic events; the top dose was intolerable; no MTD defined; _no objective responses_** (PMID
-    42503467, epub 2026-07-26). AZD5991 phase 1: troponin elevations in 8/78 (10.3%) **but** elevated troponin T before any dose in
-    14/31 tested — a confounded signal (PMID 39167622). **MIK665 in a humanised-MCL-1 mouse: troponin T rises without detectable
+    ejection fraction (n = 1) and hepatic events; the 500-mg dose was intolerable; no MTD defined; *no objective responses*** (PMID
+    42503467, epub 2026-07-26; 1 MDS + 32 AML + 5 older untreated AML). AZD5991 phase 1 (monotherapy n = 61; combination n = 17): three MDS objective
+    responses; asymptomatic troponin I/T elevations in 8 patients (10.3%) **but** a post-hoc analysis found elevated troponin T in 14/31 patients
+    before any dose — a confounded signal, no association with cardiovascular risk factors (PMID 39167622, *Clin Cancer Res* 2024).
+    **Both are haematological series; no solid-tumour MCL1-inhibitor efficacy or tolerability dataset was found.** **MIK665 in a humanised-MCL-1 mouse: troponin T rises without detectable
     LV systolic impairment, largely reversible after cessation** (PMID 42609134, 2026-08-18).
   - **Trial landscape, ClinicalTrials.gov API v2, 2026-12-26:** across S64315, MIK665, AMG 176, AZD5991 and PRT1419 I found
     **no recruiting solid-tumour MCL1-inhibitor study.** `NCT02979366` COMPLETED; `NCT02992483`, `NCT03672695`, `NCT04629443`
@@ -357,7 +360,7 @@ biological interest. Forward-lane items are in §7 and are never pruned by this 
   The *dependency* itself may be state-contingent (FH-SL3). Prior-weighted applicability of the "re-arm" mechanism ≈ the D1+½·D2 mass.
 - **What would kill it.** BCL2L1/BCL-XL-low state turning out to explain the CIC sensitivity (then it is real but not fusion-gated);
   or the DUX4-domain-deleted CIC::DUX4 construct retaining MCL1 reliance; or any MCL1i class safety event that closes the cardiac gate for good.
-- **Confidence.** Mechanism in CIC::DUX4 models 0.7; **actionability ≤ 0.1** (no active trial, cardiac DLTs, no AML responses).
+- **Confidence.** Mechanism in CIC::DUX4 models 0.7; **actionability ≤ 0.1** (no recruiting solid-tumour trial; cardiac-biomarker DLTs; no S64315 responses in 38 myeloid patients — AZD5991 had three, all MDS).
 
 ### 3.6 GPX4 / ferroptosis — **new family; it complicates the persister layer rather than confirming it**
 
@@ -502,7 +505,7 @@ biological interest. Forward-lane items are in §7 and are never pruned by this 
 | MCL1i: `NCT02979366`, `NCT02992483`, `NCT03672695`, `NCT04629443`, `NCT04837677` | **COMPLETED** | none recruiting in a solid tumour |
 | MCL1i: `NCT04702425`, `NCT02675452`, `NCT05209152`, `NCT03797261` (**"Safety"**), `NCT03218683`, `NCT05107856` | **TERMINATED** | reasons in §3.5 |
 | `NCT05357768` CIC-DUX4 / BCOR-CCNB3 / URCS collaboration (tissue, no therapy) | RECRUITING; update 2025-05-30; est. primary completion 2026-12-31 (completion 2028-12-31) | not a treatment trial |
-| v5 §7 ten NCTs (`NCT06178614`, `NCT06063681`, `NCT04901702`, `NCT06827717`, `NCT07830667`, `NCT04068597`, `NCT03568656`, `NCT06403436`, `NCT05886634`, `NCT03880019`) | **all unchanged in status** (RECRUITING ×4 + NOT_YET ×1; COMPLETED ×2; ACTIVE_NOT_RECRUITING ×2…) | I did not re-check the ENPP-related scientific claims |
+| v5 §7 ten NCTs (`NCT06178614`, `NCT06063681`, `NCT04901702`, `NCT06827717`, `NCT07830667`, `NCT04068597`, `NCT03568656`, `NCT06403436`, `NCT05886634`, `NCT03880019`) | **all unchanged in status** (RECRUITING ×5, NOT_YET_RECRUITING ×1, COMPLETED ×2, ACTIVE_NOT_RECRUITING ×2) | I did not re-check the ENPP-related scientific claims |
 | `NCT02389244` REGOBONE | COMPLETED; update 2026-07-21 | CIC-cohort result **pending ≠ negative** (per `CLAUDE.md`); I did not find a published result |
 | Tazemetostat (TAZVERIK, NDA211723) | openFDA: **"Discontinued"** (US) | withdrawal *date* `[VERIFY]`; **EMA `[VERIFY]`** |
 | Palbociclib / ribociclib / abemaciclib | openFDA: **"Prescription"** | indications not re-read `[VERIFY]` |
