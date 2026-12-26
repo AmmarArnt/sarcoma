@@ -1,0 +1,142 @@
+null signatures: 150;  knocked-out gene present in L1000 space: 133
+distinct genes with a self-control: 80
+  cell       gene        cd  self_percentile works
+  A375     COL4A4 -0.000195        49.679565 False
+  A375      CRHBP  0.002487        65.782429 False
+  A375 CSGALNACT1 -0.021634         1.314188  True
+  A375     COL4A4 -0.004956        22.608907 False
+  A375        CR1  0.003690        69.660096 False
+  A375     DNAAF1 -0.006932        17.481950 False
+  A375    DCSTAMP -0.008087        13.669181 False
+  A375       DEDD -0.000906        46.329196 False
+  A375     DICER1 -0.003587        30.047862 False
+  A375        DAP  0.005871        78.924312 False
+  A549       NAE1  0.011122        91.417214 False
+  A549     BCL2L2 -0.001524        40.488359 False
+  A549      PDE4B -0.004367        26.283767 False
+  A549       GRM2  0.002058        63.129715 False
+  A549       JAK2 -0.003197        32.019145 False
+  A549        DBH -0.009892        10.732538 False
+  A549      ITPR1 -0.004938        26.478462 False
+  A549     ATP2B1  0.015488        95.773505 False
+  A549      GNRHR -0.001363        43.798167 False
+  A549     CLCNKB -0.003727        27.743977 False
+  A549     CHRNB4 -0.000316        48.722317 False
+  A549     CHRNA9 -0.005080        22.243855 False
+  A549      S1PR2 -0.003059        32.067819 False
+  A549       CASR -0.005590        20.978340 False
+   AGS      COASY -0.001300        41.680863 False
+   AGS       PAK2  0.003220        67.956518 False
+   AGS       PAK2 -0.009512        10.870447 False
+   AGS      COASY -0.006293        18.698791 False
+   AGS      ASAH1 -0.003716        27.703415 False
+   AGS       BCL2 -0.014732         4.348179  True
+   AGS      DUSP1  0.004921        74.981747 False
+   AGS      SIRT1  0.000883        57.759390 False
+   AGS      HDAC5  0.010264        89.851545 False
+   AGS      KIF11  0.009450        88.504908 False
+   AGS        ADK  0.011238        90.833131 False
+   AGS       MDM2  0.002144        65.571510 False
+   AGS      CASP9 -0.011720         8.412428  True
+ BICR6       PAK2  0.005180        75.979557 False
+ BICR6       PAK2 -0.015807         3.845218  True
+ BICR6      COASY  0.002003        62.967470 False
+ BICR6      ASAH1 -0.006283        19.761499 False
+ BICR6       BCL2  0.005051        76.320273 False
+ BICR6      DUSP1  0.011824        92.358238 False
+ BICR6      SIRT1  0.003801        69.554636 False
+ BICR6      HDAC5  0.000242        53.184067 False
+ BICR6      KIF11 -0.001209        43.027501 False
+ BICR6        ADK  0.014766        96.536059 False
+ BICR6       MDM2  0.007197        84.083719 False
+ BICR6      CASP9  0.006609        81.382331 False
+ BICR6       AKT1 -0.006493        18.406749 False
+   ES2       ACE2  0.005130        75.744301 False
+   ES2       PAK2  0.002470        65.287580 False
+   ES2       PAK2  0.002450        64.573700 False
+   ES2       FASN  0.004089        70.868825 False
+   ES2     CHI3L1  0.005418        78.080636 False
+   ES2      GDF15 -0.007749        13.782753 False
+   ES2     TRIM28  0.018422        97.606879 False
+   ES2      COASY -0.003422        31.183581 False
+   ES2       ACE2 -0.000893        43.644033 False
+   ES2       AKT1  0.005749        77.610124 False
+   ES2       AKT1  0.000209        51.026203 False
+   ES2       BRAF  0.001081        57.272654 False
+   ES2        MYC -0.004191        27.378924 False
+  HT29      COASY  0.009814        89.170114 False
+  HT29      ASAH1 -0.000535        48.657419 False
+  HT29       BCL2 -0.011491         8.071713  True
+  HT29      DUSP1  0.012396        92.974771 False
+  HT29      SIRT1  0.003956        72.296585 False
+  HT29      HDAC5 -0.000443        51.302020 False
+  HT29      KIF11 -0.006921        17.976799 False
+  HT29        ADK -0.010620         8.955950  True
+  HT29       MDM2  0.006689        83.272491 False
+  HT29      CASP9 -0.001474        43.116736 False
+  HT29       AKT1 -0.000195        50.936968 False
+  HT29       AKT1  0.005238        78.607934 False
+  HT29      HMGCR  0.004962        77.447879 False
+  HT29      EHMT2  0.005629        79.605743 False
+  MCF7      COASY -0.003138        33.252211 False
+  MCF7      ASAH1  0.007122        84.497445 False
+  MCF7      SCN3A  0.017882        96.933560 False
+  MCF7     PTGER3  0.021506        98.604689 False
+  MCF7       CNR1  0.010808        90.776345 False
+  MCF7     CACNB4  0.006997        82.858765 False
+  MCF7     ADORA1  0.001150        59.462967 False
+  MCF7       HNMT  0.022673        98.766934 False
+  MCF7      CANT1 -0.012341         7.082015  True
+  MCF7      ADRB1 -0.001968        38.387280 False
+  MCF7     KCNMA1 -0.002904        34.177010 False
+  MCF7      ABCA1 -0.010950         8.250183  True
+  MCF7       AOC3  0.023258        98.369433 False
+  MCF7     ADAM28 -0.002404        36.018496 False
+  MCF7      ACAT1 -0.007717        16.183986 False
+   PC3      COASY -0.006088        20.994565 False
+   PC3      ASAH1  0.002634        65.230794 False
+   PC3      ABCA8  0.025611        98.945404 False
+   PC3      ADCY3  0.004187        72.450718 False
+   PC3     BMPR1B -0.008150        14.602093 False
+   PC3      ABHD2  0.013473        94.410643 False
+   PC3       BRD2 -0.013073         5.808388  True
+   PC3     ABI3BP  0.003084        66.642330 False
+   PC3        ATR -0.003683        30.242557 False
+   PC3     BMPR1A  0.000929        57.767502 False
+   PC3     ACTR1A  0.001730        60.160623 False
+   PC3      ABCB9  0.017210        97.176929 False
+   PC3       DDR2 -0.014141         5.459560  True
+U251MG      COASY -0.016910         3.788432  True
+U251MG      ASAH1 -0.032841         0.243368  True
+U251MG       ATF2  0.003887        70.649793 False
+U251MG       ATG5 -0.002492        34.615073 False
+U251MG     ARNTL2  0.014287        95.449014 False
+U251MG       B9D1  0.003873        70.852600 False
+U251MG      ASAP1 -0.004294        27.638517 False
+U251MG      ATXN2 -0.011085         8.931614  True
+U251MG    ARHGEF3 -0.014563         4.989048  True
+U251MG     BCL11A  0.000276        53.735702 False
+U251MG     ARID5B  0.002067        60.769044 False
+U251MG      BCKDK  0.007453        83.329277 False
+U251MG     ARID1A  0.004975        77.050377 False
+  YAPC      COASY -0.005086        23.979882 False
+  YAPC       CARS  0.007094        83.272491 False
+  YAPC      COASY  0.000384        52.356616 False
+  YAPC      ASAH1 -0.000289        47.521700 False
+  YAPC      SCN3A -0.012154         6.992780  True
+  YAPC     PTGER3 -0.003554        28.725562 False
+  YAPC       CNR1 -0.026879         0.981585  True
+  YAPC     CACNB4 -0.006170        19.753387 False
+  YAPC     ADORA1 -0.003390        31.929910 False
+  YAPC       HNMT  0.043885        99.837755 False
+  YAPC      CANT1 -0.001056        46.905168 False
+  YAPC      ADRB1 -0.001088        44.787864 False
+  YAPC     KCNMA1 -0.002749        31.962359 False
+  YAPC      ABCA1 -0.008229        12.720045 False
+  YAPC       AOC3 -0.016804         3.366594  True
+
+median self-percentile          = 49.7   (50 expected under zero sensitivity)
+fraction in the bottom decile    = 0.128 (17/133)  0.10 expected;  binomial one-sided p = 0.1757
+Wilcoxon(self-percentile < 50)   p = 0.504
+
+wrote sim36_partD_verdict.json

@@ -1,0 +1,70 @@
+detected 22091 symbols; decile sizes [2209, 2209, 2209, 2203, 2215, 2209, 2209, 2209, 2209, 2210]
+decile baseline-FPKM ranges:
+  decile 0: n= 2209  FPKM     0.0000 ..     0.1759  median percentile-delta  +8.734
+  decile 1: n= 2209  FPKM     0.1761 ..     0.6442  median percentile-delta  +1.893
+  decile 2: n= 2209  FPKM     0.6444 ..     1.2318  median percentile-delta  -1.685
+  decile 3: n= 2203  FPKM     1.2322 ..     2.4198  median percentile-delta  -1.956
+  decile 4: n= 2215  FPKM     2.4213 ..     4.8015  median percentile-delta  -0.960
+  decile 5: n= 2209  FPKM     4.8020 ..     9.2494  median percentile-delta  +1.191
+  decile 6: n= 2209  FPKM     9.2527 ..    16.9564  median percentile-delta  +0.552
+  decile 7: n= 2209  FPKM    16.9570 ..    33.0987  median percentile-delta  -0.012
+  decile 8: n= 2209  FPKM    33.1279 ..    79.0641  median percentile-delta  -0.499
+  decile 9: n= 2210  FPKM    79.0958 .. 19047.3468  median percentile-delta  -0.298
+
+CLASS-I MODULE (all 10)  (n scored 10) -> median within-decile percentile 66.7 [50 expected under the null; >=90 rises above its class, <=10 falls below]
+    HLA-A   baseline    12.896 (decile 6)  delta  +0.659  within-decile pct  50.66  indistinguishable
+    HLA-B   baseline    85.183 (decile 9)  delta  -2.340  within-decile pct  29.82  indistinguishable
+    HLA-C   baseline     6.374 (decile 5)  delta  -3.596  within-decile pct  35.04  indistinguishable
+    B2M     baseline   533.768 (decile 9)  delta  +1.364  within-decile pct  81.09  indistinguishable
+    TAP1    baseline     1.534 (decile 3)  delta +14.366  within-decile pct  89.06  indistinguishable
+    TAP2    baseline    14.712 (decile 6)  delta  +1.443  within-decile pct  53.83  indistinguishable
+    NLRC5   baseline     1.092 (decile 2)  delta  -3.708  within-decile pct  42.87  indistinguishable
+    HLA-E   baseline    50.902 (decile 8)  delta  +5.204  within-decile pct  82.07  indistinguishable
+    PSMB8   baseline     2.121 (decile 3)  delta  +9.268  within-decile pct  79.57  indistinguishable
+    PSMB9   baseline     0.647 (decile 2)  delta +18.846  within-decile pct  94.39  ABOVE its expression class
+
+LOADING sub-panel  (n scored 6) -> median within-decile percentile 81.6 [50 expected under the null; >=90 rises above its class, <=10 falls below]
+    TAP1    baseline     1.534 (decile 3)  delta +14.366  within-decile pct  89.06  indistinguishable
+    TAP2    baseline    14.712 (decile 6)  delta  +1.443  within-decile pct  53.83  indistinguishable
+    PSMB8   baseline     2.121 (decile 3)  delta  +9.268  within-decile pct  79.57  indistinguishable
+    PSMB9   baseline     0.647 (decile 2)  delta +18.846  within-decile pct  94.39  ABOVE its expression class
+    B2M     baseline   533.768 (decile 9)  delta  +1.364  within-decile pct  81.09  indistinguishable
+    HLA-E   baseline    50.902 (decile 8)  delta  +5.204  within-decile pct  82.07  indistinguishable
+
+HEAVY-CHAIN sub-panel  (n scored 3) -> median within-decile percentile 35.0 [50 expected under the null; >=90 rises above its class, <=10 falls below]
+    HLA-A   baseline    12.896 (decile 6)  delta  +0.659  within-decile pct  50.66  indistinguishable
+    HLA-B   baseline    85.183 (decile 9)  delta  -2.340  within-decile pct  29.82  indistinguishable
+    HLA-C   baseline     6.374 (decile 5)  delta  -3.596  within-decile pct  35.04  indistinguishable
+
+HOUSEKEEPING (night 11's anchor)  (n scored 5) -> median within-decile percentile 51.8 [50 expected under the null; >=90 rises above its class, <=10 falls below]
+    ACTB    baseline  3684.964 (decile 9)  delta  -0.214  within-decile pct  51.76  indistinguishable
+    GAPDH   baseline  1524.785 (decile 9)  delta  -0.220  within-decile pct  51.54  indistinguishable
+    RPL13A  baseline 13078.924 (decile 9)  delta  -0.015  within-decile pct  57.47  indistinguishable
+    TBP     baseline    19.263 (decile 7)  delta  +0.851  within-decile pct  52.92  indistinguishable
+    PPIA    baseline  2215.512 (decile 9)  delta  -0.421  within-decile pct  47.60  indistinguishable
+
+SECOND STABLE SET (20)  (n scored 20) -> median within-decile percentile 58.1 [50 expected under the null; >=90 rises above its class, <=10 falls below]
+    RPL13A  baseline 13078.924 (decile 9)  delta  -0.015  within-decile pct  57.47  indistinguishable
+    RPS18   baseline  6116.501 (decile 9)  delta  +0.009  within-decile pct  59.19  indistinguishable
+    RPL37A  baseline  4490.574 (decile 9)  delta  +0.018  within-decile pct  59.50  indistinguishable
+    RPLP1   baseline  3748.409 (decile 9)  delta  +0.033  within-decile pct  59.95  indistinguishable
+    RPS29   baseline   548.174 (decile 9)  delta  -0.748  within-decile pct  42.71  indistinguishable
+    EEF1A1  baseline 13279.501 (decile 9)  delta  +0.000  within-decile pct  58.78  indistinguishable
+    EIF4A2  baseline  1106.769 (decile 9)  delta  +0.394  within-decile pct  68.37  indistinguishable
+    UBC     baseline   924.734 (decile 9)  delta  +0.422  within-decile pct  68.82  indistinguishable
+    UBB     baseline  2734.540 (decile 9)  delta  +0.178  within-decile pct  63.44  indistinguishable
+    PGK1    baseline   696.336 (decile 9)  delta  -0.585  within-decile pct  45.34  indistinguishable
+    TPI1    baseline  1540.606 (decile 9)  delta  -0.250  within-decile pct  51.00  indistinguishable
+    ALDOA   baseline   882.489 (decile 9)  delta  -0.121  within-decile pct  54.12  indistinguishable
+    ENO1    baseline  1797.368 (decile 9)  delta  -1.305  within-decile pct  37.74  indistinguishable
+    LDHA    baseline  1457.348 (decile 9)  delta  -0.800  within-decile pct  42.13  indistinguishable
+    PKM     baseline  1109.866 (decile 9)  delta  -0.128  within-decile pct  53.98  indistinguishable
+    VCP     baseline   267.239 (decile 9)  delta  +0.161  within-decile pct  63.08  indistinguishable
+    CANX    baseline   858.514 (decile 9)  delta  +0.477  within-decile pct  69.64  indistinguishable
+    CALR    baseline  1538.075 (decile 9)  delta  -0.285  within-decile pct  50.41  indistinguishable
+    HSPA8   baseline  2433.983 (decile 9)  delta  -0.021  within-decile pct  57.24  indistinguishable
+    YWHAZ   baseline   663.938 (decile 9)  delta  +0.551  within-decile pct  71.00  indistinguishable
+
+SPLIT READ: loading 81.6 vs heavy-chain 35.0 (difference +46.5 percentile points within matched expression classes)
+
+wrote sim37_leg4_verdict.json

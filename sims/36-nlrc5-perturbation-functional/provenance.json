@@ -1,0 +1,1119 @@
+{
+ "failures": [],
+ "geo": {
+  "GSE202852_family.soft.gz": {
+   "bytes": 6144,
+   "sha256": "243fa26ff7fc68f9401b9cc909e2eba552fb45fdd82416ba8e94071e5e8b42b4",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE202nnn/GSE202852/soft/GSE202852_family.soft.gz"
+  },
+  "GSE202852_processed_data.tsv.gz": {
+   "bytes": 6226765,
+   "sha256": "096e90c3fbdeb941ec11b13ffd2dd46dc672ef58347c4825d18868ca5d1bda0a",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE202nnn/GSE202852/suppl/GSE202852_processed_data.tsv.gz"
+  }
+ },
+ "lincs_nlrc5": {
+  "XPR021_A375.311_96H_H01_NLRC5": {
+   "cell_line": "A375",
+   "cmap_id": "XPR021_A375.311_96H:H01",
+   "disease": "melanoma",
+   "sha256_as_published_in_metadata": "22031568b0b2545d0ec7ab1476c68fabfe9dd9e154ef24b5c5437a94f396f791",
+   "sha256_computed_in_session": "241158d48cd7e73cd60c8bc7f077e3c703e9e03716f76e3f522b38d291ec3a24",
+   "tissue": "skin of body",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_A375.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_A375.311_96H_J21_NLRC5": {
+   "cell_line": "A375",
+   "cmap_id": "XPR021_A375.311_96H:J21",
+   "disease": "melanoma",
+   "sha256_as_published_in_metadata": "3403a1fcfea30695733ea4ae86df195f3487c7cd3872b64016ad221b8d02f250",
+   "sha256_computed_in_session": "783be01183beaefe02035c0277c8fe3f8656387b9ad7380b29c2ae1acb78d5dc",
+   "tissue": "skin of body",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_A375.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_A549.311_96H_H01_NLRC5": {
+   "cell_line": "A549",
+   "cmap_id": "XPR021_A549.311_96H:H01",
+   "disease": "lung cancer",
+   "sha256_as_published_in_metadata": "acfa41afdcff8957046b7532a5db38eac1f330789f38d6702f9e7ec66ba3fe5d",
+   "sha256_computed_in_session": "8a5a7c778c370a69748f4580791de9de0b631049efd339d1b0301be2beefd383",
+   "tissue": "lung",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_A549.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_A549.311_96H_J21_NLRC5": {
+   "cell_line": "A549",
+   "cmap_id": "XPR021_A549.311_96H:J21",
+   "disease": "lung cancer",
+   "sha256_as_published_in_metadata": "b2a3ca4170d889664b89b563e7d091b5a0933c343f40e62bd4133cb7fdbeb144",
+   "sha256_computed_in_session": "3a1cc2e504b50cf516e694f2e9eb4b26e0223dbe1e214ffdff468fa288c0e151",
+   "tissue": "lung",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_A549.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_AGS.311_96H_H01_NLRC5": {
+   "cell_line": "AGS",
+   "cmap_id": "XPR021_AGS.311_96H:H01",
+   "disease": "gastric adenocarcinoma",
+   "sha256_as_published_in_metadata": "cd7d40384aed60baf5d06cd61ae356e0de5af8b6fd200d2eedf8951abebfcd8a",
+   "sha256_computed_in_session": "dc50e42dfd6ea5172f9d6b67160da3aca0a105f0d34730bb4eb050d698a8f9f3",
+   "tissue": "stomach",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_AGS.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_AGS.311_96H_J21_NLRC5": {
+   "cell_line": "AGS",
+   "cmap_id": "XPR021_AGS.311_96H:J21",
+   "disease": "gastric adenocarcinoma",
+   "sha256_as_published_in_metadata": "9ada2d57b46f9f4d176f3a0fc8b4d4d047530a4dc8619add4a0cb2fc7ca40d1e",
+   "sha256_computed_in_session": "353e4cc83f347a58ef98f45e90cd6be43effc2b18c66556131252b3233995f62",
+   "tissue": "stomach",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_AGS.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_BICR6.311_96H_H01_NLRC5": {
+   "cell_line": "BICR6",
+   "cmap_id": "XPR021_BICR6.311_96H:H01",
+   "disease": "carcinoma",
+   "sha256_as_published_in_metadata": "d82b47928077c42cdc9236a5b75b89ecfcff747c7d04007327501a1fdfa871c5",
+   "sha256_computed_in_session": "c83452e7e4f694b77832361e3a34ccbc3bc357c6851b5df7c7c11854161aebad",
+   "tissue": "hypopharynx",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_BICR6.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_BICR6.311_96H_J21_NLRC5": {
+   "cell_line": "BICR6",
+   "cmap_id": "XPR021_BICR6.311_96H:J21",
+   "disease": "carcinoma",
+   "sha256_as_published_in_metadata": "af29dd1bbc22f352101f68daed3b8996086bcb731acb0059ec8bd2f20d593653",
+   "sha256_computed_in_session": "4ed24d3bc91f2081a731f423fbb062341b5e8e3657fe47b2132a7f519d026475",
+   "tissue": "hypopharynx",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_BICR6.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_ES2.311_96H_H01_NLRC5": {
+   "cell_line": "ES2",
+   "cmap_id": "XPR021_ES2.311_96H:H01",
+   "disease": "ovarian carcinoma",
+   "sha256_as_published_in_metadata": "c3eea560a3c86c82201703309f1519b636b51e48ddb6f008bb5c633b36ba0f37",
+   "sha256_computed_in_session": "d6036a170fbb685d5be2ac5811475666c4f220237d04a2df5f97ad3d2c486dee",
+   "tissue": "ovary",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_ES2.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_ES2.311_96H_J21_NLRC5": {
+   "cell_line": "ES2",
+   "cmap_id": "XPR021_ES2.311_96H:J21",
+   "disease": "ovarian carcinoma",
+   "sha256_as_published_in_metadata": "d6206336a7134fc70bf7277b8713d835668695b47f301be8d1ce7448169397a4",
+   "sha256_computed_in_session": "ec3e7e48312cf478e79ba6329c5639e86da63cc3fa451c96df4335bcf1664886",
+   "tissue": "ovary",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_ES2.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_HT29.311_96H_H01_NLRC5": {
+   "cell_line": "HT29",
+   "cmap_id": "XPR021_HT29.311_96H:H01",
+   "disease": "colon adenocarcinoma",
+   "sha256_as_published_in_metadata": "64fac4603eec18289bdfca73f970cf765019aff3cfe9773856ab113ef9da5ca6",
+   "sha256_computed_in_session": "93ccee6e5ac224ef93b1c2c87c5838ccd9d6fe5e7ba6131928d795e10d365013",
+   "tissue": "colon",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_HT29.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_HT29.311_96H_J21_NLRC5": {
+   "cell_line": "HT29",
+   "cmap_id": "XPR021_HT29.311_96H:J21",
+   "disease": "colon adenocarcinoma",
+   "sha256_as_published_in_metadata": "cbea54a3e7085fcab651fa92bf1dbe7f0b386bf6b7c411bd36e098d8ec76ca55",
+   "sha256_computed_in_session": "2b8b03430af830239b2be693a76e77d83da3474d6f4f6efe8835e0198aedc51d",
+   "tissue": "colon",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_HT29.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_MCF7.311_96H_H01_NLRC5": {
+   "cell_line": "MCF7",
+   "cmap_id": "XPR021_MCF7.311_96H:H01",
+   "disease": "breast adenocarcinoma",
+   "sha256_as_published_in_metadata": "438d1fa3f8eb24416d2864f661390b2b04e0af1cfcdb9e0aa6f396a59a87b8b3",
+   "sha256_computed_in_session": "a5c6ff1717f4c429dbb75d57233c881a7d4e48e329a79b8373eea7ff6dbef078",
+   "tissue": "breast",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_MCF7.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_MCF7.311_96H_J21_NLRC5": {
+   "cell_line": "MCF7",
+   "cmap_id": "XPR021_MCF7.311_96H:J21",
+   "disease": "breast adenocarcinoma",
+   "sha256_as_published_in_metadata": "203cc55480b4c40cbdfda88a7b6a03f485e7538de17702e13243304e1a1b290b",
+   "sha256_computed_in_session": "bdedbd31afeabfa243186f4205825a6d07fe67f0104e098219fcf4f73a466388",
+   "tissue": "breast",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_MCF7.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_PC3.311B_96H_H01_NLRC5": {
+   "cell_line": "PC3",
+   "cmap_id": "XPR021_PC3.311B_96H:H01",
+   "disease": "prostate adenocarcinoma",
+   "sha256_as_published_in_metadata": "fa8e9f4ae3b53100855c123e9805a809c14b5243c92d68ed30837a27690e50eb",
+   "sha256_computed_in_session": "ae9a81cbad9fcf526562e38fc300f701c196b89b2939bd50780678d7119b7d6e",
+   "tissue": "prostate gland",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_PC3.311B_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_PC3.311B_96H_J21_NLRC5": {
+   "cell_line": "PC3",
+   "cmap_id": "XPR021_PC3.311B_96H:J21",
+   "disease": "prostate adenocarcinoma",
+   "sha256_as_published_in_metadata": "7dad1c95a5c01be21108d8f91bc8161eaf36d878398af8eddc597b8915248a40",
+   "sha256_computed_in_session": "83dbf529ac1001ae4074c05041a945dcc6829992db1d290171e1ec9e75d7c384",
+   "tissue": "prostate gland",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_PC3.311B_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_U251MG.311_96H_H01_NLRC5": {
+   "cell_line": "U251MG",
+   "cmap_id": "XPR021_U251MG.311_96H:H01",
+   "disease": "astrocytoma",
+   "sha256_as_published_in_metadata": "30e100358db51af5ec9739a898cdc550a2756a9d28c20282cf9c6eb7f14e07bc",
+   "sha256_computed_in_session": "0b667060c9388d5f2bbca44553fc06a9ae11296dfc9ee8e083486eace2130ae0",
+   "tissue": "brain",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_U251MG.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_U251MG.311_96H_J21_NLRC5": {
+   "cell_line": "U251MG",
+   "cmap_id": "XPR021_U251MG.311_96H:J21",
+   "disease": "astrocytoma",
+   "sha256_as_published_in_metadata": "41e269ba59a1c2f50834a8c24cc83fc859e418c558c8af7b0d499532c9489887",
+   "sha256_computed_in_session": "3deeac0119e4fccdd1200699fe7f9ac7b7dc3d45bc0bebbbc24aeead5a2f8d28",
+   "tissue": "brain",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_U251MG.311_96H_J21_NLRC5.tsv"
+  },
+  "XPR021_YAPC.311_96H_H01_NLRC5": {
+   "cell_line": "YAPC",
+   "cmap_id": "XPR021_YAPC.311_96H:H01",
+   "disease": "pancreatic carcinoma",
+   "sha256_as_published_in_metadata": "e93a44efd05aa0b22a0ea3e1095bac82dfb3718c8fe7ffd210b35ad08c13f8f2",
+   "sha256_computed_in_session": "d65b02b50701b439d411436383e5783cca14411d0eecc6c9fb2366f06d72b17a",
+   "tissue": "pancreas",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_YAPC.311_96H_H01_NLRC5.tsv"
+  },
+  "XPR021_YAPC.311_96H_J21_NLRC5": {
+   "cell_line": "YAPC",
+   "cmap_id": "XPR021_YAPC.311_96H:J21",
+   "disease": "pancreatic carcinoma",
+   "sha256_as_published_in_metadata": "bd66bf3780ab6c279e33c75a09d2a6ea466d1c669226d43a297fc23b7ca25069",
+   "sha256_computed_in_session": "2e088e61e435c7486e26566be5a707b65c644fce4586f06c1ca4bb5f1e33f83d",
+   "tissue": "pancreas",
+   "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR021_YAPC.311_96H_J21_NLRC5.tsv"
+  }
+ },
+ "lincs_null": {
+  "A375": [
+   {
+    "local_id": "XPR015_A375.311_96H_M21_COL4A4",
+    "pert_name": "COL4A4",
+    "sha256_computed_in_session": "573f90a418b8acc6c249de72941ec55fe0a3036f7470d1d0ae7336aeda4149e5",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_M21_COL4A4.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_M22_CRHBP",
+    "pert_name": "CRHBP",
+    "sha256_computed_in_session": "a4ee70b3dc96d8fbf055f68a2af1e123fe244ed86ca26ccdeacf1fc491d67ab6",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_M22_CRHBP.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_O08_CSGALNACT1",
+    "pert_name": "CSGALNACT1",
+    "sha256_computed_in_session": "0db80bb05b69fd45bfc615ea375875f1cde512b8039cb7b328f72af947d128bf",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_O08_CSGALNACT1.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_O09_COL4A4",
+    "pert_name": "COL4A4",
+    "sha256_computed_in_session": "6978d4c1fa12a9043bc15dd5ee7d7ca800a5d8b7e5150c3c3585f807f51da82c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_O09_COL4A4.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_M23_CR1",
+    "pert_name": "CR1",
+    "sha256_computed_in_session": "dc4bb80c59365319cc84c74be4ca9d441ab51b1f8d091c49b582c04c6536ce83",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_M23_CR1.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_M24_CT45A6",
+    "pert_name": "CT45A6",
+    "sha256_computed_in_session": "0a77854ca399f00fa133040f55a6d2aeecd2246c6eda694f961e488c397fd31c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_M24_CT45A6.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N01_DCST1",
+    "pert_name": "DCST1",
+    "sha256_computed_in_session": "447c7b5c9ffe4a4d54d709361458620c5714351e98310e92aa6ca5175f47c786",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N01_DCST1.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N02_DNAAF1",
+    "pert_name": "DNAAF1",
+    "sha256_computed_in_session": "d97d36ce29cf9da4cfb17d73e1d8d167445cca322bc79e874ee2084afd6d6c56",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N02_DNAAF1.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N03_DCSTAMP",
+    "pert_name": "DCSTAMP",
+    "sha256_computed_in_session": "5da5147210a4eb03776bbf498886d54d4ae602db5c1b1d4974c8133bcd746a80",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N03_DCSTAMP.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N04_DEFB106B",
+    "pert_name": "DEFB106B",
+    "sha256_computed_in_session": "a052447cc536c784458d20c80c9adcd9a8d948b5baac737c84e24c6bf64eaf24",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N04_DEFB106B.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N05_CYP2S1",
+    "pert_name": "CYP2S1",
+    "sha256_computed_in_session": "0a7a5a1a7d54577954ffdd9c0d2b228131717dd03098546bcd39e6a95ea8c53c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N05_CYP2S1.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N06_DEDD",
+    "pert_name": "DEDD",
+    "sha256_computed_in_session": "d7e1402206d94d98d4b3b7f390bab7ccf9bfbe03b7ca907c52de62801ae6ee41",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N06_DEDD.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N07_CYB5D1",
+    "pert_name": "CYB5D1",
+    "sha256_computed_in_session": "621aa4f408a0cb8bf7a47ed1efe72f5b5381c770fbf4253a0ec6335df7623803",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N07_CYB5D1.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N08_DICER1",
+    "pert_name": "DICER1",
+    "sha256_computed_in_session": "420fd191a890671a9648f6dc39d1d1f698969027025334473bed8482833cba67",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N08_DICER1.tsv"
+   },
+   {
+    "local_id": "XPR015_A375.311_96H_N09_DAP",
+    "pert_name": "DAP",
+    "sha256_computed_in_session": "9ffda4c04725b3aeb4d5c4ff04cd9282597aba4530c9e0ead82fa2815786deda",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR015_A375.311_96H_N09_DAP.tsv"
+   }
+  ],
+  "A549": [
+   {
+    "local_id": "XPR008_A549.311_96H_K20_NAE1",
+    "pert_name": "NAE1",
+    "sha256_computed_in_session": "378d555da96d82b3194c82a4c9a9e5a691a914e4fb8a0b60f1de84de3b7439fe",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_K20_NAE1.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_K21_BCL2L2",
+    "pert_name": "BCL2L2",
+    "sha256_computed_in_session": "9c169115d6c94ff960525a479892db11d9e457c6220b878f5b6c28cb3f9a4c3f",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_K21_BCL2L2.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_K22_PDE4B",
+    "pert_name": "PDE4B",
+    "sha256_computed_in_session": "c5085cdb57096da0aea826724a25eeca32bc8ec9e7914f59ba477c0a6c06a91e",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_K22_PDE4B.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_K23_GRM2",
+    "pert_name": "GRM2",
+    "sha256_computed_in_session": "403f02813df376732d345c5bfcb454271beb202b2a1f7b29d82c92310f7fcb31",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_K23_GRM2.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_K24_JAK2",
+    "pert_name": "JAK2",
+    "sha256_computed_in_session": "d78d09cc81eba7f24438d62d7df5fb855abed4f40dcee7f57a85cd86c1d132fc",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_K24_JAK2.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L01_DBH",
+    "pert_name": "DBH",
+    "sha256_computed_in_session": "fc511e475b74a2f3ef35bcf370827c448098e48febdf9016d2da75723d290b73",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L01_DBH.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L02_ITPR1",
+    "pert_name": "ITPR1",
+    "sha256_computed_in_session": "167a5d465c114da83f3a1f15d3da62f33932b02d20c15457ed44960330353f27",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L02_ITPR1.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L05_ATP2B1",
+    "pert_name": "ATP2B1",
+    "sha256_computed_in_session": "531e6a1ba3cbf620a7ee9bcf286becfd54c93d6316fc500dbbffabc2cbfd8291",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L05_ATP2B1.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L06_GPBAR1",
+    "pert_name": "GPBAR1",
+    "sha256_computed_in_session": "2e8171041690ae86f25853068aaf5dde939480dddfe4e20f0b9fb035d4eeb19c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L06_GPBAR1.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L07_GNRHR",
+    "pert_name": "GNRHR",
+    "sha256_computed_in_session": "dc189d492c11c73d7f0f1834de6aa77fb2bc7810cd3b9d5dcff12278704c9161",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L07_GNRHR.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L08_CLCNKB",
+    "pert_name": "CLCNKB",
+    "sha256_computed_in_session": "87a5c46378d8e16fdfe6b43b0e67fb6f218a0fbb16a7f4e5ba9d16a24c2f9ec3",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L08_CLCNKB.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L09_CHRNB4",
+    "pert_name": "CHRNB4",
+    "sha256_computed_in_session": "0f4ec3e889f565962947a5ce796937b1097a041195112f0a4df1e38ddce9b1a7",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L09_CHRNB4.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L10_CHRNA9",
+    "pert_name": "CHRNA9",
+    "sha256_computed_in_session": "83b68132eef57648dd56a0dcaf812183eca93dfb91f865c61ff927225000be35",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L10_CHRNA9.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L11_S1PR2",
+    "pert_name": "S1PR2",
+    "sha256_computed_in_session": "6390b9956f56dd66970e3d9645c2e727f97e6167688b872094f85dd47af66baa",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L11_S1PR2.tsv"
+   },
+   {
+    "local_id": "XPR008_A549.311_96H_L12_CASR",
+    "pert_name": "CASR",
+    "sha256_computed_in_session": "8840067463a4f76511eb211403376e6aaf8c10854616baa7a9fee12f69e29be2",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_A549.311_96H_L12_CASR.tsv"
+   }
+  ],
+  "AGS": [
+   {
+    "local_id": "XPR011_AGS.311_96H_A16_ACOD1",
+    "pert_name": "ACOD1",
+    "sha256_computed_in_session": "4dcc6259517eea6e4141eccac4aa4ca3cd0d4d86a49d67f7902d19ff1f9c5ee6",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_AGS.311_96H_A16_ACOD1.tsv"
+   },
+   {
+    "local_id": "XPR010_AGS.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "7c6156b2ef5f23f3bb9ffce7e4b2febfb2c011090ad1ae9adb7cdde2ae2048d1",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR010_AGS.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR036_AGS.311_96H_M10_PAK2",
+    "pert_name": "PAK2",
+    "sha256_computed_in_session": "75277358c99a0690e4d46007c966b51cd52bbfe05085222b2319faa630902e9f",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR036_AGS.311_96H_M10_PAK2.tsv"
+   },
+   {
+    "local_id": "XPR036_AGS.311_96H_I16_PAK2",
+    "pert_name": "PAK2",
+    "sha256_computed_in_session": "ae78997cf66a7c48d029e785ad816f7096ab10ca8d5704b6adb50344529a388e",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR036_AGS.311_96H_I16_PAK2.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "b6cd2dd0af8bb2680bd74a6107d923216859783fa2379f399bf1f8da7cbb0764",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A04_ASAH1",
+    "pert_name": "ASAH1",
+    "sha256_computed_in_session": "328481ba2abd026df7e1600a388f82291f233e514d39759d6624b06760954b68",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A04_ASAH1.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A05_BCL2",
+    "pert_name": "BCL2",
+    "sha256_computed_in_session": "a16377712af76d803f1c9c1a95fa2baf05dac2049d4e56e230f407c1eb0446e7",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A05_BCL2.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A06_HDAC8",
+    "pert_name": "HDAC8",
+    "sha256_computed_in_session": "488fbe9613e3c6fce799f190604cdada280265a3f2e3d32e0a2400fdd2fec88e",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A06_HDAC8.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A07_DUSP1",
+    "pert_name": "DUSP1",
+    "sha256_computed_in_session": "f999cc8fe5bcf86a015dfb8f8f1a13911225bea1a63c172f595e55e98864e5d8",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A07_DUSP1.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A08_SIRT1",
+    "pert_name": "SIRT1",
+    "sha256_computed_in_session": "4b9cc94c8a8f22037a395f158327eed34b52e7dea1152fa22acd12b5225fc71e",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A08_SIRT1.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A09_HDAC5",
+    "pert_name": "HDAC5",
+    "sha256_computed_in_session": "03a94d0ac83b8f578dbc2ada67c223fbc5fa7819e9f92ffc4b4e176521f4c611",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A09_HDAC5.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A10_KIF11",
+    "pert_name": "KIF11",
+    "sha256_computed_in_session": "b6d3999557029b1d61613d488d7d40db97ae6458697865730fc9dc2e9c7b8fd9",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A10_KIF11.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A11_ADK",
+    "pert_name": "ADK",
+    "sha256_computed_in_session": "99dbbda2045be55973c9425db6c9eac9dcdde9ed8773a398bddc3a1db4288be1",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A11_ADK.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A12_MDM2",
+    "pert_name": "MDM2",
+    "sha256_computed_in_session": "358f72a24fad0b61ddc3c8cd2ed6b35ac4879a04129166c4ccf12e08585fbe92",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A12_MDM2.tsv"
+   },
+   {
+    "local_id": "XPR008_AGS.311_96H_A13_CASP9",
+    "pert_name": "CASP9",
+    "sha256_computed_in_session": "225d8696deac9d40aa412a63c3f76bcf4ad5eaec3e4414c65376539dd3344b07",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_AGS.311_96H_A13_CASP9.tsv"
+   }
+  ],
+  "BICR6": [
+   {
+    "local_id": "XPR024_BICR6.311_96H_G22_SLC25A34",
+    "pert_name": "SLC25A34",
+    "sha256_computed_in_session": "26f470e46056c1873ef069aee26fa89b3b811091a9edc396056aac3cfb70bbe9",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR024_BICR6.311_96H_G22_SLC25A34.tsv"
+   },
+   {
+    "local_id": "XPR036_BICR6.311_96H_I16_PAK2",
+    "pert_name": "PAK2",
+    "sha256_computed_in_session": "b77705b163ec289c0b3b6391b8008000715583859ce13ad62d76d54e8e631e49",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR036_BICR6.311_96H_I16_PAK2.tsv"
+   },
+   {
+    "local_id": "XPR036_BICR6.311_96H_M10_PAK2",
+    "pert_name": "PAK2",
+    "sha256_computed_in_session": "0c576d36210a8c8921cfe6c50152f28f6c7a4ce37edf44e23a73cf869a312ba4",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR036_BICR6.311_96H_M10_PAK2.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "9f45cbbd74a4d354d454a5e85969afe5dd1ab144bdf84047b277630857ce0306",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A04_ASAH1",
+    "pert_name": "ASAH1",
+    "sha256_computed_in_session": "eb599c756ce36311b9c31589c32613df4efc2a5815c8647ee9e1b1cb5a5f8aac",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A04_ASAH1.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A05_BCL2",
+    "pert_name": "BCL2",
+    "sha256_computed_in_session": "3a55b93992c0c2e57463778cefca003abb1e8c9cf62489a0fae1ccf606f3f615",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A05_BCL2.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A06_HDAC8",
+    "pert_name": "HDAC8",
+    "sha256_computed_in_session": "e5fb6e495c39f1261dd8ff494a53c61ebb5a88e461a1339d9a0b43727de3a3b4",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A06_HDAC8.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A07_DUSP1",
+    "pert_name": "DUSP1",
+    "sha256_computed_in_session": "3c6565b52188b265de29f7122c3a7ceeafefff17b8ab5a1808712b4a5d985049",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A07_DUSP1.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A08_SIRT1",
+    "pert_name": "SIRT1",
+    "sha256_computed_in_session": "d253454922d621f76cbf5cb463664e5a46ab881606940f366253ec5db9169eee",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A08_SIRT1.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A09_HDAC5",
+    "pert_name": "HDAC5",
+    "sha256_computed_in_session": "1b2d49f0d5375e2da6740f192240be7a3cac1d11503d286365d543ff23a3296e",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A09_HDAC5.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A10_KIF11",
+    "pert_name": "KIF11",
+    "sha256_computed_in_session": "736c6acfa02880491a8c7ea4fde39f3c6eb27ded1bd1d27658af1d1846596b36",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A10_KIF11.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A11_ADK",
+    "pert_name": "ADK",
+    "sha256_computed_in_session": "c210405b5f009fe9d381e21ff984187250aaadfa047b639ab280ab0a8aa3881a",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A11_ADK.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A12_MDM2",
+    "pert_name": "MDM2",
+    "sha256_computed_in_session": "64f880cdd819eff766bae5289efdb8dee10be076d8b98e901a50e8b9eccbadb0",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A12_MDM2.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A13_CASP9",
+    "pert_name": "CASP9",
+    "sha256_computed_in_session": "87601db57d98e91ef22e5d9605f09c2585e3cc9d1638c2b7c86890c6b1a25375",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A13_CASP9.tsv"
+   },
+   {
+    "local_id": "XPR008_BICR6.311_96H_A14_AKT1",
+    "pert_name": "AKT1",
+    "sha256_computed_in_session": "e9c2d0a31a798bc7f890579a141cc03dbe15071ac3cfb3ea28ab2728863f12e2",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_BICR6.311_96H_A14_AKT1.tsv"
+   }
+  ],
+  "ES2": [
+   {
+    "local_id": "XPR033_ES2.311_96H_F20_ACE2",
+    "pert_name": "ACE2",
+    "sha256_computed_in_session": "fad0a04845c8ec18e2aef428aa38db3b6ead7596f9c928ef29041b84aeac6fe5",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR033_ES2.311_96H_F20_ACE2.tsv"
+   },
+   {
+    "local_id": "XPR036_ES2.311_96H_I16_PAK2",
+    "pert_name": "PAK2",
+    "sha256_computed_in_session": "d1d88552aca6d287cda370b37af021ba61b4d5ad438a97d61cf793e241d6c8f0",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR036_ES2.311_96H_I16_PAK2.tsv"
+   },
+   {
+    "local_id": "XPR036_ES2.311_96H_M10_PAK2",
+    "pert_name": "PAK2",
+    "sha256_computed_in_session": "32871de35701d0f67e44b51cbe80c6df8b350161b03ca5c27aba345acf86c744",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR036_ES2.311_96H_M10_PAK2.tsv"
+   },
+   {
+    "local_id": "XPR008_ES2.311_96H_A19_FASN",
+    "pert_name": "FASN",
+    "sha256_computed_in_session": "bb247031643fb696f055752961a7da1c0a706f2554bf5b8a121b79545cb3a3a0",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_ES2.311_96H_A19_FASN.tsv"
+   },
+   {
+    "local_id": "XPR014_ES2.311_96H_F07_CHI3L1",
+    "pert_name": "CHI3L1",
+    "sha256_computed_in_session": "244b60aa6617ba27fb33b649662abc1c1dd3196fcd5691b6062ff629ec69254d",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR014_ES2.311_96H_F07_CHI3L1.tsv"
+   },
+   {
+    "local_id": "XPR037_ES2.311_96H_J13_GDF15",
+    "pert_name": "GDF15",
+    "sha256_computed_in_session": "8c3fb9db863bc3abade763b60b1435debc7f7922781fdba5f2c4034084b5be10",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR037_ES2.311_96H_J13_GDF15.tsv"
+   },
+   {
+    "local_id": "XPR034_ES2.311_96H_C02_TRIM28",
+    "pert_name": "TRIM28",
+    "sha256_computed_in_session": "b457f19300988972b717919812bd0eb6ade852602a1ec57548d23d6f5270f835",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR034_ES2.311_96H_C02_TRIM28.tsv"
+   },
+   {
+    "local_id": "XPR009_ES2.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "62fc787aad3ee5c2bf30faa52a827b880d497cec4870b523dbc16b6ef446505a",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_ES2.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR033_ES2.311_96H_J04_ACE2",
+    "pert_name": "ACE2",
+    "sha256_computed_in_session": "f4a35b0a78a51ea5aff3dfe7171779e5c20c95287a43b270f59328ab85df11a6",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR033_ES2.311_96H_J04_ACE2.tsv"
+   },
+   {
+    "local_id": "HAHN001_ES2_96H_A03_AKT1",
+    "pert_name": "AKT1",
+    "sha256_computed_in_session": "593aa42f8e25a05c144446de02dc2a4f4a5ac2f21f37c2e640b1e0efed26b29a",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_HAHN001_ES2_96H_A03_AKT1.tsv"
+   },
+   {
+    "local_id": "HAHN001_ES2_96H_A04_KRAS-2B",
+    "pert_name": "KRAS-2B",
+    "sha256_computed_in_session": "ea00c4633891db27928c27a6e76696ac99d2e5de48f6356534db865577c8a071",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_HAHN001_ES2_96H_A04_KRAS-2B.tsv"
+   },
+   {
+    "local_id": "HAHN001_ES2_96H_A05_AKT1",
+    "pert_name": "AKT1",
+    "sha256_computed_in_session": "33d777fe34cca8243971827545d69c28910d464fe7a10f7e4c9cbe25fff543a8",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_HAHN001_ES2_96H_A05_AKT1.tsv"
+   },
+   {
+    "local_id": "HAHN001_ES2_96H_A07_BRAF1",
+    "pert_name": "BRAF1",
+    "sha256_computed_in_session": "c637d315ca3762c18a3645c7f3e68d3772e49855fae14b050621653d2c90ea3c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_HAHN001_ES2_96H_A07_BRAF1.tsv"
+   },
+   {
+    "local_id": "HAHN001_ES2_96H_A09_BRAF",
+    "pert_name": "BRAF",
+    "sha256_computed_in_session": "610480a5d8b6cb7b5b0670c03e3e92fa4add1741214032244cc8ed7d27003409",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_HAHN001_ES2_96H_A09_BRAF.tsv"
+   },
+   {
+    "local_id": "HAHN001_ES2_96H_A10_MYC",
+    "pert_name": "MYC",
+    "sha256_computed_in_session": "b6a43c47eb4da7df6c4caf92fb9e073f3e863decfff491cbb9f453ae4358536d",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_HAHN001_ES2_96H_A10_MYC.tsv"
+   }
+  ],
+  "HT29": [
+   {
+    "local_id": "XPR008_HT29.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "9f65823531be387732c0f1fb10c33cfcf31ca830f29c280bc99bc91b6aa4805f",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A04_ASAH1",
+    "pert_name": "ASAH1",
+    "sha256_computed_in_session": "c2face69ae75a53c3a8a7f0b68d9f2eb46498c513be6b77798bb0da396aea3fb",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A04_ASAH1.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A05_BCL2",
+    "pert_name": "BCL2",
+    "sha256_computed_in_session": "f5fca12f21f0f49dc10aadba387611b4941db86597a9b57c9e3bcc7234b1352a",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A05_BCL2.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A06_HDAC8",
+    "pert_name": "HDAC8",
+    "sha256_computed_in_session": "30bf63b3f502c3256c013ae37cdd8cf07b332025055d919a228c71920bf06d1f",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A06_HDAC8.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A07_DUSP1",
+    "pert_name": "DUSP1",
+    "sha256_computed_in_session": "8dc87a6957ae29588b5e5e3626e8345e293bbfb8b46e60243513d8187afd7b29",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A07_DUSP1.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A08_SIRT1",
+    "pert_name": "SIRT1",
+    "sha256_computed_in_session": "8bee11ff58394f2ad404458f843d152fd50714eaa3641de912bfcb4d65060a66",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A08_SIRT1.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A09_HDAC5",
+    "pert_name": "HDAC5",
+    "sha256_computed_in_session": "6516cc5b68c146f192145e91b9fc8b5f1bb0316d5c336bfa24cb66ef52025a51",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A09_HDAC5.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A10_KIF11",
+    "pert_name": "KIF11",
+    "sha256_computed_in_session": "835de11aa97bb6b78cc808f6798feded1a212f8cc6ddbe7a593bb1aa395beb99",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A10_KIF11.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A11_ADK",
+    "pert_name": "ADK",
+    "sha256_computed_in_session": "83f456d4b410476e964e92a583ab8d5ecb572658647a9f398b8f8f3dd07a6d34",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A11_ADK.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A12_MDM2",
+    "pert_name": "MDM2",
+    "sha256_computed_in_session": "25e4149044224262fc92ba3a6bac42501193771778968fc27d55a6bc533573b0",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A12_MDM2.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A13_CASP9",
+    "pert_name": "CASP9",
+    "sha256_computed_in_session": "ce5c4d87633d4f0c897475185b2d44bde913c200b10ff6a3272a5ceeca24dc8c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A13_CASP9.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A14_AKT1",
+    "pert_name": "AKT1",
+    "sha256_computed_in_session": "3ce44040247cf0ac62ed92fcdc270c2afbcd697f8cd2c42cc10b4cc5b54730fb",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A14_AKT1.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A15_AKT1",
+    "pert_name": "AKT1",
+    "sha256_computed_in_session": "d55ca04f8c7705026adcfb7c11f8262353c1c12c37d65fff6633c4f44d6debc9",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A15_AKT1.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A16_HMGCR",
+    "pert_name": "HMGCR",
+    "sha256_computed_in_session": "ef476ecbc54d852193768c1f00153acd7953728647ddbc146b66a206d448ed1d",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A16_HMGCR.tsv"
+   },
+   {
+    "local_id": "XPR008_HT29.311_96H_A17_EHMT2",
+    "pert_name": "EHMT2",
+    "sha256_computed_in_session": "a1081779e8fee01ee2e954206318b814ea337781cd0b7bb4dfe4425a9741dc50",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR008_HT29.311_96H_A17_EHMT2.tsv"
+   }
+  ],
+  "MCF7": [
+   {
+    "local_id": "XPR009_MCF7.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "3b0f203252e6d1f6bf5cb70716908c790089814c6727bd429611f3126032f382",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A04_ASAH1",
+    "pert_name": "ASAH1",
+    "sha256_computed_in_session": "3f4817911ffd6d009619063eb07ce1f4e9d4841d616b9da243901875d44c283c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A04_ASAH1.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A05_SCN3A",
+    "pert_name": "SCN3A",
+    "sha256_computed_in_session": "5c55a5235e277e2a49bfae2804658b0f896c3b6d453bd232c18b14e8d19e90ca",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A05_SCN3A.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A06_PTGER3",
+    "pert_name": "PTGER3",
+    "sha256_computed_in_session": "2bdde0ab7ab7a0f2815b3b636411c863f88849af3a4d86149ab56230aca94008",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A06_PTGER3.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A07_CNR1",
+    "pert_name": "CNR1",
+    "sha256_computed_in_session": "8ae5ac4d7a01ab5476821062e4c63dfd09f3ca84d1b6da1818b481b6e4154284",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A07_CNR1.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A08_CACNB4",
+    "pert_name": "CACNB4",
+    "sha256_computed_in_session": "9ca16798ae20b2cf491fbc65a35b66f42971afb37c9a7e22d2c3fa9aada32c28",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A08_CACNB4.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A09_ADORA1",
+    "pert_name": "ADORA1",
+    "sha256_computed_in_session": "45706b1a92aa48052a6c2a61abb10d47f18a84ff7468afe0bfc5d1d3a339b2d3",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A09_ADORA1.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A10_HNMT",
+    "pert_name": "HNMT",
+    "sha256_computed_in_session": "a3aa8e968931f0c87d98627bc5b7887eb710a629c12fed6e1b8b37e5ad9440bf",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A10_HNMT.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A11_CANT1",
+    "pert_name": "CANT1",
+    "sha256_computed_in_session": "d1b76c4388a47d32b46a787778ce21d4c8ddf8337b837f635901df7f8a8ae2e4",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A11_CANT1.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A12_ADRB1",
+    "pert_name": "ADRB1",
+    "sha256_computed_in_session": "eed4520691bab4f2afa9c6e9ef31a2f6ffdffe6c44bb7e7fdc6e4dd38ecd1675",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A12_ADRB1.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A13_KCNMA1",
+    "pert_name": "KCNMA1",
+    "sha256_computed_in_session": "9bce6da83551cb03dd31f73c8021b92f9ebe983fb8af4f8842f4cd09e2b6a04a",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A13_KCNMA1.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A14_ABCA1",
+    "pert_name": "ABCA1",
+    "sha256_computed_in_session": "e3a754c5dfc2a4aeafa9b74b5ceaaae7a69c6bec725789021524566e9532e5c5",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A14_ABCA1.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A15_AOC3",
+    "pert_name": "AOC3",
+    "sha256_computed_in_session": "48d29d28959873f1813f05874011803e2388189c4b5109f81e181c734043bce7",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A15_AOC3.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A16_ADAM28",
+    "pert_name": "ADAM28",
+    "sha256_computed_in_session": "248e6a6464250cf902782953044257b1d8c023329195f9c9124a9aaabd11e1fa",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A16_ADAM28.tsv"
+   },
+   {
+    "local_id": "XPR009_MCF7.311_96H_A17_ACAT1",
+    "pert_name": "ACAT1",
+    "sha256_computed_in_session": "31b3b796ea63bf7951f29ffabb9944e0af20d98fea602034cf33b77ffec6e5cf",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_MCF7.311_96H_A17_ACAT1.tsv"
+   }
+  ],
+  "PC3": [
+   {
+    "local_id": "XPR011_PC3.311B_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "511ddef9df8f7a7a82b01f55f63137099634dbe23c7aba6aa666fe735f33b15c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A04_ASAH1",
+    "pert_name": "ASAH1",
+    "sha256_computed_in_session": "0f960ff1e4b51994109bdfdf6ca20682c0d77cfc80241ffed53381a80d90a1e3",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A04_ASAH1.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A05_ABCA8",
+    "pert_name": "ABCA8",
+    "sha256_computed_in_session": "bf53d3e08d47cb18df5210ddad241472f030d8133cf24f297a3277bf1a509e0b",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A05_ABCA8.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A06_ADCY3",
+    "pert_name": "ADCY3",
+    "sha256_computed_in_session": "0992439cc027500c5e8a757e5c8a3ea1378727e86038a0cc9e05e17f77be7b95",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A06_ADCY3.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A07_BMPR1B",
+    "pert_name": "BMPR1B",
+    "sha256_computed_in_session": "f83e22e2410a7d0817b9a7a34d04cd3bb00d4107cc289c84b11dc17baaa67cd2",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A07_BMPR1B.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A08_ABHD2",
+    "pert_name": "ABHD2",
+    "sha256_computed_in_session": "a5e14a11518ff57f32e6db6f545bd512c78fed9e2351b7e5bc416563a4e1a9e9",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A08_ABHD2.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A09_BRD2",
+    "pert_name": "BRD2",
+    "sha256_computed_in_session": "36a5308d77367109f91309ff44dfe0b11a80d28d64483428203db061aa151b26",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A09_BRD2.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A10_ABI3BP",
+    "pert_name": "ABI3BP",
+    "sha256_computed_in_session": "26e43a1cd6759434c7f65b83a23fa85677db4473f3820e9a6743d81dae6f671e",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A10_ABI3BP.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A11_ATR",
+    "pert_name": "ATR",
+    "sha256_computed_in_session": "12b6145062c010aa9038aba74a93dc58ce8e5d98b6e23c5c9e7d675b01f118b8",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A11_ATR.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A13_BMPR1A",
+    "pert_name": "BMPR1A",
+    "sha256_computed_in_session": "3a5146ffe2d36c03b6e6709fde365b96fa9c4f88d479c453e317ec5b42a5acf5",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A13_BMPR1A.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A14_ACTR1A",
+    "pert_name": "ACTR1A",
+    "sha256_computed_in_session": "6413424731129e76b900b417a1d0470a1665b36554b635a68276eba8eff7c7f3",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A14_ACTR1A.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A15_ABCB9",
+    "pert_name": "ABCB9",
+    "sha256_computed_in_session": "fdda048d11b73acb7ce7da92b414461c69fdd0b446b7ec7b722b896a9eba6a93",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A15_ABCB9.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A16_ACOD1",
+    "pert_name": "ACOD1",
+    "sha256_computed_in_session": "8563a1def3cfcfa58be5b210c0f8d7637ecbf6d46eecc3ad31bc0d9cbd2c3d8c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A16_ACOD1.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A17_DDR2",
+    "pert_name": "DDR2",
+    "sha256_computed_in_session": "cc069c5808c96a0059526e21510ce511b1e3ee15cc7dc99fc604c90be533f0d1",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A17_DDR2.tsv"
+   },
+   {
+    "local_id": "XPR011_PC3.311B_96H_A18_ACY1",
+    "pert_name": "ACY1",
+    "sha256_computed_in_session": "7fd59bd4a244386d10cf1b72d8ff0eec170abb0ed86cdd077a9f7877ab3ffe8c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR011_PC3.311B_96H_A18_ACY1.tsv"
+   }
+  ],
+  "U251MG": [
+   {
+    "local_id": "XPR012_U251MG.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "c4817481fb5942e1144359c09e82e71a5ea9fafdf2469bad04a9ba3bc7d36797",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A04_ASAH1",
+    "pert_name": "ASAH1",
+    "sha256_computed_in_session": "6e3dd8aca41770660a8672e8f353056f5cbfed812aec77e41d9aa5f2e2d73b59",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A04_ASAH1.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A05_ARHGAP30",
+    "pert_name": "ARHGAP30",
+    "sha256_computed_in_session": "0d406149003365eeba6a03cf1017183090ba3d06e9cd296902a35d346a943dc5",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A05_ARHGAP30.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A06_B4GALNT3",
+    "pert_name": "B4GALNT3",
+    "sha256_computed_in_session": "1a699510e5c17d988588e5a1a5fef8bfbc9af0fdd5591bdd090cf70f709e5755",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A06_B4GALNT3.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A07_ATF2",
+    "pert_name": "ATF2",
+    "sha256_computed_in_session": "455e664b76e1f7f4f7f4a4eb1ea7b2325505983119aabc2a88f36303327fd8d8",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A07_ATF2.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A08_ATG5",
+    "pert_name": "ATG5",
+    "sha256_computed_in_session": "9cd733ab9bae81eee107de8cdbb01a831d4683b09c24d3e64aef4f017f8966b9",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A08_ATG5.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A09_ARNTL2",
+    "pert_name": "ARNTL2",
+    "sha256_computed_in_session": "1026bb2ea14ecb3cb81dee211142457ea51e0e116e15a1a1a6d3b7cf3eebe202",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A09_ARNTL2.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A10_B9D1",
+    "pert_name": "B9D1",
+    "sha256_computed_in_session": "c6ad50afd36e9a486260a8f687e1aaec9323295e001e136fa4c4feed8c5522df",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A10_B9D1.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A11_ASAP1",
+    "pert_name": "ASAP1",
+    "sha256_computed_in_session": "5a4c9a7686552730ef1ece706ea93581f527e576a87af0f20a1a292cbba0f20d",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A11_ASAP1.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A12_ATXN2",
+    "pert_name": "ATXN2",
+    "sha256_computed_in_session": "54f43eca8001c6dbd3f0c42f8ca1a786c7f4a7306888b031742d14535b7f073b",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A12_ATXN2.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A13_ARHGEF3",
+    "pert_name": "ARHGEF3",
+    "sha256_computed_in_session": "badb07eb69d72fb4c01635ac40f09eeda3e8f76d0cfca246b178fd8cbc8535c6",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A13_ARHGEF3.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A14_BCL11A",
+    "pert_name": "BCL11A",
+    "sha256_computed_in_session": "303c3259ffccfb5a41d4e3c5bb9db581fd467339fa4fcd0a95ce5f2e9cfb35da",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A14_BCL11A.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A15_ARID5B",
+    "pert_name": "ARID5B",
+    "sha256_computed_in_session": "611ff0bfc775704fa2994f5d4d93b74c62ce452b922de0c467e6eb17c762fdcc",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A15_ARID5B.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A16_BCKDK",
+    "pert_name": "BCKDK",
+    "sha256_computed_in_session": "23e355b8d3db087258ed0614cb66fddcf12d83923e55c2feb85011e9e909437c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A16_BCKDK.tsv"
+   },
+   {
+    "local_id": "XPR012_U251MG.311_96H_A17_ARID1A",
+    "pert_name": "ARID1A",
+    "sha256_computed_in_session": "8b5f0c532ed6135432d2e3d794305aa05e3861445502a983db315cc4887771e6",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR012_U251MG.311_96H_A17_ARID1A.tsv"
+   }
+  ],
+  "YAPC": [
+   {
+    "local_id": "XPR010_YAPC.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "ca0515ae6493ddb0f8c0841b76d05ec2907bc89433f6cc35955c43ea768552f7",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR010_YAPC.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR013_YAPC.311_96H_K24_CARS",
+    "pert_name": "CARS",
+    "sha256_computed_in_session": "d02ea919c8d223883bc19c79d380d835c1c36c091230e43022102015310ad40a",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR013_YAPC.311_96H_K24_CARS.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A03_COASY",
+    "pert_name": "COASY",
+    "sha256_computed_in_session": "43136e8093d18e4642d01f608a245671ff1664b1d4129dc0dc93506586b16929",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A03_COASY.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A04_ASAH1",
+    "pert_name": "ASAH1",
+    "sha256_computed_in_session": "5d31143fde17de8d3ac72264c4ed14dcda9f4e39b84be713fc344bd0684624e0",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A04_ASAH1.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A05_SCN3A",
+    "pert_name": "SCN3A",
+    "sha256_computed_in_session": "a047460e8cbebad57225ea993442d7580f33c7edae87cd16e788c5e7f8015d45",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A05_SCN3A.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A06_PTGER3",
+    "pert_name": "PTGER3",
+    "sha256_computed_in_session": "f3a387313c320108e06867f0eb95f12ad8c03e5d9c9f29f8023fd3d79c47f03c",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A06_PTGER3.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A07_CNR1",
+    "pert_name": "CNR1",
+    "sha256_computed_in_session": "4bf89a2ec8830ae892ace20b10e882e1b742e5abbd663f95296577cf59d27824",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A07_CNR1.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A08_CACNB4",
+    "pert_name": "CACNB4",
+    "sha256_computed_in_session": "1816c621e3bad8fe139d4c7aaeae7f8d1525aea2a0e6b765640dddcb1fa4be6e",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A08_CACNB4.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A09_ADORA1",
+    "pert_name": "ADORA1",
+    "sha256_computed_in_session": "ce6a22b7c96a76f7f6d7ce33d702138f7d00c2cb14a2a7e406c0679725865ca9",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A09_ADORA1.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A10_HNMT",
+    "pert_name": "HNMT",
+    "sha256_computed_in_session": "1b13ef9340fdf31b81d6535b358637b1ef942b3d3dd0cdd49259f963e81e0966",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A10_HNMT.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A11_CANT1",
+    "pert_name": "CANT1",
+    "sha256_computed_in_session": "c868dbbca5de4b4ab37f9fbf468bc64ad090435ef80c939a4b89f37adac01c89",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A11_CANT1.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A12_ADRB1",
+    "pert_name": "ADRB1",
+    "sha256_computed_in_session": "17b7ac1a3d3ca3c3112838e6452019dd84a3755f7bf284316bc21bef341c1c9d",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A12_ADRB1.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A13_KCNMA1",
+    "pert_name": "KCNMA1",
+    "sha256_computed_in_session": "28fa496a540d5c87e8be2c274c41380fcee45c52f54cb833f4275753060069fb",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A13_KCNMA1.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A14_ABCA1",
+    "pert_name": "ABCA1",
+    "sha256_computed_in_session": "460b3f7110bf40220f582879ca903331a93351c92846f9a37498457546481977",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A14_ABCA1.tsv"
+   },
+   {
+    "local_id": "XPR009_YAPC.311_96H_A15_AOC3",
+    "pert_name": "AOC3",
+    "sha256_computed_in_session": "5afe762fd2480b48389a7ec6c576ebbf7f46e9026d46c0871a086189a3576e9b",
+    "url": "https://lincs-dcic.s3.amazonaws.com/LINCS-sigs-2021/cd/xpr/L1000_LINCS_DCIC_XPR009_YAPC.311_96H_A15_AOC3.tsv"
+   }
+  ]
+ }
+}

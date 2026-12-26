@@ -1,0 +1,1162 @@
+{
+ "post_hoc": true,
+ "pre_registered": false,
+ "n_null_signatures": 150,
+ "n_with_self_control": 133,
+ "n_distinct_genes": 80,
+ "median_self_percentile": 49.67956518212055,
+ "fraction_in_bottom_decile": 0.12781954887218044,
+ "binomial_p_greater_than_0.10": 0.17566350548744264,
+ "wilcoxon_p_median_below_50": 0.5040316896557627,
+ "per_signature": [
+  {
+   "cell": "A375",
+   "gene": "COL4A4",
+   "in_space": true,
+   "cd": -0.00019535,
+   "self_percentile": 49.67956518212055,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "CRHBP",
+   "in_space": true,
+   "cd": 0.00248714,
+   "self_percentile": 65.78242881479679,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "CSGALNACT1",
+   "in_space": true,
+   "cd": -0.02163419,
+   "self_percentile": 1.3141883669992698,
+   "works": true
+  },
+  {
+   "cell": "A375",
+   "gene": "COL4A4",
+   "in_space": true,
+   "cd": -0.00495593,
+   "self_percentile": 22.60890727670966,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "CR1",
+   "in_space": true,
+   "cd": 0.00368965,
+   "self_percentile": 69.66009572483168,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "CT45A6",
+   "in_space": false
+  },
+  {
+   "cell": "A375",
+   "gene": "DCST1",
+   "in_space": false
+  },
+  {
+   "cell": "A375",
+   "gene": "DNAAF1",
+   "in_space": true,
+   "cd": -0.00693211,
+   "self_percentile": 17.481950190638436,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "DCSTAMP",
+   "in_space": true,
+   "cd": -0.00808745,
+   "self_percentile": 13.66918147156648,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "DEFB106B",
+   "in_space": false
+  },
+  {
+   "cell": "A375",
+   "gene": "CYP2S1",
+   "in_space": false
+  },
+  {
+   "cell": "A375",
+   "gene": "DEDD",
+   "in_space": true,
+   "cd": -0.00090603,
+   "self_percentile": 46.329196073659446,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "CYB5D1",
+   "in_space": false
+  },
+  {
+   "cell": "A375",
+   "gene": "DICER1",
+   "in_space": true,
+   "cd": -0.00358705,
+   "self_percentile": 30.04786241583516,
+   "works": false
+  },
+  {
+   "cell": "A375",
+   "gene": "DAP",
+   "in_space": true,
+   "cd": 0.0058714,
+   "self_percentile": 78.92431248478948,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "NAE1",
+   "in_space": true,
+   "cd": 0.01112189,
+   "self_percentile": 91.4172142451529,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "BCL2L2",
+   "in_space": true,
+   "cd": -0.00152365,
+   "self_percentile": 40.488358886996025,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "PDE4B",
+   "in_space": true,
+   "cd": -0.00436703,
+   "self_percentile": 26.2837673399854,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "GRM2",
+   "in_space": true,
+   "cd": 0.00205798,
+   "self_percentile": 63.129715259187144,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "JAK2",
+   "in_space": true,
+   "cd": -0.00319682,
+   "self_percentile": 32.01914496633406,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "DBH",
+   "in_space": true,
+   "cd": -0.00989217,
+   "self_percentile": 10.732538330494037,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "ITPR1",
+   "in_space": true,
+   "cd": -0.00493758,
+   "self_percentile": 26.47846191287418,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "ATP2B1",
+   "in_space": true,
+   "cd": 0.01548806,
+   "self_percentile": 95.77350531353939,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "GPBAR1",
+   "in_space": false
+  },
+  {
+   "cell": "A549",
+   "gene": "GNRHR",
+   "in_space": true,
+   "cd": -0.00136316,
+   "self_percentile": 43.79816662610529,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "CLCNKB",
+   "in_space": true,
+   "cd": -0.00372651,
+   "self_percentile": 27.74397663665125,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "CHRNB4",
+   "in_space": true,
+   "cd": -0.00031551,
+   "self_percentile": 48.722316865417376,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "CHRNA9",
+   "in_space": true,
+   "cd": -0.00508045,
+   "self_percentile": 22.2438549525432,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "S1PR2",
+   "in_space": true,
+   "cd": -0.00305911,
+   "self_percentile": 32.06781860955626,
+   "works": false
+  },
+  {
+   "cell": "A549",
+   "gene": "CASR",
+   "in_space": true,
+   "cd": -0.00559031,
+   "self_percentile": 20.978340228766122,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "ACOD1",
+   "in_space": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": -0.00130048,
+   "self_percentile": 41.6808631459398,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "PAK2",
+   "in_space": true,
+   "cd": 0.00321973,
+   "self_percentile": 67.95651821205485,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "PAK2",
+   "in_space": true,
+   "cd": -0.00951186,
+   "self_percentile": 10.870446986290256,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": -0.00629306,
+   "self_percentile": 18.698791271193315,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "ASAH1",
+   "in_space": true,
+   "cd": -0.00371635,
+   "self_percentile": 27.703415267299427,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "BCL2",
+   "in_space": true,
+   "cd": -0.01473186,
+   "self_percentile": 4.348178794516103,
+   "works": true
+  },
+  {
+   "cell": "AGS",
+   "gene": "HDAC8",
+   "in_space": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "DUSP1",
+   "in_space": true,
+   "cd": 0.0049211,
+   "self_percentile": 74.98174738379167,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "SIRT1",
+   "in_space": true,
+   "cd": 0.00088347,
+   "self_percentile": 57.75938995700495,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "HDAC5",
+   "in_space": true,
+   "cd": 0.01026369,
+   "self_percentile": 89.8515453881723,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "KIF11",
+   "in_space": true,
+   "cd": 0.00944953,
+   "self_percentile": 88.50490792569157,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "ADK",
+   "in_space": true,
+   "cd": 0.01123833,
+   "self_percentile": 90.83313052648657,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "MDM2",
+   "in_space": true,
+   "cd": 0.00214353,
+   "self_percentile": 65.57150969416728,
+   "works": false
+  },
+  {
+   "cell": "AGS",
+   "gene": "CASP9",
+   "in_space": true,
+   "cd": -0.0117202,
+   "self_percentile": 8.4124280035694,
+   "works": true
+  },
+  {
+   "cell": "BICR6",
+   "gene": "SLC25A34",
+   "in_space": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "PAK2",
+   "in_space": true,
+   "cd": 0.00518015,
+   "self_percentile": 75.97955706984668,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "PAK2",
+   "in_space": true,
+   "cd": -0.01580716,
+   "self_percentile": 3.8452178145534193,
+   "works": true
+  },
+  {
+   "cell": "BICR6",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": 0.00200329,
+   "self_percentile": 62.967469781779826,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "ASAH1",
+   "in_space": true,
+   "cd": -0.00628314,
+   "self_percentile": 19.761499148211243,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "BCL2",
+   "in_space": true,
+   "cd": 0.00505132,
+   "self_percentile": 76.32027257240205,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "HDAC8",
+   "in_space": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "DUSP1",
+   "in_space": true,
+   "cd": 0.01182415,
+   "self_percentile": 92.35823801411536,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "SIRT1",
+   "in_space": true,
+   "cd": 0.00380062,
+   "self_percentile": 69.55463616451692,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "HDAC5",
+   "in_space": true,
+   "cd": 0.00024227,
+   "self_percentile": 53.1840674941186,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "KIF11",
+   "in_space": true,
+   "cd": -0.00120855,
+   "self_percentile": 43.02750060842054,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "ADK",
+   "in_space": true,
+   "cd": 0.01476646,
+   "self_percentile": 96.53605905735377,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "MDM2",
+   "in_space": true,
+   "cd": 0.00719689,
+   "self_percentile": 84.08371866634218,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "CASP9",
+   "in_space": true,
+   "cd": 0.00660892,
+   "self_percentile": 81.38233146751034,
+   "works": false
+  },
+  {
+   "cell": "BICR6",
+   "gene": "AKT1",
+   "in_space": true,
+   "cd": -0.0064934,
+   "self_percentile": 18.406749411860144,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "ACE2",
+   "in_space": true,
+   "cd": 0.00512968,
+   "self_percentile": 75.74430112760608,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "PAK2",
+   "in_space": true,
+   "cd": 0.00246972,
+   "self_percentile": 65.28758010870447,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "PAK2",
+   "in_space": true,
+   "cd": 0.00244988,
+   "self_percentile": 64.57370000811228,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "FASN",
+   "in_space": true,
+   "cd": 0.00408936,
+   "self_percentile": 70.86882453151618,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "CHI3L1",
+   "in_space": true,
+   "cd": 0.00541839,
+   "self_percentile": 78.08063600227145,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "GDF15",
+   "in_space": true,
+   "cd": -0.0077486,
+   "self_percentile": 13.782753305751601,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "TRIM28",
+   "in_space": true,
+   "cd": 0.01842151,
+   "self_percentile": 97.60687920824208,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": -0.00342158,
+   "self_percentile": 31.18358075768638,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "ACE2",
+   "in_space": true,
+   "cd": -0.00089281,
+   "self_percentile": 43.64403342256835,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "AKT1",
+   "in_space": true,
+   "cd": 0.00574919,
+   "self_percentile": 77.6101241177902,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "KRAS-2B",
+   "in_space": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "AKT1",
+   "in_space": true,
+   "cd": 0.00020899,
+   "self_percentile": 51.026202644601284,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "BRAF1",
+   "in_space": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "BRAF",
+   "in_space": true,
+   "cd": 0.00108066,
+   "self_percentile": 57.272653524783,
+   "works": false
+  },
+  {
+   "cell": "ES2",
+   "gene": "MYC",
+   "in_space": true,
+   "cd": -0.0041909,
+   "self_percentile": 27.378924312484788,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": 0.0098137,
+   "self_percentile": 89.17011438306157,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "ASAH1",
+   "in_space": true,
+   "cd": -0.0005354,
+   "self_percentile": 48.65741867445445,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "BCL2",
+   "in_space": true,
+   "cd": -0.01149107,
+   "self_percentile": 8.071712501014035,
+   "works": true
+  },
+  {
+   "cell": "HT29",
+   "gene": "HDAC8",
+   "in_space": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "DUSP1",
+   "in_space": true,
+   "cd": 0.01239638,
+   "self_percentile": 92.97477082826316,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "SIRT1",
+   "in_space": true,
+   "cd": 0.00395553,
+   "self_percentile": 72.29658473270058,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "HDAC5",
+   "in_space": true,
+   "cd": -0.00044306,
+   "self_percentile": 51.302019956193725,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "KIF11",
+   "in_space": true,
+   "cd": -0.00692065,
+   "self_percentile": 17.976798896730752,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "ADK",
+   "in_space": true,
+   "cd": -0.0106197,
+   "self_percentile": 8.955950352883914,
+   "works": true
+  },
+  {
+   "cell": "HT29",
+   "gene": "MDM2",
+   "in_space": true,
+   "cd": 0.00668938,
+   "self_percentile": 83.2724912793056,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "CASP9",
+   "in_space": true,
+   "cd": -0.00147425,
+   "self_percentile": 43.11673562099457,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "AKT1",
+   "in_space": true,
+   "cd": -0.00019512,
+   "self_percentile": 50.936967632027255,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "AKT1",
+   "in_space": true,
+   "cd": 0.00523777,
+   "self_percentile": 78.60793380384521,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "HMGCR",
+   "in_space": true,
+   "cd": 0.00496157,
+   "self_percentile": 77.4478786403829,
+   "works": false
+  },
+  {
+   "cell": "HT29",
+   "gene": "EHMT2",
+   "in_space": true,
+   "cd": 0.00562926,
+   "self_percentile": 79.60574348990022,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": -0.00313787,
+   "self_percentile": 33.25221059462967,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "ASAH1",
+   "in_space": true,
+   "cd": 0.00712241,
+   "self_percentile": 84.49744463373084,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "SCN3A",
+   "in_space": true,
+   "cd": 0.01788226,
+   "self_percentile": 96.9335604770017,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "PTGER3",
+   "in_space": true,
+   "cd": 0.02150605,
+   "self_percentile": 98.60468889429708,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "CNR1",
+   "in_space": true,
+   "cd": 0.01080781,
+   "self_percentile": 90.77634460939402,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "CACNB4",
+   "in_space": true,
+   "cd": 0.00699726,
+   "self_percentile": 82.85876531191693,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "ADORA1",
+   "in_space": true,
+   "cd": 0.00114973,
+   "self_percentile": 59.46296746978178,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "HNMT",
+   "in_space": true,
+   "cd": 0.02267274,
+   "self_percentile": 98.76693437170438,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "CANT1",
+   "in_space": true,
+   "cd": -0.01234055,
+   "self_percentile": 7.082015088829399,
+   "works": true
+  },
+  {
+   "cell": "MCF7",
+   "gene": "ADRB1",
+   "in_space": true,
+   "cd": -0.00196812,
+   "self_percentile": 38.38727995457127,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "KCNMA1",
+   "in_space": true,
+   "cd": -0.0029038,
+   "self_percentile": 34.177009815851385,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "ABCA1",
+   "in_space": true,
+   "cd": -0.01095023,
+   "self_percentile": 8.250182526162083,
+   "works": true
+  },
+  {
+   "cell": "MCF7",
+   "gene": "AOC3",
+   "in_space": true,
+   "cd": 0.02325796,
+   "self_percentile": 98.36943295205646,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "ADAM28",
+   "in_space": true,
+   "cd": -0.00240377,
+   "self_percentile": 36.01849598442443,
+   "works": false
+  },
+  {
+   "cell": "MCF7",
+   "gene": "ACAT1",
+   "in_space": true,
+   "cd": -0.00771715,
+   "self_percentile": 16.183986371379895,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": -0.00608796,
+   "self_percentile": 20.994564776506856,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ASAH1",
+   "in_space": true,
+   "cd": 0.00263392,
+   "self_percentile": 65.2307941916119,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ABCA8",
+   "in_space": true,
+   "cd": 0.02561135,
+   "self_percentile": 98.94540439685244,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ADCY3",
+   "in_space": true,
+   "cd": 0.00418703,
+   "self_percentile": 72.45071793623752,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "BMPR1B",
+   "in_space": true,
+   "cd": -0.00814976,
+   "self_percentile": 14.602092966658553,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ABHD2",
+   "in_space": true,
+   "cd": 0.01347306,
+   "self_percentile": 94.41064330331793,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "BRD2",
+   "in_space": true,
+   "cd": -0.01307277,
+   "self_percentile": 5.808388091181958,
+   "works": true
+  },
+  {
+   "cell": "PC3",
+   "gene": "ABI3BP",
+   "in_space": true,
+   "cd": 0.00308431,
+   "self_percentile": 66.64232984505557,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ATR",
+   "in_space": true,
+   "cd": -0.00368273,
+   "self_percentile": 30.24255698872394,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "BMPR1A",
+   "in_space": true,
+   "cd": 0.00092947,
+   "self_percentile": 57.76750223087531,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ACTR1A",
+   "in_space": true,
+   "cd": 0.00172975,
+   "self_percentile": 60.16062302263324,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ABCB9",
+   "in_space": true,
+   "cd": 0.01720985,
+   "self_percentile": 97.17692869311267,
+   "works": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "ACOD1",
+   "in_space": false
+  },
+  {
+   "cell": "PC3",
+   "gene": "DDR2",
+   "in_space": true,
+   "cd": -0.01414095,
+   "self_percentile": 5.459560314756226,
+   "works": true
+  },
+  {
+   "cell": "PC3",
+   "gene": "ACY1",
+   "in_space": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": -0.01691032,
+   "self_percentile": 3.788431897460858,
+   "works": true
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ASAH1",
+   "in_space": true,
+   "cd": -0.0328408,
+   "self_percentile": 0.24336821611097592,
+   "works": true
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ARHGAP30",
+   "in_space": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "B4GALNT3",
+   "in_space": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ATF2",
+   "in_space": true,
+   "cd": 0.00388691,
+   "self_percentile": 70.6497931370163,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ATG5",
+   "in_space": true,
+   "cd": -0.00249195,
+   "self_percentile": 34.615072604851136,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ARNTL2",
+   "in_space": true,
+   "cd": 0.01428696,
+   "self_percentile": 95.44901435872475,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "B9D1",
+   "in_space": true,
+   "cd": 0.00387285,
+   "self_percentile": 70.85259998377545,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ASAP1",
+   "in_space": true,
+   "cd": -0.00429426,
+   "self_percentile": 27.6385170763365,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ATXN2",
+   "in_space": true,
+   "cd": -0.01108465,
+   "self_percentile": 8.931613531272815,
+   "works": true
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ARHGEF3",
+   "in_space": true,
+   "cd": -0.01456324,
+   "self_percentile": 4.989048430275006,
+   "works": true
+  },
+  {
+   "cell": "U251MG",
+   "gene": "BCL11A",
+   "in_space": true,
+   "cd": 0.00027564,
+   "self_percentile": 53.73570211730348,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ARID5B",
+   "in_space": true,
+   "cd": 0.00206723,
+   "self_percentile": 60.76904356291068,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "BCKDK",
+   "in_space": true,
+   "cd": 0.00745337,
+   "self_percentile": 83.32927719639815,
+   "works": false
+  },
+  {
+   "cell": "U251MG",
+   "gene": "ARID1A",
+   "in_space": true,
+   "cd": 0.00497546,
+   "self_percentile": 77.05037722073497,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": -0.00508643,
+   "self_percentile": 23.97988156080149,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "CARS",
+   "in_space": true,
+   "cd": 0.00709441,
+   "self_percentile": 83.2724912793056,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "COASY",
+   "in_space": true,
+   "cd": 0.00038426,
+   "self_percentile": 52.35661555934128,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "ASAH1",
+   "in_space": true,
+   "cd": -0.0002893,
+   "self_percentile": 47.52170033260323,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "SCN3A",
+   "in_space": true,
+   "cd": -0.01215397,
+   "self_percentile": 6.992780076255374,
+   "works": true
+  },
+  {
+   "cell": "YAPC",
+   "gene": "PTGER3",
+   "in_space": true,
+   "cd": -0.00355445,
+   "self_percentile": 28.725561774965524,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "CNR1",
+   "in_space": true,
+   "cd": -0.02687863,
+   "self_percentile": 0.9815851383142695,
+   "works": true
+  },
+  {
+   "cell": "YAPC",
+   "gene": "CACNB4",
+   "in_space": true,
+   "cd": -0.00617032,
+   "self_percentile": 19.75338687434088,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "ADORA1",
+   "in_space": true,
+   "cd": -0.00338997,
+   "self_percentile": 31.92990995376004,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "HNMT",
+   "in_space": true,
+   "cd": 0.04388463,
+   "self_percentile": 99.83775452259268,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "CANT1",
+   "in_space": true,
+   "cd": -0.00105625,
+   "self_percentile": 46.90516751845542,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "ADRB1",
+   "in_space": true,
+   "cd": -0.00108806,
+   "self_percentile": 44.78786403828993,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "KCNMA1",
+   "in_space": true,
+   "cd": -0.00274869,
+   "self_percentile": 31.962359049241503,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "ABCA1",
+   "in_space": true,
+   "cd": -0.00822881,
+   "self_percentile": 12.720045428733673,
+   "works": false
+  },
+  {
+   "cell": "YAPC",
+   "gene": "AOC3",
+   "in_space": true,
+   "cd": -0.01680421,
+   "self_percentile": 3.3665936562018337,
+   "works": true
+  }
+ ]
+}

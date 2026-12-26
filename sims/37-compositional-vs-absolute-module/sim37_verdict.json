@@ -1,0 +1,100 @@
+{
+ "sim": 37,
+ "night": 13,
+ "date": "2026-12-26",
+ "legs": {
+  "1_percentile_rank": {
+   "housekeeping_percentile_delta": -0.21426523621987315,
+   "bar": 2.0,
+   "class_i_percentile_delta": 1.403286406228787,
+   "per_gene": {
+    "HLA-A": 0.6593937199161104,
+    "HLA-B": -2.3403195871621847,
+    "HLA-C": -3.595732802196977,
+    "B2M": 1.3640547432589614,
+    "TAP1": 14.366333197531425,
+    "TAP2": 1.4425180691986128,
+    "NLRC5": -3.708146605706702,
+    "HLA-E": 5.2042309839602865,
+    "PSMB8": 9.267725921566857,
+    "PSMB9": 18.846287326663944
+   },
+   "replicate_panel_medians_control": [
+    63.202209044407226,
+    53.70965551582093,
+    59.79810782671676
+   ],
+   "replicate_panel_medians_24h": [
+    57.62527726223349,
+    60.52238468154452,
+    60.13987596758861
+   ],
+   "mannwhitney_p": 1.0,
+   "attainable_p_floor_3v3": 0.1,
+   "K-37-B1_fires": true,
+   "K-37-F1_fires": false,
+   "n_members_with_median": 7
+  },
+  "2_median_of_ratios": {
+   "size_factor": 1.0,
+   "log2_size_factor": 0.0,
+   "class_i_renorm": 0.28945907420724787,
+   "housekeeping_renorm": -1.300970660106208,
+   "K-37-C1_fires": false
+  },
+  "3_reference_set": {
+   "transcriptome_median": 0.0,
+   "transcriptome_percentiles_5_25_50_75_95": [
+    -1.7523108911908136,
+    -0.6295514730267733,
+    0.0,
+    0.5490312053685249,
+    1.4373501564650062
+   ],
+   "stable2_median": -0.8949548107215324,
+   "stable2_detected": [
+    "RPL13A",
+    "RPS18",
+    "RPL37A",
+    "RPLP1",
+    "RPS29",
+    "EEF1A1",
+    "EIF4A2",
+    "UBC",
+    "UBB",
+    "PGK1",
+    "TPI1",
+    "ALDOA",
+    "ENO1",
+    "LDHA",
+    "PKM",
+    "VCP",
+    "CANX",
+    "CALR",
+    "HSPA8",
+    "YWHAZ"
+   ],
+   "housekeeping_percentile_in_transcriptome": 9.51518718029967,
+   "class_i_percentile_in_transcriptome": 64.52401430446788,
+   "K-37-E1_fires": true
+  }
+ },
+ "criteria": {
+  "K-37-A0": {
+   "passes": true,
+   "detail": {
+    "class_i": true,
+    "housekeeping": true,
+    "ETV4": true
+   },
+   "class_i_median": 0.28945907420724787,
+   "housekeeping_median": -1.300970660106208,
+   "ETV4": -7.022785808888949
+  },
+  "K-37-D1": {
+   "declared_bound": true,
+   "can_fire": false
+  }
+ },
+ "input_sha256_computed_in_session": "2268256ced4553b9dc100f9f98438971e0da80c337c804ae28846f486f380d33"
+}

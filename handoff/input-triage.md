@@ -90,6 +90,33 @@ in scope and should be ingested rather than pattern-matched to this exclusion.
 
 ---
 
+## Night 13 — 2026-12-26: archive.org scan, 18 hits, all 18 dropped
+
+**Verdict: EXCLUDE, all 18. Sixth consecutive night with nothing ingested.**
+
+| Field | Value |
+|---|---|
+| Scan | archive.org advanced search, items mentioning sarcoma added in the last 24 hours |
+| Hits | **18** |
+| What they are | The same bulk machine-written **"Second Medical Opinion (2027)"** patient-guide series as nights 8–12 — bladder sarcoma, Kaposi sarcoma, extraosseous Ewing sarcoma, in English and Spanish, several near-identical copies of each |
+| Ingested | **0** |
+| Grounds | Both night-7 grounds, unchanged: **(1) no research content** — no data, no method, no citable primary source; **(2) `SCOPE.md` boundary 5 — no second opinion.** The series' own framing is the thing the scope boundary forbids |
+
+**Nothing was re-litigated and nothing is owed to a later night.** The night-12 observation stands and
+is repeated here because it is the useful part: **this is a property of the input channel, not of the
+field** — a 24-hour archive.org window keyed on the word "sarcoma" is dominated by bulk-generated
+patient guides, and that says nothing about whether real work was published. **It does not justify
+skipping the scan**, which costs little and is the only external-input channel this lane has.
+
+Night 13 therefore ran **entirely from `handoff/HANDOFF.md` and `simulation-output/leads-register.md`**,
+as instructed, and its literature contact was **outbound and query-driven** instead: live NCBI
+E-utilities and SigCom LINCS queries recorded in `sims/36-nlrc5-perturbation-functional/partA_searches.json`
+(31 searches). Two PubMed records surfaced there that a later night should read against live full
+sources, both `[VERIFY]`: **PMID 41383594** (antigen-presentation failure in osteosarcoma) and
+**PMID 40820374** (*NLRC5* in cancer immune surveillance).
+
+---
+
 ## Night 12 — 2026-12-25 (evening): archive.org scan, 18 hits, all 18 dropped
 
 **Verdict: EXCLUDE, all eighteen — the same series as night 11, a second consecutive night.** Carol's

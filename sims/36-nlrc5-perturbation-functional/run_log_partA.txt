@@ -1,0 +1,75 @@
+============================================================================================
+PART A — registry search provenance, night 13 (2026-12-26)
+============================================================================================
+[ENCODE] Experiment target.label=NLRC5
+    -> QUERY FAILED: HTTP Error 404: Not Found
+[ENCODE] Experiment searchTerm=NLRC5
+    -> QUERY FAILED: HTTP Error 404: Not Found
+[ENCODE] Experiment all shRNA RNA-seq experiments
+    -> queried (n=668)
+[ENCODE] Experiment all CRISPR RNA-seq experiments
+    -> queried (n=470)
+[ENCODE] Experiment searchTerm=Ewing
+    -> queried (n=38)
+[ENCODE] Experiment searchTerm=sarcoma
+    -> queried (n=34)
+[ENCODE] Target searchTerm=NLRC5
+    -> QUERY FAILED: HTTP Error 404: Not Found
+[ReMap 2022] byTarget NLRC5 (human)
+    -> QUERY FAILED: HTTP Error 500: Internal Server Error
+    note: recorded as a NAMED BLOCK, not as an absence
+[ReMap 2022] byTarget RFX5 (human, control)
+    -> queried
+    note: response: {"target":"RFX5","species":{"tax_id":"9606","tax_name":"Homo sapiens"},"informations":{"full_name":"regulatory factor X5","description":"A lack of MHC-II expres
+[SigCom LINCS (L1000)] signatures where meta.pert_name="NLRC5"
+    -> FOUND (n=21)
+    note: pert_types ['CRISPR Knockout']; cell lines ['A375', 'A549', 'AGS', 'BICR6', 'ES2', 'HT29', 'MCF7', 'PC3', 'U251MG', 'YAPC'] — NONE is a sarcoma line. No shRNA-KD and no overexpression/ORF signature for NLRC5 was returned.
+[SigCom LINCS (L1000)] any signature where meta.cell_line="A673"
+    -> present (n=1)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="SKNMC"
+    -> absent (n=0)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="RDES"
+    -> absent (n=0)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="TC71"
+    -> absent (n=0)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="SJCRH30"
+    -> absent (n=0)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="RD"
+    -> absent (n=0)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="SAOS2"
+    -> absent (n=0)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="U2OS"
+    -> present (n=1)
+[SigCom LINCS (L1000)] any signature where meta.cell_line="HT1080"
+    -> absent (n=0)
+[GEO (gds)] NLRC5 AND (knockdown OR knockout OR siRNA OR shRNA OR overexpression)
+    -> queried (n=58)
+[GEO (gds)] NLRC5 AND sarcoma
+    -> queried (n=0)
+[GEO (gds)] NLRC5 AND (Ewing OR CIC-DUX4 OR CIC-rearranged OR round cell)
+    -> queried (n=0)
+[GEO (gds)] (NLRC5) AND Homo sapiens[Organism]
+    -> queried (n=67)
+[GEO (gds)] (CRISPR screen) AND (Ewing sarcoma)
+    -> queried (n=28)
+    note: fitness screens: a fitness readout cannot test a transcriptional module
+[GEO (gds)] (CRISPR screen) AND (CIC-DUX4 OR CIC-rearranged)
+    -> queried (n=0)
+    note: fitness screens: a fitness readout cannot test a transcriptional module
+[GEO (gds)] (CRISPR) AND (round cell sarcoma)
+    -> queried (n=37)
+    note: fitness screens: a fitness readout cannot test a transcriptional module
+[PubMed] NLRC5 AND sarcoma
+    -> queried (n=4)
+[PubMed] NLRC5 AND (Ewing OR CIC-DUX4)
+    -> queried (n=0)
+[PubMed] NLRC5 AND (knockdown OR knockout) AND (HLA OR MHC class I)
+    -> queried (n=28)
+[CMap / clue.io] L1000 level-5 CRISPR (xpr) via clue.io API
+    -> NAMED BLOCK — requires an account API key; not queried this session
+    note: ADR-0026: a block, not an absence. SigCom LINCS served the same signatures openly.
+[DepMap PRISM] PRISM Repurposing
+    -> NAMED BLOCK — JS bot gate, ninth night
+    note: carried unchanged from nights 4-12; not re-probed tonight
+
+wrote partA_searches.json (31 recorded searches)
