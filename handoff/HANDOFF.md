@@ -61,7 +61,9 @@ neither is open.** Night 13's `K-36-F1` and `K-37-B1` were **not re-cut** and ar
 **Branch `AmmarArnt/nightly-research-n14`, cut fresh from `origin/main` at `f39f6c9`** (night 13,
 PR #56, squash-merged). Numbering taken from `origin/main` after `git fetch` and re-checked, not trusted
 from the dispatch: **sims 38 and 39**; next free ADR **0031** (0030 is the highest on `main`; **none was
-written tonight — see "Decisions taken alone"**).
+written tonight — see "Decisions taken alone"**). Shipped as
+**[PR #59](https://github.com/AmmarArnt/sarcoma/pull/59)**, opened against `main` and **not merged by
+me** — Carol merges the nightly PR and applies the multi-night bar.
 
 > **`SCOPE.md` was read in full and checked against tonight's three planned lanes BEFORE the night was
 > planned** (ADR-0028). All three are inside the boundary: a gene-knockdown / gene-activation
