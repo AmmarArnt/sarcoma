@@ -1,0 +1,3 @@
+Zinc, magnesium, folate, folic acid, vitamin B12, vitamin B6, selenium, selenomethionine, selenocysteine, nicotinamide, nicotinamide riboside, nicotinamide mononucleotide, NAD+, copper, ifosfamide, cisplatin, cyclophosphamide, doxorubicin, vincristine, etoposide, olaparib, daporinad, FK866, nicotinic acid, leucovorin.
+Genes and proteins: XRCC6, XRCC5, Ku70, Ku80, TP53, p53, PARP1, SIRT1, SIRT6, TXNRD1, GPX4, SLFN11, NAMPT, NAPRT, SHMT2, TYMS, UNG, MTHFR, ARID1A, ATR, CHEK1, LRP8, SELENOP, EWSR1, FLI1, CIC, DUX4, STAG2.
+Diseases: Ewing sarcoma, CIC-rearranged sarcoma, small round cell sarcoma, hypomagnesemia, Fanconi syndrome, copper deficiency, folate deficiency, prostate cancer, colorectal adenoma.

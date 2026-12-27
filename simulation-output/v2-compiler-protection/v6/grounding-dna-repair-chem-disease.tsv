@@ -1,0 +1,66 @@
+model	label	text	confidence	start	end
+dna_detection_supermedical	protein	vitamin B12	0.759	37	48
+dna_detection_supermedical	protein	vitamin B6	0.711	50	60
+dna_detection_supermedical	DNA	XRCC6	0.567	340	345
+dna_detection_supermedical	DNA	XRCC5	0.560	347	352
+dna_detection_supermedical	DNA	Ku70	0.452	354	358
+dna_detection_supermedical	protein	70	0.484	356	358
+dna_detection_supermedical	protein	Ku80	0.529	360	364
+dna_detection_supermedical	protein	TP53	0.541	366	370
+dna_detection_supermedical	protein	p53	0.511	372	375
+dna_detection_supermedical	DNA	PARP1	0.498	377	382
+dna_detection_supermedical	DNA	SIRT1	0.540	384	389
+dna_detection_supermedical	DNA	SIRT6	0.553	391	396
+dna_detection_supermedical	DNA	TXNRD1	0.528	398	404
+dna_detection_supermedical	DNA	GPX4	0.553	406	410
+dna_detection_supermedical	DNA	SLFN11	0.501	412	418
+dna_detection_supermedical	DNA	NAMPT	0.503	420	425
+dna_detection_supermedical	DNA	NAPRT	0.496	427	432
+dna_detection_supermedical	DNA	SHMT2	0.543	434	439
+dna_detection_supermedical	DNA	TYMS	0.601	441	445
+dna_detection_supermedical	DNA	UNG	0.650	447	450
+dna_detection_supermedical	DNA	MTHFR	0.633	452	457
+dna_detection_supermedical	DNA	ARID1A	0.668	459	465
+dna_detection_supermedical	DNA	ATR	0.672	467	470
+dna_detection_supermedical	DNA	CHEK1	0.703	472	477
+dna_detection_supermedical	DNA	LRP8	0.712	479	483
+dna_detection_supermedical	DNA	SELENOP	0.766	485	492
+dna_detection_supermedical	DNA	EWSR1	0.726	494	499
+dna_detection_supermedical	DNA	FLI1	0.737	501	505
+dna_detection_supermedical	DNA	CIC	0.729	507	510
+dna_detection_supermedical	DNA	DUX4	0.751	512	516
+dna_detection_supermedical	DNA	STAG2	0.710	518	523
+chemical_detection_pubmed	CHEM	Zinc	0.940	0	4
+chemical_detection_pubmed	CHEM	magnesium	0.939	6	15
+chemical_detection_pubmed	CHEM	folate	0.942	17	23
+chemical_detection_pubmed	CHEM	folic acid	0.950	25	35
+chemical_detection_pubmed	CHEM	vitamin B12	0.952	37	48
+chemical_detection_pubmed	CHEM	vitamin B6	0.951	50	60
+chemical_detection_pubmed	CHEM	selenium	0.945	62	70
+chemical_detection_pubmed	CHEM	selenomethionine	0.940	72	88
+chemical_detection_pubmed	CHEM	selenocysteine	0.941	90	104
+chemical_detection_pubmed	CHEM	nicotinamide	0.940	106	118
+chemical_detection_pubmed	CHEM	nicotinamide riboside	0.946	120	141
+chemical_detection_pubmed	CHEM	nicotinamide mononucleotide	0.946	143	170
+chemical_detection_pubmed	CHEM	NAD+	0.895	172	176
+chemical_detection_pubmed	CHEM	copper	0.940	178	184
+chemical_detection_pubmed	CHEM	ifosfamide	0.946	186	196
+chemical_detection_pubmed	CHEM	cisplatin	0.945	198	207
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.946	209	225
+chemical_detection_pubmed	CHEM	doxorubicin	0.945	227	238
+chemical_detection_pubmed	CHEM	vincristine	0.937	240	251
+chemical_detection_pubmed	CHEM	etoposide	0.939	253	262
+chemical_detection_pubmed	CHEM	olaparib	0.940	264	272
+chemical_detection_pubmed	CHEM	daporinad	0.939	274	283
+chemical_detection_pubmed	CHEM	FK866	0.939	285	290
+chemical_detection_pubmed	CHEM	nicotinic acid	0.947	292	306
+chemical_detection_pubmed	CHEM	leucovorin	0.937	308	318
+chemical_detection_pubmed	CHEM	copper	0.933	634	640
+chemical_detection_pubmed	CHEM	folate	0.937	653	659
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.958	535	548
+disease_detection_superclinical	DISEASE	sarcoma	0.919	565	572
+disease_detection_superclinical	DISEASE	sarcoma	0.637	591	598
+disease_detection_superclinical	DISEASE	hypomagnesemia	0.952	600	614
+disease_detection_superclinical	DISEASE	Fanconi syndrome	0.954	616	632
+disease_detection_superclinical	DISEASE	prostate cancer	0.966	672	687
+disease_detection_superclinical	DISEASE	colorectal adenoma	0.860	689	707
