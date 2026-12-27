@@ -1,0 +1,63 @@
+model	label	text	confidence	start	end
+dna_detection_supermedical	protein	GPX4 glutathione peroxidase 4	0.919	0	29
+dna_detection_supermedical	protein	selenoenzyme	0.471	37	49
+dna_detection_supermedical	protein	FSP1 AIFM2	0.647	108	118
+dna_detection_supermedical	protein	GPX4	0.912	136	140
+dna_detection_supermedical	protein	SLFN11	0.613	165	171
+dna_detection_supermedical	protein	NAMPT nicotinamide phosphoribosyltransferase	0.914	221	265
+dna_detection_supermedical	protein	PARP1 poly ADP-ribose polymerase 1	0.907	306	340
+dna_detection_supermedical	protein	NFE2L2 NRF2	0.874	412	423
+dna_detection_supermedical	protein	KEAP1	0.915	428	433
+dna_detection_supermedical	protein	BACH1	0.868	469	474
+dna_detection_supermedical	protein	SOD1 SOD2 CAT catalase GPX1	0.811	501	528
+dna_detection_supermedical	protein	TXNRD1 thioredoxin reductase	0.913	533	561
+dna_detection_supermedical	protein	XRCC6 Ku70	0.486	602	612
+dna_detection_supermedical	protein	XRCC5 Ku80	0.465	617	627
+dna_detection_supermedical	protein	TP53	0.663	664	668
+dna_detection_supermedical	protein	ARID1A	0.695	701	707
+dna_detection_supermedical	protein	CIC DUX4 EWSR1 FLI1 BCOR	0.668	747	771
+dna_detection_supermedical	protein	NUTM1	0.788	776	781
+dna_detection_supermedical	DNA	VDC IE	0.496	923	929
+dna_detection_supermedical	protein	CDK4	0.748	1081	1085
+dna_detection_supermedical	protein	CDK6	0.662	1090	1094
+dna_detection_supermedical	protein	Eicosapentaenoic	0.528	1577	1593
+dna_detection_supermedical	protein	resolvins protectins	0.560	1620	1640
+dna_detection_supermedical	protein	maresins	0.805	1645	1653
+dna_detection_supermedical	protein	IL6 TNF IL1B NLRP3 P2RX7 TLR4 STAT1	0.725	1679	1714
+dna_detection_supermedical	protein	NFKB	0.910	1719	1723
+chemical_detection_pubmed	CHEM	glutathione	0.944	5	16
+chemical_detection_pubmed	CHEM	CoQ10 ubiquinone	0.874	147	163
+chemical_detection_pubmed	CHEM	Schlafen 11	0.911	172	183
+chemical_detection_pubmed	CHEM	nicotinamide	0.930	227	239
+chemical_detection_pubmed	CHEM	daporinad FK866 APO866	0.895	282	304
+chemical_detection_pubmed	CHEM	poly ADP-ribose	0.948	312	327
+chemical_detection_pubmed	CHEM	olaparib talazoparib rucaparib veliparib	0.903	356	396
+chemical_detection_pubmed	CHEM	niraparib	0.932	401	410
+chemical_detection_pubmed	CHEM	thioredoxin	0.531	540	551
+chemical_detection_pubmed	CHEM	zinc	0.924	691	695
+chemical_detection_pubmed	CHEM	Doxorubicin etoposide ifosfamide cyclophosphamide	0.910	844	893
+chemical_detection_pubmed	CHEM	vincristine	0.931	898	909
+chemical_detection_pubmed	CHEM	Elesclomol	0.927	940	950
+chemical_detection_pubmed	CHEM	erastin	0.770	976	983
+chemical_detection_pubmed	CHEM	ML162 ML210	0.752	989	1000
+chemical_detection_pubmed	CHEM	56 ferrostatin	0.774	1004	1018
+chemical_detection_pubmed	CHEM	liproxstatin	0.938	1023	1035
+chemical_detection_pubmed	CHEM	Palbociclib	0.858	1064	1075
+chemical_detection_pubmed	CHEM	Selenium zinc magnesium folate cobalamin pyridoxine nicotinamide nicotinamide riboside	0.819	1209	1295
+chemical_detection_pubmed	CHEM	nicotinamide mononucleotide	0.945	1300	1327
+chemical_detection_pubmed	CHEM	Ascorbic acid alpha-tocopherol beta-carotene retinyl palmitate N-acetylcysteine	0.938	1347	1426
+chemical_detection_pubmed	CHEM	glutathione	0.941	1431	1442
+chemical_detection_pubmed	CHEM	Curcumin epigallocatechin gallate	0.932	1465	1498
+chemical_detection_pubmed	CHEM	quercetin sulforaphane thymoquinone	0.932	1504	1539
+chemical_detection_pubmed	CHEM	resveratrol	0.940	1544	1555
+chemical_detection_pubmed	CHEM	polyphenols	0.933	1564	1575
+chemical_detection_pubmed	CHEM	Eicosapentaenoic acid docosahexaenoic acid resolvins	0.892	1577	1629
+chemical_detection_pubmed	CHEM	Pazopanib raloxifene lisinopril atorvastatin aliskiren	0.915	1752	1806
+chemical_detection_pubmed	CHEM	bortezomib	0.936	1811	1821
+disease_detection_superclinical	DISEASE	ferroptosis	0.923	95	106
+disease_detection_superclinical	DISEASE	sarcoma	0.571	835	842
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.952	1106	1119
+disease_detection_superclinical	DISEASE	sarcoma	0.937	1136	1143
+disease_detection_superclinical	DISEASE	rhabdomyosarcoma	0.953	1145	1161
+disease_detection_superclinical	DISEASE	neuroblastoma	0.953	1166	1179
+disease_detection_superclinical	DISEASE	inflammatory	0.758	1732	1744

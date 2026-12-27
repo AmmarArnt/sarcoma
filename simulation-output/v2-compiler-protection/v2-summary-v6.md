@@ -503,3 +503,502 @@ The only edit made to any Era-A V2 file tonight is the **warning banner** descri
 or resolves to the wrong paper. That is worth stating as the one clean result.
 
 ---
+
+## 10. In-silico work done tonight — a declared GDSC2 feasibility inventory
+
+**Standing mandate item 3** says push a forward hypothesis as far as in-silico work can go rather than
+parking it at "this needs a lab check". Three of this vector's four forward hypotheses turn on
+**ferroptosis / lipid-peroxidation sensitivity**, so the first question is whether any public
+pharmacogenomic resource screens the agents that would test them.
+
+**Decision taken, and then superseded by a coordinator ruling — both recorded.** My first decision was
+**not** to create a sim directory: the coordinator owns the GDSC2 cache (`sims/41-*`) and had asked to be
+told before any run, and no answer was obtainable. The conservative reversible option I took was a
+**read-only, estimator-free inventory** of the already-cached file, writing nothing into `sims/`, plus a
+fully pre-registered design (FH-5). **The coordinator then ruled — correctly, and I accepted it — that a
+script reading a real dataset is not scratch and does not belong under `handoff/` (CLAUDE.md §9), and that
+no number may be cited from a script that stays there.** Because this summary **does** cite its numbers, it
+was promoted to a full sim with the apparatus ADR-0030/0031/0027 require.
+
+**Sim 42 — `sims/42-gdsc2-v2-assay-inventory/`** (`gdsc2_v2_inventory.py`, `MANIFEST.md`, `RESULTS.md`,
+`inventory-stdout.txt`, `entities.txt`, `grounding.tsv`, row in `sims/00-INDEX.md`). **Declared in the
+docstring before any value was read** (ADR-0030): **estimator — none** (no aggregation, no contrast, no fold change, **no
+pseudocount**, and **no `LN_IC50`, `AUC` or `Z_SCORE` value is read or reported**); **thresholds — none**
+(the only operation is substring matching against a keyword list fixed in the docstring); **cohort rule —
+none applied**, deliberately, because GDSC's `TCGA_DESC` labels **A673, a canonical Ewing line,
+`UNCLASSIFIED`** and is not a usable cohort field; **detection floor — not applicable**; **adequacy gate,
+evaluated FIRST** — the file must expose `DRUG_NAME`, `PATHWAY_NAME`, `SANGER_MODEL_ID` or the inventory is
+reported `BLOCKED`.
+
+**Assay named (ADR-0031):** GDSC2 fitted dose response, bulk release 8.5,
+`GDSC2_fitted_dose_response_27Oct23.xlsx`, **sha256 `f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560`,
+recomputed in session by this lane (21,330,376 B) independently of the Sim 41 lane that downloaded it, and
+matching** — a second independent recomputation, **not copied from a landing page** (ADR-0027). **`n` below
+is "distinct models screened against that drug IN GDSC2" and is joined to nothing.**
+
+**Adequacy gate PASSED:** 242,036 rows · **286 unique drugs** · **969 unique models**.
+
+| Class probed | Result |
+|---|---|
+| **Ferroptosis inducers / inhibitors** — `RSL3`, `ML162`, `ML210`, `erastin`, `ferrostatin`, `liproxstatin`, `FIN56` | ⚠ **ABSENT — 0 of 7.** **GDSC2 contains no ferroptosis agent at all.** |
+| **VDC/IE backbone** — doxorubicin, etoposide, ifosfamide, cyclophosphamide, vincristine | ⚠ **1 of 5.** Only **cyclophosphamide** (n = 957, `DNA replication`). **Doxorubicin, etoposide, ifosfamide and vincristine are ABSENT from GDSC2.** |
+| **Redox / ROS agents** | **1 of 6** — **Elesclomol** only (n = 225, classed `Protein stability and degradation`, not redox). |
+| **NAD axis** | **Daporinad** (n = 595, `Metabolism`) — the `L-NAD-feed` row's own source. |
+| **PARP inhibitors** | **5 of 5 present**, all in `Genome integrity`: olaparib 967 · talazoparib 956 · rucaparib 948 · veliparib 949 · niraparib 894. |
+
+### Two findings, neither of which is a result about biology
+
+1. ⚠ **FH-1 and FH-2 are NOT runnable in GDSC2 — and this is a named BLOCK, not an absence** (ADR-0026).
+   **Searched and found absent:** GDSC2 release 8.5 (all 286 drugs enumerated; 0/7 ferroptosis keywords).
+   **Named blocks carried from the coordinator, not re-derived:** `www.cancerrxgene.org/api/...` → **HTTP
+   410**; **PharmacoDB** → *"Under Maintenance"*; **DepMap PRISM and CTRP absent from all 73 files of the
+   24Q4 Public figshare article 27993248**; **PRISM JS-bot-gated for an eighth night.** **NOT searched:**
+   LINCS_LDP, Cosmic-CLP, ChEMBL-Cells, BioGRID ORCS, GEO custom screens, bioRxiv. **"No public dataset
+   contains a ferroptosis screen" is NOT what this says.**
+2. ⚠ **Only one of the five backbone agents is in GDSC2 at all — and it is a PRODRUG a plate cannot
+   activate.** Cyclophosphamide needs hepatic CYP oxidation. **This corroborates register row
+   `L-V4-FHV1`'s ifosfamide stall from an independent resource and generalises it:** the stall is not an
+   ifosfamide-search failure, it is **structural to cell-line pharmacology**, and it now covers **four of
+   five backbone agents for a different reason — they are simply not screened.** **Confidence 0.95** (it
+   is an enumeration of a file, not an inference). **It carries no evidence tier: it is a provenance
+   finding about a resource, not a claim about this disease, and nothing can be acted on from it.**
+
+---
+
+## 11. Method constraints applied, and cohort provenance
+
+### 11a. Three constraints that bind what V2 may write, carried not re-derived
+
+1. ⚠ **One third of the CIC-DUX4 branch sat under a CONTESTED disease label — now DISCHARGED, which is
+   weaker than RESOLVED.** DepMap 24Q4 `Model.csv` labels `ACH-000772` / **TE441T** / RRID `CVCL_1754` /
+   ATCC `CRL-7767` as **`CIC-DUX4 Sarcoma`**; **Cellosaurus labels the same RRID as Rhabdomyosarcoma**
+   (read live from `api.cellosaurus.org`, 2026-12-27). **Sim 41 addendum 3 then executed the conflict's
+   own pre-registered discharge criterion** (`K-41-F1`): DepMap's **filtered fusion table does record**
+   `ACH-000772` → `CIC--DUX4` (JR 9, SF 20). **So it discharges in DepMap's favour — but the check sits
+   inside DepMap's own data and is therefore not independent of it, and Cellosaurus has not been shown
+   wrong.** V2 carries it as **discharged, not resolved**, on the **SLFN11-low read in §4a** and the
+   **TE441T daporinad bound in §6a**.
+   ⚠ **The by-product matters more to V2 than the discharge does, and it cuts against this vector's own
+   premise.** That same filtered table has **NO CIC call for `ACH-002795` / NCC-CDS1-X1-C1**, a line **PMID
+   31898195** founds as **patient-derived CIC-DUX4**. **So a filtered short-read fusion table demonstrably
+   misses a real CIC::DUX4 junction inside this very branch**, exactly as **PMID 24950227** predicts.
+   **Consequence applied, not noted: nowhere in this summary is an absent fusion call read as evidence of
+   fusion absence — in a cell line or in the index phenotype.** Read a positive call as support and a
+   negative as very nearly nothing. This **raises** the weight on D1 relative to any reading that treats
+   the index phenotype's fusion-negative report as informative, and it is a further reason §0 point 2
+   calls V2's *rationale* driver-contingent rather than settled.
+2. ⚠ **`L-D1-CRISPR-N0` is now a TWO-RESOURCE finding.** Cell Model Passport **`SIDM01173`** (Sanger /
+   Project Score) returns verbatim `"crispr_ko_available": false` for TE-441-T; the other two CIC lines
+   (`CVCL_YL54`, `CVCL_YL55`) are cross-referenced to **DepMap and Wikidata only**. **So every CRISPR
+   number in V2's scope — DNA-repair gene dependencies and the `GPX4` 27/27 figure above all — is an
+   Ewing-proxy P1 number, on two resources rather than one.** Where this summary cites a repair-gene or
+   `GPX4` dependency, it carries that caveat inline.
+3. ⚠ **The Ewing comparator shrinks at every resource boundary.** Of 51 lines DepMap labels *Ewing
+   Sarcoma*: **24 expression · 27 CRISPR · only 17 BOTH · 17 with neither** (ADR-0031). Night 16 adds a
+   third column: **DepMap-expression ∩ GDSC2-palbociclib = 6 of 24.** **A claim's real `n` is whatever
+   survives the last join.** **V2 reports no two-resource join in this summary and therefore owes no
+   `n_both`** — and Sim 42's inventory is deliberately single-assay so that it owes none either; **had it
+   needed one it would have reported it and stopped, not lowered a bar** (Sim 41's `K-41-E0` failed at
+   `n_both = 6` against a declared 8 and **was not lowered**) — the §10 inventory is deliberately single-assay for exactly this reason. Where V2 *quotes*
+   another lane's joined number (`GPX4` 27/27 CRISPR ↔ CD99-high expression), **it quotes it as a tagged
+   join, not as a finding** (`protocol-v5` carries it `[VERIFY]` on two independent grounds).
+
+### 11b. ADR-0029 — "fusion-agnostic" checked, not assumed
+
+**V2's mechanisms are fusion-agnostic** (host redox, host inflammation, micronutrient cofactor supply —
+none is driver-dependent, and `CASE-BASELINE.md` §5a keeps fusion-agnostic evidence at **full weight**).
+**V2's rationale is driver-contingent** (§0 point 2). And **two tumour-cell inflammatory findings are
+branch-specific and were checked**: DUX4 fusions blunt the **IFN-γ/STAT1** arm (PMID **37092726**, PMID
+**41299516**) and EWS-FLI1 impairs **TNF-induced NF-κB** transcription (PMID **20691659**) — so the same
+anti-inflammatory exposure meets **different tumour-cell wiring on the D1 and D4 branches.** Not assumed.
+
+---
+
+## 12. Person-directed Era-A content — what I found and what I did
+
+**All six Era-A files in `simulation-output/v2-compiler-protection/` are person-directed, and NONE carried
+a warning.** Night 15 extended warnings from three files to eight; **no V2 file was among the eight.**
+
+Per the standing instruction — *report it; do not edit a warning in yourself unless the file has none at
+all, in which case add only the banner and change nothing below it* — **all six had none at all, so I added
+only the banner**: `antioxidant-protocol.md`, `dna-repair-support.md`, `anti-inflammatory-protocol.md`,
+`v2-summary.md`, `v2-summary-v2.md`, `v2-summary-v3.md`. **Nothing below any banner was edited, struck,
+reordered or removed.** The banner names the `SCOPE.md` boundaries crossed (1, 2, 3 and 4 — all four), the
+two factual corrections to the premise, and the superseding v6 file.
+
+**What the content is, described rather than reproduced:** each file grades a **named individual's
+self-administered regimen** (liposomal vitamin C, curcumin + piperine, thymoquinone / black-cumin oil,
+vitamin D, honey, vegetable and fruit juices) compound by compound against therapy that person was
+receiving, labels compounds **for that person**, and **times its central argument to that person's
+anticipated alkylator exposure.** `v2-summary-v3.md` reaches a **"Verdict for this patient"** on liposomal
+vitamin C. **None of it is reproduced here and none of it is updated.**
+
+**Reported to the orchestrator, not acted on:** `findings-ranking.md` **line 196** carries a
+person-directed Era-A residue (*"absent from the regimen"*). It is outside V2's directory and outside this
+lead's write scope (two lanes must not collide in that file).
+
+---
+
+## 13. Cross-Vector Flags
+
+**For V1 (tonight's other lane), V3, V4 and the orchestrator.**
+
+1. ⚠ **The single most important cross-vector flag, and it is a NEGATIVE one.** **Curcumin, EGCG,
+   quercetin and sulforaphane serve V1, V3, V4 and V2 — and in V2's terms their best-documented in-vivo
+   action is working for the tumour.** Their dominant in-vivo mechanism is **NRF2 induction**, which is
+   tumour-protective and promotes **BACH1** stabilisation and ferroptosis resistance (PMID **29731393**,
+   PMID **31257023**, PMID **31257027**). **V1 and V3 may cite them for BRD4, HDAC or kinase mechanisms;
+   neither may cite them for "antioxidant benefit", and V2 gives them no ranked entry.** Cross-vector
+   preference downstream should **not** be read off the number of vectors a compound touches
+   (`sarcoma-orchestrator-intake`: rank by total evidence weight, not vector count).
+2. ⚠ **The ROS axis cuts both ways and the conflict is stated at lead level, not resolved by downgrading
+   entries.** V2 wants ROS **lower** in progenitors; the backbone's efficacy in this phenotype is most
+   plausibly explained by the tumour **failing to repair damage**; V1's bioavailability thread is about
+   **raising** compound exposure. **Raising exposure of an NRF2-inducing polyphenol is the one combination
+   that moves all three of those in the adverse direction at once.** Flagged for the orchestrator as a
+   genuine inter-vector conflict.
+3. **V2's interaction map HAS V1's polyphenol exposure-DROP blind spot** (§7b) — answered as asked, in the
+   affirmative, with three independent demonstrations beyond PMID 43009441 and a named mechanism (OATP1A2/2B1).
+   **Requested of whoever next edits `.claude/`: add "reduced absorption" and "direct chemical reactivity"
+   as interaction axes to `sarcoma-chemo-interactions`.** Not edited by this lead.
+4. **Zinc and selenium appear in V1 and V2 with OPPOSITE intent** — V2 as repair support, V1 as
+   cell-cycle / apoptosis pressure. **Neither direction is compartment-selective on the available data, so
+   neither lane may count them as a win.**
+5. **Selenium is the supply side of `GPX4`.** The V1/V3 persister-reservoir hypotheses (`FH-10.2`) rest on
+   that node. **Selenium repletion could support the persister dependency.** `GPX4` selectivity is already
+   `[VERIFY]` on two grounds and the 27/27 figure is **Ewing-proxy, CIC `n = 0`, now two-resource.**
+6. **Omega-3 is the substrate `GPX4` defends against** — the opposite-sign hypothesis (FH-2), relevant to
+   V1's and V3's reservoir work.
+7. **Thymoquinone:** the Era-A V2 file calls it a **CYP3A4 and CYP2C9** inhibitor. **V1's standing
+   correction is CYP2C9 (IC50 0.5 µM), NOT CYP3A4 (25.2 µM) — a ~50× difference the Era-A files had
+   backwards** (PMID 29989011). **Not resolved here; it is V1's lane.** `[VERIFY]`
+8. **Folate / one-carbon metabolism overlaps V1's dNTP and cell-cycle ground**, and the NAD⁺ entries
+   collide across both lanes (§6a).
+9. **For V4:** V2's anti-inflammatory entries and V4's immune entries are **not additive and may be
+   opposed** — see the inflammation-state lens (§7a) and the two anthracycline-efficacy arms (P2RX7/NLRP3,
+   TLR4) that an anti-inflammatory strategy could blunt.
+
+---
+
+## 14. Forward Hypotheses
+
+**Every falsifier below is stated BEFORE any computation**, and none of them has been computed. Per golden
+rule 5 these are bold in hypothesis space and are **never dressed up as evidence**; per the two-lane rule
+the scoring axes annotate them but never prune them.
+
+### `[Forward Hypothesis] FH-1` — The reservoir hypothesis inverts this vector's own advice for lipophilic antioxidants
+
+**Statement.** In a tumour whose relapse-seeding compartment is a **GPX4-dependent, slow-cycling persister
+reservoir**, a **lipophilic** antioxidant that terminates lipid-peroxidation chain propagation is
+**functionally a ferroptosis inhibitor**, and therefore **supports the reservoir** — the opposite of V2's
+stated intent — while a **hydrophilic** antioxidant is not, because the reservoir's vulnerability is
+specifically membrane lipid peroxidation. **The hydrophilic/lipophilic axis, not the "antioxidant" label,
+is the one that predicts the sign of the effect.**
+
+**Mechanistic basis.** GPX4 reduces phospholipid hydroperoxides using glutathione (PMID **29290465**);
+**FSP1/CoQ10 acts in parallel** (PMID **31634900**); and **α-tocopherol is the principal lipoprotein cargo
+protecting tumours from ferroptosis** (PMID **40500442**, *Nature* 2025). α-Tocopherol is a
+chain-breaking **lipid-phase** radical scavenger — the same chemistry as ferrostatin-1. Tier:
+`Preclinical-Cell` / `Preclinical-Animal` for the components; **`Theoretical` for the inversion itself.**
+Confidence **0.60** in the mechanism as described, **0.15** that achievable dietary exposure moves it.
+
+**Falsifier, stated first.** *If a ferroptosis-sensitivity readout in round-cell lines shows α-tocopherol
+and a hydrophilic antioxidant (ascorbate at non-pharmacologic concentration) shifting sensitivity by
+indistinguishable amounts, the hydrophilic/lipophilic axis is not the operative variable and FH-1 is
+dead.* A second, independent falsifier: *if `GPX4` dependency in round-cell lines is no greater than
+pan-cancer once per-line general sensitivity is residualised, the reservoir premise it rests on fails.*
+
+**How far in-silico work got it tonight, and where it stopped.** **Sim 42 establishes that it is NOT
+runnable in GDSC2** — 0 of 7 ferroptosis agents, out of 286 drugs enumerated. That is a **named block with
+its search listed** (`sims/42-*/MANIFEST.md`), **not** an absence: PRISM and CTRP are blocked, and
+LINCS_LDP, Cosmic-CLP, ChEMBL-Cells, BioGRID ORCS, GEO custom screens and bioRxiv were **not searched**.
+**The next step is a search of those six, not a lab.** ⚠ Any `GPX4` dependency number used to test it will
+be **Ewing-proxy P1 on two resources** (§11a).
+
+### `[Forward Hypothesis] FH-2` — The opposite-sign hypothesis: omega-3 may SENSITISE the reservoir
+
+**Statement.** Membrane enrichment with **EPA/DHA increases the polyunsaturated-phospholipid substrate pool
+that GPX4 must detoxify**, so omega-3 supplementation may **sensitise** a GPX4-dependent persister
+reservoir to ferroptosis rather than protect it — making omega-3 the **only** entry in this vector whose
+V2-intended anti-inflammatory benefit and its reservoir effect point in the **same** (favourable) direction.
+
+**Mechanistic basis.** In a cell-line study, **DHA lowered GPx-4, GPX4 knockdown enhanced DHA cytotoxicity,
+and vitamin E reversed it** (PMID **17431126**) — all three legs of the hypothesis in one paper, in the
+predicted direction. Tier: `Preclinical-Cell`. Confidence **0.35**. ⚠ **This is a hypothesis, not a reason
+to take fish oil**, and nothing here is a recommendation to anyone.
+
+**Falsifier, stated first.** *If membrane PUFA enrichment at an achievable dietary exposure does not
+measurably change ferroptosis sensitivity in round-cell lines — or if it changes it in the protective
+direction — FH-2 is dead.* **A pre-specified concentration-mismatch guard, declared now:** the DHA
+concentrations in PMID 17431126 must be compared against measured human plasma/membrane EPA+DHA before any
+transfer is claimed; **if the gap exceeds one order of magnitude the hypothesis is `Theoretical` only and
+may not be carried further.**
+
+**Why it has not been tested.** It requires a ferroptosis readout in round-cell lines, which Sim 42 shows
+GDSC2 cannot supply, **and** a membrane-lipid perturbation arm, which no public pharmacogenomic resource
+carries at all. **This one does need a wet-lab arm, and that is a finding rather than a shrug.**
+
+### `[Forward Hypothesis] FH-V2.1` — A cofactor cannot relieve a brake, only a shortage
+
+**Statement.** **A repair limit imposed by a BRAKE (SLFN11, or an HR/ARID1A lesion) is mechanistically
+immune to micronutrient repletion, whereas a repair limit imposed by a SUBSTRATE SHORTAGE is not.** If that
+is right, then V2's central tension is **narrower than it appears**: a cofactor intervention aimed at
+normal progenitors cannot rescue a tumour whose limitation is a brake, and the two goals are **not** in
+direct conflict for the cofactor entries specifically.
+
+**Mechanistic basis.** SLFN11 blocks replication at stressed forks independently of nucleotide or metal-ion
+availability; zinc, magnesium and folate act on enzyme conformation and nucleotide supply. Tier:
+`Mechanistic`. Confidence **0.40** — and **this is the hypothesis on which this pass's main conceptual
+contribution rests, so its weakness is the most consequential one in the output.**
+
+**Falsifier, stated first.** *If zinc, magnesium or folate repletion measurably restores damage survival in
+an SLFN11-high line but not in an SLFN11-null isogenic partner, the brake is cofactor-sensitive and
+FH-V2.1 is dead.* The **isogenic SLFN11 pair is the whole design** — a correlation across unrelated lines
+cannot test it, because general sensitivity confounds it (the `L-NAD-feed` row lost ~40% of its effect to
+exactly that confound).
+
+**⚠ It is carried as a hypothesis and NOT used to rank any entry in §3.** No entry's position depends on it.
+
+### `[Forward Hypothesis] FH-4` — The missing interaction axis is absorption, not induction
+
+**Statement.** The interaction class that matters for dietary compounds in this disease is **not** CYP3A4 /
+P-gp inhibition raising exposure — the direction every model in this repository assumes — but **intestinal
+OATP1A2/2B1 inhibition LOWERING absorption**, and it is therefore invisible to the screening checklist this
+project uses.
+
+**Mechanistic basis.** Four independent human PK studies in the same direction: green tea extract →
+pazopanib **AUC₀₋t GMR 0.53, Cmax 0.44, t½ ratio 1.12** (PMID **43009441**); → raloxifene AUC ≈ 0.60 (PMID
+**37639334**); → lisinopril AUC GMR **0.337** (PMID **33048477**); → atorvastatin (PMID **31997084**); and
+orange/apple juice → aliskiren **AUC −62–63%** (PMID **21204914**), the canonical OATP2B1 demonstration.
+**The near-unity t½ ratio points at reduced absorption, not induced clearance.** Tier: `Clinical-Trial`
+(human PK) for the observations; **`Mechanistic` for the OATP attribution.** Confidence **0.85** that the
+effect is real; **0.20** that it transfers to the VDC/IE backbone.
+
+**Falsifier, stated first.** *If none of the five backbone agents is an OATP1A2/2B1 substrate and no oral
+formulation of any of them is used in this disease, FH-4 cannot touch the backbone and is bounded to oral
+targeted agents.* ⚠ **One leg of that falsifier is already known to fail: oral etoposide IS used in
+relapsed Ewing sarcoma** (PMID **39713774**). Whether etoposide or cyclophosphamide are OATP substrates is
+**`UNEXAMINED`** — and that is the single cheapest next check in this whole vector.
+
+**The actionable research output** (not a clinical action): **add "reduced absorption" and "direct chemical
+reactivity" as interaction axes to `sarcoma-chemo-interactions`.** Requested in §13; not edited here.
+
+### `[Forward Hypothesis] FH-5` — pre-registered design, declared in full so nothing can be chosen after seeing data
+
+**Statement.** *SLFN11* expression predicts PARP-inhibitor sensitivity across GDSC2, and the round-cell
+branch sits where its **predicted** SLFN11 status says it should — which would give the §4 DDR read its
+first independent, non-Pommier-resource corroboration. Tier if run: `Preclinical-Cell`. **Not run
+tonight.**
+
+**Why it is V2's and not V1's:** it tests the **repair axis** this vector is named for, and it bears
+directly on §4a — the branch that opens if SLFN11 IHC is negative.
+
+**Declared BEFORE any value is read** (ADR-0030), so that a later night executes rather than chooses:
+
+| Free choice | Declared value |
+|---|---|
+| **Adequacy gate, evaluated FIRST** | `n_both` (models with **both** a GDSC2 `LN_IC50` for the drug **and** a DepMap expression value for *SLFN11*) **≥ 8 per drug**. ⚠ **If it fails, report it as declared and STOP. Do NOT lower the bar.** Sim 41's palbociclib gate failed at **`n_both` = 6 against a declared 8 and was not lowered**; Sim 42 shows the Ewing comparator shrinks at every resource boundary |
+| **Estimator** | **Spearman rank correlation** of *SLFN11* log2(TPM+1) against `LN_IC50`, computed **per drug** across all GDSC2 models with both measurements; reported as the **median** of the five per-drug rho values, named as `median` |
+| **Covariate, measured BEFORE removal** | Per-line general drug sensitivity (median `LN_IC50` across all 286 GDSC2 drugs), then a **partial Spearman on ranks**. **The confound is reported whether or not it is removed** |
+| **Negative controls, fixed now** | Two non-DDR drug classes drawn from `PATHWAY_NAME`: `Cytoskeleton` and `Chromatin histone acetylation` |
+| **Positive control, fixed now** | The **TOP1** class, for which *SLFN11* is `Established` (NCI-60 median **+0.6027**, `L-V4-FHV1`). **If the positive control does not reproduce, the run is void** |
+| **Thresholds** | Significance **p < 0.05 uncorrected, with the absence of multiple-testing correction stated**, as `L-V4-FHV1` nights 10–11 were |
+| **Detection floor** | *SLFN11* values at or below the DepMap expression floor are **reported as at-floor and retained**, never dropped; a result resting on at-floor values on **both** sides is declared not evaluable (night 15's disclosure SEVENTEEN) |
+| **Pseudocount** | **None.** No ratio or fold change is computed. `log2((a+0.5)/(b+0.5))` is not used because no contrast of that form appears |
+| **Cohort rule** | **No subtype cohort.** The pan-GDSC2 correlation is the primary analysis; the round-cell branch is reported **descriptively and per line**, with the **three CIC-DUX4 values given individually** where present (ADR-0029), and `TE441T`'s **discharged-not-resolved** label carried (§11a) |
+| **Assay named** (ADR-0031) | GDSC2 fitted dose response release 8.5 × DepMap 24Q4 expression. **`n_both` reported per drug.** Any sentence of the form *"depends on X and is high in Y"* is forbidden without it |
+
+**Falsifier, stated first.** *If the median per-drug rho across the five PARP inhibitors falls inside the
+negative-control band, SLFN11 does not predict PARP-inhibitor sensitivity and FH-5 is dead.* **A second,
+pre-stated bound:** GDSC2's round-cell representation is small and the branch's CIC lines may not be
+screened at all — **in which case the result is an Ewing/P1 claim and must be written as one.**
+
+---
+
+## 15. Atypical-Case Notes — driver applicability, checked not assumed
+
+| Entry class | Fusion-agnostic? | Note |
+|---|---|---|
+| **All ten §3 entries** (host redox, host inflammation, micronutrient cofactor supply) | **Fusion-agnostic in MECHANISM — checked.** `CASE-BASELINE.md` §5a keeps fusion-agnostic evidence at **full weight** | **None of these mechanisms is driver-dependent.** They apply to the fusion-unconfirmed ~5% subgroup exactly as to a fusion-confirmed case |
+| **V2's RATIONALE** (prevent neighbouring progenitors acquiring *the same* lesion) | ⚠ **DRIVER-CONTINGENT** | The premise presumes a recurring translocation. **Under D3 (non-fusion CIC LOF), D4 (phenocopy) or D5 (orphan) — combined ≈ 0.56 — there may be no junction to prevent.** Flagged because it is easy to miss: the *mechanisms* are agnostic and the *point of applying them* is not |
+| **Tumour-cell inflammatory response** | ⚠ **BRANCH-SPECIFIC — checked, not assumed** | DUX4 fusions blunt **IFN-γ/STAT1** (PMID **37092726**, **41299516**); EWS-FLI1 impairs **TNF-induced NF-κB** (PMID **20691659**). **The same exposure meets different wiring on D1 and D4** |
+| **All CRISPR-derived numbers in V2's scope** | — | **Ewing-proxy P1 on two resources** — DepMap CIC-DUX4 `n = 0`, confirmed by Cell Model Passport `SIDM01173` (§11a) |
+| **Junction-specific approaches** (ASO, junction vaccine, junction CAR-T) | **N/A to this vector** | V2 proposes none. Noted so the orchestrator does not have to check |
+| ⚠ **A fusion-negative REPORT** | — | **Is weak evidence of fusion absence, and tonight that got stronger:** DepMap's filtered fusion table **misses a known patient-derived CIC-DUX4 line** (`ACH-002795`, PMID **31898195**), as PMID **24950227** predicts; clinical CIC break-apart FISH runs **14–43% false-negative**. **No sentence in this summary reads an absent fusion call as absence** |
+
+**No entry in §3 is withheld from the fusion-unconfirmed case.** The §8 harm register applies regardless of
+driver — which is precisely why it is the most transferable content this vector produces.
+
+## 16. Feasibility bands and attrition reasons — verified live 2026-12-27
+
+V2 has almost no clinical/experimental lane, which is itself worth stating.
+
+| Entry | F-band | R-reason | Verified live |
+|---|---|---|---|
+| Dietary pattern; food-level micronutrients | **F1** (accessible now, no regulatory step) | — | n/a — not a regulated intervention |
+| Selenium / zinc / magnesium / folate / B12 / B6 **as deficiency correction** | **F1** — ordinary clinical nutrition, **not a V2 lever** | — | **ClinicalTrials.gov API v2, 2026-12-27: `selenium + sarcoma` → 0 studies** |
+| Nicotinamide / NR / NMN | **F1** as supplements; **F5 for this indication** | **R0 — never built.** Not R1: nothing was invalidated, nobody tried | **ClinicalTrials.gov API v2, 2026-12-27: `nicotinamide riboside + sarcoma` → 0; `nicotinamide mononucleotide + sarcoma` → 0** |
+| N-acetylcysteine | **F1** as a drug; **not recommended** (§8) | — | **ClinicalTrials.gov API v2, 2026-12-27: `N-acetylcysteine + sarcoma` → 1, `NCT02094625`, COMPLETED — and it is *cisplatin-induced hearing loss*, a toxicity-prevention study, not an efficacy study** |
+| IV pharmacologic ascorbate | **Not a V2 entry in either direction** — a pro-oxidant drug class | — | — |
+
+⚠ **All bands are PERISHABLE and must be re-verified live before reuse.** Access date **2026-12-27**;
+source **ClinicalTrials.gov API v2** (`docs/09-verification-sources.md`). **None of this is an access
+route, an eligibility statement, or a suggestion that anyone enrol.**
+
+---
+
+## 17. What I Could Not Establish
+
+**Named searches, per ADR-0026 — a block names what was searched and what was not, never "no data exists".**
+
+### 17a. Gaps in the evidence
+
+1. **Nothing CIC-DUX4-specific exists on ROS, NRF2, GPX4 or antioxidants** — not one entry in this vector
+   has P0 evidence, and under Era B there is no P0 anchor to have.
+2. **No antioxidant × doxorubicin, etoposide or ifosfamide EFFICACY study exists in sarcoma of any
+   subtype.** Searched: PubMed. The nearest things are **not** substitutes — a murine sarcoma-180 study
+   with cisplatin/5-FU (PMID **41974524**) and **SWOG S0221** in breast cancer (PMID **31855498**,
+   **adjHR 1.41, P = .06, NOT significant**).
+3. **No human study of ANY V2 candidate with ANY of the five backbone agents.** V1's standing finding was
+   **tested, not assumed, and it holds for V2 too** (§7b). Sim 42 adds the resource-side counterpart:
+   **four of the five are not even screened in GDSC2.**
+4. **0 PubMed hits for any dietary compound's effect on tumour SLFN11.**
+5. **No immune-infiltrate, cytokine, CRP or NLR data on the index phenotype** — **K1, unresolved for a
+   FOURTEENTH consecutive night.** Stated, not modelled around. **No conclusion in this summary needs it
+   resolved.**
+6. **No single-cell macrophage data for this tumour class**, and Ewing TAM prognostic data **disagree**
+   between two small cohorts (PMIDs **21771572**, **41896958**).
+7. **Whether food-level or supplemental α-tocopherol reaches a tumour compartment at an anti-ferroptotic
+   concentration** — the load-bearing unknown for FH-1.
+8. **Whether etoposide or cyclophosphamide are OATP1A2/2B1 substrates** — `UNEXAMINED`, and the cheapest
+   open question in the vector (§14 FH-4).
+9. **Human PK for resveratrol, thymoquinone and 6-gingerol was NOT searched** — `UNEXAMINED`, **not
+   "fails the achievability test"**.
+10. **The mechanism of the ATBC, CARET and SELECT harm is not established by those trials.** The
+    BACH1/NRF2 account is a mouse mechanism proposed afterwards (confidence 0.35 that it explains them),
+    and the axis is **not monotonic** — NRF2 *deficiency* also promotes metastasis (PMID **29721548**).
+11. **Every claim in this output is abstract-level.** No full text was read by this lead or by any
+    specialist. Claims exceeding an abstract carry `[VERIFY]`.
+12. **No new DepMap computation was run**, so every register-sourced DepMap number here is **quoted, not
+    recomputed**.
+
+### 17b. Searched where, and NOT searched where
+
+**Searched:** PubMed (live, E-utilities) · ClinicalTrials.gov **API v2** · GDSC2 release 8.5 (all 286 drug
+names enumerated, Sim 42). **NOT searched by this lane:** Embase · the Cochrane Library directly ·
+bioRxiv · Google Scholar · EU CTIS · LINCS_LDP · Cosmic-CLP · ChEMBL-Cells · BioGRID ORCS · GEO custom
+screens. **Carried as named blocks, not re-derived:** `cancerrxgene.org/api` HTTP 410 · PharmacoDB *"Under
+Maintenance"* · DepMap PRISM and CTRP absent from all 73 files of figshare 27993248.
+
+### 17c. Red-team self-challenge (ADR-0017) — one pass, and it changed the output
+
+1. **Load-bearing assumption.** That the tumour's chemo-sensitivity is explained by a **repair limitation**
+   (predicted SLFN11-positive, 0.937). **It is predicted and never measured.** Everything in §4 hangs on it.
+2. **Disconfirmation — searched as hard as for support, and it is strong.** *(a)* **PMID 40542203**
+   (Seligson, *npj Precis Oncol* 2025, n = 39) reports CIC::DUX4 as **POLE-upregulated and
+   repair-PROFICIENT** — so **if D1 is true (≈ 0.31, co-leading), the repair-limited premise is
+   contradicted by the only molecular series that exists**, and it is pathway-expression evidence, not a
+   functional DDR assay, on either side. *(b)* **The stronger disconfirmation is of V2's own goal, and it
+   is not driver-dependent at all: no human trial has ever demonstrated that any antioxidant or
+   anti-inflammatory intervention reduces the rate of de-novo chromosomal rearrangement in any tissue.**
+   The vector's endpoint has never been measured in a human being. **That is recorded here as the single
+   most important limitation of this vector, above any individual entry.**
+3. **Alternative outside this lane — flagged, not forced in.** A **myeloid / macrophage** account (TAM,
+   CD47–SIRPα), which V4 surfaced on night 15, fits the same cold-tumour and high-ROS data and **would
+   relocate the lever from dietary antioxidants to TAM reprogramming.** If pursued it is a **supplementary
+   team, never a fifth vector** (golden rule 8). A second alternative that would retire this vector
+   outright: **if the tumour arose from a single transformed clone with no ongoing field effect, V2 has no
+   target population.** Neither is resolvable from here.
+4. **Flip test — and the conclusion SURVIVES.** If the SLFN11/repair-limited read is wrong, §8's harm
+   register is **unaffected** (those are randomized human outcome trials, driver-independent), and §3's
+   benefit entries were never load-bearing. **The §0 conclusion — small expected effect, real documented
+   harms — survives the flip.** What does **not** survive is the per-entry tension analysis in §4, which
+   is tagged **assumption-contingent** throughout.
+5. **Steer audit — and this is where the pass earned its place.** The orchestrator steered me toward *"the
+   chemo-responsive phenotype makes the tension sharper than Era A assumed."* I tested it rather than
+   confirming it, and the result is **split**: the steer is **confirmed** on two mechanisms Era A never
+   examined (**NRF2/BACH1**, and **GPX4/lipid peroxidation vs the persister reservoir**), and
+   **CORRECTED** on the one Era A actually relied on — **the naive "antioxidants blunt ROS-dependent
+   chemotherapy" worry is WEAKER than the Era-A files assume for two of the three agents**, because
+   **etoposide is a TOP2 poison and ifosfamide is a direct alkylator, and neither is ROS-dependent for
+   cytotoxicity.** **The real concern moved: to GSH/GST conjugation for the alkylator (PMIDs 8555414,
+   9118472) and to lipid peroxidation for the reservoir.** A steer reframes the search; it supplied no
+   evidence tier here, and it was partly wrong.
+
+---
+
+## 18. Grounding, tooling and verification record — 2026-12-27
+
+- **`scripts/dispatch.py gate` → exit 2** (`mRNA team output not yet on disk`). **Waived at orchestrator
+  level; the decision is the orchestrator's** (§1 D-3, §2). Run number **6**.
+- **`scripts/openmed_ner.py --check` → exit 0**, all nine models cached, Hub HTTP 200.
+- **Grounding RUN, exit 0:** `sims/42-gdsc2-v2-assay-inventory/grounding.tsv` (**team `v2-lead`** =
+  `dna_detection_supermedical` + `chemical_detection_pubmed` + `disease_detection_superclinical`;
+  **62 spans** over the lead's full entity set in `entities.txt`). Specialist grounding:
+  `v6/grounding-antioxidant.tsv` (**66 spans, every entity recognised, all ≥ 0.80**),
+  `v6/grounding-dna-repair.tsv` + `v6/grounding-dna-repair-chem-disease.tsv` (two passes — the
+  `v2-dna-repair` team carries **gene/protein models only**, so chemicals and diseases were grounded
+  separately with `v2-lead`), `v6/grounding-anti-inflammatory.tsv`. ⚠ **A real tooling limitation, recorded
+  rather than worked around: the `v2-anti-inflammatory` team has no gene model, so it exited 0 while
+  recognising no gene or cytokine entities.** Grounding is **not** fact-checking and is not an evidence tier.
+- **`scripts/research_models.py check --team v2-lead` → exit 0.** `rank --rerank` and `entail` were used by
+  all three specialists. **Entailment triage, reported because it demonstrates the boundary:** the
+  Antioxidant specialist ran 26 pairs, **6 returned neutral or contradiction, all six were re-read against
+  the abstract, and one of its OWN claims was corrected** (SWOG S0221 "significantly associated" → **not
+  significant**). The DNA-Repair specialist scored a **deliberately inverted** zinc claim at **0.93
+  entailment** — ⚠ **a score is reading order only; it is not a tier, not a citation, not a verification,
+  and it never clears `[VERIFY]`.**
+- **Identifiers fetched LIVE from NCBI E-utilities by this lead on 2026-12-27, independently of the
+  specialist that first cited them: 80 unique PMIDs.** All resolve. The three Era-A defects were confirmed by reading
+  the record, not by trusting the report — **22009905** (spine surgery), **8422923** (*Arabidopsis*
+  peroxidase), **23432189** (`pubtype` contains **`Retracted Publication`**, with **29897866** as the
+  `Corrected and Republished Article`).
+- **ClinicalTrials.gov API v2**, four queries, 2026-12-27 (§16).
+- **Sim 42 input sha256 recomputed in session and matching** (§10, `MANIFEST.md`) — **a second independent
+  recomputation, not copied from a landing page** (ADR-0027).
+- **`.claude/` — NOT EDITED.** Three requested changes are recorded in §1e and §13 for a person to apply.
+- **Era-A V2 files — the ONLY edit is the warning banner** (§12). No citation was fixed (ADR-0025 §1).
+- **Not done, and named:** no commit, no PR, no owner contact, no email, no write to
+  `leads-register.md` or `findings-ranking.md` (§19 proposes rows for the orchestrator to write).
+
+---
+
+## 19. Proposed register rows — for the ORCHESTRATOR to write, not written here
+
+`leads-register.md` and `findings-ranking.md` are **not** written by this lead, so two lanes cannot collide
+in one file. Each row gives ID · claim · confidence with basis · tier · independence axis · **kill criterion
+stated before the work** · status.
+
+| ID | Claim | Confidence + basis | Tier | Independence | Kill criterion (pre-stated) | Status |
+|---|---|---|---|---|---|---|
+| **`L-V2-CITATION-DEFECT-MODE`** | **The Era-A V2 tier is defective at a comparable rate to V1's and V4's but in a DIFFERENT MODE — missing identifiers and claim-level drift rather than wrong identifiers — so the audit method that found the first two tiers is BLIND to V2's dominant failure class** | **0.90.** 17 defects across three files: **2** resolve to unrelated papers (22009905, 8422923), **1** is `Retracted Publication` cited for a claim not in it (23432189), **1** is a right identifier on the wrong claim (21990298), **11** are named sources with **no resolvable identifier**, and **≥6** are claim-level. **4 of ~14 identifier-bearing citations defective (29%).** **Zero fabricated identifiers** | — (citation-integrity defect; no tier) | **YES — data AND method.** Third independent vector tier, three specialists plus the lead, four retrieval routes; and the **defect class itself is new to this audit** | **It dies if a grep-based identifier audit of the three Era-A V2 files finds the same defects the claim-level read found** — it does not: 11 of the 17 are invisible to it | **Recorded, NOT fixed** (ADR-0025 §1) |
+| **`L-V2-GDSC2-FERROPTOSIS-BLOCK`** | **GDSC2 release 8.5 contains NO ferroptosis agent (0 of 7, from 286 drugs enumerated), so V2's two reservoir-directed forward hypotheses are not runnable there** | **1.00** — an enumeration of a file, not an inference. **0.00** in any statement that no public ferroptosis screen exists | — (provenance finding about a resource; **no tier**) | **YES — data.** GDSC2 had not been inventoried for this axis | `K-42-A0` adequacy, **declared in the docstring and evaluated FIRST: PASSED**. ⚠ `K-42-B1` was **formulated after the run** and is disclosed as not pre-registered | **`STALLED` on availability, with the search NAMED** — 4 resources blocked, **6 not searched** (ADR-0026) |
+| **`L-V2-BACKBONE-UNSCREENED`** | **Only 1 of the 5 VDC/IE backbone agents is in GDSC2 — cyclophosphamide — and it is a prodrug a plate cannot activate, so `L-V4-FHV1`'s ifosfamide stall generalises: the backbone is largely unscreened in the major public pharmacogenomic resource, for TWO different reasons** | **0.95** — enumeration plus the published oxazaphosphorine activation requirement. Corroborated by NCI-60's correctly-null cyclophosphamide (+0.0268, p = 0.858) | — (provenance; **no tier**) | **YES — data.** An independent resource from `L-V4-FHV1`'s NCI-60 | **Dies if any of doxorubicin, etoposide, ifosfamide or vincristine is found in GDSC2 under a synonym the fixed keyword list missed** — the stated limitation of Sim 42 | **`EXPLORING`, night 1.** Nothing can be acted on from it |
+| **`L-V2-GPX4-ANTIOXIDANT-INVERSION`** | **FH-1 — in a GPX4-dependent persister reservoir, a LIPOPHILIC antioxidant is functionally a ferroptosis inhibitor and supports the reservoir; the hydrophilic/lipophilic axis, not the "antioxidant" label, predicts the sign** | **0.60** mechanism as described (PMID 40500442 *Nature* 2025; 29290465; 31634900); **0.15** that achievable dietary exposure moves it | `Preclinical-Cell`/`Preclinical-Animal` for components; **`Theoretical`** for the inversion | **YES — direction.** V2 has only ever modelled antioxidants as progenitor-protective; this is the first entry in which an antioxidant acts FOR the tumour by a non-chemo-interference route | **Stated before any computation:** if α-tocopherol and a hydrophilic antioxidant shift ferroptosis sensitivity in round-cell lines by indistinguishable amounts, the axis is not operative and FH-1 is dead | **`EXPLORING`, night 1** — and **`STALLED` on the readout** per `L-V2-GDSC2-FERROPTOSIS-BLOCK` |
+| **`L-V2-OMEGA3-RESERVOIR`** | **FH-2 — omega-3 membrane enrichment may SENSITISE the GPX4-dependent reservoir rather than protect it; the only V2 entry whose intended benefit and reservoir effect point the same way** | **0.35.** All three legs in one cell-line paper in the predicted direction (PMID 17431126: DHA lowered GPx-4; GPX4 knockdown enhanced DHA cytotoxicity; **vitamin E reversed it**) | `Preclinical-Cell` | **YES — direction** (opposite-signed to FH-1 on the same node) | **Stated before any computation:** if achievable membrane PUFA enrichment does not change ferroptosis sensitivity in round-cell lines, or changes it protectively, FH-2 is dead. **Concentration-mismatch guard declared: a gap > 1 order of magnitude caps it at `Theoretical`** | **`EXPLORING`, night 1.** ⚠ **A hypothesis, not a reason for anyone to take fish oil** |
+| **`L-V2-BRAKE-NOT-SHORTAGE`** | **FH-V2.1 — a repair limit imposed by a BRAKE (SLFN11, HR/ARID1A) is immune to micronutrient repletion; one imposed by a SUBSTRATE SHORTAGE is not. If right, V2's central tension is narrower than it appears for the cofactor entries** | **0.40.** Mechanistic reading only, **tested nowhere.** ⚠ **The pass's main conceptual contribution rests on it, so its weakness is the most consequential in the output** | `Mechanistic` | **NO — same run.** It is this lane's own reasoning, not an independent line | **Stated before any computation:** if zinc, magnesium or folate repletion restores damage survival in an **SLFN11-high line but not in an SLFN11-null ISOGENIC partner**, the brake is cofactor-sensitive and FH-V2.1 is dead. The isogenic pair is the whole design | **`EXPLORING`, night 1.** ⚠ **Not used to rank any entry in §3** |
+| **`L-V2-SLFN11-EVSI-ASYMMETRY`** | **SLFN11 IHC has ≈ 0 EVSI for treatment selection (ADR-0021) but NOT zero for V2 — several V2 entries change SIGN on it, and the NAD⁺ entry worsens under the negative branch** | **0.55.** Derived from `CASE-BASELINE.md` §8 plus the per-entry analysis in §4a; no new computation | `Mechanistic` | **YES — assumption.** ADR-0021's zero-EVSI finding was computed for therapy selection only; this asks a different decision question of the same variable | **Dies if every V2 entry's sign is invariant to the SLFN11 branch** — §4a shows three strengthen and one flips | **`EXPLORING`, night 1.** ⚠ **NOT a testing recommendation** (`SCOPE.md`) |
+| **`L-V2-INTERACTION-AXIS-GAP`** | **FH-4 — V2's interaction map, and the project's `sarcoma-chemo-interactions` checklist, screen only the exposure-RAISING direction and have no axis for intestinal OATP uptake inhibition or direct chemical reactivity** | **0.85** that the exposure-lowering class is real (five independent human PK studies, one mechanism); **0.20** that it transfers to the IV backbone | `Clinical-Trial` (human PK) for the observations; `Mechanistic` for the OATP attribution | **YES — direction**, and it **corroborates `L-V1-POLYPHENOL-EXPOSURE-DROP` from a second lane with four further studies** | **Stated first:** if no backbone agent is an OATP1A2/2B1 substrate and none has an oral formulation in use, FH-4 is bounded to oral targeted agents. ⚠ **One leg already fails — oral etoposide IS used in relapsed Ewing sarcoma (PMID 39713774)** | **`EXPLORING`, night 1.** Actionable output is a **checklist amendment**, not a clinical action |
+| **`L-V2-PERSON-DIRECTED-WARNED`** | **All six Era-A V2 files are person-directed across all four `SCOPE.md` boundaries and NONE was among night 15's eight warned files; banners added, nothing below them touched** | **1.00** — a bookkeeping fact | — (no tier) | **n/a** | — | **Applied tonight**, six files. ⚠ **`findings-ranking.md` line 196 carries a person-directed residue — reported, outside this lead's write scope** |
+
+**V2 axes NOT reached tonight, marked `UNEXAMINED` and kept separate from `UNSUPPORTED`:** the **mRNA
+inflammatory-context** input (§2) · **microbiome-derived SCFA** effects on progenitor redox · **exercise and
+sleep/circadian** modifiers from `host-biology-modifier-layer.md` · **topoisomerase-II transcriptional-load
+stress** (V2 layer D — the V1↔V2 synergy, examined by neither lane) · **human PK for resveratrol,
+thymoquinone and 6-gingerol** · whether **etoposide or cyclophosphamide** are OATP substrates.
+
+---
+
+## 20. Closing
+
+**The vector's own honest position, restated last as well as first: its expected effect on an existing
+tumour is small, and tonight's work makes that statement stronger rather than hedged.** The content worth
+carrying forward is the **harm register (§8)**, the **citation-defect mode finding (§9b)**, the
+**lipophilic/hydrophilic inversion (FH-1)** and the **interaction-axis gap (FH-4)** — three of which are
+negative results and the fourth of which is a request to amend a checklist.
+
+**Nothing in this document is medical advice, a diagnosis, a testing recommendation, or a statement about
+any individual.**
+
+*V2 lead · run 6 · night 16 · 2026-12-27 · `sarcoma-pre-output-check` run before writing · gate waived at
+orchestrator level · grounding exit 0 · 80 unique identifiers re-fetched live.*

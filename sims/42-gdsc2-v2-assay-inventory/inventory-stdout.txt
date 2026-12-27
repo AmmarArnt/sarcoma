@@ -1,0 +1,65 @@
+ADEQUACY GATE PASSED. rows=242036  unique_drugs=286  unique_models=969
+
+=== backbone ===
+  ABSENT  doxorubicin     
+  ABSENT  etoposide       
+  ABSENT  ifosfamide      
+  PRESENT cyclophosphamide -> Cyclophosphamide       n_models_in_GDSC2=957  pathway=DNA replication
+  ABSENT  vincristine     
+
+=== ferroptosis ===
+  ABSENT  rsl3            
+  ABSENT  ml162           
+  ABSENT  ml210           
+  ABSENT  erastin         
+  ABSENT  ferrostatin     
+  ABSENT  liproxstatin    
+  ABSENT  fin56           
+
+=== redox_ros ===
+  ABSENT  buthionine      
+  ABSENT  bso             
+  PRESENT elesclomol       -> Elesclomol             n_models_in_GDSC2=225  pathway=Protein stability and degradation
+  ABSENT  auranofin       
+  ABSENT  napabucasin     
+  ABSENT  menadione       
+
+=== nad_axis ===
+  ABSENT  fk866           
+  PRESENT daporinad        -> Daporinad              n_models_in_GDSC2=595  pathway=Metabolism
+  ABSENT  apo866          
+  ABSENT  nampt           
+
+=== parp ===
+  PRESENT olaparib         -> Olaparib               n_models_in_GDSC2=967  pathway=Genome integrity
+  PRESENT talazoparib      -> Talazoparib            n_models_in_GDSC2=956  pathway=Genome integrity
+  PRESENT niraparib        -> Niraparib              n_models_in_GDSC2=894  pathway=Genome integrity
+  PRESENT rucaparib        -> Rucaparib              n_models_in_GDSC2=948  pathway=Genome integrity
+  PRESENT veliparib        -> Veliparib              n_models_in_GDSC2=949  pathway=Genome integrity
+
+=== PATHWAY_NAME classes present (count of drugs each) ===
+PATHWAY_NAME
+Unclassified                         34
+Other                                28
+PI3K/MTOR signaling                  26
+Other, kinases                       22
+DNA replication                      20
+Genome integrity                     13
+Cell cycle                           13
+ERK MAPK signaling                   13
+Apoptosis regulation                 13
+Chromatin histone methylation        12
+RTK signaling                        12
+Chromatin histone acetylation        10
+Chromatin other                      10
+Protein stability and degradation     9
+WNT signaling                         9
+Mitosis                               7
+EGFR signaling                        7
+Metabolism                            6
+IGF1R signaling                       6
+Cytoskeleton                          5
+p53 pathway                           4
+Hormone-related                       4
+JNK and p38 signaling                 2
+ABL signaling                         1

@@ -1,0 +1,20 @@
+GPX4 glutathione peroxidase 4 is the selenoenzyme that protects against lipid peroxidation and ferroptosis.
+FSP1 AIFM2 acts parallel to GPX4 using CoQ10 ubiquinone.
+SLFN11 Schlafen 11 aborts replication under DNA damage.
+NAMPT nicotinamide phosphoribosyltransferase is inhibited by daporinad FK866 APO866.
+PARP1 poly ADP-ribose polymerase 1 is targeted by olaparib talazoparib rucaparib veliparib and niraparib.
+NFE2L2 NRF2 and KEAP1 regulate the antioxidant response; BACH1 is stabilised downstream.
+SOD1 SOD2 CAT catalase GPX1 and TXNRD1 thioredoxin reductase form the endogenous antioxidant system.
+XRCC6 Ku70 and XRCC5 Ku80 mediate non-homologous end joining; TP53 requires a structural zinc ion.
+ARID1A loss impairs homologous recombination.
+CIC DUX4 EWSR1 FLI1 BCOR and NUTM1 are the fusion partners relevant to small round cell sarcoma.
+Doxorubicin etoposide ifosfamide cyclophosphamide and vincristine comprise the VDC IE backbone.
+Elesclomol is a redox active agent; erastin RSL3 ML162 ML210 FIN56 ferrostatin and liproxstatin are ferroptosis modulators.
+Palbociclib is a CDK4 and CDK6 inhibitor.
+Ewing sarcoma, CIC-rearranged sarcoma, rhabdomyosarcoma and neuroblastoma are the diseases referenced.
+Selenium zinc magnesium folate cobalamin pyridoxine nicotinamide nicotinamide riboside and nicotinamide mononucleotide are the cofactors.
+Ascorbic acid alpha-tocopherol beta-carotene retinyl palmitate N-acetylcysteine and glutathione are the antioxidants.
+Curcumin epigallocatechin gallate EGCG quercetin sulforaphane thymoquinone and resveratrol are the polyphenols.
+Eicosapentaenoic acid docosahexaenoic acid resolvins protectins and maresins are the lipid mediators.
+IL6 TNF IL1B NLRP3 P2RX7 TLR4 STAT1 and NFKB are the inflammatory nodes.
+Pazopanib raloxifene lisinopril atorvastatin aliskiren and bortezomib appear in the interaction literature.
