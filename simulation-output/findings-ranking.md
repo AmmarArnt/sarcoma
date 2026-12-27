@@ -666,5 +666,37 @@ material update to an existing finding (e.g. a feasibility band changing, like t
 This rule is recorded in `CLAUDE.md` (§0 reuse list + §4 sim conventions) and
 `docs/adr/0009-findings-ranking-register.md`.
 
+---
+
+## §S — Cross-vector comparison lane (2026-12-27, Sim 43)
+
+**Maintenance rule (ADR-0009): added in the same change as the result.** These rows are **one night
+each.** None is `CORROBORATED` and none is `OWNER-READY`.
+
+| # | Finding | Vector | Evidence tier | Confidence | Feasibility | Source |
+|---|---|---|---|---|---|---|
+| S-1 | **The NKG2D + DNAM-1 activating-ligand panel is PRESENT on the CIC-DUX4 branch — `K-43-C1` did not fire: 0/7 branch-absent, panel statistic 3.1811 vs a bar of 1.0, and 4/7 HIGHER on the CIC branch** (`ULBP2` +1.04, `ULBP3` +1.96, `MICB` +1.31, `NECTIN2` +1.45; `ULBP3` 3.1094 / 2.6485 / 3.2750 above the Ewing **maximum** 2.1473). **The first branch split in sixteen nights to favour a lane-claimed premise** — the prior 7/7 ran the other way. Survives dropping the contested line (7/7 in the two agreed-label lines). **This is the transcript substrate CLIN-1 needs** (PMIDs 18657862, 21191066). | **V4** | `Preclinical-Cell` | **one night** — no confidence is asserted beyond that; a second DepMap read would **not** be a second night | **F5 as a therapy** — it is a premise check, not a route | `sims/43-surfaceome-branch-split/` |
+| S-2 | **`CD276` / B7-H3 is branch-ENRICHED with COMPLETE SEPARATION — all 3 CIC-DUX4 lines (7.8779 / 6.2730 / 7.3598) above the Ewing MAXIMUM (5.6628)**, Δ +2.58. **MHC-independent, fusion-agnostic, ADC- and CAR-addressable**, and survives dropping the contested line. **The only new druggable surface target this lane has produced.** | **V4** | `Preclinical-Cell` | **one night** | **F4–F5 for this disease** (B7-H3 agents exist; none is approved or trialled here — **perishable, re-verify live**) | `sims/43-surfaceome-branch-split/` |
+| S-3 | **Three Ewing-derived surface routes are REMOVED from the CIC-DUX4 branch, all specificity-clean: `STEAP1` Δ −7.38** (Ewing median 7.4933, **0/24** below the bar; CIC 0.4330 / 0.1110 / 0.0841) — **the largest clean branch difference this lane has produced, and it ends the STEAP1-CAR route here**; **`IL1RAP` Δ −5.17** (0/24) — **the EWSR1::FLI1-induced control returning the answer the biology predicts**, i.e. evidence the method reads real signal; **`ENPP1` Δ −2.93** (1/24), independently reproducing night 9. | **V4** | `Preclinical-Cell` | **one night** (`ENPP1`: **second** night, independent of night 9 on method) | n/a — these are **exclusions** | `sims/43-surfaceome-branch-split/` |
+| S-4 | ⚠ **`ST8SIA1`-at-the-floor is NOT a branch difference — `K-43-E1` FIRED: 18/24 Ewing lines are also below the expressed bar and the EWING median (0.3276) is itself below it.** So "GD3 synthase at the floor" describes **round-cell sarcoma generally**. **The `CDK6` correction of night 16 repeating**, caught in advance because the criterion was sited on an **absolute** threshold, not the comparator's max/min. **Consequence: GD2 routes cannot be ranked on cell-line transcript in either direction; GD2 is a glycolipid and was not measured; the gating measurement is IHC/flow on tissue and is NOT runnable in silico.** | **V4** | `Mechanistic` | **one night**; the branch criterion `K-43-B1` **did not fire** and is reported as not firing | n/a | `sims/43-surfaceome-branch-split/` |
+| S-5 | ⚠ **PROVENANCE: the CIC-DUX4 branch is 3 LINES but 2 PATIENTS** — `ACH-002795` and `ACH-002796` share DepMap `PatientID` `PT-5JIQX7` (Cellosaurus independently: both Female/29Y; two culture lines off the X1 and X3 xenograft passages of one case). **So every "3/3 CIC-DUX4 lines" in this lane — Sims 29, 32, 34, 36, 40, 41 and 43 — is biologically "2/2 PATIENTS".** Recorded as a **candidate ADR-0033**, not asserted as a standing rule; **no artifact retrofitted.** The ADR-0032 label conflict on `CVCL_1754` was **reproduced live under two terminologies**, and the two lines the resources **agree** on are the two from the **non-contested** patient. | — (**no vector; provenance**) | — (**no tier**) | **1.00** — a bookkeeping fact about two fields in a checksummed file | n/a | `sims/43-surfaceome-branch-split/MANIFEST.md` §4 |
+| S-6 | **The cross-vector comparison itself: ranked V4 > V3 > V1 > V2 against the stated goal, with `mrna-vaccine-research` printed separately as UNEXAMINED and NOT ranked.** All ten vector pairs assessed. **Decisive structural observation: the half of V4 that V3 enables is the half that already failed clinically (SARC028, Ewing 0/13), and the half of V4 that looks best is the half V3 antagonises (`CONFLICT-1`).** No triple supported. **WEE1 + ifosfamide is placed as a chemo-sensitisation pair, NOT an immunotherapy.** | **all** | — (**a synthesis; it carries no tier of its own and never outranks a real-data row, ADR-0009**) | n/a | n/a | `simulation-output/vector-comparison.md` |
+
+⚠ **Correction flagged, NOT applied (ADR-0025 — recorded, and the maintainer's to make):** **§D's mRNA row
+still describes the result as "a null finding for this patient's current biology."** That is wrong twice:
+it is **person-directed** (`SCOPE.md` boundary 1 — the same residue class `L-V2-PERSON-DIRECTED-WARNED`
+found in all six Era-A V2 files at confidence 1.00), and it **conflates UNEXAMINED with NULL** — the team
+has had **zero Era-B passes**, so it has returned nothing, not a null. **The row should read UNEXAMINED.**
+See `vector-comparison.md` §5.
+
+⚠ **Also flagged, not applied:** `v4-immune-watchdog/immune-watchdog-expansion.md` is **stale** — it still
+says `NCT05378425` (NTX-1088) is *recruiting*; it is **ACTIVE_NOT_RECRUITING**. **Perishable — re-verify
+live before any reuse.**
+
+**The standing CD44-high caveat applies to S-1 through S-4 in full** (PMID 42925917): all 27 lines are
+**CD99-high bulk**, systematically biased away from the CD44-high GPX4-dependent persister reservoir that
+`CASE-BASELINE.md` §4 names as the relapse-seeding compartment. **None of S-1 to S-4 says anything about
+that compartment.**
+
 *Research simulation / hypothesis generation only. Not medical advice. Rankings are a navigation aid, not
 a validated instrument; every claim's real caveats live in the linked artifact.*
