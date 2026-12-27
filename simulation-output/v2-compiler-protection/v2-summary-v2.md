@@ -1,3 +1,39 @@
+> # ⚠⚠ STOP — THIS FILE IS PERSON-DIRECTED AND OUT OF SCOPE ⚠⚠
+>
+> **Warning added 2026-12-27 (night 16) by the V2 lead, under the owner's night-15 decision that
+> superseded person-directed files keep their content and carry a prominent warning instead of a
+> redaction. Nothing below this banner has been edited, struck, reordered or removed** — Era-A artifacts
+> are preserved rather than rewritten (ADR-0022, ADR-0025 §1).
+>
+> **This is an Era-A file**, written before **`SCOPE.md`** (ADR-0028) existed and under the
+> canonical-CIC-DUX4 working assumption that `CASE-BASELINE.md` superseded on 2026-08-02.
+>
+> **It crosses `SCOPE.md` boundaries 1, 2, 3 and 4.** Specifically, it:
+>
+> - **assesses a named individual's concurrent self-administered regimen** (liposomal vitamin C,
+>   curcumin + piperine, thymoquinone / black-cumin oil, vitamin D, honey, vegetable and fruit juices)
+>   against therapy that person was receiving, and labels compounds helping / neutral / harmful **for that
+>   person** — boundary 1;
+> - reasons toward what that person should take or avoid — boundaries 2 and 3;
+> - **times its argument to that person's anticipated treatment window** — boundary 4.
+>
+> **Two factual corrections to its premise, recorded here rather than in the text below:**
+>
+> 1. ⚠ **"Imminent high-dose ifosfamide" is FALSE.** `CASE-BASELINE.md` line 50 records a **complete
+>    radiographic response of relapsed lung nodules to four cycles of ifosfamide, already administered**.
+>    Ifosfamide is not imminent; it was given and it worked. Every argument below that turns on an
+>    upcoming alkylator exposure rests on a premise that no longer holds.
+> 2. ⚠ **The case framing is Era A.** The driver is **unresolved and the top two hypotheses are tied**
+>    (D1 cryptic CIC-DUX4 0.311 ≈ D4 phenocopy 0.306, overlapping 90% CIs). There is **no P0 anchor**.
+>    Read Directness per `CASE-BASELINE.md` §5a.
+>
+> **Superseded by `simulation-output/v2-compiler-protection/v2-summary-v6.md`** (run 6, 2026-12-27), which covers the same ground with none of this.
+> **Read the mechanism content below if you need it; do not read anything below as applying to a person.**
+>
+> *The citation defects found in this file on 2026-12-27 are recorded in
+> `simulation-output/v2-compiler-protection/v2-summary-v6.md` §9 and are deliberately NOT fixed here
+> (ADR-0025 §1).*
+
 # Vector 2 — Compiler Protection Summary (v2)
 
 **Summary:** Reduces the *rate of new translocation events* (double-strand breaks + repair-fidelity loss) in at-risk mesenchymal progenitor cells around the tumor — anchored to a fusion-unconfirmed patient with prior whole-lung irradiation (WLI) and imminent high-dose ifosfamide. It explicitly grades the patient's self-administered regimen (liposomal vitamin C, curcumin+piperine, thymoquinone/black-cumin oil, vitamin D, honey, vegetable/fruit juices) and does **not** address cells already carrying the fusion (V1/V3/V4 territory). v2 adds the three scoring axes per entry, the mRNA-v2 integration, and a host-biology cross-reference.
