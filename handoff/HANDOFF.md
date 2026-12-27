@@ -51,6 +51,270 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 16 — 2026-12-27 (lanes drawn: **V2 and V1**; started by hand, not by the 1 AM automation)
+
+**Branch `AmmarArnt/nightly-research-n16`, cut fresh from `origin/main` at `8088ece`.** Numbering taken
+from `origin/main`, never from a stale branch: **next sim was 41, next ADR was 0032.**
+
+**Input:** nothing new, and the scan was **not run by this lane**. The coordinator ran the archive.org
+query itself before dispatch and instructed this lane not to spend budget re-running it: **zero items** in
+the 24 h window (2026-12-26 → 12-28), and 40 in a widened sanity-check window, every one the same bulk
+machine-written *"Second Medical Opinion (2027)"* / *"Segunda Opinión Médica"* series already dropped.
+**Ninth consecutive nil return.** Recorded in `handoff/input-triage.md` as a **NIL RETURN**, with the
+provenance stated honestly — **it records a coordinator result, not an independent verification by the
+orchestrator**, and a later night must read it that way.
+
+### 1. ⚠⚠ FIRST THING NIGHT 17 OR A DAYTIME SESSION MUST DO: apply `handoff/pending-claude-dir-n16/` — and **NOT** `-n15/`
+
+**No file under `.claude/` was written tonight.** `bypassPermissions` does not cover writes there, the
+owner was away, and a prompt would have stalled the night.
+
+> **`pending-claude-dir-n16/` SUPERSEDES `pending-claude-dir-n15/`. Apply the n16 directory only, then
+> delete BOTH.** The n15 directory was never applied, so night 16 read its files, treated them as the
+> authoritative definitions in-session, and wrote its replacements **on top of them**. **Applying both
+> would copy n15's older `v1-lead.md` over the newer one.** The n15 README now says so at its top.
+
+| File there | Destination | What changed |
+|---|---|---|
+| **`v2-lead.md`** | `.claude/agents/v2-lead.md` | **The substantial one, and this file had NEVER been corrected.** A **false, person-directed** framing removed (*"alkylator-based treatment (ifosfamide) is imminent"* — it was **administered**, with a complete radiographic response; night 14's audit found it and it **survived two more runs** because only `v1-lead` and `v3-lead` were edited then), plus eleven additions: the `SCOPE.md`-first block, the standing mandate, `leads-register`/`protocol-v5` as required reading, the full ADR-0029/0030/0031/**0032**/0026/0025 method-discipline block, the Era-A citation warning with the new defect class, **an mRNA gate that no longer deadlocks a single-lane nightly pass**, the real Era-B ROS tension, the V1 cross-vector collision, `UNEXAMINED` vs `UNSUPPORTED`, and mandatory incremental writing |
+| `v1-lead.md` | `.claude/agents/v1-lead.md` | the n15 file **plus** ADR-0032 **plus** the Sim 41 correction (two of night 15's four CDK expression facts do **not** hold as branch claims) |
+| `v3-lead.md` | `.claude/agents/v3-lead.md` | **carried forward UNCHANGED** — V3 was not a lane tonight; it is here only so one directory is applied instead of two |
+
+⚠ **Two deliberate gaps, named rather than hidden: `v4-lead.md` and `mrna-vaccine-lead.md` have NEVER
+been audited** against ADR-0029/0031/0032 the way `v1-lead` and `v3-lead` have. V4 was a lane on night 15
+and produced ten citation defects and `CONFLICT-1` without any definition change being proposed.
+
+### 2. What ran, and what each produced
+
+**Sim 41 — `sims/41-cdk-axis-branch-split/`, run by the orchestrator in the main thread** (so the V1 lane
+could spend its whole budget on consequences rather than on a computation). It tested
+`L-V1-CDK-BRANCH-RESISTANCE` **two ways night 15 never did** and tried to execute **the row's own
+pre-stated drug-sensitivity falsifier**. Estimator `median`/`median`, contrast = arithmetic difference of
+medians on native log2(TPM+1), **no pseudocount and no fold change anywhere**; adequacy gate evaluated
+first and **passes**; housekeeping control **0/5**; lineage controls reproduce Sim 40 **to four decimals**.
+
+- **The row splits in half.** **`CCNE1` and `CCND2` consolidate with complete separation** — all three
+  CIC-DUX4 lines above the **Ewing maximum**, and **0 of 24 Ewing lines reach even the lowest CIC `CCNE1`
+  value**. **But `CDK6`-at-the-floor is DEAD as a branch claim** — `CDK6`'s **Ewing** median is **0.2985**,
+  itself below the expressed bar, with 5/24 Ewing lines at or below the floor, so it describes
+  **round-cell sarcoma generally** — and **`RB1`-lower is WEAK** (one of three lines below the Ewing
+  minimum; 5/24 Ewing lines inside the CIC range). **A correction to our own wording, not to night 15's
+  numbers**, which reproduce exactly.
+- **New and same-direction:** `CDK4` itself (−0.6083) and `CCND1` (−1.3605) are **3/3 below the Ewing
+  median** — the cyclin-D1/CDK4 axis is **lower** on this branch while cyclin E1 is above the Ewing max.
+- **`CDK2`/`CDK9` are branch-PRESENT but NOT branch-ENRICHED** (`CDK2` 3/3 **below** the Ewing median).
+  Required phrasing. Not a dependency claim and cannot be made into one at `n = 0`.
+- **The independent anchor, read live: PMID 38438376** (*npj Breast Cancer* 2024, **itself a DepMap
+  reanalysis**) names increased `CCND1`+`RB1` and reduced `CCNE1`+`CDKN2A` as palbociclib-**sensitivity**
+  biomarkers → **three of four point to resistance here, the fourth (`CDKN2A`) the other way.** ⚠
+  **`SKP2` not measured.** ⚠ **The cyclin-D direction is CONTESTED** (PMID 35982377 runs the other way).
+  ⚠ **`CCND2` is UNANCHORED — the paper names `CCND1`, not `CCND2`. Infer NO direction from it.**
+- **The falsifier is STILL NOT EXECUTED, and the reason is now precise.** A pre-declared GDSC2 route
+  (release 8.5, downloaded this session, 21,330,376 B, sha256 `f950a702…` computed from the bytes
+  received) with an adequacy gate of `n_both ≥ 8`. **The gate FAILED at `n_both` = 6 and the bar was NOT
+  lowered.** One raw datum is in the log and **binds nothing**: `TE-441-T` `LN_IC50` +4.2259, `AUC`
+  0.9767. **Do not read it in either direction.**
+
+**V1 lane — `v1-summary-v6-addendum-n16.md`, 1,122 lines, 10 sections, written incrementally.**
+`v1-summary-v6.md` is **untouched** and remains the baseline. **No specialist was re-run.** It traced the
+CDK4 restatement to **seven** Era-B documents still resting on the withdrawn framing, searched **three of
+the four** named-unsearched CRISPR sources, and cleared **both** standing `[VERIFY]` tags. See §3 and §4.
+
+**V2 lane — `v2-summary-v6.md`, V2's FIRST EVER Era-B pass.** See §5.
+
+### 3. The night's corrections to this project's own reasoning
+
+**These matter more than anything new, and tonight there are four.**
+
+1. **`protocol-v5.md` §0 row 9 CONTRADICTED ITS OWN REVISION NOTICE 138 lines above it** — it still read
+   *"CDK4 is the driver-robust cell-cycle dependency — **Unchanged**"*, in the section the catalog
+   introduces with *"read this table or read nothing"*. **Corrected.** Found by the V1 lane, and
+   independently by the orchestrator in the same hour.
+2. **The flagship WEE1 + ifosfamide row carried a CRISPR number with neither the assay nor the branch
+   named** (`findings-ranking.md`, defect **D-16-B**) — and **it has a clinician-facing brief.** **Nobody
+   had worked the `n = 0` consequence through to it.** **The result is NOT challenged; the provenance
+   label was missing.** The same sentence is now in the oncologist brief. ⚠ **It is worse here than
+   elsewhere because this combination intersects the backbone the index phenotype actually received**,
+   so an unlabelled proxy is more likely to be read as direct.
+3. **"High (convergent)" on the CDK4 row was one line of evidence read three times** (defect **D-16-A**):
+   Sims 1, 2 and 8 all read **the same** DepMap CRISPR matrix, in which the CIC branch is `n = 0`. Three
+   sims agreeing on Ewing-proxy data is not convergence across branches. **And the same error recurred in
+   tonight's own work** — the orchestrator's first confidence update counted PMID 38438376's `CCNE1` and
+   `CCND1` markers as two supports when they **share one anchor**. The V1 lane caught it.
+4. **A disease label is an annotation with a provider, and the providers disagree** → **ADR-0032**, §4.
+
+### 4. ⚠⚠ THE NIGHT'S HEADLINE: one third of the CIC-DUX4 branch is under a CONTESTED LABEL
+
+| Resource | Record | Disease |
+|---|---|---|
+| **DepMap 24Q4 `Model.csv`** | `ACH-000772` · `TE441T` · ATCC `CRL-7767` · RRID **`CVCL_1754`** | **`CIC-DUX4 Sarcoma`** (both `OncotreePrimaryDisease` and `OncotreeSubtype`) |
+| **Cellosaurus** | **`CVCL_1754`** — the same RRID | **Rhabdomyosarcoma** |
+
+**Found twice, independently, on one night** — the orchestrator via Cellosaurus ↔ `Model.csv`, the V1 lane
+via the Cell Model Passport model list. The V1 lane then **tried hard to kill it and could not**: PubMed
+**0 records** under three spellings; **Europe PMC full text returns 7 papers, NONE characterising `TE441T`
+as CIC-DUX4**, and those with identifiable context use it as a **rhabdomyosarcoma** line. **The asymmetry
+is the strong part: PMID 31898195 confirms the OTHER TWO lines ARE properly founded CIC-DUX4
+patient-derived lines** — so the doubt is specific to `TE441T`, not general to the branch.
+
+**Why it bites.** `TE441T` is **the atypical member of the n = 3 group** — the only one with `CDK6` above
+the detection floor, the only one below the Ewing `RB1` minimum, the lowest `CCND2` — **and the only one
+of the three with ANY third-party data at all** (`CVCL_YL54` and `CVCL_YL55` are cross-referenced to
+**DepMap and Wikidata only**). **So every route out of DepMap for this branch runs through the one line
+whose membership of the branch is in question.**
+
+**⚠ UNRESOLVED, and deliberately not resolved by assertion. Do NOT write that `TE441T` is a CIC-DUX4 line
+and do NOT write that it is not.** **Pre-stated discharge criterion: the DepMap fusion-call table** — if
+it records a CIC::DUX4 call for `ACH-000772` the conflict discharges in DepMap's favour; if it records
+none, the doubt hardens. **It is the cheapest open item in the lane and night 17 should do it first after
+the `.claude/` copy.** Also **not searched**: the ATCC `CRL-7767` product record, the Cell Model Passport
+publication links, the DepMap portal provenance notes.
+
+**It does NOT weaken `CCNE1`'s complete separation** — `TE441T` is the *highest* of the three there. What
+it bounds is the **`RB1` leg**, which `TE441T` alone carries, and that leg was already weak on its merits.
+
+### 5. V2 — the first examination, and what it found
+
+*(Written when the V2 lane reported; see §5a below.)*
+
+### 6. The `n = 0` CRISPR constraint — three of four named sources now SEARCHED
+
+| Source | Status | Result |
+|---|---|---|
+| **Project Score / Sanger (Cell Model Passport)** | **SEARCHED · REACHABLE · informative negative** | **0 of 3.** `SIDM01173` returns `"crispr_ko_available": false`; both NCC lines **absent from the resource entirely**; **0 `CIC`-annotated models among all 1,984.** ⚠ **The adequacy gate was evaluated FIRST and PASSES — 10 Ewing-annotated models there DO carry CRISPR-KO data — so the absence is informative, not vacuous** |
+| **GEO custom CRISPR screens** | **SEARCHED · REACHABLE · no screen** | all 8 hits resolved and read |
+| **bioRxiv / medRxiv** (Europe PMC `SRC:"PPR"`) | **SEARCHED · REACHABLE · no screen** | — |
+| **BioGRID ORCS** | **BLOCKED — nothing concluded** | HTTP 401 on the 32-char key, HTTP 403 Cloudflare interstitial on the export link, JS-only file browser. **A block, never a zero** (ADR-0026) |
+
+**Two by-products matter more than the negative.** (1) **The block is specifically a GENETIC-DEPENDENCY
+block, not a total functional-data block** — `IB120` shRNA data exists, which narrows how the constraint
+should be read. (2) **`IB120` is a FOURTH CIC-DUX4 line, in NEITHER DepMap NOR Cell Model Passport** — a
+route out of the `n = 3` problem this lane did not know about. **That is the one unambiguously additive
+find of the night.**
+
+⚠ **DOUBLE-COUNTING GUARD, recorded by the V1 lane and binding:** the orchestrator's single-model query
+and the lane's whole-list enumeration are **two routes into ONE resource on ONE night — one data-axis
+night, not two.** The **label** finding (§4) is the one with genuinely independent routes.
+
+⚠ **A block inside the thread, recorded and not smoothed:** the Cell Model Passport pagination endpoint
+**500'd on page 4**, so that enumeration was declared **UNSATURATED under the lane's own pre-declared
+stopping rule and DISCARDED**. The result rests on the canonical complete model list, sha256 in session.
+
+### 7. Citations — both standing `[VERIFY]` tags cleared, and a FOURTEENTH defect of a NEW KIND
+
+- **Berberine resolved, and the defect is a new class.** The *"~1% oral bioavailability"* figure is
+  **0.68% IN RATS** (PMID **21637946**, read live). **The figure is sourceable; what the repository
+  carried was the number with the species and the route removed.** ⚠ **The first thirteen V1 defects were
+  all WRONG IDENTIFIERS, so a grep for bad identifiers does not find this class at all.** Running total
+  **fourteen** in V1; **twenty-four across two independent tiers** with V4's ten.
+- **Minnelide identity DISCHARGED** (register item 10's precondition). **PMID 38169017** resolves the
+  apparent "safe vs toxic" contradiction by **dissolving it** rather than deciding it: the two statements
+  were a tolerability *ceiling* and a toxicity *profile*, and the profile is **grade ≥ 3 in 69%,
+  neutropenia 38%, two concentration-linked severe cerebellar toxicities.** → `L-V1-POLII-THROTTLE` opened
+  at **0.30**, with its **selectivity claim explicitly UNVERIFIED**.
+
+### 8. Decisions this lane took without asking, with the alternative named
+
+The owner was away and the mandate forbids stopping to ask. **Three conservative reversible options were
+taken and each is recorded:**
+
+| Decision | What was taken | The alternative |
+|---|---|---|
+| **The mRNA gate blocks V2, and no run-6 mRNA summary exists** | **Waived at orchestrator level for a single-lane nightly pass**, with the mandatory consequence that the mRNA input is recorded **`UNEXAMINED`, never "no relevant effect"** — and the waiver is now written into the pending `v2-lead.md` so it cannot deadlock again | Not dispatching V2 at all, which would have left the one lane that has never been examined unexamined for a fourth run |
+| **The lanes could not message each other directly** | They ran as **Agent-tool subagents with the orchestrator relaying** — V1 got Sim 41's results mid-flight, V2 got the provenance findings and the new defect class | Starting them as Orca workers so they could `orca orchestration send` each other; rejected as the less reliable path on an unattended night |
+| **`L-V1-POLII-THROTTLE`: the V1 lane offered "open at 0.30 OR hold one more night"** | **Opened at 0.30**, because the stated night-15 reason for declining — unresolved identity — **is discharged**, and a low-confidence row with its gap named is more informative than another deferral. **A row can be killed; a deferral accumulates nothing** | Holding, which the lane also offered |
+
+### 9. K1 — unresolved for a FOURTEENTH consecutive night. Stated, not modelled around.
+
+**Immune-infiltrate data on the index phenotype does not exist.** Only `L-W1-K1-bound` at P1. **No
+conclusion written tonight needs it resolved**, and nothing tonight modelled around it. Say it again on
+night 17.
+
+### 10. For night 17 — in priority order
+
+1. **Apply `handoff/pending-claude-dir-n16/` (§1). Three file copies, then delete BOTH pending
+   directories.**
+2. **Query the DepMap fusion-call table for `ACH-000772`.** It is the **pre-stated discharge criterion**
+   for the night's headline finding, it is one lookup, and it is **the cheapest open item in the lane**.
+   Resolve it in either direction and ADR-0032's worked example gets an ending.
+3. **`IB120`** — the fourth CIC-DUX4 line, in neither DepMap nor Cell Model Passport. **Find out what
+   data exists for it.** It is the only route out of the `n = 3` problem that surfaced tonight, and
+   nobody has looked.
+4. **`L-V4-SURFACEOME-SPLIT` is STILL the best-specified unrun computation in the register** and it is
+   still the gating experiment for `L-V4-GDT-GD2`. **It was night 15's priority 2 and night 16 did not
+   touch it, because V4 was not drawn.** Its pre-registration requirements are already written into its
+   register row so they cannot be chosen after seeing the data — **and ADR-0032 now adds one: cross-check
+   the three CIC-DUX4 labels before computing on them.**
+5. **`L-V1-POLII-THROTTLE`'s selectivity claim (PMID 42302177) was NOT verified.** It is the first thing
+   a second night on that row must do.
+6. **`v4-lead.md` and `mrna-vaccine-lead.md` have never been audited** against ADR-0029/0031/0032 (§1).
+7. **`mrna-vaccine-lead` has now gone THREE runs undispatched** and every mRNA axis is `UNEXAMINED`.
+   **Say so rather than letting the blank accumulate.**
+
+### 11. ⚠ Do NOT do these
+
+- **Do not edit anything under `.claude/` from an unattended run.** It stops the night.
+- **Do not apply `handoff/pending-claude-dir-n15/`.** It is superseded; applying both would copy the older
+  `v1-lead.md` over the newer one.
+- **Do not re-run Sim 41** or re-split the CDK panel. It is spent, and a second night of the same
+  computation is not an independent night.
+- **Do not re-cut `K-41-B1` or `K-41-E0`.** Both are reported as declared. **`K-41-E0` failed at
+  `n_both` = 6 against a declared 8 and the bar was NOT lowered — do not lower it later either.**
+- **Do not quote `CDK6`-at-the-floor as a branch difference**, and do not quote **`RB1`-lower** without
+  saying one of three lines carries it and that it is the contested line.
+- **Do not infer any CDK4/6i direction from `CCND2`.** PMID 38438376 names `CCND1`.
+- **Do not write that `TE441T` is a CIC-DUX4 line, and do not write that it is not.**
+- **Do not read `TE-441-T`'s palbociclib `LN_IC50` in either direction.** Its gate failed.
+- **Do not count the orchestrator's and the V1 lane's Cell Model Passport queries as two nights.**
+- **Do not quote the superseded blended 0.60** for `L-V1-CDK-BRANCH-RESISTANCE`; read the two split rows.
+- **Do not re-verify the 25 identifiers night 15 re-fetched**, and do not re-triage night 15's seven
+  candidate register items.
+- **Do not re-probe LINCS for A673 CRISPR-KO; do not chase `U2OS × NLRC5` overexpression; do not re-run
+  GSE165729 / GSE291596 / GSE279467 / GSE295623 / GSE295624 / GSE248116 / GSE202852 / GSE159377 /
+  GSE233194; do not keep listing repositories for `L-D1-MHCI-chromatin`; do not query another large panel
+  for `L-V4-FHV1`.** (Carried from nights 14 and 15, still current.)
+- **Do not treat `NCT07089992` or `NCT06414434` as an access route for anyone.** They are registry facts.
+  **Eligibility is determined by those trials' investigators and by no one else.**
+
+### 12. Verification and tooling record (2026-12-27, night 16)
+
+**Read live via NCBI E-utilities:** PMIDs **38438376**, **35982377**, **33409716**, **37801505** by the
+orchestrator; **21637946** (berberine), **38169017** (Minnelide safety), **42972022** (re-read, not
+trusted from a summary), **31898195** and 3 more individually by the V1 lane. **Abstract-sourced claims
+remain `[VERIFY]`** for any use beyond reading order (ADR-0020). **ClinicalTrials.gov v2:** 4 NCTs
+re-verified, **none changed**; `NCT06414434` confirmed to name *CIC-Rearranged Sarcoma*. **Primary APIs:**
+**Cellosaurus** (`CVCL_1754`, `CVCL_YL54`, `CVCL_YL55`), **Sanger Cell Model Passport** (`SIDM01173` and
+the complete 1,984-model list), **figshare** article `27993248` (**73 files, none** matching
+prism/drug/gdsc/ctrp), **Europe PMC full text**, **GDSC2 bulk release 8.5**. **Checksums:** DepMap
+`Model.csv` and the expression matrix **recomputed in session and matching `sims/14` and `sims/40`
+exactly — a FOURTH independent recomputation across four nights**; GDSC2 sha256
+`f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560` **computed from the bytes received,
+never copied from a landing page** (ADR-0027). **Named BLOCKS:** `cancerrxgene.org/api` **HTTP 410** ·
+**PharmacoDB** *"Under Maintenance"* · **BioGRID ORCS** 401/403/JS · Cell Model Passport pagination
+**HTTP 500 on page 4** (enumeration declared UNSATURATED and **discarded**) · DepMap **PRISM/CTRP** absent
+from the 24Q4 Public bundle. **Grounding:** `openmed_ner.py --check` **exit 0**; Sim 41 grounding exit 0
+(genes 0.847/0.827, chemicals 0.880/0.840/0.924, Cancer 0.796, **no unrecognised entity class**); V1
+exit 0; V2 grounding written per specialist. **`research_models.py` NOT RUN — a deliberate choice by the
+orchestrator and by V1, not an exit-3 failure** (four abstracts is below the threshold where reranking
+adds anything).
+
+**Registers:** `leads-register.md` **126 → 132+ rows**; `findings-ranking.md` **Group R added**.
+**Nothing was promoted. Nothing reached three independent high-confidence nights. The two `OWNER-READY`
+rows (`L-W1-K3`, `L-V34-HLAB`) were not re-run and are unchanged, and `L-W1-K3` remains a negative result
+and a design constraint, not something to act on.**
+
+**BREAKTHROUGH CANDIDATES:** none. Tonight's two strongest results — `L-METHOD-LABEL-PROVENANCE` (0.97)
+and `L-D1-CRISPR-N0` (0.99) — are **constraints on this lane's own data, not leads**; they carry no
+evidence tier and **remove confidence rather than adding any**. The one hypothesis that moved up,
+`L-V1-CDK-BRANCHDIFF` (0.80), is a statement that **two branches differ**, not that anything works, and
+its therapeutic half **went DOWN** (`L-V1-CDK-RESIST-DIR` 0.45 → 0.40) with **a falsifier that has now
+been unrunnable two nights running**. The CDK2/CDK9 displacement is a **re-order inside a demoted leg** —
+both nodes aim at the **cycling bulk chemotherapy has already cleared twice**, not the persister
+reservoir. The only unambiguously additive find is **`IB120`, a fourth CIC-DUX4 line**, and **nobody has
+looked at what data exists for it.** Carol applies the multi-night bar and is the only route to the owner.
+
+---
+
 ## Night 15 — 2026-12-27 (lanes drawn: **V1 and V4**; plus two reconciliation passes paid for by run 6)
 
 **Branch `AmmarArnt/nightly-research-n15`, cut fresh from `origin/main` at `9ccd439`.** Numbering taken
