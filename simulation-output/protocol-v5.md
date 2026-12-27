@@ -95,6 +95,69 @@
 > and from `findings-ranking.md`. ⚠ **Abstract-level only: it says nothing about MHC-I, so it does not
 > bear on the bridge in §1 above.**
 >
+> ### 4. `CONFLICT-1` — this catalog carries epigenetic priming and the NK arm as compatible, and on the evidence they are **antagonistic in principle**
+>
+> **Filed as a conflict, stated as a conflict, and not resolved.** V4's re-reading of the missing-self
+> premise on 2026-12-27 found that this project has been arguing the NK route **wrongly for five runs**.
+> PMIDs **21191066** and **18657862** (verified live) show Ewing NK killing is driven by **NKG2D + DNAM-1
+> ligand density** and is **threshold-gated** by class I: **raising class I made cells resistant, and
+> lowering it did NOT raise killing.** So:
+>
+> - The NK route is **orthogonal to V3, not downstream of it**, and **the only thing that damages it is
+>   V3 priming succeeding.** The "NK-first versus priming-first **sequencing**" question that appears in
+>   v5 and in the Era-A V4 files is **mis-framed** — on this reading there is **an optimum class-I
+>   density, not a maximum** (V4 FH-3).
+> - **The NK route's RANK rises tonight only because the bridge downgrade demoted its competitors. Its
+>   EFFICACY is unchanged and nothing new supports it.** That distinction is the whole content of the
+>   change and must travel with any quotation of it.
+> - **HLA-E is re-framed, not refuted:** HLA-E **surface** density tracks classical class-I peptide
+>   supply, so **HLA-E transcript is the wrong readout** for the NKG2A brake — and if priming raises
+>   classical class I, it may raise that brake with it.
+> - ⚠ **Surface pMHC-I has NEVER been measured in this tumour class, so the missing-self premise is
+>   unproven in BOTH directions.** The experiment that would settle it (`L-V4-IMMUNOPEPTIDOME`) **has not
+>   been done by anyone** and is recorded as a design precisely so its absence stays visible.
+>
+> **What the bridge downgrade costs V4, named rather than implied.** Six entries were resting on it.
+> Epigenetic-priming→checkpoint **falls from the top of the clinical track to CLIN-9** and is now carried
+> as **possibly categorically mis-specified**, not merely weakly supported; checkpoint blockade survives
+> **only as a conditional whose condition cannot be checked**; the mutanome vaccine is downgraded; the
+> junction vaccine and TCR-T are **unchanged at HOLD**. **The downgrade refutes nothing** — it removes the
+> step that converted every CD8-T-cell-dependent route from *mechanistically blocked* to *plausibly
+> unblocked*. The one arm it does not touch is **MHC-independent**: Vδ2 γδ-T ADCC against GD2⁺ Ewing
+> (PMID 26942051), **fusion-agnostic and bridge-independent — and owned by no specialist.**
+>
+> **The one feasibility gain of the night, and the only item here that moves a band upward.**
+> **`NCT07089992`** (URSa-1, *Pembrolizumab in People With Ultra-Rare Sarcomas*) is **RECRUITING** as of
+> **2026-07-27**, **PHASE2**, estimated enrolment **32**, Memorial Sloan Kettering, **US sites only**, with
+> **five disease-specific arms, one of them "CIC-rearranged sarcoma" by name** → **F2**. Verified live on
+> the ClinicalTrials.gov v2 API by two agents independently. ⚠ **The eligibility nuance cuts both ways and
+> is the point for this phenotype:** inclusion requires *"pathologically confirmed diagnosis of …
+> CIC-rearranged sarcoma"*, while *"molecular characterization of the tumor, **if available**, will be
+> recorded"* — so the protocol as written asks for a **pathological** diagnosis and does **not**, on its
+> face, require a demonstrated rearrangement. ⚠ **That is an observation about a protocol document. It is
+> NOT an eligibility determination, NOT advice, and NOT a suggestion that anyone enrol — eligibility is
+> determined by the trial's own investigators and by no one else** (`SCOPE.md`). The band is
+> **PERISHABLE**; re-verify live before any reuse. By contrast **`NCT06094101` requires fusion-breakpoint
+> RNA-seq, so this phenotype is ineligible for it**, and `NCT03069378` and `NCT05378425` are
+> **`ACTIVE_NOT_RECRUITING`**.
+>
+> **Also recorded, not fixed: TEN more defective citations in the Era-A V4 tier**, found by live lookup
+> the same night — SARC028 **28988796 → 28988646**, A091401 ***NEJM* 30501812 → *Lancet Oncol* 29370992**,
+> Routy **29209380 → 29097494**, Davar **→ 33542131**, the Spencer probiotic finding **mis-attributed to
+> Routy → 34941392**, Wastyk ***Cell* 2021 / 34256014**, the SARC028 UPS rate **4/22 → 4/10**, and **two
+> NCT IDs that resolve to entirely unrelated trials**. ⚠ **Twenty-three defective identifiers across two
+> independent vector tiers in one night: the Era-A citation base cannot be assumed sound anywhere, and
+> that is now this lane's working assumption.**
+>
+> **Scope warnings extended from three files to EIGHT, stated rather than done silently.** The owner
+> decision named three superseded files carrying person-directed sections; greps found five more, and all
+> eight now carry a prominent top-of-file warning with **nothing below it edited, struck or removed**. The
+> two added after the V4 lane landed are `v4-immune-watchdog/v3/nk-cell-activation.md` and
+> `v4-immune-watchdog/microbiome-immune.md` — **the latter contains the clearest single `SCOPE.md`
+> violation in the repository**, a named-person *"avoid broad multi-strain probiotic supplementation"*
+> instruction timed to that person's anticipated therapy, crossing all four hard boundaries at once. **It
+> is not a recommendation to anyone and must not be read, quoted or carried forward as one.**
+>
 > *Revision notice, night 15, 2026-12-27. Nothing was promoted. Nothing was sent to the owner. The two
 > `OWNER-READY` rows were not re-run and are unchanged. Regulatory status is perishable from 2026-12-28.*
 

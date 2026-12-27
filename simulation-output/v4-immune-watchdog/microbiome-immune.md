@@ -1,3 +1,38 @@
+> # ⚠⚠ STOP — THIS FILE ASSESSES A NAMED INDIVIDUAL'S REGIMEN AND TELLS THEM WHAT TO AVOID ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck or
+> removed. The out-of-scope content is still there, deliberately — this warning carries the weight instead
+> of a redaction, because Era-A artifacts are preserved rather than rewritten (ADR-0022, ADR-0025 §1).**
+>
+> **This is an Era-A file**, written before **`SCOPE.md`** (ADR-0028) existed. It is **superseded** by
+> `simulation-output/v4-immune-watchdog/v6/microbiome-immune.md` (2026-12-27), which covers the same
+> microbiome–immune axis and contains none of this.
+>
+> **This file crosses more boundaries than any other V4 artifact, and one of them is the hardest one:**
+>
+> | Where | What it does | `SCOPE.md` boundary |
+> |---|---|---|
+> | **The summary line itself** (line 3) — *"assesses the patient's specific dietary regimen for microbiome-relevant components"* | States the out-of-scope purpose **as the file's purpose** | **the unit-of-analysis rule** and **1** |
+> | **"## PATIENT CONTEXT INTEGRATION"** (~line 21), the *"Key gap in this patient's regimen: omega-3 EPA/DHA is absent"* finding (~line 35) and *"The patient's intake … juicing eliminates most dietary fiber"* (~line 37) | A component-by-component **assessment of one person's actual intake** | **1** — no assessment of any individual's concurrent regimen |
+> | **"Practical implication …: … should supplement or partially replace juicing"** (~line 59) | A **substitution instruction** | **3** |
+> | ⚠ **"Recommendation for this patient: … avoid broad multi-strain probiotic supplementation …  If checkpoint therapy is being planned, discuss probiotic strategy with oncologist"** (~line 119) | **A named-person stop instruction, timed to that person's anticipated therapy.** This is the clearest single `SCOPE.md` violation in the repository | **1**, **2**, **3** and **4** — all four at once |
+> | *"Whether the patient's current microbiome has recovered from prior VDC/IE at this timepoint"* (~line 176) | Frames the knowledge gap around **a person's timepoint** | **1** |
+>
+> **How to read this file now.** Its **class-level mechanism content remains usable**: the gut
+> microbiome–systemic immune axis, SCFA biology, the fibre→SCFA substrate argument, and — importantly —
+> its **own honest statement that the evidence base is overwhelmingly melanoma/NSCLC and does not transfer
+> cleanly to this disease**, which is the correct Directness reading and was correct when written. ⚠ But
+> **its citations are defective**: live lookup on 2026-12-27 found **Routy 2018 is 29097494 (not
+> 29209380)**, **Davar 2021 is 33542131**, the **Spencer 2021 probiotic finding is 34941392 and was
+> mis-attributed to Routy**, and **Wastyk is *Cell* 2021 / 34256014, not 2022 / 35839772** — four of this
+> file's load-bearing references. ⚠ And the **probiotic-harm claim that the stop instruction rests on is
+> itself melanoma/NSCLC-derived association data**, which is precisely the transfer the file elsewhere
+> says cannot be assumed.
+>
+> **Not medical advice. The "Recommendation for this patient" section is not a recommendation to anyone
+> and must not be read, quoted, or carried forward as one. Anything of this kind belongs with a treating
+> oncologist and hospital pharmacist, and with no one else** (`SCOPE.md`).
+
 # V4 Microbiome-Immune Specialist — Microbiome and Systemic Immunity Report
 
 **Summary:** Maps the gut microbiome–systemic immune axis as it relates to CPI response, SCFA biology, prebiotic and fermented food evidence, and probiotic use during cancer therapy; explicitly flags that the evidence base is overwhelmingly from melanoma/NSCLC cohorts and does not transfer cleanly to CIC-rearranged sarcoma; assesses the patient's specific dietary regimen for microbiome-relevant components.

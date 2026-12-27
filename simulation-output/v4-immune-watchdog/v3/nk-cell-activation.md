@@ -1,3 +1,43 @@
+> # ⚠⚠ STOP — THIS FILE CONTAINS PERSON-DIRECTED SECTIONS THAT ARE OUT OF SCOPE ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck or
+> removed. The out-of-scope content is still there, deliberately — this warning carries the weight instead
+> of a redaction, because Era-A artifacts are preserved rather than rewritten (ADR-0022, ADR-0025 §1).**
+>
+> **This is an Era-A file (clean-slate run v3)**, written before **`SCOPE.md`** (ADR-0028) existed. It is
+> **superseded** by `simulation-output/v4-immune-watchdog/v6/nk-cell-activation.md` (2026-12-27), which
+> covers the same NK biology and contains none of this.
+>
+> **What specifically is out of scope here, and which boundary each crosses:**
+>
+> | Where | What it does | `SCOPE.md` boundary |
+> |---|---|---|
+> | **"Caveat on what 'NK-directed measures' can realistically mean for this patient right now"** (~line 136) | Converts the vector's content into what **one person** can do now | **the unit-of-analysis rule itself** — the unit here is a phenotype, not a person |
+> | **"This patient's status is the open question. The patient is self-administering vitamin D3 as…"** (~line 181) and the zinc-repletion discussion (~lines 242–248) | Reads out and assesses **one person's actual self-administered regimen** | **1** — no assessment of any individual's concurrent regimen |
+> | **"Relevance to this patient's imminent high-dose ifosfamide"** (~line 348) and the post-ifosfamide NK-reconstitution window built on it | Times an intervention to **a particular person's treatment window** | **3** and **4** |
+> | The forward hypothesis conditioned on **"a documented vitamin D3 or zinc deficiency … in this patient"** (~line 367) and the relapse-control framing at ~line 390 | Makes a person's measured status the trigger for an action | **1** and **2** |
+> | **"This is one of the most robust entries in the entire V4 vector for this patient"** (~line 424) and the information-need list at ~lines 495–519 | Ranks options **for a person** and lists tests **that person** should have | **1**, **3**, and the second-opinion boundary |
+>
+> **How to read this file now.** Its **NK biology is still usable and parts of it are the better work in the
+> Era-A V4 tier** — the missing-self / KIR / NKG2D-ligand mechanics, the MHC-I-low→NK-visible paradox it
+> takes as its spine, the NKG2A/HLA-E escape valve, and the deficiency-correction-versus-replete-
+> supplementation distinction, which is a real and important pharmacological line. The IL-15-superagonist
+> and NK-engager **pipeline statuses are PERISHABLE and are now 6 months stale — re-verify every one live
+> before reuse.**
+>
+> ⚠ **AND ITS CENTRAL FRAMING IS NOW CORRECTED, which matters more than the scope problem.** On
+> 2026-12-27 the V4 lead found that **"missing self" is wrong as stated for this tumour family**: PMIDs
+> **21191066** and **18657862** show Ewing NK killing is driven by **NKG2D + DNAM-1 ligand density** and is
+> **threshold-gated** by class I — *raising* class I made cells resistant, *lowering* it did **not** raise
+> killing. So the NK route is **orthogonal to V3 priming, not downstream of it**, and this file's
+> "NK-first-vs-MHC-I-priming **sequencing**" question is **mis-framed**: on the threshold reading the two
+> arms are **antagonistic, not sequential** (`CONFLICT-1`, `L-V4-NK-THRESHOLD`). ⚠ **Ten citation defects
+> were also found in the Era-A V4 tier by live lookup the same night** — see
+> `v4-immune-watchdog/v4-summary-v6.md` §12 and `simulation-output/findings-ranking.md` Group Q.
+>
+> **Not medical advice. Nothing in this file is an instruction to anyone, and the per-person sentences
+> below must not be read, quoted or carried forward as one.**
+
 # V4 NK Cell Specialist — NK Cell Activation Report (Clean-Slate Run v3)
 
 **One-line summary:** This output covers NK missing-self/KIR/NKG2D-ligand biology with the
