@@ -173,3 +173,215 @@ project's screening checklist had **no axis for it at all** until night 16.
 against this phenotype sits inside V1, not inside V2.** That is a reason to rank V1 below the vectors
 that carry no such hazard, independent of whether V1 is on the immunotherapy path at all — which it is
 not.
+
+---
+
+## 2. V2 — Compiler Protection
+
+### What it actually proposes, in this subtype
+
+V2 tries to **lower double-strand-break rates and improve repair fidelity in mesenchymal progenitors**,
+so that fewer new rearrangements arise — it is a *genome-integrity* vector, aimed at the conditions under
+which a driver lesion is created rather than at a tumour that already has one. Its own summary opens by
+saying so: it is **the most generic vector, and its expected effect on an existing tumour is small.**
+
+### Relation to the goal
+
+> **ADJACENT — and it is mostly a harm register rather than a therapeutic axis.**
+> It carries **two opposite-signed HAZARDS TO ONE**, pointing in *different directions*.
+
+V2 is adjacent for a sharper reason than V1: V1 is at least trying to act on the tumour that exists,
+whereas V2's mechanism of action is **prevention of a lesion that has already occurred.** Its honest
+position section (§0 of `v2-summary-v6.md`) says this itself. What V2 contributes to the goal is almost
+entirely **negative knowledge** — which compounds would make an immune or alkylator route worse — and
+that is genuinely valuable, but it is not a route.
+
+### Best-supported finding
+
+There is a real choice here, and the two candidates measure different things.
+
+**(a) The most decision-relevant: `L-V2-GPX4-ANTIOXIDANT-INVERSION`** — *in a GPX4-dependent persister
+reservoir, a **lipophilic** antioxidant is functionally a ferroptosis **inhibitor** and supports the
+reservoir. The hydrophilic/lipophilic axis, not the "antioxidant" label, predicts the sign.*
+
+- **Tier: `Mechanistic`.** PMIDs **40500442** (*Nature* 2025), **29290465**, **31634900**.
+- **Confidence, quoted:** night **16** (2026-12-27) — **0.60** that the mechanism is as described;
+  **0.15** that achievable exposures reach it. One night. The **two-number form matters**: a 0.60
+  mechanism with a 0.15 exposure term is not a 0.60 finding.
+- **Why it matters to the goal:** it is the only V2 entry that engages `CASE-BASELINE.md` §4's strategic
+  point — *chemotherapy solved the bulk twice; the unsolved problem is the GPX4-dependent persister
+  reservoir* — and it says a whole class of V2's own recommended compounds would **protect** it.
+
+**(b) The highest-confidence, but it is a fact about a resource, not about the disease:**
+**`L-V2-GDSC2-FERROPTOSIS-BLOCK`** (Sim 42, night 16) — GDSC2 release 8.5 contains **no ferroptosis agent
+at all, 0 of 7 sought from 286 drugs enumerated.** Confidence **1.00** that the resource does not contain
+them ("*an enumeration of a checksummed file, not an inference*") and — stated in the same row —
+**0.00** in any claim that no public ferroptosis screen exists anywhere. It **carries no evidence tier**,
+because it is a finding about a resource. It is quoted here because it is why (a) cannot currently be
+tested.
+
+**Paired with (a), pointing the other way: `L-V2-OMEGA3-RESERVOIR`** — omega-3 membrane enrichment may
+**sensitise** the reservoir rather than protect it; night **16**, **0.35**, and the register notes *"all
+three legs sit in **one** cell-line paper and all three run in the predicted direction"* (PMID
+**17431126**). It is **the only V2 entry whose intended benefit and reservoir effect point the same
+way.** Two hazards of opposite sign is the correct summary of V2's contribution, and averaging them
+would destroy the only useful thing it says.
+
+### Strongest objection, from the catalog's own record
+
+**V2's own first examination found that its Era-A evidence tier is defective in a mode the project's
+audit was blind to, and that all six of its Era-A files were person-directed.**
+
+- **`L-V2-CITATION-DEFECT-MODE`**, night **16**, **0.92** (*raised from the lane's 0.90 because the
+  orchestrator re-fetched part of it live*): the Era-A V2 tier is defective at a rate comparable to V1's
+  and V4's **but in a different mode** — *missing identifiers and claim-level drift* rather than wrong
+  identifiers — **so the grep-based audit that found the first two tiers is structurally blind to V2's
+  dominant failure class.**
+- **`L-V2-PERSON-DIRECTED-WARNED`**, night **16**, **1.00** (*a bookkeeping fact about files on disk*):
+  **all six Era-A V2 files are person-directed across all four `SCOPE.md` boundaries, and none of them
+  was among night 15's eight warned files** — the person-directed residue is wider than night 15
+  established. Banners were applied the same night to all six.
+- And the structural objection: V2 must address the **ATBC/CARET β-carotene, SELECT vitamin E, and
+  NAC-metastasis harm signals** head-on, and selenium's narrow window. These are load-bearing
+  (`SCOPE.md`): the published record on this vector's compound class contains **demonstrated harm in
+  large RCTs**, which is a stronger evidence tier than anything V2 offers in the benefit direction.
+
+### Coverage — stated honestly and separately
+
+| | |
+|---|---|
+| **Nights V2 has been a lane** | **EXACTLY ONE — night 16** (2026-12-27), its first examination in sixteen nights. |
+| **What that one pass produced** | 9 proposed register rows, 3 of them pure provenance/bookkeeping (`1.00`, `1.00`, `0.95`), 1 generalisation of a V1 finding (`0.85`), and 4 genuine forward hypotheses (`0.60`/`0.15`, `0.55`, `0.40`, `0.35`). **Not one is above `Mechanistic` tier in the benefit direction.** |
+| **UNEXAMINED** | the vector's **own summary §19 publishes the list**: the micronutrient-cofactor entries beyond the SLFN11 asymmetry, the anti-inflammatory track's interaction with anti-tumour immunity, and the whole repair-fidelity premise as applied to an *existing* tumour. **`L-V2-BRAKE-NOT-SHORTAGE`** (night 16, **0.40**) is *"a mechanistic reading only, **tested nowhere**"* — and the lane flagged that itself. |
+| **BLOCKED, not zero** | the ferroptosis-sensitivity readout both reservoir hypotheses need. **Searched and negative:** GDSC2 8.5 (0/7 agents, enumerated). **Blocked:** `cancerrxgene.org/api` (HTTP 410), PharmacoDB (maintenance page), DepMap PRISM/CTRP (absent from all 73 files of figshare 27993248). **NOT searched:** LINCS_LDP, Cosmic-CLP, ChEMBL-Cells, BioGRID ORCS, GEO custom screens, bioRxiv. **No claim is made that no public ferroptosis screen exists.** |
+
+**One pass is not a weak vector — it is a thinly-examined one.** V2 is ranked in §3 because it *has* had
+a pass; the rank reflects what that pass found, which was mostly that V2 is adjacent and that its Era-A
+content needed correcting.
+
+### The alkylator question
+
+> **BOTH — and that is the finding.** Different V2 compounds blunt and protect, and the axis that
+> predicts the sign is **not** the one V2's Era-A content used.
+
+- **Blunting risk (ROS-dependent chemotherapy):** doxorubicin's cytotoxicity is partly ROS-dependent, and
+  antioxidant interference with it is the classical V2 concern, which `v2-lead` is required to address
+  head-on. **This is the generic, well-known half.**
+- **The non-obvious half, and the one that matters here:** the phenotype's alkylator response is to
+  **VDC/IE and ifosfamide**, and `CASE-BASELINE.md` §4 says that response **clears the bulk, not the
+  reservoir.** So the V2 question is not "does an antioxidant blunt doxorubicin" but **"does it protect
+  the compartment the alkylators leave behind"** — and `L-V2-GPX4-ANTIOXIDANT-INVERSION` says a
+  lipophilic one does, by acting as a ferroptosis inhibitor on a GPX4-dependent reservoir. That is a
+  hazard to **durability**, not to the acute response, and it is invisible to a classical
+  antioxidant-vs-chemo screen.
+- **`L-V2-SLFN11-EVSI-ASYMMETRY`** (night 16, **0.55**) adds the wrinkle that matters for reading this:
+  SLFN11 IHC has ≈ 0 EVSI for *therapy selection* (ADR-0021 — the clinical course already bought that
+  information) but **not zero for V2**, because **several V2 entries change sign on it.** Note the index
+  phenotype's SLFN11 status is **predicted at 0.937 (90% CI 0.820–0.984) and has never been measured.**
+
+---
+
+## 3. V3 — Hot Patching
+
+### What it actually proposes, in this subtype
+
+V3 tries to **restore suppressor and differentiation control inside tumour cells** — p300/CBP inhibitors,
+EZH2 inhibitors, BET inhibitors, CDK4/6 inhibitors, differentiation agents, PROTACs and ASOs — on the
+reasoning that a fusion-driven or fusion-phenocopying round-cell sarcoma is an *epigenetic* disease whose
+suppressed programmes can be re-opened pharmacologically. Within this project it also **owns the V3 → V4
+bridge**: the claim that epigenetically re-priming MHC-I makes the tumour visible to T cells, which is
+the single idea that would connect the most mechanistically developed vector to the goal.
+
+### Relation to the goal
+
+> **ENABLES one — *claimed*, and as of night 15 that claim is a HYPOTHESIS UNDER TEST, not a bridge.**
+> **And simultaneously HAZARD TO ONE**, via `CONFLICT-1`.
+
+This is the most consequential relation call in the document, and it must be stated in both halves
+because `protocol-v5` §1's revision notice downgrades it explicitly: **the MHC-I bridge is downgraded
+from a bridge to a hypothesis under test.** V3 is the vector whose *purpose* in the architecture was to
+enable V4. That purpose is now provisional.
+
+### Best-supported finding
+
+**`L-V34-HLAB`** — *H3K27me3 preferentially marks **HLA-B*** — is V3's strongest, and it is one of only
+**two `OWNER-READY` rows in the entire project.**
+
+- **Tier: `Preclinical-Cell`.** Chromatin, three independent nights, three providers.
+- **Confidence, quoted:** **0.60 → 0.85 → 0.90** (nights **4, 5, 6**; *"unchanged"* since).
+  **`OWNER-READY` (≥3 independent nights).**
+- **The three nights, and why they are independent:** ENCODE A673 replicated peaks (HLA-B promoter
+  H3K27me3 **0.588**) → **GSE291134 CUT&RUN**, orthogonal assay, independent lab, independent peak caller
+  → **GSE176400, eighteen Ewing lines read by remote bigWig range request** (ADR-0027), **16/18 gene
+  body, 17/18 promoter, paired Wilcoxon p = 3.81 × 10⁻⁵**. Independence is on **data + method +
+  provider**, which is what the ladder requires.
+- **Its functional half:** **`L-V34-HLAB-fn`** — the mark is **releasable**; night **5**, **0.80**.
+  GSE285015, two Ewing lines the project had never used; tazemetostat gives *HLA-B* **+1.15 log2**
+  (RDES, p = 4.1 × 10⁻⁴).
+
+> ⚠ **Three mandatory cautions, and they are why this `OWNER-READY` row is not a result to act on.**
+> 1. **It is a chromatin observation in the WRONG DRIVER BRANCH.** All of it is **Ewing** — P1. The index
+>    phenotype has **no P0 anchor** and D1 (cryptic CIC-DUX4) holds only ~0.311.
+> 2. **Chromatin is not surface peptide–MHC.** "Silenced" is the wrong word: the correct reading is
+>    **bivalent and poised**, and *TAP1*/*PSMB8*/*PSMB9* **do** carry the mark too — so
+>    **`L-V34-HLAB-spec`, the claim that the effect is *HLA-B*-specific rather than module-wide, was
+>    KILLED and re-killed** (nights 5, 6, 8). The finding survives; its *selectivity* did not.
+> 3. **The functional half is one night old**, against three for the chromatin half.
+
+### Strongest objection, from the catalog's own record
+
+**`CONFLICT-1` (`protocol-v5` §4): the V3 → V4 bridge may be ANTAGONISTIC to V4's top-ranked route, and
+the published round-cell data point that way.**
+
+- **PMID 21191066:** raising class I made Ewing cells **resistant**; lowering it **did not raise**
+  killing; 3-D spheroids with **higher** class I were **highly resistant**.
+- **PMID 18657862:** inducing class I, or antibody-blocking it, **did not significantly change lysis** —
+  what correlated with lysis was **NKG2D and DNAM-1 ligand density**.
+- **Therefore:** the thing V3 offers V4 (more class I) is the thing that **switches off** V4's
+  bridge-independent NK route, because class I is the NK **inhibitory** ligand. `protocol-v5` §5 is
+  titled for exactly this: *what a v4 reader gets wrong about the immune strategy.*
+- And the demotion followed: **CLIN-9, epigenetic priming → checkpoint, was demoted from the top of V4's
+  ranked list to ninth, and is carried as possibly CATEGORICALLY MIS-SPECIFIED, confidence 0.25.**
+
+**A second, independent objection — `CONFLICT-2`:** p300/CBP inhibition × retinoid differentiation is
+**expected antagonism**, because RAR/RXR requires p300/CBP as an **obligate coactivator**. Night 15 tried
+to retire this concern by showing the target apparatus is absent on the D1 branch and **FAILED** —
+**`K-40-B2` fired, 4 of 5 core receptors are expressed.** `L-D1-RETINOID-ANTAGONISM`, night **15**,
+**0.70** *that the concern cannot be dismissed on absence-of-target grounds.* So V3's two most-developed
+sub-tracks are antagonistic **to each other**, on live targets.
+
+### Coverage — stated honestly and separately
+
+| | |
+|---|---|
+| **Nights V3 has been a lane** | **the most-examined vector — at least nights 4, 5, 6, 8, 9, 14, 15**, plus Sims 7, 14 and the `v3-summary-v6` refresh in run 6. |
+| **EXAMINED and supported** | the H3K27me3–*HLA-B* chromatin observation (3 nights, `OWNER-READY`); its releasability (1 night); *NLRC5* as the shared suppressed node (**`L-V34-NLRC5`, 0.75 → 0.78 → 0.80**). |
+| **EXAMINED and UNSUPPORTED — i.e. actually killed** | **`L-V34-HLAB-spec`** (module-wide, not *HLA-B*-specific) — killed n5, re-killed n6, n8. **`L-V3-SLFN11`** Ewing branch — killed n4. **`L-V3-PRC2dep`** — killed n4. **`L-D1-RETINOID-ANTAGONISM`'s retirement attempt** — failed n15, `K-40-B2` fired. These kills are the vector's most valuable entries. |
+| **UNEXAMINED** | **whether raising MHC-I on *this* branch changes anything a T cell or NK cell does.** `L-D1-MHCI-chromatin` (**0.35 → 0.55**, nights 6 and 9) says class-I suppression on the CIC-DUX4 branch is **transactivator-level, not chromatin-level** — which, if right, means **the EZH2 lever V3 holds is pointed at the wrong layer on the branch that matters.** That is examined as expression and **unexamined as function.** |
+| **BLOCKED, not zero** | surface peptide–MHC-I has **never been measured in this tumour class**; `L-V4-IMMUNOPEPTIDOME` is recorded **`NOT RUN` and not runnable in silico at all.** |
+
+### The alkylator question
+
+> **LEAVE UNTOUCHED, with one genuinely interesting exception that points at PROTECTION of the response
+> rather than blunting.**
+
+Nothing in V3's epigenetic track is a documented pharmacokinetic or pharmacodynamic hazard to VDC/IE. The
+exception runs through SLFN11: **PRC2/EZH2 → SLFN11** makes one node serve V3 **and** V4, and SLFN11 is a
+determinant of DNA-damage sensitivity. The index phenotype is **predicted SLFN11-positive at 0.937 (90%
+CI 0.820–0.984) — predicted, never measured** — and is **DDR sensing-competent / repair-limited**
+(`CASE-BASELINE.md` §4). Since PRC2 **silences** SLFN11, EZH2 inhibition would be expected to **raise**
+it, i.e. to point *with* the alkylator response, not against it.
+
+**Two reasons not to bank that.** (1) It is mechanistically inferred, not measured on this branch —
+`[no direct citation for SLFN11 modulation in CIC-DUX4; mechanism inferred from the PRC2→SLFN11
+literature and the §4 cell-state posterior]`. (2) **ADR-0021 is explicit that SLFN11 IHC and BH3
+profiling have ≈ 0 EVSI** for therapy selection here, *because the clinical course already bought that
+information* — so this is a reason the prediction is plausible, and simultaneously a reason that
+measuring it would change nothing.
+
+⚠ **Perishable, and it is the feasibility ceiling on V3's EZH2 arm: tazemetostat's FDA approval of NDA
+211723 — all three indications — was WITHDRAWN effective 2026-06-22** (Federal Register doc 2026-12367,
+91 FR 37120: *"Approval is withdrawn as of June 22, 2026"*), and **no EU marketing authorisation ever
+existed → F5-EU.** Not worldwide — HUTCHMED (2026-03-09, China/HK/Macau) and Eisai (2026-03-19, Japan)
+acted separately. ⚠ **An openFDA-only check misses this entirely** (on 2026-12-26 `drug/label.json`
+still served an effective 2026-04-29 label with both indications). **Re-verify live before reuse.**
