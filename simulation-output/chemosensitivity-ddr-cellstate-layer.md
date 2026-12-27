@@ -118,9 +118,13 @@ of a **drug-tolerant persister (DTP)** population, and DTP state is characterist
 - **slow-cycling / quiescent** — which is precisely why it survives S-phase-dependent chemotherapy, and a
   warning that **cell-cycle-directed agents (CDK4/6i) target the bulk, not the reservoir**
 - **KDM5A/KDM5B-associated** (H3K4me2/3 demethylation, global chromatin change) `[Preclinical-Cell, VERIFY]`
-- **GPX4-dependent → selectively ferroptosis-vulnerable**; GPX4 loss kills persisters and *prevented tumour
-  relapse in mice* — Hangauer et al., *Nature* 2017, **PMID 29088702** `[Preclinical-Animal]` (PMID seen as a
-  literal PubMed record; abstract-level only)
+- **GPX4-dependent**; GPX4 loss kills persisters and *prevented tumour relapse in mice* — Hangauer et al.,
+  *Nature* 2017, **PMID 29088702** `[Preclinical-Animal]` (PMID seen as a literal PubMed record;
+  abstract-level only). ⚠ **The words "→ SELECTIVELY ferroptosis-vulnerable" are tagged `[VERIFY]` and
+  struck here (2026-12-27, night 15): the DEPENDENCE is sourced, the SELECTIVITY is not.** `GPX4` is a
+  dependency in **27/27 Ewing lines** (DepMap CRISPR, mean −1.569), i.e. in the **bulk** as well — so
+  "GPX4-dependent" does not distinguish reservoir from bulk. **The strategic reframe below, and FH-10.2,
+  rest on that distinction; see the full `[VERIFY]` note at FH-10.2. The layer is not retracted.**
 
 > **The strategic reframe:** chemotherapy has now solved the *bulk* problem twice. The unsolved problem is
 > the **reservoir** — and the reservoir has a **different vulnerability profile than the bulk**. Any "novel"
@@ -247,6 +251,34 @@ operating in this tumour.
 associated, GPX4-dependent — so the interventions that work on it (**ferroptosis induction**) are disjoint
 from those that work on the bulk (**chemotherapy, CDK4/6i**). Sequential bulk-then-reservoir targeting
 should outperform either alone.
+
+> ⚠ **`[VERIFY]` — the word "disjoint" is not supported for GPX4, tagged 2026-12-27 (night 15) on an owner
+> decision. This hypothesis is NOT retracted; the disjointness premise is what carries the tag.** The V3
+> Synthetic-Lethality specialist reports (2026-12-26) that **`GPX4` is a dependency in 27 of 27 Ewing lines
+> in the DepMap CRISPR matrix (mean gene effect −1.569, selectivity −0.736)** — and those 27 lines **are
+> the bulk, CD99-high lines** this hypothesis asks ferroptosis induction to be disjoint *from*. A gene that
+> every bulk line depends on cannot by itself mark a persister-selective arm. **What the tag does and does
+> not mean:** it does **not** say persisters are GPX4-independent (Hangauer's result stands, PMID 29088702,
+> and is about a *persister* state); it says **this layer's inference — that targeting GPX4 therefore hits
+> the reservoir and spares/misses the bulk — does not follow**, because the bulk depends on GPX4 too, so
+> the two arms are **overlapping, not disjoint**, and a sequential schedule built on their disjointness has
+> no support here. ⚠ **ADR-0029 bound, which cuts both ways:** 27/27 is an **Ewing / P1** number — **none
+> of the three CIC-DUX4 lines is in the DepMap CRISPR matrix at all (n = 0)**, so GPX4 dependence on the
+> CIC branch is **unmeasured, not refuted**. The honest state is: *the disjointness claim is unsupported in
+> Ewing and unexamined on the CIC branch.* **Resolving it needs CIC-branch CRISPR data that does not
+> exist**, or a persister-vs-bulk comparison within one model — not another query against the same matrix.
+>
+> ⚠ **A SECOND, INDEPENDENT REASON for the same tag, added 2026-12-27 from provenance rather than from
+> biology (Sim 40 addendum, `ADR-0031`).** The clause *"and those are the bulk, CD99-high lines"* joins
+> **a dependency from the DepMap CRISPR matrix** to **a CD99 level from the DepMap expression matrix** —
+> and **those are not the same cell lines.** DepMap labels **51** lines *Ewing Sarcoma*: **24 have
+> expression, 27 have CRISPR, and only 17 have BOTH** (7 expression-only, 10 CRISPR-only, 17 with
+> neither). **So 10 of the 27 GPX4-dependent lines have no CD99 measurement at all in this release**,
+> and the sentence attributes two measurements to one population that was never measured for both.
+> **The 27/27 GPX4 dependency figure is NOT challenged** — it is a correct statement about 27 CRISPR
+> lines. What is tagged is the **join**. The two reasons are independent: one says the bulk depends on
+> GPX4 too, the other says we do not know which of those lines is CD99-high. Either alone would warrant
+> the tag; together they are why "disjoint" may not be written without it.
 *Mechanistic basis:* Hangauer et al., *Nature* 2017 (PMID 29088702) — GPX4 loss kills persisters and
 prevents relapse in mice; persister state is reversible/epigenetic.
 *Falsifier:* if the relapse specimen shows a **selected genetic clone** (new driver mutations, distinct

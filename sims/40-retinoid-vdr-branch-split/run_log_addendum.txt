@@ -1,0 +1,32 @@
+==============================================================================
+Sim 40 ADDENDUM - cohort identity census  (POST-HOC, not pre-registered)
+==============================================================================
+CRISPRGeneEffect.csv          :  1178 cell lines
+OmicsExpression...TPMLogp1.csv:  1673 cell lines
+
+OncotreeSubtype        labelled   expr  CRISPR   BOTH  exprOnly  crOnly  neither
+------------------------------------------------------------------------------
+Ewing Sarcoma                51     24      27     17         7      10       17
+CIC-DUX4 Sarcoma              3      3       0      0         3       0        0
+
+THE FINDING, stated as a constraint on this lane's own methods:
+  The lane's EXPRESSION Ewing cohort is 24 lines.
+  The lane's CRISPR     Ewing cohort is 27 lines.
+  They share 17 lines.  7 have expression and no CRISPR; 10 have CRISPR and no expression.
+  Of 51 lines DepMap labels 'Ewing Sarcoma', 17 have neither assay.
+
+  -> An expression claim and a CRISPR claim about 'the Ewing cohort' are claims about
+     OVERLAPPING BUT DIFFERENT SETS OF CELL LINES.  Joining a dependency from one to an
+     expression level from the other attributes both to cells that were never measured
+     for both.  This is NOT covered by ADR-0029, which splits by driver branch and is
+     silent on assay coverage WITHIN a branch.
+
+  The CIC-DUX4 branch is unaffected only because it is empty on one side: 3/3 with expression, 0/3 with CRISPR.
+  That is the n = 0 CRISPR constraint, reproduced here from an independent script.
+
+Names, for audit:
+  expression-only (7): CBAGPN, CCLFPEDS0007T, CCLFPEDS0010T, CHLA218, CHLA32, CHLA9, CHLA99
+  CRISPR-only (10): ES4, ES5, ES8, EW1, EW16, EW22, EW7, MCIXC, SCCH196, TC32
+
+Wrote sim40_addendum_verdict.json
+Research simulation only. Not medical advice, not about any individual.

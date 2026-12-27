@@ -1,3 +1,54 @@
+> # ⚠⚠ STOP — THIS FILE CONTAINS A PERSON-DIRECTED SECTION AND A WRONG REGULATORY DATE ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck or
+> removed. The out-of-scope content and the wrong date are still there, deliberately — this warning
+> carries the weight instead of a redaction, because Era-A artifacts are preserved rather than rewritten
+> (ADR-0022, ADR-0025 §1).**
+>
+> **This is an Era-A file (June 2026)**, written before **`SCOPE.md`** (ADR-0028) existed. It is
+> **superseded** by `simulation-output/v3-hot-patching/v6/clinical-experimental.md` (2026-12-26).
+>
+> **1. What is out of scope here:**
+>
+> | Where | What it does | `SCOPE.md` boundary |
+> |---|---|---|
+> | **§4, "Practical implication for this patient"** (~line 228) | Tells a named individual which trial entries "remain relevant to discuss" and which are "not actionable" **for them** | **3** and **5** — no start / stop / substitute instruction for an individual, and no second opinion |
+> | **The quoted valemetostat trial dose**, given in an actionable form | A dose a reader could execute | **2** — trial dose ranges are in scope only **as prose literature, never as something to act on** |
+> | **§1 and §4's "doubly contingent for this patient" / "if this patient's tumor turns out to be D4" framing** | Frames the driver-contingency analysis around one person | the **unit-of-analysis rule** — the unit is a phenotype |
+>
+> **2. ⚠ THE TAZEMETOSTAT DATE AND SCOPE IN §3a ARE WRONG, AND THEY ARE WRONG IN A WAY THAT PROPAGATED.**
+> §3a states *"FDA status: WITHDRAWN from ALL US indications, **effective 2026-03-09**"* and
+> *"voluntary **worldwide** withdrawal."* **Both are incorrect, and this file is one of the places the
+> error spread from.** Verified against the primary record live on 2026-12-27:
+>
+> - **FDA approval of NDA 211723 was withdrawn effective 2026-06-22**, not 2026-03-09 — **Federal
+>   Register doc 2026-12367, 91 FR 37120**, verbatim: *"Approval is withdrawn as of June 22, 2026."*
+> - **2026-03-06** is when Epizyme notified FDA of the SYMPHONY-1 second-primary-malignancy rate **and**
+>   of its US marketing withdrawal. **2026-03-09** is **Ipsen's market-withdrawal announcement** — a
+>   company action, not the FDA action. They are three and a half months apart and this file conflates them.
+> - **"Worldwide" is overstated.** HUTCHMED (2026-03-09, China/HK/Macau) and Eisai (2026-03-19, Japan)
+>   acted **separately**.
+> - **The 18/318 numerator is only partly verified.** PMID 42599162 supports **5.7% vs none**; it does not
+>   support the 18/318 figure. The FDA drug-alert page records 18/318 as of 2026-03-06 with three deaths.
+> - ⚠ **Method note: openFDA LAGS the Federal Register** and on 2026-12-26 still served a label carrying
+>   both indications — an openFDA-only check misses this withdrawal entirely.
+>
+> **3. ⚠ TWO CITATIONS IN THIS FILE'S LINEAGE ARE MISATTRIBUTED, verified by full-text grep 2026-12-26.**
+> **PMC10814785 (PMID 38275898) contains ZERO mentions of BRD4, EZH2 or CDK4**, and the June file cited it
+> for **BET/EZH2/CDK4 dependence in CIC-DUX4** — **that dependence claim is unsupported**, and it is V1's
+> rationale as well as V3's. **dCBP-1 was misattributed to PMC8511258**, which is iP300w and contains zero
+> mentions of dCBP or of a degrader — so **June's Forward Hypothesis 2 is retracted.**
+>
+> **How to read this file now.** Its **landscape content is still the useful part**: the ASO and
+> PROTAC/degrader state of the art, the driver-contingency matrix (junction ASOs and fusion-targeted
+> PROTACs have **zero** applicability under D3–D5 and stay **held**), and the honest statement that no
+> fusion-protein-targeted PROTAC for this fusion has been published. Read its **regulatory facts as
+> superseded**, its **two misattributed citations as retracted**, and **every person-directed sentence as
+> a historical artifact of how this repository used to be written, never as a statement about any
+> individual.**
+>
+> **Not medical advice. Not a diagnosis. Not a second opinion. No dose here is to be acted on.**
+
 # V3 Hot Patching — PROTAC / ASO (Clinical/Experimental) Specialist
 
 **Tag: Clinical / Experimental — not naturally achievable; for awareness only.**
