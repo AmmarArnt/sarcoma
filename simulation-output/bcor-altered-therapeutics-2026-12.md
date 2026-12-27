@@ -49,12 +49,22 @@ powered analysis. It is a favourable-if-true alignment, not a finding.
 
 **(c) Cyclin D1 positivity is a mechanistic bridge the catalog already has a node for.** BCOR::CCNB3 is
 **Cyclin D1-positive by IHC**. The catalog's V1 **CDK4/CCND1** node (`CDK4_CCND1_i`, one of the
-consistently top-ranked driver-robust interventions in Sims 8/10/11) targets exactly that axis.
+consistently top-ranked interventions in Sims 8/10/11 — ⚠ **CORRECTED 2026-12-27: it was described here
+as *driver-robust*, and that attribution is WITHDRAWN. Driver-robustness is UNMEASURED on the CIC
+branch** — `n = 0` CIC-DUX4 lines in the DepMap 24Q4 CRISPR matrix, confirmed in a second resource
+(Cell Model Passport `SIDM01173`: `"crispr_ko_available": false`), so **every CRISPR number behind that
+node is an Ewing-proxy P1 number**) targets exactly that axis.
 
 > **Forward Hypothesis FH-BCOR.1** *(tier: `Mechanistic`; falsifier stated)*
-> If the driver is BCOR-altered, the CDK4/CCND1 node is not merely *driver-robust* (its current
-> justification — it scores well under every driver hypothesis) but **driver-indicated**, because Cyclin D1
-> is a defining immunophenotypic feature of the entity.
+> If the driver is BCOR-altered, the CDK4/CCND1 node is not merely a node whose **driver-robustness is
+> unmeasured on the CIC branch** (⚠ **CORRECTED 2026-12-27 — this clause previously read *"not merely
+> driver-robust (its current justification — it scores well under every driver hypothesis)"*, which stated
+> the WITHDRAWN claim as the node's justification; `n = 0` CIC-DUX4 lines exist in the DepMap 24Q4 CRISPR
+> matrix**) but **driver-indicated**, because Cyclin D1 is a defining immunophenotypic feature of the
+> entity.
+> **⚠ FH-BCOR.1's own logic is UNAFFECTED by that correction** — it argues from Cyclin D1 IHC positivity
+> in BCOR::CCNB3, which is a **D4-branch** argument and never depended on `CDK4` being driver-robust
+> across D1–D5. What the correction removes is the *contrast* the sentence was drawing against.
 > **Falsifier:** Cyclin D1 IHC negative on this patient's tissue, or demonstration that BCOR::CCNB3 Cyclin
 > D1 positivity reflects CCNB3 fusion-partner cross-reactivity rather than genuine CCND1 pathway
 > dependence. **Note the second falsifier is a real concern** — CCNB3 is itself a cyclin, and

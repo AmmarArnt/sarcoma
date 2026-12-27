@@ -25,7 +25,8 @@ consecutive nights** — the single most important caveat in this file.
 > anyone's treatment window, or serves as a second opinion.
 
 > **Written incrementally, section by section, as each thread landed** (the owner's mandated mitigation
-> for two-lane nights). A section marked `IN PROGRESS` was not reached before the night closed.
+> for two-lane nights). **All ten sections were reached and completed before the night closed; no section
+> is left as a placeholder.**
 
 ---
 
