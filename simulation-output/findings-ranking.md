@@ -30,7 +30,7 @@
 >
 > **Maintenance:** this file is a **standing deliverable** (ADR-0009). When a new sim, team output, or
 > analysis produces a result that deserves to be compared against the others, **add a row here** in the
-> same commit/PR that adds the artifact. See "Maintenance rule" at the bottom. Last updated: **2026-12-26**
+> same commit/PR that adds the artifact. See "Maintenance rule" at the bottom. Last updated: **2026-12-27** (night 15, Group Q)
 > (**night 14** — group **P**: two sims (**38**, **39**). **Night 13's `A673 × CRISPR Knockout` HTTP 504 is
 > resolved — from the POSITIVE side, because the identical request returned both `200 []` and `504` in one
 > session: a saturated census of the whole LINCS CRISPR-KO universe holds 8,800 signatures over 19 cell
@@ -95,6 +95,23 @@
 > condensate/LLPS **executed**; p300/CBP multi-vector unification, DUX4-STAT1/ISG antagonism, dual-ICB case,
 > MCL1 cardiotox flag, condensate forward hypothesis appended with verified PMIDs; **one snippet-sourced
 > WEE1/adavosertib claim was retracted on verification**. Baselines v1/v2/v3 preserved.)
+
+## UNEXAMINED is not UNSUPPORTED (added 2026-12-27, night 15)
+
+**These are two different states and this register distinguishes them. A reader must be able to tell a
+claim we disproved from one we never looked at.**
+
+| State | What it means | What it licenses |
+|---|---|---|
+| **UNSUPPORTED** | We looked, and the evidence does not carry the claim. The tazemetostat "F3 (EU)" band and the `GPX4` "disjoint" framing are both of this kind | A downgrade, a `[VERIFY]` tag, or a kill. It **is** evidence |
+| **UNEXAMINED** | **Nobody ran it.** The lane, vector or question was not dispatched, or the data was never queried | **Nothing.** It is **not** infeasible, **not** negative, and **not** evidence of anything. The only correct response is to run it or to say it has not been run |
+| **BLOCKED** | We tried and could not reach the data — a 429, a bot interstitial, a paywall, a JavaScript-only page | Nothing either, and under **ADR-0026** it must **name which sources were searched and which were not**. A named block is **never** written up as an absence |
+
+**As of 2026-12-27 this matters concretely.** Run 6 dispatched **`v1-lead` and `v3-lead` only**;
+**`v2-lead`, `v4-lead` and `mrna-vaccine-lead` were not dispatched by that run**, and night 15 added
+only V1 and V4. So **every V2 axis and every mRNA-team axis in this register is `UNEXAMINED`** — the
+blank is a gap in coverage, not a result. **V4's own gate on the mRNA team's output is an unexamined
+dependency, not a resolved one**, and the V4 summary says so in those words.
 
 ## How to read the three axes
 - **Evidence tier** (what *kind* of evidence): `Established` › `Clinical-Trial` › `Preclinical-Animal` ›
@@ -481,6 +498,40 @@
 > **exit 0 each → 91 spans, 48/49 recognised** (the miss is *"small interfering RNA"*). **No score was
 > invented, and grounding is not fact-checking — it cannot tell you a series is an activation study
 > rather than a knockout; reading its title does.**
+
+### Group Q — night 15 (2026-12-27): a falsification that failed, and "the Ewing cohort" turns out to be two cohorts
+
+> **⚠ Read this before quoting anything below.** Tonight's headline is a **falsification attempt that
+> did not succeed** — a concern this lane tried to retire is still standing — plus a **provenance
+> constraint on the repository's own methods** that produced `ADR-0031`. **Nothing was promoted, nothing
+> was sent to the owner, and no row reached three independent high-confidence nights.** The two
+> `OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) were **not re-run and are unchanged**; `L-W1-K3` remains a
+> **negative result and a design constraint**. Two of tonight's rows are **corrections to existing
+> entries**, not new findings.
+>
+> **⚠ AND READ THIS ONE FIRST, because it changes how every blank in this register must be read:
+> "UNEXAMINED" and "UNSUPPORTED" are different states and this register now distinguishes them.** A row
+> marked **UNSUPPORTED** means we looked and the evidence does not carry the claim. A row or an axis
+> marked **UNEXAMINED** means **nobody ran it** — it is not infeasible, not negative, and not evidence of
+> anything. Run 6 dispatched **V1 and V3 only**; **`v2-lead` and `mrna-vaccine-lead` were not
+> dispatched**, so **every V2 and mRNA axis in this register is UNEXAMINED as of tonight, not empty.**
+> The failure this prevents is specific: a reader who sees no V2 entry for a compound cannot otherwise
+> tell whether V2 looked and found nothing, or whether V2 never ran — and only one of those is a reason
+> to stop asking.
+
+| Finding | Source | Tier | Confidence | Feasibility | Notes |
+|---|---|---|---|---|---|
+| **The retinoid axis on the CIC-DUX4 branch is RECEPTOR-COMPETENT but MACHINERY-REWIRED — not absent, and not intact** | `sims/40-retinoid-vdr-branch-split/RESULTS.md` §4–5 (`L-D1-RETINOID-AXIS`) | `Preclinical-Cell` | **0.80** the split is correctly measured; **none at all** that it predicts retinoid responsiveness | N/A (expression) | 24 Ewing vs 3 CIC-DUX4, DepMap 24Q4, `median`/`median`, **no pseudocount and no fold change computed**. 4/5 core receptors expressed (*RARA* 2.88, *RARG* 3.69, *RXRA* 4.32, *RXRB* 5.04) while **11 machinery genes are branch-absent** (*CRABP1* **−5.96**, *RBP1* **−5.16**, *CYP26B1* **−3.96**, *ALDH1A1* **−3.59**, …) and **three run the other way** (*ALDH1A3* **+6.08**, *NRIP1* **+5.37**, *DHRS3* **+2.70**, each 0/3 below the Ewing median). **0/5 housekeeping controls fire.** Three CIC values given individually (ADR-0029). ⚠ **Nothing was measured under a retinoid; expression of a receptor is not a response.** ⚠ n = 3 is a **direction**, and two of the three lines may not be independent of each other |
+| **The p300/CBP-vs-retinoid antagonism concern is LIVE on the D1 branch, not moot — a falsification attempt that FAILED** | same, §4 (`L-D1-RETINOID-ANTAGONISM`) | `Mechanistic` — **the antagonism mechanism is textbook, has NO direct citation, and NO source tests it** | **0.70** the concern cannot be dismissed on absence-of-target grounds; **0.0** that the antagonism itself is shown | N/A | `K-40-B2`, **pre-registered as the reversal**, fires. The run was built so it *could* have retired the objection and did not. **`protocol-v5` carries p300/CBP inhibition as its top MHC-I bridge, and that bridge now carries this tension** — see the protocol's night-15 revision notice. ⚠ **THRESHOLD DISCLOSURE SEVENTEEN: `B2`'s above-median leg is carried by a FLOOR-LEVEL gene** (*RARB* +0.0260 where both medians sit at the detection floor); **not re-cut**, and the honest reading is that the leg **rests on *RXRA* alone** while the 4/5-expressed leg carries the conclusion |
+| **The VDR axis is NOT MEASURABLE in this cohort — *VDR* is at the detection floor in BOTH branches** | same, §6 (`L-D1-VDR-AXIS`) | `Preclinical-Cell`, bounded | **none assignable in either direction — that is the finding** | N/A | *VDR* Ewing median 0.2690 (≈ 0.21 TPM) vs CIC 0.0841. ***CYP24A1*, the canonical VDR target gene, is 0.000 in all three CIC lines** (−1.91), consistent with no VDR signalling — but *GC* and *CUBN* are at the floor in both branches and are weak entries. **⚠ THRESHOLD DISCLOSURE EIGHTEEN: `K-40-D1` is NOT EVALUABLE BY CONSTRUCTION** — a branch-absence gate cannot discriminate when the gene is absent in the **comparator** branch too. **Reported as declared, not re-cut.** Any VDR reasoning in this family rests on tissue data, not these lines |
+| **"The Ewing cohort" is TWO cohorts: 24 with expression, 27 with CRISPR, only 17 with BOTH** | `sims/40-.../RESULTS.md` §8 + **`ADR-0031`** (`L-METHOD-COHORT-IDENTITY`) | — **(provenance constraint; no evidence tier, not a finding about biology)** | **0.98** — a set intersection with no estimator, no threshold and no statistic | N/A | Of **51** lines DepMap labels *Ewing Sarcoma*: 7 expression-only, 10 CRISPR-only, 17 both, **17 with neither**. **POST-HOC**, labelled so in three places. **Not covered by ADR-0029 (branch) or ADR-0030 (computation)** → a third axis. ⚠ **Worked example: *"GPX4 is a dependency in 27/27 Ewing lines, and those are the bulk, CD99-high lines"* joins a CRISPR dependency to an expression level, and only 17 of the 27 have CD99 measured at all. The 27/27 figure is NOT challenged — what is tagged is the JOIN** |
+| **ZERO CIC-DUX4 lines are in the DepMap CRISPR matrix, so every CRISPR number in this repository is an Ewing-proxy P1 number** | same, §7 (`L-D1-CRISPR-N0`); corroborates the V3 Synthetic-Lethality specialist, 2026-12-26 | — (resource constraint) | **0.99**, **two independent routes** | N/A — a **BLOCK**, not a biological kill (ADR-0026) | `K-40-E1` asked **from the positive side**: the matrix's whole first column read and intersected — **0 of 3 CIC-DUX4, 27 Ewing, 1,178 total.** **Searched:** DepMap 24Q4 CRISPR, enumerated in full. **NOT searched, named:** Project Score/Sanger, BioGRID ORCS, GEO custom screens, bioRxiv. **Access blocks:** PRISM, CTRP, `depmap.org/portal/api`. **This is why `CLAUDE.md`'s "CDK4 is driver-robust" became "UNMEASURED on the CIC branch" tonight — and why "unmeasured" is the right word, not "refuted"** |
+| **CORRECTION — tazemetostat's US withdrawal is EFFECTIVE 2026-06-22, not 2026-03-09; and the EU band was wrong in the opposite direction** | `translational-feasibility-layer.md` night-15 correction block (`L-TAZ-WITHDRAWAL-RECORD`) | `Established` (primary regulator record) | **0.97** US · **0.95** EU | **F5-US, F5-EU** ⬇ (was *"F4 (US), F3 (EU)"*) | **FR doc 2026-12367, 91 FR 37120–37121**, verbatim *"Approval is withdrawn as of June 22, 2026"*; the repository's 2026-03-09 is **Ipsen's market-withdrawal announcement**, 2026-03-06 is the company's notification to FDA, 2026-04-30 the withdrawal request. **"Worldwide" dropped.** ⚠ **openFDA LAGS the Federal Register** — on 2026-12-26 it still served an effective 2026-04-29 label with **both** indications, so an openFDA-only check misses this entirely. ⚠ **EU: no marketing authorisation ever; of three orphan designations — NONE for any sarcoma — two were removed 2026-04-10 and `EU/3/18/2005` is STILL ACTIVE.** ⚠ **EMA's own surfaces were a named BLOCK** (JS-only finder; HTTP 429) |
+| **THIRTEEN defective citations in the Era-A V1 tier — and the thirteenth is a RETRACTION, not a correction** | `v1-rate-limiting/v1-summary-v6.md` (`L-V1-CITATION-DEFECT`) | — (citation-integrity defect) | **0.95** — three agents, three source files, three retrieval routes, **five corrections matching exactly**; **25 identifiers re-fetched live** | N/A | ⚠ **`17689184`, cited for curcumin inhibiting topoisomerase II, has a replacement that is about CYP inhibition and DOES NOT SUPPORT THE CLAIM → the curcumin–Topo-II line is RETRACTED.** It matters because the backbone carries **two Topo-II agents**. ⚠ **Correction #12 does not resolve as briefed**: only **15476675** is actually about curcumin and P-gp. ⚠ **Thymoquinone's CYP inhibition is a CYP2C9 story (IC50 0.5 µM), not CYP3A4 (25.2 µM)** — a ~50× difference the Era-A files had backwards. **Berberine's "~1%" stays `[VERIFY]`.** **Recorded, not silently fixed** (ADR-0025 §1); **grep-confirmed absent from `protocol-v5.md` and this file** |
+| **The CIC-branch cyclin/CDK signature may predict CDK4/6i RESISTANCE, not merely ignorance — and CDK4 is no longer V1's best-evidenced cell-cycle node** | `v1-summary-v6.md` FH-1 (`L-V1-CDK-BRANCH-RESISTANCE`) | `Preclinical-Cell` (expression only) | **0.45** the direction is right; **not** that it is established | **F2** (CDK4/6i; `NCT04040205` RECRUITING, CAMPFIRE ACTIVE_NOT_RECRUITING, verified 2026-12-27) | `CCND2`/`CCNE1` **above the Ewing maximum**, `CDK6` **at the assay floor in all three CIC lines**, `RB1` **lower** — each an individually recognised route to CDK4/6i insensitivity. **Falsifier stated: if the three CIC lines sit inside the Ewing IQR for palbociclib sensitivity, the hypothesis fails and "driver-robust" is reinstated on positive evidence.** ⚠ **Partly offset, and this is the more useful half: PMID 42972022 (verified live) reports CDK2 + CDK9 co-targeting in CIC::DUX4 AND CIC::NUTM1 PATIENT-DERIVED models — closer Directness than anything behind CDK4.** A ranking change, not a kill. ⚠ **BETi is F4 / R5-not-R1**: `NCT02986919`'s `whyStopped` is *"Lack of enrollment"* — **no negative biology about BRD4** |
+| **A polyphenol that REDUCES anticancer drug exposure — a direction this repository's interaction map has no slot for** | `v1-summary-v6.md` (`L-V1-POLYPHENOL-EXPOSURE-DROP`) | `Clinical-Trial` (human PK), **P4** for this phenotype | **0.60** the observation is real as reported; **none** that it generalises to VDC/IE | N/A | PMID **43009441** — green tea extract **halved pazopanib exposure**. Every interaction model here assumes polyphenols *raise* exposure by inhibiting CYP3A4 / P-gp (the piperine and thymoquinone threads both). ⚠ **Standing V1 finding that bounds the whole interaction map: after six runs there is STILL no human study of any V1 compound with ANY of the five backbone agents** — every entry is class-benchmark data, a non-chemotherapy probe, or rodent *oral*-route data the IV backbone does not use. ⚠ Pazopanib is **not** a VDC/IE agent. **Not an instruction about anyone's intake** (`SCOPE.md`) |
+| **`GPX4` "reservoir-disjoint" is tagged `[VERIFY]` for TWO independent reasons — the layer is NOT retracted** | `chemosensitivity-ddr-cellstate-layer.md` FH-10.2 night-15 tag | `Preclinical-Animal` (Hangauer, PMID 29088702) — **unchanged** | **the DEPENDENCE is sourced; the DISJOINTNESS is not** | N/A | (1) **Biology:** `GPX4` is a dependency in **27/27 Ewing CRISPR lines** (mean −1.569, selectivity −0.736) — i.e. **in the bulk too**, so it cannot by itself mark a persister-selective arm. (2) **Provenance (ADR-0031):** the "and those are the CD99-high lines" clause is about a **different set of lines**. ⚠ **ADR-0029 bound, cutting both ways: 27/27 is an Ewing/P1 number and `n = 0` on the CIC branch, so GPX4 dependence there is UNMEASURED, not refuted.** Honest state: **unsupported in Ewing, unexamined on the CIC branch** |
+
 
 ---
 

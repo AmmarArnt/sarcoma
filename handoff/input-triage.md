@@ -229,3 +229,42 @@ narrower: *patient-facing second-opinion and individual-care material* is out of
 its quality**, which these items in any case do not have.
 
 **Nothing from this scan entered the evidence base. No finding, no row, no re-weighting.**
+
+---
+
+## Night 15 — 2026-12-27. **NOTHING ingested, EIGHTH consecutive night — and this scan is a NIL RETURN, which is different from a rejection.**
+
+**The distinction matters and it is the night's own theme.** The previous seven nights ingested nothing
+because **18 items were found and all 18 were rejected**. Tonight the 24-hour window
+(**2026-12-26 → 2026-12-27**) returned **ZERO items** from the archive.org advancedsearch API for items
+mentioning *sarcoma*. **Nothing was offered, so nothing was rejected.**
+
+The 18 hits still visible in the **wider** window are all dated **2026-12-25** and are all the same bulk
+machine-written **"Second Medical Opinion (2027)"** series already dropped on night 14 — bladder sarcoma,
+Kaposi sarcoma, extraosseous Ewing, with EN and ES near-duplicates. **They were dropped on night 14 and
+are not re-litigated here** (the companion rule at the top of this file). They are counted **once**, on
+the night they appeared, and not again each night they remain in the index.
+
+| What | Night 15 |
+|---|---|
+| Items added in the 24 h window | **0** |
+| Items ingested | **0** |
+| Items rejected tonight | **0 — there were none to reject** |
+| Items visible in the wider window | 18, **all dated 2026-12-25, all already dropped on night 14** |
+
+**Two things this does NOT mean**, both carried forward from night 14 and still binding:
+
+1. **It is not a property of the field.** It is a property of **this input channel**, and it does not
+   justify skipping the scan on a later night.
+2. **Genuine extraosseous-Ewing literature remains on-topic** under Era-B weighting
+   (`CASE-BASELINE.md` §5a) and **must not be pattern-matched to the standing exclusion.** The series
+   that keeps appearing happens to include an "extraosseous Ewing" title; a real paper with that subject
+   would be a different thing entirely.
+
+**The night's literature contact was OUTBOUND, as on nights 13 and 14** — the **Federal Register API**
+(doc 2026-12367 read in full), the **EU Community Register** orphan and authorised-medicines datasets,
+**live NCBI E-utilities** via `scripts/pubmed_fetch.py` (25 identifiers re-fetched by the V1 lane),
+**ClinicalTrials.gov v2**, and the EMA's own surfaces, which **failed and are recorded as a named BLOCK**
+(JavaScript-only medicine finder; HTTP 429 on the orphan page) rather than as an absence (ADR-0026).
+
+**Nothing from this scan entered the evidence base. No finding, no row, no re-weighting.**

@@ -707,7 +707,46 @@ Per `CASE-BASELINE.md` §8: long-read WGS+RNA-seq finding a canonical CIC::DUX4 
 
 ## 12. Tooling, verification and red-team record
 
-<!--TOOLING-->
+### 12.1 What this lead ran (2026-12-27), as distinct from the specialists (2026-12-26)
+
+| Step | Result |
+|---|---|
+| `python scripts/dispatch.py check` | **Exit 0.** Run N = 6 confirmed; venv at `/Users/ammararnautovic/code/sarcoma/.venv/bin/python`; openmed 1.5.2 imports; **NER grounding runnable offline, all weights cached.** |
+| **Live PMID spot-re-verification** (`scripts/pubmed_fetch.py`, UID sweep) | **RAN, exit 0.** **25 identifiers re-fetched live and their titles compared against the claim each now carries.** Sweep 1 — the eleven candidate replacements plus the two harm trials: **11712783, 12376503, 9816216, 18505970, 20638827, 18950181, 21506134, 18480186, 21413691, 8127329, 8602180 — 11/11 resolve, titles match.** Sweep 2 — the fourteen load-bearing new claims: **42302177, 42972022, 42865994, 42303003, 29989011, 43009441, 42545685, 41197185, 27776366, 22725836, 27981349, 18829561, 40487425, 18708382 — 14/14 resolve, titles match.** **38910277 returned flagged `Retracted Publication`**, as expected. The brief asked for ≥ 3; all were checked. |
+| **OpenMed NER grounding** (`scripts/openmed_ner.py --team v1-lead`) | **RAN, exit 0.** 68 entities across the three `v1-lead` models (`chemical_detection_pubmed`, `pharma_detection_superclinical`, `oncology_detection_superclinical`): **68/68 recognized**, 154 spans, labels CHEM (86), Simple_chemical (42), Gene_or_gene_product (23), Cancer (3); **confidence 0.791–0.971, no value below 0.79.** **Grounding confirms these are real biomedical terms. It is not fact-checking** — it cannot tell you a drug was withdrawn or a trial closed, and it verified no claim in this file. Entity list and TSV written to `/tmp` (`v1lead_entities.txt`, `v1lead_grounding2.tsv`), **not committed**, consistent with this dispatch's one-file limit. *Note on method:* the first run passed one entity per line and the TSV spans crossed newlines, making the output unparseable; re-running with comma-separated sentence chunks fixed it. Recorded because the artefact was in the tooling, not the data. |
+| **Live registry / label verification** (ClinicalTrials.gov API v2, openFDA) | **RAN.** `NCT06414434` BTX-A51 **PHASE1 / ACTIVE_NOT_RECRUITING**, updated 2026-07-01, conditions include **"CIC-Rearranged Sarcoma"**. BETi × sarcoma: **NCT03936465 COMPLETED** (2024-10-02), **NCT02986919 WITHDRAWN**, `whyStopped` = **"Lack of enrollment."** CDK4/6i × sarcoma: **NCT04040205 RECRUITING**, **NCT05440786 (CAMPFIRE) ACTIVE_NOT_RECRUITING**, plus seven more. PF-07104091 (tagtociclib): **NCT04553133 ACTIVE_NOT_RECRUITING**; no sarcoma trial. Minnelide: five COMPLETED, one ACTIVE_NOT_RECRUITING, **NCT03760523 TERMINATED** and **NCT03347994 WITHDRAWN** (`whyStopped` **not retrieved** → no R-reason assigned rather than guessed); no sarcoma trial. openFDA: abemaciclib (Verzenio) **label effective 2026-09-18, HR+/HER2− breast cancer only, no sarcoma indication.** **EU CTIS, PMDA, Health Canada and jRCT were NOT searched — every regulatory statement here is US-only.** |
+| `research_models.py` (rank / dedupe / entail) | **NOT RUN by this lead.** This was a reconciliation of three finished files, not a retrieval task: the candidate set was fixed, and dedupe was done by hand against compound identity because the merge decisions turned on *which analyte and which exposure duration* each study measured — distinctions a similarity score does not represent. **This is a choice, not an exit-3 failure.** The specialists ran `rank` and `entail` themselves (§12.2). |
+| `sarcoma-contract`, `sarcoma-vector-context v1`, `sarcoma-output-schema v1-lead`, `sarcoma-chemo-interactions`, `sarcoma-pre-output-check` | **All loaded.** The pre-output audit was run before these closing sections were written and its Part-D red-team pass is recorded in §11.3. |
+
+### 12.2 Research-assist boundary — three entailment failures the specialists caught by reading
+
+Worth carrying to the orchestrator as evidence that the ADR-0024 boundary is holding in practice, not just stated:
+
+1. **The Supplement specialist's `entail` call returned *entailment*** for "antioxidant supplement use during chemotherapy was associated with a **statistically significant** increase in recurrence" against the SWOG S0221 abstract. **The abstract reports P = .06 — not significant.** Caught by re-reading the abstract; the claim was rewritten.
+2. **The Food specialist's `entail` call scored 0.75 entailment** for "dietary ginger delivers shogaol at Ewing-active concentrations" against an abstract that **makes no exposure argument of any kind**. Caught by reading; overridden.
+3. A third, from the Synthetic-Lethality specialist via the handoff: `entail` scored 0.67 for "limited in vivo effect of palbociclib" against PMID 28404587, whose abstract says palbociclib **blocked** mouse CDS growth. Caught by re-reading; the June claim was **withdrawn**.
+
+**Three false or inverted entailments in one run, all caught by a human-equivalent read.** **No score cleared any `[VERIFY]` anywhere in this vector, and none set a tier.**
+
+### 12.3 `SCOPE.md` self-check over this file
+
+Run by this lead over its own output, because that duty is the lead's and went unexercised in the aborted run:
+
+- **Person-directed imperatives** (`you should`, `patient should`, `start taking`, `stop taking`, `recommend starting/stopping`, `discontinue` as an instruction): **none.** Every "discontinued"/"withdrawn"/"terminated" in this file refers to a **drug product's marketing status or a trial's status**, never to an instruction to a person.
+- **`[PATIENT TAKING]` construct, "Patient Case Anchor", "Patient Regimen Assessment", "currently taking", "his/her regimen": absent.** All three specialists report these existed in the Era-A June files they superseded; per ADR-0025 §1 those files were **recorded, not edited**, and none of it is reproduced here.
+- **Per-person helping / neutral / harmful verdicts: none.** No compound in this file is labelled for a person.
+- **Dose columns: none.** Published trial doses appear only in prose, introduced as *what that trial administered*, with a citation. There is no column a reader can read down.
+- **Timing / sequencing against a treatment window: none** — including in the Forward Hypotheses, where all six designs are laboratory or population designs. **No forward hypothesis sequences a compound against anyone's treatment.**
+- **Routing statement present** — regimen questions go to the treating oncologist and hospital pharmacist, with the reason given (they hold the medication list, organ function, cycle timing and the authority to act).
+
+### 12.4 Constraint compliance for this dispatch
+
+- **No specialist was spawned and no specialist file was regenerated.** The three 2026-12-26 files and their live-verification record are intact.
+- **This file is the only file written.** Not touched: `simulation-output/leads-register.md`, `findings-ranking.md`, `handoff/`, `CLAUDE.md`, `CASE-BASELINE.md`, any `protocol-v*.md`, anything under `sims/`, and **anything under `simulation-output/v3-hot-patching/`** (the V3 lead is working there).
+- **No Era-A file was edited.** The thirteen defective identifiers are **recorded**, not fixed in place (ADR-0022, ADR-0025 §1).
+- **No branch switch, no commit, no PR.** The orchestrator commits.
+- **Nothing here is promoted and nothing reaches the owner.** Every entry is a candidate only; the multi-night independent-corroboration bar is unchanged and is not this file's to apply.
+- **Written incrementally** — the file was created after the first specialist file was read and extended section by section, so no reconciliation was held unwritten.
 
 ---
 

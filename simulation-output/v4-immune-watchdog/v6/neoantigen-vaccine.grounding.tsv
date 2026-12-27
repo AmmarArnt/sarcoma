@@ -1,0 +1,54 @@
+model	label	text	confidence	start	end
+pharma_detection_superclinical	CHEM	pembrolizumab	0.932	145	158
+pharma_detection_superclinical	CHEM	talimogene laherparepvec	0.924	160	184
+pharma_detection_superclinical	CHEM	afamitresgene autoleucel	0.825	186	210
+pharma_detection_superclinical	CHEM	letetresgene autoleucel	0.819	212	235
+pharma_detection_superclinical	CHEM	cevumeran	0.679	267	276
+pharma_detection_superclinical	CHEM	decitabine	0.934	278	288
+pharma_detection_superclinical	CHEM	tazemetostat	0.934	290	302
+pharma_detection_superclinical	CHEM	ifosfamide	0.942	304	314
+protein_detection_pubmed	protein	NY-ESO-1	0.928	51	59
+protein_detection_pubmed	protein	MAGE-A4	0.922	61	68
+protein_detection_pubmed	protein_variant	HLA-A	0.951	70	75
+protein_detection_pubmed	protein_variant	02	0.910	76	78
+protein_detection_pubmed	protein_variant	B2M	0.656	80	83
+protein_detection_pubmed	protein	TAP1	0.914	85	89
+protein_detection_pubmed	protein	EZH2	0.919	91	95
+protein_detection_pubmed	protein	EP300	0.924	97	102
+protein_detection_pubmed	protein	CREBBP	0.925	104	110
+protein_detection_pubmed	protein	GD2	0.839	112	115
+protein_detection_pubmed	protein	B7	0.914	117	119
+protein_detection_pubmed	protein	H3	0.796	120	122
+protein_detection_pubmed	protein	HER2	0.924	124	128
+protein_detection_pubmed	protein	IL1RAP	0.908	137	143
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.870	0	16
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.889	18	31
+oncology_detection_superclinical	Cancer	synovial sarcoma	0.887	33	49
+oncology_detection_superclinical	Gene_or_gene_product	NY-ESO-1	0.943	51	59
+oncology_detection_superclinical	Gene_or_gene_product	MAGE-A4	0.940	61	68
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.939	70	75
+oncology_detection_superclinical	Gene_or_gene_product	02	0.917	76	78
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.917	80	83
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.934	85	89
+oncology_detection_superclinical	Gene_or_gene_product	EZH2	0.942	91	95
+oncology_detection_superclinical	Gene_or_gene_product	EP300	0.915	97	102
+oncology_detection_superclinical	Gene_or_gene_product	CREBBP	0.947	104	110
+oncology_detection_superclinical	Gene_or_gene_product	GD2	0.922	112	115
+oncology_detection_superclinical	Gene_or_gene_product	B7	0.847	117	119
+oncology_detection_superclinical	Gene_or_gene_product	H3	0.879	120	122
+oncology_detection_superclinical	Gene_or_gene_product	HER2	0.923	124	128
+oncology_detection_superclinical	Gene_or_gene_product	PRAME	0.769	130	135
+oncology_detection_superclinical	Gene_or_gene_product	IL1RAP	0.614	137	143
+oncology_detection_superclinical	Simple_chemical	1RAP	0.630	139	143
+oncology_detection_superclinical	Simple_chemical	pembrolizumab	0.958	145	158
+oncology_detection_superclinical	Simple_chemical	talimogene laherparepvec	0.931	160	184
+oncology_detection_superclinical	Simple_chemical	afamitresgene autoleucel	0.730	186	210
+oncology_detection_superclinical	Simple_chemical	letetresgene autoleucel	0.690	212	235
+oncology_detection_superclinical	Simple_chemical	intismeran	0.958	237	247
+oncology_detection_superclinical	Simple_chemical	cevumeran	0.940	267	276
+oncology_detection_superclinical	Simple_chemical	decitabine	0.950	278	288
+oncology_detection_superclinical	Simple_chemical	tazemetostat	0.967	290	302
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.959	304	314
+oncology_detection_superclinical	Organism	XVir-N-31	0.921	316	325
+oncology_detection_superclinical	Organism	coxsackievirus A21	0.767	327	345
+oncology_detection_superclinical	Cancer	tumor	0.970	359	364

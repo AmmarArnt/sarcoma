@@ -1,0 +1,40 @@
+NK cells
+KIR
+NKG2D
+MICA
+MICB
+ULBP1
+NKp30
+B7-H6
+NCR3LG1
+DNAM-1
+CD226
+PVR
+CD155
+Nectin-2
+TIGIT
+NKG2A
+HLA-E
+HLA-G
+B2M
+TAP1
+CD16A
+GD2
+IL1RAP
+EphA2
+MCAM
+IL-15
+N-803
+nogapendekin alfa inbakicept
+NKTR-255
+dinutuximab
+monalizumab
+S095029
+TGF-beta
+EZH2
+Ewing sarcoma
+CIC-DUX4 sarcoma
+ifosfamide
+doxorubicin
+vitamin D3
+zinc

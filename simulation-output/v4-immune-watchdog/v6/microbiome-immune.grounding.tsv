@@ -1,0 +1,15 @@
+model	label	text	confidence	start	end
+species_detection_bioclinical	SPECIES	Akkermansia muciniphila
+Bifidobacterium longum
+Faecalibacterium prausnitzii	0.906	0	75
+species_detection_bioclinical	SPECIES	Lactobacillus rhamnosus	0.962	136	159
+species_detection_bioclinical	SPECIES	Saccharomyces boulardii	0.965	163	186
+species_detection_bioclinical	SPECIES	bacteremia	0.635	357	367
+chemical_detection_pubmed	CHEM	butyrate
+propionate
+inulin	0.761	92	118
+chemical_detection_pubmed	CHEM	pembrolizumab	0.546	187	200
+chemical_detection_pubmed	CHEM	vincristine
+doxorubicin
+cyclophosphamide
+ifosfamide	0.784	222	273

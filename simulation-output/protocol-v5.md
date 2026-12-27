@@ -1,5 +1,93 @@
 # Small Round-Cell Sarcoma, CIC-like / Ewing-like, No Confirmed Fusion — Hypothesis Catalog (v5)
 
+> ## ⚠ REVISION NOTICE — 2026-12-27 (night 15). v5 is REVISED IN PLACE, not superseded and not retracted.
+>
+> **Read this before §0.** On an owner decision of 2026-12-26, the MHC-I bridge was **re-examined from
+> both directions and the documents resting on it were revised, rather than either challenge being filed
+> as a caution.** This notice is that revision. **v5 remains the headline catalog**; `protocol-v4` and
+> earlier remain preserved Era-A baselines (ADR-0022) and are **not** retro-edited.
+>
+> ### 1. The MHC-I bridge is downgraded from a *bridge* to a *hypothesis under test*
+>
+> v5's §0 row 6 said the p300/CBP node *"STANDS, and gained its first independent in-silico support."*
+> **That reading is withdrawn.** Three things bear on it, two against and one for, and the net is a
+> downgrade:
+>
+> - **Against the EZH2 leg (`Mechanistic`).** **PMID 42599162** argues the SYMPHONY-1 hematologic
+>   second-primary-malignancy signal (**5.7% vs none**, three deaths) is **on-target EZH2 biology** — a
+>   **class-level** concern across EZH2 inhibition, not one molecule's problem. It is **an argument in a
+>   perspective article, not trial data.** The leg also has **no vehicle**: tazemetostat's FDA approval
+>   is withdrawn **effective 2026-06-22**, there is **no EU authorisation and never was**, and no
+>   round-cell indication ever existed. Its measured class-I effect is **Ewing / P1, two lines, one
+>   night**, and it is a **re-routing of the kill mechanism rather than a restoration**.
+> - **Against the p300/CBP leg (`Mechanistic`).** p300/CBP inhibition and retinoids are expected to
+>   **antagonise** each other, because RAR/RXR transcription uses p300/CBP as a coactivator. The
+>   mechanism is textbook, has **no direct citation, and no source tests it.** **Night 15 tried to
+>   retire this objection by showing its target absent on the CIC-DUX4 branch, and FAILED: four of five
+>   core retinoid receptors are expressed there** (`K-40-B2` fires; Sim 40, `L-D1-RETINOID-ANTAGONISM`).
+>   **The concern is LIVE on the D1 branch, not moot**, and this catalog's leading bridge is in tension
+>   with its own retinoid differentiation track.
+> - **For the bridge, from a new direction — and it is explicitly NOT a rescue.** **PMID 41299516**
+>   reports p300/CBP restoring MHC-I in a **CIC::DUX4 mouse model** — the only driver-branch-direct
+>   experimental statement in the asserted direction. **It is carried at 0.25 and does not rescue
+>   `L-D1-CAUSAL`**, whose in-silico support **fell on night 13** (0.45 → 0.25) on its own pre-registered
+>   compositional control. Per the owner's instruction it is carried at the specialist's number and the
+>   bridge is **not** rescued with it.
+>
+> **The net statement, which replaces §0 row 6 and conditions §3 and §5: neither leg is load-bearing as
+> a clinical bridge today.** p300/CBP ranks first of the two only because it holds the sole
+> branch-direct experimental statement — **first place in a two-horse race in which neither horse is
+> load-bearing is not an endorsement.** ⚠ **And the hardest constraint, which both legs share: there is
+> NO surface-protein claim anywhere in V3.** Every MHC-I statement in this repository is **transcript or
+> chromatin**, never surface peptide–MHC. ⚠ **The `+0.2895` module rise may not be quoted as a standing
+> positive.**
+>
+> **What gained evidence instead** is the thread neither challenge touches: the ***NLRC5* transactivator
+> axis**, which argues the class-I deficit on the D1 branch may be **transactivator-limited rather than
+> chromatin-limited** — in which case **epigenetic priming is the wrong drug class, not an under-dosed
+> one.** That is a reframing of the whole V3→V4 bridge and it is the forward hypothesis to test.
+>
+> ### 2. A LANE THAT WAS NOT DISPATCHED IS **UNEXAMINED** — NOT INFEASIBLE, AND NOT NEGATIVE
+>
+> **Stated here in the catalog because a reader cannot otherwise tell a claim we disproved from one we
+> never looked at.** Run 6 dispatched **`v1-lead` and `v3-lead` only**, and night 15 ran **V1 and V4**.
+> **`v2-lead` and `mrna-vaccine-lead` were not dispatched.** So:
+>
+> - **Every V2 (Compiler-Protection) axis and every mRNA-team axis in this catalog is `UNEXAMINED` as of
+>   2026-12-27.** The blank is a **gap in coverage**, not a result. It licenses **nothing** — not a
+>   downgrade, not a kill, not "we considered it".
+> - **V4's gate on the mRNA team's output is an UNEXAMINED dependency, not a resolved one**, and the V4
+>   summary identifies which of its conclusions carry it.
+> - **`UNSUPPORTED` is a different state**: we looked, and the evidence does not carry the claim. The
+>   tazemetostat "F3 (EU)" band and the `GPX4` "disjoint" framing are of that kind, and **those are
+>   evidence.** **`BLOCKED` is a third state** — we tried and could not reach the data — and under
+>   ADR-0026 it must **name which sources were searched and which were not**.
+> - `findings-ranking.md` now carries the same three-state distinction as a standing legend.
+>
+> ### 3. Three corrections applied, with their primary sources
+>
+> | What was wrong | What the record says | Verified |
+> |---|---|---|
+> | Tazemetostat's US withdrawal dated **2026-03-09** and called **"worldwide"** | **FDA approval of NDA 211723 — all three indications — withdrawn EFFECTIVE 2026-06-22.** 2026-03-06 = the company's notification to FDA; 2026-03-09 = Ipsen's market-withdrawal **announcement**; 2026-04-30 = the withdrawal request. **"Worldwide" dropped** — HUTCHMED and Eisai acted separately | **Federal Register doc 2026-12367, 91 FR 37120–37121**, read verbatim **2026-12-27**. ⚠ **openFDA LAGS the Federal Register and still served a label with both indications on 2026-12-26 — an openFDA-only check misses this** |
+> | **Tazemetostat "F3 (EU)"** — implying an EU route one rung better than the US one | **There is NO EU marketing authorisation and there never was.** Of **three** orphan designations — **none for any sarcoma** — two were removed **2026-04-10** and **`EU/3/18/2005` (follicular lymphoma) is still active** → **F5-EU** | **EU Community Register**, read live **2026-12-27**. ⚠ **EMA's own surfaces were a named BLOCK** (JavaScript-only finder; HTTP 429) |
+> | **"CDK4 is driver-robust (Sim 8)"** | **CDK4 is UNMEASURED on the CIC branch.** **Zero of the three CIC-DUX4 lines are in the DepMap CRISPR matrix** (`n = 0`, enumerated from the positive side across all 1,178 lines), so **every CRISPR number in this repository, in any vector, is an Ewing-proxy P1 number**. On the expression side `CCND2`/`CCNE1` sit above the Ewing maximum, `CDK6` is at the assay floor in all three lines and `RB1` is lower — which **arguably predicts resistance**, not merely ignorance | **Sim 40** `K-40-E1`, 2026-12-27, corroborating the V3 Synthetic-Lethality specialist by an independent route. ⚠ A **BLOCK**: Project Score/Sanger, BioGRID ORCS, GEO custom screens and bioRxiv were **not searched** |
+>
+> **Also tagged, not retracted:** `chemosensitivity-ddr-cellstate-layer.md` FH-10.2's **"disjoint"**
+> framing for `GPX4` now carries `[VERIFY]` for **two independent reasons** — GPX4 is a dependency in
+> **27/27 Ewing CRISPR lines**, i.e. in the bulk too; and the "those are the CD99-high lines" clause
+> joins **two different cohorts** (**ADR-0031**: 24 with expression, 27 with CRISPR, **only 17 with
+> both**). **The 27/27 dependency figure itself is not challenged.**
+>
+> **Also recorded, not fixed:** **thirteen defective citations** in the Era-A V1 tier, found by three
+> agents independently from three source files, **25 identifiers re-fetched live**. The thirteenth is a
+> **retraction rather than a correction** — the **curcumin–topoisomerase-II** line has no supporting
+> source, which matters because the VDC/IE backbone carries **two Topo-II agents**. Era-A files are
+> **not** retro-edited (ADR-0025 §1); **all thirteen are grep-confirmed absent from v5 and from
+> `findings-ranking.md`.**
+>
+> *Revision notice, night 15, 2026-12-27. Nothing was promoted. Nothing was sent to the owner. The two
+> `OWNER-READY` rows were not re-run and are unchanged. Regulatory status is perishable from 2026-12-28.*
+
 > ## Why v5 exists, in one paragraph, before anything else
 >
 > **`protocol-v4` dates from 2026-06-25. It is still the headline document anyone reads, and this lane has
