@@ -1,0 +1,158 @@
+==============================================================================================
+Sim 43 — surfaceome branch split (24 Ewing vs 3 CIC-DUX4, DepMap 24Q4 EXPRESSION)
+==============================================================================================
+
+Inputs — sha256 computed in THIS session from the bytes on disk (ADR-0027); no
+checksum was copied from any landing page.
+  Model.csv  bytes=645696  sha256=b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa
+  OmicsExpressionProteinCodingGenesTPMLogp1.csv  bytes=506628654  sha256=2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56
+
+Model.csv rows=2105  (the LABELLING resource and field, named per ADR-0032:
+  DepMap 24Q4 Public `Model.csv`, column `OncotreeSubtype`)
+  labelled `Ewing Sarcoma`   : 51
+  labelled `CIC-DUX4 Sarcoma`: 3
+
+Reading the expression header to resolve gene column names (DepMap writes
+`SYMBOL (ENTREZ)`), then re-reading ONLY the resolved columns.
+  panel genes resolved: 35/35
+  expression rows (cell lines with expression): 1673
+
+ADR-0031 — the ASSAY is named, and the cohort is whatever survives the join:
+  Ewing     : 51 labelled -> 24 in the 24Q4 EXPRESSION matrix
+  CIC-DUX4  : 3 labelled -> 3 in the 24Q4 EXPRESSION matrix
+  CRISPR    : NOT READ. No expression-to-CRISPR join is made anywhere in this run, so
+              ADR-0031's `n_both` requirement is satisfied VACUOUSLY (n_both is not
+              defined because there is no join). The standing constraint is unchanged:
+              Sim 40 found 24 expression / 27 CRISPR / 17 BOTH on the Ewing branch and
+              `n = 0` CIC-DUX4 lines in the CRISPR matrix (`L-D1-CRISPR-N0`).
+  CIC-DUX4 lines, named individually (ADR-0029): ['TE441T', 'NCCCDS1X1C1', 'NCCCDS1X3C1']
+
+----------------------------------------------------------------------------------------------
+K-43-A0 — ADEQUACY GATE, EVALUATED FIRST
+----------------------------------------------------------------------------------------------
+  lineage control ETV4   delta = +9.2095 (require > 0, Sims 40/41)
+  lineage control NKX2-2 delta = -5.1811 (require < 0, Sims 40/41)
+  ewing_n_is_24                      PASS
+  cic_n_is_3                         PASS
+  cic_lines_as_expected              PASS
+  decision_critical_genes_present    PASS
+  lineage_ETV4_delta_positive        PASS
+  lineage_NKX2-2_delta_negative      PASS
+  => K-43-A0 PASSES
+
+----------------------------------------------------------------------------------------------
+PANEL: gd2_biosynthesis
+----------------------------------------------------------------------------------------------
+  gene          EwMed    EwMin    EwMax   CICmed    delta  <med  expr  ABSENT   CIC values individually
+  ST8SIA1      0.3276   0.0000   2.3477   0.0144  -0.3132   3/3     N     YES   0.0286 / 0.0000 / 0.0144
+  B4GALNT1     3.6443   1.1243   5.3561   2.5336  -1.1107   2/3     Y      no   4.9672 / 1.8237 / 2.5336
+  B3GALT4      0.6276   0.0566   2.8758   0.9928  +0.3652   0/3     N      no   0.9928 / 0.8718 / 1.2449
+  ST3GAL5      3.7519   1.8875   4.6949   2.9336  -0.8183   3/3     Y      no   2.9336 / 2.3561 / 3.2311
+
+----------------------------------------------------------------------------------------------
+PANEL: activating_ligands
+----------------------------------------------------------------------------------------------
+  gene          EwMed    EwMin    EwMax   CICmed    delta  <med  expr  ABSENT   CIC values individually
+  ULBP1        2.4390   0.1375   3.7104   1.3161  -1.1228   3/3     Y      no   0.2141 / 1.4751 / 1.3161
+  ULBP2        1.5969   0.0000   2.7592   2.6369  +1.0400   0/3     Y      no   3.3320 / 2.0976 / 2.6369
+  ULBP3        1.1470   0.0000   2.1473   3.1094  +1.9624   0/3     Y      no   3.1094 / 2.6485 / 3.2750
+  MICA         4.7857   2.2660   5.8887   4.6112  -0.1746   2/3     Y      no   5.2585 / 4.6112 / 4.1334
+  MICB         3.4092   0.0566   5.1326   4.7148  +1.3056   0/3     Y      no   6.0132 / 4.5765 / 4.7148
+  PVR          4.0036   3.0268   5.2380   3.1811  -0.8225   3/3     Y      no   3.4515 / 3.1811 / 3.0704
+  NECTIN2      4.7906   3.5838   6.2083   6.2428  +1.4522   0/3     Y      no   6.8489 / 6.2428 / 6.0961
+
+----------------------------------------------------------------------------------------------
+PANEL: surface_targets
+----------------------------------------------------------------------------------------------
+  gene          EwMed    EwMin    EwMax   CICmed    delta  <med  expr  ABSENT   CIC values individually
+  CD276        4.7832   3.7856   5.6628   7.3598  +2.5767   0/3     Y      no   7.8779 / 6.2730 / 7.3598
+  STEAP1       7.4933   4.3561   8.8161   0.1110  -7.3823   3/3     N     YES   0.4330 / 0.1110 / 0.0841
+  PRAME        5.5519   0.0566   8.4122   6.4484  +0.8965   1/3     Y      no   3.0618 / 7.0178 / 6.4484
+  ENPP1        3.2045   0.0566   5.6011   0.2750  -2.9295   3/3     N     YES   0.2750 / 0.9030 / 0.0704
+  IL1RAP       5.6509   1.6960   7.4151   0.4854  -5.1654   3/3     N     YES   0.4854 / 1.4330 / 0.2510
+  MCAM         3.7614   1.6554   5.5211   2.7570  -1.0044   2/3     Y      no   6.7104 / 2.7570 / 1.7004
+  EPHA2        3.1863   0.7137   5.7887   4.2288  +1.0425   0/3     Y      no   6.5679 / 4.2288 / 3.2311
+  L1CAM        2.2614   0.1890   5.7325   5.1510  +2.8895   0/3     Y      no   5.1510 / 4.3262 / 5.6868
+
+----------------------------------------------------------------------------------------------
+PANEL: class_i_context
+----------------------------------------------------------------------------------------------
+  gene          EwMed    EwMin    EwMax   CICmed    delta  <med  expr  ABSENT   CIC values individually
+  HLA-A        7.8100   5.5534  10.0745   2.7613  -5.0487   3/3     Y      no   2.7613 / 2.9279 / 2.1440
+  HLA-B        4.5463   0.3561  10.5339   2.7824  -1.7639   3/3     Y      no   3.3190 / 2.0670 / 2.7824
+  HLA-C        4.8159   2.7506  10.3826   0.2987  -4.5173   3/3     N     YES   2.5033 / 0.2016 / 0.2987
+  B2M         10.6007   9.4252  12.8378   8.5781  -2.0227   3/3     Y      no   8.3930 / 8.5781 / 9.8791
+  HLA-E        4.9794   3.3896   7.3129   6.1125  +1.1331   0/3     Y      no   6.0659 / 6.1125 / 6.4033
+  TAP1         3.4502   0.5656   6.4506   2.5084  -0.9418   3/3     Y      no   2.5084 / 0.9782 / 3.1010
+  NLRC5        0.8196   0.0566   4.7613   1.2928  +0.4732   1/3     Y      no   1.4594 / 0.4330 / 1.2928
+
+----------------------------------------------------------------------------------------------
+PANEL: housekeeping_control
+----------------------------------------------------------------------------------------------
+  gene          EwMed    EwMin    EwMax   CICmed    delta  <med  expr  ABSENT   CIC values individually
+  ACTB        11.0635  10.2994  11.7538  11.1026  +0.0391   1/3     Y      no   11.1026 / 10.5085 / 11.2207
+  GAPDH       11.9634  11.0649  13.3214  11.5046  -0.4588   2/3     Y      no   12.0847 / 11.3317 / 11.5046
+  TBP          4.0157   3.2795   5.1723   4.0635  +0.0478   1/3     Y      no   5.1214 / 3.7060 / 4.0635
+  RPL13A      11.6409  10.5942  12.1753  12.3885  +0.7476   1/3     Y      no   11.3747 / 12.7639 / 12.3885
+  PPIA        12.0789  11.0351  12.8936  11.7803  -0.2985   2/3     Y      no   11.6450 / 11.7803 / 12.1327
+
+----------------------------------------------------------------------------------------------
+PANEL: lineage_control
+----------------------------------------------------------------------------------------------
+  gene          EwMed    EwMin    EwMax   CICmed    delta  <med  expr  ABSENT   CIC values individually
+  ETV4         0.1375   0.0000   2.3363   9.3470  +9.2095   0/3     Y      no   10.1365 / 9.3470 / 9.1352
+  NKX2-2       5.1811   0.0144   7.2224   0.0000  -5.1811   3/3     N     YES   0.1243 / 0.0000 / 0.0000
+  CD99        10.0788   8.8390  11.3032   8.3320  -1.7468   3/3     Y      no   9.8622 / 8.3320 / 8.0180
+  DUX4         0.0000   0.0000   0.1890   0.0841  +0.0841   0/3     N      no   0.0841 / 0.1635 / 0.0144
+
+----------------------------------------------------------------------------------------------
+K-43-D1 — HOUSEKEEPING / DEPTH CONTROL (evaluated before any biological verdict)
+----------------------------------------------------------------------------------------------
+  housekeeping genes meeting the BRANCH-ABSENCE bar: 0/5 []
+  => K-43-D1 does NOT fire
+
+----------------------------------------------------------------------------------------------
+K-43-B1 — THE GD2 GATE  (decides `L-V4-GDT-GD2`; bounds CLIN-3 and the GD2 arm of CLIN-5)
+----------------------------------------------------------------------------------------------
+  ST8SIA1    CIC = 0.0286 / 0.0000 / 0.0144  (median 0.0144, Ewing median 0.3276, delta -0.3132) branch-absent=True
+  B4GALNT1   CIC = 4.9672 / 1.8237 / 2.5336  (median 2.5336, Ewing median 3.6443, delta -1.1107) branch-absent=False
+  B3GALT4    CIC = 0.9928 / 0.8718 / 1.2449  (the CONSUMING enzyme: HIGH here LOWERS surface GD2) delta +0.3652
+  => K-43-B1 does NOT fire
+
+----------------------------------------------------------------------------------------------
+K-43-C1 — THE ACTIVATING-LIGAND GATE  (decides CLIN-1, V4's top-ranked route)
+----------------------------------------------------------------------------------------------
+  PANEL statistic (median of the 7 per-gene CIC medians) = 3.1811 (expressed bar 1.0)
+  genes individually meeting the BRANCH-ABSENCE bar: 0/7 []
+  require BOTH panel < 1.0 AND >= 5/7 branch-absent for K-43-C1 to fire
+  => K-43-C1 does NOT fire
+
+----------------------------------------------------------------------------------------------
+K-43-E1 — SPECIFICITY, on an ABSOLUTE threshold (never on the comparator's max/min)
+----------------------------------------------------------------------------------------------
+  ST8SIA1    Ewing lines below the expressed bar: 18/24  (Ewing median 0.3276)  => FIRES — low across ROUND-CELL SARCOMA GENERALLY, NOT a branch difference
+  STEAP1     Ewing lines below the expressed bar:  0/24  (Ewing median 7.4933)  => does not fire — the branch-absence call is informative
+  ENPP1      Ewing lines below the expressed bar:  1/24  (Ewing median 3.2045)  => does not fire — the branch-absence call is informative
+  IL1RAP     Ewing lines below the expressed bar:  0/24  (Ewing median 5.6509)  => does not fire — the branch-absence call is informative
+  HLA-C      Ewing lines below the expressed bar:  0/24  (Ewing median 4.8159)  => does not fire — the branch-absence call is informative
+
+----------------------------------------------------------------------------------------------
+K-43-F1 — CLASS-I THRESHOLD CONTEXT.  *** REPORTED, NOT A LEAD.  NO CRITERION FIRES.
+    This arm adds NO night to `L-D1-MHCI` (0.90, CORROBORATED on nights 5 and 10) and
+    must never be quoted as one: it is the same resource family, read for context. ***
+----------------------------------------------------------------------------------------------
+  class-I panel statistic (median of per-gene CIC medians) = 2.7613   Ewing = 4.8159
+
+==============================================================================================
+VERDICT SUMMARY (criteria as declared; nothing re-cut)
+==============================================================================================
+  K-43-A0 adequacy        : PASS
+  K-43-D1 housekeeping    : does NOT fire (0/5)
+  K-43-B1 GD2 gate        : does NOT fire
+  K-43-C1 ligand gate     : does NOT fire
+  K-43-E1 specificity     : FIRES on >=1 gene
+  K-43-F1 class-I context : not a criterion, reported only
+
+  Transcript is not protein, not surface density, and not sensitivity. GD2 is a
+  glycolipid and was not measured. n = 3 is a DIRECTION. NOT a treatment
+  recommendation and not about any individual (SCOPE.md).

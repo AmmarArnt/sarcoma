@@ -1,0 +1,57 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	sarcoma
+Ewing sarcoma
+rhabdomyosarcoma	0.947	273	311
+oncology_detection_superclinical	Gene_or_gene_product	ST8SIA1
+B4GALNT1
+B3GALT4
+ST3GAL5
+ULBP1
+ULBP2
+ULBP3	0.902	0	50
+oncology_detection_superclinical	Gene_or_gene_product	NECTIN2	0.336	65	72
+oncology_detection_superclinical	Gene_or_gene_product	STEAP1
+PRAME
+ENPP1
+IL1RAP
+MCAM
+EPHA2
+L1CAM
+HLA-A
+HLA-B
+HLA-C
+B2M
+HLA-E
+TAP1
+NLRC5
+ACTB
+GAPDH
+TBP
+RPL13A	0.850	79	182
+oncology_detection_superclinical	Organism	PPIA
+ETV4	0.724	183	192
+oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.931	193	197
+oncology_detection_superclinical	Gene_or_gene_product	2
+CD99
+DUX4
+NKG2D
+DNAM-1
+NKG2A	0.931	198	228
+oncology_detection_superclinical	Organism	TIGIT	0.464	229	234
+oncology_detection_superclinical	Simple_chemical	dinutuximab beta
+monalizumab	0.796	235	263
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma
+Ewing sarcoma
+rhabdomyosarcoma	0.886	264	311
+oncology_detection_superclinical	Simple_chemical	GD2 ganglioside	0.932	312	327
+anatomy_detection_electramed	Anatomy	276	0.507	75	78
+anatomy_detection_electramed	Anatomy	1CAM	0.645	117	121
+anatomy_detection_electramed	Anatomy	4
+NKX2-2
+CD99
+DUX4
+NKG2D	0.746	191	215
+anatomy_detection_electramed	Anatomy	CIC-DUX4 sarcoma
+Ewing sarcoma
+rhabdomyosarcoma
+GD2 ganglioside	0.860	264	327
