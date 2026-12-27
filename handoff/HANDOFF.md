@@ -114,6 +114,12 @@ first and **passes**; housekeeping control **0/5**; lineage controls reproduce S
   received) with an adequacy gate of `n_both ≥ 8`. **The gate FAILED at `n_both` = 6 and the bar was NOT
   lowered.** One raw datum is in the log and **binds nothing**: `TE-441-T` `LN_IC50` +4.2259, `AUC`
   0.9767. **Do not read it in either direction.**
+- **Addendum 3, also pre-registered, DID execute, and it answered the §4 headline's own criterion.** The
+  DepMap filtered fusion table (`OmicsFusionFiltered.csv`, 11,409,659 B, sha256 `4c697522…` computed from
+  the bytes received this session) records **`ACH-000772` → `CIC--DUX4`, JR 9, SF 20** → **outcome (a),
+  the label conflict discharges in DepMap's favour — inside DepMap's own data.** **And the same table has
+  NO CIC call for `ACH-002795`, a published CIC-DUX4 line.** Full reading rules in **§4a**; they matter
+  more than the verdict.
 
 **V1 lane — `v1-summary-v6-addendum-n16.md`, 1,122 lines, 10 sections, written incrementally.**
 `v1-summary-v6.md` is **untouched** and remains the baseline. **No specialist was re-run.** It traced the
@@ -163,15 +169,52 @@ of the three with ANY third-party data at all** (`CVCL_YL54` and `CVCL_YL55` are
 **DepMap and Wikidata only**). **So every route out of DepMap for this branch runs through the one line
 whose membership of the branch is in question.**
 
-**⚠ UNRESOLVED, and deliberately not resolved by assertion. Do NOT write that `TE441T` is a CIC-DUX4 line
-and do NOT write that it is not.** **Pre-stated discharge criterion: the DepMap fusion-call table** — if
-it records a CIC::DUX4 call for `ACH-000772` the conflict discharges in DepMap's favour; if it records
-none, the doubt hardens. **It is the cheapest open item in the lane and night 17 should do it first after
-the `.claude/` copy.** Also **not searched**: the ATCC `CRL-7767` product record, the Cell Model Passport
-publication links, the DepMap portal provenance notes.
-
 **It does NOT weaken `CCNE1`'s complete separation** — `TE441T` is the *highest* of the three there. What
 it bounds is the **`RB1` leg**, which `TE441T` alone carries, and that leg was already weak on its merits.
+
+#### 4a. ⚠ The discharge criterion was **PRE-REGISTERED and then EXECUTED the same night** — outcome (a)
+
+The criterion was written into the register row and the script docstring **before** the table was read,
+quoted here verbatim: *"if the DepMap fusion-call table records a CIC::DUX4 fusion call for `ACH-000772`,
+the conflict DISCHARGES IN DEPMAP'S FAVOUR; if it records none, the doubt HARDENS."* `K-41-F0` adequacy
+gate evaluated first and **PASSED** (target present, 247 call rows; 6 CIC-involving rows across 5 models
+in the file, so a negative would have been interpretable). Then `K-41-F1`:
+
+**`OmicsFusionFiltered.csv`, DepMap 24Q4 Public, 11,409,659 B, sha256
+`4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6` computed from the bytes received this
+session, records `ACH-000772` → `CIC--DUX4`, JunctionReadCount 9, SpanningFragCount 20, FFPM 0.5429.**
+**Outcome (a): DISCHARGES IN DEPMAP'S FAVOUR.**
+
+Per line (ADR-0029): `TE441T` 247 calls / **`CIC--DUX4`** · `NCCCDS1X1C1` 9 calls / **NONE** ·
+`NCCCDS1X3C1` 10 calls / **`CIC--DUX4`**.
+
+**Read it exactly this way and no further.**
+
+- ✅ DepMap's label for `ACH-000772` **has junction-level support in DepMap's own molecular data** and is
+  not a bare annotation. That is what the criterion asked.
+- ⚠ **"Discharged" is NOT "resolved".** It is a lookup **inside the disputed resource**, so it is **not
+  independent of DepMap**. Cellosaurus still labels `CVCL_1754` **Rhabdomyosarcoma** and **has not been
+  shown wrong**. **The permitted sentence is: "the 3 lines DepMap 24Q4 `Model.csv` labels `CIC-DUX4
+  Sarcoma`, one of which Cellosaurus labels Rhabdomyosarcoma under the same RRID, and for which DepMap's
+  own fusion table carries a `CIC--DUX4` junction call."**
+- ⚠ **STILL NOT SEARCHED** (ADR-0026): the ATCC `CRL-7767` product record, the Cell Model Passport
+  publication links, the DepMap portal's own provenance notes. **Night 17 keeps them.**
+
+**⚠⚠ THE BY-PRODUCT IS MORE USEFUL THAN THE RESULT, and it is the thing to carry forward.** The same
+table has **no CIC-involving call at all** for `ACH-002795` / `NCC-CDS1-X1-C1` — **the line PMID 31898195
+independently reports as a patient-derived CIC-DUX4 line** — with **9** total call rows against
+`TE441T`'s **247**. So a filtered short-read fusion table **demonstrably misses a real CIC::DUX4 junction
+inside this very branch**, exactly as **PMID 24950227** predicts. **Read a positive fusion call as support
+and an ABSENT one as very nearly nothing, and NEVER run this criterion in reverse to cast doubt on a
+line's label.** It also **reverses §4's asymmetry**: the line whose *label* was in question is the one with
+junction support, and the two lines with clean published provenance are the ones the table covers thinly
+or not at all. **And the same caller limitation is why the index phenotype's own fusion-negative report is
+weak evidence of fusion absence** (`CASE-BASELINE.md` §2) — this is that argument, demonstrated on data
+rather than cited.
+
+**ADR-0032 is NOT withdrawn.** Its rule is what found the conflict; what changed is the worked example's
+ending. Written up in `sims/41-*/RESULTS.md` §7c, `MANIFEST.md` §2b, the ADR's own addendum, register row
+`L-METHOD-LABEL-DISCHARGE`, and Group R.
 
 ### 5. V2 — the first examination, and what it found
 
@@ -234,9 +277,11 @@ night 17.
 
 1. **Apply `handoff/pending-claude-dir-n16/` (§1). Three file copies, then delete BOTH pending
    directories.**
-2. **Query the DepMap fusion-call table for `ACH-000772`.** It is the **pre-stated discharge criterion**
-   for the night's headline finding, it is one lookup, and it is **the cheapest open item in the lane**.
-   Resolve it in either direction and ADR-0032's worked example gets an ending.
+2. ~~**Query the DepMap fusion-call table for `ACH-000772`.**~~ **DONE on night 16 — §4a. Outcome (a),
+   discharged in DepMap's favour, NOT resolved.** What remains of it, and it is small: the **ATCC
+   `CRL-7767` product record** and the **DepMap portal's provenance notes**, which are the only routes
+   left that are *independent of DepMap's own data*. Low priority — the question is now discharged, not
+   open. **Do NOT re-run the fusion lookup; it is spent.**
 3. **`IB120`** — the fourth CIC-DUX4 line, in neither DepMap nor Cell Model Passport. **Find out what
    data exists for it.** It is the only route out of the `n = 3` problem that surfaced tonight, and
    nobody has looked.
@@ -263,7 +308,11 @@ night 17.
 - **Do not quote `CDK6`-at-the-floor as a branch difference**, and do not quote **`RB1`-lower** without
   saying one of three lines carries it and that it is the contested line.
 - **Do not infer any CDK4/6i direction from `CCND2`.** PMID 38438376 names `CCND1`.
-- **Do not write that `TE441T` is a CIC-DUX4 line, and do not write that it is not.**
+- **Do not write that `TE441T` is a CIC-DUX4 line, and do not write that it is not** — §4a discharged the
+  conflict **in DepMap's favour inside DepMap's own data**, which is support for the label, **not a
+  resolution of the disagreement**. Use the permitted sentence in §4a.
+- **Do not read an ABSENT fusion call as evidence a line lacks the fusion** — demonstrated false negative
+  in §4a — and **do not run the §4a criterion in reverse** against `ACH-002795` or any other line.
 - **Do not read `TE-441-T`'s palbociclib `LN_IC50` in either direction.** Its gate failed.
 - **Do not count the orchestrator's and the V1 lane's Cell Model Passport queries as two nights.**
 - **Do not quote the superseded blended 0.60** for `L-V1-CDK-BRANCH-RESISTANCE`; read the two split rows.
@@ -288,8 +337,10 @@ the complete 1,984-model list), **figshare** article `27993248` (**73 files, non
 prism/drug/gdsc/ctrp), **Europe PMC full text**, **GDSC2 bulk release 8.5**. **Checksums:** DepMap
 `Model.csv` and the expression matrix **recomputed in session and matching `sims/14` and `sims/40`
 exactly — a FOURTH independent recomputation across four nights**; GDSC2 sha256
-`f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560` **computed from the bytes received,
-never copied from a landing page** (ADR-0027). **Named BLOCKS:** `cancerrxgene.org/api` **HTTP 410** ·
+`f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560` and DepMap
+`OmicsFusionFiltered.csv` sha256 `4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6`
+(11,409,659 B, figshare file 51065693), **both computed from the bytes received, never copied from a
+landing page** (ADR-0027). **Named BLOCKS:** `cancerrxgene.org/api` **HTTP 410** ·
 **PharmacoDB** *"Under Maintenance"* · **BioGRID ORCS** 401/403/JS · Cell Model Passport pagination
 **HTTP 500 on page 4** (enumeration declared UNSATURATED and **discarded**) · DepMap **PRISM/CTRP** absent
 from the 24Q4 Public bundle. **Grounding:** `openmed_ner.py --check` **exit 0**; Sim 41 grounding exit 0
@@ -310,8 +361,11 @@ evidence tier and **remove confidence rather than adding any**. The one hypothes
 its therapeutic half **went DOWN** (`L-V1-CDK-RESIST-DIR` 0.45 → 0.40) with **a falsifier that has now
 been unrunnable two nights running**. The CDK2/CDK9 displacement is a **re-order inside a demoted leg** —
 both nodes aim at the **cycling bulk chemotherapy has already cleared twice**, not the persister
-reservoir. The only unambiguously additive find is **`IB120`, a fourth CIC-DUX4 line**, and **nobody has
-looked at what data exists for it.** Carol applies the multi-night bar and is the only route to the owner.
+reservoir. The two unambiguously additive finds are both **by-products**: **`IB120`, a fourth CIC-DUX4
+line** that **nobody has looked at**, and **a demonstrated false negative in DepMap's filtered fusion
+table on a published CIC-DUX4 line** (§4a), which tells every future night how to read an absent fusion
+call — including the index phenotype's own. Carol applies the multi-night bar and is the only route to the
+owner.
 
 ---
 
