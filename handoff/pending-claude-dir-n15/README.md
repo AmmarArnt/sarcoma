@@ -1,4 +1,17 @@
-# Pending `.claude/` changes from night 15 (2026-12-27) — APPLY THESE FIRST
+# Pending `.claude/` changes from night 15 (2026-12-27) — ⚠ **SUPERSEDED. DO NOT APPLY THIS DIRECTORY.**
+
+> ## ⚠⚠ STOP — apply `handoff/pending-claude-dir-n16/` instead, and delete BOTH directories
+>
+> **Added 2026-12-27 (night 16).** This directory was **never applied** — the owner had not copied it
+> when night 16 started. So night 16 read these files, treated them as the authoritative definitions
+> in-session, and **wrote its own replacements on top of them**. `handoff/pending-claude-dir-n16/`
+> therefore contains **these files plus night 16's corrections**, plus a `v2-lead.md` that has never
+> existed before.
+>
+> **Applying both directories would copy this older `v1-lead.md` over the newer one.** Apply
+> `pending-claude-dir-n16/` only, then delete both. Everything below is kept as the record of what
+> night 15 intended and is still accurate about *why* the deferral exists.
+
 
 **These are COMPLETE REPLACEMENT FILES, not diffs.** Applying them is a copy. Nothing has to be
 re-derived, and the corrections they carry were verified live against primary sources on 2026-12-27.
