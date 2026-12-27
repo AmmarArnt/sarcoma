@@ -79,10 +79,23 @@ owner was away, and a prompt would have stalled the night.
 | **`v2-lead.md`** | `.claude/agents/v2-lead.md` | **The substantial one, and this file had NEVER been corrected.** A **false, person-directed** framing removed (*"alkylator-based treatment (ifosfamide) is imminent"* — it was **administered**, with a complete radiographic response; night 14's audit found it and it **survived two more runs** because only `v1-lead` and `v3-lead` were edited then), plus eleven additions: the `SCOPE.md`-first block, the standing mandate, `leads-register`/`protocol-v5` as required reading, the full ADR-0029/0030/0031/**0032**/0026/0025 method-discipline block, the Era-A citation warning with the new defect class, **an mRNA gate that no longer deadlocks a single-lane nightly pass**, the real Era-B ROS tension, the V1 cross-vector collision, `UNEXAMINED` vs `UNSUPPORTED`, and mandatory incremental writing |
 | `v1-lead.md` | `.claude/agents/v1-lead.md` | the n15 file **plus** ADR-0032 **plus** the Sim 41 correction (two of night 15's four CDK expression facts do **not** hold as branch claims) |
 | `v3-lead.md` | `.claude/agents/v3-lead.md` | **carried forward UNCHANGED** — V3 was not a lane tonight; it is here only so one directory is applied instead of two |
+| **`skills/sarcoma-vector-context-SKILL.md`** · **`skills/sarcoma-orchestrator-intake-SKILL.md`** · **`skills/sarcoma-output-schema-SKILL.md`** | the matching `.claude/skills/*/SKILL.md` | **⚠ ADDED LATE, after the V2 lane reported — a citation misattribution in files EVERY agent loads, on five lines across three files.** All three attributed mouse-melanoma-**metastasis** to **Sayin 2014**. **Both identifiers read live: Sayin 2014 is PMID 24477002, LUNG CANCER PROGRESSION; the melanoma paper is Le Gal 2015, PMID 26446958.** Two real papers conflated into one, on a harm signal the V2 lead is **required** to address |
+| **`skills/sarcoma-chemo-interactions-SKILL.md`** | `.claude/skills/sarcoma-chemo-interactions/SKILL.md` | **A new interaction class 9: the checklist had NO axis for the exposure-LOWERING direction.** Adds intestinal **OATP1A2/OATP2B1** uptake inhibition (anchor **PMID 43009441** — green tea extract halved pazopanib exposure in humans) and **direct chemical reactivity**, with the absorption-specific bound and the **oral-etoposide counter-example (PMID 39713774)** that V2 reported against itself |
+
+**Seven files, not three.** All four skill copies were made with `cp` from the live files and then patched
+surgically — **a diff against the files on disk shows 1 / 2 / 2 changed lines and one 25-line insertion,
+and nothing else.** Nothing was retyped.
 
 ⚠ **Two deliberate gaps, named rather than hidden: `v4-lead.md` and `mrna-vaccine-lead.md` have NEVER
 been audited** against ADR-0029/0031/0032 the way `v1-lead` and `v3-lead` have. V4 was a lane on night 15
 and produced ten citation defects and `CONFLICT-1` without any definition change being proposed.
+
+⚠⚠ **AND ONE OWNER DECISION NO FILE IN THAT DIRECTORY CAN SUBSTITUTE FOR.** `mrna-vaccine-lead` has gone
+**three runs undispatched** and V2's definition **gates V2 on its output**, so followed literally
+`scripts/dispatch.py gate` exits 2 and **V2 can never run.** Tonight's waiver is written into the
+replacement `v2-lead.md` so no future night improvises it — **but a waiver is a workaround. Whether
+`mrna-vaccine-lead` should be dispatched, retired, or folded into V2/V4 is a DISPATCH decision and it is
+the owner's.** The V2 lane raised it; this lane cannot answer it.
 
 ### 2. What ran, and what each produced
 
