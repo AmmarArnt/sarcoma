@@ -1,5 +1,23 @@
 # V1 (Rate Limiting) — Addendum to `v1-summary-v6.md`, night 16 (2026-12-27)
 
+**Summary:** Works the two threads night 15 left open in Vector 1 — (a) the **consequences** of withdrawing
+*"CDK4 is driver-robust"*, listing every claim in this repository still resting on the withdrawn framing
+and writing out the corrected sentence for each Era-B file; (b) the **`n = 0` CIC-branch CRISPR
+constraint**, by actually searching the four sources night 15 named as unsearched; plus a focused citation
+pass that **resolves the standing berberine `[VERIFY]`** and **discharges the register's "resolve the
+Minnelide identity first" assignment**. **Deliberately excludes:** any individual's regimen, any dose a
+reader could execute, any start / stop / delay / substitute / sequence or timing instruction, any claim
+that V1 can address the driver lesion (it cannot — §7.4), any re-run of the Food / Supplement /
+Bioavailability specialist tier (current, not re-run), and any re-run or re-cut of Sim 40 or Sim 41.
+
+**Confidence: medium overall, and unevenly distributed — read the per-item numbers, not this line.**
+**High (0.95–0.99)** for the two set-membership results, which have no estimator and no threshold: the
+Project Score `0 of 3` and the citation/identity resolutions, all from primary sources read live tonight.
+**Medium (0.6–0.8)** for the branch-signature *observation* and for the ranking re-order, which rest on
+expression data at `n = 3` with one line's subtype label contested. **Low (≈0.4)** for the
+resistance-*direction* inference, whose own pre-registered falsifier **has now been unrunnable for two
+consecutive nights** — the single most important caveat in this file.
+
 > **Research simulation / hypothesis generation only. NOT medical advice, NOT a diagnosis, NOT a
 > testing or treatment recommendation.** The unit of analysis is a **disease phenotype, not a person**
 > (`SCOPE.md`, normative). Nothing here assesses any individual's concurrent regimen, produces dosing,
@@ -33,7 +51,14 @@ retro-edited (ADR-0025 §1): defects found tonight are **recorded here**, not fi
 
 | v6 content | Status after night 16 | Section |
 |---|---|---|
-| *(to be filled as each thread lands — this table is written last within each thread, never at the end of the night)* | | |
+| §1.2 / FH-1 — *"`CDK6` is at the assay floor in all three CIC-DUX4 lines"* as a **branch** difference | **WITHDRAWN as a branch claim.** `CDK6`'s **Ewing median (0.2985) is itself below the expressed bar** — the statement describes round-cell sarcoma generally. **Recorded, not fixed in v6** | §4.2 |
+| §1.2 / FH-1 — *"`RB1` is lower"* | **WEAKENED to a median statement one line carries as an extreme** — and that line is TE441T, whose label is contested | §4.2, §2.6 |
+| §1.2 / FH-1 — `CCNE1` and `CCND2` above the Ewing maximum | **CONSOLIDATED** — complete separation on both, housekeeping 0/5 | §4.2 |
+| §7 — CDK4/6i as V1's cell-cycle entry | **DEMOTED below CDK2/CDK9** on Directness, tier and named-disease feasibility. **A ranking change, not a kill** | §4.4 |
+| §4.5 / §7 — the Minnelide *"safe in clinical trials"* vs *"serious toxicity"* **tension**, `[VERIFY]` | **RESOLVED by a live primary read** (PMID 38169017): the two were never in conflict. `[VERIFY]` **cleared** | §4.3 |
+| §5 — berberine *"oral bioavailability ~1%"*, `[VERIFY]` | **RESOLVED and corrected: 0.68% in RATS** (PMID 21637946). The rounded human-sounding form is **retired as written** | §3.1 |
+| §1.2 — `L-D1-CRISPR-N0` recorded with four sources *"not searched"* | **Three of the four now SEARCHED** (Project Score, GEO, bioRxiv); **the fourth (BioGRID ORCS) is BLOCKED.** `n = 0` confirmed on a **second independent resource** | §2 |
+| **Nothing in the dietary / supplement / bioavailability track** | **UNCHANGED — no specialist re-run, all three files current** | — |
 
 **What in `v1-summary-v6.md` still stands, unchanged:** the thirteen-defect citation record; the live
 F-bands (CDK4/6i **F2**, BETi **F4 / R5-not-R1**, BTX-A51 **F3**); the thymoquinone CYP2C9-not-CYP3A4
@@ -483,18 +508,615 @@ So the summary line is off by two days against its own specialist file. **A tran
 file, not a V1 defect, not a thirteen-class defect, and not worth a register row** — logged here only so it
 is not re-discovered as something larger.
 
-## 4. Ranked candidates (V1, after night 16)
+## 4. Ranked candidates — what moved in V1's clinical / experimental track
 
-`IN PROGRESS`
+**Nothing in the dietary and supplement track moved tonight; no specialist was re-run and those files are
+current.** What moved is **leg C**, the cell-cycle leg, and one adjacent node.
+
+### 4.1 PMID 42972022 re-read live — what it actually shows, and what it does not
+
+*Commun Med (Lond)* **2026 Oct 7;6(1):572**, doi `10.1038/s43856-026-01956-1`, **PMCID PMC13728178**.
+Odom-Lewis Q, …, Schaefer IM. Brigham and Women's / Dana-Farber / Broad. **Abstract read in full, live,
+2026-12-27 — not taken from the register's summary.**
+
+**Design, as stated:** patient-derived **cell lines and matching xenograft models** established from
+tumours harbouring **CIC::DUX4 *and* CIC::NUTM1** fusions; xenograft studies in **7-week-old female NSG
+mice**; CDK2 inhibition alone and with CDK9 inhibition, assessed by *"molecular, functional, and
+transcriptomic analyses in vitro and in vivo."*
+
+**What it shows:** CIC-rearranged sarcoma **depends on MYC** and is **vulnerable to CDK2 inhibition**; the
+CDK2 inhibitor **tagtociclib** suppresses MYC-regulated gene expression, inhibits proliferation and reduces
+tumour growth; **CDK2 + CDK9 co-inhibition is synergistic**, further suppressing MYC-driven transcription,
+enhancing apoptotic death and improving tumour control. The authors note *"previous studies have identified
+molecular dependence on CDK2"* — **so CDK2 in this disease is not original to this paper.**
+
+**What it does NOT show — stated because the ranking must not borrow from it:**
+
+- **No n anywhere in the abstract.** How many patient-derived lines, how many mice per arm, and how many
+  independent tumours — **not stated**. Full text not retrieved tonight. **Any "n = …" for this paper would
+  be invented; none is given.**
+- **No head-to-head against CDK4/6 inhibition.** The claim that CDK2/CDK9 beats CDK4 in this disease is
+  **not** in the paper; it is an inference from Directness and tier, made here, and labelled as such.
+- **The CDK9 inhibitor is not named** in the abstract.
+- **NSG mice are immunodeficient**, so the result says nothing about immune contribution and **cannot be
+  carried into the V3→V4 bridge** in either direction.
+- It is **one group, one paper, abstract-level**. Not independently replicated.
+
+**Driver applicability — and this is the most useful thing in the whole thread.** The models are
+**CIC-fusion-POSITIVE**, so under `CASE-BASELINE.md` §5a this is **CIC-class-direct evidence, discounted to
+the D1+D2 posterior (~0.42)** — **not fusion-agnostic.** And because it spans **CIC::DUX4 *and*
+CIC::NUTM1** it genuinely covers **both D1 and D2**, which very few results in this repository do.
+
+> **The symmetry worth seeing: V1's two cell-cycle candidates have OPPOSITE and COMPLEMENTARY driver
+> coverage, and neither covers the posterior.** CDK4's dependency evidence is **DepMap Ewing-proxy P1**
+> (`n = 0` CIC lines) — it speaks to the D4-ish, Ewing-like side. CDK2/CDK9's evidence is
+> **CIC-class-direct** (D1 + D2) — it speaks to the CIC side. **The driver is a coin flip (D1 0.311 ≈ D4
+> 0.306), so neither node is evidenced across the thing we cannot resolve.** That is a *structural*
+> statement about V1's cell-cycle leg, and it does not go away by picking a winner.
+
+### 4.2 Sim 41 folded in — the branch signature, with two of night 15's four legs corrected
+
+**Run by the coordinator, not by me; I did not re-run or re-cut any of it.** DepMap 24Q4 expression,
+estimator **`median`/`median`**, contrast = **arithmetic difference of medians on native `log2(TPM+1)`,
+no pseudocount and no fold change computed**, three CIC values given individually (ADR-0029). Adequacy gate
+**`K-41-A0` passed**; housekeeping **`K-41-D1` does not fire, 0/5**.
+
+| Leg | Night 15 said | Sim 41 says | Net |
+|---|---|---|---|
+| **`CCNE1`** | above the Ewing maximum | **confirmed, complete separation** — Ewing max **4.5466** vs CIC **4.9160 / 5.4002 / 5.8649** | **CONSOLIDATES** |
+| **`CCND2`** | above the Ewing maximum | **confirmed, complete separation** — Ewing max **4.8565** vs CIC **5.0605 / 7.3003 / 7.3907** | **CONSOLIDATES** — ⚠ but **unanchored to any published CDK4/6i biomarker in either direction**; PMID 38438376 names `CCND1`, **not** `CCND2`. **No resistance direction may be inferred from it, and no sensitivity direction either.** |
+| **`CDK6`** | *"at the assay floor in all three CIC-DUX4 lines"* | **WITHDRAWN AS A BRANCH CLAIM.** `CDK6`'s **Ewing median is 0.2985 — itself below the expressed bar of 1.0** — and 5 of 24 Ewing lines are at or below the detection floor. The statement describes **round-cell sarcoma generally, not the CIC branch.** | **DEAD as a branch difference.** ⚠ This is **the same defect class as night 15's own threshold disclosure EIGHTEEN** (`K-40-D1`): a branch-absence claim sited on a gene that does not clear the expressed bar in the **comparator** branch. **Night 15 recorded the rule and then violated it in the same night's prose.** Recorded, not fixed. |
+| **`RB1`** | *"lower"* | **WEAK.** Only **TE441T (1.9855)** is below the Ewing minimum (2.1408); the other two (**3.2555 / 3.3660**) sit **inside** the Ewing range, and 5 of 24 Ewing lines are at or below the highest CIC value. | **A median statement that ONE line carries as an extreme** — ⚠ **and that one line is TE441T, whose branch label is contested (§2.6).** The two findings compound. |
+| **`CDK4`, `CCND1`** *(new)* | — | **`CDK4` 3/3 below the Ewing median (−0.6083); `CCND1` 3/3 below (−1.3605).** | **NEW and it supports the direction** — the canonical cyclin-D1/CDK4 axis is **lower** on the CIC branch while cyclin E1 is above the Ewing maximum |
+| **`CDK2`, `CDK9`** *(new)* | — | **Branch-PRESENT but NOT branch-enriched.** `K-41-C1` does not fire, `K-41-C2` fires: both clear the expressed bar in all three CIC lines individually — but **`CDK2` is 3/3 BELOW the Ewing median (−0.9884**, CIC 4.7570 / 5.2098 / 5.5729) and **`CDK9` is essentially equal (−0.1250)**. | **"Branch-present, not branch-enriched."** ⚠ **There is NO selectivity argument for CDK2/CDK9 from expression.** Its case rests on the PDX paper, not on this data. And **it is still not a dependency claim**: `n = 0` CIC lines in the CRISPR matrix. |
+
+**The literature anchor, re-read before use.** **PMID 38438376**, *npj Breast Cancer* 2024, *"The search for
+CDK4/6 inhibitor biomarkers has been hampered by inappropriate proliferation assays"* — **a DepMap
+reanalysis**, which makes it methodologically close to our own data. Its stated biomarkers of
+palbociclib-**sensitive** cells are *"increased expression of **CCND1** and **RB1**, and reduced expression
+of **CCNE1** and **CDKN2A**."* Mapped onto the CIC branch:
+
+| Marker | Sensitivity direction (38438376) | CIC branch | Points |
+|---|---|---|---|
+| `CCND1` | **high** = sensitive | **3/3 below median** | **away from sensitivity** |
+| `RB1` | **high** = sensitive | **below median** (one line as an extreme) | **away** — weakly |
+| `CCNE1` | **low** = sensitive | **above the Ewing maximum** | **away** — strongly |
+| `CDKN2A` | **low** = sensitive | **2/3 below median** | **TOWARD sensitivity** |
+
+**Three of four point away; the fourth points toward, and it is stated rather than dropped.** **`SKP2` was
+not measured — recorded as a gap and NOT filled post hoc.**
+
+⚠ **The direction is CONTESTED in the literature and both sides are cited, not one.** **PMID 35982377**
+(*Sci China Life Sci* 2023) reports the **opposite** for the cyclin-D arm — overexpressed cyclin D1 and
+CDK4 protein driving **acquired** palbociclib resistance. **The two are not commensurable** (de-novo
+sensitivity across lineages vs acquired resistance in one lineage) and neither supersedes the other.
+
+⚠ **THE ROW'S OWN FALSIFIER IS STILL UNEXECUTED, FOR A SECOND CONSECUTIVE NIGHT, AND THIS IS THE SINGLE
+MOST IMPORTANT LINE IN §4.** Sim 41 pre-declared a GDSC2 route with an adequacy gate of **`n_both ≥ 8`**.
+**The gate FAILED: `n_both = 6`** — the GDSC2 palbociclib set covers 968 models but intersects this
+project's standing 24-line DepMap expression Ewing cohort in only **six** (A673, SK-ES-1, CADO-ES1,
+MHH-ES-1, SK-PN-DW, TC-71). **`K-41-E1/E2/E3` are NOT EVALUABLE, and the bar was NOT lowered.** So the
+hypothesis *"the CIC signature predicts CDK4/6i resistance"* has now **survived two nights without its
+falsifier ever being runnable.** ⚠ **One raw datum is visible in Sim 41's log and binds nothing:**
+TE-441-T palbociclib `LN_IC50` **+4.2259**, `AUC` **0.9767**, panel `Z_SCORE` **+0.5004**. **No criterion is
+evaluated on it, it is `n = 1`, and that line's subtype label is contested — it is not used here in either
+direction.** ⚠ **A third ADR-0031 cohort intersection, new tonight: DepMap-expression ∩ GDSC2-palbociclib
+= 6 of 24.** The running set is now **expression 24 · CRISPR 27 · both 17 · GDSC2-palbociclib ∩ expression 6.**
+
+### 4.3 Minnelide — the register's "resolve the identity first" assignment, DISCHARGED
+
+`leads-register.md` candidate item **10** declined the Minnelide row on night 15 with: *"**Resolve the
+identity first, then open it.**"* **That is a V1 assignment and it is discharged tonight.** Two live reads
+settle both halves.
+
+**(a) The identity — three distinct entities, and the risk is a reader collapsing them.**
+
+| Entity | What it is |
+|---|---|
+| ***Tripterygium wilfordii*** (thunder god vine) | A **herbal medicine** with an extensive documented toxicity literature (`Tripterygium wilfordii AND (hepatotoxicity OR toxicity OR poisoning)` → **665 PubMed records**, 2026-12-27) |
+| **Triptolide** | The isolated **diterpene triepoxide** — the active moiety. A **global RNA Pol II inhibitor acting through XPB/ERCC3** |
+| **Minnelide** | A **synthetic water-soluble phosphate PRODRUG of triptolide**, given **parenterally** in trials. *"Minnelide is a water-soluble prodrug of triptolide"* — **verbatim, PMID 38169017** |
+
+**Verdict: Minnelide is an investigational parenteral drug. It is NOT a botanical, NOT a dietary candidate
+and NOT a supplement**, and it belongs in V1's **clinical / experimental** track — which is where
+`v1-summary-v6.md` line 512 already correctly puts it (**F3–F4**). **Triptolide's natural-product origin
+confers no safety margin.**
+
+**(b) The "safe in clinical trials" tension — RESOLVED, and it resolves AGAINST the CIC paper's gloss.**
+
+PMID 42302177's own abstract asserts Minnelide *"has already been demonstrated to be safe in clinical
+trials."* **The first-in-human study says otherwise. PMID `38169017`** — Borazanci E, …, Greeno E.
+*"First-in-Human Phase I Study of Minnelide in Patients With Advanced Gastrointestinal Cancers."*
+***Oncologist*** **2024 Feb 2;29(2):132–141**, doi `10.1093/oncolo/oyad278`, **PMCID PMC10836316**.
+**Abstract read live 2026-12-27.** Verbatim from it:
+
+- **45 enrolled** (23 pancreatic, 10 colorectal, 9 other GI); **42 received ≥ 1 dose**; 3 + 3 escalation.
+- **Grade ≥ 3 toxicities in 69% of patients**, most commonly **neutropenia (38%)**.
+- ***"2 patients with severe cerebellar toxicity who had a 2-fold higher triptolide concentration than
+  other participants."***
+- **Two dosing schedules had to be evaluated *because of* neutropenia toxicity.**
+- **ORR 4%**; disease control rate **54% (15/28)**.
+
+> **The resolution, which replaces the `[VERIFY]` tension rather than picking a side:** *"safe in clinical
+> trials"* is true **only in the narrow phase-1 sense that an RP2D was establishable**. It is **not** a
+> low-toxicity claim: grade ≥ 3 events in **69%**, neutropenia in **38%**, and **two concentration-linked
+> severe cerebellar toxicities**. **Both statements in `v1-summary-v6.md` §4.5 were right, and they were
+> never actually in conflict — they are about a tolerability *ceiling* and a toxicity *profile*.** Any
+> clinician-facing text must carry the 69% / 38% / cerebellar figures alongside the word "safe", and the
+> `[VERIFY]` on the toxicity record is **cleared by a live primary read**.
+
+**So the Minnelide row can now be opened** — identity resolved, toxicity sourced, warning intact. Proposed
+as `L-V1-POLII-THROTTLE` in §8.
+
+### 4.4 The ranking verdict
+
+**CDK2/CDK9 displaces CDK4 as V1's best-evidenced cell-cycle node — and the whole leg stays demoted.**
+
+**Why CDK2/CDK9 ranks above CDK4:**
+
+1. **Directness.** CIC-fusion-positive patient-derived lines **and** matched xenografts, spanning **D1 and
+   D2**. CDK4's dependency evidence is **DepMap Ewing-proxy P1 with `n = 0` on the CIC branch**, now
+   confirmed on a second resource (§2.1).
+2. **Tier.** CDK2/CDK9 = **`Preclinical-Animal`** (PDX). CDK4's CIC-branch rationale is
+   **`Preclinical-Cell`, expression only**, and its dependency claim is a proxy.
+3. **Feasibility, all re-verified live 2026-12-27 — and this is the sharpest single discriminator.**
+   **`NCT06414434` (BTX-A51, a CDK9/CDK7/CK1α inhibitor) lists "CIC-Rearranged Sarcoma" BY NAME among its
+   conditions** — `PHASE1`, `ACTIVE_NOT_RECRUITING`, last update **2026-07-01** → **F3**. No CDK4/6i trial
+   names this disease: `NCT04040205` is `RECRUITING` but **requires a CDK-pathway alteration never measured
+   in this phenotype** (conditions: Chondrosarcoma, Osteosarcoma, Soft Tissue Sarcoma), and CAMPFIRE
+   `NCT05440786` is **Ewing-only** and `ACTIVE_NOT_RECRUITING`.
+4. **Mechanistic fit with V1's actual thesis.** **CDK9 is a transcriptional CDK** (Pol II CTD Ser2
+   elongation). V1 is the **rate-limiting / throttle** vector. CDK9 is a throttle node in the strict sense;
+   CDK4 is a cell-cycle-gate node.
+
+**Four things that must travel with the promotion, or it is overstated:**
+
+- ⚠ **CDK2 itself has no sarcoma vehicle.** Tagtociclib `NCT04553133` is `PHASE2`,
+  `ACTIVE_NOT_RECRUITING`, last update **2026-05-06**, conditions **Small Cell Lung Cancer / Ovarian /
+  Breast — no sarcoma**. **F4 for this phenotype.** The *CDK9* half carries the feasibility, not CDK2.
+- ⚠ **No selectivity argument from expression** — `CDK2` is **3/3 below** the Ewing median (§4.2).
+- ⚠ **`n = 0` CRISPR on the CIC branch applies to CDK2 and CDK9 exactly as it does to CDK4.** The PDX
+  paper is the only functional evidence, from one group, read at abstract level.
+- ⚠⚠ **The ADR-0021 compartment caveat applies to the whole leg, equally.** `CASE-BASELINE.md` §4:
+  cell-cycle-directed agents hit the **cycling chemo-sensitive bulk**, which chemotherapy has already
+  cleared **twice**. The unsolved problem is the **persister reservoir**. **Promoting CDK2/CDK9 over CDK4
+  is a re-ordering inside a leg aimed at the compartment that is already being handled.** As
+  `bcor-altered-therapeutics-2026-12.md` puts it: *"A stronger rationale for an intervention aimed at the
+  wrong compartment is not a therapeutic advance."* **That is the correct summary of this entire section.**
+
+⚠ **Not restated:** the `GPX4` "reservoir-disjoint" framing, which carries `[VERIFY]` for two independent
+reasons. **Nothing above asserts that the reservoir and the bulk are disjoint arms.**
+
+### 4.5 A convergence — proposed PER NODE, never as a family
+
+**Three independent lines now point at transcriptional / Pol II dependence in CIC-rearranged sarcoma:**
+
+1. **PMID 42302177** — Minnelide / **Pol II via XPB-ERCC3 → RPB1 degradation → apoptosis**; found by an
+   **unbiased screen of a transcription-modulating compound library in human CDS lines**; efficacy in a
+   **CIC::DUX4 GEMM (immunocompetent) and human CDS xenografts**.
+2. **PMID 42972022** — **CDK9** (with CDK2) suppressing **MYC-driven transcription** in CIC::DUX4 **and**
+   CIC::NUTM1 patient-derived models.
+3. **`NCT06414434`** — **BTX-A51** (CDK9/CDK7/CK1α) in a phase-1 trial that **names CIC-rearranged
+   sarcoma**, verified live.
+
+⚠ **`leads-register.md` candidate item 1 DECLINED "the transcription-machinery family" as too broad to
+carry a kill criterion, and directed: "Re-propose per node, never as a family." That direction is followed
+here.** §8 proposes **two separate nodes with separate falsifiers** — `CDK9` and `Pol II / XPB` — and
+**does not propose a family.**
+
+---
 
 ## 5. Cross-Vector Flags
 
-`IN PROGRESS`
+**Tonight's guild lane is V2 (Compiler Protection), whose first Era-B examination this is.** Flags are
+written for the coordinator to relay.
 
-## 6. Forward Hypotheses
+### 5.1 ⚠ THE ROS COLLISION — V1's enhancement machinery is V2's harm mechanism, stated at lead level
 
-`IN PROGRESS`
+**This is the sharpest cross-lane collision available tonight and V1 states it plainly.**
 
-## 7. What I could not establish
+- **V2's goal** is to **quench ROS** and improve repair fidelity in mesenchymal progenitors.
+- **The Era-B case is repair-limited / predicted SLFN11-positive** (`CASE-BASELINE.md` §4, ~0.94 posterior,
+  **predicted, never measured**), with **intact mitochondrial apoptotic priming**. The backbone's effect
+  **depends on damage converting to death**.
+- **V1's entire bioavailability thread is about RAISING compound exposure** — piperine at CYP3A4/P-gp,
+  TPGS at P-gp (§3.1), formulation work generally.
 
-`IN PROGRESS`
+> **So the two vectors' machinery runs in opposite directions on the same axis.** Every tool V1 documents
+> for *raising* the systemic exposure of a polyphenol or antioxidant is, on V2's own mechanism, a tool for
+> raising the exposure of a compound whose proposed action is to **reduce the damage-to-death conversion
+> the backbone depends on**. **V1's enhancement machinery is V2's harm mechanism.** Neither vector is wrong
+> about its own mechanism; the collision is real and belongs in the catalog as a conflict, not as a caveat
+> on one side.
+
+⚠ **Three bounds on that statement, so it is not over-read:**
+(1) **SLFN11 has never been measured in this tumour** — it is a *prediction*, and `CASE-BASELINE.md` §8
+lists a negative SLFN11 IHC as a baseline-changing result. (2) The documented-harm precedents V2 must
+confront are about **isolated high-dose supplements** (ATBC/CARET `8127329`/`8602180`, SELECT), **not**
+whole-food intake, and the epidemiology runs the other way for the latter. (3) **This is a
+disease-mechanism statement. It is NOT an assessment of anyone's regimen and NOT a start/stop instruction**
+(`SCOPE.md` boundaries 1 and 3).
+
+### 5.2 `L-V1-POLYPHENOL-EXPOSURE-DROP` — V1's finding with V2's compounds, with its falsifier attached
+
+**PMID `43009441`**, *Clin Pharmacol Ther* 2026 — green tea extract **halved pazopanib exposure in humans**.
+Open-label, single-dose, fixed-sequence, **15 enrolled / 14 completed**; 200 mg pazopanib on Day 1 and
+Day 15 against 833 mg GTE daily on Days 10–18. **GMRs (GTE/control): AUC₀₋t 0.53 (90% CI 0.41–0.68),
+AUC₀₋∞ 0.57 (0.44–0.74), Cmax 0.44 (0.30–0.64), t½ 1.12 (1.05–1.20).**
+
+**Why V2 must have it: these are V2's compounds** (green tea catechins / EGCG sit in V2's §A "dietary
+polyphenols broadly"), and **every interaction model in this repository has assumed polyphenols RAISE
+exposure.** This runs the other way, **in humans**.
+
+⚠ **Its falsifier must travel with it and is restated here verbatim in substance:** *the mechanism may be
+**absorption-specific** — the **t½ ratio of 1.12 is close to unity**, which points at **reduced absorption**
+rather than induced clearance, and **an absorption mechanism is the LEAST likely of the candidates to
+transfer to five IV agents**. If the mechanism proves pazopanib-specific and touches none of the five
+backbone agents, the lead stops being relevant to this phenotype.* **Pazopanib is indicated in advanced
+soft-tissue sarcoma — a sarcoma agent — but it is NOT a VDC/IE agent.** Not an instruction about anyone's
+intake.
+
+### 5.3 The standing "no human study" finding — does it hold for V2's candidates too?
+
+**Asked, and the answer is YES, it holds, with one clarification that makes it sharper rather than weaker.**
+
+V1's standing finding after six runs: **there is NO human study of any V1 compound with ANY of the five
+VDC/IE backbone agents** (vincristine, doxorubicin, cyclophosphamide, ifosfamide, etoposide) — every entry
+in V1's interaction map is class-benchmark data, a non-chemotherapy probe, or rodent oral-route data the IV
+backbone does not use.
+
+**For V2's candidate set the same gap holds, and V2's set is largely a subset of V1's** — ascorbate, vitamin
+E, NAC, selenium, zinc, folate/B12, omega-3, and "dietary polyphenols broadly" overlap V1's compounds or
+sit in the same evidence class. **Two clarifications V2 should not be allowed to miss:**
+
+1. **The nearest-thing-to-an-exception is not an exception.** `43009441` is a **human** study of a V1/V2
+   compound with an **anticancer** drug — but **pazopanib is not one of the five**, and the interaction
+   runs through **oral absorption**, a route **none of the five IV agents uses**.
+2. **High-dose IV ascorbate is the one V2-adjacent compound with genuine human oncology trial data**, and
+   that data is **not with this backbone**. V2 should state the gap rather than borrow across it.
+   **Not verified tonight — flagged for V2 to verify live, not asserted here.**
+
+### 5.4 Compounds serving both vectors — cross-vector preference
+
+Carried **unchanged** from `v1-summary-v6.md` §8; **no specialist was re-run and no tier moved.** Flagged
+for downstream preference: **curcumin · EGCG / green tea catechins · quercetin · omega-3 EPA/DHA ·
+selenium · zinc · thymoquinone · ascorbate · vitamin D**.
+
+⚠ **Two corrections from night 15 that must travel with these and are easy to lose:**
+(a) **Thymoquinone's CYP inhibition is a CYP2C9 story (IC50 0.5 µM), NOT a CYP3A4 one (25.2 µM)** —
+a ~50× difference the Era-A files had **backwards** (PMID `29989011`).
+(b) **The curcumin–topoisomerase-II line is RETRACTED, not corrected** — `17689184`'s replacement
+(`17433521`) is about CYP inhibition and **does not support the claim**. **It matters here because the
+backbone carries two Topo-II agents**, so a retracted Topo-II interaction is a gap in the map, not a
+cleared risk.
+
+### 5.5 Flags to V3
+
+- **CDK2/CDK9 and BTX-A51 are a shared V1/V3 node** (V3's synthetic-lethality specialist holds
+  `NCT04553133` and `NCT06414434`). **The ranking argument in §4.4 is V1's; the agents are shared.**
+- **Minnelide / Pol II is a shared V1/V3 node** and the **botanical-confusion warning must travel with
+  every mention in either vector** — now with the 69% / 38% / cerebellar figures attached (§4.3).
+- **The TE441T label conflict (§2.6) touches every V3 branch-split result too**, not only V1's.
+
+## 6. Per-entry tier, mechanism, driver applicability
+
+**Every entry this addendum touches, with the three axes kept separate** (`sarcoma-contract`). *"Evidence in
+CIC-DUX4 specifically"* is answered for each, because for most of V1 the honest answer is `None direct`.
+
+| Entry | Tier | Mechanism (molecular) | Evidence in CIC-DUX4 specifically? | Confidence / Directness | Feasibility |
+|---|---|---|---|---|---|
+| **CDK2 + CDK9 co-inhibition** (tagtociclib + an unnamed CDK9i) | **Preclinical-Animal** | CDK2 drives G1/S via cyclin E–Rb; **CDK9 phosphorylates Pol II CTD Ser2 for productive elongation**; both sustain **MYC-driven transcription**, whose suppression reduces proliferation and raises apoptosis | **YES — direct.** Patient-derived lines + matched xenografts from **CIC::DUX4 AND CIC::NUTM1** tumours (PMID 42972022) | **Directness high for a CIC-class driver (spans D1 + D2 ≈ 0.42); NOT fusion-agnostic.** One group, one paper, abstract-level, **n not stated**, no head-to-head vs CDK4/6i | **CDK9 leg F3** (`NCT06414434` BTX-A51, PHASE1, ACTIVE_NOT_RECRUITING, **"CIC-Rearranged Sarcoma" named**, verified live 2026-12-27). **CDK2 leg F4** (`NCT04553133` SCLC/ovarian/breast, **no sarcoma**) |
+| **CDK4/6 inhibition** (palbociclib, ribociclib, abemaciclib) | **Established** (HR+/HER2− breast) / **Clinical-Trial** (sarcoma) / **Preclinical-Cell** (the branch-expression rationale) | ATP-competitive CDK4/6 inhibition → Rb hypophosphorylation → E2F restraint → G1 arrest. **Cytostatic, not cytotoxic** | **NO.** `n = 0` of 3 CIC-DUX4 lines in the DepMap 24Q4 CRISPR matrix — **confirmed on a second resource tonight.** Every dependency number is **Ewing-proxy P1** | **Driver-robustness UNMEASURED on the CIC branch** — not refuted. **Demoted below CDK2/CDK9** (§4.4) | **F1 HR+/HER2− breast ONLY; F2 this phenotype.** `NCT04040205` RECRUITING but **requires a CDK-pathway alteration never measured here**; CAMPFIRE `NCT05440786` **Ewing-only, ACTIVE_NOT_RECRUITING** |
+| **Minnelide** (water-soluble phosphate prodrug of triptolide) | **Preclinical-Animal** for the CDS result · **Clinical-Trial** for the human safety profile | Inhibits **RNA Pol II–mediated transcription via XPB/ERCC3**, altering **RPB1 (POLR2A)** phosphorylation → **RPB1 degradation → apoptosis** | **YES — direct.** Selective for CDS in human-derived CDS lines, with efficacy in an **immunocompetent CIC::DUX4 dFLEx GEMM** and human CDS xenografts (PMID 42302177) | **The strongest CIC-DUX4-direct preclinical result in V1's scope** — and found by an **unbiased** transcription-library screen, not a candidate guess | **F3–F4.** No approval anywhere. ⚠ **NOT a botanical, NOT dietary, NOT a supplement** (§4.3) |
+| **The CIC-branch cyclin/CDK expression signature** | **Preclinical-Cell** (expression only) | `CCNE1` + `CCND2` above the Ewing maximum (cyclin-E1/CDK2 bypass of the cyclin-D–CDK4/6 node); `CCND1`, `CDK4`, `CDK2` 3/3 below the Ewing median; `RB1` low | **Computed on the 3 CIC-DUX4 lines in the DepMap 24Q4 EXPRESSION matrix** — so yes for expression, **no for dependency** | **0.80** the split is correctly measured; **≈0.40** that it predicts CDK4/6i resistance. `n = 3` is a **direction**, p-floor 3.4 × 10⁻⁴ = complete separation, **not a probability** | N/A (expression) |
+| **Berberine oral bioavailability** | **Preclinical-Animal** (rat PK) | Extensive first-pass metabolism plus **P-glycoprotein-mediated intestinal efflux**; TPGS raises exposure by modulating P-gp | `None direct` | **0.95** the figure is correctly sourced. ⚠ **0.68% in RATS** (PMID 21637946), **not "~1%" and not human** | N/A |
+| **Minnelide human toxicity** | **Clinical-Trial** | — | `None direct` (GI cancers) | **0.95.** Grade ≥ 3 in **69%**, neutropenia **38%**, **2 concentration-linked severe cerebellar toxicities**, ORR 4% (PMID 38169017) | — |
+
+### 6.1 Atypical-case / driver-applicability note (golden rule 9 — checked, not assumed)
+
+| Node | Driver applicability |
+|---|---|
+| **CDK2 / CDK9** | **DRIVER-CONTINGENT toward the CIC class.** Its evidence is in **fusion-positive** models (CIC::DUX4 + CIC::NUTM1) → **D1 + D2 ≈ 0.42.** If the driver is **D4 (phenocopy, ~0.306)** this evidence **may not apply** — and D4 is tied with D1. The *target* (MYC-driven transcription) is plausibly fusion-agnostic; **the evidence is not.** |
+| **CDK4 / CCND1** | **UNMEASURED on the CIC branch** — `n = 0` CRISPR. The dependency evidence is **Ewing-proxy P1**, i.e. it speaks to the D4/Ewing-like side. **Not "driver-robust"; not "refuted" either.** |
+| **Minnelide / Pol II–XPB** | **Evidence is CIC-DUX4-direct (D1-branch).** The *mechanism* — global Pol II dependence of a fusion-driven super-enhancer program — is plausibly fusion-agnostic, **but that is a mechanistic argument, not a measurement.** |
+| **Throttle legs A (RAS/ERK) and B (BRD4)** | **Driver-robust finding STANDS (Sim 8)**, untouched tonight. ⚠ Leg B's **CIC-DUX4 citation is separately unsupported** (`38275898` contains zero mentions of BRD4). |
+| **All dietary / supplement entries** | **Fusion-agnostic**, and limited by **concentration mismatch**, not by driver. Unchanged. |
+
+⚠ **The ~5% note, stated because it is this case.** Roughly 5% of tumours presenting as CIC-rearranged
+sarcoma on clinical and histological grounds carry **no confirmed fusion** on genomic testing — **this index
+phenotype is in that subgroup.** Every entry above whose evidence comes from **fusion-positive** models
+(CDK2/CDK9, Minnelide) is therefore flagged **possibly inapplicable**: its models have a fusion this tumour
+has not been shown to have. **Fusion-agnostic entries (the dietary track, legs A and B) may apply
+regardless.**
+
+---
+
+## 7. Forward Hypotheses
+
+**Proposed PER NODE, not as a family** — `leads-register.md` candidate item 1 declined *"the
+transcription-machinery family"* as too broad to carry a kill criterion and directed *"re-propose per node,
+never as a family."* Both entries below are single nodes with their own falsifiers.
+
+> **Two-lane rule (golden rule 5):** these are the **forward** lane. The confidence and feasibility axes
+> annotate them; they do **not** prune them. Both are `Theoretical`/`Mechanistic` and neither is dressed as
+> evidence.
+
+### [Forward Hypothesis N16-1] — The CIC branch's cyclin/CDK signature is a *CDK2-dependence* signature, and the right experiment is a **within-branch contrast**, not another branch split
+
+**Tier: `Mechanistic`.** *(Builds on `L-V1-CDK-BRANCH-RESISTANCE` and reframes its experiment.)*
+
+**Statement.** The CIC-branch signature — `CCNE1` and `CCND2` **above the Ewing maximum** with `CCND1`,
+`CDK4` and `CDK2` **below the Ewing median** — is better read as **a cell cycle that enters S-phase through
+cyclin E1–CDK2 rather than through cyclin D1–CDK4/6** than as a general "resistance signature". If so, the
+**ratio** `CCNE1 / CCND1` is the discriminating quantity, not any single gene, and it should **predict the
+relative potency of a CDK2 inhibitor versus a CDK4/6 inhibitor within a single lineage.**
+
+**Mechanistic basis.** Cyclin E1–CDK2 phosphorylates Rb at sites overlapping cyclin D–CDK4/6 and can
+license S-phase entry independently of the D–CDK4/6 node; this is the canonical CDK4/6i-bypass route.
+PMID **38438376** (a **DepMap reanalysis**) reports that palbociclib-**resistant** lines are instead
+*"sensitive to Cyclin E1, CDK2 and SKP2 knockout/knockdown"* — which is the **positive** form of the same
+claim and makes CDK2-dependence, not merely CDK4/6-resistance, the testable prediction. It also supplies
+the independent reason to expect PMID 42972022's CDK2 result in this disease.
+
+**Why this is not what night 15 proposed.** Night 15's falsifier was a **between-branch** palbociclib
+comparison (3 CIC lines vs the Ewing IQR). **That design has now failed its adequacy gate twice**, most
+recently on `n_both = 6 < 8` (§4.2), and it will keep failing because the CIC branch has **at most one
+line with any pharmacology** and that line's label is contested. **A design that cannot reach its own
+adequacy bar is not a falsifier.** The within-lineage ratio contrast does not need the CIC branch at all.
+
+**Design that would test it.** In the **24 Ewing lines in the DepMap 24Q4 expression matrix**, rank by
+`CCNE1 − CCND1` (arithmetic difference of medians on native `log2(TPM+1)`, no pseudocount, declared before
+the run), then test whether that rank predicts the **within-line difference** between CDK2-arm and
+CDK4/6-arm sensitivity in GDSC2. **Pre-register `n_both` first** (§4.2's lesson): **the gate is `n_both ≥ 8`
+for BOTH arms**, and if GDSC2 lacks a CDK2-arm compound in ≥ 8 of the 24, the design is **declared not
+evaluable and the bar is not lowered.** The CRISPR version — does `CCNE1 − CCND1` rank predict
+`CDK2` minus `CDK4` gene effect across the **27 Ewing lines in the DepMap 24Q4 CRISPR matrix** — has a
+**larger** `n` and should be run first; `n_both` for expression ∩ CRISPR is **17** and must be reported as
+the n the claim rests on (ADR-0031).
+
+**Falsifier, stated before the work.** **If `CCNE1 − CCND1` rank does NOT correlate with the CDK2-minus-CDK4
+dependency differential across the Ewing CRISPR lines, the hypothesis fails** — the signature is then a
+lineage or proliferation-rate correlate, not a CDK-routing signature, and `L-V1-CDK-BRANCH-RESISTANCE`
+should be **downgraded rather than carried**. It also fails if the correlation is driven by overall
+proliferation rate, which **must be included as a covariate** — that is the specific confound PMID 38438376
+exists to warn about (*"inappropriate proliferation assays"*), and failing to control for it would repeat
+the error the anchor paper is about.
+
+**Why it has not been tested.** No one has needed a CIC-vs-Ewing CDK-routing distinction before; and this
+repository reached for a between-branch design because ADR-0029 trained it to split by branch. **Splitting
+by branch is the right default and the wrong tool here** — the branch has `n = 3` expression lines, `n = 0`
+CRISPR lines and `n ≤ 1` pharmacology lines, so **the within-lineage contrast is the only adequately
+powered route available.**
+
+### [Forward Hypothesis N16-2] — If the CIC-branch dependency is on **global Pol II throughput** rather than on any one CDK, then CDK9, CDK7 and Pol II–XPB inhibition should be **mutually substitutable**, and that is directly falsifiable
+
+**Tier: `Theoretical`.** *(Original to this reconciliation; built on the §4.5 convergence.)*
+
+**Statement.** Three independent results now point at transcriptional dependence in CIC-rearranged sarcoma:
+Minnelide via **XPB/ERCC3 → RPB1 degradation** (PMID 42302177), **CDK9** with CDK2 via **MYC-driven
+transcription** (PMID 42972022), and **BTX-A51** (CDK9/CDK7/CK1α) in a phase-1 trial that **names the
+disease** (`NCT06414434`). **If the underlying dependency is on total Pol II throughput at
+super-enhancer-driven loci, these should be substitutable** — different entry points into one rate-limiting
+step. **If instead each works through a distinct non-overlapping mechanism, they should be additive or
+synergistic, and the "throttle" framing is wrong.** **The two predictions are opposite, which is what makes
+this worth running rather than asserting.**
+
+**Mechanistic basis.** A fusion-driven super-enhancer program is disproportionately dependent on **elongation
+and re-initiation**, not on steady-state Pol II abundance: CDK9 licenses productive elongation (CTD Ser2),
+CDK7 licenses initiation and CDK9 activation (CTD Ser5 + CAK), and XPB is the TFIIH translocase required
+for promoter opening. **All three act on one pathway at different steps**, which predicts epistasis rather
+than additivity if throughput is the limiting quantity.
+
+**Design that would test it.** A **pairwise combination matrix** (Bliss or Loewe, declared before the run)
+of a CDK9 inhibitor, a CDK7 inhibitor and triptolide across the available **human CIC::DUX4 lines** — and,
+critically, **`IB120` should be included**, the fourth CIC-DUX4 line surfaced tonight (§2.2) and absent from
+both DepMap and Cell Model Passports. **Adequacy gate declared first:** each single agent must produce a
+measurable effect in each line, or the combination cell is uninterpretable — **the Sim 35 pattern, where a
+positive control failed on a bar unreachable by construction.** **This is a wet experiment; it is not
+runnable in silico in this resource**, and it is recorded as a design so its absence stays visible.
+
+**Falsifier, stated before the work.** **If the pairwise combinations are additive or synergistic rather
+than epistatic, the "one rate-limiting step, three entry points" hypothesis fails** and the three agents
+must be carried as three separate mechanisms with three separate rationales. It **also** fails, in the
+other direction, if **triptolide's effect is indistinguishable across all lineages** — global Pol II
+inhibition that is not CDS-selective would make the Minnelide result a potency artefact of the screen
+rather than a dependency, and PMID 42302177's own selectivity claim is the thing to check first.
+
+⚠ **Both hypotheses inherit the compartment caveat and it is not optional.** Every node here acts on
+**transcription in cycling cells**. `CASE-BASELINE.md` §4 places that in the **chemo-sensitive bulk**, which
+has been cleared twice. **Neither hypothesis addresses the persister reservoir, and neither should be
+read as doing so.** ⚠ **The `GPX4` "reservoir-disjoint" framing is NOT restated** — it carries `[VERIFY]`
+for two independent reasons, so "the reservoir is a separate arm" is not available as a premise here.
+
+---
+
+## 8. What I could not establish
+
+### 8.1 The central gaps, stated first
+
+1. **Whether TE441T is a CIC-DUX4 line.** §2.6. Two primary resources, same RRID, two disease labels.
+   **Not resolved in either direction, and deliberately not asserted.** The cheapest next check — DepMap's
+   `OmicsFusionFiltered.csv` for a CIC–DUX4 call on `ACH-000772` — was **not run**: the sim data
+   directories are gitignored and absent from this worktree, and `depmap.org/portal/api` is a standing
+   bot-verification block.
+2. **Whether the CIC signature predicts CDK4/6i resistance.** The row's own falsifier has been
+   **unrunnable for two consecutive nights** (`n_both = 6 < 8`). **Two nights of survival without a
+   runnable falsifier is not two nights of corroboration**, and FH-N16-1 exists because of it.
+3. **Whether CDK2 or CDK9 is a *dependency* on the CIC branch.** `n = 0` CRISPR lines. PMID 42972022's
+   xenograft result is the only functional evidence, **from one group, read at abstract level, with no `n`
+   stated anywhere in the abstract.**
+4. **`n` for PMID 42972022** — number of patient-derived lines, mice per arm, independent tumours. **Full
+   text not retrieved.** No number was invented.
+5. **`SKP2` expression on the CIC branch** — named by PMID 38438376 as a resistance-arm marker,
+   **not measured in Sim 41**. Recorded as a gap and **not filled post hoc.**
+6. **A human absolute-bioavailability figure for berberine.** Not found in four PubMed queries; the
+   sourced figure is **rat**.
+7. **Which underlying screen the Cell Model Passports `crispr_ko_data` flag refers to** (Sanger-only vs
+   Sanger+Broad merged). Does not affect the `0 of 3`, which is zero under either reading.
+8. **BioGRID ORCS on the cell-line dimension.** 401 (key) · 403 (Cloudflare) · JS file browser. **Blocked,
+   not searched; nothing concluded from it.**
+9. ***IB120*'s own data.** Surfaced as a fourth CIC-DUX4 line (§2.2) but **not retrieved**. No claim is
+   made about it.
+10. **`K1` — immune-infiltrate data on the index phenotype — is UNRESOLVED for a FOURTEENTH consecutive
+    night.** It **does not exist**. **Stated, not modelled around: no conclusion in this addendum needs it
+    resolved, and nothing here models around it.**
+
+### 8.2 Named as NOT SEARCHED (ADR-0026 — a claim about the search, never about the world)
+
+ArrayExpress / BioStudies · SRA · Project Achilles legacy deposits · Chinese and Japanese registry screens ·
+EU CTIS, PMDA, Health Canada, jRCT (**every regulatory statement in this addendum is US-only**) · DepMap's
+own fusion-call table · the DepMap portal model page for `ACH-000772` · PMID 42972022 full text · PMID
+38438376 full text (abstract only) · the 665 *Tripterygium* toxicity records beyond counting them.
+
+### 8.3 Red-team pass (ADR-0017, Part D)
+
+1. **Load-bearing assumption.** That **DepMap's `OncotreeSubtype` correctly identifies the 3 CIC-DUX4
+   lines.** Everything branch-related in this repository, in every vector, rests on it — and tonight found
+   that **one of the three is labelled differently by two other primary resources.**
+2. **Disconfirmation — searched as hard as for support, and it partly worked.** I tried to kill §2.6 with
+   **PubMed (0 records), Europe PMC full text (7 papers, none characterising TE441T as CIC-DUX4), and
+   `"CVCL_1754"` (0 records)** — the finding survived. In the **other** direction, the strongest evidence
+   *against* my own ranking promotion is that **CDK2 is 3/3 BELOW the Ewing median** (no selectivity
+   argument) and that **PMID 35982377 reports the opposite direction** for the cyclin-D arm; both are
+   reported in §4, not buried.
+3. **Alternative outside my lane.** If the real dependency is **MYC level** rather than any CDK, then CDK2,
+   CDK9, CDK7 and Pol II are all **interchangeable proxies** and the node is "MYC output", which belongs to
+   **no single vector**. It is mechanistically real and fits the same data. **Flagged as a possible
+   supplementary team, NOT forced into V1** (golden rule 8).
+4. **Flip test.** If TE441T is **not** CIC-DUX4: the branch is `n = 2`, the GDSC pharmacology leg has **zero**
+   CIC lines, `L-NAD-feed-naprt-cic` loses its only observation, and the **`RB1` leg of the CDK signature
+   disappears entirely** (only TE441T was below the Ewing minimum). **`CCNE1` and `CCND2` survive** — both
+   are complete separations carried by all three lines, so 2/2 still separates. **The branch-difference
+   half survives the flip; the `RB1` leg does not.** Entries tagged accordingly.
+5. **Steer audit.** The dispatch told me PMID 42972022 is *"closer Directness than anything behind CDK4"*
+   and invited a ranking change. **I tested it rather than confirmed it**: I re-read the abstract live,
+   recorded four things it does **not** show (§4.1), found that **the expression data gives CDK2 no
+   selectivity advantage at all**, and concluded the promotion holds **only on Directness, tier and
+   named-disease feasibility** — while the **whole leg stays demoted** on the ADR-0021 compartment caveat.
+   **A steer reframes the search; it supplied no tier here.** I also **disagree with the coordinator's
+   own reading** in one respect and say so in §9.2.
+
+---
+
+## 9. Proposed register rows and ranking changes — FOR THE COORDINATOR, not written by me
+
+**I do not write `leads-register.md` or `findings-ranking.md`.** These are proposals. Each carries the
+independence axis and a kill criterion **stated before the work**, per the mandate.
+
+### 9.1 Proposed updates to existing rows
+
+| Row | Night | Proposed confidence + basis | Independence axis | Kill criterion | Status |
+|---|---|---|---|---|---|
+| **`L-D1-CRISPR-N0`** | **16 — night 2** | **0.99, unchanged in value but materially stronger in basis.** Confirmed in a **second independent resource**: Sanger Cell Model Passports, canonical complete model list (1,984 models, sha256 `333affaa…` computed in session). **`0 of 3`** — TE-441-T present with `expression_data: true` / `crispr_ko_data: false`; the two NCC lines **absent from the resource entirely**; **0 `CIC`-annotated models in all 1,984**. **Adequacy gate `K-16-S1(b)` PASSES — 10 Ewing-annotated models DO carry CRISPR there**, so the absence is informative, not vacuous | **YES — data** (different consortium, different registry, different file, different script) | — (a constraint, not a lead) | `CORROBORATED`, **3 routes across 2 resources.** ⚠ Still a **BLOCK, not a biological kill.** **Searched tonight:** Project Score / CMP, GEO, bioRxiv/medRxiv via Europe PMC. **BLOCKED:** BioGRID ORCS (401 key · 403 Cloudflare · JS browser). **NOT SEARCHED, named:** ArrayExpress/BioStudies, SRA, Asian registries |
+| **`L-V1-CDK-BRANCH-RESISTANCE`** | **16 — night 2** | **PROPOSE SPLITTING THE ROW** — see §9.2. **(a) branch-difference: 0.80**, up from 0.45. **(b) resistance-direction: 0.40**, from 0.45 | **YES — data** (a new gene panel: `CDK2`, `CDK9`, `CCND1`, `CDK4`, `CDKN2A` were not in night 15's panel). ⚠ **The `direction` axis was ATTEMPTED and NOT ACHIEVED** — `K-41-E1/E2/E3` were not evaluable, so **no direction-axis night may be claimed** | **(a)** fails if housekeeping fires or the separation does not survive a second panel — **did not fire, 0/5**. **(b)** unchanged and **STILL UNEXECUTED**: if the CIC lines sit inside the Ewing IQR for palbociclib sensitivity it fails | `EXPLORING`. ⚠ **Two of night 15's four facts are withdrawn or weakened** (`CDK6` dead as a branch claim; `RB1` weak). ⚠ **The falsifier has been unrunnable for two consecutive nights** |
+| **`L-V1-CITATION-DEFECT`** | **16 — update, not a new row** | **0.95 unchanged.** **Defect #14 by class, and it is a NEW class:** the berberine *"~1%"* figure is **sourceable (PMID 21637946, 0.68%) but was carried stripped of its species and route** — a rat oral-gavage number restated as a bare percentage. The first thirteen were **wrong identifiers**; this is a **correct figure with its provenance removed.** **The `[VERIFY]` is CLEARED and the "~1%" wording is RETIRED** | **YES — data** (a compound and a defect class neither of the three prior agents touched) | — (a defect record) | **Recorded, NOT retro-fixed in the Era-A files** (ADR-0025 §1). Also clears the **Minnelide toxicity `[VERIFY]`** via PMID 38169017 |
+
+### 9.2 Why `L-V1-CDK-BRANCH-RESISTANCE` should SPLIT — and where I disagree with the coordinator
+
+**The coordinator's reading:** the branch-difference half is strengthened; the resistance-direction half now
+rests on `CCNE1` plus PMID 38438376 alone, with two of night 1's four facts weakened or withdrawn — **so a
+modest raise, not a large one.** **I agree with the direction and disagree with the shape.**
+
+**Where I disagree — the resistance half gained more than "CCNE1 alone".** `CCND1` is **3/3 below the Ewing
+median (−1.3605)** and PMID 38438376 names **`CCND1` explicitly** as a sensitivity marker. So the anchored
+marker count went from effectively **one** to **two**, and the second is new tonight. The coordinator's
+summary understates that.
+
+**Where I think restraint is nonetheless right, for reasons the coordinator did not name:**
+
+1. **Two markers, ONE anchor.** `CCNE1` and `CCND1` are both anchored to **the same single publication**.
+   That is one source read twice, **not two independent lines** — the identical error §1.2 D-16-A flags in
+   `findings-ranking.md` ("High (convergent)" across three sims reading one matrix). **I will not make it
+   here.**
+2. **`CDKN2A` opposes**, 2/3 below the median — stated, not dropped.
+3. **The anchor's direction is contested** (PMID 35982377), and the two papers are not commensurable.
+4. **An expression-for-knockout transfer gap.** PMID 38438376's biomarkers are grounded in
+   **knockout/knockdown** sensitivity — **the exact assay this branch has `n = 0` of.** Transferring a
+   CRISPR-anchored rule to a branch with no CRISPR data, via expression as proxy, is a real inferential
+   step and it is unmeasured.
+5. **The falsifier is unexecuted for a second night.** **This is decisive for me.** A hypothesis that has
+   survived two nights *because its test could not be run* has not been tested twice.
+
+**So: split, rather than one blended number** — the precedent is `L-NAD-kmo`, where the register split an
+expression observation that strengthened from a mechanism that failed, rather than averaging them.
+
+- **(a) "The CIC branch has a distinct cyclin/CDK expression signature" → `0.80`.** Complete separation on
+  two genes, 3/3 on three more, housekeeping 0/5, two independent panels. **Capped at 0.80 by `n = 3`** and
+  by one contested label.
+- **(b) "That signature predicts CDK4/6i resistance" → `0.40`.** Down slightly, because **withdrawing the
+  `CDK6` leg and weakening `RB1` costs more than adding `CCND1` gains** when `CCND1` shares `CCNE1`'s only
+  anchor.
+
+**A single blended number would hide that the two halves moved in opposite directions**, which is the exact
+signal the register exists to preserve.
+
+### 9.3 Proposed NEW row
+
+| Row | Claim | Night | Confidence + basis | Tier | Independence axis | Kill criterion (**stated before the work**) | Status |
+|---|---|---|---|---|---|---|---|
+| **`L-V1-TE441T-LABEL`** | **A label conflict sits on one third of the CIC-DUX4 branch, and it is the line that carries the branch's only pharmacology** | **16** | **0.90 that the CONFLICT is real and correctly documented. NO confidence in either resolution, and none is asserted.** DepMap `Model.csv` labels `ACH-000772` / RRID `CVCL_1754` **`CIC-DUX4 Sarcoma`**; **Cellosaurus `CVCL_1754` and Sanger CMP `SIDM01173` both label it `Rhabdomyosarcoma`**. **PubMed: 0 records** under any of three spellings; **Europe PMC full text: 7 papers, NONE characterising it as CIC-DUX4** and those with identifiable context using it as a **rhabdomyosarcoma** line (21437217, 34359977, 30704460). By contrast the other two lines **are** properly founded — PMID **31898195** names *"the two previously reported patient-derived CDS cell lines, NCC-CDS1-X1-C1 and NCC-CDS1-X3-C1"* | — (a **provenance** constraint; no evidence tier, and not a finding about biology) | **YES — data AND method.** Reached **independently by two agents on two routes in one night**: the coordinator from Cellosaurus RRID cross-references, this lane from the CMP canonical model list plus a **Europe PMC full-text** search neither had run | **If DepMap's `OmicsFusionFiltered.csv` carries a CIC–DUX4 fusion call for `ACH-000772`, or any source gives a primary characterization of TE441T as CIC-DUX4, the concern is DISCHARGED** and the line's membership is corroborated rather than single-source | `EXPLORING`, night 1. ⚠ **DO NOT assert that TE441T is or is not a CIC-DUX4 line.** ⚠ **Not a retrofit** — ADR-0031 says existing artifacts are not retro-edited and **no number anywhere is retracted by this row.** ⚠ The named next check (**the DepMap fusion table**) is the **cheapest open item in this lane** |
+
+⚠ **One double-counting guard, stated so a later night cannot inflate it.** The coordinator queried CMP
+`/models/SIDM01173` and this lane enumerated the **whole CMP model list**. **Those are two routes into ONE
+resource on ONE night, and they are ONE data-axis night for `L-D1-CRISPR-N0`, not two.** The *label*
+finding is the one with genuinely independent routes, because the Europe PMC full-text leg and the
+`31898195` asymmetry were reached only here.
+
+### 9.4 Proposed row DEFERRED, not opened — and why
+
+| Candidate | Proposal |
+|---|---|
+| **`L-V1-POLII-THROTTLE`** — Minnelide / Pol II–XPB as a V1 node | **Register item 10's precondition is now MET** (identity resolved, toxicity sourced, warning intact — §4.3), so it **may be opened**. **But I propose opening it at `0.30` and as a PER-NODE row only**, never as part of a "transcription family" (candidate item 1's direction). Its kill criterion, **stated before the work**: *if triptolide's anti-proliferative effect is indistinguishable across lineages — i.e. not CDS-selective — the node is a global-cytotoxicity artefact of the screen rather than a dependency, and the row dies.* **PMID 42302177's own selectivity claim is the thing to check, and I did not check it tonight** (full text not retrieved). **I therefore recommend the coordinator open it at 0.30 or hold it one more night, rather than taking my 0.30 as examined.** |
+
+### 9.5 Proposed `findings-ranking.md` changes
+
+1. **Correct the three rows in §1.2** (lines 157, 156, 155/140) with the wording given there.
+2. **Add** the Project Score second-resource confirmation to the `L-D1-CRISPR-N0` row (line 538), replacing
+   *"NOT searched, named: Project Score/Sanger, BioGRID ORCS, GEO custom screens, bioRxiv"* with the
+   **searched/blocked/not-searched** table from §2.5 — **three of those four are now searched.**
+3. **Add** `L-V1-TE441T-LABEL` as a provenance row in the same group as `L-METHOD-COHORT-IDENTITY`
+   (ADR-0031 family), **not** as a biology row.
+4. **Add** the third cohort intersection to the ADR-0031 running set: **DepMap-expression ∩
+   GDSC2-palbociclib = 6 of 24**, alongside expression 24 / CRISPR 27 / both 17.
+5. **Re-order** V1's cell-cycle leg: **CDK2/CDK9 above CDK4** — with the ADR-0021 compartment caveat
+   applied to **both**, and with the note that **neither node is evidenced across the driver posterior**
+   (§4.1).
+
+---
+
+## 10. Tooling, verification and compliance record (2026-12-27)
+
+| Step | Result |
+|---|---|
+| `scripts/dispatch.py check` | **exit 0** — run v6; `openmed` 1.5.2; all five output dirs present; grounding runnable offline |
+| **OpenMed NER grounding** (`--team v1-lead`) | **RAN, exit 0.** 43 entities submitted, **83 rows** returned (`chemical_detection_pubmed` + gene/disease models). **NOT a fact-check** — it confirms the names are recognised biomedical terms and nothing more |
+| **Live PMID reads** (NCBI E-utilities, this session) | **42972022** (full abstract, re-read rather than taken from the register) · **42302177** · **41279843** · **31898195** · **21637946** · **38169017** · **38438376**. **7 identifiers, all resolve, all titles read against the claim each carries here.** |
+| **Live registry verification** (ClinicalTrials.gov API **v2**) | **`NCT04553133`** PHASE2 / ACTIVE_NOT_RECRUITING / updated **2026-05-06** / SCLC + ovarian + breast, **no sarcoma** · **`NCT06414434`** PHASE1 / ACTIVE_NOT_RECRUITING / **2026-07-01** / conditions include **"CIC-Rearranged Sarcoma"** · **`NCT04040205`** RECRUITING / PHASE2 / **2026-07-28** / chondrosarcoma + osteosarcoma + soft-tissue sarcoma, intervention abemaciclib · **`NCT05440786`** CAMPFIRE ACTIVE_NOT_RECRUITING / PHASE2 / **2026-10-20** / **Ewing only**. **None changed vs night 15.** ⚠ **EU CTIS, PMDA, Health Canada and jRCT NOT searched — every regulatory statement here is US-only.** |
+| **Data** | Sanger CMP canonical model list, **sha256 `333affaa690c9f7e517467a6f78b00ffb418cb8449e2eb1cc5d93d85f7b0862e`**, computed in session from the bytes received, **not copied from a landing page** (ADR-0027). CMP `/datasets` read live. **No DepMap file was downloaded or re-split by this lane** |
+| **Blocks, named as blocks** | `api.cellmodelpassports.sanger.ac.uk/models` **HTTP 500** at page 4 (enumeration declared UNSATURATED and discarded) · `orcsws.thebiogrid.org` **HTTP 401**, 32-char key required · `orcs.thebiogrid.org/Download` **HTTP 403** Cloudflare interstitial · `downloads.thebiogrid.org` JS file browser, 3 guessed paths **404** · `depmap.org/portal/api` bot gate (carried) |
+| `research_models.py` | **NOT RUN — a deliberate choice, not an exit-3 failure.** Tonight's literature was six targeted identifier reads and one full-text index query, not a wide survey needing a reranker. **No score is reported anywhere in this file.** |
+| **Sims** | **None run by this lane.** Sim 40 **not re-run** and the retinoid/VDR panel **not re-split**. Sim 41 was run by the coordinator; **I did not run, re-run, re-cut or write anything under `sims/41-*`.** |
+| **`.claude/` writes** | **NONE.** `handoff/pending-claude-dir-n15/v1-lead.md` was read and used as the authoritative definition **in-session** and was **not copied into `.claude/`**. |
+
+### 10.1 `SCOPE.md` self-check over this file
+
+| Boundary | Check |
+|---|---|
+| 1 — no assessment of any individual's regimen | **PASS.** No compound is framed helping / neutral / harmful for a person. §5.1's ROS collision is written as a **disease-mechanism conflict between two vectors**, not as advice. |
+| 2 — no dosing | **PASS.** Every number is **what a published study administered**, in prose, with its citation: 200 mg pazopanib / 833 mg GTE (PMID 43009441); rat IV 1.0 mg/kg vs oral gavage 100 mg/kg (PMID 21637946). **No column a reader can read down and act on.** |
+| 3 — no start / stop / delay / substitute / sequence | **PASS.** §4.4's re-ordering is a **ranking of evidence quality**, explicitly inside a leg that stays demoted. |
+| 4 — no timing to anyone's window | **PASS.** No treatment-window claim is made. |
+| 5 — not a second opinion | **PASS.** `NCT06414434` and `NCT04040205` are reported as **registry facts and observations about protocol documents**; eligibility is determined by those trials' investigators and by no one else. |
+
+### 10.2 Constraint compliance for this dispatch
+
+Specialists **not** re-run (files current) · **no** PR, **no** commit, **no** email, **no** contact with the
+owner · `leads-register.md` and `findings-ranking.md` **not written** — proposed to the coordinator in §9 ·
+Sim 40 **not re-run** · `sims/41-*` **not touched** · night 15's 25 identifiers **not re-verified** ·
+night-15 candidate-register triage **not re-done** · the `GPX4` unqualified disjoint framing **not
+restated** · **K1 stated, not modelled around** (§8.1 item 10) · written **incrementally**, section by
+section, as each thread landed.
+
+*Night 16, 2026-12-27. Addendum to `v1-summary-v6.md`, which remains the V1 baseline and is not edited by
+this file. Research simulation / hypothesis generation only — not medical advice, not a diagnosis, and not
+a testing or treatment recommendation.*
