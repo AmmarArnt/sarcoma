@@ -1,0 +1,233 @@
+{
+  "sim": 43,
+  "date": "2026-12-27",
+  "criteria": {
+    "K-43-A0": {
+      "checks": {
+        "ewing_n_is_24": true,
+        "cic_n_is_3": true,
+        "cic_lines_as_expected": true,
+        "decision_critical_genes_present": true,
+        "lineage_ETV4_delta_positive": true,
+        "lineage_NKX2-2_delta_negative": true
+      },
+      "pass": true,
+      "not_in_expression_matrix": [],
+      "cic_lines": [
+        "TE441T",
+        "NCCCDS1X1C1",
+        "NCCCDS1X3C1"
+      ],
+      "n_ewing_expression": 24,
+      "n_cic_expression": 3
+    },
+    "K-43-D1": {
+      "fired": false,
+      "genes": []
+    },
+    "K-43-B1": {
+      "fired": false,
+      "ST8SIA1": {
+        "cic_values": [
+          0.0285691521967709,
+          0.0,
+          0.01435529297707
+        ],
+        "ewing_median": 0.32758430880479583,
+        "branch_absent": true
+      },
+      "B4GALNT1": {
+        "cic_values": [
+          4.967168607532628,
+          1.8237493603082728,
+          2.533563348214512
+        ],
+        "ewing_median": 3.6442918674963978,
+        "branch_absent": false
+      }
+    },
+    "K-43-C1": {
+      "fired": false,
+      "panel_statistic": 3.1811025507537978,
+      "n_branch_absent": 0,
+      "per_gene": {
+        "ULBP1": {
+          "cic_values": [
+            0.2141248053528473,
+            1.4750848829487828,
+            1.3161457422933562
+          ],
+          "ewing_median": 2.4389555412930215,
+          "delta": -1.1228097989996653,
+          "branch_absent": false
+        },
+        "ULBP2": {
+          "cic_values": [
+            3.33199177823206,
+            2.097610796626422,
+            2.636914580355878
+          ],
+          "ewing_median": 1.596917405326919,
+          "delta": 1.039997175028959,
+          "branch_absent": false
+        },
+        "ULBP3": {
+          "cic_values": [
+            3.10936055940423,
+            2.6484654430273142,
+            3.27500704749987
+          ],
+          "ewing_median": 1.1470089076551087,
+          "delta": 1.9623516517491215,
+          "branch_absent": false
+        },
+        "MICA": {
+          "cic_values": [
+            5.258518924711301,
+            4.611172380044005,
+            4.133399125417198
+          ],
+          "ewing_median": 4.785745500484017,
+          "delta": -0.17457312044001227,
+          "branch_absent": false
+        },
+        "MICB": {
+          "cic_values": [
+            6.013238915113665,
+            4.576522137920503,
+            4.714795011118162
+          ],
+          "ewing_median": 3.409195222234813,
+          "delta": 1.3055997888833488,
+          "branch_absent": false
+        },
+        "PVR": {
+          "cic_values": [
+            3.451540833017832,
+            3.1811025507537978,
+            3.070389327891398
+          ],
+          "ewing_median": 4.003561861872997,
+          "delta": -0.8224593111191996,
+          "branch_absent": false
+        },
+        "NECTIN2": {
+          "cic_values": [
+            6.848873277934892,
+            6.242793023597252,
+            6.0961353249095005
+          ],
+          "ewing_median": 4.790640971555417,
+          "delta": 1.4521520520418347,
+          "branch_absent": false
+        }
+      }
+    },
+    "K-43-E1": {
+      "any_fired": true,
+      "per_gene": {
+        "ST8SIA1": {
+          "ewing_n_below_expressed_bar": 18,
+          "ewing_n_at_floor": 7,
+          "ewing_median": 0.32758430880479583,
+          "fires": true
+        },
+        "STEAP1": {
+          "ewing_n_below_expressed_bar": 0,
+          "ewing_n_at_floor": 0,
+          "ewing_median": 7.493301091922689,
+          "fires": false
+        },
+        "ENPP1": {
+          "ewing_n_below_expressed_bar": 1,
+          "ewing_n_at_floor": 1,
+          "ewing_median": 3.2045214750374464,
+          "fires": false
+        },
+        "IL1RAP": {
+          "ewing_n_below_expressed_bar": 0,
+          "ewing_n_at_floor": 0,
+          "ewing_median": 5.650869264552277,
+          "fires": false
+        },
+        "HLA-C": {
+          "ewing_n_below_expressed_bar": 0,
+          "ewing_n_at_floor": 0,
+          "ewing_median": 4.815942019763282,
+          "fires": false
+        }
+      }
+    },
+    "K-43-F1": {
+      "is_a_lead": false,
+      "fires": null,
+      "cic_panel_median": 2.761285273361619,
+      "ewing_panel_median": 4.815942019763282,
+      "per_gene": {
+        "HLA-A": {
+          "cic_values": [
+            2.761285273361619,
+            2.927896453728821,
+            2.144046369616707
+          ],
+          "ewing_median": 7.8099590624819335,
+          "delta": -5.048673789120315
+        },
+        "HLA-B": {
+          "cic_values": [
+            3.319039815562536,
+            2.0669502439246266,
+            2.782408564927373
+          ],
+          "ewing_median": 4.546266131891473,
+          "delta": -1.7638575669641
+        },
+        "HLA-C": {
+          "cic_values": [
+            2.503348735167504,
+            0.2016338611696504,
+            0.2986583155645151
+          ],
+          "ewing_median": 4.815942019763282,
+          "delta": -4.517283704198767
+        },
+        "B2M": {
+          "cic_values": [
+            8.393047173175773,
+            8.578070722276552,
+            9.87912371941591
+          ],
+          "ewing_median": 10.600743707124291,
+          "delta": -2.0226729848477394
+        },
+        "HLA-E": {
+          "cic_values": [
+            6.065873846768905,
+            6.112491635741861,
+            6.403267722339301
+          ],
+          "ewing_median": 4.979405246289659,
+          "delta": 1.1330863894522025
+        },
+        "TAP1": {
+          "cic_values": [
+            2.5084286525318573,
+            0.9781956296816516,
+            3.1009776477248208
+          ],
+          "ewing_median": 3.4502039850366666,
+          "delta": -0.9417753325048093
+        },
+        "NLRC5": {
+          "cic_values": [
+            1.459431618637297,
+            0.4329594072761062,
+            1.292781749227846
+          ],
+          "ewing_median": 0.8196160816246385,
+          "delta": 0.47316566760320744
+        }
+      }
+    }
+  }
+}
