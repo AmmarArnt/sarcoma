@@ -632,3 +632,121 @@ process defect, and it is why **CLIN-10 (mutanome vaccine) carries dependency C-
 > this team in Era B. The *a priori* expectation is **leave untouched** — a vaccine-induced inflammatory
 > state is not a documented PK/PD modifier of the five backbone agents — but **expectation is not
 > examination**, and this document will not record one as the other.
+
+---
+
+## 6. The ranked answer
+
+### 6.1 Ranked — **examined vectors only**
+
+| # | Vector | Relation to the goal | Why here | Confidence, carried honestly |
+|---|---|---|---|---|
+| **1** | **V4 — Immune Watchdog** | **IS an immunotherapy** | It is the only vector whose content is the goal; its top-ranked route is **bridge-independent**, so it **survived** the night-15 downgrade that damaged V3; it carries **no documented alkylator hazard** and plausibly **gains** from the MRD window; and as of today it is **the only vector with a target premise actually checked on the CIC-DUX4 branch** (Sim 43), where the check came back **positive**. | **HIGH that V4 is the right vector to pursue** — the relation is definitional and the branch check is now in its favour. **LOW that any specific V4 route works** — the nearest checkpoint cohort returned **0/13**, the NK premise is one night old and transcript-only, and **K1 is unmoved in fourteen nights.** ⚠ **These two confidences must not be collapsed into one.** |
+| **2** | **V3 — Hot Patching** | **ENABLES one (claimed — a hypothesis under test)** *and* **HAZARD TO ONE** | The most mechanistically developed vector, with the deepest examined record and one of the project's two `OWNER-READY` rows (`L-V34-HLAB`, `0.60 → 0.85 → 0.90`). Ranked second rather than first because **the thing it offers V4 is the thing that switches off V4's best route** (`CONFLICT-1`), its own purpose was downgraded from a bridge to a hypothesis at night 15, and its EZH2 arm's feasibility ceiling fell with the **2026-06-22 tazemetostat withdrawal**. | **MODERATE-HIGH on the chromatin observation** (3 nights, 3 providers) · **LOW on its relevance here** — it is a **P1 observation in the wrong driver branch**, its functional half is one night old, and `L-D1-MHCI-chromatin` (**0.35 → 0.55**) suggests the branch's class-I suppression is **transactivator-level, so V3's EZH2 lever may be pointed at the wrong layer.** |
+| **3** | **V1 — Rate Limiting** | **ADJACENT** *and* **HAZARD TO ONE** | Not on the immunotherapy path at all, and it holds **the clearest documented blunting hazard to the alkylator response in the catalog** (`L-V1-POLYPHENOL-EXPOSURE-DROP`, `Clinical-Trial`, **0.85**, AUC GMR **0.53**). Its flagship rationale was **withdrawn** (*"CDK4 is driver-robust"*) and its replacement reading points at **resistance** on this branch, not ignorance. | **HIGH that the exposure-lowering class is real** (human PK, quantified) · **LOW (0.20) that it transfers to the IV backbone** · **0.45 on the branch-resistance direction, explicitly "NOT a confidence that it is established."** |
+| **4** | **V2 — Compiler Protection** | **ADJACENT** — and mostly a **harm register**; carries **two opposite-signed HAZARDS TO ONE** | Its mechanism of action is **preventing a lesion that has already occurred**; its own summary says its expected effect on an existing tumour is small. **One pass, night 16**, which found mainly that its Era-A tier was defective in a mode the audit was blind to and that all six of its Era-A files were person-directed. **Nothing in it is above `Mechanistic` tier in the benefit direction**, while the harm direction has **large RCTs** (ATBC/CARET, SELECT). | **HIGH on the provenance/bookkeeping rows** (**1.00**, **1.00**, **0.95** — but these are facts about files and resources, not about the disease) · **LOW on every therapeutic row** (**0.60/0.15**, **0.55**, **0.40**, **0.35**). |
+
+**Ranked 4th is not "ruled out."** V2 holds the only entry in the whole catalog that points at the
+**persister reservoir** — the compartment `CASE-BASELINE.md` §4 names as the unsolved problem — and that
+is why it appears in the best cross-vector pair in §7 despite ranking last among the examined.
+
+### 6.2 **UNEXAMINED — printed separately, and NOT ranked**
+
+> **`mrna-vaccine-research` — UNEXAMINED.**
+> **Zero passes in Era B.** One Era-A artifact; three runs undispatched. **No Era-B claim about it has
+> been tested and failed.** It is **not** ranked fifth, because it is not ranked at all.
+>
+> **A vector or team with no pass is not a weak one.** Absence of evidence here is **absence of
+> examination**, and it is the one of the five with **no resource block standing in its way** — i.e. the
+> cheapest coverage gap in the project to close. `findings-ranking.md` §D currently mis-states it as a
+> *null finding*, which §5 above flags for correction.
+
+### 6.3 The one-sentence answer
+
+> **V4 is the most promising single vector, and the reason is now empirical rather than definitional:
+> after Sim 43, it is the only vector with a target premise checked on the CIC-DUX4 branch and found
+> present — but the honest form of that answer is "V4 is where to look," not "V4 has something that
+> works," because its best route rests on one night of transcript data in bulk cell lines and the
+> question of whether any immune effector engages this tumour at all has not moved in fourteen nights.**
+
+---
+
+## 7. Combinations
+
+### 7.1 First, placing the catalog's existing flagship correctly
+
+> **WEE1 inhibition + ifosfamide** (group A of `findings-ranking.md`; Sims 2 + 3; `Preclinical-Cell`;
+> confidence Medium-High; F3/F1; it has its own oncologist brief) is **the best-evidenced combination in
+> the entire catalog — and it is a CHEMO-SENSITISATION pair, not an immunotherapy.**
+>
+> It belongs in this document only to be placed, not to be ranked against the immune routes: it raises the
+> potency of an alkylator the phenotype already responds to. That is a **different goal** from the one
+> this comparison is scored against. ⚠ **Its CRISPR leg is an Ewing-proxy P1 number** (27 Ewing lines,
+> `n = 0` CIC-DUX4) — a provenance label added night 16 that **does not challenge the result itself.**
+> ⚠ **It also acts on the chemo-sensitive bulk, not the GPX4-dependent reservoir.**
+>
+> **It must not be allowed to crowd out the immune routes, and it is not the answer to the stated goal.**
+
+### 7.2 All ten pairs
+
+Scored on four columns, as required. **"Catalog support"** means the catalog contains something
+specifically about the *pair*, not just about each leg.
+
+| Pair | Mechanistic complementarity | Catalog support for the **pair**? | Blunts the alkylator response? | Testable in silico on public data? |
+|---|---|---|---|---|
+| **V1 × V2** | **Negative-only.** Both are adjacent; neither opens an immune route. The only interaction is that **both contain exposure-modifying compounds**, and `L-V2-INTERACTION-AXIS-GAP` (**0.85**) shows the project's screening checklist had no axis for the lowering direction in either. | **Yes — as a shared defect**, not a synergy. The V1 finding *generalises into* the V2 row. | ⚠ **YES — additively, and this is the worst pair in the set on this axis.** Two compound classes that each modify drug exposure, screened by a checklist that until night 16 looked in only one direction. | **No.** Needs human PK, not computation. |
+| **V1 × V3** | **Real but internally antagonistic.** Both converge on the cell cycle and on transcriptional amplitude (CDK4/6 ∩ BET ∩ p300/CBP). | **Yes, and it is negative:** `CONFLICT-2` / `L-D1-RETINOID-ANTAGONISM` (**0.70**) — p300/CBP is an **obligate coactivator** for RAR/RXR, so V3's two sub-tracks antagonise each other on **live** targets (`K-40-B2` fired, 4/5 receptors expressed). | **Leave untouched** on the V3 side; **V1's hazard persists.** | **Partly.** Branch expression of the CDK/cyclin and retinoid-receptor modules **is** runnable and **has been run** (Sims 40, 41). Dependency is **BLOCKED** (`n = 0` CRISPR). |
+| **V1 × V4** | **Attractive in general oncology, branch-contraindicated here.** CDK4/6 inhibition is reported to raise antigen presentation and T-cell activation — a textbook enabling pair. | **Yes, and it is discouraging:** `L-V1-CDK-BRANCH-RESISTANCE` (**0.45**) reads the branch cyclin/CDK signature as pointing at **resistance** (3 of 4 PMID 38438376 biomarkers), and CDK4/6i **acts on the bulk, not the reservoir** (ADR-0021). The enabling half also routes through the **downgraded** MHC-I bridge. | **Leave untouched** mechanistically; **V1's PK hazard persists.** | **Partly** — expression yes (done); the row's **own drug-sensitivity falsifier failed its adequacy gate** at `n_both` = 6 vs 8 declared, **and the bar was not lowered.** |
+| **V1 × mRNA** | **Cannot be assessed.** | **No.** | **UNEXAMINED** (V1's half is known; the pair is not). | **Not applicable** until mRNA has a pass. |
+| **V2 × V3** | **Thin.** Both touch DNA-damage response and chromatin, and **SLFN11 is the shared node** (PRC2/EZH2 → SLFN11; `L-V2-SLFN11-EVSI-ASYMMETRY`, **0.55**). | **Partial** — the SLFN11 node is documented in both, but no pair-level claim exists. | **Opposite signs, unresolved.** V3's EZH2 arm would *raise* SLFN11 (pointing **with** the alkylators); V2's lipophilic-antioxidant class would *protect the reservoir* (pointing **against durability**). | **Partly.** The SLFN11 chromatin half is runnable and partly run (Sim 14); **the ferroptosis half is BLOCKED** (Sim 42: 0/7 agents in GDSC2; 4 resources blocked, 6 not searched). |
+| **V2 × V4** | ⭐ **The only pair in the set that addresses BOTH compartments with non-antagonistic mechanisms.** V4's routes act on the **bulk and the MRD window**; `L-V2-OMEGA3-RESERVOIR` (**0.35**) proposes omega-3 membrane enrichment **sensitises the GPX4-dependent persister reservoir** — the compartment V4 demonstrably cannot reach (Sim 43's lines are all CD99-high bulk). Nothing in either leg antagonises the other. | **Weak but real, and the only constructive pair-level content in the document.** Both legs exist as register rows; **no pair-level test exists.** ⚠ The **opposite-signed sibling** `L-V2-GPX4-ANTIOXIDANT-INVERSION` (**0.60** mechanism / **0.15** exposure) makes clear that **the wrong V2 compound in this pair makes it worse, not neutral.** | **Leave untouched** on both acute legs; ⚠ **and it is the only pair that targets DURABILITY rather than the acute response.** | ⚠ **NO — BLOCKED, and the block is named.** Sim 42: GDSC2 8.5 contains **0 of 7** ferroptosis agents from 286 enumerated. Blocked: `cancerrxgene.org/api` HTTP 410 · PharmacoDB maintenance · PRISM/CTRP absent from all 73 files of figshare 27993248. **NOT searched: LINCS_LDP, Cosmic-CLP, ChEMBL-Cells, BioGRID ORCS, GEO custom screens, bioRxiv.** **No claim is made that no public ferroptosis screen exists.** |
+| **V2 × mRNA** | **Cannot be assessed.** This is the pair the **architecture** most depends on — `scripts/dispatch.py` gates `v2-lead` on the mRNA summary — and it is the pair with the least content. | **No.** | **UNEXAMINED.** | **Not applicable** until mRNA has a pass. |
+| **V3 × V4** | **THE architectural pair, and the sharpest negative result in this document.** V3's entire purpose in the vector architecture is to enable V4 by re-priming MHC-I. | ⭐ **Yes, extensively, and it is NEGATIVE: `CONFLICT-1`.** PMID **21191066** — raising class I made Ewing cells **resistant**; lowering it **did not raise** killing; 3-D spheroids with *higher* class I were **highly resistant**. PMID **18657862** — inducing or antibody-blocking class I **did not significantly change lysis**; **ligand density did.** Consequence already applied: **CLIN-9 demoted from first to ninth, 0.25, possibly CATEGORICALLY MIS-SPECIFIED.** | **Leave untouched.** | **Partly** — the chromatin and transcript halves are runnable and **have been run** (Sims 14, 40, 41, 43). **The functional half — does raising class I change what any effector does — is NOT runnable in silico**, and `L-V4-IMMUNOPEPTIDOME` is `NOT RUN` and not runnable at all. |
+| **V3 × mRNA** | **Cannot be assessed.** | **No.** | **UNEXAMINED.** | **Not applicable.** |
+| **V4 × mRNA** | **Cannot be assessed — and this is the dependency that matters.** **CLIN-10 (mutanome vaccine) carries mRNA dependency C-1 as UNEXAMINED**, and `scripts/dispatch.py` gates `v4-lead` on the mRNA summary. | **A dependency is recorded; no pair-level finding exists.** | **UNEXAMINED.** | **Not applicable** until mRNA has a pass. **No resource block stands in the way — only dispatch.** |
+
+### 7.3 The decisive observation the pair matrix produces
+
+> **The half of V4 that V3 enables is the half that already failed clinically, and the half of V4 that
+> looks best is the half V3 antagonises.**
+
+V3's bridge delivers **class I**, which feeds the **T-cell** routes — CLIN-2 (SARC028: **Ewing 0/13**)
+and CLIN-13 (**on hold**: the fusion is both uncertain at ~0.42 and, on D1, **cryptic, so no breakpoint
+peptide can be designed**). Meanwhile Sim 43 found the substrate for the **NK/ADCC** routes present, and
+class I is the NK route's **inhibitory** ligand. **So the architecture's central pairing is pointed at
+its weakest sub-route and away from its strongest.** That is not a reason to abandon V3 — it is a reason
+to stop treating "V3 enables V4" as the project's organising assumption, which is exactly what night 15's
+downgrade began and what this comparison completes.
+
+### 7.4 Triples
+
+**No triple is supported, and the pairs say why.** The only pair with constructive content is **V2 × V4**
+(two compartments, non-antagonistic). Adding **V3** to it imports `CONFLICT-1` and antagonises V4's
+better half; adding **V1** imports a documented exposure-lowering hazard and a branch-resistance reading;
+adding **mRNA** adds an unexamined term. **A triple built on an unexamined or antagonistic third leg is
+weaker than the pair, not stronger**, and this document will not assert one to look thorough.
+
+⚠ **The one combination genuinely worth naming is INSIDE V4, not across vectors**, and the comparison
+should say so rather than force it into a cross-vector slot: **a surface-antigen ADCC leg + an IL-15-axis
+or allogeneic-NK effector leg** — antibody supplies targeting, IL-15 supplies and arms the effector, and
+**neither needs class I or a resolved driver.** This is V4's own **SYN-2**, and it is the pairing V4 says
+to prefer post-downgrade. **Sim 43 changes which antigen it should be built on:** GD2 is now **unresolved
+in both directions** (`K-43-E1` fired on `ST8SIA1`; GD2 is a glycolipid and was not measured), while
+**`CD276`/B7-H3 is branch-enriched with complete separation above the Ewing maximum**, MHC-independent,
+fusion-agnostic, and modality-rich. ⚠ **Counterweight, which must be read with it: `CLIN-5` already
+contains a direct negative for the ADCC + NK concept in this family — GD2-CAR-NK FAILED to clear Ewing
+xenografts (PMID 28197367)** — so this is a **re-targeting hypothesis, not a validated pair.**
+
+### 7.5 Does the best combination beat the best single vector?
+
+> **No — and the reason is structural rather than close.**
+
+**Scored against the stated goal, the best combination is V2 × V4, and it does not beat V4 alone.** Both
+its legs are weaker than V4's own content (**0.35**, one cell-line paper, three legs in a single
+publication), **its test is blocked in four named resources and unsearched in six**, and the pair's value
+is entirely in a **compartment** argument that neither leg has demonstrated. **The strongest pairing
+overall is V4-internal** (§7.4), which is not a cross-vector combination at all.
+
+**So the answer to "one vector or a combination?" is: one vector, V4 — with the caveat that the most
+promising structure inside it is itself a two-legged construct, and with V2's reservoir hypothesis
+retained as the one genuinely complementary outside idea.**
