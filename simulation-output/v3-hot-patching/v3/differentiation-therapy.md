@@ -1,3 +1,37 @@
+> # ⚠⚠ STOP — THIS FILE CONTAINS PERSON-DIRECTED SECTIONS THAT ARE OUT OF SCOPE ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck or
+> removed. The out-of-scope sections are still there, deliberately — this warning carries the weight
+> instead of a redaction, because Era-A artifacts are preserved rather than rewritten (ADR-0022,
+> ADR-0025 §1).**
+>
+> **This is an Era-A file (June 2026).** It was written when the working assumption was canonical
+> CIC-DUX4 biology and before **`SCOPE.md`** (ADR-0028) existed. It is **superseded** by
+> `simulation-output/v3-hot-patching/v6/differentiation-therapy.md` (2026-12-26), which covers the same
+> ground and contains none of this.
+>
+> **What specifically is out of scope here, and which boundary each crosses:**
+>
+> | Where | What it does | `SCOPE.md` boundary |
+> |---|---|---|
+> | **§5 "Patient Regimen Assessment (Differentiation-Axis Components)"** (from ~line 349) | Rates the components of **a named individual's actual self-administered regimen**, component by component, as helpful / neutral / of concern | **1** — no assessment of any individual's concurrent regimen, and no "helping / neutral / harmful" **for a person** |
+> | **§3, "Practical implication for this patient"** (~line 244) | Turns a mechanism into an action for one person's vitamin D status | **3** — no start / stop / substitute instruction for an individual |
+> | **§4c "Relevance to this patient"** (~line 327), and the ranked-list row *"Sulforaphane via juicing (this patient's practice)"* (~line 54) | Frames findings as being about one person's practice | **1** |
+> | The timing flag — raising a component **before or while starting high-dose ifosfamide** | Times an intervention to a particular person's treatment window | **4** |
+> | The "this patient is not on / is not a smoker" qualifications throughout | Applies a documented interaction to one person's circumstances | **1** |
+>
+> **How to read this file now.** Its **mechanism content is still usable**: the ATRA/APL existence proof
+> and its honest non-generalization to fusion sarcomas, the retinol-vs-β-carotene distinction with the
+> ATBC/CARET harm signal, the VDR-target-gene material, the butyrate pathway. Its **case framing and its
+> Directness weighting are not** — read them through `CASE-BASELINE.md` §5/§5a (there is **no P0 anchor**;
+> the driver is a coin flip, **D1 0.311 ≈ D4 0.306**). And **every person-directed sentence in it must be
+> read as a historical artifact of how this repository used to be written, never as a statement about any
+> individual.** If a passage here seems to apply to someone's situation, it does not: the useful step is
+> to print it and ask their oncologist, which is what the briefs in
+> `simulation-output/forward-simulation/` exist for.
+>
+> **Not medical advice. Not a diagnosis. Not a second opinion. Not an assessment of anyone's regimen.**
+
 # V3 Hot Patching — Differentiation Therapy Specialist (Clean-Slate v3 Run)
 
 **Summary**: This output covers differentiation-induction approaches relevant to "restoring the

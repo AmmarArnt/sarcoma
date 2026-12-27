@@ -1,0 +1,19 @@
+model	label	text	confidence	start	end
+pharma_detection_superclinical	CHEM	pembrolizumab
+nivolumab
+ipilimumab
+tiragolumab
+atezolizumab
+monalizumab
+NTX1088	0.925	0	79
+pharma_detection_superclinical	CHEM	ifosfamide	0.952	180	190
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.768	205	213
+pharma_detection_superclinical	CHEM	tazemetostat	0.915	222	234
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.961	191	204
+disease_detection_superclinical	DISEASE	sarcoma	0.959	214	221
+anatomy_detection_electramed	Anatomy	1088
+NLRC5
+HLA-E
+NKG2A	0.695	75	97
+anatomy_detection_electramed	Anatomy	Ewing sarcoma
+CIC-DUX4 sarcoma	0.916	191	221

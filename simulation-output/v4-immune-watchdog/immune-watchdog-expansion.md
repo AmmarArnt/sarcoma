@@ -53,7 +53,7 @@ Legend — **Tier** per `sarcoma-contract`. **Conf.** = confidence/transfer-to-C
 | B2 | **TIGIT inhibition** (the brake) | TIGIT on NK/T/Treg binds **PVR/CD155 with higher affinity than DNAM-1** → out-competes the activating receptor → ITIM signaling dampens cytotoxicity; enriched on exhausted TILs | Mechanistic + Clinical-Trial (target validated as druggable, efficacy **negative** — see B4) | M | — | mechanism: standard nectin-axis immunology [cite live for a specific PMID]; clinical: see B4 |
 | B3 | **CD96 (TACTILE) and PVRIG/CD112R inhibition** | Additional inhibitory receptors of the same axis: CD96 competes for PVR; **PVRIG binds Nectin-2/CD112**. They provide redundancy that may explain single-node (TIGIT-only) blockade failure | Mechanistic | L | — | [no verified PMID this session; describe mechanism, cite live before asserting] |
 | B4 | **Anti-TIGIT receptor blockade — phase-3 FAILURES (the floor, examined)** | Tiragolumab (anti-TIGIT) + atezolizumab **did not improve OS** in PD-L1-high NSCLC (SKYSCRAPER-01, final analysis Nov 2024) and failed in ES-SCLC (SKYSCRAPER-02, 2022). Receptor-level blockade of one node was insufficient | Clinical-Trial (negative) | — | F4 (program largely discontinued for this combo) | Roche SKYSCRAPER-01 release 2024-11-26 (verified this session); SKYSCRAPER-02: *JCO* 2023 |
-| B5 | **NTX1088 — anti-PVR (CD155) ligand-side blockade** (mechanistically distinct from B4) | First-in-class mAb against **PVR/CD155**: removes the shared ligand for TIGIT/CD96/PVRIG **and** restores surface DNAM-1 → dual de-repression + co-stimulation in one target. Phase 1 ± pembrolizumab | Clinical-Trial (Phase 1, early) | L | F3 (recruiting Phase 1; not sarcoma-specific) | Nectin Therapeutics / Merck collab; **NCT05378425** (KEYNOTE-E92), verified this session — *status PERISHABLE, re-verify before relying on it* |
+| B5 | **NTX1088 — anti-PVR (CD155) ligand-side blockade** (mechanistically distinct from B4) | First-in-class mAb against **PVR/CD155**: removes the shared ligand for TIGIT/CD96/PVRIG **and** restores surface DNAM-1 → dual de-repression + co-stimulation in one target. Phase 1 ± pembrolizumab | Clinical-Trial (Phase 1, early) | L | F3 — **band UNCHANGED, descriptor CORRECTED 2026-12-27: `NCT05378425` is `ACTIVE_NOT_RECRUITING`, not recruiting** (last update submitted 2026-04-24); not sarcoma-specific | Nectin Therapeutics / Merck collab; **NCT05378425** (KEYNOTE-E92), verified this session — *status PERISHABLE, re-verify before relying on it* |
 
 ### C. NK surveillance, exhaustion, and stress-ligand evasion
 
@@ -97,7 +97,15 @@ This lens is **qualitative** and fusion-agnostic. It is recorded as a standing V
 
 - **Tazemetostat (Tazverik, EZH2i)** — the agent `v4-summary.md` named the "cleanest V3→V4 MHC-I bridge" — was **voluntarily withdrawn from all indications and all markets on 2026-03-09** (Ipsen; secondary hematologic malignancies in the SYMPHONY-1 trial; FDA secondary-primary-malignancy warning). **The EZH2-inhibition *mechanism* of MHC-I priming is unchanged**, but tazemetostat is **no longer an accessible agent**; any MHC-I-priming hypothesis must now route through an alternative EZH2i (e.g., **valemetostat**, in trials — *verify recruitment live*) or a class-I HDACi (entinostat). This supersedes the access (not the mechanism) of `v4-summary.md` rows C1/C2 and the V3→V4 bridge table. Source: Ipsen press release + OncLive/CancerNetwork, accessed 2026-06-03.
 - **Anti-TIGIT (tiragolumab)** — SKYSCRAPER-01 OS-negative (2024-11-26) and SKYSCRAPER-02 negative (2022); treat receptor-level TIGIT monoblockade as a **cautionary precedent**, not a recommendation.
-- **NTX1088 (anti-PVR)** — Phase 1 NCT05378425, status perishable; re-verify before any reliance.
+- **NTX1088 (anti-PVR)** — Phase 1 `NCT05378425`, status perishable; re-verify before any reliance.
+  ⚠ **Re-verified live 2026-12-27 (night 15), ClinicalTrials.gov v2 API, by two agents independently:
+  `ACTIVE_NOT_RECRUITING`** (last update submitted 2026-04-24). **The text above said "recruiting" and that
+  was stale.** What this does and does not change: the **F3 band is UNCHANGED** — F3 already means
+  "clinical-stage somewhere, but no trial open to this disease/geography and no access path", which is if
+  anything *more* true of a non-enrolling trial. **What was wrong was the descriptor, not the band**, and
+  **`ACTIVE_NOT_RECRUITING` carries no negative biology about PVR/CD155** (ADR-0013: not R1, not R2 — it is
+  unclassified on this evidence; a trial that has finished enrolling is the normal course of a phase 1).
+  **The hypothesis in §B5 and the forward hypothesis below stand on their mechanism, not on this status.**
 
 ---
 

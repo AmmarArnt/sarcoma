@@ -1,0 +1,111 @@
+==============================================================================
+Sim 40 - retinoid / VDR axis, split by driver branch (ADR-0029)
+==============================================================================
+Inputs (reused from sims/14, not re-downloaded; sha256 recomputed in THIS session):
+  Model.csv                                                 645,696 B  b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa
+  OmicsExpressionProteinCodingGenesTPMLogp1.csv         506,628,654 B  2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56
+  CRISPRGeneEffect.csv                                  428,678,699 B  3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b
+
+Genes requested: 52  present in matrix: 51  absent from matrix: 1
+  absent (reported, not substituted): RARRES3
+Ewing lines with expression:    24
+CIC-DUX4 lines with expression: 3  -> NCCCDS1X1C1, NCCCDS1X3C1, TE441T
+
+K-40-A0 adequacy gate: PASSES
+
+NOTE: every CIC-DUX4 value is printed individually, for all three lines, in every panel.
+n = 3 is a DIRECTION.  Complete separation is not a probability.
+
+------------------------------------------------------------------------------
+PANEL: lineage / entity controls
+------------------------------------------------------------------------------
+gene        Ewing med   CIC med    delta  <med  CICexpr  CIC-DUX4 lines individually (ADR-0029)
+DUX4           0.0000    0.0841   0.0841     0    False  TE441T=0.084  NCCCDS1X1C1=0.164  NCCCDS1X3C1=0.014
+ETV4           0.1375    9.3470   9.2095     0     True  TE441T=10.136  NCCCDS1X1C1=9.347  NCCCDS1X3C1=9.135
+CD99          10.0788    8.3320  -1.7468     3     True  TE441T=9.862  NCCCDS1X1C1=8.332  NCCCDS1X3C1=8.018
+NKX2-2         5.1811    0.0000  -5.1811     3    False  TE441T=0.124  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+
+------------------------------------------------------------------------------
+PANEL: housekeeping controls (K-40-C1)
+------------------------------------------------------------------------------
+gene        Ewing med   CIC med    delta  <med  CICexpr  CIC-DUX4 lines individually (ADR-0029)
+ACTB          11.0635   11.1026   0.0391     1     True  TE441T=11.103  NCCCDS1X1C1=10.508  NCCCDS1X3C1=11.221
+GAPDH         11.9634   11.5046  -0.4588     2     True  TE441T=12.085  NCCCDS1X1C1=11.332  NCCCDS1X3C1=11.505
+TBP            4.0157    4.0635   0.0478     1     True  TE441T=5.121  NCCCDS1X1C1=3.706  NCCCDS1X3C1=4.064
+RPL13A        11.6409   12.3885   0.7476     1     True  TE441T=11.375  NCCCDS1X1C1=12.764  NCCCDS1X3C1=12.389
+PPIA          12.0789   11.7803  -0.2985     2     True  TE441T=11.645  NCCCDS1X1C1=11.780  NCCCDS1X3C1=12.133
+
+------------------------------------------------------------------------------
+PANEL: RETINOID axis
+------------------------------------------------------------------------------
+gene        Ewing med   CIC med    delta  <med  CICexpr  CIC-DUX4 lines individually (ADR-0029)
+RARA           3.9164    2.8817  -1.0348     3     True  TE441T=2.727  NCCCDS1X1C1=2.882  NCCCDS1X3C1=3.184
+RARB           0.1375    0.1635   0.0260     1    False  TE441T=0.164  NCCCDS1X1C1=0.029  NCCCDS1X3C1=0.623
+RARG           4.1667    3.6882  -0.4785     2     True  TE441T=2.854  NCCCDS1X1C1=3.688  NCCCDS1X3C1=4.208
+RXRA           3.9518    4.3161   0.3643     1     True  TE441T=5.350  NCCCDS1X1C1=4.316  NCCCDS1X3C1=3.716
+RXRB           5.2744    5.0440  -0.2305     3     True  TE441T=5.044  NCCCDS1X1C1=4.713  NCCCDS1X3C1=5.090
+RXRG           0.8902    0.0000  -0.8902     3    False  TE441T=0.111  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+CRABP1         6.4128    0.4542  -5.9586     3    False  TE441T=0.740  NCCCDS1X1C1=0.111  NCCCDS1X3C1=0.454 **BRANCH-ABSENT**
+CRABP2         2.0007    0.3334  -1.6672     3    False  TE441T=1.575  NCCCDS1X1C1=0.333  NCCCDS1X3C1=0.227 **BRANCH-ABSENT**
+RBP1           5.6956    0.5361  -5.1596     3    False  TE441T=0.536  NCCCDS1X1C1=0.111  NCCCDS1X3C1=1.029 **BRANCH-ABSENT**
+RBP4           0.3781    0.0000  -0.3781     3    False  TE441T=0.098  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+STRA6          0.9594    0.0000  -0.9594     3    False  TE441T=0.310  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+TTR            0.0000    0.0000   0.0000     0    False  TE441T=0.000  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+ALDH1A1        3.5854    0.0000  -3.5854     3    False  TE441T=1.526  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+ALDH1A2        0.0144    0.0704   0.0560     0    False  TE441T=0.043  NCCCDS1X1C1=0.287  NCCCDS1X3C1=0.070
+ALDH1A3        0.4477    6.5278   6.0801     0     True  TE441T=1.485  NCCCDS1X1C1=6.528  NCCCDS1X3C1=7.831
+RDH10          3.4716    2.7719  -0.6997     2     True  TE441T=3.600  NCCCDS1X1C1=2.548  NCCCDS1X3C1=2.772
+DHRS3          2.2794    4.9768   2.6974     0     True  TE441T=5.064  NCCCDS1X1C1=2.307  NCCCDS1X3C1=4.977
+ADH7           0.0000    0.0000   0.0000     0    False  TE441T=0.176  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+CYP26A1        0.0144    0.3103   0.2960     1    False  TE441T=0.000  NCCCDS1X1C1=0.310  NCCCDS1X3C1=0.731
+CYP26B1        4.0759    0.1110  -3.9649     3    False  TE441T=0.227  NCCCDS1X1C1=0.070  NCCCDS1X3C1=0.111 **BRANCH-ABSENT**
+CYP26C1        0.0000    0.0000   0.0000     0    False  TE441T=0.000  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.057
+RARRES1        0.0495    0.0144  -0.0351     2    False  TE441T=0.299  NCCCDS1X1C1=0.014  NCCCDS1X3C1=0.000
+RARRES2        1.3979    0.0000  -1.3979     3    False  TE441T=1.269  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+RARRES3     -- not in matrix / no data (reported, not substituted)
+STRA8          0.0000    0.0000   0.0000     0    False  TE441T=0.000  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+HOXA1          0.0286    0.0000  -0.0286     2    False  TE441T=0.029  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+NCOR1          5.4863    5.4506  -0.0357     2     True  TE441T=6.541  NCCCDS1X1C1=5.334  NCCCDS1X3C1=5.451
+NCOR2          5.3864    3.9514  -1.4350     2     True  TE441T=5.912  NCCCDS1X1C1=3.951  NCCCDS1X3C1=2.930
+EP300          4.5344    4.6282   0.0938     1     True  TE441T=6.149  NCCCDS1X1C1=4.628  NCCCDS1X3C1=4.256
+CREBBP         4.4265    4.3356  -0.0909     2     True  TE441T=5.337  NCCCDS1X1C1=4.336  NCCCDS1X3C1=3.828
+NRIP1          0.1243    5.4931   5.3689     0     True  TE441T=5.859  NCCCDS1X1C1=5.493  NCCCDS1X3C1=5.353
+
+------------------------------------------------------------------------------
+PANEL: VDR axis
+------------------------------------------------------------------------------
+gene        Ewing med   CIC med    delta  <med  CICexpr  CIC-DUX4 lines individually (ADR-0029)
+VDR            0.2690    0.0841  -0.1850     2    False  TE441T=0.651  NCCCDS1X1C1=0.084  NCCCDS1X3C1=0.014
+RXRA           3.9518    4.3161   0.3643     1     True  TE441T=5.350  NCCCDS1X1C1=4.316  NCCCDS1X3C1=3.716
+CYP27B1        1.4876    0.3785  -1.1091     3    False  TE441T=1.480  NCCCDS1X1C1=0.098  NCCCDS1X3C1=0.379 **BRANCH-ABSENT**
+CYP24A1        1.9107    0.0000  -1.9107     3    False  TE441T=0.164  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+CYP2R1         3.9919    3.2141  -0.7777     2     True  TE441T=4.142  NCCCDS1X1C1=3.205  NCCCDS1X3C1=3.214
+CYP27A1        0.5260    0.0841  -0.4420     2    False  TE441T=1.151  NCCCDS1X1C1=0.070  NCCCDS1X3C1=0.084
+GC             0.0426    0.0000  -0.0426     3    False  TE441T=0.000  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000 **BRANCH-ABSENT**
+LRP2           0.0000    0.0000   0.0000     0    False  TE441T=0.029  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+CUBN           0.3389    0.0976  -0.2412     3    False  TE441T=0.189  NCCCDS1X1C1=0.098  NCCCDS1X3C1=0.014 **BRANCH-ABSENT**
+CAMP           0.0000    0.0000   0.0000     0    False  TE441T=0.000  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+CDKN1A         3.5776    5.7803   2.2027     0     True  TE441T=6.868  NCCCDS1X1C1=5.780  NCCCDS1X3C1=5.714
+S100G          0.0000    0.0000   0.0000     0    False  TE441T=0.000  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+TRPV6          0.0144    0.0000  -0.0144     2    False  TE441T=0.043  NCCCDS1X1C1=0.000  NCCCDS1X3C1=0.000
+
+K-40-C1 housekeeping control: does NOT fire (0/5 controls branch-absent)
+
+K-40-B1 primary kill: does NOT fire (0/5 core receptors branch-absent: none)
+K-40-B2 reversal:     FIRES (expressed in CIC: ['RARA', 'RARG', 'RXRA', 'RXRB']; above Ewing median: ['RARB', 'RXRA'])
+
+K-40-D1 VDR arm: does NOT fire (VDR CIC median 0.0841 vs Ewing 0.2690)
+
+K-40-E1 CRISPR block: FIRES - 0 of 3 CIC-DUX4 lines and 27 of 24 Ewing lines are in the 1178-line CRISPR matrix
+  This is a BLOCK, not a biological kill (ADR-0026).  Searched: DepMap 24Q4 CRISPR, enumerated in full.
+  NOT searched: Project Score/Sanger, BioGRID ORCS, GEO custom screens, bioRxiv.
+  Named access blocks: DepMap PRISM, CTRP, depmap.org/portal/api.
+
+==============================================================================
+SUMMARY
+==============================================================================
+Genes meeting the BRANCH-ABSENCE bar across both axes (13): ALDH1A1, CRABP1, CRABP2, CUBN, CYP24A1, CYP26B1, CYP27B1, GC, RARRES2, RBP1, RBP4, RXRG, STRA6
+Housekeeping controls meeting it: 0/5 (none) - the ADR-0029 discipline
+
+Wrote sim40_verdict.json
+Research simulation only. Not medical advice, not a diagnosis, not about any individual.

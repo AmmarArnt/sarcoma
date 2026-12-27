@@ -1,0 +1,63 @@
+NLRC5
+HLA-B
+HLA-A
+HLA-C
+HLA-E
+B2M
+TAP1
+PSMB8
+PSMB9
+STAT1
+IFNG
+NKG2A
+KLRC1
+KLRD1
+NKG2D
+KLRK1
+DNAM-1
+CD226
+TIGIT
+PVR
+NECTIN2
+MICA
+MICB
+ULBP1
+B7-H6
+NCR3
+PDCD1
+CD274
+CTLA4
+TGFB1
+IL15
+GD2
+B7-H3
+CD276
+MAGEA4
+NY-ESO-1
+CTAG1B
+EZH2
+EP300
+CREBBP
+CIC
+DUX4
+pembrolizumab
+nivolumab
+ipilimumab
+tiragolumab
+monalizumab
+dinutuximab beta
+nogapendekin alfa inbakicept
+tazemetostat
+afamitresgene autoleucel
+talimogene laherparepvec
+vincristine
+doxorubicin
+cyclophosphamide
+ifosfamide
+etoposide
+butyrate
+Ewing sarcoma
+small round cell sarcoma
+fibrosarcoma
+melanoma
+non-small cell lung cancer

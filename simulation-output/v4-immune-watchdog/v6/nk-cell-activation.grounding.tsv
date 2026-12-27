@@ -1,0 +1,42 @@
+model	label	text	confidence	start	end
+protein_detection_pubmed	protein_familiy_or_group	KIR	0.904	9	12
+protein_detection_pubmed	protein	NKG2D
+MICA
+MICB
+ULBP1
+NKp30
+B7	0.921	13	43
+protein_detection_pubmed	protein	H6
+NCR3LG1
+DNAM-1
+CD226	0.905	44	67
+protein_detection_pubmed	protein	CD155
+Nectin-2	0.933	72	86
+protein_detection_pubmed	protein	NKG2A
+HLA-E
+HLA-G
+B2M
+TAP1
+CD16A
+GD2
+IL1RAP
+EphA2	0.920	93	142
+protein_detection_pubmed	protein	IL-15	0.934	148	153
+protein_detection_pubmed	protein_familiy_or_group	TGF-beta	0.851	230	238
+protein_detection_pubmed	protein	EZH2	0.918	239	243
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.961	244	257
+disease_detection_superclinical	DISEASE	sarcoma	0.928	267	274
+anatomy_detection_electramed	Anatomy	NK cells	0.962	0	8
+anatomy_detection_electramed	Anatomy	NKG2D	0.500	13	18
+anatomy_detection_electramed	Anatomy	D	0.547	17	18
+anatomy_detection_electramed	Anatomy	NKp30
+B7-H6
+NCR3LG1	0.895	35	54
+anatomy_detection_electramed	Anatomy	CD226
+PVR	0.596	62	71
+anatomy_detection_electramed	Anatomy	B2M	0.597	111	114
+anatomy_detection_electramed	Anatomy	1
+CD16A	0.543	118	125
+anatomy_detection_electramed	Anatomy	2
+Ewing sarcoma
+CIC-DUX4 sarcoma	0.954	242	274

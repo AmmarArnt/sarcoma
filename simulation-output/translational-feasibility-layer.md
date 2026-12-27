@@ -110,7 +110,7 @@ this table adds axis 3 only.** Nothing here is a recommendation to obtain, enrol
 
 | Intervention (vector) | Feasibility band (as of Jun 2026) | Development stage / regulatory status | Trial availability | Geography | Repurposing route | Major translational barrier |
 |---|---|---|---|---|---|---|
-| **Tazemetostat — EZH2i** (V3→V4) | **F4 (US), F3 (EU)** ⬇ **was F1** | FDA accelerated approval epithelioid sarcoma (2020-01-23) + FL (2020-06-18), **both voluntarily withdrawn by Ipsen 2026-03-09 (all US indications)**; **never EMA-approved** | Withdrawal followed SYMPHONY-1 safety signal; oncology trials affected | US (now closed), never EU | Off-label route **closed** by market withdrawal | **Secondary hematologic malignancies** in the SYMPHONY-1 *combination*; commercial withdrawal — see §5.1 |
+| **Tazemetostat — EZH2i** (V3→V4) | **REVISED 2026-12-27 → F5-US, F5-EU** (was *"F4 (US), **F3 (EU)**"* — **the EU band was wrong and is corrected, not retracted**; see the dated block "§Night-15 correction") | FDA accelerated approval epithelioid sarcoma (2020-01-23) + FL (2020-06-18); **FDA approval of NDA 211723 withdrawn EFFECTIVE 2026-06-22** (Federal Register 2026-12367, 91 FR 37120). **EU: no marketing authorisation ever — and the orphan designations were never for any sarcoma** | Withdrawal followed the SYMPHONY-1 second-primary-malignancy signal; all trials and expanded-access programmes discontinued | US (closed), EU (**never authorised**) | Off-label route **closed** — withdrawal of approval, not merely of marketing | **Second primary malignancies** in the SYMPHONY-1 *combination*, cited in the withdrawal notice itself; see §5.1 and the night-15 block |
 | **Valemetostat — EZH1/2i** (V3→V4; alternative to tazemetostat) | **F2 (trials), F1 (Japan only, distant indication)** | Approved **Japan** (EZHARMIA): aggressive ATL 2022-09, R/R PTCL 2024-06; no US/EU approval | Solid-tumor trials recruiting (NCT06244485 + DXd-ADC combos; NCT07303387; pediatric NCCH1904 showed activity in **INI1-negative** tumors) | Japan (approved); US/EU trial-only | Hematologic→solid-tumor trial expansion | No CIC-DUX4 data; geography; combos are with ADCs, not standalone |
 | **Entinostat — class-I HDACi** (V3→V4) | **F3** | No approval anywhere; pivotal breast trial (E2112, +exemestane) did **not** meet OS `[VERIFY]` | Earlier-phase combos persist `[VERIFY]` | — | — | Repeated late-phase failures; narrow window |
 | **Vorinostat — pan-HDACi** (V3→V4) | **F1 (US), F4/none (EU)** | FDA CTCL approval 2006; **not approved in EU** (application withdrawn) `[VERIFY EU specifics]` | Investigator trials in solid tumors exist | US (CTCL), not EU | CTCL→off-label | Toxicity overlap with ifosfamide; pan-HDAC non-selectivity |
@@ -374,3 +374,96 @@ which is a second and independent reason to keep holding it.
 
 *Correction block verified live 2026-12-21 (ClinicalTrials.gov API v2 + NCBI E-utilities). The bands in
 the body above were verified 2026-12-19/18 and are superseded only where this block says so.*
+
+---
+
+## Dated correction block — 2026-12-27 (night 15). The body above is revised, NOT retracted.
+
+> Added under the ADR-0009 maintenance rule, on an owner decision of 2026-12-26 that this layer's **EU
+> band for tazemetostat be revised to the regulator record rather than the layer being retracted**. Every
+> fact below was read from a **primary regulator source in this session**; nothing is carried forward from
+> an earlier night unchecked. **Perishable from 2026-12-28 — re-verify before any external use. Not
+> medical advice and not a treatment recommendation.**
+
+### 1. The US withdrawal: the date in this repository was wrong, and it conflated three events
+
+The repository carried **2026-03-09** as the date tazemetostat's "US indications were withdrawn." That is
+the date of **Ipsen's market-withdrawal announcement**, a company action. The **FDA withdrawal of approval
+is a separate, later, regulatory act**, and the primary record pins it precisely:
+
+| Date | Event | Source |
+|---|---|---|
+| 2020-01-23 | FDA accelerated approval, NDA 211723, **epithelioid sarcoma** | the withdrawal notice, recounting the approval history |
+| 2020-06-18 | FDA accelerated approval, **two follicular-lymphoma indications** (under Type 9 NDA 213400, administratively closed at approval; indications inherited by parent NDA 211723) | ditto |
+| **2026-03-06** | **Epizyme notified FDA** of the increased rate of second primary malignancies in the TAZVERIK arm of **SYMPHONY-1 (EZH-302)** — the trial required to confirm the two FL indications — **and, at the same time, that it was withdrawing TAZVERIK from marketing in the United States** | ditto, verbatim |
+| **2026-03-09** | **Ipsen's market-withdrawal announcement.** A company announcement, not the FDA action | trade press. **HUTCHMED acted the same day for China/HK/Macau and Eisai separately on 2026-03-19 for Japan** — which is why **"worldwide" is overstated and has been dropped** |
+| 2026-04-16 / 2026-04-20 | FDA met Epizyme to discuss voluntary withdrawal; FDA then requested in writing that Epizyme waive the expedited withdrawal procedures of FD&C Act § 506(c)(3)(B) | the notice |
+| 2026-04-30 | Epizyme's letter asking FDA to withdraw approval of NDA 211723 under 21 CFR 314.150(d), waiving expedited procedures | the notice |
+| **2026-06-22** | **FDA APPROVAL WITHDRAWN — the effective date, all three indications.** Verbatim: *"Approval is withdrawn as of June 22, 2026."* Stated reason: the increased rate of second primary malignancies in the confirmatory trial | **Federal Register doc 2026-12367, 91 FR 37120–37121**, Notice, Docket FDA-2026-N-6402, filed 6-18-26; **read in full live 2026-12-27** |
+
+**Use 2026-06-22.** The distinction is not pedantry: withdrawal of *approval* closes the off-label route
+that withdrawal of *marketing* alone would not, which is why the band moves to **F5-US** rather than F4.
+
+> ⚠ **METHOD NOTE, and it generalises beyond this drug: openFDA LAGS the Federal Register.** Checked
+> 2026-12-26: `drug/drugsfda.json` read only `marketing_status: "Discontinued"` for NDA211723 with **no
+> 2026 withdrawal submission at all**; `drug/label.json` served an **effective 2026-04-29 label still
+> carrying BOTH indications**; `drug/ndc.json` carried a forward-dated `marketing_end_date` of
+> **2029-04-30**. **An openFDA-only check misses this withdrawal entirely.** For a withdrawal of approval,
+> go to the Federal Register. This note is why night 14 was right to record the substance as supported and
+> the date as uncorroborated rather than editing either.
+
+### 2. The EU band — corrected from the Community Register, and it is narrower than previously recorded
+
+Read live 2026-12-27 from the **EU Community Register of orphan medicinal products** (the register's own
+JSON datasets, both the active and not-active lists, plus each designation's own detail page) and from the
+**Community Register of authorised human medicinal products**:
+
+| Designation | Indication | Sponsor / designated | Status read 2026-12-27 | Removal |
+|---|---|---|---|---|
+| `EU/3/18/2004` | diffuse large B-cell lymphoma | Ipsen Pharma / 2018-03-21 | **WITHDRAWN** | "Removal of orphan designation from Community Register", procedure closed **2026-04-10** |
+| `EU/3/18/2005` | **follicular lymphoma** | Ipsen Pharma / 2018-03-21 | **ACTIVE — still listed** | **none** |
+| `EU/3/18/2006` | malignant mesothelioma | Ipsen Pharma / 2018-03-21 | **WITHDRAWN** | "Removal of orphan designation from Community Register", procedure closed **2026-04-10** |
+
+**Three findings, and two of them correct our own correction:**
+
+1. **There is no EU marketing authorisation.** The authorised human-medicines register returns **zero**
+   entries for tazemetostat or TAZVERIK, and all three orphan designations carry an **empty linked-product
+   field**. `F3 (EU)` in the June table implied an EU access route one rung better than the US one. **There
+   has never been an EU route at all → F5-EU.** This is the substantive correction and it is the one the
+   owner asked for.
+2. **"The orphan designation was withdrawn in April 2026" is TWO OF THREE, and the date is 2026-04-10** —
+   not "April 2026" generally, and not all of them. **`EU/3/18/2005` (follicular lymphoma) is still
+   active.** An orphan designation surviving a withdrawal of approval is not a contradiction — designation
+   and authorisation are different instruments — but a reader told "the designation was withdrawn" would
+   get the register wrong.
+3. **None of the three EU designations was for a sarcoma of any kind.** They are DLBCL, follicular
+   lymphoma and mesothelioma. **There was never an EU sarcoma designation to withdraw**, so no EU
+   regulatory event ever bore on the epithelioid-sarcoma indication, let alone on a round-cell one.
+
+> ⚠ **A BLOCK, named rather than reported as an absence (ADR-0026).** The **EMA's own** surfaces were not
+> read. `ema.europa.eu/en/medicines` serves a **client-side JavaScript medicine finder** that returns no
+> result to a non-JS client, and `ema.europa.eu/en/medicines/ema_group_types/ema_orphan` returned **HTTP
+> 429** with no `Retry-After`. **The findings above rest entirely on the European Commission's Community
+> Register, which is the legal register and is sufficient for them — but "EMA was not read" is recorded
+> here, not silently folded in.** The Commission register pages are themselves JS-rendered; the data was
+> obtained from the JSON datasets embedded in the page source, not from the rendered table.
+
+### 3. What this changes, and what it does not
+
+**Changed:** the EU band (F3 → **F5-EU**), the US band (F4 → **F5-US**), the withdrawal date
+(2026-03-09 → **2026-06-22**), and the word "worldwide" (**dropped**).
+
+**Unchanged:** every evidence tier and every mechanism in this layer. A feasibility band is an *access*
+judgement; **it is not a statement about biology** (ADR-0013). Tazemetostat's collapse is **R4 + R2** —
+regulatory, plus a confirmatory-trial safety failure — and the **EZH2-inhibition node itself is not
+pharmacologically closed**: the 2026-12-21 block above records `zeprumetostat` (approved China,
+conditional) and valemetostat (approved Japan) and holds the **class/node at F3**. That reading stands.
+
+**⚠ Carried as a separate, open question, not settled here:** PMID 42599162 argues the SYMPHONY-1 myeloid
+risk is **on-target EZH2 biology**, i.e. a concern bearing on the whole class rather than on one molecule.
+If that holds it would condition the class/node band above, which currently rests on two *other* approved
+EZH2/EZH1 inhibitors. It is an **argument in a perspective article, not trial data → `Mechanistic`**, and
+it is the V3 lead's to reconcile, not this layer's to pre-empt.
+
+*Night-15 correction block. Federal Register and EU Community Register read live 2026-12-27; openFDA
+figures quoted from night 14's 2026-12-26 run and labelled as such. Perishable. Not medical advice.*

@@ -1,0 +1,88 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.960	484	497
+disease_detection_superclinical	DISEASE	round cell sarcoma
+fibrosarcoma
+melanoma
+non-small cell lung cancer	0.876	504	571
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5
+HLA-B
+HLA-A
+HLA-C
+HLA-E
+B2M
+TAP1
+PSMB8
+PSMB9
+STAT1
+IFNG
+NKG2A
+KLRC1
+KLRD1
+NKG2D
+KLRK1
+DNAM-1
+CD226	0.885	0	104
+oncology_detection_superclinical	Organism	TIGIT	0.446	105	110
+oncology_detection_superclinical	Gene_or_gene_product	PVR
+NECTIN2	0.527	111	122
+oncology_detection_superclinical	Organism	MICA
+MICB	0.717	123	132
+oncology_detection_superclinical	Gene_or_gene_product	ULBP1	0.888	133	138
+oncology_detection_superclinical	Cell	B7	0.869	139	141
+oncology_detection_superclinical	Cell	H6
+NCR3	0.726	142	149
+oncology_detection_superclinical	Gene_or_gene_product	PDCD1
+CD274
+CTLA4
+TGFB1
+IL15
+GD2
+B7	0.891	150	185
+oncology_detection_superclinical	Gene_or_gene_product	H3
+CD276
+MAGEA4
+NY-ESO-1
+CTAG1B
+EZH2
+EP300
+CREBBP
+CIC
+DUX4	0.886	186	244
+oncology_detection_superclinical	Simple_chemical	pembrolizumab
+nivolumab
+ipilimumab
+tiragolumab
+monalizumab
+dinutuximab beta
+nogapendekin alfa inbakicept
+tazemetostat
+afamitresgene autoleucel
+talimogene laherparepvec
+vincristine
+doxorubicin
+cyclophosphamide
+ifosfamide
+etoposide
+butyrate	0.847	245	483
+oncology_detection_superclinical	Cancer	Ewing sarcoma
+small round cell sarcoma
+fibrosarcoma
+melanoma
+non-small cell lung cancer	0.815	484	571
+anatomy_detection_electramed	Anatomy	NLRC5
+HLA-B
+HLA-A	0.743	0	17
+anatomy_detection_electramed	Anatomy	KLRC1	0.540	68	73
+anatomy_detection_electramed	Anatomy	226	0.667	101	104
+anatomy_detection_electramed	Anatomy	B7-H6
+NCR3
+PDCD1	0.857	139	155
+anatomy_detection_electramed	Anatomy	IL15
+GD2
+B7-H3
+CD276	0.855	174	194
+anatomy_detection_electramed	Anatomy	Ewing sarcoma
+small round cell sarcoma
+fibrosarcoma
+melanoma
+non-small cell lung cancer	0.960	484	571

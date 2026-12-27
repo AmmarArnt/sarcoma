@@ -1,0 +1,44 @@
+team	model	label	confidence	start	end	text
+v1-lead	pharma_detection_superclinical	CHEM	0.823	0	4	RARA
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	0.882	0	314	RARA | RARB | RARG | RXRA | RXRB | RXRG | CRABP1 | CRABP2 | RBP1 | RBP4 | STRA6 | TTR | ALDH1A1 | ALDH1A2 | ALDH1A3 | RDH10 | DHRS3 | ADH7 | CYP26A1 | CYP26B1 | CYP26C1 | RARRES1 | RARRES2 | RARRES3 | STRA8 | HOXA1 | NCOR1 | NCOR2 | EP300 | CREBBP | NRIP1 | VDR | CYP27B1 | CYP24A1 | CYP2R1 | CYP27A1 | GC | LRP2 | CUBN | CAMP | CDKN1A | S100G | TRPV6 | ACTB | GAPDH | TBP | RPL13A | PPIA | DUX4 | ETV4 | CD99 | NKX2
+v1-lead	pharma_detection_superclinical	CHEM	0.756	15	29	RXRA | RXRB | RXRG
+v1-lead	pharma_detection_superclinical	CHEM	0.619	183	189	CREBBP
+v1-lead	pharma_detection_superclinical	CHEM	0.678	295	299	DUX4
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	0.918	315	354	2 | GPX4 | CDK4 | CDK6 | CCND2 | CCNE1 | RB1 | SLFN11
+v1-lead	chemical_detection_pubmed	CHEM	0.892	355	457	retinoic acid | all-trans retinoic acid | retinol | vitamin D | calcitriol | tazemetostat | valemetostat | inobrodib
+v1-lead	pharma_detection_superclinical	CHEM	0.855	355	457	retinoic acid | all-trans retinoic acid | retinol | vitamin D | calcitriol | tazemetostat | valemetostat | inobrodib
+v1-lead	oncology_detection_superclinical	Simple_chemical	0.881	355	462	retinoic acid | all-trans retinoic acid | retinol | vitamin D | calcitriol | tazemetostat | valemetostat | inobrodib | p300
+v1-lead	oncology_detection_superclinical	Gene_or_gene_product	0.693	459	471	300 | CBP | EZH2
+v1-lead	oncology_detection_superclinical	Cancer	0.828	472	525	Ewing sarcoma | CIC-DUX4 sarcoma | CIC-rearranged sarcoma
+v1-lead	pharma_detection_superclinical	CHEM	0.519	486	494	CIC-DUX4
+v1-lead	pharma_detection_superclinical	CHEM	0.955	503	517	CIC-rearranged
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	0.882	0	314	RARA | RARB | RARG | RXRA | RXRB | RXRG | CRABP1 | CRABP2 | RBP1 | RBP4 | STRA6 | TTR | ALDH1A1 | ALDH1A2 | ALDH1A3 | RDH10 | DHRS3 | ADH7 | CYP26A1 | CYP26B1 | CYP26C1 | RARRES1 | RARRES2 | RARRES3 | STRA8 | HOXA1 | NCOR1 | NCOR2 | EP300 | CREBBP | NRIP1 | VDR | CYP27B1 | CYP24A1 | CYP2R1 | CYP27A1 | GC | LRP2 | CUBN | CAMP | CDKN1A | S100G | TRPV6 | ACTB | GAPDH | TBP | RPL13A | PPIA | DUX4 | ETV4 | CD99 | NKX2
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	0.913	0	354	RARA | RARB | RARG | RXRA | RXRB | RXRG | CRABP1 | CRABP2 | RBP1 | RBP4 | STRA6 | TTR | ALDH1A1 | ALDH1A2 | ALDH1A3 | RDH10 | DHRS3 | ADH7 | CYP26A1 | CYP26B1 | CYP26C1 | RARRES1 | RARRES2 | RARRES3 | STRA8 | HOXA1 | NCOR1 | NCOR2 | EP300 | CREBBP | NRIP1 | VDR | CYP27B1 | CYP24A1 | CYP2R1 | CYP27A1 | GC | LRP2 | CUBN | CAMP | CDKN1A | S100G | TRPV6 | ACTB | GAPDH | TBP | RPL13A | PPIA | DUX4 | ETV4 | CD99 | NKX2-2 | GPX4 | CDK4 | CDK6 | CCND2 | CCNE1 | RB1 | SLFN11
+v3-synthetic-lethality	protein_detection_pubmed	protein	0.93	0	136	RARA | RARB | RARG | RXRA | RXRB | RXRG | CRABP1 | CRABP2 | RBP1 | RBP4 | STRA6 | TTR | ALDH1A1 | ALDH1A2 | ALDH1A3 | RDH10 | DHRS3 | ADH7 | CYP26A1 | CYP26B1 | CYP26C1 | RARRES1
+v3-synthetic-lethality	protein_detection_pubmed	protein	0.676	143	144	2
+v3-synthetic-lethality	protein_detection_pubmed	protein	0.91	151	314	3 | STRA8 | HOXA1 | NCOR1 | NCOR2 | EP300 | CREBBP | NRIP1 | VDR | CYP27B1 | CYP24A1 | CYP2R1 | CYP27A1 | GC | LRP2 | CUBN | CAMP | CDKN1A | S100G | TRPV6 | ACTB | GAPDH | TBP | RPL13A | PPIA | DUX4 | ETV4 | CD99 | NKX2
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	0.918	315	354	2 | GPX4 | CDK4 | CDK6 | CCND2 | CCNE1 | RB1 | SLFN11
+v3-synthetic-lethality	protein_detection_pubmed	protein	0.935	315	354	2 | GPX4 | CDK4 | CDK6 | CCND2 | CCNE1 | RB1 | SLFN11
+v3-synthetic-lethality	oncology_detection_superclinical	Simple_chemical	0.881	355	462	retinoic acid | all-trans retinoic acid | retinol | vitamin D | calcitriol | tazemetostat | valemetostat | inobrodib | p300
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	0.888	458	477	p300 | CBP | EZH2 | Ewing
+v3-synthetic-lethality	protein_detection_pubmed	protein	0.931	458	471	p300 | CBP | EZH2
+v3-synthetic-lethality	oncology_detection_superclinical	Gene_or_gene_product	0.693	459	471	300 | CBP | EZH2
+v3-synthetic-lethality	oncology_detection_superclinical	Cancer	0.828	472	525	Ewing sarcoma | CIC-DUX4 sarcoma | CIC-rearranged sarcoma
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	0.852	486	494	CIC-DUX4
+v3-synthetic-lethality	genome_detection_bioclinical	GENE/PROTEIN	0.924	503	525	CIC-rearranged sarcoma
+v3-synthetic-lethality	protein_detection_pubmed	protein	0.891	503	517	CIC-rearranged
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	0.882	0	314	RARA | RARB | RARG | RXRA | RXRB | RXRG | CRABP1 | CRABP2 | RBP1 | RBP4 | STRA6 | TTR | ALDH1A1 | ALDH1A2 | ALDH1A3 | RDH10 | DHRS3 | ADH7 | CYP26A1 | CYP26B1 | CYP26C1 | RARRES1 | RARRES2 | RARRES3 | STRA8 | HOXA1 | NCOR1 | NCOR2 | EP300 | CREBBP | NRIP1 | VDR | CYP27B1 | CYP24A1 | CYP2R1 | CYP27A1 | GC | LRP2 | CUBN | CAMP | CDKN1A | S100G | TRPV6 | ACTB | GAPDH | TBP | RPL13A | PPIA | DUX4 | ETV4 | CD99 | NKX2
+v4-lead	anatomy_detection_electramed	Anatomy	0.463	60	63	TTR
+v4-lead	anatomy_detection_electramed	Anatomy	0.655	88	99	RDH10 | DHRS3
+v4-lead	anatomy_detection_electramed	Anatomy	0.684	103	104	7
+v4-lead	anatomy_detection_electramed	Anatomy	0.903	231	233	GC
+v4-lead	anatomy_detection_electramed	Anatomy	0.754	300	314	ETV4 | CD99 | NKX2
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	0.918	315	354	2 | GPX4 | CDK4 | CDK6 | CCND2 | CCNE1 | RB1 | SLFN11
+v4-lead	anatomy_detection_electramed	Anatomy	0.507	330	337	6 | CCND2
+v4-lead	oncology_detection_superclinical	Simple_chemical	0.881	355	462	retinoic acid | all-trans retinoic acid | retinol | vitamin D | calcitriol | tazemetostat | valemetostat | inobrodib | p300
+v4-lead	oncology_detection_superclinical	Gene_or_gene_product	0.693	459	471	300 | CBP | EZH2
+v4-lead	anatomy_detection_electramed	Anatomy	0.9	470	525	2 | Ewing sarcoma | CIC-DUX4 sarcoma | CIC-rearranged sarcoma
+v4-lead	disease_detection_superclinical	DISEASE	0.962	472	485	Ewing sarcoma
+v4-lead	oncology_detection_superclinical	Cancer	0.828	472	525	Ewing sarcoma | CIC-DUX4 sarcoma | CIC-rearranged sarcoma
+v4-lead	disease_detection_superclinical	DISEASE	0.921	495	502	sarcoma
+v4-lead	disease_detection_superclinical	DISEASE	0.95	518	525	sarcoma

@@ -1,5 +1,166 @@
 # Small Round-Cell Sarcoma, CIC-like / Ewing-like, No Confirmed Fusion — Hypothesis Catalog (v5)
 
+> ## ⚠ REVISION NOTICE — 2026-12-27 (night 15). v5 is REVISED IN PLACE, not superseded and not retracted.
+>
+> **Read this before §0.** On an owner decision of 2026-12-26, the MHC-I bridge was **re-examined from
+> both directions and the documents resting on it were revised, rather than either challenge being filed
+> as a caution.** This notice is that revision. **v5 remains the headline catalog**; `protocol-v4` and
+> earlier remain preserved Era-A baselines (ADR-0022) and are **not** retro-edited.
+>
+> ### 1. The MHC-I bridge is downgraded from a *bridge* to a *hypothesis under test*
+>
+> v5's §0 row 6 said the p300/CBP node *"STANDS, and gained its first independent in-silico support."*
+> **That reading is withdrawn.** Three things bear on it, two against and one for, and the net is a
+> downgrade:
+>
+> - **Against the EZH2 leg (`Mechanistic`).** **PMID 42599162** argues the SYMPHONY-1 hematologic
+>   second-primary-malignancy signal (**5.7% vs none**, three deaths) is **on-target EZH2 biology** — a
+>   **class-level** concern across EZH2 inhibition, not one molecule's problem. It is **an argument in a
+>   perspective article, not trial data.** The leg also has **no vehicle**: tazemetostat's FDA approval
+>   is withdrawn **effective 2026-06-22**, there is **no EU authorisation and never was**, and no
+>   round-cell indication ever existed. Its measured class-I effect is **Ewing / P1, two lines, one
+>   night**, and it is a **re-routing of the kill mechanism rather than a restoration**.
+> - **Against the p300/CBP leg (`Mechanistic`).** p300/CBP inhibition and retinoids are expected to
+>   **antagonise** each other, because RAR/RXR transcription uses p300/CBP as a coactivator. The
+>   mechanism is textbook, has **no direct citation, and no source tests it.** **Night 15 tried to
+>   retire this objection by showing its target absent on the CIC-DUX4 branch, and FAILED: four of five
+>   core retinoid receptors are expressed there** (`K-40-B2` fires; Sim 40, `L-D1-RETINOID-ANTAGONISM`).
+>   **The concern is LIVE on the D1 branch, not moot**, and this catalog's leading bridge is in tension
+>   with its own retinoid differentiation track.
+> - **For the bridge, from a new direction — and it is explicitly NOT a rescue.** **PMID 41299516**
+>   reports p300/CBP restoring MHC-I in a **CIC::DUX4 mouse model** — the only driver-branch-direct
+>   experimental statement in the asserted direction. **It is carried at 0.25 and does not rescue
+>   `L-D1-CAUSAL`**, whose in-silico support **fell on night 13** (0.45 → 0.25) on its own pre-registered
+>   compositional control. Per the owner's instruction it is carried at the specialist's number and the
+>   bridge is **not** rescued with it.
+>
+> **The net statement, which replaces §0 row 6 and conditions §3 and §5: neither leg is load-bearing as
+> a clinical bridge today.** p300/CBP ranks first of the two only because it holds the sole
+> branch-direct experimental statement — **first place in a two-horse race in which neither horse is
+> load-bearing is not an endorsement.** ⚠ **And the hardest constraint, which both legs share: there is
+> NO surface-protein claim anywhere in V3.** Every MHC-I statement in this repository is **transcript or
+> chromatin**, never surface peptide–MHC. ⚠ **The `+0.2895` module rise may not be quoted as a standing
+> positive.**
+>
+> **What gained evidence instead** is the thread neither challenge touches: the ***NLRC5* transactivator
+> axis**, which argues the class-I deficit on the D1 branch may be **transactivator-limited rather than
+> chromatin-limited** — in which case **epigenetic priming is the wrong drug class, not an under-dosed
+> one.** That is a reframing of the whole V3→V4 bridge and it is the forward hypothesis to test.
+>
+> ### 2. A LANE THAT WAS NOT DISPATCHED IS **UNEXAMINED** — NOT INFEASIBLE, AND NOT NEGATIVE
+>
+> **Stated here in the catalog because a reader cannot otherwise tell a claim we disproved from one we
+> never looked at.** Run 6 dispatched **`v1-lead` and `v3-lead` only**, and night 15 ran **V1 and V4**.
+> **`v2-lead` and `mrna-vaccine-lead` were not dispatched.** So:
+>
+> - **Every V2 (Compiler-Protection) axis and every mRNA-team axis in this catalog is `UNEXAMINED` as of
+>   2026-12-27.** The blank is a **gap in coverage**, not a result. It licenses **nothing** — not a
+>   downgrade, not a kill, not "we considered it".
+> - **V4's gate on the mRNA team's output is an UNEXAMINED dependency, not a resolved one**, and the V4
+>   summary identifies which of its conclusions carry it.
+> - **`UNSUPPORTED` is a different state**: we looked, and the evidence does not carry the claim. The
+>   tazemetostat "F3 (EU)" band and the `GPX4` "disjoint" framing are of that kind, and **those are
+>   evidence.** **`BLOCKED` is a third state** — we tried and could not reach the data — and under
+>   ADR-0026 it must **name which sources were searched and which were not**.
+> - `findings-ranking.md` now carries the same three-state distinction as a standing legend.
+>
+> ### 3. Three corrections applied, with their primary sources
+>
+> | What was wrong | What the record says | Verified |
+> |---|---|---|
+> | Tazemetostat's US withdrawal dated **2026-03-09** and called **"worldwide"** | **FDA approval of NDA 211723 — all three indications — withdrawn EFFECTIVE 2026-06-22.** 2026-03-06 = the company's notification to FDA; 2026-03-09 = Ipsen's market-withdrawal **announcement**; 2026-04-30 = the withdrawal request. **"Worldwide" dropped** — HUTCHMED and Eisai acted separately | **Federal Register doc 2026-12367, 91 FR 37120–37121**, read verbatim **2026-12-27**. ⚠ **openFDA LAGS the Federal Register and still served a label with both indications on 2026-12-26 — an openFDA-only check misses this** |
+> | **Tazemetostat "F3 (EU)"** — implying an EU route one rung better than the US one | **There is NO EU marketing authorisation and there never was.** Of **three** orphan designations — **none for any sarcoma** — two were removed **2026-04-10** and **`EU/3/18/2005` (follicular lymphoma) is still active** → **F5-EU** | **EU Community Register**, read live **2026-12-27**. ⚠ **EMA's own surfaces were a named BLOCK** (JavaScript-only finder; HTTP 429) |
+> | **"CDK4 is driver-robust (Sim 8)"** | **CDK4 is UNMEASURED on the CIC branch.** **Zero of the three CIC-DUX4 lines are in the DepMap CRISPR matrix** (`n = 0`, enumerated from the positive side across all 1,178 lines), so **every CRISPR number in this repository, in any vector, is an Ewing-proxy P1 number**. On the expression side `CCND2`/`CCNE1` sit above the Ewing maximum, `CDK6` is at the assay floor in all three lines and `RB1` is lower — which **arguably predicts resistance**, not merely ignorance | **Sim 40** `K-40-E1`, 2026-12-27, corroborating the V3 Synthetic-Lethality specialist by an independent route. ⚠ A **BLOCK**: Project Score/Sanger, BioGRID ORCS, GEO custom screens and bioRxiv were **not searched** |
+>
+> **Also tagged, not retracted:** `chemosensitivity-ddr-cellstate-layer.md` FH-10.2's **"disjoint"**
+> framing for `GPX4` now carries `[VERIFY]` for **two independent reasons** — GPX4 is a dependency in
+> **27/27 Ewing CRISPR lines**, i.e. in the bulk too; and the "those are the CD99-high lines" clause
+> joins **two different cohorts** (**ADR-0031**: 24 with expression, 27 with CRISPR, **only 17 with
+> both**). **The 27/27 dependency figure itself is not challenged.**
+>
+> **Also recorded, not fixed:** **thirteen defective citations** in the Era-A V1 tier, found by three
+> agents independently from three source files, **25 identifiers re-fetched live**. The thirteenth is a
+> **retraction rather than a correction** — the **curcumin–topoisomerase-II** line has no supporting
+> source, which matters because the VDC/IE backbone carries **two Topo-II agents**. Era-A files are
+> **not** retro-edited (ADR-0025 §1).
+> ⚠ **One correction to the hand-off's own wording, found by re-running the grep instead of repeating
+> the claim: it is NOT true that all thirteen are absent from `findings-ranking.md`. PMID 38275898 is
+> cited there twice, and the citation is CORRECT.** Read live 2026-12-27, it is *"CIC-DUX4 Chromatin
+> Profiling Reveals New Epigenetic Dependencies and Actionable Therapeutic Targets in CIC-Rearranged
+> Sarcomas"* (**Cancers 2024**), which shows CIC-DUX4 activates transcription **through direct
+> interaction with p300**, that **p300 is essential for CDS proliferation**, and that its pharmacological
+> inhibition **impacts tumour growth in vitro and in vivo**. **So the defect is narrower than briefed:
+> citing this paper for BET / EZH2 / CDK4 dependence is unsupported — it mentions none of the three — but
+> citing it for p300/CBP is right, and that is its actual subject.** The other twelve are absent from v5
+> and from `findings-ranking.md`. ⚠ **Abstract-level only: it says nothing about MHC-I, so it does not
+> bear on the bridge in §1 above.**
+>
+> ### 4. `CONFLICT-1` — this catalog carries epigenetic priming and the NK arm as compatible, and on the evidence they are **antagonistic in principle**
+>
+> **Filed as a conflict, stated as a conflict, and not resolved.** V4's re-reading of the missing-self
+> premise on 2026-12-27 found that this project has been arguing the NK route **wrongly for five runs**.
+> PMIDs **21191066** and **18657862** (verified live) show Ewing NK killing is driven by **NKG2D + DNAM-1
+> ligand density** and is **threshold-gated** by class I: **raising class I made cells resistant, and
+> lowering it did NOT raise killing.** So:
+>
+> - The NK route is **orthogonal to V3, not downstream of it**, and **the only thing that damages it is
+>   V3 priming succeeding.** The "NK-first versus priming-first **sequencing**" question that appears in
+>   v5 and in the Era-A V4 files is **mis-framed** — on this reading there is **an optimum class-I
+>   density, not a maximum** (V4 FH-3).
+> - **The NK route's RANK rises tonight only because the bridge downgrade demoted its competitors. Its
+>   EFFICACY is unchanged and nothing new supports it.** That distinction is the whole content of the
+>   change and must travel with any quotation of it.
+> - **HLA-E is re-framed, not refuted:** HLA-E **surface** density tracks classical class-I peptide
+>   supply, so **HLA-E transcript is the wrong readout** for the NKG2A brake — and if priming raises
+>   classical class I, it may raise that brake with it.
+> - ⚠ **Surface pMHC-I has NEVER been measured in this tumour class, so the missing-self premise is
+>   unproven in BOTH directions.** The experiment that would settle it (`L-V4-IMMUNOPEPTIDOME`) **has not
+>   been done by anyone** and is recorded as a design precisely so its absence stays visible.
+>
+> **What the bridge downgrade costs V4, named rather than implied.** Six entries were resting on it.
+> Epigenetic-priming→checkpoint **falls from the top of the clinical track to CLIN-9** and is now carried
+> as **possibly categorically mis-specified**, not merely weakly supported; checkpoint blockade survives
+> **only as a conditional whose condition cannot be checked**; the mutanome vaccine is downgraded; the
+> junction vaccine and TCR-T are **unchanged at HOLD**. **The downgrade refutes nothing** — it removes the
+> step that converted every CD8-T-cell-dependent route from *mechanistically blocked* to *plausibly
+> unblocked*. The one arm it does not touch is **MHC-independent**: Vδ2 γδ-T ADCC against GD2⁺ Ewing
+> (PMID 26942051), **fusion-agnostic and bridge-independent — and owned by no specialist.**
+>
+> **The one feasibility gain of the night, and the only item here that moves a band upward.**
+> **`NCT07089992`** (URSa-1, *Pembrolizumab in People With Ultra-Rare Sarcomas*) is **RECRUITING** as of
+> **2026-07-27**, **PHASE2**, estimated enrolment **32**, Memorial Sloan Kettering, **US sites only**, with
+> **five disease-specific arms, one of them "CIC-rearranged sarcoma" by name** → **F2**. Verified live on
+> the ClinicalTrials.gov v2 API by two agents independently. ⚠ **The eligibility nuance cuts both ways and
+> is the point for this phenotype:** inclusion requires *"pathologically confirmed diagnosis of …
+> CIC-rearranged sarcoma"*, while *"molecular characterization of the tumor, **if available**, will be
+> recorded"* — so the protocol as written asks for a **pathological** diagnosis and does **not**, on its
+> face, require a demonstrated rearrangement. ⚠ **That is an observation about a protocol document. It is
+> NOT an eligibility determination, NOT advice, and NOT a suggestion that anyone enrol — eligibility is
+> determined by the trial's own investigators and by no one else** (`SCOPE.md`). The band is
+> **PERISHABLE**; re-verify live before any reuse. By contrast **`NCT06094101` requires fusion-breakpoint
+> RNA-seq, so this phenotype is ineligible for it**, and `NCT03069378` and `NCT05378425` are
+> **`ACTIVE_NOT_RECRUITING`**.
+>
+> **Also recorded, not fixed: TEN more defective citations in the Era-A V4 tier**, found by live lookup
+> the same night — SARC028 **28988796 → 28988646**, A091401 ***NEJM* 30501812 → *Lancet Oncol* 29370992**,
+> Routy **29209380 → 29097494**, Davar **→ 33542131**, the Spencer probiotic finding **mis-attributed to
+> Routy → 34941392**, Wastyk ***Cell* 2021 / 34256014**, the SARC028 UPS rate **4/22 → 4/10**, and **two
+> NCT IDs that resolve to entirely unrelated trials**. ⚠ **Twenty-three defective identifiers across two
+> independent vector tiers in one night: the Era-A citation base cannot be assumed sound anywhere, and
+> that is now this lane's working assumption.**
+>
+> **Scope warnings extended from three files to EIGHT, stated rather than done silently.** The owner
+> decision named three superseded files carrying person-directed sections; greps found five more, and all
+> eight now carry a prominent top-of-file warning with **nothing below it edited, struck or removed**. The
+> two added after the V4 lane landed are `v4-immune-watchdog/v3/nk-cell-activation.md` and
+> `v4-immune-watchdog/microbiome-immune.md` — **the latter contains the clearest single `SCOPE.md`
+> violation in the repository**, a named-person *"avoid broad multi-strain probiotic supplementation"*
+> instruction timed to that person's anticipated therapy, crossing all four hard boundaries at once. **It
+> is not a recommendation to anyone and must not be read, quoted or carried forward as one.**
+>
+> *Revision notice, night 15, 2026-12-27. Nothing was promoted. Nothing was sent to the owner. The two
+> `OWNER-READY` rows were not re-run and are unchanged. Regulatory status is perishable from 2026-12-28.*
+
 > ## Why v5 exists, in one paragraph, before anything else
 >
 > **`protocol-v4` dates from 2026-06-25. It is still the headline document anyone reads, and this lane has

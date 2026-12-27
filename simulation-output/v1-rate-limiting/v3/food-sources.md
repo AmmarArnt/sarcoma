@@ -1,3 +1,37 @@
+> # ⚠⚠ STOP — THIS FILE CONTAINS PERSON-DIRECTED SECTIONS THAT ARE OUT OF SCOPE ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck or
+> removed. The out-of-scope content is still there, deliberately — this warning carries the weight instead
+> of a redaction, because Era-A artifacts are preserved rather than rewritten (ADR-0022, ADR-0025 §1).**
+>
+> **This is an Era-A file (June 2026)**, written before **`SCOPE.md`** (ADR-0028) existed. It is
+> **superseded** by `simulation-output/v1-rate-limiting/v6/food-sources.md` (2026-12-26), which covers the
+> same compounds and contains none of this.
+>
+> **What specifically is out of scope here, and which boundary each crosses:**
+>
+> | Where | What it does | `SCOPE.md` boundary |
+> |---|---|---|
+> | **"Patient Case Anchor (clean-slate v3)"** (~line 20) | Anchors the whole file to **a named individual's case** rather than to the disease phenotype | **the unit-of-analysis rule itself** — the unit here is a phenotype, not a person |
+> | **The `[PATIENT TAKING — …]` tags** on quercetin, curcumin, sulforaphane, apigenin, luteolin, 6-gingerol, β-carotene, dietary nitrate and thymoquinone (the main table, ~lines 39–49) | Reads out **one person's actual self-administered regimen**, item by item, and assesses each against their therapy | **1** — no assessment of any individual's concurrent regimen |
+> | **"Net assessment: whether this patient's broccoli juice delivers meaningful sulforaphane…"** (~line 91) and the "this patient is not a smoker / is consuming carrot juice as a whole food" qualifications | Applies documented pharmacology and the ATBC/CARET harm signal **to one person's circumstances** | **1** |
+> | The **forward hypothesis that sequences a compound against a treatment window**, and the "imminent high-dose ifosfamide" framing of the piperine and thymoquinone CYP3A4 flags (~lines 42, 49, 109+) | Times an intervention to a particular person's treatment window | **3** and **4** |
+>
+> **How to read this file now.** Its **food-source and pharmacology content is still usable and is some of
+> the better work in the Era-A tier** — the compound-by-compound food densities, the heat/oxidation
+> stability notes, the glucoraphanin→myrosinase→sulforaphane activation analysis including the ESP
+> nitrile-diversion mechanism, and above all its **concentration-mismatch flags** (10–50 µM in vitro vs.
+> 0.1–1 µM dietary plasma, repeated honestly for nearly every compound). Its **chemo-interaction
+> mechanisms** are in scope at the literature level: **piperine as a CYP3A4 / P-gp inhibitor** and
+> **thymoquinone's CYP inhibition** are real and documented. What is **not** in scope is every sentence
+> that applies them **to a person** — and that is the difference between a mechanism and an instruction.
+> ⚠ **Separately, its citations are defective**: twelve Era-A PMIDs in V1's scope were checked against
+> live NCBI on 2026-12-26 and **eleven resolve to unrelated papers**; six of this file's own were found
+> wrong by two independent agents. See the night-15 correction record and the v6 file for the verified
+> replacements. **The berberine "~1%" bioavailability figure has no verified source and stays `[VERIFY]`.**
+>
+> **Not medical advice. Not a diagnosis. Not a second opinion. Not an assessment of anyone's regimen.**
+
 # V1 Rate Limiting — Food Sources (v3 clean-slate run)
 ## Sub-agent role: Food Specialist
 ## Output for: V1 Team Lead reconciliation (v3)

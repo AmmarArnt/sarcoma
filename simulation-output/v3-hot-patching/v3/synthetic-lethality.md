@@ -1,3 +1,41 @@
+> # ⚠⚠ STOP — PERSON-DIRECTED FRAMING, AND ITS HEADLINE DEPENDENCY NO LONGER HOLDS AS WRITTEN ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck
+> or removed** — Era-A artifacts are preserved rather than rewritten (ADR-0022, ADR-0025 §1).
+>
+> **This is an Era-A file (June 2026)**, written before **`SCOPE.md`** (ADR-0028) existed. It is
+> **superseded** by `simulation-output/v3-hot-patching/v6/synthetic-lethality.md` (2026-12-26).
+>
+> **1. Out of scope here:** *"driver-contingent **for this patient**"* (§0 and §4), *"This patient is in
+> the ~5% fusion-unconfirmed atypical subgroup"*, *"a negative result takes this entry off the table for
+> this patient"*, and the **"Bottom line for this patient"** in the Atypical-Case Summary. These frame a
+> dependency map around **one person** rather than around the phenotype — the **unit-of-analysis rule**,
+> and **boundary 3** where they become an on/off-the-table judgement.
+>
+> **2. ⚠ ITS HEADLINE CONCLUSION IS WITHDRAWN AS WRITTEN.** §5's bottom line — that **CDK4/CCND1 is the
+> one dependency that survives driver uncertainty** — rested on DepMap CRISPR data, and **none of the
+> three CIC-DUX4 lines is in the DepMap CRISPR matrix at all (`n = 0`)**, verified from the positive side
+> by enumerating all 1,178 lines (Sim 40, `K-40-E1`, 2026-12-27). **So every CRISPR number in this file is
+> an Ewing-proxy P1 number, and CDK4 driver-robustness is UNMEASURED on the CIC branch — not refuted, and
+> not established.** On the expression side the branches differ: `CCND2` and `CCNE1` sit **above the
+> Ewing maximum**, `CDK6` is **at the assay floor in all three CIC-DUX4 lines**, and `RB1` is **lower** —
+> which arguably predicts **resistance**. Reported as a **block, not a zero** (ADR-0026): Project
+> Score/Sanger, BioGRID ORCS, GEO custom screens and bioRxiv were **not searched**.
+>
+> **3. ⚠ And its BET/EZH2 dependence citation is unsupported.** **PMC10814785 / PMID 38275898 contains
+> zero mentions of BRD4, EZH2 or CDK4** (full-text grep, 2026-12-26) — it is a **p300/CBP** paper
+> (*Cancers* 2024), which it supports well and this claim not at all. **The BET/EZH2/CDK4-dependence-in-
+> CIC-DUX4 claim is therefore unsupported.** **dCBP-1 was separately misattributed to PMC8511258**, which
+> is iP300w.
+>
+> **How to read this file now.** Its **dependency reasoning and its driver-contingency discipline are
+> still the right shape** — the MCL1 entry's explicit HOLD-UNTIL-DRIVER-RESOLVED box is a model of how
+> this repository should write a contingent entry, and that line is **still on hold** for three
+> independent reasons (driver-contingency, 91.3% drop-out in Sim 10, and no approved or recruiting MCL1
+> asset anywhere). What does **not** hold is **which dependency is best-evidenced**: on current data that
+> is no longer CDK4.>
+> **Not medical advice. Not a diagnosis. Not a second opinion. Not an assessment of anyone's regimen.**
+
 # V3 Synthetic-Lethality Specialist — Dependency Map for CIC-Rearranged Sarcoma (Clean-Slate v3)
 
 **Covers:** four documented or hypothesized synthetic-lethal/dependency axes relevant to "hot-patching" a

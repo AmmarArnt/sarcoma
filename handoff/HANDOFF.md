@@ -51,6 +51,223 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## Night 15 — 2026-12-27 (lanes drawn: **V1 and V4**; plus two reconciliation passes paid for by run 6)
+
+**Branch `AmmarArnt/nightly-research-n15`, cut fresh from `origin/main` at `9ccd439`.** Numbering taken
+from `origin/main`, never from a stale branch: **next sim was 40, next ADR was 0031.** Five commits:
+`b06795e` → `4a9d900` → `ea7f665` → `2a11966` (+ this file).
+
+**Input:** nothing new. The archive.org advancedsearch API returned **zero items** added
+2026-12-26 → 2026-12-27; the 18 hits in the wider window are all the known bulk machine-written *"Second
+Medical Opinion (2027)"* series already dropped on night 14. **Recorded in `handoff/input-triage.md` as a
+NIL RETURN, which is a different state from a rejection** — nothing was evaluated and rejected tonight, the
+query simply returned nothing, and a later night must not read the entry as "assessed and excluded".
+
+### 1. ⚠⚠ FIRST THING NIGHT 16 OR A DAYTIME SESSION MUST DO: apply `handoff/pending-claude-dir-n15/`
+
+**Claude Code will not let `bypassPermissions` cover writes inside `.claude/`, so every edit to a file
+under `.claude/` raises a prompt only a person can click.** At 1 AM nobody was awake and the coordinator
+had no allow verb. So the two agent-definition edits are **written as complete replacement files** in
+`handoff/pending-claude-dir-n15/` with a README giving each destination path. **Applying them is a copy;
+nothing has to be re-derived.**
+
+| File there | Destination | What changed |
+|---|---|---|
+| `v3-lead.md` | `.claude/agents/v3-lead.md` | Tazemetostat corrected to the **Federal Register effective date 2026-06-22** (doc 2026-12367, 91 FR 37120), with 2026-03-06 (company notification to FDA) and 2026-03-09 (Ipsen's market-withdrawal **announcement**) kept as their own earlier events, **"worldwide" dropped**, and the openFDA-lags method note kept |
+| `v1-lead.md` | `.claude/agents/v1-lead.md` | **"CDK4 is driver-robust" restated as UNMEASURED on the CIC branch** (`n = 0` CIC-DUX4 lines in the DepMap CRISPR matrix → every CRISPR number in that vector is an Ewing-proxy P1 number) |
+| — | `.claude/agents/orchestrator.md` | **No change needed.** Do not edit it looking for one |
+
+⚠ **A correction to the coordinator's own note, recorded so night 16 does not repeat it: the two LEAD
+SUMMARIES are not `.claude/` files.** They land at `simulation-output/v1-rate-limiting/v1-summary-v6.md`
+and `simulation-output/v3-hot-patching/v3-summary-v6.md`, outside `.claude/`, and **both were written in
+full tonight.** Only the agent *definition* files were deferred.
+
+### 2. What ran, and what each produced
+
+**Two reconciliation passes (the specialist tier was already complete and merged by PR #60 — no specialist
+was re-run).**
+
+- **`v3-summary-v6.md` — 1,086 lines, written incrementally, MHC-I section first.** Its verdict: **the
+  MHC-I bridge is downgraded from a bridge to a hypothesis under test.** p300/CBP restated as
+  **D1-branch-only at `Preclinical-Animal`/abstract level and carried at 0.25, not rescued**, per the
+  owner's instruction; the EZH2 leg demoted **further** (no vehicle, Ewing/P1, two lines, one night, a
+  **re-routing not a restoration**, plus the class-level myeloid argument). **Neither leg is load-bearing
+  as a clinical bridge today.** The thread that gained is the ***NLRC5* transactivator axis** — if the
+  class-I deficit is **transactivator-limited rather than chromatin-limited**, then **epigenetic priming is
+  the wrong drug class, not an under-dosed one.** Its three hardest MAY-NOTs for V4: **no surface-protein
+  claim exists anywhere in V3** (all transcript or chromatin), **never quote `+0.2895` as a standing
+  positive**, **no additivity for p300/CBPi + a retinoid**.
+- **`v1-summary-v6.md` — 753 lines, written incrementally.** Found a **thirteenth** citation defect
+  (`17689184`, curcumin–topoisomerase II, whose replacement is about CYP inhibition and **does not support
+  the claim** → **retracted, not corrected**, and it matters because the backbone carries **two Topo-II
+  agents**). Re-fetched **25 identifiers live**. Thymoquinone's CYP inhibition is a **CYP2C9 story (IC50
+  0.5 µM), not CYP3A4 (25.2 µM)** — a ~50× difference the Era-A files had **backwards**. Live F-bands:
+  CDK4/6i **F2**, BETi **F4 / R5-not-R1** (`NCT02986919` `whyStopped` = *"Lack of enrollment"* → **no
+  negative biology about BRD4**), BTX-A51 **F3**.
+
+**Sim 40 — `sims/40-retinoid-vdr-branch-split/`.** The DepMap branch-split for the retinoid and VDR genes
+that twelve nights had never run. All six criteria **declared before the computation** and all reported
+**as declared, none re-cut**. Estimator `median`/`median`; contrast = **arithmetic difference of medians on
+native log2(TPM+1)**, **no pseudocount and no fold change computed anywhere**.
+
+- `K-40-A0` adequacy, evaluated first: **passes** (24 Ewing / 3 CIC-DUX4; 51 of 52 genes present, `RARRES3`
+  absent and reported absent). Lineage controls confirm the labels: ***ETV4* +9.2095**, ***NKX2-2*
+  −5.1811**. `K-40-C1` housekeeping **does not fire, 0/5** → the branch signal is biology, not read depth.
+- **`K-40-B1`, the primary kill, does NOT fire** — 0 of 5 core receptors branch-absent; *RARA* 2.8817,
+  *RARG* 3.6882, *RXRA* 4.3161, *RXRB* 5.0440 all expressed.
+- **`K-40-B2`, the pre-registered reversal, FIRES** → the branch is **retinoid-competent**, so **the
+  p300/CBP-vs-retinoid antagonism concern is LIVE on the D1 branch, not moot.** *The run was built so it
+  could retire that objection and it did not.*
+- **The axis decomposes rather than resolving:** **receptor-competent, machinery-rewired.** Eleven
+  machinery genes branch-absent (*CRABP1* **−5.9586**, *RBP1* **−5.1596**, *CYP26B1* **−3.9649**, *ALDH1A1*
+  **−3.5854**, …) while **three run hard the other way**, each 0/3 below the Ewing median: ***ALDH1A3*
+  +6.0801** (a synthesis isoform switch), ***NRIP1* +5.3689** (a corepressor), ***DHRS3* +2.6974** (a direct
+  RAR target → **indirect evidence RA signalling is ON**).
+- `K-40-D1` VDR **does not fire, and it is a weak does-not-fire**; `K-40-E1` **FIRES** — **0 of 3 CIC-DUX4
+  lines in the CRISPR matrix**, asked **from the positive side** by reading the whole first column.
+
+**`ADR-0031` — a cohort claim must name which assay measured it.** It came out of `K-40-E1` printing
+*"27 of 24 Ewing lines"*, two denominators in one sentence. **The misleading print is preserved and
+quoted** in `RESULTS.md` §8, the ADR, the register row and the sims index as the thing that surfaced it.
+Of **51** lines DepMap labels *Ewing Sarcoma*: **24 expression, 27 CRISPR, only 17 BOTH, 17 with neither.**
+A **provenance rule, not a statistical one** — it does **not** require restricting to the intersection, and
+**existing artifacts are not retrofitted.**
+
+**V4 lane — `v4-summary-v6.md`, 827 lines, 14 sections, written incrementally.** See §3.
+
+### 3. The night's two corrections to this project's own reasoning
+
+**These matter more than anything new.**
+
+1. **`CONFLICT-1` — the missing-self framing is wrong as stated.** PMIDs **21191066** and **18657862**
+   (verified live): Ewing NK killing is driven by **NKG2D + DNAM-1 ligand density** and is
+   **threshold-gated** by class I — **raising class I made cells resistant, lowering it did NOT raise
+   killing.** So the NK arm is **orthogonal to V3, not downstream of it**, and **the only thing that
+   damages it is V3 priming succeeding.** `protocol-v5` carries the two as compatible. ⚠ **The NK route's
+   RANK rises tonight only because the bridge downgrade demoted its competitors — its EFFICACY is unchanged
+   and nothing new supports it. That distinction must travel with any quotation.** ⚠ **HLA-E is re-framed:
+   surface density tracks classical class-I peptide supply, so HLA-E *transcript* is the wrong readout for
+   the NKG2A brake.** ⚠ **Surface pMHC-I has never been measured in this tumour class — the missing-self
+   premise is unproven in BOTH directions.**
+2. **"The Ewing cohort" was two cohorts** (ADR-0031, above), and **tonight's own worked example is
+   `GPX4`**: *"a dependency in 27/27 Ewing lines, and those are the CD99-high lines"* joins a CRISPR
+   dependency to an expression level, with only 17 of the 27 having CD99 measured at all. **The 27/27
+   figure is NOT challenged; what is tagged is the JOIN.**
+
+**Twenty-three defective Era-A citations in one night across two independent vector tiers** (V1's thirteen
++ V4's ten). **The Era-A citation base is no longer assumed sound anywhere, and that is now this lane's
+working assumption.** ⚠ **And one correction to the previous handoff's own wording, made by running the
+grep rather than repeating the claim: it is NOT true that all thirteen are absent from
+`findings-ranking.md`. PMID 38275898 is cited there twice and the citation is CORRECT** — read live, it is
+*"CIC-DUX4 Chromatin Profiling Reveals New Epigenetic Dependencies…"* (**Cancers 2024**), a genuine
+p300/CBP-in-CDS paper. **Citing it for BET / EZH2 / CDK4 dependence is unsupported; citing it for p300/CBP
+is right.** The other twelve are absent from both files.
+
+### 4. Owner decisions discharged tonight
+
+| Decision | State |
+|---|---|
+| **1 — re-examine both MHC-I challenges and REVISE the documents resting on the bridge** | **Done.** `protocol-v5.md` carries a **revision notice** (revised in place, **not** superseded and **not** retracted) with four sections; the mouse-model result is carried at **0.25 and not rescued**, as instructed |
+| **2 — re-verify every reference in the affected files, corrections into BOTH the protocol and the findings ranking** | **Done.** 25 identifiers re-fetched live by V1, ~75 PMIDs + ~20 NCT records by V4's specialists, 7 regulatory/registry endpoints by this agent. Carried into `protocol-v5.md`, `findings-ranking.md` and `leads-register.md` |
+| **3 — warnings at the top of the superseded person-directed files, sections left exactly where they are** | **Done, and EXTENDED from 3 files to 8, stated not silent.** Greps found five more. **Nothing below any warning was edited, struck or removed.** The worst is `v4-immune-watchdog/microbiome-immune.md` — a named-person *"avoid broad multi-strain probiotic supplementation"* instruction **timed to that person's anticipated therapy**, crossing all four hard boundaries at once |
+| **Carol's four direct corrections** (tazemetostat date · EU band · CDK4 "driver-robust" · GPX4 verify tag) | **All four applied**, each against a primary source read live this session, **not carried forward from the brief** |
+| **The catalog must say a non-dispatched lane is UNEXAMINED** | **Done** in `protocol-v5.md` §2 of the notice **and** as a standing three-state legend (`UNSUPPORTED` / `UNEXAMINED` / `BLOCKED`) in `findings-ranking.md` |
+
+### 5. K1 — unresolved for a THIRTEENTH consecutive night. Stated, not modelled around.
+
+**Immune-infiltrate data on the index phenotype does not exist.** Only `L-W1-K1-bound` at P1. **No
+conclusion written tonight needs it resolved**, and nothing tonight modelled around it. Say it again on
+night 16.
+
+### 6. Two new threshold disclosures — running count **18**. Neither was re-cut.
+
+- **SEVENTEEN** — `K-40-B2`'s above-median leg **admits detection-floor genes**. The two genes above the
+  Ewing median are *RXRA* (+0.3643, real) and *RARB* (+0.0260, where **both** medians sit at the floor).
+  **The leg rests on *RXRA* alone**; the 4/5-expressed leg carries the conclusion. **Rule for the next
+  panel: an "above the comparator median" leg must exclude genes at the detection floor on BOTH sides.**
+- **EIGHTEEN** — `K-40-D1` is **NOT EVALUABLE BY CONSTRUCTION** (the same class as night 13's `K-36-D1`):
+  *VDR*'s **Ewing** median is itself below the expressed bar, so a branch-absence gate reduces to "lower
+  than something that is already nothing". **Rule: a branch-absence gate must be sited on a gene that
+  clears the expressed bar in the COMPARATOR branch** — the sibling of night 14's disclosure TWELVE.
+
+### 7. For night 16 — in priority order
+
+1. **Apply `handoff/pending-claude-dir-n15/` (§1).** It is two file copies.
+2. **`L-V4-SURFACEOME-SPLIT` is the best-specified unrun computation in the register** and it is the
+   **gating experiment for `L-V4-GDT-GD2`**, the one effector arm the bridge downgrade does not touch.
+   `CD276`, the GD2-synthesis enzymes, `STEAP1`, `PRAME`, `ENPP1`, **24 Ewing vs 3 CIC-DUX4**, three CIC
+   values listed individually (ADR-0029), estimator/thresholds/**pseudocount** declared in the script
+   before the computation (ADR-0030), **and the assay named with `n_both` for any expression↔CRISPR join
+   (ADR-0031)**. Its pre-registration requirements are already written into the register row **so they
+   cannot be chosen after seeing the data.**
+3. **`L-V4-GDT-GD2` has no owner.** Vδ2 γδ-T ADCC against GD2⁺ Ewing (PMID 26942051) is **fusion-agnostic
+   AND bridge-independent** — the two properties everything else lost tonight. It was surfaced as a gap,
+   not produced by a specialist. **Being bridge-independent is not evidence of efficacy.**
+4. **The red-team alternative V4 flagged and did NOT force into its own vector: a myeloid / macrophage
+   explanation** (TAM, CD47–SIRPα) fits the same cold-tumour data and **would make class-I state largely
+   beside the point.** If it is pursued it is a **supplementary team, never a fifth vector** (golden
+   rule 8).
+5. **`v2-lead` and `mrna-vaccine-lead` have now gone two runs undispatched.** Every V2 and mRNA axis is
+   **UNEXAMINED**. If the draw keeps missing them, say so rather than letting the blank accumulate.
+6. **The seven candidate register items** from the run-6 handoff were triaged tonight — see the
+   *"Night-15 triage of the candidate register items"* block in `leads-register.md`. **Do not re-triage
+   them.**
+
+### 8. ⚠ Do NOT do these
+
+- **Do not edit anything under `.claude/` from an unattended run.** It stops the night. Use
+  `handoff/pending-claude-dir-<n>/` instead.
+- **Do not re-run Sim 40** or re-split the retinoid/VDR panel. It is spent, and a second night of the same
+  computation **is not an independent night** (mandate item 4).
+- **Do not re-cut `K-40-B2` or `K-40-D1`.** Both are reported as declared, with their disclosures. A
+  post-hoc leg that "explains" a criterion is the error night 14 recorded.
+- **Do not write "the retinoid axis is absent on the CIC-DUX4 branch" — and do not write "it is intact".**
+  The accurate sentence is **receptor-competent, machinery-rewired**.
+- **Do not state that the NK arm is now supported.** Its rank rose because its competitors fell.
+- **Do not read `ADR-0031` as requiring an intersection-only analysis**, and **do not retrofit existing
+  artifacts** to it.
+- **Do not re-verify tazemetostat through openFDA alone** — it lags the Federal Register and misses the
+  withdrawal entirely.
+- **Do not re-probe LINCS for A673 CRISPR-KO; do not chase `U2OS × NLRC5` overexpression; do not re-run
+  GSE165729 / GSE291596 / GSE279467 / GSE295623 / GSE295624 / GSE248116 / GSE202852 / GSE159377 /
+  GSE233194; do not keep listing repositories for `L-D1-MHCI-chromatin`; do not query another large panel
+  for `L-V4-FHV1`.** (Carried from night 14 and still current.)
+- **Do not treat `NCT07089992` as an access route for anyone.** It is a registry fact and an observation
+  about a protocol document. **Eligibility is determined by that trial's investigators and by no one else.**
+
+### 9. Verification and tooling record (2026-12-27)
+
+Federal Register API + full text of doc **2026-12367** (**91 FR 37120–37121**, verbatim *"Approval is
+withdrawn as of June 22, 2026."*) · **EU Community Register** not-active and active orphan lists and the
+authorised-medicines register (**no tazemetostat MA has ever existed**; `EU/3/18/2005` **still active**) ·
+ClinicalTrials.gov **v2** API for `NCT07089992`, `NCT05378425` (both re-verified independently by this
+agent, including URSa-1's eligibility text), plus V4's six and specialists' ~20 · PMIDs **38275898**,
+**42599162**, **41299516**, **42972022**, **43009441** read live · **Sim 40 sha256 × 3 inputs recomputed in
+session and matching `sims/14/MANIFEST.md` exactly** — a third independent recomputation across three
+nights, **none copied from a landing page** (ADR-0027) · `openmed_ner.py --check` **exit 0**; grounding
+exit 0 for Sim 40 (**73/73 entities**, 43 spans), V1 (**68/68**) and V4 (**88 rows**) · **`research_models.py`
+NOT RUN — recorded as a deliberate choice by V1 and V4, not an exit-3 failure** · **EMA's own surfaces were
+a named BLOCK** (JavaScript-only medicine finder; HTTP 429 on the orphan page) — the findings rest on the
+Commission register, which is the legal register and is sufficient for them.
+
+**Registers:** `leads-register.md` **114 → 126 rows**; `findings-ranking.md` **Group Q = 17 rows**.
+**Nothing was promoted. Nothing reached three independent high-confidence nights. The two `OWNER-READY`
+rows (`L-W1-K3`, `L-V34-HLAB`) were not re-run and are unchanged, and `L-W1-K3` remains a negative result
+and a design constraint, not something to act on.**
+
+**BREAKTHROUGH CANDIDATES:** none. No row reached the several-nights high-confidence bar tonight. Every
+night-15 row is **night 1** of its own history; the night's two strongest results (`L-D1-CRISPR-N0` at 0.99
+and `L-METHOD-COHORT-IDENTITY` at 0.98) are **constraints on this lane's own methods, not leads** — they
+carry no evidence tier and nothing can be acted on from them; the night's headline (`K-40-B2`) is a
+**falsification attempt that failed**, which keeps an objection alive rather than establishing anything;
+and the two corrections to our own reasoning (`CONFLICT-1`, ADR-0031) **remove support from existing
+entries rather than adding any.** The one genuine feasibility gain, `NCT07089992`'s dedicated
+CIC-rearranged arm, is **a registry fact and an observation about a protocol document — not an eligibility
+determination, not advice, and not a candidate.** Carol applies the multi-night bar and is the only route
+to the owner.
+
+---
+
 ## Night 14 — 2026-12-26 (second run of the day; the 1 AM automation already ran night 13)
 
 **Two sims (38, 39), NINE register rows, ONE kill, TWO leads up, ONE lead sharply down, NO new ADR, NO
