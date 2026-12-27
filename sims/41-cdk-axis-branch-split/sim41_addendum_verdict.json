@@ -1,0 +1,42 @@
+{
+  "sim": 41,
+  "addendum": "post-hoc absolute-threshold specificity",
+  "post_hoc": true,
+  "pre_registered": false,
+  "changes_any_k41_verdict": false,
+  "reason": "two of K-41-B1's three legs are not evaluable by construction: under leave-one-out, exactly 1 of 24 Ewing lines can exceed the max of the other 23 and exactly 1 can fall below the min of the other 23, so those counts are pinned at 1/24 by arithmetic",
+  "n_ewing_expression": 24,
+  "n_cic_expression": 3,
+  "anchors": {
+    "E_prime_CCNE1_ge_min_CIC": 4.916,
+    "R_prime_RB1_le_max_CIC": 3.366,
+    "6_prime_CDK6_le_detection_floor": 0.1
+  },
+  "ewing_lines_firing_of_24": {
+    "E_prime_CCNE1_ge_min_CIC": 0,
+    "R_prime_RB1_le_max_CIC": 5,
+    "6_prime_CDK6_le_detection_floor": 5
+  },
+  "cic_lines_firing_of_3": {
+    "E_prime_CCNE1_ge_min_CIC": 3,
+    "R_prime_RB1_le_max_CIC": 3,
+    "6_prime_CDK6_le_detection_floor": 2
+  },
+  "cic_values_individually": {
+    "CCNE1": {
+      "TE441T": 5.8649,
+      "NCCCDS1X1C1": 4.916,
+      "NCCCDS1X3C1": 5.4002
+    },
+    "RB1": {
+      "TE441T": 1.9855,
+      "NCCCDS1X1C1": 3.2555,
+      "NCCCDS1X3C1": 3.366
+    },
+    "CDK6": {
+      "TE441T": 0.433,
+      "NCCCDS1X1C1": 0.0841,
+      "NCCCDS1X3C1": 0.0144
+    }
+  }
+}

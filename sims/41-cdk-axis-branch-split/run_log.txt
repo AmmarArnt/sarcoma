@@ -1,0 +1,97 @@
+==============================================================================
+Sim 41 - CDK axis: specificity and per-line coherence, split by driver branch
+==============================================================================
+Input cache (read in place, NOT re-downloaded): /Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research/sims/14-ezh2-slfn11-chromatin-axis/data
+sha256 recomputed in THIS session from the bytes on disk (ADR-0027):
+  Model.csv                                                 645,696 B  b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa
+  OmicsExpressionProteinCodingGenesTPMLogp1.csv         506,628,654 B  2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56
+
+Genes requested: 36   present: 36   absent: 0
+Ewing lines with expression (DepMap 24Q4 expression matrix):    24
+CIC-DUX4 lines with expression (DepMap 24Q4 expression matrix): 3 -> NCCCDS1X1C1, NCCCDS1X3C1, TE441T
+ADR-0031: this run names ONE assay (expression). It reads no CRISPR value, so no n_both is applicable and none is asserted.
+
+K-41-A0 adequacy gate (evaluated FIRST): PASS
+  lineage controls reproduce Sim 40's direction: ETV4 delta +9.2095, NKX2-2 delta -5.1811
+
+--- core_cell_cycle ---------------------------------------------
+gene         med_EW  med_CIC    delta  nCIC<medEW  the three CIC-DUX4 values individually (ADR-0029)   
+CDK4         8.2470   7.6387  -0.6083        3/3  NCCCDS1X1C1=+7.5490  NCCCDS1X3C1=+7.6387  TE441T=+7.9738
+CDK6         0.2985   0.0841  -0.2144        2/3  NCCCDS1X1C1=+0.0841  NCCCDS1X3C1=+0.0144  TE441T=+0.4330
+CCND1        8.9696   7.6092  -1.3605        3/3  NCCCDS1X1C1=+7.6092  NCCCDS1X3C1=+7.5294  TE441T=+8.0868
+CCND2        2.3484   7.3003  +4.9519        0/3  NCCCDS1X1C1=+7.3003  NCCCDS1X3C1=+7.3907  TE441T=+5.0605
+CCND3        4.6405   5.0592  +0.4186        1/3  NCCCDS1X1C1=+4.2578  NCCCDS1X3C1=+5.0592  TE441T=+6.0951
+RB1          4.4973   3.2555  -1.2418        3/3  NCCCDS1X1C1=+3.2555  NCCCDS1X3C1=+3.3660  TE441T=+1.9855
+RBL1         2.9644   2.7613  -0.2031        2/3  NCCCDS1X1C1=+2.3448  NCCCDS1X3C1=+2.7613  TE441T=+3.6938
+RBL2         4.1471   4.7965  +0.6494        0/3  NCCCDS1X1C1=+4.4854  NCCCDS1X3C1=+4.7965  TE441T=+4.9704
+E2F1         5.1872   4.0365  -1.1507        2/3  NCCCDS1X1C1=+3.5741  NCCCDS1X3C1=+4.0365  TE441T=+5.3920
+CDKN2A       4.0107   3.5910  -0.4198        2/3  NCCCDS1X1C1=+3.5910  NCCCDS1X3C1=+2.8115  TE441T=+4.1595
+CDKN2B       0.0905   0.5945  +0.5041        0/3  NCCCDS1X1C1=+0.3219  NCCCDS1X3C1=+0.5945  TE441T=+1.3618
+
+--- resistance_partners -----------------------------------------
+gene         med_EW  med_CIC    delta  nCIC<medEW  the three CIC-DUX4 values individually (ADR-0029)   
+CCNE1        3.1212   5.4002  +2.2790        0/3  NCCCDS1X1C1=+4.9160  NCCCDS1X3C1=+5.4002  TE441T=+5.8649
+CCNE2        4.1706   4.0400  -0.1306        2/3  NCCCDS1X1C1=+3.2750  NCCCDS1X3C1=+4.0400  TE441T=+5.9768
+CDK2         6.1983   5.2098  -0.9884        3/3  NCCCDS1X1C1=+4.7570  NCCCDS1X3C1=+5.2098  TE441T=+5.5729
+CDKN1A       3.5776   5.7803  +2.2027        0/3  NCCCDS1X1C1=+5.7803  NCCCDS1X3C1=+5.7140  TE441T=+6.8678
+CDKN1B       5.1364   4.9035  -0.2329        2/3  NCCCDS1X1C1=+4.7285  NCCCDS1X3C1=+4.9035  TE441T=+5.4502
+AURKA        6.0394   4.5862  -1.4533        3/3  NCCCDS1X1C1=+3.5717  NCCCDS1X3C1=+4.5862  TE441T=+6.0029
+MYC          7.2000   6.5413  -0.6587        2/3  NCCCDS1X1C1=+7.6381  NCCCDS1X3C1=+6.5413  TE441T=+6.3372
+FGFR1        5.7787   6.9764  +1.1976        0/3  NCCCDS1X1C1=+6.9764  NCCCDS1X3C1=+6.2911  TE441T=+7.4365
+
+--- alt_node_cdk2_cdk9 ------------------------------------------
+gene         med_EW  med_CIC    delta  nCIC<medEW  the three CIC-DUX4 values individually (ADR-0029)   
+CDK2         6.1983   5.2098  -0.9884        3/3  NCCCDS1X1C1=+4.7570  NCCCDS1X3C1=+5.2098  TE441T=+5.5729
+CDK9         5.3321   5.2071  -0.1250        2/3  NCCCDS1X1C1=+5.2071  NCCCDS1X3C1=+5.0853  TE441T=+6.6355
+CCNT1        4.1622   3.9345  -0.2277        3/3  NCCCDS1X1C1=+3.9345  NCCCDS1X3C1=+3.4867  TE441T=+4.0755
+CCNT2        4.0044   4.3327  +0.3283        0/3  NCCCDS1X1C1=+4.2141  NCCCDS1X3C1=+4.3327  TE441T=+5.8605
+CDK7         4.7824   4.8012  +0.0188        1/3  NCCCDS1X1C1=+4.6387  NCCCDS1X3C1=+5.1140  TE441T=+4.8012
+CCNH         5.4553   5.4426  -0.0127        2/3  NCCCDS1X1C1=+5.2434  NCCCDS1X3C1=+5.4426  TE441T=+5.7557
+MNAT1        5.3319   4.4323  -0.8996        2/3  NCCCDS1X1C1=+4.2288  NCCCDS1X3C1=+4.4323  TE441T=+5.3554
+CDK12        4.1727   3.9420  -0.2307        2/3  NCCCDS1X1C1=+3.9420  NCCCDS1X3C1=+3.7666  TE441T=+5.1069
+CDK13        5.1450   4.0644  -1.0806        3/3  NCCCDS1X1C1=+4.0644  NCCCDS1X3C1=+4.0286  TE441T=+4.6949
+
+--- lineage / entity controls -----------------------------------
+gene         med_EW  med_CIC    delta  nCIC<medEW  the three CIC-DUX4 values individually (ADR-0029)   
+DUX4         0.0000   0.0841  +0.0841        0/3  NCCCDS1X1C1=+0.1635  NCCCDS1X3C1=+0.0144  TE441T=+0.0841
+ETV4         0.1375   9.3470  +9.2095        0/3  NCCCDS1X1C1=+9.3470  NCCCDS1X3C1=+9.1352  TE441T=+10.1365
+CD99        10.0788   8.3320  -1.7468        3/3  NCCCDS1X1C1=+8.3320  NCCCDS1X3C1=+8.0180  TE441T=+9.8622
+NKX2-2       5.1811   0.0000  -5.1811        3/3  NCCCDS1X1C1=+0.0000  NCCCDS1X3C1=+0.0000  TE441T=+0.1243   [BRANCH-ABSENT]
+
+--- housekeeping controls (K-41-D1) -----------------------------
+gene         med_EW  med_CIC    delta  nCIC<medEW  the three CIC-DUX4 values individually (ADR-0029)   
+ACTB        11.0635  11.1026  +0.0391        1/3  NCCCDS1X1C1=+10.5085  NCCCDS1X3C1=+11.2207  TE441T=+11.1026
+GAPDH       11.9634  11.5046  -0.4588        2/3  NCCCDS1X1C1=+11.3317  NCCCDS1X3C1=+11.5046  TE441T=+12.0847
+TBP          4.0157   4.0635  +0.0478        1/3  NCCCDS1X1C1=+3.7060  NCCCDS1X3C1=+4.0635  TE441T=+5.1214
+RPL13A      11.6409  12.3885  +0.7476        1/3  NCCCDS1X1C1=+12.7639  NCCCDS1X3C1=+12.3885  TE441T=+11.3747
+PPIA        12.0789  11.7803  -0.2985        2/3  NCCCDS1X1C1=+11.7803  NCCCDS1X3C1=+12.1327  TE441T=+11.6450
+
+K-41-D1 housekeeping control: does NOT fire (0/5) -> branch signal is biology, not read depth
+
+--- per-LINE resistance routes, CIC-DUX4 branch (never a median) ------------
+  Route E fires if CCNE1 >= 1.0 AND CCNE1 > Ewing max (4.5466)
+  Route R fires if RB1 <= 0.1 OR RB1 < Ewing min (2.1408)
+  Route 6 fires if CDK6 <= 0.1
+  TE441T         CCNE1=+5.8649 RB1=+1.9855 CDK6=+0.4330  -> E=True R=True 6=False (n_routes=2)
+  NCCCDS1X1C1    CCNE1=+4.9160 RB1=+3.2555 CDK6=+0.0841  -> E=True R=False 6=True (n_routes=2)
+  NCCCDS1X3C1    CCNE1=+5.4002 RB1=+3.3660 CDK6=+0.0144  -> E=True R=False 6=True (n_routes=2)
+
+--- SPECIFICITY: the same per-line rule applied to the 24 Ewing lines --------
+  (Ewing max/min computed LEAVE-ONE-OUT per line, declared before the run)
+  E_cyclinE_bypass     fired by  1 / 24 Ewing lines   (specificity bar: <= 11)
+  R_rb1_loss           fired by  1 / 24 Ewing lines   (specificity bar: <= 11)
+  6_cdk6_absent        fired by  5 / 24 Ewing lines   (specificity bar: <= 11)
+
+K-41-B1 (primary kill, specificity): does NOT fire
+  routes fired by >= 1 CIC-DUX4 line: ['E_cyclinE_bypass', 'R_rb1_loss', '6_cdk6_absent']
+  of those, branch-informative (clear the specificity bar): ['E_cyclinE_bypass', 'R_rb1_loss', '6_cdk6_absent']
+
+K-41-B2 (per-line coherence): does NOT fire - 3/3 CIC-DUX4 lines fire >= 1 route
+K-41-B3 (pre-registered reversal): FIRES - 3/3 lines fire >= 2 routes; branch-informative routes: ['E_cyclinE_bypass', 'R_rb1_loss', '6_cdk6_absent']
+
+K-41-C1 (replacement node, CDK2/CDK9 branch-absence): does NOT fire  
+K-41-C2 (replacement node, branch-present reversal): FIRES
+  NOTE: branch PRESENCE at transcript level is NOT a dependency claim. n = 0 CIC-DUX4 lines exist in the DepMap 24Q4 CRISPR matrix (L-D1-CRISPR-N0, ADR-0031).
+
+Wrote sim41_verdict.json
+NOT a treatment recommendation, NOT a diagnosis, NOT about any individual (SCOPE.md).

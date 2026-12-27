@@ -1,0 +1,10 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	palbociclib ribociclib abemaciclib	0.880	236	270
+pharma_detection_superclinical	CHEM	palbociclib ribociclib abemaciclib	0.840	236	270
+oncology_detection_superclinical	Gene_or_gene_product	CDK4 CDK6 CDK2 CDK9 CDK7 CDK12 CDK13 CCND1 CCND2 CCND3 CCNE1 CCNE2 CCNT1 CCNT2 CCNH MNAT1
+RB1 RBL1 RBL2 E2F1 CDKN2A CDKN2B CDKN1A CDKN1B AURKA MYC FGFR1 SKP2
+DUX4 ETV4 CD99 NKX2	0.847	0	177
+oncology_detection_superclinical	Gene_or_gene_product	2 CIC CIC-DUX4 EWSR1 FLI1 BCOR
+ACTB GAPDH TBP RPL13A PPIA	0.827	178	235
+oncology_detection_superclinical	Simple_chemical	palbociclib ribociclib abemaciclib	0.924	236	270
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma Ewing sarcoma rhabdomyosarcoma small round cell sarcoma soft tissue sarcoma	0.796	271	363

@@ -1,0 +1,897 @@
+{
+  "sim": 41,
+  "night": 16,
+  "date": "2026-12-27",
+  "question": "Does the CIC-branch CDK4/6i-resistance reading survive a specificity test and a per-line coherence test, and is the CDK2/CDK9 replacement node branch-present?",
+  "declared_choices": {
+    "group_estimator": "median over cell lines within a branch",
+    "contrast_statistic": "arithmetic difference of medians on native log2(TPM+1); NO pseudocount and NO fold change is computed anywhere in this run",
+    "rank_statistic": "count of CIC-DUX4 lines strictly below the Ewing median, out of 3",
+    "extremes": "max/min over the Ewing branch, used only in per-line route tests; leave-one-out for Ewing lines scored against their own branch",
+    "expressed_bar_log2tpm1": 1.0,
+    "detection_floor_log2tpm1": 0.1,
+    "specificity_bar": "a route is branch-informative only if <= 11 of 24 Ewing expression lines fire it by the same per-line rule",
+    "floor_handling": "reported verbatim, counted as 'at the floor', excluded from any multiplicative statistic; Route 6 and half of Route R are DEFINED on the floor and use it as the measurement, stated explicitly",
+    "p_values": "none computed anywhere",
+    "crispr": "NO CRISPR gene-effect value is read; n = 0 CIC-DUX4 lines exist there"
+  },
+  "criteria": {
+    "K-41-A0": {
+      "description": "adequacy gate, evaluated first",
+      "n_ewing_expression": 24,
+      "n_cic_expression": 3,
+      "cic_lines": [
+        "NCCCDS1X1C1",
+        "NCCCDS1X3C1",
+        "TE441T"
+      ],
+      "required_genes_present": [
+        "CCND2",
+        "CCNE1",
+        "CDK6",
+        "RB1",
+        "CDK2",
+        "CDK9"
+      ],
+      "lineage_ETV4_delta": 9.2095,
+      "lineage_NKX2-2_delta": -5.1811,
+      "pass": true
+    },
+    "K-41-D1": {
+      "description": "housekeeping / composition control: fires if >= 1 control is branch-absent",
+      "housekeeping_meeting_branch_absence_bar": [],
+      "n_fired_of_5": 0,
+      "fires": false
+    },
+    "K-41-B1": {
+      "description": "PRIMARY KILL - specificity: fires if no CIC-fired route clears the bar",
+      "routes_fired_by_any_cic_line": [
+        "E_cyclinE_bypass",
+        "R_rb1_loss",
+        "6_cdk6_absent"
+      ],
+      "ewing_firing_counts": {
+        "E_cyclinE_bypass": 1,
+        "R_rb1_loss": 1,
+        "6_cdk6_absent": 5
+      },
+      "specificity_bar_max_ewing_lines": 11,
+      "branch_informative_routes": [
+        "E_cyclinE_bypass",
+        "R_rb1_loss",
+        "6_cdk6_absent"
+      ],
+      "fires": false
+    },
+    "K-41-B2": {
+      "description": "per-line coherence kill: fires if NO CIC line fires >= 1 route",
+      "n_cic_lines_firing_at_least_one_route": 3,
+      "fires": false
+    },
+    "K-41-B3": {
+      "description": "pre-registered reversal: all 3 CIC lines fire >= 2 routes AND at least one fired route is branch-informative",
+      "n_cic_lines_firing_two_or_more_routes": 3,
+      "branch_informative_routes": [
+        "E_cyclinE_bypass",
+        "R_rb1_loss",
+        "6_cdk6_absent"
+      ],
+      "fires": true
+    },
+    "K-41-C1": {
+      "description": "replacement-node kill: fires if CDK2 or CDK9 is branch-absent",
+      "branch_absent_members": [],
+      "fires": false
+    },
+    "K-41-C2": {
+      "description": "replacement-node reversal: CDK2 AND CDK9 >= expressed bar in all 3 CIC-DUX4 lines individually",
+      "cdk2_per_line": {
+        "TE441T": 5.5729,
+        "NCCCDS1X1C1": 4.757,
+        "NCCCDS1X3C1": 5.2098
+      },
+      "cdk9_per_line": {
+        "TE441T": 6.6355,
+        "NCCCDS1X1C1": 5.2071,
+        "NCCCDS1X3C1": 5.0853
+      },
+      "fires": true
+    }
+  },
+  "arms": {
+    "core_cell_cycle": [
+      {
+        "gene": "CDK4",
+        "median_ewing": 8.247,
+        "median_cic": 7.6387,
+        "delta_cic_minus_ewing": -0.6083,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 7.9738,
+          "NCCCDS1X1C1": 7.549,
+          "NCCCDS1X3C1": 7.6387
+        },
+        "ewing_max": 9.2057,
+        "ewing_min": 7.2056,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDK6",
+        "median_ewing": 0.2985,
+        "median_cic": 0.0841,
+        "delta_cic_minus_ewing": -0.2144,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 0.433,
+          "NCCCDS1X1C1": 0.0841,
+          "NCCCDS1X3C1": 0.0144
+        },
+        "ewing_max": 1.852,
+        "ewing_min": 0.0,
+        "cic_median_at_or_below_detection_floor": true,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CCND1",
+        "median_ewing": 8.9696,
+        "median_cic": 7.6092,
+        "delta_cic_minus_ewing": -1.3605,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 8.0868,
+          "NCCCDS1X1C1": 7.6092,
+          "NCCCDS1X3C1": 7.5294
+        },
+        "ewing_max": 10.2569,
+        "ewing_min": 7.1418,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CCND2",
+        "median_ewing": 2.3484,
+        "median_cic": 7.3003,
+        "delta_cic_minus_ewing": 4.9519,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 5.0605,
+          "NCCCDS1X1C1": 7.3003,
+          "NCCCDS1X3C1": 7.3907
+        },
+        "ewing_max": 4.8565,
+        "ewing_min": 0.0,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CCND3",
+        "median_ewing": 4.6405,
+        "median_cic": 5.0592,
+        "delta_cic_minus_ewing": 0.4186,
+        "n_cic_below_ewing_median": 1,
+        "cic_values_individually": {
+          "TE441T": 6.0951,
+          "NCCCDS1X1C1": 4.2578,
+          "NCCCDS1X3C1": 5.0592
+        },
+        "ewing_max": 5.9018,
+        "ewing_min": 3.4816,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "RB1",
+        "median_ewing": 4.4973,
+        "median_cic": 3.2555,
+        "delta_cic_minus_ewing": -1.2418,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 1.9855,
+          "NCCCDS1X1C1": 3.2555,
+          "NCCCDS1X3C1": 3.366
+        },
+        "ewing_max": 5.5326,
+        "ewing_min": 2.1408,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "RBL1",
+        "median_ewing": 2.9644,
+        "median_cic": 2.7613,
+        "delta_cic_minus_ewing": -0.2031,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 3.6938,
+          "NCCCDS1X1C1": 2.3448,
+          "NCCCDS1X3C1": 2.7613
+        },
+        "ewing_max": 4.1235,
+        "ewing_min": 1.7355,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "RBL2",
+        "median_ewing": 4.1471,
+        "median_cic": 4.7965,
+        "delta_cic_minus_ewing": 0.6494,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 4.9704,
+          "NCCCDS1X1C1": 4.4854,
+          "NCCCDS1X3C1": 4.7965
+        },
+        "ewing_max": 5.266,
+        "ewing_min": 3.5898,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "E2F1",
+        "median_ewing": 5.1872,
+        "median_cic": 4.0365,
+        "delta_cic_minus_ewing": -1.1507,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 5.392,
+          "NCCCDS1X1C1": 3.5741,
+          "NCCCDS1X3C1": 4.0365
+        },
+        "ewing_max": 6.1737,
+        "ewing_min": 4.0409,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDKN2A",
+        "median_ewing": 4.0107,
+        "median_cic": 3.591,
+        "delta_cic_minus_ewing": -0.4198,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 4.1595,
+          "NCCCDS1X1C1": 3.591,
+          "NCCCDS1X3C1": 2.8115
+        },
+        "ewing_max": 7.2894,
+        "ewing_min": 0.0,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDKN2B",
+        "median_ewing": 0.0905,
+        "median_cic": 0.5945,
+        "delta_cic_minus_ewing": 0.5041,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 1.3618,
+          "NCCCDS1X1C1": 0.3219,
+          "NCCCDS1X3C1": 0.5945
+        },
+        "ewing_max": 1.0841,
+        "ewing_min": 0.0,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      }
+    ],
+    "resistance_partners": [
+      {
+        "gene": "CCNE1",
+        "median_ewing": 3.1212,
+        "median_cic": 5.4002,
+        "delta_cic_minus_ewing": 2.279,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 5.8649,
+          "NCCCDS1X1C1": 4.916,
+          "NCCCDS1X3C1": 5.4002
+        },
+        "ewing_max": 4.5466,
+        "ewing_min": 1.406,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CCNE2",
+        "median_ewing": 4.1706,
+        "median_cic": 4.04,
+        "delta_cic_minus_ewing": -0.1306,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 5.9768,
+          "NCCCDS1X1C1": 3.275,
+          "NCCCDS1X3C1": 4.04
+        },
+        "ewing_max": 5.4535,
+        "ewing_min": 1.9449,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDK2",
+        "median_ewing": 6.1983,
+        "median_cic": 5.2098,
+        "delta_cic_minus_ewing": -0.9884,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 5.5729,
+          "NCCCDS1X1C1": 4.757,
+          "NCCCDS1X3C1": 5.2098
+        },
+        "ewing_max": 6.8076,
+        "ewing_min": 4.8339,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDKN1A",
+        "median_ewing": 3.5776,
+        "median_cic": 5.7803,
+        "delta_cic_minus_ewing": 2.2027,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 6.8678,
+          "NCCCDS1X1C1": 5.7803,
+          "NCCCDS1X3C1": 5.714
+        },
+        "ewing_max": 8.2941,
+        "ewing_min": 0.696,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDKN1B",
+        "median_ewing": 5.1364,
+        "median_cic": 4.9035,
+        "delta_cic_minus_ewing": -0.2329,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 5.4502,
+          "NCCCDS1X1C1": 4.7285,
+          "NCCCDS1X3C1": 4.9035
+        },
+        "ewing_max": 6.2279,
+        "ewing_min": 4.3597,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "AURKA",
+        "median_ewing": 6.0394,
+        "median_cic": 4.5862,
+        "delta_cic_minus_ewing": -1.4533,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 6.0029,
+          "NCCCDS1X1C1": 3.5717,
+          "NCCCDS1X3C1": 4.5862
+        },
+        "ewing_max": 7.0415,
+        "ewing_min": 4.8704,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "MYC",
+        "median_ewing": 7.2,
+        "median_cic": 6.5413,
+        "delta_cic_minus_ewing": -0.6587,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 6.3372,
+          "NCCCDS1X1C1": 7.6381,
+          "NCCCDS1X3C1": 6.5413
+        },
+        "ewing_max": 10.0018,
+        "ewing_min": 5.7098,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "FGFR1",
+        "median_ewing": 5.7787,
+        "median_cic": 6.9764,
+        "delta_cic_minus_ewing": 1.1976,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 7.4365,
+          "NCCCDS1X1C1": 6.9764,
+          "NCCCDS1X3C1": 6.2911
+        },
+        "ewing_max": 8.3489,
+        "ewing_min": 3.5323,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      }
+    ],
+    "alt_node_cdk2_cdk9": [
+      {
+        "gene": "CDK2",
+        "median_ewing": 6.1983,
+        "median_cic": 5.2098,
+        "delta_cic_minus_ewing": -0.9884,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 5.5729,
+          "NCCCDS1X1C1": 4.757,
+          "NCCCDS1X3C1": 5.2098
+        },
+        "ewing_max": 6.8076,
+        "ewing_min": 4.8339,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDK9",
+        "median_ewing": 5.3321,
+        "median_cic": 5.2071,
+        "delta_cic_minus_ewing": -0.125,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 6.6355,
+          "NCCCDS1X1C1": 5.2071,
+          "NCCCDS1X3C1": 5.0853
+        },
+        "ewing_max": 6.6579,
+        "ewing_min": 4.441,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CCNT1",
+        "median_ewing": 4.1622,
+        "median_cic": 3.9345,
+        "delta_cic_minus_ewing": -0.2277,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 4.0755,
+          "NCCCDS1X1C1": 3.9345,
+          "NCCCDS1X3C1": 3.4867
+        },
+        "ewing_max": 5.126,
+        "ewing_min": 3.1667,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CCNT2",
+        "median_ewing": 4.0044,
+        "median_cic": 4.3327,
+        "delta_cic_minus_ewing": 0.3283,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 5.8605,
+          "NCCCDS1X1C1": 4.2141,
+          "NCCCDS1X3C1": 4.3327
+        },
+        "ewing_max": 5.1469,
+        "ewing_min": 2.9373,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDK7",
+        "median_ewing": 4.7824,
+        "median_cic": 4.8012,
+        "delta_cic_minus_ewing": 0.0188,
+        "n_cic_below_ewing_median": 1,
+        "cic_values_individually": {
+          "TE441T": 4.8012,
+          "NCCCDS1X1C1": 4.6387,
+          "NCCCDS1X3C1": 5.114
+        },
+        "ewing_max": 5.934,
+        "ewing_min": 4.1497,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CCNH",
+        "median_ewing": 5.4553,
+        "median_cic": 5.4426,
+        "delta_cic_minus_ewing": -0.0127,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 5.7557,
+          "NCCCDS1X1C1": 5.2434,
+          "NCCCDS1X3C1": 5.4426
+        },
+        "ewing_max": 6.1861,
+        "ewing_min": 4.7148,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "MNAT1",
+        "median_ewing": 5.3319,
+        "median_cic": 4.4323,
+        "delta_cic_minus_ewing": -0.8996,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 5.3554,
+          "NCCCDS1X1C1": 4.2288,
+          "NCCCDS1X3C1": 4.4323
+        },
+        "ewing_max": 5.9588,
+        "ewing_min": 4.4189,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDK12",
+        "median_ewing": 4.1727,
+        "median_cic": 3.942,
+        "delta_cic_minus_ewing": -0.2307,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 5.1069,
+          "NCCCDS1X1C1": 3.942,
+          "NCCCDS1X3C1": 3.7666
+        },
+        "ewing_max": 5.3533,
+        "ewing_min": 3.0339,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CDK13",
+        "median_ewing": 5.145,
+        "median_cic": 4.0644,
+        "delta_cic_minus_ewing": -1.0806,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 4.6949,
+          "NCCCDS1X1C1": 4.0644,
+          "NCCCDS1X3C1": 4.0286
+        },
+        "ewing_max": 6.4011,
+        "ewing_min": 3.8797,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      }
+    ],
+    "lineage_controls": [
+      {
+        "gene": "DUX4",
+        "median_ewing": 0.0,
+        "median_cic": 0.0841,
+        "delta_cic_minus_ewing": 0.0841,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 0.0841,
+          "NCCCDS1X1C1": 0.1635,
+          "NCCCDS1X3C1": 0.0144
+        },
+        "ewing_max": 0.189,
+        "ewing_min": 0.0,
+        "cic_median_at_or_below_detection_floor": true,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "ETV4",
+        "median_ewing": 0.1375,
+        "median_cic": 9.347,
+        "delta_cic_minus_ewing": 9.2095,
+        "n_cic_below_ewing_median": 0,
+        "cic_values_individually": {
+          "TE441T": 10.1365,
+          "NCCCDS1X1C1": 9.347,
+          "NCCCDS1X3C1": 9.1352
+        },
+        "ewing_max": 2.3363,
+        "ewing_min": 0.0,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "CD99",
+        "median_ewing": 10.0788,
+        "median_cic": 8.332,
+        "delta_cic_minus_ewing": -1.7468,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 9.8622,
+          "NCCCDS1X1C1": 8.332,
+          "NCCCDS1X3C1": 8.018
+        },
+        "ewing_max": 11.3032,
+        "ewing_min": 8.839,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "NKX2-2",
+        "median_ewing": 5.1811,
+        "median_cic": 0.0,
+        "delta_cic_minus_ewing": -5.1811,
+        "n_cic_below_ewing_median": 3,
+        "cic_values_individually": {
+          "TE441T": 0.1243,
+          "NCCCDS1X1C1": 0.0,
+          "NCCCDS1X3C1": 0.0
+        },
+        "ewing_max": 7.2224,
+        "ewing_min": 0.0144,
+        "cic_median_at_or_below_detection_floor": true,
+        "meets_branch_absence_bar": true
+      }
+    ],
+    "housekeeping": [
+      {
+        "gene": "ACTB",
+        "median_ewing": 11.0635,
+        "median_cic": 11.1026,
+        "delta_cic_minus_ewing": 0.0391,
+        "n_cic_below_ewing_median": 1,
+        "cic_values_individually": {
+          "TE441T": 11.1026,
+          "NCCCDS1X1C1": 10.5085,
+          "NCCCDS1X3C1": 11.2207
+        },
+        "ewing_max": 11.7538,
+        "ewing_min": 10.2994,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "GAPDH",
+        "median_ewing": 11.9634,
+        "median_cic": 11.5046,
+        "delta_cic_minus_ewing": -0.4588,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 12.0847,
+          "NCCCDS1X1C1": 11.3317,
+          "NCCCDS1X3C1": 11.5046
+        },
+        "ewing_max": 13.3214,
+        "ewing_min": 11.0649,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "TBP",
+        "median_ewing": 4.0157,
+        "median_cic": 4.0635,
+        "delta_cic_minus_ewing": 0.0478,
+        "n_cic_below_ewing_median": 1,
+        "cic_values_individually": {
+          "TE441T": 5.1214,
+          "NCCCDS1X1C1": 3.706,
+          "NCCCDS1X3C1": 4.0635
+        },
+        "ewing_max": 5.1723,
+        "ewing_min": 3.2795,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "RPL13A",
+        "median_ewing": 11.6409,
+        "median_cic": 12.3885,
+        "delta_cic_minus_ewing": 0.7476,
+        "n_cic_below_ewing_median": 1,
+        "cic_values_individually": {
+          "TE441T": 11.3747,
+          "NCCCDS1X1C1": 12.7639,
+          "NCCCDS1X3C1": 12.3885
+        },
+        "ewing_max": 12.1753,
+        "ewing_min": 10.5942,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      },
+      {
+        "gene": "PPIA",
+        "median_ewing": 12.0789,
+        "median_cic": 11.7803,
+        "delta_cic_minus_ewing": -0.2985,
+        "n_cic_below_ewing_median": 2,
+        "cic_values_individually": {
+          "TE441T": 11.645,
+          "NCCCDS1X1C1": 11.7803,
+          "NCCCDS1X3C1": 12.1327
+        },
+        "ewing_max": 12.8936,
+        "ewing_min": 11.0351,
+        "cic_median_at_or_below_detection_floor": false,
+        "meets_branch_absence_bar": false
+      }
+    ],
+    "cic_per_line_routes": {
+      "TE441T": {
+        "E_cyclinE_bypass": true,
+        "R_rb1_loss": true,
+        "6_cdk6_absent": false,
+        "n_routes": 2
+      },
+      "NCCCDS1X1C1": {
+        "E_cyclinE_bypass": true,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": true,
+        "n_routes": 2
+      },
+      "NCCCDS1X3C1": {
+        "E_cyclinE_bypass": true,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": true,
+        "n_routes": 2
+      }
+    },
+    "ewing_route_counts": {
+      "E_cyclinE_bypass": 1,
+      "R_rb1_loss": 1,
+      "6_cdk6_absent": 5
+    },
+    "ewing_per_line_routes": {
+      "ACH-000039": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000041": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000052": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000087": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000210": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000279": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000391": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000424": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-000499": {
+        "E_cyclinE_bypass": true,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 1
+      },
+      "ACH-001022": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001029": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": true,
+        "n_routes": 1
+      },
+      "ACH-001030": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001032": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001034": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001035": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": true,
+        "n_routes": 1
+      },
+      "ACH-001038": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001192": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001193": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": true,
+        "6_cdk6_absent": false,
+        "n_routes": 1
+      },
+      "ACH-001283": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": true,
+        "n_routes": 1
+      },
+      "ACH-001427": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001428": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001430": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": false,
+        "n_routes": 0
+      },
+      "ACH-001431": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": true,
+        "n_routes": 1
+      },
+      "ACH-002780": {
+        "E_cyclinE_bypass": false,
+        "R_rb1_loss": false,
+        "6_cdk6_absent": true,
+        "n_routes": 1
+      }
+    }
+  },
+  "provenance": {
+    "Model.csv": {
+      "path": "/Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research/sims/14-ezh2-slfn11-chromatin-axis/data/Model.csv",
+      "bytes": 645696,
+      "sha256_this_session": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa"
+    },
+    "OmicsExpressionProteinCodingGenesTPMLogp1.csv": {
+      "path": "/Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research/sims/14-ezh2-slfn11-chromatin-axis/data/OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+      "bytes": 506628654,
+      "sha256_this_session": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56"
+    }
+  },
+  "verdict": {
+    "K-41-A0_adequacy_pass": true,
+    "K-41-B1_specificity_kill_fires": false,
+    "K-41-B2_coherence_kill_fires": false,
+    "K-41-B3_reversal_fires": true,
+    "K-41-C1_replacement_node_kill_fires": false,
+    "K-41-C2_replacement_node_present_fires": true,
+    "K-41-D1_housekeeping_control_fires": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "sim": 41,
+  "addendum": "GDSC2 palbociclib - the register's pre-stated falsifier, executed",
+  "pre_registered": true,
+  "post_hoc": false,
+  "night": 16,
+  "date": "2026-12-27",
+  "declared_choices": {
+    "sensitivity_measure": "LN_IC50 exactly as GDSC2 serves it (natural log IC50 in uM); lower = more sensitive; AUC reported but no criterion sited on it",
+    "spread_estimator": "median and quartiles Q1/Q3 via numpy.percentile LINEAR interpolation (numpy default == R type 7)",
+    "inside_iqr_definition": "Q1 <= value <= Q3, INCLUSIVE at both ends",
+    "cohort_rule": "intersection of the 24 DepMap 24Q4 EXPRESSION Ewing lines with the GDSC2 palbociclib set; n_both reported (ADR-0031)",
+    "match_rule": "uppercase and strip non-alphanumerics, then exact match",
+    "tcga_desc_not_used": "GDSC2 TCGA_DESC labels A673 (a canonical Ewing line) as UNCLASSIFIED, so it would silently drop Ewing lines",
+    "no_pseudocount_no_fold_change": true
+  },
+  "limitations_declared_before_the_run": {
+    "n_cic_lines_with_any_gdsc_data": 1,
+    "other_two_lines": "CVCL_YL54 and CVCL_YL55 are cross-referenced to DepMap and Wikidata only (Cellosaurus, read live 2026-12-27)",
+    "label_conflict": "DepMap labels ACH-000772 / CVCL_1754 as CIC-DUX4 Sarcoma; Cellosaurus labels the same RRID as Rhabdomyosarcoma. UNRESOLVED.",
+    "crispr": "Cell Model Passport SIDM01173 reports crispr_ko_available: false",
+    "named_blocks": [
+      "pharmacodb.ca API served an Under Maintenance page",
+      "www.cancerrxgene.org/api returned HTTP 410"
+    ]
+  },
+  "criteria": {
+    "K-41-E0": {
+      "description": "adequacy gate, evaluated first",
+      "target_rows": 1,
+      "n_both": 6,
+      "min_comparator_n_required": 8,
+      "pass": false
+    }
+  },
+  "provenance": {
+    "GDSC2_fitted_dose_response_27Oct23.xlsx": {
+      "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC2_fitted_dose_response_27Oct23.xlsx",
+      "bytes": 21330376,
+      "sha256_this_session": "f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560",
+      "access_date": "2026-12-27",
+      "note": "whole file downloaded this session; checksum computed from the bytes received, NOT copied from any landing page (ADR-0027, golden rule 1)"
+    }
+  },
+  "verdict": "NOT EVALUABLE - adequacy gate failed; no E-criterion is reported. This is a BLOCK with its sources named (ADR-0026), not an absence."
+}

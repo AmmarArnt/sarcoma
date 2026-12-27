@@ -1,0 +1,24 @@
+==============================================================================
+Sim 41 ADDENDUM - POST-HOC absolute-threshold specificity. NOT pre-registered.
+==============================================================================
+Ewing expression lines: 24   CIC-DUX4 expression lines: 3
+
+WHY: two of K-41-B1's three legs are NOT EVALUABLE BY CONSTRUCTION. Under leave-one-out,
+exactly 1 of 24 Ewing lines can exceed the max of the other 23, and exactly 1 can fall
+below the min of the other 23. Those two counts are PINNED AT 1/24 BY ARITHMETIC.
+K-41-B1 IS REPORTED AS DECLARED AND IS NOT RE-CUT. This is a separate quantity.
+
+restated leg                              anchor   Ewing firing  CIC firing
+E_prime_CCNE1_ge_min_CIC                  4.9160         0 / 24        3 / 3
+R_prime_RB1_le_max_CIC                    3.3660         5 / 24        3 / 3
+6_prime_CDK6_le_detection_floor           0.1000         5 / 24        2 / 3
+
+The three CIC-DUX4 values individually (ADR-0029):
+  CCNE1   NCCCDS1X1C1=+4.9160  NCCCDS1X3C1=+5.4002  TE441T=+5.8649
+  RB1     NCCCDS1X1C1=+3.2555  NCCCDS1X3C1=+3.3660  TE441T=+1.9855
+  CDK6    NCCCDS1X1C1=+0.0841  NCCCDS1X3C1=+0.0144  TE441T=+0.4330
+
+These are FRACTIONS OF THE EWING BRANCH and nothing else. They are NOT a kill criterion,
+they change NO K-41 verdict, and they must not be cited as pre-registered.
+NOT a treatment recommendation, NOT a diagnosis, NOT about any individual (SCOPE.md).
+Wrote sim41_addendum_verdict.json
