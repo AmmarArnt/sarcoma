@@ -750,3 +750,171 @@ overall is V4-internal** (§7.4), which is not a cross-vector combination at all
 **So the answer to "one vector or a combination?" is: one vector, V4 — with the caveat that the most
 promising structure inside it is itself a two-legged construct, and with V2's reservoir hypothesis
 retained as the one genuinely complementary outside idea.**
+
+---
+
+## 8. What would change the ranking
+
+### 8.1 For the top single vector (V4) — **one computation, and it IS runnable on public data today**
+
+> **Re-run Sim 43's activating-ligand and `CD276` panel on CIC-DUX4 PRIMARY HUMAN TUMOURS rather than
+> cell lines — `GSE60740`.**
+
+**Why this one and not another.** Sim 43's result is the load-bearing new fact in this document, and it
+has exactly three weaknesses, all of which this single computation attacks at once:
+
+| Sim 43 weakness | What `GSE60740` does to it |
+|---|---|
+| **Cell lines are CD99-high BULK** (PMID 42925917) — biased away from the CD44-high reservoir | **Primary tumours contain both compartments.** This is the *only* available move that escapes the cell-line bias without a new experiment. |
+| **n = 3 lines, and newly only 2 PATIENTS** | **14 CIC-DUX4 primary tumours** — and 14 patients. |
+| **One night; a second DepMap read would not be a second night** | **Independent on DATA (primary tissue, not lines), on ASSAY (expression array, not RNA-seq), and on PROVIDER.** It would be a genuine second night under the register's independence rule. |
+
+**Status: VERIFIED LIVE this session** (NCBI eSummary, 2026-12-27): `GSE60740` exists, **31 human
+samples**, *"Expression profiles of Ewing family of tumors authenticate distinct molecular entities,"*
+expression profiling by array. **The 14-CIC-DUX4 / 7-EWSR1-NFATc2 composition is quoted from
+`leads-register.md`'s night-5 `L-D1-MHCI` row, where this project already used it** (it is the dataset
+that produced *HLA-A* **−2.82**, *HLA-B* −2.53, *HLA-C* −2.68) — **not re-derived here.**
+
+**What it would and would not settle.** It would make or break the activating-ligand premise on tissue,
+and it is the cheapest credible second night available. It would **not** make it protein: an expression
+array is still transcript, so **`L-V4-IMMUNOPEPTIDOME` stays `NOT RUN` and surface pMHC-I stays
+unmeasured in this tumour class.** ⚠ **A platform caveat to pre-register before running it**: array
+probes for `ULBP1/2/3` and `MICA`/`MICB` are polymorphic-locus probes and may fail for reasons unrelated
+to biology — **that must be declared as a detection-floor/coverage question in the script before the
+computation**, per ADR-0030, or a probe failure will read as branch absence.
+
+**Two things that would change the ranking more but are NOT runnable in silico**, named so they are not
+mistaken for options: (1) **flow cytometry or IHC for B7-H3, GD2 and NKG2D ligands on CIC-rearranged
+tumour tissue** — the only thing that converts any of this from transcript to surface protein; (2) **an
+NK-cytotoxicity assay against a CIC-DUX4 line** — **no such assay exists in any source read**, and it
+would resolve CLIN-1 directly where no amount of expression data can.
+
+**And the thing that would unseat V4 entirely:** evidence on **K1** — any direct observation of immune
+engagement, or its absence, in the index phenotype. **Fourteen consecutive nights have not moved it.**
+`L-W1-K1-bound` (cytotoxic lymphocytes present in 7/7 Ewing tumours, 3.34% of cells, **P1**) was
+**pre-registered as NOT resolving it**, because presence is not engagement.
+
+### 8.2 For the top combination (V2 × V4) — **one piece of evidence, and it is BLOCKED today**
+
+> **Any ferroptosis-sensitivity readout on a round-cell sarcoma model.**
+
+Both legs of the pair — `L-V2-GPX4-ANTIOXIDANT-INVERSION` (reservoir **protected** by a lipophilic
+antioxidant) and `L-V2-OMEGA3-RESERVOIR` (reservoir **sensitised** by omega-3) — are statements about
+GPX4-dependent ferroptosis, and **neither can be tested without such a readout.**
+
+**Runnable today? NO — and the block is named rather than assumed** (ADR-0026). Sim 42 enumerated
+**GDSC2 release 8.5** from a checksummed file: **0 of 7** ferroptosis agents (`RSL3`, `ML162`, `ML210`,
+erastin, ferrostatin, liproxstatin, FIN56) from **286 drugs**. Four further resources **blocked**:
+`cancerrxgene.org/api` (HTTP 410) · PharmacoDB (maintenance page) · DepMap PRISM and CTRP (absent from
+all 73 files of figshare 27993248). **Six NOT searched: LINCS_LDP, Cosmic-CLP, ChEMBL-Cells, BioGRID
+ORCS, GEO custom screens, bioRxiv.**
+
+> **The next action for this pair is therefore a SEARCH, not a computation** — the six unsearched
+> resources. **It is explicitly NOT established that no public ferroptosis screen exists**, and Sim 42's
+> own row states that at **0.00** confidence.
+
+⚠ **Even a positive ferroptosis readout would be a `Preclinical-Cell` result in CD99-high bulk lines**,
+i.e. in the wrong compartment for a hypothesis that is *about* the persister compartment. The clean test
+is a **sorted CD44-high / CD99-high comparison**, which no public resource read here provides.
+
+---
+
+## 9. My own judgment calls
+
+Per the task that commissioned this document: where a judgment was needed I made it rather than stopping
+to ask, and each one is recorded here rather than buried in the prose.
+
+1. **I assigned the four relation calls myself.** They are not quoted from any artifact — no artifact
+   uses this vocabulary. **V4 = IS · V3 = ENABLES (claimed) + HAZARD · V1 = ADJACENT + HAZARD ·
+   V2 = ADJACENT + two opposite-signed HAZARDS · mRNA = no call (unexamined).** Another reader could
+   defensibly call V3 "ENABLES" without the hazard tag; I judged `CONFLICT-1` too well-evidenced
+   (two PMIDs, both running against the bridge) to omit.
+2. **I ranked V3 second and V1 third rather than the reverse.** Both are off the immunotherapy path and
+   both carry hazards. I put V3 above V1 because V3's hazard is a *design* antagonism that can be
+   designed around, whereas V1's is a *pharmacokinetic* hazard to the one modality the phenotype
+   demonstrably responds to — and because V3's best finding is `OWNER-READY` while V1's is one night old.
+3. **I ranked V2 fourth rather than declining to rank it on one pass.** This is the call I am least sure
+   of. Night 16 *was* a real pass with nine rows, so V2 is examined and the UNEXAMINED rule does not
+   protect it — but one pass against V3's eight is thin, and I have said so in the row rather than
+   letting the rank stand alone.
+4. **I did not assign `mrna-vaccine-research` any relation call, and did not rank it at all.** The task
+   permitted ranking only what was examined; I judged that giving it even a provisional call would
+   reproduce the exact error I flag in §5.
+5. **I ran Sim 43 rather than writing the comparison from existing material alone.** The brief allowed a
+   small computation where one would settle a comparison; I judged that the top three V4 routes all
+   turning on an unchecked surface-target premise made this the one case where it did. **It changed the
+   answer** — without it, V4's rank would have rested on the definitional argument alone.
+6. **I treated "the branch is 3 lines but 2 patients" as a candidate ADR-0033 rather than a standing
+   rule.** Adding a standing rule to the framework is not this document's authority. It is recorded in
+   Sim 43's `RESULTS.md` §2 and `MANIFEST.md` §4 and flagged for the maintainer.
+7. **I named `CD276`/B7-H3 as the antigen the V4-internal pairing should be rebuilt on.** That is my
+   inference from one night of Sim 43 data plus the published modality landscape, **not** a catalog
+   finding. It is tagged `Preclinical-Cell` / one night throughout and must not be read as more.
+8. **I flagged the `findings-ranking.md` §D mRNA row for correction rather than editing it.** ADR-0025
+   says corrections are recorded, not silently applied; and a Tier-1 register row is the maintainer's to
+   change. The same applies to `immune-watchdog-expansion.md`'s stale *"recruiting"* for `NCT05378425`,
+   which I flagged in §4 and did not edit.
+9. **I did not run `sarcoma-pre-output-check` as a spawned agent**, but I applied its red-team pass
+   directly: *disconfirm* (§7.3 is the result of trying to disprove "V3 enables V4"), *alternative*
+   (§7.5 asks whether a combination beats the single), *flip-test* (§8.1 names what would unseat V4),
+   *steer-audit* (§9 is this list).
+
+---
+
+## 10. What I could not establish
+
+1. **Whether any immune effector engages this tumour at all.** K1. **Fourteen consecutive nights.** Not
+   *"not found"* — **does not exist** in any source read. Everything in §6 is ranked above this gap, not
+   through it.
+2. **Whether any Sim 43 target is on the cell surface as protein.** All 35 genes are transcript. **Surface
+   pMHC-I has never been measured in this tumour class**, in either direction.
+3. **Whether GD2 is present on CIC-DUX4 tumours.** `K-43-B1` did not fire; `K-43-E1` fired on the
+   rate-limiting synthase; the committed synthase is expressed; **GD2 is a glycolipid and was not
+   measured.** **Unresolved in both directions.**
+4. **Whether the activating ligands Sim 43 found on bulk lines are present on the CD44-high persister
+   reservoir** — the compartment `CASE-BASELINE.md` §4 names as the actual unsolved problem. **This is
+   the single most important thing this document cannot answer**, and it bears directly on the top-ranked
+   vector.
+5. **Whether any of these targets is a dependency or a drug-sensitivity node on this branch.**
+   `L-D1-CRISPR-N0`: `n = 0`. A **BLOCK**, not a zero — BioGRID ORCS remains unsearched, and **`IB120`,
+   a fourth CIC-DUX4 line with shRNA data, is in neither DepMap nor Cell Model Passport.**
+6. **Whether `TE441T` is a CIC-DUX4 sarcoma.** The Cellosaurus conflict was **reproduced live this
+   session under two terminologies**; night 16's discharge stands and remains **weaker than a
+   resolution**. Every Sim 43 verdict states whether it survives dropping that line (the load-bearing
+   ones do).
+7. **Whether `mrna-vaccine-research` has anything relevant to say.** Zero Era-B passes. I could not
+   establish it has nothing — which is the point of §5.
+8. **Whether V2's reservoir hypotheses are true in either direction.** Blocked in four named resources,
+   unsearched in six.
+9. **A full per-night confidence history for every row quoted.** Where the register gave one it is quoted
+   verbatim (`0.90 → 0.92 → 0.95 → 0.96`; `0.60 → 0.85 → 0.90`; `0.75 → 0.78 → 0.80`;
+   `0.35 → 0.55`); for several single-night rows the register records one night and one figure, and
+   **I did not reconstruct histories that do not exist.**
+10. **Whether the ranking survives a resolved driver.** D1 **0.311** ≈ D4 **0.306** with overlapping 90%
+    CIs is a coin flip. Sim 43 checked the **D1/CIC-DUX4** branch. **If the phenotype is D4 (phenocopy),
+    Sim 43's branch is the wrong branch too** — and nothing in this document establishes which it is.
+    *"Not CIC-DUX4" is not established either.*
+
+---
+
+## 11. Where to go from here
+
+| If you want… | Go to |
+|---|---|
+| The case as it stands | `CASE-BASELINE.md` |
+| The headline catalog | `simulation-output/protocol-v5.md` (v1–v4 are Era-A baselines) |
+| Every finding, ordered by night and scored | `simulation-output/findings-ranking.md` ⚠ **§D's mRNA row needs the correction in §5 above** |
+| Per-lead confidence and the promotion ladder | `simulation-output/leads-register.md` |
+| **The new computation behind §4 and §6** | **`sims/43-surfaceome-branch-split/`** — `RESULTS.md`, `MANIFEST.md`, `run_log.txt`, `sim43_per_gene.csv` |
+| Why a rule exists | `docs/adr/` |
+
+**Status of this document:** **one pass, 2026-12-27.** It is a **synthesis plus one new computation**, not
+a protocol version. **No lead in it reaches `OWNER-READY`** — Sim 43 is **one night**, and the promotion
+ladder requires three independent ones. **Nothing here may reach the owner as an actionable result**, and
+the only two rows in the project that are `OWNER-READY` are both **negative results and design
+constraints** (`L-W1-K3`, `L-V34-HLAB`), each carrying mandatory cautions quoted in §3 and §4.
+
+**Not medical advice. Not a treatment plan. Not a testing recommendation. Not about any individual.**
+**Revisit when:** K1 moves · a second independent night lands on the Sim 43 ligand panel (§8.1) · the
+driver posterior shifts materially · tazemetostat or any cited trial status changes (**all perishable —
+re-verify live**) · or `mrna-vaccine-research` finally gets an Era-B pass.
