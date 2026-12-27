@@ -1,0 +1,4 @@
+Ewing sarcoma; CIC-DUX4 sarcoma; small round-cell sarcoma; lung cancer; prostate cancer; melanoma.
+beta-carotene; alpha-tocopherol; vitamin E; vitamin C; ascorbic acid; N-acetylcysteine; selenium; selenomethionine; coenzyme Q10; retinyl palmitate; glutathione.
+SOD1; SOD2; catalase; GPX1; GPX4; TXNRD1; NFE2L2; KEAP1; BACH1; FSP1; AIFM2; HMOX1; SLC7A11; TP53; KRAS; BRAF; RHOA; SLFN11; TOP2A; TOP2B.
+doxorubicin; etoposide; ifosfamide; mesna; chloroacetaldehyde; acrolein; dexrazoxane; vincristine; cyclophosphamide.

@@ -1,0 +1,34 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	Eicosapentaenoic acid	0.941	211	232
+chemical_detection_pubmed	CHEM	docosahexaenoic acid	0.944	234	254
+chemical_detection_pubmed	CHEM	resolvin D1	0.945	256	267
+chemical_detection_pubmed	CHEM	resolvin E1	0.944	269	280
+chemical_detection_pubmed	CHEM	protectin D1	0.945	282	294
+chemical_detection_pubmed	CHEM	lipoxin A4	0.943	307	317
+chemical_detection_pubmed	CHEM	curcumin	0.940	319	327
+chemical_detection_pubmed	CHEM	piperine	0.943	329	337
+chemical_detection_pubmed	CHEM	epigallocatechin gallate	0.944	339	363
+chemical_detection_pubmed	CHEM	quercetin	0.947	365	374
+chemical_detection_pubmed	CHEM	resveratrol	0.944	376	387
+chemical_detection_pubmed	CHEM	thymoquinone	0.942	389	401
+chemical_detection_pubmed	CHEM	hesperetin	0.939	403	413
+chemical_detection_pubmed	CHEM	naringin	0.936	415	423
+chemical_detection_pubmed	CHEM	pazopanib	0.938	425	434
+chemical_detection_pubmed	CHEM	raloxifene	0.941	436	446
+chemical_detection_pubmed	CHEM	atorvastatin	0.939	448	460
+chemical_detection_pubmed	CHEM	lisinopril	0.940	462	472
+chemical_detection_pubmed	CHEM	nadolol	0.942	474	481
+chemical_detection_pubmed	CHEM	aliskiren	0.941	483	492
+chemical_detection_pubmed	CHEM	bortezomib	0.935	494	504
+chemical_detection_pubmed	CHEM	vincristine	0.926	506	517
+chemical_detection_pubmed	CHEM	doxorubicin	0.937	519	530
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.941	532	548
+chemical_detection_pubmed	CHEM	ifosfamide	0.946	550	560
+chemical_detection_pubmed	CHEM	etoposide	0.941	562	571
+chemical_detection_pubmed	CHEM	mesna	0.938	573	578
+chemical_detection_pubmed	CHEM	etodolac	0.939	580	588
+chemical_detection_pubmed	CHEM	propranolol	0.939	590	601
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.954	603	616
+disease_detection_superclinical	DISEASE	soft tissue sarcoma	0.954	618	637
+disease_detection_superclinical	DISEASE	sarcoma	0.628	656	663
+disease_detection_superclinical	DISEASE	tumor-associated	0.844	665	681
