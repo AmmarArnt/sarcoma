@@ -218,7 +218,112 @@ ending. Written up in `sims/41-*/RESULTS.md` §7c, `MANIFEST.md` §2b, the ADR's
 
 ### 5. V2 — the first examination, and what it found
 
-*(Written when the V2 lane reported; see §5a below.)*
+**`v2-summary-v6.md`, 1,004 lines, 20 sections, written incrementally** (the mandate was honoured — the
+file existed and carried its floor long before the lane finished). Three specialists under `v6/`, plus
+**`sims/42-gdsc2-v2-assay-inventory/`**. **Nine register rows, written by the orchestrator** — the lane
+proposed them in its §19 and wrote nothing to `leads-register.md` or `findings-ranking.md`, so two lanes
+could not collide in one file.
+
+**V2's own honest position, kept verbatim and not softened by me: its expected effect on an EXISTING
+tumour is small.** Its mechanism is about the rate of **new** rearrangements in mesenchymal progenitors,
+and the index lesion already carries its driver. **A first pass is not a promising pass — it is a pass.**
+
+**5a. What the lane had to disregard in its own agent definition — twelve items.**
+
+- **FALSE and PERSON-DIRECTED:** line 16's *"alkylator-based treatment (ifosfamide) is imminent"*.
+  `CASE-BASELINE.md` line 50 records a **complete radiographic response of relapsed lung nodules to four
+  cycles of ifosfamide, already given**. The lane treated it as out of scope under `SCOPE.md` rather than
+  as an instruction, and said so in its output.
+- **An UNSATISFIABLE GATE.** V2's definition gates it on this run's mRNA output. `mrna-vaccine-lead` has
+  now gone **three runs undispatched**, so `scripts/dispatch.py gate` exits 2 and **followed literally,
+  this vector can never run.** The orchestrator **waived the gate** for this single-lane pass (§8) with
+  the mandatory consequence that the mRNA input is recorded **`UNEXAMINED`, never "no relevant effect"**.
+  **The deadlock needs a DISPATCH decision from the owner, not a wording fix** — the replacement
+  definition in `handoff/pending-claude-dir-n16/` cannot resolve it and does not pretend to.
+- **A required read of a file that does not exist**, plus omissions D-5 … D-12 (the `SCOPE.md`-first
+  block, the standing mandate, the `leads-register`/`protocol-v5` required reading, and the
+  ADR-0029/0030/0031 method-discipline block — all present in `v1-lead.md` and `v3-lead.md`).
+- **Three things the orchestrator's replacement did NOT already cover**, reported by the lane and now
+  added: (1) `sarcoma-chemo-interactions` **has no axis for reduced absorption or direct chemical
+  reactivity**; (2) **three skill files every agent loads misattribute Sayin 2014**; (3) the gate deadlock
+  above.
+
+**5b. The citation audit — V2 is the THIRD independent tier, and it does NOT replicate the first two.**
+
+**17 defects**, at a comparable *rate* to V1's and V4's but in a **different mode**: **2** wrong
+identifiers (22009905 → spine surgery; 8422923 → *Arabidopsis* peroxidase), **1** `Retracted Publication`
+cited for a claim not in it (**23432189**), **1** right identifier on the wrong claim (21990298),
+**11 named sources with NO resolvable identifier at all**, **≥6** claim-level. **4 of ~14
+identifier-bearing citations defective (29%). ZERO fabricated identifiers** — golden rule 1's worst
+failure mode is still not occurring. **⚠ A grep-based identifier audit — how V1 and V4 were checked — is
+blind to 11 of the 17.** **Running total across three independent tiers: 14 + 10 + 17 = 41. The Era-A
+citation base is not assumed sound anywhere.**
+
+**⚠ Defect class #14 is LIVE, not merely inherited.** The lane caught **PMID 39128506 generated TONIGHT**
+by its own DNA-repair specialist — a paclitaxel-**neuropathy** paper cited as an anticancer-efficacy paper
+— and **retracted the claim before writing**. That is the audit working in real time.
+
+**⚠ Three defects OUTSIDE V2. The orchestrator re-fetched all four identifiers live from NCBI this
+session and all four held, then corrected them in place** (the evidence-refresh convention, ADR-0020):
+
+| Where | Was | Live check | Now |
+|---|---|---|---|
+| `host-biology-modifier-layer.md` | Routy 2018 = **29209380** | **29209380 is a diabetes-and-depression health-economics paper in *Psychiatry Investigation*** | **29097494** (adjacent Gopalakrishnan **29097493** re-verified and **CORRECT**; Davar 2021 named with no resolvable identifier → **`[VERIFY]`**) |
+| `docs/05-attack-vectors.md`, `docs/06-agent-architecture.md` | NAC accelerated metastasis in **mouse melanoma** (**Sayin 2014**) | **Sayin 2014 = PMID 24477002, *"Antioxidants accelerate LUNG CANCER PROGRESSION in mice"***; the melanoma-metastasis paper is **Le Gal 2015, PMID 26446958** | **Both cited, with the endpoints separated.** Two real papers had been conflated into one |
+| **`.claude/skills/sarcoma-vector-context`, `-orchestrator-intake`, `-output-schema`** | the same Sayin misattribution, **in files EVERY agent loads** | same | **⚠ NOT FIXED — `.claude/` was off limits tonight. It goes to `handoff/pending-claude-dir-n16/` and is named in §1.** |
+
+**5c. Sim 42 — two negative provenance results, and one of them explains a seven-night stall.**
+
+`sims/42-gdsc2-v2-assay-inventory/`, promoted from a scratch script **on the orchestrator's ruling**
+(§8), with the full apparatus: sha256 recomputed in session and matching, an ADR-0031 coverage table, a
+row in `sims/00-INDEX.md`. **`K-42-A0` adequacy declared in the docstring and evaluated FIRST: PASSED.**
+**⚠ `K-42-B1` is DISCLOSED as formulated AFTER the run and is not claimed as pre-registered** — the lane
+said so itself rather than dressing it up (ADR-0030).
+
+- **GDSC2 release 8.5 contains NO ferroptosis agent — 0 of 7, from 286 drugs enumerated.** So V2's two
+  reservoir-directed forward hypotheses are **not runnable there**. **`STALLED` with the search NAMED:
+  4 resources blocked, 6 NOT SEARCHED** (ADR-0026). **Do not write that no public ferroptosis screen
+  exists.**
+- **Only 1 of the 5 VDC/IE backbone agents is in GDSC2** — cyclophosphamide, **a prodrug a cell plate
+  cannot activate** (NCI-60's correctly-null **+0.0268, p = 0.858**, is a positive control *passing*, not
+  a negative finding). **So `L-V4-FHV1`'s seven-night ifosfamide stall GENERALISES and is EXPLAINED — for
+  two different reasons, absent or present-but-unactivatable — rather than resolved.** An independent
+  resource from NCI-60, so it is that row's next independent data point and **not a promotion**.
+
+**5d. Cross-lane — the collision the coordinator asked for, and it is NEGATIVE in the useful direction.**
+
+- **V2's interaction map shares V1's polyphenol exposure-DROP blind spot — three ways**, with **four
+  further human PK studies** beyond PMID 43009441 and an **OATP1A2/2B1 intestinal-uptake mechanism**.
+  ⚠⚠ **Two lanes reaching this on ONE NIGHT is one night with two routes, NOT two nights**, and
+  `L-V1-POLYPHENOL-EXPOSURE-DROP` stays at night 1. ⚠ **V2 failed one leg against itself: oral etoposide
+  IS used in relapsed Ewing sarcoma (PMID 39713774)**, so the "IV-only, therefore bounded" argument does
+  not hold in full.
+- **V1's "no human study with any backbone agent" finding holds for V2's candidates too — tested, not
+  assumed.**
+- **⚠ The sharpest cross-lane flag is NEGATIVE and it constrains V1.** Curcumin, EGCG, quercetin and
+  sulforaphane serve both vectors, but their best-documented *in vivo* action is **NRF2 induction, which
+  is tumour-protective**. **So V1 may cite them for BRD4/HDAC mechanisms and NEVER for "antioxidant
+  benefit."**
+
+**5e. `SCOPE.md` residue — wider than night 15 established.** **All six** Era-A V2 files are
+person-directed across **all four** boundaries, and **none of them was among night 15's eight warned
+files**. Banners added, **nothing below any banner touched** — the owner's standing instruction is to
+warn, not to strike, and not to reproduce. **Running total of warned files: 8 + 6 + `findings-ranking.md`
+§D = 15.** The lane flagged `findings-ranking.md` §D as outside its own write scope and **the orchestrator
+applied that banner**, naming five person-directed phrasings and an **`F1` "actionable today"** band
+attached to a person's regimen — including a row calling the mRNA question **"a null finding"**, which is
+**doubly wrong**: person-directed, and `UNEXAMINED` is not null.
+
+**5f. What V2 could not establish.** Six axes remain **`UNEXAMINED`** and are listed in its §19: the
+**mRNA inflammatory-context** input · **microbiome-derived SCFA** effects on progenitor redox ·
+**exercise and sleep/circadian** modifiers · **topoisomerase-II transcriptional-load stress** (the V1↔V2
+synergy, **examined by neither lane**) · **human PK for resveratrol, thymoquinone and 6-gingerol** ·
+whether **etoposide or cyclophosphamide** are OATP substrates. **`UNEXAMINED` is a gap, not a null
+result.** And the lane's own flag on its **main conceptual contribution** (`L-V2-BRAKE-NOT-SHORTAGE`,
+0.40, independence **NO — same run**) is kept: *"the pass's main conceptual contribution rests on it, so
+its weakness is the most consequential in the output."* It was **not used to rank any entry**.
+
+**V2's closing line: `BREAKTHROUGH CANDIDATES: none`.**
 
 ### 6. The `n = 0` CRISPR constraint — three of four named sources now SEARCHED
 
