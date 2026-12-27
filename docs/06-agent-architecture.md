@@ -480,7 +480,9 @@ Cover:
   - Dietary polyphenols vs. isolated high-dose supplements (the divergence)
   - The trials: ATBC, CARET, SELECT — what they showed, what mechanism is
     proposed for the harm signal
-  - NAC-and-metastasis literature (Sayin 2014, follow-up work)
+  - NAC-and-metastasis literature. **⚠ ATTRIBUTION CORRECTED 2026-12-27 (night 16), both PMIDs read
+    live: the melanoma-METASTASIS paper is Le Gal 2015, PMID 26446958; Sayin 2014 (PMID 24477002) is
+    LUNG CANCER PROGRESSION. Cite the one whose endpoint you mean.**
   - Antioxidant + chemo interaction concerns
 
 Output: simulation-output/v2-compiler-protection/vN/antioxidant-protocol.md

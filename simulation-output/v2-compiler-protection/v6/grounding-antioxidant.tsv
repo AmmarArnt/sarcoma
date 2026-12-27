@@ -1,0 +1,67 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	beta-carotene	0.938	99	112
+chemical_detection_pubmed	CHEM	alpha-tocopherol	0.944	114	130
+chemical_detection_pubmed	CHEM	vitamin E	0.947	132	141
+chemical_detection_pubmed	CHEM	vitamin C	0.946	143	152
+chemical_detection_pubmed	CHEM	ascorbic acid	0.945	154	167
+chemical_detection_pubmed	CHEM	N-acetylcysteine	0.947	169	185
+chemical_detection_pubmed	CHEM	selenium	0.940	187	195
+chemical_detection_pubmed	CHEM	selenomethionine	0.941	197	213
+chemical_detection_pubmed	CHEM	coenzyme Q10	0.878	215	227
+chemical_detection_pubmed	CHEM	retinyl palmitate	0.942	229	246
+chemical_detection_pubmed	CHEM	glutathione	0.939	248	259
+chemical_detection_pubmed	CHEM	doxorubicin	0.936	400	411
+chemical_detection_pubmed	CHEM	etoposide	0.938	413	422
+chemical_detection_pubmed	CHEM	ifosfamide	0.942	424	434
+chemical_detection_pubmed	CHEM	mesna	0.936	436	441
+chemical_detection_pubmed	CHEM	chloroacetaldehyde	0.938	443	461
+chemical_detection_pubmed	CHEM	acrolein	0.939	463	471
+chemical_detection_pubmed	CHEM	dexrazoxane	0.937	473	484
+chemical_detection_pubmed	CHEM	vincristine	0.925	486	497
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.939	499	515
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.929	0	13
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.846	15	31
+oncology_detection_superclinical	Cancer	small round-cell sarcoma	0.896	33	57
+oncology_detection_superclinical	Cancer	lung cancer	0.898	59	70
+oncology_detection_superclinical	Cancer	prostate cancer	0.913	72	87
+oncology_detection_superclinical	Cancer	melanoma	0.925	89	97
+oncology_detection_superclinical	Simple_chemical	beta-carotene	0.946	99	112
+oncology_detection_superclinical	Simple_chemical	alpha-tocopherol	0.960	114	130
+oncology_detection_superclinical	Simple_chemical	vitamin E	0.850	132	141
+oncology_detection_superclinical	Simple_chemical	vitamin C	0.860	143	152
+oncology_detection_superclinical	Simple_chemical	ascorbic acid	0.867	154	167
+oncology_detection_superclinical	Simple_chemical	N-acetylcysteine	0.954	169	185
+oncology_detection_superclinical	Simple_chemical	selenium	0.954	187	195
+oncology_detection_superclinical	Simple_chemical	selenomethionine	0.961	197	213
+oncology_detection_superclinical	Simple_chemical	coenzyme Q10	0.847	215	227
+oncology_detection_superclinical	Simple_chemical	retinyl palmitate	0.945	229	246
+oncology_detection_superclinical	Simple_chemical	glutathione	0.927	248	259
+oncology_detection_superclinical	Gene_or_gene_product	SOD1	0.926	261	265
+oncology_detection_superclinical	Gene_or_gene_product	SOD2	0.931	267	271
+oncology_detection_superclinical	Gene_or_gene_product	catalase	0.923	273	281
+oncology_detection_superclinical	Gene_or_gene_product	GPX1	0.933	283	287
+oncology_detection_superclinical	Gene_or_gene_product	GPX4	0.938	289	293
+oncology_detection_superclinical	Gene_or_gene_product	TXNRD1	0.937	295	301
+oncology_detection_superclinical	Gene_or_gene_product	NFE2L2	0.915	303	309
+oncology_detection_superclinical	Gene_or_gene_product	KEAP1	0.937	311	316
+oncology_detection_superclinical	Gene_or_gene_product	BACH1	0.933	318	323
+oncology_detection_superclinical	Gene_or_gene_product	FSP1	0.922	325	329
+oncology_detection_superclinical	Gene_or_gene_product	AIFM2	0.938	331	336
+oncology_detection_superclinical	Gene_or_gene_product	HMOX1	0.939	338	343
+oncology_detection_superclinical	Gene_or_gene_product	SLC7A11	0.936	345	352
+oncology_detection_superclinical	Gene_or_gene_product	TP53	0.940	354	358
+oncology_detection_superclinical	Gene_or_gene_product	KRAS	0.917	360	364
+oncology_detection_superclinical	Gene_or_gene_product	BRAF	0.915	366	370
+oncology_detection_superclinical	Gene_or_gene_product	RHOA	0.889	372	376
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.930	378	384
+oncology_detection_superclinical	Gene_or_gene_product	TOP2A	0.940	386	391
+oncology_detection_superclinical	Gene_or_gene_product	TOP2B	0.940	393	398
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.888	400	411
+oncology_detection_superclinical	Simple_chemical	etoposide	0.959	413	422
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.956	424	434
+oncology_detection_superclinical	Simple_chemical	mesna	0.959	436	441
+oncology_detection_superclinical	Simple_chemical	chloroacetaldehyde	0.959	443	461
+oncology_detection_superclinical	Simple_chemical	acrolein	0.953	463	471
+oncology_detection_superclinical	Simple_chemical	dexrazoxane	0.959	473	484
+oncology_detection_superclinical	Simple_chemical	vincristine	0.960	486	497
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.920	499	515

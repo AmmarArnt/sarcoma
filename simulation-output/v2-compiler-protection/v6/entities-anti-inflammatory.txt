@@ -1,0 +1,3 @@
+Interleukin-6 (IL6), IL6R, STAT3, TNF, TNFRSF1A, interleukin-1 beta (IL1B), NLRP3, P2RX7, TLR4, NF-kappaB, IKBKB, PTGS2 (COX-2), NOX2, SLFN11, CIC-DUX4, EWSR1, FLI1, STAT1, GPX4, CD44, CD163, CD68, MHC class I.
+Eicosapentaenoic acid, docosahexaenoic acid, resolvin D1, resolvin E1, protectin D1, maresin 1, lipoxin A4, curcumin, piperine, epigallocatechin gallate, quercetin, resveratrol, thymoquinone, hesperetin, naringin, pazopanib, raloxifene, atorvastatin, lisinopril, nadolol, aliskiren, bortezomib, vincristine, doxorubicin, cyclophosphamide, ifosfamide, etoposide, mesna, etodolac, propranolol.
+Ewing sarcoma, soft tissue sarcoma, small round cell sarcoma, tumor-associated macrophages, C-reactive protein.

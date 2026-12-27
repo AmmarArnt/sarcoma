@@ -1,0 +1,17 @@
+==============================================================================
+Sim 41 ADDENDUM 2 - GDSC2 palbociclib: the register's pre-stated falsifier, executed
+==============================================================================
+  GDSC2 xlsx  21,330,376 B  sha256 f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560
+  (downloaded this session; checksum from the bytes received, not from a landing page)
+
+DepMap 24Q4 EXPRESSION Ewing cohort: 24 lines (the standing cohort)
+GDSC2 rows for Palbociclib: 968 across 968 models
+n_both (in the DepMap expression Ewing cohort AND the GDSC2 palbociclib set): 6
+  ADR-0031: n_both, NOT 24, is the n this comparison rests on.
+  matched lines: A673(SIDM00848), SK-ES-1(SIDM01111), CADO-ES1(SIDM00961), MHH-ES-1(SIDM00386), SK-PN-DW(SIDM01097), TC-71(SIDM00419)
+
+Target SIDM01173 (TE-441-T) rows for Palbociclib: 1
+  TE-441-T     LN_IC50=+4.2259  AUC=0.9767  RMSE=0.0686  Z_SCORE=+0.5004  TCGA_DESC=UNCLASSIFIED
+
+K-41-E0 adequacy gate: FAIL -> NOT EVALUABLE
+

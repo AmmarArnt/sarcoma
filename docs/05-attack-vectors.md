@@ -98,7 +98,7 @@ This vector is the most **systemic** and the most **mechanistically generic** �
 |---|---|---|
 | Vitamin C | Direct radical scavenging; cofactor for collagen and α-KG-dependent dioxygenases | Mechanistic (dietary doses); some clinical interest in high-dose IV (not dietary) |
 | Vitamin E (mixed tocopherols) | Lipid-phase radical scavenging | Mechanistic |
-| NAC | Glutathione precursor | Preclinical-Cell; note: in mouse melanoma models, NAC accelerated metastasis (Sayin et al., *Sci Transl Med* 2014) — flag as ambiguous |
+| NAC | Glutathione precursor | Preclinical-Animal; **⚠ ATTRIBUTION CORRECTED 2026-12-27 (night 16), both PMIDs read live — this row previously conflated TWO papers into one.** The **melanoma-metastasis** result is **Le Gal et al., *Sci Transl Med* 2015, PMID 26446958** (*"Antioxidants can increase melanoma metastasis in mice"*). **Sayin et al., *Sci Transl Med* 2014, is PMID 24477002 and is LUNG CANCER PROGRESSION, not melanoma and not metastasis** (*"Antioxidants accelerate lung cancer progression in mice"*). Both are real and both counter-flag NAC; **cite the one whose endpoint you mean** — flag as ambiguous |
 | Dietary polyphenols broadly | Multi-target antioxidant + signaling | Dietary-Observational |
 
 **B. Improve DNA repair fidelity** — cofactors for NHEJ and HR machinery.
