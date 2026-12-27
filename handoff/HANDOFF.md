@@ -282,6 +282,13 @@ night 17.
    `CRL-7767` product record** and the **DepMap portal's provenance notes**, which are the only routes
    left that are *independent of DepMap's own data*. Low priority — the question is now discharged, not
    open. **Do NOT re-run the fusion lookup; it is spent.**
+2a. **PROPOSED, NOT APPLIED — a one-line addition to `CASE-BASELINE.md` §2, left for the owner.** §2 already
+   says the index phenotype's fusion-negative report is **weak** evidence of fusion absence. §4a now
+   demonstrates that on data: DepMap's own filtered fusion table **misses** the junction in a line
+   **published as CIC-DUX4** (`ACH-002795`, PMID 31898195). That is a concrete, checksummed instance of
+   the general claim and it would strengthen §2 — **but `CASE-BASELINE.md` is Tier 1 and canonical, and
+   this lane did not edit it unattended.** The conservative reversible option was to record the proposal
+   here; the alternative was to edit the case file, which the owner has never delegated.
 3. **`IB120`** — the fourth CIC-DUX4 line, in neither DepMap nor Cell Model Passport. **Find out what
    data exists for it.** It is the only route out of the `n = 3` problem that surfaced tonight, and
    nobody has looked.
