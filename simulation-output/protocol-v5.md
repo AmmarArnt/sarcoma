@@ -82,8 +82,18 @@
 > agents independently from three source files, **25 identifiers re-fetched live**. The thirteenth is a
 > **retraction rather than a correction** — the **curcumin–topoisomerase-II** line has no supporting
 > source, which matters because the VDC/IE backbone carries **two Topo-II agents**. Era-A files are
-> **not** retro-edited (ADR-0025 §1); **all thirteen are grep-confirmed absent from v5 and from
-> `findings-ranking.md`.**
+> **not** retro-edited (ADR-0025 §1).
+> ⚠ **One correction to the hand-off's own wording, found by re-running the grep instead of repeating
+> the claim: it is NOT true that all thirteen are absent from `findings-ranking.md`. PMID 38275898 is
+> cited there twice, and the citation is CORRECT.** Read live 2026-12-27, it is *"CIC-DUX4 Chromatin
+> Profiling Reveals New Epigenetic Dependencies and Actionable Therapeutic Targets in CIC-Rearranged
+> Sarcomas"* (**Cancers 2024**), which shows CIC-DUX4 activates transcription **through direct
+> interaction with p300**, that **p300 is essential for CDS proliferation**, and that its pharmacological
+> inhibition **impacts tumour growth in vitro and in vivo**. **So the defect is narrower than briefed:
+> citing this paper for BET / EZH2 / CDK4 dependence is unsupported — it mentions none of the three — but
+> citing it for p300/CBP is right, and that is its actual subject.** The other twelve are absent from v5
+> and from `findings-ranking.md`. ⚠ **Abstract-level only: it says nothing about MHC-I, so it does not
+> bear on the bridge in §1 above.**
 >
 > *Revision notice, night 15, 2026-12-27. Nothing was promoted. Nothing was sent to the owner. The two
 > `OWNER-READY` rows were not re-run and are unchanged. Regulatory status is perishable from 2026-12-28.*

@@ -1,3 +1,38 @@
+> # ⚠⚠ STOP — THIS IS THE MOST PERSON-DIRECTED FILE IN THE ERA-A TIER ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck
+> or removed.** The out-of-scope sections are still there, deliberately — this warning carries the
+> weight instead of a redaction, because Era-A artifacts are preserved rather than rewritten (ADR-0022,
+> ADR-0025 §1).
+>
+> **This is an Era-A file (June 2026)**, written before **`SCOPE.md`** (ADR-0028) existed. It is
+> **superseded** by `simulation-output/v1-rate-limiting/v6/bioavailability.md` (2026-12-26).
+>
+> **What is out of scope here, and which boundary each crosses:**
+>
+> | Where | What it does | `SCOPE.md` boundary |
+> |---|---|---|
+> | **Three PART HEADINGS carry the `[PATIENT TAKING]` tag** — Part 2 (liposomal vitamin C), Part 3 (thymoquinone / black cumin seed oil), Part 4 (curcumin + piperine) | Organises the file around **a named individual's actual self-administered regimen**, at the level of the section structure itself | **1**, and the **unit-of-analysis rule** — the unit here is a phenotype, not a person |
+> | **"Headline Finding (read first)"** — *"for nearly every bioactive in this patient's juice-and-supplement regimen…"* | Makes the file's headline a statement about one person's intake | **1** |
+> | **Part 2's "Bottom line for this patient"**, and **Part 5's "Net effect for this patient"** on the broccoli component | **Per-person verdicts on specific components** — exactly the "helping / neutral / harmful for a person" framing the boundary names | **1** |
+> | **Part 5, "The Juice-Regimen Bioactives"** | Analyses a real regimen as the object of study | **1** |
+> | **Forward Hypothesis 2** — *"repeated sub-threshold dosing over months (as in this patient's year of NED self-administration)"* | Builds a hypothesis on one person's treatment history and timing | **1** and **4** |
+>
+> **How to read this file now.** Its **pharmacology is the strongest in the Era-A V1 tier and is still
+> usable** — the concentration-mismatch arithmetic (achievable plasma levels sitting **1–3 orders of
+> magnitude below** the concentrations at which the cell-line mechanisms were measured), the mandatory
+> Shoba 1998 piperine entry with its caveat, the explicit "unestablished" tissue-distribution audit, and
+> the glucoraphanin→myrosinase→sulforaphane preparation analysis. **That content is about compounds, and
+> compounds are in scope.** What is out of scope is every sentence that turns it into a verdict **about a
+> person**.
+>
+> ⚠ **Its citations are also defective.** Thirteen identifiers in this vector were checked against live
+> NCBI on 2026-12-26/27 — **eleven resolve to unrelated papers, one returns no record, and the thirteenth
+> has no supporting source at all** (the curcumin–topoisomerase-II claim is **retracted, not corrected**).
+> **The berberine "~1%" figure has no verified source and stays `[VERIFY]`.** See the night-15 correction
+> record and the v6 file for the verified replacements.>
+> **Not medical advice. Not a diagnosis. Not a second opinion. Not an assessment of anyone's regimen.**
+
 # V1 Rate Limiting — Bioavailability (v3, clean-slate)
 # Sub-agent role: Bioavailability Specialist
 # Output for: Vector 1 Team Lead v3 reconciliation

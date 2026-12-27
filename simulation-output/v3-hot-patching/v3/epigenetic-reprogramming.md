@@ -1,3 +1,37 @@
+> # ⚠⚠ STOP — PERSON-DIRECTED FRAMING, AND THE REGULATORY FACTS ARE SUPERSEDED ⚠⚠
+>
+> **Warning added 2026-12-27 (night 15) on an owner decision. Nothing below it has been edited, struck
+> or removed** — Era-A artifacts are preserved rather than rewritten (ADR-0022, ADR-0025 §1).
+>
+> **This is an Era-A file (June 2026)**, written before **`SCOPE.md`** (ADR-0028) existed. It is
+> **superseded** by `simulation-output/v3-hot-patching/v6/epigenetic-reprogramming.md` (2026-12-26).
+>
+> **1. Out of scope here:** §2's *"Practical consequence for this patient/catalog"* and
+> *"Tazemetostat is an accessible option for this patient, via any regulatory pathway…"* (**boundaries 3
+> and 5** — a per-person access judgement and a second-opinion-shaped statement), and the
+> Atypical-Case Summary's *"including this patient if their fusion status remains unconfirmed"* (the
+> **unit-of-analysis rule**). Lighter than the sibling Era-A files, and still out of scope.
+>
+> **2. ⚠ ITS TAZEMETOSTAT FACTS ARE SUPERSEDED.** Verified against the primary record live 2026-12-27:
+> **FDA approval of NDA 211723 — all three indications — was withdrawn EFFECTIVE 2026-06-22**
+> (**Federal Register doc 2026-12367, 91 FR 37120**, verbatim *"Approval is withdrawn as of June 22,
+> 2026"*). **2026-03-06** is the company's notification to FDA; **2026-03-09** is Ipsen's market-withdrawal
+> **announcement**. **"Worldwide" is overstated** — HUTCHMED and Eisai acted separately. **EU: no
+> marketing authorisation ever existed**, and of three orphan designations — **none for any sarcoma** —
+> two were removed **2026-04-10** while `EU/3/18/2005` remains active. ⚠ **openFDA LAGS the Federal
+> Register** and an openFDA-only check misses this withdrawal entirely.
+>
+> **3. ⚠ And a class-level question this file could not have known about:** PMID **42599162** argues the
+> SYMPHONY-1 hematologic second-primary-malignancy signal is **on-target EZH2 biology**, i.e. a concern
+> across the whole class rather than one molecule's problem. `Mechanistic` — an argument in a perspective
+> article, **not trial data** — and **unresolved**.
+>
+> **How to read this file now.** Its **mechanism content stands** — the EZH2→MHC-I/APM de-repression
+> rationale, the HDAC and DNMT entries, the CIC-DUX4 chromatin-biology context, and its honest
+> dietary-tier verdict that those candidates are **UNESTABLISHED at achievable exposure**. Its
+> **regulatory facts, its per-person framing, and its reading of the EZH2i route's safety** do not.>
+> **Not medical advice. Not a diagnosis. Not a second opinion. Not an assessment of anyone's regimen.**
+
 # V3 Epigenetic Therapy Specialist — Epigenetic Reprogramming (Clean-Slate v3)
 
 **One-line summary:** Covers clinical epigenetic-modifier drug classes (HDACi, EZH2i, DNMTi, BETi) and

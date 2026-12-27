@@ -278,6 +278,96 @@ Concretely, for V4:
   Whether the deficit is chromatin- or input-limited, **the measurement a vaccine actually requires has
   never been made in this tumour class.**
 
+---
+
+## 5. Ranked candidate list — two tracks, kept separate
+
+**Ranking is by defensibility *for this phenotype*, not by evidence strength elsewhere, and a rank is not a
+recommendation.** Per `CASE-BASELINE.md` §5a there is **no P0 anchor**: CIC-DUX4-direct evidence is
+discounted to the D1+D2 posterior (≈0.42), Ewing/round-cell-family evidence is up-weighted, and
+fusion-agnostic evidence keeps full weight.
+
+Column key — **Bridge?** = does feasibility depend on the V3 MHC-I priming step (§1), and which V3 leg it
+would need. **Fusion** = `fusion-agnostic` or `fusion-confirmed only`.
+
+### 5.1 CLINICAL / EXPERIMENTAL TRACK — *for awareness and for a molecular tumour board to challenge. Nothing here is accessible or actionable, and nothing here is a suggestion to pursue anything.*
+
+| # | Candidate | Mechanism (1 line) | Tier | Directness | Fusion | Bridge? | Status, live-verified 2026-12-27 |
+|---|---|---|---|---|---|---|---|
+| **CLIN-1** | **Missing-self / activating-ligand NK engagement** (framework, not a drug) | NK lysis of round-cell lines is driven by **NKG2D + DNAM-1** ligand density and is **threshold-gated** — not driven — by class I (§2) | `Mechanistic`, on `Preclinical-Cell` premises | **P1** (Ewing lines; **no CIC-DUX4 line tested**) | fusion-agnostic | **No — and it is the only major route independent of both the chromatin and the transactivator readings.** *Antagonistic* to a successful bridge, not dependent on it | Framework. PMIDs 18657862, 21191066 (abstract-level, `[VERIFY]`) |
+| **CLIN-2** | **Anti-PD-1 ± anti-CTLA-4**, conditional on a **surface** class-I measurement | PD-1/PD-L1 and CTLA-4 release of an existing CD8 response | `Clinical-Trial` — **and the trial result is negative in the nearest cohort** | P2 sarcoma / **P1 Ewing** | fusion-agnostic | **Conditionally — and the condition cannot currently be checked** | **SARC028** PMID 28988646, NCT02301039 **COMPLETED**: primary endpoint **not met in either cohort**; STS 7/40, bone 2/40, **Ewing 0/13**. **A091401** PMID 29370992 (expansion 39343511), NCT02500797. **NEW TONIGHT: `NCT07089992` (URSa-1, pembrolizumab in ultra-rare sarcomas, explicitly including CIC-rearranged) is `RECRUITING`, last update 2026-07-27** — I verified this myself against the v2 API on 2026-12-27. **F2.** |
+| **CLIN-3** | **GD2-directed ADCC** (dinutuximab beta) | Anti-GD2 IgG1 recruits NK/myeloid ADCC — **MHC-I-independent** | `Clinical-Trial` (phase 1, Ewing) | P1 | fusion-agnostic (surface antigen, not junction) — **but GD2 in the index tumour is unmeasured** | No | **`NCT06839703`** "International Phase I Trial of Dinutuximab Beta With VDC/IE in GD2-Positive Ewing Sarcoma", **`RECRUITING`**, last update 2026-10-29 (verified by me, 2026-12-27). **F3.** |
+| **CLIN-4** | **IL-15 superagonist axis** (N-803 / nogapendekin alfa inbakicept) | IL-15Rβγ agonism expands and arms NK and memory CD8 — **does not require tumour class I for the NK arm** | `Established` **for BCG-unresponsive NMIBC only**; `Preclinical-Cell/Animal` in Ewing | P3 for the indication; P1 for the preclinical | fusion-agnostic | No (NK arm) | **Anktiva BLA 761336**, original approval **2024-04-22**, label indication **BCG-unresponsive NMIBC with BCG** — i.e. **no sarcoma indication by any authority**. **`NCT07261657`** (N-803 pilot, synovial and myxoid/round-cell liposarcoma after adoptive cell therapy) **RECRUITING**. **EMA status NOT VERIFIED** (fetch 403). **F3 for sarcoma.** |
+| **CLIN-5** | **Allogeneic NK transfer / CAR-NK** | Adoptive effector supply, bypassing host NK attrition | `Clinical-Trial` for allogeneic NK; **CAR-NK is `Preclinical-Animal` only** | P2/P3 | fusion-agnostic (surface targets: GD2, IL1RAP, MCAM, EphA2) | No | `NCT05634369`, `NCT07410676` recruiting. **`NCT02100891` (STIR) TERMINATED — slow enrolment (15/20), NOT futility** (ADR-0013: R0/feasibility, not R1). **Negative result to carry: GD2-CAR-NK failed to clear Ewing xenografts (PMID 28197367).** **F3 / F5.** |
+| **CLIN-6** | **Autologous tumour-lysate DC vaccine given after chemotherapy**, ± lymphocyte infusion | Whole-lysate antigen supply avoids needing a known junction or a called neoantigen | `Clinical-Trial` (non-randomised) | **P1 — Ewing/RMS cohort** | fusion-agnostic | **Partly** — still needs tumour-side presentation to kill | PMID 26823601. This is the **only vaccine entry with round-cell-family clinical data at all**. **F4.** |
+| **CLIN-7** | **IFN-axis / *NLRC5*-input route to class I** (§4) — *the night's new line* | IFN-γ is the physiological *NLRC5* inducer; if the deficit is input-limited, this is the right class and epigenetic priming is the wrong one | `Mechanistic`; `Preclinical-Cell` **off-lineage** | **P3/P4** (β-cell line, mouse melanoma, breast line) | fusion-agnostic as a mechanism class; the D1-branch argument is **D1-contingent** | **No — it is the *alternative* to the bridge, not a user of it** | PMID 31900803 (off-lineage); PMID 40627445 (SARC028 Ewing biopsies, abstract-level, `[VERIFY]`); `L-V34-NLRC5-FUNC` 0.88. **No agent, no trial, no sarcoma test. F5 / concept.** |
+| **CLIN-8** | **NKG2A (monalizumab) and TIGIT / anti-PVR receptor blockade** | Release NK and CD8 inhibitory brakes | `Mechanistic` here; `Clinical-Trial` **and negative** in other tumours | P3 | fusion-agnostic, **unchecked on the CIC branch** | **Indirectly, via HLA-E peptide supply** (§1.1) | **`NCT05378425` (NTX-1088, anti-PVR) is `ACTIVE_NOT_RECRUITING`, last update 2026-04-24 — I verified this myself 2026-12-27; `immune-watchdog-expansion.md` still says "recruiting" and is now stale.** Anti-TIGIT phase 3s failed: **SKYSCRAPER-01** final OS HR 0.87, P = .22 (PMID 42507968, abstract-level). **Monalizumab status NOT VERIFIED and not asserted.** |
+| **CLIN-9** | **Epigenetic priming → checkpoint blockade** (p300/CBPi on D1; EZH2i) | Raise class-I transcript, then release the brake | `Preclinical-Animal` (p300/CBP, abstract) / `Preclinical-Cell` (EZH2i) | **CIC-DUX4-direct but discounted to D1+D2 ≈ 0.42** (p300/CBP); **Ewing/P1, two lines, one night** (EZH2i) | **branch-specific — D1 only** | **Entirely. Confidence 0.25.** | **Demoted from the top of this track. Carried as possibly *categorically mis-specified*, not merely weakly supported (§4.3).** EZH2 leg has **no vehicle**: NDA 211723 withdrawn effective **2026-06-22** (91 FR 37120); **no EU authorisation ever**; **no round-cell indication ever**. **F5-global** (tazemetostat) / **F3** (successors, none with a sarcoma arm). |
+| **CLIN-10** | **Personalised mutanome vaccine** (mRNA or peptide) | Vaccinate against whatever somatic variants exist | `Clinical-Trial` in melanoma/pancreatic; **`Theoretical` here** | P3 | fusion-agnostic **but gated by low TMB** | **Yes** | **No verified TMB figure exists for CIC-rearranged sarcoma**; the low-TMB premise rests on an abstract-only Ewing atlas (PMID 42674817, `[VERIFY]`). **Carries the UNEXAMINED mRNA dependency (C-1).** **F5.** |
+| **CLIN-11** | **Oncolytic virus as in-situ vaccination** | Artificial danger-signal generation (ADR-0019) | `Clinical-Trial` in sarcoma broadly; **`Theoretical` for this phenotype** | P2 broad / **no round-cell data** | fusion-agnostic | Indirect and unproven | **`NCT03069378` (T-VEC + pembrolizumab, ORR 30%) is `ACTIVE_NOT_RECRUITING`, last update 2026-06-18 (verified by me 2026-12-27).** Per ADR-0019, **Ewing/round-cell data show LOW susceptibility and no CIC-DUX4 OV data exist.** Gating experiment remains a tropism screen. |
+| **CLIN-12** | **FMT ± checkpoint blockade** | Reconstitute a response-associated community | `Clinical-Trial` (melanoma) | **P3 at best** | fusion-agnostic | Yes (needs checkpoint to work) | Verified at abstract level, `[VERIFY]`: Baruch 3/10, Davar 6/15, **MITRIC 0/12 with immune toxicity in 6/12**, **TACITO missed its primary endpoint (P = 0.053)**. **No sarcoma-eligible FMT trial found** (searched ClinicalTrials.gov text search; **EU CTIS and ChiCTR not searched** — ADR-0026). **F5 for this phenotype.** |
+| **CLIN-13** | **Junction-specific vaccine / junction TCR-T** | A fusion-breakpoint neoepitope | `Theoretical` here | n/a | **`fusion-confirmed only` — HOLD** | Yes | **HOLD on two independent grounds (§5.2).** `NCT06094101` (PerVision) is `RECRUITING` (verified 2026-12-27) **and requires fusion-breakpoint RNA-seq data as an inclusion criterion**, which this phenotype does not have. |
+
+**Unowned effector arm, flagged for the orchestrator:** **Vδ2 γδ T cells** mediate **MHC-independent** ADCC
+against GD2⁺ Ewing (PMID 26942051, `Preclinical-Cell`, P1, abstract-level). No V4 specialist owns this. It
+sits mechanistically between CLIN-1 and CLIN-3 and is **fusion-agnostic and bridge-independent** — i.e. it
+has exactly the properties that rank highest tonight, and nobody has worked it. **Recommend the
+orchestrator assign it.**
+
+### 5.2 The two-step fusion argument, which is stronger than the usual one-step caveat
+
+Junction-directed constructs fail here for **two independent reasons**, and both must be stated:
+
+1. **Existence.** A junction target exists only if a CIC fusion does — **≈0.42 of the posterior (D1+D2)**.
+   The remaining ≈0.56 (D3, D4, D5) has **no junction at all**, and D4 phenocopy alone is 0.306, within
+   overlapping 90% CIs of D1's 0.311.
+2. **Specification.** **Even on D1 the fusion is *cryptic*** — the breakpoint sequence, and therefore the
+   peptide, is **unknown**. No construct can be designed. **This binds independently of step 1**: resolving
+   the fusion's existence would not by itself yield a target.
+
+### 5.3 DIETARY TRACK — *deliberately short. Mechanism and food sources only; no dose, no protocol, no instruction.*
+
+**Overall assessment of this track, stated first because it is the honest headline:** the Microbiome–Immune
+specialist's own confidence that this axis matters at all in this phenotype is **low — about 0.15–0.20, a
+judgement, not a computed figure** — and I accept that. **The dietary track in V4 is adjunctive at best and
+may be nothing.**
+
+**The non-transfer argument, which is mechanistic and not a hedge.** The entire microbiome–checkpoint
+evidence base is **melanoma and NSCLC** — Routy 2018 (**PMID 29097494**), Gopalakrishnan 2018, Davar 2021
+(**PMID 33542131**), Spencer 2021 (**PMID 34941392**). **It does not transfer cleanly.** Those cohorts were
+selected for tumours with **high mutational burden**, an **existing T-cell-inflamed phenotype**, and a
+checkpoint drug with **real single-agent activity in that disease**. **None of the three holds here:** in
+SARC028, **0 of 13 Ewing patients responded**, so there is almost nothing for a microbiome effect to
+*modulate*; the Ewing resistant neighbourhood is **TGF-β-high, IFN-low, HLA-I-low** (PMID 40627445); and
+the index phenotype's immune contexture **has never been measured** (K1, §3). **Directness: P3 at best**
+(solid tumour with a named mechanism), **not P1/P2.**
+
+| # | Candidate | Mechanism | Tier | Fusion | Honest limit |
+|---|---|---|---|---|---|
+| **DIET-1** | **Dietary fibre → SCFA (butyrate)** | Colonic fermentation; SCFA shift Treg/effector balance | `Dietary-Observational` (human assoc.) / `Preclinical-Animal` (mechanism) | fusion-agnostic | **Two-sided and this is the point:** high blood butyrate associated with **resistance** to anti-CTLA-4 (PMID 32358520), while butyrate **enhanced** CTL/CAR-T function ex vivo (PMID 34210970). **Systemic SCFA exposure at the tumour was not established**; Era-A concentration figures are `[VERIFY]`. Colonic concentrations are high, systemic low. |
+| **DIET-2** | **Fermented foods / dietary-pattern diversity** | Community diversity and reduced inflammatory markers | `Dietary-Observational` | fusion-agnostic | Wastyk *Cell* 2021 (**PMID 34256014** — the run-5 file's PMID and year were both wrong). Immune-marker endpoints in **healthy volunteers**, not tumour outcomes. |
+| **DIET-3** | **Vitamin D3 and zinc — only where a deficiency is documented** | VDR target genes; zinc is required for NK development | `Mechanistic` + deficiency-correction literature | fusion-agnostic | **Held, not recommended.** Correcting a documented deficiency and supplementing a replete person are different questions with different evidence, and this file addresses neither to any individual. |
+| **DIET-4** | **Probiotics / live biotherapeutic products** | Introduce putative response-associated taxa | — | fusion-agnostic | **DO NOT RECOMMEND. Documented harm, not theoretical:** probiotic bacteraemia and fungaemia are reported in immunocompromised hosts, and probiotic use associated with **worse** outcome in the melanoma cohort (Spencer 2021, PMID 34941392). **Probiotic bacteraemia rates in neutropenic sarcoma patients could not be established.** |
+| **—** | **Beta-glucan, curcumin, EGCG and similar "NK-boosting" compounds** | — | — | — | **EXCLUDED on concentration mismatch.** Cell-line effects at µM concentrations with no achievable dietary plasma level. Excluded rather than padded (golden rule 4 / §9 conventions). |
+
+**The antibiotic signal — reported as an association, and it cannot become an instruction.** The strongest
+and most reproducible finding in this literature is the **negative** one: peri-checkpoint broad-spectrum
+antibiotic exposure associates with worse outcome (Cancer Cell 2026 meta-analysis, **PMID 42945960**, OS HR
+**1.49** across 116 cohorts). **But an NSCLC-only meta-analysis found no ORR difference and non-significant
+RCT post-hoc estimates (OS HR 1.20, p = 0.07), and its own authors favour confounding** (PMID 42269396).
+The confounding is structural: **antibiotics mark infection, which marks sicker patients.** **Causality was
+not established.** Whether anyone should receive an antibiotic is an oncology and infectious-disease
+decision about a person, and is **out of scope here entirely** (`SCOPE.md` §1, §3).
+
+**Chemotherapy-interaction screen (VDC/IE — vincristine, doxorubicin, cyclophosphamide, ifosfamide,
+etoposide), run via `sarcoma-chemo-interactions`:** the relevant axes are CYP3A4/P-gp, ROS-dependent
+chemotherapy, and **live biotherapeutic products in a neutropenic host** (DIET-4). Cyclophosphamide's
+antitumour effect is itself partly microbiota-dependent in mice (Viaud 2013, **PMID 24264990**,
+`Preclinical-Animal`) — which is a reason this axis is *interesting*, not a reason it is actionable.
+**Screening was limited to PubMed abstracts; DrugBank and product labels were not queried, so "none found"
+is scoped to those sources.**
+
 <!-- APPEND -->
+
 
 </content>
