@@ -189,6 +189,21 @@ dependency, not a resolved one**, and the V4 summary says so in those words.
 | **[Forward] The post-ifosfamide MRD window is the best immunological moment — and it closes**: lowest burden + chemo-lymphodepletion rebound (IL-7/IL-15 sinks vacated, Tregs depleted) + synchronous antigen release + prior WLI/STING priming; **NK-first because NK reconstitutes before T** | `chemosensitivity-ddr-cellstate-layer.md` §5 / FH-10.3; reinforces Sims 4+5 NK-first ordering | Mechanistic (host immunology) — **no CIC-DUX4 data** | **Low-Medium** — generic immunology applied to an **assumed** reconstitution pattern; **this patient's actual lymphocyte kinetics unknown** | N-803 **F1-US** `[re-verify]`; NK transfer **F2/F3** | Adds a *timing* argument the V4 files lacked, and a new patient-specific reason for NK-first. Fusion-agnostic → applies to the ~5%. **Not a treatment recommendation.** |
 
 ### D. Safety / current-regimen / contextual findings
+
+> **⚠⚠ SCOPE WARNING — PERSON-DIRECTED ERA-A RESIDUE. Added 2026-12-27 (night 16), flagged by the V2 lane.**
+> **The rows below are preserved exactly as written and are NOT struck out** (that is the owner's standing
+> instruction), **but several of them are phrased about a PERSON, not a phenotype** — *"about what he
+> already takes"*, *"this patient's current biology"*, *"this patient's prior anthracycline"*, *"the
+> relapsed lesion already carries the driver"*, and an **`F1` "actionable today"** band attached to a
+> person's regimen. **`SCOPE.md` (ADR-0028) is normative and the unit of analysis is a disease phenotype,
+> not a person.** So: **read these rows as phenotype-level statements, do NOT reproduce their
+> person-directed wording in any new artifact, do NOT treat any `F1`/"actionable" band here as applying to
+> anyone, and do NOT apply a documented interaction to an actual medication list — that belongs with a
+> treating oncologist and hospital pharmacist.** The row *"mRNA COVID-19 vaccination is a null finding for
+> this patient's current biology"* is **doubly wrong now**: it is person-directed **and** `mrna-vaccine-lead`
+> has gone **three runs undispatched**, so every mRNA axis is `UNEXAMINED` — **which is not the same state
+> as "null"**. **This is a warning, not a rewrite** (ADR-0025).
+
 | Finding | Source | Evidence tier | Confidence | Feasibility | Note |
 |---|---|---|---|---|---|
 | **CYP3A4 interaction screen: piperine + thymoquinone × ifosfamide (CYP3A4-activated prodrug)** | protocol #5 | Mechanistic / Preclinical (PK) | **Medium-High** | **F1** (actionable today) | The single highest-priority *actionable* item — about what he already takes. |

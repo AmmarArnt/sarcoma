@@ -72,8 +72,13 @@ because **treatment response is an emergent property of tumour × host × therap
 frames it. The best-evidenced channels for that divergence:
 
 - **Immunotherapy responsiveness is partly host-encoded.** Gut-microbiome composition predicts anti-PD-1
-  response in melanoma/NSCLC/RCC cohorts (Routy *et al.* Science 2018, PMID 29209380; Gopalakrishnan
-  *et al.* Science 2018, PMID 29097493; FMT conversion of non-responders, Davar *et al.* Science 2021).
+  response in melanoma/NSCLC/RCC cohorts (Routy *et al.* Science 2018, **PMID 29097494 — ⚠ CORRECTED
+  2026-12-27, night 16: this file previously cited `29209380`, which is a health-economics paper on
+  diabetes comorbid with depression in *Psychiatry Investigation*. Both identifiers read live this
+  session**; Gopalakrishnan *et al.* Science 2018, PMID 29097493 — **re-verified live and CORRECT**
+  (*"Gut microbiome modulates response to anti-PD-1 immunotherapy in melanoma patients"*); FMT conversion
+  of non-responders, Davar *et al.* Science 2021 — **named without a resolvable identifier, so
+  `[VERIFY]`**).
   *Evidence tier: Clinical-Trial / Clinical-observational — in melanoma/NSCLC, **not sarcoma.*** Already
   catalogued in `v4-immune-watchdog/microbiome-immune.md`; not re-derived here.
 - **Systemic inflammation is independently prognostic in soft-tissue sarcoma.** Elevated
