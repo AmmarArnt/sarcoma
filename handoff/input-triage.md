@@ -268,3 +268,48 @@ the night they appeared, and not again each night they remain in the index.
 (JavaScript-only medicine finder; HTTP 429 on the orphan page) rather than as an absence (ADR-0026).
 
 **Nothing from this scan entered the evidence base. No finding, no row, no re-weighting.**
+
+---
+
+## Night 16 — 2026-12-27 · **NIL RETURN**, and it is the **NINTH consecutive night**
+
+**⚠ The scan was NOT run by this lane.** The coordinator ran the archive.org `advancedsearch` query
+itself before dispatching night 16, reported the result, and **instructed this lane not to spend session
+budget re-running it.** That instruction was followed. **So this entry records a result obtained by the
+coordinator, not an independent verification by the orchestrator, and a later night must read it that
+way.** It is recorded here because the triage log is the canonical place for it, not because this agent
+confirmed it.
+
+| | |
+|---|---|
+| Items added in the last-24 h window (2026-12-26 → 2026-12-28) | **0** |
+| Items ingested | **0** |
+| Items rejected tonight | **0 — there were none to reject** |
+| Items visible in the widened sanity-check window (2026-12-20 → 2026-12-28) | **40**, and **every one** is the same bulk machine-written *"Second Medical Opinion (2027)"* / *"Segunda Opinión Médica"* series — bladder, Kaposi, extraosseous Ewing, synovial, undifferentiated pleomorphic and Ewing, **in English and Spanish duplicates** — all already dropped on earlier nights |
+
+**This is a NIL RETURN, which is a different state from a rejection.** Nothing was evaluated and rejected
+tonight; the query returned nothing new. A later night must not read this entry as *"assessed and
+excluded"*. The widened window was run **as a sanity check on the query itself**, not as a search — it
+confirms the query still returns records, so the zero in the 24 h window is a real zero and not a broken
+query.
+
+**The two standing caveats still bind, verbatim from nights 14 and 15:**
+
+1. **It is not a property of the field.** It is a property of **this input channel**, and it does not
+   justify skipping the scan on a later night.
+2. **Genuine extraosseous-Ewing literature remains on-topic** under Era-B weighting
+   (`CASE-BASELINE.md` §5a) and **must not be pattern-matched to the standing exclusion.**
+
+**The night's literature contact was OUTBOUND, as on nights 13, 14 and 15** — **live NCBI E-utilities**
+via `scripts/pubmed_fetch.py` (PMIDs **38438376**, **35982377**, **33409716**, **37801505** by the
+orchestrator; 7 more read live and individually by the V1 lane, plus the berberine resolution **21637946**
+and the Minnelide safety record **38169017**), **ClinicalTrials.gov v2** (4 NCTs re-verified by V1, none
+changed; `NCT06414434` confirmed to name *CIC-Rearranged Sarcoma*), **Cellosaurus**, the **Sanger Cell
+Model Passport**, **figshare** (DepMap 24Q4 article 27993248), **Europe PMC full text**, and the **GDSC2
+bulk release**. Named **BLOCKS**, never zeroes (ADR-0026): `cancerrxgene.org/api` **HTTP 410**;
+**PharmacoDB** served an *"Under Maintenance"* page; **BioGRID ORCS** returned HTTP 401 on the key and an
+HTTP 403 Cloudflare interstitial on the export link; and the Cell Model Passport **pagination endpoint
+500'd on page 4**, so that enumeration was declared **UNSATURATED under the lane's own pre-declared
+stopping rule and discarded**.
+
+**Nothing from this scan entered the evidence base. No finding, no row, no re-weighting.**
