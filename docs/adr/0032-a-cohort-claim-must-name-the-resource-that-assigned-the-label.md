@@ -127,6 +127,43 @@ n = 2 result. It requires that a reader can see whose label put each cell in the
   session budget than the night had. **Deferring a resolution and recording the conflict is different
   from concluding there is no answer.**
 
+## Addendum — the worked example got an ending the same night (2026-12-27)
+
+The last alternative above says resolving the conflict was *deferred, not rejected*. One route turned out
+to be cheap enough to run before the night closed, and it was **pre-registered before the data was read**:
+`addendum_sim41_fusion_discharge.py`, criterion `K-41-F1`, quoted verbatim from the register row —
+*"if the DepMap fusion-call table records a CIC::DUX4 fusion call for `ACH-000772`, the conflict
+discharges in DepMap's favour; if it records none, the doubt hardens."*
+
+**It records one.** `OmicsFusionFiltered.csv` (DepMap 24Q4 Public, sha256
+`4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6`, computed in session) carries
+`ACH-000772` → **`CIC--DUX4`**, 9 junction reads, 20 spanning fragments, FFPM 0.5429. Outcome **(a)**:
+**discharges in DepMap's favour.**
+
+**What this changes in this ADR: the example's ending, and nothing in the decision.**
+
+- The **rule stands exactly as written.** It is what surfaced the conflict in the first place, and the
+  disagreement is still live *at the annotation layer* — Cellosaurus still labels `CVCL_1754`
+  Rhabdomyosarcoma and has not been shown to be wrong. The discharge is **within DepMap's own data**,
+  which is **not independent of DepMap**. Clause 3's "never resolved by assertion" is satisfied by
+  evidence, not waived.
+- The **"it cannot resolve anything" consequence is softened, not deleted.** Cross-checking still cannot
+  say which resource is right. What night 16 adds is that a cross-check can sometimes be *discharged* by
+  asking the disagreeing resource for its molecular support — and that a pre-registered criterion is what
+  makes that discharge trustworthy rather than motivated.
+- **Clause 4 (the contested line is the atypical member) still binds.** `TE441T` is still the only one of
+  the three with `CDK6` above the floor, the only one below the Ewing `RB1` minimum, and the lowest
+  `CCND2`, and the `RB1` leg still rests on it alone.
+- **A caution the check itself produced, which strengthens clause 3.** The same table has **no**
+  CIC-involving call for `ACH-002795` / `NCC-CDS1-X1-C1`, a line **PMID 31898195 independently reports as
+  a patient-derived CIC-DUX4 line** (9 total call rows against `TE441T`'s 247). A filtered short-read
+  fusion table therefore **misses a real CIC::DUX4 junction inside this very branch**, as PMID 24950227
+  predicts. **Read a positive call as support and a negative call as very nearly nothing** — and never
+  run this criterion in reverse to cast doubt on a line's label.
+
+The ATCC `CRL-7767` product record and the DepMap portal's provenance notes remain **NOT SEARCHED**
+(ADR-0026), and the night-17 handoff keeps them.
+
 ---
 
 *Night 16, 2026-12-27. Research simulation / hypothesis generation only — not medical advice, not a

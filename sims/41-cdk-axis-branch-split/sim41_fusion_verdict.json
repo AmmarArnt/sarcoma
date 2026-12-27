@@ -1,0 +1,80 @@
+{
+  "sim": 41,
+  "addendum": "label-conflict discharge criterion, executed",
+  "pre_registered": true,
+  "post_hoc": false,
+  "night": 16,
+  "date": "2026-12-27",
+  "criterion_quoted_from_register": "If the DepMap fusion-call table records a CIC::DUX4 fusion call for ACH-000772, the conflict discharges in DepMap's favour; if it records none, the doubt hardens.",
+  "declared_choices": {
+    "model_match": "exact string match on ModelID == \"ACH-000772\"",
+    "gene_match": "CIC as a WHOLE TOKEN in FusionName/LeftGene/RightGene, so CICP* and substring hits do not count",
+    "read_thresholds": "none applied - this is the FILTERED call set, so DepMap's own filters are the threshold; a second one would be undeclared",
+    "statistics": "none - this is a lookup"
+  },
+  "declared_bound": "the CIC::DUX4 junction is documented to defeat short-read fusion callers (PMID 24950227), so a NEGATIVE here is weaker than a negative would normally be; a POSITIVE is not weakened by it",
+  "criteria": {
+    "K-41-F0": {
+      "description": "adequacy gate, evaluated first",
+      "target_model_present": true,
+      "target_call_rows": 247,
+      "cic_calls_in_file": 6,
+      "cic_models_in_file": [
+        "ACH-000097",
+        "ACH-000527",
+        "ACH-000686",
+        "ACH-000772",
+        "ACH-002796"
+      ],
+      "pass": true
+    },
+    "K-41-F1": {
+      "description": "the pre-stated discharge criterion",
+      "outcome": "a",
+      "verdict": "DISCHARGES IN DEPMAP'S FAVOUR",
+      "target_cic_calls": [
+        "CIC--DUX4"
+      ]
+    }
+  },
+  "provenance": {
+    "OmicsFusionFiltered.csv": {
+      "url": "https://ndownloader.figshare.com/files/51065693",
+      "figshare_article": 27993248,
+      "release": "DepMap 24Q4 Public",
+      "bytes": 11409659,
+      "sha256_this_session": "4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6",
+      "access_date": "2026-12-27",
+      "note": "whole file downloaded this session; checksum from the bytes received, NOT copied from a landing page (ADR-0027)"
+    }
+  },
+  "per_cic_line": {
+    "TE441T": {
+      "model_id": "ACH-000772",
+      "in_fusion_table": true,
+      "total_calls": 247,
+      "cic_involving_calls": [
+        "CIC--DUX4"
+      ]
+    },
+    "NCCCDS1X1C1": {
+      "model_id": "ACH-002795",
+      "in_fusion_table": true,
+      "total_calls": 9,
+      "cic_involving_calls": []
+    },
+    "NCCCDS1X3C1": {
+      "model_id": "ACH-002796",
+      "in_fusion_table": true,
+      "total_calls": 10,
+      "cic_involving_calls": [
+        "CIC--DUX4"
+      ]
+    }
+  },
+  "mandatory_cautions": [
+    "This is a LOOKUP in one resource's own fusion calls. It cannot establish what the cell line is; it can only say whether DepMap's label has support in DepMap's own data.",
+    "A negative is bounded by PMID 24950227: short-read callers are documented to fail on CIC::DUX4. The same caller limitation is why the index phenotype's own fusion-negative report is weak evidence of fusion absence (CASE-BASELINE.md section 2).",
+    "Nothing here is a diagnosis, a treatment recommendation, or about any individual (SCOPE.md)."
+  ]
+}

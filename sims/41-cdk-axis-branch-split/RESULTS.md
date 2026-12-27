@@ -26,7 +26,13 @@ falsifier is **still not executed**, now for a sharper reason than night 15's: t
 gate **failed at `n_both = 6`** against a declared minimum of 8, and **the bar was not lowered**. Two
 provenance findings came out of the attempt and are arguably the night's most consequential results:
 **Project Score / Sanger has no CRISPR data for TE-441-T either**, and **DepMap and Cellosaurus disagree
-on that line's disease label** — on one third of the entire CIC-DUX4 branch.
+on that line's disease label** — on one third of the entire CIC-DUX4 branch. That second finding then got
+its own **pre-registered discharge criterion, executed the same night**: DepMap's filtered fusion table
+**does record a `CIC--DUX4` junction call for `ACH-000772`** (9 junction reads, 20 spanning fragments), so
+the label conflict **discharges in DepMap's favour — within DepMap's own data, which is not independent of
+it** (§7c). The by-product is sharper than the result: the **same table misses the junction entirely in
+`ACH-002795`**, a line **independently published as CIC-DUX4** (PMID 31898195), so a *negative* in that
+table is nearly worthless and a *positive* is not.
 
 ---
 
@@ -37,8 +43,9 @@ on that line's disease label** — on one third of the entire CIC-DUX4 branch.
 | `run_sim41.py` | the main run — seven criteria, every free choice declared in the module docstring **before** the computation | **Yes** |
 | `addendum_sim41_specificity_evaluability.py` | absolute-threshold restatement of two legs that proved **not evaluable by construction** | **No — labelled POST-HOC** in the script, the JSON and here |
 | `addendum_sim41_gdsc_palbociclib.py` | the register's own falsifier, against GDSC2 release 8.5 | **Yes** — criteria, estimator, thresholds, cohort rule and matching rule all written before any value was read |
-| `run_log.txt`, `run_log_addendum.txt`, `run_log_gdsc.txt` | full stdout of each, including in-session sha256 lines | — |
-| `sim41_verdict.json`, `sim41_addendum_verdict.json`, `sim41_gdsc_verdict.json` | machine-readable verdicts, every per-gene row with the **three CIC-DUX4 values individually** (ADR-0029) | — |
+| `addendum_sim41_fusion_discharge.py` | the **label conflict's** own discharge criterion, against the DepMap 24Q4 filtered fusion-call table | **Yes** — criterion quoted from the register row, gene-match and threshold policy declared before the table was read |
+| `run_log.txt`, `run_log_addendum.txt`, `run_log_gdsc.txt`, `run_log_fusion.txt` | full stdout of each, including in-session sha256 lines | — |
+| `sim41_verdict.json`, `sim41_addendum_verdict.json`, `sim41_gdsc_verdict.json`, `sim41_fusion_verdict.json` | machine-readable verdicts, every per-gene row with the **three CIC-DUX4 values individually** (ADR-0029) | — |
 
 **Assay naming (ADR-0031).** The main run reads **one** assay, the **DepMap 24Q4 Public expression
 matrix**. It reads **no CRISPR gene-effect value at all**, so no `n_both` is applicable there and none
@@ -273,7 +280,11 @@ stronger statement than "not searched" — there is no third-party resource list
 | **DepMap 24Q4 `Model.csv`** | `ACH-000772`, `StrippedCellLineName` `TE441T`, `SourceType` ATCC, `CatalogNumber` **CRL-7767**, `RRID` **CVCL_1754** | **`CIC-DUX4 Sarcoma`** (both `OncotreePrimaryDisease` and `OncotreeSubtype`) |
 | **Cellosaurus** | **`CVCL_1754`** — the same RRID | **Rhabdomyosarcoma** |
 
-**Unresolved tonight, and deliberately not resolved by assertion.** Searches run: PubMed for
+**The conflict's pre-stated discharge criterion was then EXECUTED, later the same night — see §7c. It
+returned outcome (a), and §7b must be read together with it.** The paragraphs below record the state of
+the question *before* that lookup, and are kept rather than rewritten.
+
+**Unresolved at the time §7b was written, and deliberately not resolved by assertion.** Searches run: PubMed for
 `"TE-441.T" OR "TE441.T" OR "TE 441.T"` (27 records, none mentioning the line in title or abstract) and
 PubMed for `"CIC-DUX4" AND cell line AND (rhabdomyosarcoma OR misclassified OR reclassif*)` (**1**
 record, PMID 28643791, about EWSR1 fusions and PAX7 — not on point). **NOT searched:** the ATCC
@@ -289,6 +300,76 @@ in question.
 **This is a gap in ADR-0029 and ADR-0031 as written.** ADR-0029 says split by branch; ADR-0031 says name
 the assay that measured the cohort. **Neither says: name the resource that assigned the label, and check
 whether the resources agree.** A candidate **ADR-0032** is proposed in tonight's handoff on this basis.
+
+### 7c. The discharge criterion, **pre-registered and EXECUTED** — outcome **(a)**
+
+Script: `addendum_sim41_fusion_discharge.py`, run 2026-12-27, log `run_log_fusion.txt`, verdict
+`sim41_fusion_verdict.json`. **Pre-registered, not post-hoc:** the criterion was written into the register
+row and the script docstring *before* the table was read, quoted here verbatim from the row —
+
+> *"If the DepMap fusion-call table records a CIC::DUX4 fusion call for `ACH-000772`, the conflict
+> DISCHARGES IN DEPMAP'S FAVOUR; if it records none, the doubt HARDENS."*
+
+Input: `OmicsFusionFiltered.csv`, DepMap 24Q4 Public, 11,409,659 B, sha256
+`4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6` **computed from the bytes received
+this session** (ADR-0027). 50,008 rows, 1,670 distinct `ModelID`s. Declared choices, before the run:
+`CIC` matched as a **whole token** (so `CICP*` and substrings do not count); **no read-count threshold
+applied** — this is the *filtered* call set, so DepMap's own filters are the threshold and a second one
+would be undeclared; no statistics, this is a lookup.
+
+**`K-41-F0` adequacy gate, evaluated first — PASS.** `ACH-000772` is in the table (247 call rows) and the
+file contains CIC-involving calls at all (6 rows across 5 models), so a negative would have been
+interpretable.
+
+**`K-41-F1` → OUTCOME (a): DISCHARGES IN DEPMAP'S FAVOUR.** Every CIC-involving call in the file, printed
+without a threshold:
+
+| ModelID | Line | FusionName | JunctionReadCount | SpanningFrag | FFPM | SpliceType |
+|---|---|---|---|---|---|---|
+| **`ACH-000772`** | **TE441T** | **`CIC--DUX4`** | **9** | **20** | 0.5429 | `INCL_NON_REF_SPLICE` |
+| `ACH-000686` | — | `BRPF3--CIC` | 3 | 0 | 0.0524 | `INCL_NON_REF_SPLICE` |
+| `ACH-000527` | — | `RAD9A--CIC` | 38 | 61 | 0.9181 | `ONLY_REF_SPLICE` |
+| `ACH-000527` | — | `RAD9A--CIC` | 7 | 61 | 0.6306 | `ONLY_REF_SPLICE` |
+| `ACH-000097` | — | `AC011603.2--CIC` | 3 | 0 | 0.0503 | `INCL_NON_REF_SPLICE` |
+| `ACH-002796` | NCCCDS1X3C1 | `CIC--DUX4` | 9 | 1 | 0.0720 | `INCL_NON_REF_SPLICE` |
+
+Per line (ADR-0029, each checked individually):
+
+| Line | ModelID | In table | Total calls | CIC-involving |
+|---|---|---|---|---|
+| TE441T | `ACH-000772` | yes | **247** | **`CIC--DUX4`** |
+| NCCCDS1X1C1 | `ACH-002795` | yes | **9** | **NONE** |
+| NCCCDS1X3C1 | `ACH-002796` | yes | **10** | **`CIC--DUX4`** |
+
+**What this does and does not settle — stated as the script declared it, not re-framed afterwards.**
+
+- It **does** mean DepMap's `CIC-DUX4 Sarcoma` label for `ACH-000772` **has support in DepMap's own
+  molecular data**, at the junction itself, and is not a bare annotation. That is what the criterion asked
+  and that is the answer it gave.
+- It is **a lookup inside one resource**, so it is **not independent of DepMap**. It cannot establish what
+  the cell line *is*. The Cellosaurus record still reads **Rhabdomyosarcoma** for `CVCL_1754` and
+  **Cellosaurus has not been shown to be wrong** — the two resources now disagree with DepMap's side
+  carrying molecular support and Cellosaurus's side carrying none that this run looked for. **The ATCC
+  `CRL-7767` product record remains NOT SEARCHED** (ADR-0026).
+- The **declared bound** was that PMID 24950227 documents short-read callers failing on CIC::DUX4, so a
+  negative would have been weak; **outcome (a) is not weakened by it** — a positive junction call is a
+  positive.
+
+**An unplanned by-product, and it calibrates that bound inside this very table.** `ACH-002795` —
+`NCC-CDS1-X1-C1`, which **PMID 31898195 independently reports as a patient-derived CIC-DUX4 line** — has
+**no CIC-involving call at all**, and only **9** total calls against TE441T's **247**. So the filtered
+fusion table **misses a CIC::DUX4 junction in a line that is independently published as carrying one**.
+That is a false negative observed *in the same file*, and it means the table's **absence of a call is
+worth very little** while its **presence of one is worth a good deal** — exactly the asymmetry
+PMID 24950227 predicts, now demonstrated rather than cited. It also **reverses the asymmetry noted in
+§7b**: the line whose *label* was in question is the one with junction-level support, and the two lines
+with clean published provenance are the ones the call table covers thinly or not at all.
+
+**ADR-0032 is NOT withdrawn by this.** The rule it states — name the resource that assigned the label,
+cross-check a branch with `n ≤ 5` against a second resource, carry any disagreement in the claim sentence
+— is what *found* this, and the disagreement is still live at the annotation layer. What changes is the
+worked example's ending: the cross-check is now **discharged in DepMap's favour by DepMap's own data**,
+which is a weaker thing than resolved.
 
 ---
 
@@ -317,7 +398,9 @@ detection-floor genes on both sides).
 - **Anything about protein or activity.** Everything here is **transcript abundance**. Transcript is not
   protein, not kinase activity, and not response. `CDKN1A` and `RB1` in particular are heavily
   post-transcriptionally regulated.
-- **Whether `TE441T` belongs to this branch at all** (§7b).
+- **What `TE441T` actually is.** §7c establishes that DepMap's label has junction-level support **in
+  DepMap's own data**; it does not make DepMap right against Cellosaurus, and the ATCC `CRL-7767` record
+  was not searched. The annotation-layer disagreement stands.
 - **`SKP2`**, which §5's biomarker set names and this run did not measure.
 - **Whether any of this transfers to the index phenotype.** The driver is unresolved — **D1 cryptic
   CIC-DUX4 0.311 ≈ D4 phenocopy 0.306, overlapping 90% CIs.** A CIC-branch expression result is

@@ -53,6 +53,23 @@ before the addendum's criteria were declared; no value was read before declarati
 why the cohort rule does **not** use `TCGA_DESC`: it labels `A673`, a canonical Ewing line,
 `UNCLASSIFIED`, so it would have silently dropped Ewing lines.
 
+## 2b. DepMap 24Q4 `OmicsFusionFiltered.csv` — downloaded THIS SESSION (the fusion-discharge addendum only)
+
+| Field | Value |
+|---|---|
+| **URL** | `https://ndownloader.figshare.com/files/51065693` (figshare article **27993248**, DepMap 24Q4 Public) |
+| **Access date** | 2026-12-27 |
+| **bytes** | 11,409,659 |
+| **sha256** | `4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6` |
+| **Provenance** | **Whole file downloaded; checksum computed in session from the bytes received. NOT copied from any landing page** (ADR-0027). |
+| Rows / models | 50,008 call rows across **1,670** distinct `ModelID`s |
+| Columns | `ModelID`, `FusionName`, `JunctionReadCount`, `SpanningFragCount`, `SpliceType`, `LeftGene`, `LeftBreakpoint`, `RightGene`, `RightBreakpoint`, `LargeAnchorSupport`, `FFPM`, `LeftBreakDinuc`, `LeftBreakEntropy`, `RightBreakDinuc`, `RightBreakEntropy`, `annots`, `CCLE_count` |
+
+**This is the FILTERED call set.** The addendum therefore applied **no read-count threshold of its own**
+— DepMap's filters are the threshold, and a second undeclared one would have made the lookup
+unreproducible. `CIC` was matched as a **whole token** (split on `[-\s(){}\[\],;:/]+`) so that `CICP*`
+paralogues and substring hits do not count.
+
 ## 3. Live API reads, 2026-12-27 (no file retained, so no checksum applies)
 
 | Endpoint | HTTP | What it returned |
@@ -73,10 +90,15 @@ and the DepMap portal's own provenance notes.
 
 ## 4. Cohort coverage by assay (ADR-0031 — mandatory for every sim defining a cohort)
 
-| Subtype | labelled in `Model.csv` | with DepMap expression | with DepMap CRISPR | with both | with a GDSC2 palbociclib row **and** DepMap expression |
-|---|---|---|---|---|---|
-| `Ewing Sarcoma` | 51 | **24** | 27 | 17 | **6** (`A673`, `SK-ES-1`, `CADO-ES1`, `MHH-ES-1`, `SK-PN-DW`, `TC-71`) |
-| `CIC-DUX4 Sarcoma` | 3 | **3** (`TE441T`, `NCCCDS1X1C1`, `NCCCDS1X3C1`) | **0** | 0 | **1** (`TE441T` / `SIDM01173`, **and its subtype label is contested** — `RESULTS.md` §7b) |
+| Subtype | labelled in `Model.csv` | with DepMap expression | with DepMap CRISPR | with both | with a GDSC2 palbociclib row **and** DepMap expression | in the **filtered fusion-call** table | with a `CIC--DUX4` **call** |
+|---|---|---|---|---|---|---|---|
+| `Ewing Sarcoma` | 51 | **24** | 27 | 17 | **6** (`A673`, `SK-ES-1`, `CADO-ES1`, `MHH-ES-1`, `SK-PN-DW`, `TC-71`) | not enumerated by this run | n/a |
+| `CIC-DUX4 Sarcoma` | 3 | **3** (`TE441T`, `NCCCDS1X1C1`, `NCCCDS1X3C1`) | **0** | 0 | **1** (`TE441T` / `SIDM01173`, **and its subtype label is contested** — `RESULTS.md` §7b/§7c) | **3 of 3** (247 / 9 / 10 call rows) | **2 of 3** — `TE441T` ✅, `NCCCDS1X3C1` ✅, **`NCCCDS1X1C1` ✗** |
+
+**The fusion-call column is a fourth assay and is reported as one.** `NCC-CDS1-X1-C1` has **no**
+CIC-involving call despite **PMID 31898195** reporting it as a patient-derived CIC-DUX4 line — a false
+negative visible inside the file itself, consistent with PMID 24950227. **Ewing coverage of this table was
+not enumerated**, so no Ewing-side `n_both` is asserted for it.
 
 The 51 / 24 / 27 / 17 figures are carried from Sim 40's census and were not recomputed tonight. **The
 last column is new tonight** and it is why the GDSC addendum's adequacy gate failed.
@@ -94,8 +116,9 @@ last column is new tonight** and it is why the GDSC addendum's adequacy gate fai
 | `run_sim41.py` | main run; seven criteria and every free choice declared in the docstring **before** the computation |
 | `addendum_sim41_specificity_evaluability.py` | **POST-HOC**, labelled post-hoc in the script, the JSON and `RESULTS.md`; changes no verdict |
 | `addendum_sim41_gdsc_palbociclib.py` | **PRE-REGISTERED**; its adequacy gate **failed** and is reported as declared |
-| `run_log.txt`, `run_log_addendum.txt`, `run_log_gdsc.txt` | full stdout of each run |
-| `sim41_verdict.json`, `sim41_addendum_verdict.json`, `sim41_gdsc_verdict.json` | machine-readable verdicts |
+| `addendum_sim41_fusion_discharge.py` | **PRE-REGISTERED**; the label conflict's own discharge criterion. `K-41-F0` **PASS**, `K-41-F1` → **outcome (a)** |
+| `run_log.txt`, `run_log_addendum.txt`, `run_log_gdsc.txt`, `run_log_fusion.txt` | full stdout of each run |
+| `sim41_verdict.json`, `sim41_addendum_verdict.json`, `sim41_gdsc_verdict.json`, `sim41_fusion_verdict.json` | machine-readable verdicts |
 | `RESULTS.md` | the write-up, with real numbers and honest limitations |
 | `entities.txt`, `grounding.tsv` | OpenMed NER grounding (§5 of `CLAUDE.md`) |
 

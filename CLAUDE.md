@@ -130,8 +130,18 @@ Canonical wording lives in the `sarcoma-contract` skill; this is the summary.
    Rhabdomyosarcoma** (Sim 41, read live) — **one of three lines, i.e. one third of the branch, and it is
    the atypical member.** So **name the labelling resource and field, cross-check every member of a
    branch with `n ≤ 5` against a second resource, and carry any disagreement in the claim sentence
-   itself.** The conflict is **unresolved**: do not write that `TE441T` is a CIC-DUX4 line and do not
-   write that it is not.
+   itself.** The conflict was then put to a **pre-registered discharge criterion the same night and
+   DISCHARGED IN DEPMAP'S FAVOUR**: DepMap's own filtered fusion table records `ACH-000772` →
+   **`CIC--DUX4`** (9 junction reads, 20 spanning fragments; Sim 41 addendum 3, `K-41-F1` outcome (a)).
+   **"Discharged" is weaker than "resolved"** — the check sits inside DepMap, so it is not independent of
+   it, and Cellosaurus has **not** been shown wrong. **The permitted sentence: "the 3 lines DepMap 24Q4
+   `Model.csv` labels `CIC-DUX4 Sarcoma`, one of which Cellosaurus labels Rhabdomyosarcoma under the same
+   RRID, and for which DepMap's own fusion table carries a `CIC--DUX4` junction call."**
+   **⚠ And carry the by-product, which generalises: the SAME table has NO CIC call for `ACH-002795`, a
+   line PMID 31898195 founds as patient-derived CIC-DUX4 — so a filtered short-read fusion table
+   demonstrably misses a real CIC::DUX4 junction inside this branch (PMID 24950227). Read a positive
+   fusion call as support and an absent one as very nearly nothing, and never run that criterion in
+   reverse to cast doubt on a line's label.**
 10. **Clinician-facing briefs carry honest clinical status** (approved vs experimental vs failed in trials),
     a "revisit when…" trigger, and "not medical advice."
 
@@ -268,6 +278,14 @@ Conventions for a new sim:
   and the sources not searched (ADR-0026). Like ADR-0031 this is **provenance, not statistics**: it does
   **not** require excluding a contested line, does **not** turn an n = 3 result into n = 2, and existing
   artifacts are **not** retrofitted.
+  **Where a disagreement can be put to a cheap, PRE-REGISTERED discharge criterion, do that rather than
+  carrying it indefinitely** — write the criterion and its two outcomes down *before* the lookup, run the
+  adequacy gate first, and report the outcome as declared. Sim 41's worked example: DepMap's own fusion
+  table was asked whether it carries the junction, it does (`ACH-000772` → `CIC--DUX4`), and the conflict
+  is **discharged in DepMap's favour but not resolved** — a check inside the disputed resource is not
+  independent of it. **And read an ABSENT fusion call as almost nothing**: the same table misses the
+  junction in `ACH-002795`, which PMID 31898195 founds as patient-derived CIC-DUX4 (PMID 24950227 —
+  short-read callers fail on CIC::DUX4).
 - Write `RESULTS.md` (real numbers + honest limitations), `entities.txt`, and `grounding.tsv` (§5).
 - Add a row to `sims/00-INDEX.md` and update `findings-ranking.md` in the same change when the result is
   worth comparing (ADR-0009).

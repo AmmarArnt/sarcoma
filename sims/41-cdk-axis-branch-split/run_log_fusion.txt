@@ -1,0 +1,28 @@
+==============================================================================
+Sim 41 ADDENDUM 3 - the label conflict's PRE-STATED discharge criterion, executed
+==============================================================================
+  OmicsFusionFiltered.csv  11,409,659 B
+  sha256 (this session)    4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6
+
+Rows: 50,008   distinct ModelIDs: 1,670
+ACH-000772 present in the fusion table at all: True (247 call rows)
+CIC-involving calls anywhere in the file (CIC as a whole token): 6 rows across 5 models
+K-41-F0 adequacy gate: PASS
+
+Every CIC-involving call in the file, printed in full (no threshold applied):
+  ACH-000772 [TE441T]      CIC--DUX4                    JR=    9 SF=   20 FFPM=0.5429 splice=INCL_NON_REF_SPLICE
+  ACH-000686               BRPF3--CIC                   JR=    3 SF=    0 FFPM=0.0524 splice=INCL_NON_REF_SPLICE
+  ACH-000527               RAD9A--CIC                   JR=   38 SF=   61 FFPM=0.9181 splice=ONLY_REF_SPLICE
+  ACH-000527               RAD9A--CIC                   JR=    7 SF=   61 FFPM=0.6306 splice=ONLY_REF_SPLICE
+  ACH-000097               AC011603.2--CIC              JR=    3 SF=    0 FFPM=0.0503 splice=INCL_NON_REF_SPLICE
+  ACH-002796 [NCCCDS1X3C1] CIC--DUX4                    JR=    9 SF=    1 FFPM=0.0720 splice=INCL_NON_REF_SPLICE
+
+The three DepMap-labelled CIC-DUX4 lines, each checked individually (ADR-0029):
+  TE441T         ACH-000772  in table: True  total calls:  247  CIC-involving: ['CIC--DUX4']
+  NCCCDS1X1C1    ACH-002795  in table: True  total calls:    9  CIC-involving: NONE
+  NCCCDS1X3C1    ACH-002796  in table: True  total calls:   10  CIC-involving: ['CIC--DUX4']
+
+K-41-F1 -> OUTCOME (a): DISCHARGES IN DEPMAP'S FAVOUR
+
+Wrote sim41_fusion_verdict.json
+NOT a treatment recommendation, NOT a diagnosis, NOT about any individual (SCOPE.md).
