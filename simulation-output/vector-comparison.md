@@ -385,3 +385,250 @@ measuring it would change nothing.
 existed → F5-EU.** Not worldwide — HUTCHMED (2026-03-09, China/HK/Macau) and Eisai (2026-03-19, Japan)
 acted separately. ⚠ **An openFDA-only check misses this entirely** (on 2026-12-26 `drug/label.json`
 still served an effective 2026-04-29 label with both indications). **Re-verify live before reuse.**
+
+---
+
+## 4. V4 — Immune Watchdog
+
+### What it actually proposes, in this subtype
+
+V4 tries to **restore immune visibility and clearance** of tumour cells — checkpoint blockade, NK and
+γδ-T effector engagement, antibody-dependent cellular cytotoxicity against surface antigens, IL-15-axis
+effector support, vaccines, oncolytic virus, and the microbiome–immune axis. It is the only vector whose
+content *is* the goal rather than a route toward it, and after night 15's bridge downgrade its internal
+ranking **inverted**: the routes that need neither a resolved driver nor restored class I now rank
+highest by default, and the epigenetic-priming route that used to lead was demoted to ninth.
+
+### Relation to the goal
+
+> **IS an immunotherapy.** This is the only vector for which the call is definitional rather than argued.
+
+That is not by itself a reason to rank it first — a vector can be on the right path and have nothing on
+it. The argument for its rank is in §6 and rests on what was checked this session, not on the definition.
+
+### Best-supported finding
+
+Here the honest answer requires separating two things the catalog keeps separate, and a third that is new
+as of today.
+
+**(a) The best-supported finding *in* V4 is `L-V34-HLAB`'s counterpart — and it is a NEGATIVE result.**
+**`L-W1-K3`** — *an AND-gate (missing-self **AND** stress ligand) is **NECESSARY** — silence alone is not
+safe.* It is one of the project's two `OWNER-READY` rows.
+
+- **Tier: `Established`** (normal-tissue reference data, not an inference).
+- **Confidence, quoted: `0.90 → 0.92 → 0.95 → 0.96`** — nights **3, 4, 5, 6** — *"unchanged tonight."*
+  **Four nights, three providers.**
+- **The four nights:** NIH-GTEx v8, 54 normal tissue sites (silence alone flags **14/54**) → **HPA
+  single-cell consensus, 155 normal cell types** → **HPA IHC protein, 50 tissue × cell-type pairs** →
+  **CZI CELLxGENE Census, release pinned `2025-11-08`, 36.8M cells, 616 cell types** (ADR-0027 remote
+  range access). Across all four, **silence alone flags 21–44% of normal human cell types** — **25.0% in
+  Census, within 0.0 points of night 4's independent 25%.** **Neural types are 3.72× over-represented;
+  53 of 57 neural types are flagged.**
+- ⚠ **Its three mandatory cautions, which must be read before it is quoted:** (1) **It is a NEGATIVE
+  RESULT AND A DESIGN CONSTRAINT — there is nothing in it to act on.** (2) **K1 gates the entire frame**
+  (see Coverage). (3) The gate is **necessary but NOT sufficient**: `L-W1-K3-suff` was **killed twice**
+  (`0.25 → 0.10`, nights 4 and 5), and the **NOT-gate repair fails** — HLA-E rescues **0 of 21** attacked
+  neural types; CD47's half partially re-opened at **0.35, on transcript only**.
+
+**(b) The highest-ranked *route* is CLIN-1, and until today its premise had never been checked on this
+branch.** CLIN-1 — missing-self / activating-ligand NK engagement — is `Mechanistic` on
+`Preclinical-Cell` premises, P1, **fusion-agnostic**, and critically it is **antagonistic to a successful
+bridge rather than dependent on one.** Its premise is PMIDs **18657862** and **21191066**: NK killing of
+round-cell lines tracks **NKG2D + DNAM-1 ligand density** and is merely *threshold-gated* by class I.
+
+**(c) NEW THIS SESSION — Sim 43 checked (b)'s premise on the CIC-DUX4 branch, and it passed.**
+
+> **`sims/43-surfaceome-branch-split/` — executes `L-V4-SURFACEOME-SPLIT`, the design night 15
+> pre-registered and left `NOT RUN`. Labelled NEW. One night.**
+>
+> **`K-43-C1`, the pre-registered ligand gate, DID NOT FIRE — and did not come close.** Across the
+> 24 Ewing and 3 CIC-DUX4 lines **in the DepMap 24Q4 expression matrix** (ADR-0031; estimator
+> `median`/`median`, arithmetic difference of medians on native log2(TPM+1), **no pseudocount**):
+> **0 of 7 activating-ligand genes are branch-absent**, the panel statistic is **3.1811** against an
+> expressed bar of 1.0, and **4 of 7 are HIGHER on the CIC branch** — `ULBP2` **+1.04**, `ULBP3`
+> **+1.96**, `MICB` **+1.31**, `NECTIN2` **+1.45**. Per ADR-0029, the three CIC values individually:
+> `ULBP3` **3.1094 / 2.6485 / 3.2750** against an Ewing **maximum of 2.1473** — complete separation
+> *upward*. It **survives dropping the contested line** (7/7 expressed in the two agreed-label lines).
+>
+> **This is the first branch split in sixteen nights to come back in FAVOUR of a lane-claimed premise.**
+> On seven consecutive prior genes it went the other way (*KMO*, *QPRT*, *ENPP3*, *ENPP1*, *ENTPD1*,
+> *SLFN11*, *ALPL* — 7/7 placing all 3 CIC lines below the Ewing median, against 0/5 housekeeping
+> controls). So the prior was poor and the result is against it.
+>
+> **A second, independent new finding: `CD276` / B7-H3 is branch-ENRICHED with complete separation** —
+> all three CIC lines **7.8779 / 6.2730 / 7.3598** above the Ewing **maximum 5.6628**, Δ **+2.58**. It is
+> **MHC-independent**, **fusion-agnostic**, ADC- and CAR-addressable, and survives dropping the contested
+> line. **It is the only new druggable surface target this lane has produced.**
+>
+> **And three Ewing-derived routes are removed from this branch**, all specificity-clean: **`STEAP1`
+> Δ −7.38** (Ewing median 7.4933, **0/24** Ewing lines below the bar; CIC **0.4330 / 0.1110 / 0.0841**) —
+> the largest clean branch difference the lane has produced, which **ends the STEAP1-CAR route on this
+> branch**; **`IL1RAP` Δ −5.17**, which is the **EWSR1::FLI1-induced control returning exactly the answer
+> the biology predicts** and is therefore evidence the method reads real signal; **`ENPP1` Δ −2.93**,
+> independently reproducing night 9.
+>
+> ⚠ **What Sim 43 does NOT establish, carried with every citation of it:** it is **transcript, never
+> surface protein and never surface density** — and density is the quantity PMID 18657862 actually
+> correlated with lysis. It shows **no NK cell killing anything**. It cannot test dependency or
+> sensitivity (`L-D1-CRISPR-N0`, **0.99**: `n = 0` CIC-DUX4 CRISPR lines). **Every line in it is
+> CD99-high BULK** (PMID **42925917**) — the compartment chemotherapy already clears twice — so it says
+> **nothing** about the CD44-high persister reservoir. **n = 3 is a direction**, and newly: **the branch
+> is 3 lines but 2 PATIENTS** (`ACH-002795` and `ACH-002796` share DepMap `PatientID` `PT-5JIQX7`;
+> Cellosaurus independently reports both Female/29Y). **It is ONE NIGHT** — the promotion ladder needs
+> three independent ones, and a second DepMap read would not be a second night.
+
+### The rest of V4's route list, placed honestly
+
+| Route | Tier / status | Why it sits where it does |
+|---|---|---|
+| **CLIN-2** anti-PD-1 ± anti-CTLA-4 | `Clinical-Trial` — **and NEGATIVE in the nearest cohort** | **SARC028** (PMID 28988646 / `NCT02301039`) **missed its primary endpoint in both cohorts**: STS 7/40, bone 2/40, **Ewing 0/13.** The one feasibility gain is perishable: **`NCT07089992` (URSa-1) RECRUITING, last update 2026-07-27, PHASE2, enrolment 32, MSKCC, US only, with a "CIC-rearranged sarcoma" arm by name → F2.** ⚠ Its inclusion asks for a **pathological** diagnosis with molecular characterisation recorded only *"if available."* |
+| **CLIN-3** GD2 ADCC (dinutuximab beta) | `Clinical-Trial` elsewhere, **target unmeasured here** | `NCT06839703` RECRUITING 2026-10-29, **F3**. **GD2 unmeasured in the index tumour.** ⚠ **Sim 43 cannot rank it either way** — see below. |
+| **CLIN-4** IL-15 superagonist (N-803) | `Clinical-Trial`, wrong indication | BLA 761336, approved **2024-04-22**, **NMIBC only** → **F3 for sarcoma.** |
+| **CLIN-5** allogeneic NK / CAR-NK | `Preclinical-Animal`, **with a direct negative** | **GD2-CAR-NK FAILED to clear Ewing xenografts (PMID 28197367).** `NCT02100891` (STIR) **TERMINATED for slow enrolment = R0, not R1** — no negative biology (ADR-0013). |
+| **CLIN-6** DC-lysate vaccine | `Clinical-Trial`, F4 | PMID 26823601 — **the only vaccine entry with round-cell-family clinical data.** |
+| **CLIN-8** NKG2A / TIGIT | `Clinical-Trial` — **phase-3 failures** | **SKYSCRAPER-01 OS HR 0.87, P = .22** (PMID 42507968). `NCT05378425` (NTX-1088, anti-PVR) is **ACTIVE_NOT_RECRUITING** — ⚠ **`immune-watchdog-expansion.md` is STALE and still says "recruiting."** **New from Sim 43:** `PVR` and `NECTIN2`, the TIGIT ligands, are **expressed on both branches**, so the TIGIT failure is **not** explained by ligand absence here. |
+| **CLIN-9** epigenetic priming → checkpoint | **DEMOTED from first to ninth; 0.25** | Carried as **possibly CATEGORICALLY MIS-SPECIFIED** — see `CONFLICT-1` in §3. |
+| **CLIN-10** mutanome vaccine | `Theoretical` | **No verified TMB figure exists for CIC-rearranged sarcoma.** Carries the UNEXAMINED mRNA dependency **C-1** (§5). |
+| **CLIN-11** oncolytic virus | `Clinical-Trial` (signal), `Theoretical` (here) | `NCT03069378` T-VEC + pembrolizumab **ORR 30%**, ACTIVE_NOT_RECRUITING — but **Ewing/round-cell lines show LOW susceptibility and no CIC-DUX4 OV data exist.** |
+| **CLIN-12** FMT | **Negative** | **MITRIC 0/12 with immune toxicity in 6/12**; **TACITO missed its primary endpoint, P = 0.053.** F5 here. |
+| **CLIN-13** junction vaccine / TCR-T | **HOLD, on two independent grounds** | (1) Fusion existence ≈ **0.42** posterior (D1+D2). (2) **Even on D1 the fusion is CRYPTIC, so the breakpoint peptide is unknown and no construct can be designed.** |
+| **`L-V4-GDT-GD2`** Vδ2 γδ-T MHC-independent ADCC | night **15**, **0.30**, **UNOWNED by any specialist** | PMID **26942051**. **Fusion-agnostic AND bridge-independent** — the two properties that rank highest post-downgrade. Sim 43 was pre-registered as *"the gating experiment"* for it. |
+
+⚠ **On GD2, Sim 43's answer is "unresolved in both directions", and the pre-registered specificity
+criterion is why.** `K-43-B1` (both GD2 synthases branch-absent) **did not fire** — `B4GALNT1`, the
+committed step, is expressed on the CIC branch (**4.9672 / 1.8237 / 2.5336**). `ST8SIA1`, the
+rate-limiting GD3 synthase, *is* at the assay floor in all three CIC lines (**0.0286 / 0.0000 / 0.0144**)
+— **but `K-43-E1` FIRED on it: 18 of 24 Ewing lines are ALSO below the expressed bar, and the EWING
+median (0.3276) is itself below it.** So *"GD3 synthase at the floor"* describes **round-cell sarcoma
+generally, not the CIC branch** — the `CDK6` correction of night 16 repeating, caught in advance because
+the criterion was sited on an **absolute** threshold rather than on the comparator's max/min (night 16's
+threshold disclosure 19). **And GD2 is a glycolipid, not a gene:** the synthases are a two-step proxy, so
+a negative is evidence the branch cannot *build* it and a positive is **not** evidence it is on the
+surface. **Consequence: GD2-directed routes cannot be ranked on cell-line transcript, and the gating
+measurement is IHC or flow on tissue — which is not an in-silico experiment and is not runnable on public
+data.**
+
+### Strongest objection, from the catalog's own record
+
+**K1: immune-infiltrate data on the index phenotype does not exist — and it has not moved in fourteen
+consecutive nights.**
+
+This is the objection, and it is stronger than any individual route's weakness, because **K1 gates the
+whole frame** including the `OWNER-READY` `L-W1-K3`. Note the wording the register insists on: it is
+**not** *"has not been found."* The most that can be said is **`L-W1-K1-bound`** — cytotoxic lymphocytes
+are **present in 7/7 Ewing tumours at 3.34% of cells, P1** — and that row was **pre-registered as NOT
+resolving K1**, because **presence is not engagement.**
+
+Compounding it: **surface pMHC-I has never been measured in this tumour class**, so the missing-self
+premise underlying CLIN-1 is **unproven in BOTH directions** — Sim 43 raises the activating side and
+leaves the inhibitory side exactly where `L-D1-MHCI` (**0.85 → 0.90**, nights 5 and 10) left it, on
+transcript. **`L-V4-IMMUNOPEPTIDOME` is recorded `NOT RUN` and is not runnable in silico at all.**
+
+And the blunt clinical objection: **the nearest checkpoint cohort to this disease returned 0 of 13.**
+
+### Coverage — stated honestly and separately
+
+| | |
+|---|---|
+| **Nights V4 has been a lane** | **the second-most-examined vector — nights 3, 4, 5, 6, 8, 9, 10, 15**, plus Sim 43 today. |
+| **EXAMINED and supported** | the AND-gate's **necessity** (4 nights, `OWNER-READY`); class-I-low on the D1 branch (2 nights, transcript); **the activating-ligand premise on the CIC branch (1 night, NEW — Sim 43)**; **`CD276` branch-enrichment (1 night, NEW)**. |
+| **EXAMINED and UNSUPPORTED — killed** | **`L-W1-K3-suff`** (sufficiency) — killed **twice** (n4, n5). **`L-W1-K3-notgate`** HLA-E half — killed n5, **pre-registered**. **`L-W1-A`** — killed n3. **CLIN-9's framing** — demoted and flagged mis-specified. **STEAP1 / IL1RAP / ENPP1 as routes on this branch — newly killed by Sim 43.** |
+| **UNEXAMINED** | **whether any immune effector engages this tumour at all (K1).** Also: **`L-V4-GDT-GD2` is UNOWNED by any specialist** — no agent in `.claude/agents/` has the γδ-T arm in scope, which is a coverage gap in the *team structure*, not in the evidence. |
+| **BLOCKED, not zero** | surface pMHC-I and the immunopeptidome (`NOT RUN`, not runnable in silico); NK cytotoxicity against any CIC-DUX4 line (**no such assay exists in any source read**); every dependency question on this branch (`n = 0` CRISPR). |
+
+### The alkylator question
+
+> **LEAVE UNTOUCHED — and more than that, the alkylator response may be V4's best opening, which is the
+> one place in this document where chemotherapy and immunotherapy point the same way.**
+
+Nothing in V4 is a documented PK/PD hazard to VDC/IE. The positive reading comes from ADR-0021
+(`chemosensitivity-ddr-cellstate-layer.md`): **the post-chemotherapy MRD window is the best immunological
+moment, and it closes — NK first.** That is mechanistically coherent with Sim 43's result (the activating
+ligands NK needs are present on this branch) and with the phenotype's documented alkylator responsiveness
+(>95% necrosis; complete radiographic resolution of relapsed lung nodules after four cycles of
+ifosfamide): a tumour that is debulked and immunogenically stressed is the condition under which a
+ligand-density-driven NK route has the most to work with.
+
+**Three hard limits on that reading, and they are not small.**
+1. **Response is confounded with setting** — ADR-0021 says so explicitly. First-line necrosis and
+   relapsed-nodule response are different settings and must not be pooled into one "chemosensitivity."
+2. **The window argument is about timing, and timing for an individual is out of scope** (`SCOPE.md`
+   boundary 4). The in-scope claim is the **general mechanistic** one: that the MRD state is when
+   effector-to-target ratios are most favourable and when NK-relevant stress ligands are most induced.
+   **Nothing here is a sequencing or timing recommendation for anybody.**
+3. **It does not reach the reservoir.** `CASE-BASELINE.md` §4: the relapse-seeding compartment is a
+   **slow-cycling, GPX4-dependent, drug-tolerant persister reservoir**, and **Sim 43's lines are all
+   CD99-high bulk.** Whether the activating ligands Sim 43 found on bulk lines are also present on the
+   CD44-high reservoir is **UNEXAMINED**, and it is the single most important thing this document cannot
+   answer.
+
+---
+
+## 5. mRNA-vaccine research (supplementary team, named in this comparison as a fifth section)
+
+> ⚠ **First, a structural note that is not pedantry.** `mrna-vaccine-research` is a **supplementary
+> research team, not a fifth attack vector** (golden rule 8). It is included here because the comparison
+> asks for it by name, and because it carries a dependency two V4 routes rest on. **Nothing below should
+> be read as promoting it to a vector.**
+
+### What it actually proposes, in this subtype
+
+The team's question is narrow and auditable: **whether BNT162b2 mRNA COVID-19 vaccination has documented
+or plausible effects on factors relevant to small round-cell sarcoma development or progression** —
+immune/inflammatory state and any genomic-risk claim — producing a research brief that `v2-lead`,
+`v4-lead` and the orchestrator consume. **"No relevant effect" is an explicitly valid and complete
+output** for it, which is unusual and correct for a team whose job is partly to rule something out.
+
+### Relation to the goal
+
+> **UNEXAMINED — it has no relation call, because it has never had a pass in Era B.**
+>
+> **It is NOT ranked, NOT ranked as weak, and NOT assigned one of the four calls.** Assigning it
+> "ADJACENT" would be exactly the error ADR-0026 and the night-15 UNEXAMINED rule forbid: an unexamined
+> thing placed on a scale reads as a measured low score.
+
+### Best-supported finding
+
+**There is none, and that is the honest entry.** `mrna-vaccine-summary-v2.md` exists as an **Era-A**
+artifact; **three subsequent runs left the team undispatched.** Its §7 (relevance to V4) is the part two
+V4 routes depend on, and it has not been re-examined under Era-B framing.
+
+⚠ **A correction this document is making, and it is a real one.** `findings-ranking.md` §D still carries
+an **Era-A** row describing the mRNA result as *a null finding for this patient's current biology.* That
+phrasing is **wrong twice over**:
+
+1. **It is person-directed** — *this patient's current biology* — which crosses `SCOPE.md` boundary 1.
+   This is the same residue class `L-V2-PERSON-DIRECTED-WARNED` found across all six Era-A V2 files at
+   confidence **1.00**, and night 15's eight-file sweep did not catch it either.
+2. **It conflates UNEXAMINED with NULL.** A team that has not been dispatched in Era B has not returned
+   a null finding; it has returned nothing. **"No relevant effect" is a valid output only when the team
+   has actually run** — and the Era-A artifact's framing assumed canonical CIC-DUX4 biology, which
+   `CASE-BASELINE.md` §5 supersedes.
+
+**This is recorded as a finding of this comparison and flagged for correction in `findings-ranking.md`,
+not corrected silently** (ADR-0025: corrections are made in place and recorded, and a superseded claim is
+retracted in place rather than quietly edited). The row should read **UNEXAMINED**, not null.
+
+### Strongest objection, from the catalog's own record
+
+The objection is not to the team's conclusion — there is no Era-B conclusion to object to. It is to the
+**architecture**: `scripts/dispatch.py` gates **Wave 2** (`v2-lead`, `v4-lead`) on *this run's mRNA
+summary exists.* So a standing gate in the run sequence depends on a team that **has not run in three
+runs**, and the gate has been satisfied by an Era-A artifact whose case framing is superseded. That is a
+process defect, and it is why **CLIN-10 (mutanome vaccine) carries dependency C-1 as UNEXAMINED.**
+
+### Coverage — stated honestly and separately
+
+| | |
+|---|---|
+| **Nights/runs it has been a lane** | **ZERO in Era B.** One Era-A artifact (`mrna-vaccine-summary-v2.md`); **three runs undispatched.** |
+| **UNEXAMINED** | **all of it**, under Era-B framing. |
+| **UNSUPPORTED** | **nothing** — no Era-B claim has been tested and failed. |
+| **BLOCKED** | nothing is blocked. **This is the one of the five that is cheap to examine and simply has not been** — unlike V2's ferroptosis readout or V4's immunopeptidome, there is no named resource block standing in the way. |
+
+### The alkylator question
+
+> **UNEXAMINED.** No V2- or V4-relevant inflammatory-state interaction with VDC/IE has been assessed for
+> this team in Era B. The *a priori* expectation is **leave untouched** — a vaccine-induced inflammatory
+> state is not a documented PK/PD modifier of the five backbone agents — but **expectation is not
+> examination**, and this document will not record one as the other.
