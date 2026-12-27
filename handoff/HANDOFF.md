@@ -302,6 +302,12 @@ night 17.
 6. **`v4-lead.md` and `mrna-vaccine-lead.md` have never been audited** against ADR-0029/0031/0032 (§1).
 7. **`mrna-vaccine-lead` has now gone THREE runs undispatched** and every mRNA axis is `UNEXAMINED`.
    **Say so rather than letting the blank accumulate.**
+8. **Small but real: ten table rows in two Tier-1/2 files carry stray `|` characters and therefore render
+   as mangled rows on GitHub.** Found by a column-count check tonight, **recorded and not fixed**
+   (ADR-0025 — and they are earlier nights' rows, not this night's). `findings-ranking.md` lines **166,
+   183, 214, 244, 290, 312, 381**; `leads-register.md` lines **152, 177, 194**. A content-preserving
+   escape of the stray pipes is a five-minute job for a daytime session. **Tonight's own rows pass the
+   check.**
 
 ### 11. ⚠ Do NOT do these
 
