@@ -1,0 +1,6 @@
+ULBP1 ULBP2 ULBP3 MICA MICB PVR NECTIN2 CD276 B7-H3 STEAP1 IL1RAP ENPP1
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 NLRC5 PSMB9 CIITA
+ETV4 ETV5 DUSP6 SPRY4 CCND2 ACTB GAPDH TUBB RPL13A PPIA
+CIC-DUX4 sarcoma, Ewing sarcoma, EWSR1-NFATc2 sarcoma, small round cell sarcoma, rhabdomyosarcoma
+NKG2D DNAM-1 TIGIT NKG2A natural killer cell
+ifosfamide cyclophosphamide etoposide vincristine doxorubicin tazemetostat iP300w

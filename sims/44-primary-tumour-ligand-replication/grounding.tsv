@@ -1,0 +1,38 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	sarcoma	0.925	188	195
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.959	197	210
+disease_detection_superclinical	DISEASE	sarcoma	0.936	225	232
+disease_detection_superclinical	DISEASE	sarcoma	0.496	251	258
+disease_detection_superclinical	DISEASE	rhabdomyosarcoma	0.957	260	276
+oncology_detection_superclinical	Gene_or_gene_product	ULBP1 ULBP2 ULBP3	0.937	0	17
+oncology_detection_superclinical	Organism	MICA MICB	0.748	18	27
+oncology_detection_superclinical	Gene_or_gene_product	PVR NECTIN2 CD276 B7	0.840	28	48
+oncology_detection_superclinical	Gene_or_gene_product	H3 STEAP1 IL1RAP ENPP1
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 NLRC5 PSMB9	0.910	49	116
+oncology_detection_superclinical	Organism	CIITA
+ETV4 ETV5	0.803	117	132
+oncology_detection_superclinical	Gene_or_gene_product	DUSP6	0.420	133	138
+oncology_detection_superclinical	Organism	6	0.777	137	138
+oncology_detection_superclinical	Gene_or_gene_product	SPRY4 CCND2 ACTB GAPDH TUBB RPL13A	0.928	139	173
+oncology_detection_superclinical	Organism	PPIA	0.322	174	178
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.461	179	195
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.894	197	210
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.943	212	217
+oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.943	218	224
+oncology_detection_superclinical	Cancer	sarcoma	0.285	225	232
+oncology_detection_superclinical	Cancer	small round cell sarcoma	0.917	234	258
+oncology_detection_superclinical	Cancer	rhabdomyosarcoma	0.920	260	276
+oncology_detection_superclinical	Gene_or_gene_product	NKG2D DNAM-1	0.941	277	289
+oncology_detection_superclinical	Organism	TIGIT	0.294	290	295
+oncology_detection_superclinical	Gene_or_gene_product	NKG2A	0.869	296	301
+oncology_detection_superclinical	Cell	natural killer cell	0.935	302	321
+oncology_detection_superclinical	Simple_chemical	ifosfamide cyclophosphamide etoposide vincristine doxorubicin tazemetostat iP300w	0.760	322	403
+anatomy_detection_electramed	Anatomy	RPL13A PPIA
+CIC-DUX4 sarcoma	0.769	167	195
+anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.960	197	210
+anatomy_detection_electramed	Anatomy	EWSR1-NFATc2 sarcoma	0.820	212	232
+anatomy_detection_electramed	Anatomy	small round cell sarcoma	0.913	234	258
+anatomy_detection_electramed	Anatomy	rhabdomyosarcoma
+NKG2D DNAM-1	0.779	260	289
+anatomy_detection_electramed	Anatomy	NKG2A natural killer cell	0.715	296	321
+anatomy_detection_electramed	Anatomy	iP300w	0.655	397	403

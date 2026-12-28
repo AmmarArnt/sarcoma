@@ -1,0 +1,42 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	BNT162b2	0.383	0	8
+oncology_detection_superclinical	Organism	2	0.407	7	8
+oncology_detection_superclinical	Organism	SARS-CoV-2	0.932	34	44
+oncology_detection_superclinical	Gene_or_gene_product	spike	0.919	45	50
+oncology_detection_superclinical	Simple_chemical	N1	0.959	64	66
+oncology_detection_superclinical	Simple_chemical	methylpseudouridine	0.968	67	86
+oncology_detection_superclinical	Gene_or_gene_product	LINE-1 ORF1p	0.758	128	140
+oncology_detection_superclinical	Gene_or_gene_product	ORF2p	0.927	145	150
+oncology_detection_superclinical	Gene_or_gene_product	transcriptase	0.436	159	172
+oncology_detection_superclinical	Cell	Huh7 cells	0.970	190	200
+oncology_detection_superclinical	Gene_or_gene_product	gamma-H2AX	0.953	202	212
+oncology_detection_superclinical	Cellular_component	DNA double-strand	0.571	219	236
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.895	245	261
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.945	266	279
+oncology_detection_superclinical	Cancer	tumor	0.958	290	295
+oncology_detection_superclinical	Gene_or_gene_product	STAG2	0.940	315	320
+oncology_detection_superclinical	Gene_or_gene_product	TP53	0.938	322	326
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.935	328	332
+oncology_detection_superclinical	Gene_or_gene_product	ARID1A	0.939	334	340
+oncology_detection_superclinical	Gene_or_gene_product	CDKN2A	0.943	342	348
+oncology_detection_superclinical	Simple_chemical	Doxorubicin	0.958	374	385
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.957	387	397
+oncology_detection_superclinical	Simple_chemical	vincristine	0.961	399	410
+oncology_detection_superclinical	Simple_chemical	etoposide	0.961	412	421
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.922	426	442
+oncology_detection_superclinical	Gene_or_gene_product	Interferon alpha	0.937	469	485
+oncology_detection_superclinical	Gene_or_gene_product	p53	0.936	487	490
+oncology_detection_superclinical	Gene_or_gene_product	MDM2	0.934	492	496
+oncology_detection_superclinical	Gene_or_gene_product	PD-L1	0.947	498	503
+oncology_detection_superclinical	Simple_chemical	nivolumab	0.953	508	517
+disease_detection_superclinical	DISEASE	sarcoma	0.934	254	261
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.951	266	279
+disease_detection_superclinical	DISEASE	tumor	0.924	290	295
+pharma_detection_superclinical	CHEM	N1-methylpseudouridine	0.954	64	86
+pharma_detection_superclinical	CHEM	Doxorubicin	0.937	374	385
+pharma_detection_superclinical	CHEM	ifosfamide	0.946	387	397
+pharma_detection_superclinical	CHEM	vincristine	0.937	399	410
+pharma_detection_superclinical	CHEM	etoposide	0.937	412	421
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.942	426	442
+pharma_detection_superclinical	CHEM	Interferon	0.580	469	479
+pharma_detection_superclinical	CHEM	nivolumab	0.936	508	517

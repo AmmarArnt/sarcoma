@@ -130,6 +130,55 @@ dependency, not a resolved one**, and the V4 summary says so in those words.
 
 ---
 
+## The FOURTH axis — BLUNT / PROTECT / UNTOUCHED (added 2026-12-28, night 17, on the owner's instruction)
+
+> **This is an axis of this register, not a footnote, and it is required on every lead advanced from
+> night 17 onward.** The owner set it on 2026-12-27 and chose it as a **lens applied to all five vectors**
+> rather than as a lane pinned to one, so it applies to V1, V2, V3, V4 and the mRNA team alike.
+
+**What it asks.** `CASE-BASELINE.md` §2 records two facts, not one: **>95% necrosis to first-line VDC/IE**
+and a **complete radiographic response of relapsed lung nodules to four cycles of ifosfamide**. That
+alkylator responsiveness is **atypical for canonical CIC-DUX4**, which is repair-proficient on the one
+available molecular series (POLE upregulation, **PMID 40542203**, n = 39, pathway-expression evidence and
+not a functional DDR assay). It is the single best-evidenced *functional* property of this phenotype — a
+deep response twice over is an assay result, not an inference. **So any intervention that would degrade it
+is trading the one thing that demonstrably works for something that might.**
+
+| Call | Meaning | How it is reported |
+|---|---|---|
+| **BLUNT** | the intervention would plausibly **reduce** alkylator efficacy — by lowering exposure (PK), by protecting the target compartment (PD), or by removing the damage signal the response runs on | **as a HAZARD, however good its own mechanism looks.** A blunting lead is not ranked on its mechanism and then footnoted; the hazard is the headline |
+| **PROTECT** | the intervention would plausibly **preserve or amplify** the response | stated with the mechanism, and with whether it is measured or inferred |
+| **UNTOUCHED** | no documented PK/PD interaction with the five backbone agents (vincristine, doxorubicin, cyclophosphamide, ifosfamide, etoposide) | the common and unexciting answer, and it must still be *stated* rather than assumed |
+| **UNEXAMINED** | nobody has assessed it | **not a fourth value of the axis — a coverage state.** `UNEXAMINED` ≠ `UNTOUCHED`, exactly as `UNEXAMINED` ≠ `UNSUPPORTED` (§ above). An *a priori* expectation of "untouched" is **not** an examination and may not be recorded as one |
+
+**Three boundaries that are not negotiable** (`SCOPE.md`, ADR-0028). This axis is about a **disease
+phenotype and a regimen class**, never a person. It carries **no sequencing, timing, start/stop or
+substitution implication for anybody** — a mechanism-level statement that a compound class lowers
+oxazaphosphorine exposure is in scope; applying it to an actual medication list is not, and belongs with a
+treating oncologist and hospital pharmacist. And a **documented harm signal is evidence**, so a BLUNT call
+with human PK behind it outranks a PROTECT call built on mechanism.
+
+### The axis as it stands — every lead where it has been called
+
+| Lead / finding | Call | Basis, and whether it is measured or inferred |
+|---|---|---|
+| **`L-V1-POLYPHENOL-EXPOSURE-DROP`** | **BLUNT — and it is the clearest documented blunting hazard in the catalog** | `Clinical-Trial`, **0.85**. Human PK: green tea extract **halved pazopanib exposure**, AUC GMR **0.53** (**PMID 43009441**); mechanism = intestinal **OATP1A2/OATP2B1** uptake inhibition. ⚠ **0.20 only that it transfers to the IV backbone** — four of the five backbone agents are given IV, which bounds an absorption-sited mechanism. ⚠ **But V2 failed one leg of that bound against itself: oral etoposide IS used in relapsed Ewing sarcoma (PMID 39713774).** This is the owner's named exemplar of the axis, and note where it sits — **in V1, not in the repair lane** |
+| **`L-V2-GPX4-ANTIOXIDANT-INVERSION`** | **BLUNT (durability direction)** | **0.60** mechanism / **0.15** exposure. A lipophilic antioxidant would **protect the GPX4-dependent persister reservoir** — i.e. it does not blunt the *acute* response, it blunts the *durability* of it. The two are different quantities and are reported separately |
+| **V2's antioxidant class generally (ATBC/CARET, SELECT)** | **BLUNT** | The harm direction is the only place in V2 with **large RCTs** behind it. ⚠ **And the citation underpinning the mouse half was misattributed across five lines in three files every agent loads** — Sayin 2014 is **PMID 24477002, LUNG CANCER PROGRESSION**; the melanoma-metastasis paper is **Le Gal 2015, PMID 26446958**. Two real papers conflated into one, **on a harm signal the V2 lead is required to address** |
+| **`L-V2-OMEGA3-RESERVOIR`** | **PROTECT (durability direction)** | **0.35**, one cell-line publication, three legs. Omega-3 membrane enrichment **sensitising** the reservoir to ferroptosis. ⚠ Its test is **BLOCKED in four named resources and unsearched in six** (Sim 42: 0 of 7 ferroptosis agents in GDSC2 8.5 from 286 enumerated) |
+| **V3's epigenetic track (EZH2i, p300/CBPi, BETi, differentiation)** | **UNTOUCHED, with one PROTECT exception** | No documented PK/PD hazard to VDC/IE. The exception runs through **PRC2/EZH2 → SLFN11**: PRC2 *silences* SLFN11, so EZH2i would be expected to *raise* it, pointing **with** the alkylators. **Two reasons not to bank it:** it is `[no direct citation for SLFN11 modulation in CIC-DUX4; mechanism inferred from the PRC2→SLFN11 literature and the §4 cell-state posterior]`, and **ADR-0021 is explicit that SLFN11 IHC and BH3 profiling carry ≈ 0 EVSI here because the clinical course already bought that information** — simultaneously a reason the prediction is plausible and a reason that measuring it would change nothing |
+| **V1's CDK4/6i line** | **UNTOUCHED mechanically; V1's PK hazard persists alongside it** | CDK4/6 inhibition carries no documented alkylator interaction, but it **acts on the cycling bulk, not the persister reservoir** (ADR-0021) — i.e. it is aimed at the compartment chemotherapy has already cleared twice |
+| **All of V4 (checkpoint, NK, ADCC, IL-15, vaccine, OV, microbiome)** | **UNTOUCHED — and arguably the one place where chemotherapy and immunotherapy point the same way** | Nothing in V4 is a documented PK/PD hazard. The positive reading is ADR-0021's: **the post-chemotherapy MRD state is the most favourable immunological condition and it closes, NK first.** ⚠ **Three hard limits:** response is **confounded with setting** (first-line necrosis and relapsed-nodule response must not be pooled); **the window argument is about timing and timing for an individual is out of scope**, so only the general mechanistic claim is in scope; and **it does not reach the reservoir** |
+| **WEE1 inhibition + ifosfamide** (the catalog's best-evidenced combination) | **PROTECT — by construction; it is a chemo-SENSITISATION pair** | `Preclinical-Cell`, Medium-High, Sims 2 + 3. It raises the potency of an alkylator the phenotype already responds to. ⚠ **Which is a DIFFERENT GOAL from "find an immunotherapy for this subtype"** and must not be allowed to crowd out the immune routes. ⚠ **Its CRISPR leg is an Ewing-proxy P1 number** (27 Ewing lines in the DepMap 24Q4 CRISPR matrix; `n = 0` CIC-DUX4) — a provenance label, **not a challenge to the result**. ⚠ It also acts on the **bulk**, not the reservoir |
+| **`mrna-vaccine-research`** | **UNEXAMINED → see §T (night 17 is its first Era-B pass)** | `vector-comparison.md` §5 recorded the *a priori* expectation as "leave untouched" and **explicitly refused to record an expectation as an examination.** The axis the examination must cover: inflammation-driven **CYP3A4/CYP2B6 downregulation** is a real documented phenomenon, and **cyclophosphamide and ifosfamide are both CYP-activated prodrugs** — so a vaccine-induced inflammatory state is not *a priori* irrelevant to this backbone, which is precisely why an expectation was not enough |
+
+**Maintenance rule for this axis.** Any new row added to this register from night 17 onward **carries a
+call in this table or is marked `UNEXAMINED` in it.** A row advanced without one is incomplete, and a
+`BLUNT` row that is ranked on its mechanism with the hazard in a footnote is a defect of the same class as
+quoting a CRISPR number without naming its assay.
+
+---
+
 ## Top picks by criterion (the honest summary)
 
 | If you care about… | The most promising finding | Why |
@@ -140,6 +189,7 @@ dependency, not a resolved one**, and the V4 summary says so in those words.
 | **Best-evidenced / most corrective** | **EZH2 is *not* a survival dependency** (Sim 2, real DepMap CRISPR) | Real data overturning an assumption → reposition EZH2i as MHC-I priming, not cytotoxic. |
 | **Most important correction to the catalog itself** | **The ~30% CIC response rate is not in its source, and the D4 driver lean does not survive without it** (night 1 verification → Sim 13) | Two numbers retracted, the headline driver posterior superseded, and a 2×2 showing most of the shift came from **removing false precision** rather than from new data. `era-b-correction-record-2026-12.md`. |
 | **Most important constraint on this register's own methods** | **The DepMap "round-cell" cohort is 24 Ewing + 3 CIC-DUX4 pooled, and the two branches do not agree** (night 9, Sim 27 `K-27-H1` → **`ADR-0029`**) | **7/7** lane-claimed round-cell-elevated genes place all three CIC-DUX4 lines below the Ewing median while **0/5** housekeeping controls do. Every unsplit expression row in groups A–J is therefore an **EWING / P1** claim, not a round-cell-family one. Rows are not retro-edited; the rule applies from here. |
+| **Most important constraint added to this register's methods tonight** | **A cohort's ROWS are not its independent UNITS — and the comparator branch is worse than the branch we doubt** (night 17 → **`ADR-0033`**) | The CIC-DUX4 branch is **3 lines but 2 PATIENTS** (`ACH-002795`/`ACH-002796` share `PatientID` `PT-5JIQX7`, both Female/29Y, two xenograft passages of one case), so every "3 of 3" in Sims 29, 32, 34, 36, 40, 41, 43 and 44 is **"2 of 2 patients"** — and because the third line is the contested `TE441T`, **every "survives dropping the contested line" verdict is really "survives reducing to a single patient."** ⚠ **The candidate ADR missed the other half: of 51 Ewing-labelled lines there are 45 patients, and `PT-IAac7b` contributes FIVE rows — `A673` plus four ENGINEERED ISOGENIC DERIVATIVES of it.** `A673` is the line `L-V34-HLAB`'s first night rests on. **Verified independently from `Model.csv` this session, sha256 `b7a0c138…dbdcfa`, a sixth recomputation.** ⚠ **NOT computed and named as such: whether those multi-line patients sit inside the 24-line expression or 27-line CRISPR cohorts** — neither matrix was re-downloaded, so it is **not** established either way. A provenance rule; **no result is challenged and no artifact is retrofitted.** |
 | **Most reliable way to state an ABSENCE in a registry** | **Answer from the POSITIVE side, with a declared saturation rule — never from a negative response** (night 14, Sim 38 Part A) | The identical `A673 × CRISPR Knockout` request returned **both `HTTP 200 []` and `HTTP 504` in one session**, so no negative response could settle it. A **saturated** census of the whole CRISPR-KO universe (8,800 signatures, 19 cell lines, declared stopping rule, adequacy gate 10/10 in the same run) could. **Under ADR-0026 an empty body from an endpoint that intermittently 504s on that query is not a verified zero.** |
 | **Most convergent therapeutic target** | **WEE1 + ifosfamide** (Sims 2+3) / **CDK4** / **IGF1R** | Multiple orthogonal methods; WEE1 intersects the chemo backbone the patient is on. |
 | **Most promising *novel* target (fusion-confirmed)** | **MCL1 dependency** ("re-arm the DUX4 death program") | Verified dependency (Nat Commun 2025); but driver-contingent (Sim 8) — hold for the unconfirmed patient. **2026-12-19: less dead than it was** — D1 rose, so MCL1's drop-out rate fell 99.1% → 91.3% (Sim 13). Still held, and still cardio-gated by prior anthracycline. |
@@ -202,7 +252,16 @@ dependency, not a resolved one**, and the V4 summary says so in those words.
 > treating oncologist and hospital pharmacist.** The row *"mRNA COVID-19 vaccination is a null finding for
 > this patient's current biology"* is **doubly wrong now**: it is person-directed **and** `mrna-vaccine-lead`
 > has gone **three runs undispatched**, so every mRNA axis is `UNEXAMINED` — **which is not the same state
-> as "null"**. **This is a warning, not a rewrite** (ADR-0025).
+> as "null"**. ~~**This is a warning, not a rewrite** (ADR-0025).~~
+>
+> **⚠ UPDATE 2026-12-28 (night 17): that one row is no longer a warning — it has been RETRACTED IN PLACE
+> and replaced, on the owner's instruction to fix the breach rather than record it a third time.** See the
+> `UNEXAMINED` row below, which preserves the original wording so a reader who quoted it can find it. **The
+> other person-directed phrasings named in this banner are still WARNED and NOT rewritten** — the owner's
+> standing instruction on Era-A files is to warn, not to strike, and not to reproduce. The distinction is
+> deliberate: the mRNA row crossed the boundary **and** mis-stated a coverage state as a result, which made
+> it actively misleading about what the project knows; the others are Era-A wording about findings that are
+> correctly tiered.
 
 | Finding | Source | Evidence tier | Confidence | Feasibility | Note |
 |---|---|---|---|---|---|
@@ -210,7 +269,7 @@ dependency, not a resolved one**, and the V4 summary says so in those words.
 | **Dietary concentration mismatch; broccoli *juicing* destroys myrosinase → near-zero sulforaphane** | protocol #6 | Preclinical-Cell | **High** | **F1** | Most dietary mechanisms operate 10–500× above achievable plasma levels. |
 | **Omega-3 EPA/DHA is the best cross-vector dietary compound — and it's absent from the regimen** | protocol #7 | Dietary-Observational + Mechanistic | **Medium** | **F1** | Lowest chemo-interaction risk; addresses post-WLI lung inflammation. |
 | **Antioxidant-vs-ROS-chemo & antioxidant-vs-metastasis conflicts are genuine and unresolved** | protocol #9; antioxidant brief | Preclinical-Animal | **Medium** | **F1** (caution item) | High-dose antioxidants during ROS-chemo / with residual disease → caution. |
-| **mRNA COVID-19 vaccination is a null finding for this patient's current biology** | protocol #8; `mrna-vaccine-research/` | Clinical-observational | **Medium** | N/A | Carry-forward: anti-PEG could blunt a *future* LNP-mRNA cancer vaccine. |
+| **⚠ RETRACTED IN PLACE 2026-12-28 (night 17) — the `SCOPE.md` breach is FIXED, not re-recorded.** The row previously read: ~~*"mRNA COVID-19 vaccination is a null finding for this patient's current biology"*~~. **It is replaced by: the mRNA-vaccine team's relevance to this PHENOTYPE is `UNEXAMINED` in Era B.** Two independent defects, both now corrected rather than warned about: **(1) person-directed** — *"this patient's current biology"* crosses `SCOPE.md` boundary 1 (ADR-0028), and the unit of analysis is a disease phenotype, not a person; **(2) UNEXAMINED ≠ NULL** — `mrna-vaccine-lead` had gone **four runs undispatched**, and a team that has not run has not returned a null finding, it has returned nothing. The original wording is preserved above so a reader who quoted it can find it (ADR-0025). | protocol #8 (**Era A**); `mrna-vaccine-research/mrna-vaccine-summary-v2.md` (Era A, never audited until night 17) | **NONE — `UNEXAMINED` is a coverage state, not an evidence tier.** The Era-A artifact's own tier does not transfer, because its case framing assumed canonical CIC-DUX4 biology (`CASE-BASELINE.md` §5) | **N/A — no confidence is assignable to an unexamined axis, and assigning one would read as a measured low score** | **N/A — and explicitly NOT `F1`.** Nothing here is actionable by anyone | **Night 17 dispatched this team for its FIRST Era-B pass** — see §T. Carry-forward that survives as a *mechanism* claim about the phenotype class and not about any person: **pre-existing anti-PEG / anti-LNP platform immunity is a feasibility constraint on any FUTURE LNP-delivered therapeutic mRNA vaccine**, which is `CLIN-10`'s dependency `C-1`. **Nothing in this row is advice about vaccination for anybody.** |
 | **V2 (compiler-protection) is the least applicable vector to the current disease** | protocol #10 | Mechanistic | **Medium** | N/A | The relapsed lesion already carries the driver. |
 | **MCL1's cardiotoxicity stacks on this patient's prior anthracycline (doxorubicin)** — class-wide cardiac signal (ABBV-467 troponin in 4/8 pts; AZD5991 cardiac-arrest AE-death; BRD-810 = next-gen optimised-clearance) | `evidence-refresh-2026-06.md` §D; **ABBV-467 PMID 37880389 ✅, AZD5991 PMID 39167622/PMC11528199 ✅, BRD-810 PMID 39179926 ✅** (verified 2026-06-25) | Clinical (class safety) | **Medium** | **F3–F4 cardio-gated** for THIS patient `[re-verify]` | Patient-conditioned down-weight the generic MCL1 row misses; an oncologist owns any cardiac-risk judgement. |
 | **[Forward] CIC-DUX4 may nucleate a p300/CBP-dependent transcriptional condensate via the junction-invariant DUX4 C-term IDR — *heterotypic*, not prion-like** | Sim 9 (`09-condensate-llps/`); FH-9.1 (executed 2026-06-25) | **Theoretical** (no DUX4/CIC-DUX4 LLPS study exists) | **Low** (forward lane; not scored) | N/A — falsifier = p300/CBPi (A-485/inobrodib) condensate-dissolution test | Novel + fusion-agnostic (covers the ~5%) + anchored to an already-druggable node. **Sim 9 now executed:** 3 predictor families (localcider + metapredict + PLAAC) converge — DUX4 C-term is a disordered **acidic activation domain, NOT a FET-type prion-like LCD** (PLAAC PRDscore 0 vs EWSR1 77.6 / FUS 113.7). Refutes the naive EWSR1-analogy homotypic model; **redirects the mechanism onto p300/CBP coactivator-condensate partitioning** — same node as the §B refresh delta. |

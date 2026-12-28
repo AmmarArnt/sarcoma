@@ -106,6 +106,21 @@ This lens is **qualitative** and fusion-agnostic. It is recorded as a standing V
   **`ACTIVE_NOT_RECRUITING` carries no negative biology about PVR/CD155** (ADR-0013: not R1, not R2 — it is
   unclassified on this evidence; a trial that has finished enrolling is the normal course of a phase 1).
   **The hypothesis in §B5 and the forward hypothesis below stand on their mechanism, not on this status.**
+  ⚠ **RE-VERIFIED AGAIN, LIVE, 2026-12-28 (night 17), ClinicalTrials.gov v2 API: still
+  `ACTIVE_NOT_RECRUITING`, `lastUpdatePostDate` 2026-04-30 (ACTUAL), brief title *"A Study of NTX-1088, a
+  Monoclonal Antibody Targeting the Poliovirus Receptor (PVR, CD155)"*. Unchanged across three
+  verifications and two nights. Still perishable — re-verify before any reliance.**
+  ⚠ **AND A CORRECTION TO ANOTHER FILE, RECORDED HERE BECAUSE THIS IS THE FILE IT IS ABOUT
+  (ADR-0025).** `simulation-output/vector-comparison.md` §4 (CLIN-8 row) and §9 item 8 state that
+  *"`immune-watchdog-expansion.md` is STALE and still says 'recruiting'"* and that the comparison
+  *"flagged it and did not edit it."* **That claim is false as of the moment it was written.** This file
+  was corrected in **night 15's PR (#61, commit `8088ece`)**, which landed on `main` **before** the
+  cross-vector comparison was merged (#63, `d0d6842`). The comparison therefore flagged a defect that had
+  already been fixed, in a file it had read. **Nothing in the comparison's substantive argument depends on
+  it** — its CLIN-8 reading of `ACTIVE_NOT_RECRUITING` is correct and matches this file. The defect is in
+  the *provenance claim about another file's state*, which is the same class of error as quoting a number
+  without its assay: **a statement about the repository asserted without checking the repository.**
+  Corrected in `vector-comparison.md` in place on night 17; recorded, not silently edited.
 
 ---
 

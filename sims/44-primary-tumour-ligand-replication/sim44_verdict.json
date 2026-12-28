@@ -1,0 +1,73 @@
+{
+  "sim": 44,
+  "night": 17,
+  "date": "2026-12-28",
+  "floor": 2.1546,
+  "floor_percentile": 10.0,
+  "estimator": "median/median, arithmetic difference of medians, native log2 array intensity, NO pseudocount, NO fold change",
+  "assay": "GSE60740 / GPL17811 expression profiling BY ARRAY",
+  "cohorts": {
+    "CIC_primary": 14,
+    "NFATc2_primary": 7,
+    "cellline": 10
+  },
+  "ib120_kd_n": 4,
+  "ib120_ev_n": 2,
+  "K-44-A0": {
+    "coverage": {
+      "ULBP1": true,
+      "ULBP2": true,
+      "ULBP3": true,
+      "MICA": false,
+      "MICB": true,
+      "PVR": true,
+      "NECTIN2": true,
+      "CD276": true,
+      "STEAP1": true,
+      "IL1RAP": true,
+      "ENPP1": true,
+      "HLA-A": true,
+      "HLA-B": true,
+      "HLA-C": true,
+      "B2M": true,
+      "TAP1": true,
+      "NLRC5": true,
+      "PSMB9": true,
+      "HLA-E": true
+    },
+    "missing": [
+      "MICA"
+    ],
+    "groups_ok": true,
+    "housekeeping_movers": 1,
+    "housekeeping_ok": true,
+    "reproduction_hits": 8,
+    "reproduction_total": 8,
+    "reproduction_ok": true,
+    "floor": 2.1546,
+    "verdict": "PASS"
+  },
+  "K-44-A1": {
+    "fires": false,
+    "panel_median": 3.2189,
+    "floor": 2.1546,
+    "below_floor": [],
+    "n_measurable": 6
+  },
+  "K-44-B1": {
+    "fires": false
+  },
+  "K-44-D0": {
+    "passes": true,
+    "n_down": 4
+  },
+  "K-44-D1": {
+    "evaluated": true,
+    "move_bar": 1.0,
+    "movers": [
+      "ULBP2",
+      "TAP1",
+      "NLRC5"
+    ]
+  }
+}
