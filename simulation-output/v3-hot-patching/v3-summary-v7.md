@@ -643,5 +643,78 @@ closed** (§5 is where that was done).
 
 ---
 
-*(Sections 8–9 — ranked candidates with track separation, and proposed register rows — are written as the
-specialist files land.)*
+## 8. Proposed register rows
+
+> **PROPOSED ONLY. This lane does NOT write `leads-register.md` or `findings-ranking.md`** — the
+> orchestrator does, so the two lanes cannot collide in one file. Confidence is calibrated to **the
+> computation or the reading**, never to the biology, and **never promotes an evidence tier.**
+
+### 8.1 The one that matters most — an EXISTING row that Sim 44 Arm D RE-OPENS
+
+**`L-D1-LOADING-SPLIT` — proposed 0.40, UP from 0.20.** This is the finding this lane most wants on the
+record, and it is a reconciliation rather than a new claim. ⚠ **`sims/44-primary-tumour-ligand-replication/RESULTS.md`
+does NOT make this connection** — it records the dissociation and names saturation as the unexcluded
+explanation, but it does **not** relate Arm D to `L-D1-LOADING-SPLIT` or to night 14's HEK293T
+immunoproteasome bound. **The bridge below is this lane's reading, not a result Sim 44 asserts**, and should
+be weighed as such.
+
+Night 14 drove this row from 0.50 → 0.20 because `K-39-B1` fired in GSE295623/295624. **But night 14 wrote
+its own bound, verbatim: *"HEK293T DOES NOT EXPRESS THE IMMUNOPROTEASOME. `PSMB8` is ABSENT from both
+expression tables entirely; `PSMB9` control median is BELOW the declared floor… TONIGHT'S PANEL CONTAINS
+NEITHER OF THE TOP TWO. So the refutation covers `TAP1`/`TAP2`/`B2M`/`HLA-E` against the heavy chains and
+is SILENT ON THE IMMUNOPROTEASOME HALF."***
+
+**Sim 44 Arm D measures precisely what that bound said was out of reach**, in a system that does express the
+machinery: *PSMB9* reads **5.7531 in empty vector against a floor of 2.1546** and rises **+0.6167**; *TAP1*
+rises **+1.6170** against *HLA-B* **+0.0379**. **That is the separation night 14 looked for on *TAP1* and
+did not find — found here, in a CIC-DUX4-labelled line, under knockdown.**
+
+| | night 14 (GSE295623/4) | Sim 44 Arm D (GSE60740, `IB120`) |
+|---|---|---|
+| system | **HEK293T** — off-lineage, no immunoproteasome | **CIC-DUX4-labelled line** that expresses the machinery |
+| perturbation | **HA-CIC::DUX4 OVEREXPRESSION** (gain of function) | **CIC-DUX4 shRNA KNOCKDOWN** (loss of function) |
+| *PSMB8* / *PSMB9* | *PSMB8* absent; *PSMB9* below floor | *PSMB9* **5.7531, above floor** |
+| statistic | **within-decile percentile vs expression-matched controls** | **raw \|Δ\| > 1.0 on native log2 array intensity** |
+
+> ⚠ **And the reason the raise is capped at 0.40 and not higher — ADR-0030, applied against this lane's own
+> interest: the two nights did NOT compute the same quantity.** Night 14 used **within-decile percentile
+> ranks against expression-matched controls**; Arm D used **raw \|Δ\| on array intensity with no
+> expression-matching**. **A different statistic is a different quantity, not a contradiction.** Arm D
+> therefore **re-opens the QUESTION; it does not refute night 14's STATISTIC**, and `K-39-B1`'s fire is
+> **not retracted** (ADR-0025 §1).
+
+- **Tier:** `Preclinical-Cell`. **Confidence: 0.40**, up from 0.20. **Independence axis: data + method +
+  direction** (new series for this question; opposite perturbation direction; on-lineage vs HEK293T).
+- **Kill criterion:** compute Arm D's panels **as within-decile percentiles against expression-matched
+  controls**, i.e. **night 14's statistic on night 17's data.** **If the loading panel does not separate
+  from the heavy chains by the pre-registered margin under that statistic, the re-opening fails and the row
+  returns to 0.20.** *(This is the one computation that would settle it, and it is a different statistic on
+  cached data — not a second read of the same quantity.)*
+- **Alkylator call: UNTOUCHED.**
+
+### 8.2 Updates to existing rows
+
+| Proposed id | One-line statement | Tier | Conf. | Independence axis | Kill criterion | Alkylator |
+|---|---|---|---|---|---|---|
+| **`L-D1-MHCI-chromatin`** | On the CIC-DUX4 branch, class-I suppression is **transactivator-level, not chromatin-level** — and Sim 44 Arm D supplies a **contested** second instance in which *NLRC5* leads | `Mechanistic` | **0.60**, up from 0.55 — **a deliberately small raise, because a contested pair is not a corroboration** | **data + method + assumption** (new series, new line, direct shRNA vs small-molecule proxy) | **`K-N17-A`** (§6) — adequacy gate first: if the **ISG core** rises **and** the class-I module still fails to separate from expression-matched controls, **both layers are excluded** | **UNTOUCHED** |
+| **`L-V34-NLRC5`** | *NLRC5* is **low in this family — not lowest**; and whether it **leads** the module on driver removal is now **CONTESTED** | `Preclinical-Cell` / `Mechanistic` | **0.60, unchanged in value** — Arm D adds a leading-node observation **and** the §1.3(2) dissociation, which pull in opposite directions | **data** (first CIC-DUX4-line non-small-molecule perturbation) | **eleventh night with no *NLRC5* perturbation in a sarcoma model** — still the only move that would promote it | **UNTOUCHED** |
+
+### 8.3 New rows proposed
+
+| Proposed id | One-line statement | Tier | Conf. | Independence axis | Kill criterion | Alkylator |
+|---|---|---|---|---|---|---|
+| **`L-D1-NLRC5-LEAD-CONTESTED`** | Whether ***NLRC5* leads** the class-I module when CIC-DUX4 activity is removed is **CONTESTED between two arms**: `K-34-C1` fired (*NLRC5* the only faller, −0.488, **at or below its declared floor**) vs Sim 44 Arm D (*NLRC5* **+2.6050**, 3.6222 vs floor 2.1546, **leads the module**) | `Preclinical-Cell` | **0.35** that *NLRC5* is the mediating node. **0.60** that the transactivator *reading* survives the pair | **data + method + assumption** | a **third** arm in which *NLRC5* is measured **above floor** and does **not** lead. ⚠ **`K-34-C1` is NOT retracted** — different perturbation, different line, different assay unit | **UNTOUCHED** |
+| **`L-D1-MODULE-DISSOCIATION`** ⚠ **NEGATIVE-LEANING FOR V3's OWN BRIDGE** | Removing CIC-DUX4 activity raises the **transactivator and the machinery** (*NLRC5* +2.6050, *TAP1* +1.6170, *PSMB9* +0.6167) while the **class-I heavy chains do not follow** (*HLA-B* **+0.0379**, *HLA-C* +0.0636, *HLA-A* +0.5640, *B2M* +0.5175 — all sub-bar). **Whatever layer V3 pushes on, something downstream of *NLRC5* is not following** | `Preclinical-Cell` | **0.50 — deliberately set to MATCH Sim 44's own verdict rather than exceed it** (the sim scores this cell 0.50 with *"saturation is an unexcluded explanation"*, which **independently converges with explanation (a) in §1.3**, reached here from the absolute intensities before Sim 44's `RESULTS.md` was read). **0.00** that its cause is known | first night | **`K-N17-C`** (§1.3a) — if `IB120`'s **empty-vector** *HLA-B* sits **at or above** the 14 primary tumours' *HLA-B* median **in the same series and platform**, the dissociation is explained by **starting state** and this row becomes **uninformative rather than wrong** | **UNTOUCHED** |
+| **`L-V3-CONFLICT1-TRIARM`** | **`CONFLICT-1` quotes one of three arms.** EZH2 inhibition raises the inhibitory heavy chain (*HLA-B*), the **activating NKG2D ligands** (*ULBP1/2/3* — the variable PMID 18657862 found correlated with Ewing lysis) **and** the NKG2A brake (*HLA-E*) at once; **PMID 18657862 is a NULL in both directions and PMID 21191066 is a positive, so the two converge only on the half that is not about V3's perturbation**; and PMID 21191066's own **threshold model** means the net is not inferable from any one arm | `Mechanistic` | **0.65** on the disaggregation. **0.00 on the net sign.** ⚠ **Not a rescue — CLIN-9's demotion should STAND**, on the narrower basis *"the net is unmeasured"* | **method + direction** (the two primary sources re-read against the catalog's rendering of them; run as an attempt to answer a charge against this vector) | **`K-N17-D`** (§4.4) — wet-lab; **cannot be run in silico**, and re-reading GSE285015 is **the same two lines on the same night** | **UNTOUCHED** |
+| **`L-V3-P300-FEASIBILITY-CLOSED`** | As of **2026-12-28** there is **no open p300/CBP trial in any solid tumour** and **no sarcoma condition on any of the three registered p300/CBP studies**. The arm `protocol-v4` made V3's primary MHC-I bridge is **F4**, and the attrition is **NOT R1/R2** — `whyStopped` null on both completed studies, **so no negative biology is implied** | — (a feasibility fact, no tier) | **0.95** that the registry read is correct | **`NO — same run`** on the status axis. NCT06403436 was read live 2026-12-25 **and** 2026-12-28: **same resource, same method, same provider — a status refresh, not a night.** What is new is the **phase / enrolment / condition / sponsor detail across all three read together** | a future registry read returning an **open** solid-tumour or sarcoma-condition p300/CBP study | **UNTOUCHED** |
+| **`L-V3-EZH2-CLASS-MYELOID`** ⚠ **HAZARD ON A NON-ALKYLATOR AXIS** | The SYMPHONY-1 myeloid risk is argued to be **on-target, class-level EZH2 biology** — **hematologic second primary malignancies in 5.7% of treated patients vs none in the control arm**, most frequently **MDS and AML** — which conditions V3's **whole EZH2 arm**, independently of the bridge's scientific problems | `Mechanistic` (**a perspective/review argument, NOT trial data**) | **0.90** that the argument is correctly represented (abstract read live). **0.45** that the risk is in fact class-level rather than molecule-specific — no second-molecule confirmation is offered | **data** (a source new to V3's spine) | a second EZH2 inhibitor with comparable chronic exposure and **no** myeloid SPM excess | **UNTOUCHED by the alkylator lens — but a HAZARD on the second-primary-malignancy axis**, which the BLUNT/PROTECT/UNTOUCHED frame does not capture and which must not be hidden by a clean alkylator call |
+| **`L-V3-DCBP1-SOURCE-SWAP`** | **V3's two June misattributions are a SWAP, not two independent errors** — `dCBP-1` occurs **×17** in **PMC10814785 / PMID 38275898** (where `brd4`/`ezh2`/`cdk4`/`cdk6`/`bromodomain`/`hdac` are **all ×0**), and `iP300w` **×103** in **PMC8511258** (where `dCBP-1` is **×0**). **The correct source for a dCBP-1 claim is PMC10814785.** This **partially un-retracts June's Forward Hypothesis 2**, which was retracted for a wrong identifier when the right identifier exists | — (a provenance fact) | **0.95** — two full-text greps run this session (133,393 and 119,334 bytes) | **method** (term-level full-text grep against the specific claim, which an identifier audit cannot do) | a full-text read showing `dCBP-1` in PMC10814785 is a passing mention rather than the construct the June claim needs. ⚠ **Era-A files are NOT retro-edited** (ADR-0025 §1) | n/a |
+| **`L-V3-CITATION-INFRA-STALE`** | **The tazemetostat `2026-03-09` date is live in FOUR `.claude` files — `agents/v3-lead.md`, `skills/sarcoma-contract/SKILL.md`, `skills/sarcoma-vector-context/SKILL.md`, `skills/sarcoma-orchestrator-intake/SKILL.md` — three of which are SKILLS loaded by every agent in the project.** `sarcoma-contract` also carries the **retracted 14–46%** FISH range (correct: **14–43%**) | — (an infrastructure fact) | **0.99** — enumerated by `grep -rln` this session | **method** | — | n/a. ⚠ **`.claude/` was off limits tonight: RECORDED, NOT FIXED. Needs an owner-gated change.** |
+
+---
+
+## 9. Ranked candidates — DIETARY TRACK and CLINICAL / EXPERIMENTAL TRACK
+
+*(Populated from the four specialist files. Each entry: merged across specialists, strongest evidence tier
+kept, tagged `fusion-confirmed only` / `fusion-agnostic`, F-band + R-reason verified live, and a
+BLUNT / PROTECT / UNTOUCHED alkylator call.)*
