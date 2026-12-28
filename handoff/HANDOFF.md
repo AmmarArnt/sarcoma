@@ -382,7 +382,13 @@ returned NO SPAN** from the `v4-lead` team's models; **a NER coverage gap, recor
 invented.** **`research_models.py`: NOT RUN by the orchestrator — a deliberate choice, not an exit-3
 failure** (three abstracts is below the threshold where reranking adds anything).
 
-**Registers:** `leads-register.md` **+8 rows** (154 → 162) plus two forward pointers on night-16 rows;
+**Registers:** `leads-register.md` **+29 new rows (154 → 183) and 4 UPDATES to existing rows** — 8 new from
+the orchestrator's Sim 44, **7 new + 4 updates** from the V3 lane, **14 new** from the mRNA lane — plus two
+forward pointers on night-16 rows. ⚠ **Two of the V3 lane's ten proposals were DEDUPED AWAY rather than
+entered** (`L-D1-NLRC5-LEAD-CONTESTED`, `L-D1-MODULE-DISSOCIATION`): they read the same Sim 44 Arm D,
+the same 4-vs-2 samples and the same estimator as the orchestrator's two transactivator rows — **one night,
+not two**, and the lane's 0.50 was *set to match* Sim 44's verdict, so **the two numbers are not two
+estimates.** Also updated:
 `findings-ranking.md` gains **a fourth axis with its own section and maintenance rule**, one row
 **retracted in place and replaced**, and one new constraints entry. **Nothing was promoted. Nothing reached
 three independent high-confidence nights. The two `OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) were not
@@ -390,6 +396,210 @@ re-run and are unchanged — and both remain negative results and design constra
 ⚠ **ADR-0033 now touches `L-V34-HLAB`'s provenance** (its first night rests on `A673`, one of five rows
 under a single `PatientID`, four of them engineered derivatives) — **a labelling consequence, not a
 challenge to the finding.**
+
+### 15. LANE 2 — V3 Hot Patching (stalest lane; last pass night 14)
+
+**Output:** `simulation-output/v3-hot-patching/v3-summary-v7.md` (994 lines) + four specialist files under
+`v3-hot-patching/v7/` — `epigenetic-reprogramming.md`, `differentiation-therapy.md`,
+`clinical-experimental.md`, `synthetic-lethality.md`. **`v3-summary-v6.md` untouched.**
+**All four specialists landed; none was cut off.** **Lane confidence in its own output: MEDIUM.**
+**⚠ The summary carries an `INCOMPLETE — stopped on the night-17 spending ceiling` banner at the top: §1–§8
+are finished, §9 is PARTIAL.** The Synthetic-Lethality file arrived with the stop order, so **its candidates
+are summarised in §9.4 and NOT merged into §9.1's ranking** — a reader of §9.1 is reading three specialists,
+not four. **The entailment check was never started.** **The lane ran no new computation**: `K-N17-C` and the
+`L-D1-LOADING-SPLIT` statistic are **pre-registered, not executed.**
+
+**⚠⚠ THE LANE'S HEADLINE IS A CONVERGENT NEGATIVE ON V3's OWN CENTRAL IDEA, AND IT ARRIVED BY THE LANE
+KILLING ITS OWN HYPOTHESIS.** It generated `[FH-N17.1]` — *if the D1 lever is a transactivator, the
+druggable layer above a non-druggable transactivator is IFN-γ/JAK–STAT1* — and **published literature killed
+it the same night.** **PMID 37092726** (*eLife* 2023, Spens/Tapscott, re-fetched live): DUX4 **interacts with
+STAT1**, suppresses ISGs by decreasing bound STAT1 and Pol-II recruitment, requires the **(L)LxxL(L) CTD
+motifs**, and verbatim — *"the CIC-DUX4 fusion containing the DUX4 CTD in a sarcoma cell line inhibit IFNγ
+induction of ISGs."* **So on the D1 branch BOTH candidate layers are compromised: chromatin (promoters look
+competent — nothing for EZH2i to de-repress) AND IFN/transactivator (the driver blocks the receiver).**
+Confidence 0.60.
+
+**But the counter-evidence COMPLETES rather than refutes it, and this is the usable form.** Both specialists
+independently found **PMID 41299516** (*Mol Cancer* 2025, mouse CIC::DUX4): fusion inactivation **or
+p300/CBP inhibition** restores MHC-I, cold → hot. **Those are DRIVER-DIRECTED interventions — exactly what
+the revised prediction requires.** The surviving hypothesis: **driver suppression is a PREREQUISITE for, not
+an ALTERNATIVE to, an IFN lever on this branch.** ⚠ **The mouse in-vivo result and the human in-silico
+`L-D1-CAUSAL` (0.25) point OPPOSITE ways and the lane did not adjudicate.**
+
+**⚠ The lane's main additive contribution is a RE-OPENING, not a new claim — and Sim 44 does not assert it.**
+Night 14 drove `L-D1-LOADING-SPLIT` 0.50 → 0.20 when `K-39-B1` fired, **but wrote its own bound verbatim:
+*"HEK293T DOES NOT EXPRESS THE IMMUNOPROTEASOME… SILENT ON THE IMMUNOPROTEASOME HALF."*** Arm D measures
+exactly that half in a system that expresses it (*PSMB9* **5.7531 vs floor 2.1546, +0.6167**; *TAP1*
+**+1.6170** vs *HLA-B* **+0.0379**), in a CIC-DUX4-labelled line, under the **opposite perturbation
+direction.** **Proposed 0.20 → 0.40, capped there by ADR-0030 applied against the lane's own interest**: the
+two nights computed **different quantities** (within-decile percentile vs raw \|Δ\|), so it **re-opens the
+QUESTION and does not refute night 14's STATISTIC.** ⚠ **`sims/44-*/RESULTS.md` makes no such connection —
+the bridge is the lane's reading.**
+
+**Citation audit of V3's Era-B spine: 8 defects (D1–D8), 0 fabricated identifiers, exactly 1 grep-findable.**
+24 PMIDs re-fetched by the lead, ~176 across specialists, all resolve. **D3 is new and valuable: the two June
+misattributions are A SWAP** — `dCBP-1` ×17 in **PMC10814785**, `iP300w` ×103 in **PMC8511258**, zero
+cross-occurrence; **June's FH-2 was retracted for a wrong identifier when the right identifier exists.**
+**D5: the retracted tazemetostat `2026-03-09` date is live in FOUR `.claude` files, THREE of them SKILLS
+loaded by every agent**, and `sarcoma-contract` also carries the retracted **14–46%** FISH range (correct
+**14–43%**). **D6: `protocol-v5` §4's "NKG2D/DNAM-1 ligand density correlated with lysis" is NOT in PMID
+18657862** — the paper shows receptor-dependence by blockade. **⚠ The lane's own first draft reproduced that
+same error, caught it, and recorded it** — the most honest thing in the file. **D8: Sim 34 calls iP300w a
+bromodomain inhibitor; PMID 40093518 says HAT domain** — so **all CIC-DUX4 evidence for this target used
+HAT-directed tools while inobrodib is a bromodomain inhibitor.** ⚠ **Two provisional defects were
+WITHDRAWN: Sim 41 §5 handles PMID 38438376 exemplarily. The incompleteness was in the briefing, not in
+night 16's work.**
+
+**`CONFLICT-1` — answered, and the lane does NOT use the answer to rescue itself.** The two primary sources
+**agree only on the half that is not about V3's perturbation** and **disagree on the half that is**
+(21191066 positive; 18657862 a **null in both directions**); EZH2i moves **three** NK-relevant classes at
+once (*HLA-B* ↑, *ULBP1/2/3* ↑, *HLA-E* ↑); 21191066's own **threshold model** is why neither vector can
+predict the net; and **both papers are NK-only while CLIN-9 is a CD8/checkpoint route**, so the demotion's
+basis is cross-arm. **The lane explicitly does not propose restoring CLIN-9 and says ninth place is right**,
+on the narrower basis *"the net is unmeasured."*
+
+**Feasibility change worth carrying: the p300/CBP arm — `protocol-v4`'s PRIMARY MHC-I bridge — is F4, not
+F2/F3.** NCT03568656 **COMPLETED**; NCT06403436 **COMPLETED** (n = 45, Phase 1); NCT04068597 **RECRUITING
+but haematological only**; **no sarcoma condition on any of the three**; `whyStopped` **null** on both
+completed studies → **R0-for-sarcoma, not R1/R2 — no negative biology implied** (ADR-0013). ⚠ **Federal
+Register doc 2026-12367 re-verified live (91 FR 37120–37121), but the VERBATIM SENTENCE WAS NOT RE-READ —
+HTTP 429 ×5 — and is carried on 2026-12-27's authority.**
+
+**Six items the lane had to disregard in its agent definition**, all now addressed in
+`pending-claude-dir-n17/v3-lead.md`: *"write once, after reconciliation"* (reversed — it wrote
+incrementally from before the first specialist landed, as instructed); the tazemetostat date; the absence of
+ADR-0031/0032 from the live file (it used the pending file); `sarcoma-contract`'s stale date **and**
+retracted FISH range; the MCL1 softening (retained, neither over- nor under-stated, 99.1% → 91.3%); and the
+**dietary track, kept but labelled thin by construction — V3 has no food or supplement specialist.**
+
+**Two V3 flags recorded in `leads-register.md` as prose rather than rows:** **PMID 41554678** (CanSaRCC,
+*Cancer Med* 2026, real-world CIC-rearranged outcomes) **may trigger `CASE-BASELINE.md` §8's last row and
+its response numbers were NOT read** — the highest-value unread paper of the night, **UNEXAMINED, not
+negative**; and the **retinoid BLUNT mechanism is now concrete — retinoid → `ALDH1A1`/`3A1` ↑ →
+oxazaphosphorine detoxification**, against **PMID 24416428** where a p300/CBP inhibitor *abolished* an
+ATRA-driven melphalan-resistance effect.
+
+### 16. LANE 1 — `mrna-vaccine-research` (owner-fixed; its FIRST pass in seven nights)
+
+**Output:** `simulation-output/mrna-vaccine-research/mrna-vaccine-summary-v7.md` + `v7/immune-effects.md`
+(53,269 B), `v7/oncogenic-risk.md` (64,429 B), `v7/oncogenic-risk-grounding.tsv`. **Both specialists landed
+and finished; neither was cut off.** **⚠ The lead's summary carries the same `INCOMPLETE` banner: §1–§6 are
+written; the Relevance-to-mRNA-Cancer-Vaccines, Relevance-to-V2-and-V4, alkylator, Forward-Hypotheses,
+could-not-establish and red-team sections were NEVER WRITTEN AS SECTIONS** (the specialists' versions of
+three of them exist in their own files), and **the lead never ran its own `sarcoma-pre-output-check`** — the
+specialists ran theirs. **Evidence base: abstract-level and `[VERIFY]`.** 28 load-bearing PMIDs re-checked;
+**all 159 numeric PMIDs in the specialist files confirmed to EXIST, but what the other 131 CLAIM was not
+checked.**
+
+**⚠ The correct one-word status for this lane is EXAMINED-PARTIALLY — not `UNEXAMINED`, and emphatically not
+null.** This is **night 1** of its ladder.
+
+**What it established that changes how the project should write about this axis.**
+- **TMB: no cohort-level numeric TMB exists for CIC-rearranged sarcoma in the three cohorts this project has
+  been citing** (0.85, re-checked live). PMC9041083 (**35178869**) says *"low"* in five patients across
+  different platforms **with no intervals**, plus one patient at **4.5 mut/Mb**; keyword sweeps of
+  PMC5468475 (**28346326**) and PMC10134374 (**36537582**) found **nothing on mutational burden**.
+  **NOT searched: supplements, figures, GENIE/cBioPortal, the BCOR / EWSR1-non-ETS phenocopy set.**
+  ⚠ **The one documented ICI response in this disease occurred at TMB 0** (**40128305**, nivolumab +
+  relatlimab) — **so do not run "low TMB → ICI will not work" anywhere in this repository.**
+- **Anti-PEG: the project's framing had the magnitude wrong by an order of magnitude.** BNT162b2 gives
+  **1.78-fold IgG / 2.64-fold IgM**; **mRNA-1273 gives 13.1-fold and 68.5-fold** (**35758934**, re-read), and
+  **durable elevation beyond 6 months was seen only for mRNA-1273.** The mouse effect is **hepatic** — minor
+  at the intramuscular site (**40339658**), and **an intramuscular cancer vaccine is the intramuscular
+  case.** **Whether mRNA-4157 or BNT122 even contain a PEG-lipid is UNRESOLVED.** Confidence that prior
+  BNT162b2 measurably constrains a later LNP mRNA vaccine in humans: **0.10.**
+- **⚠⚠ The integration question breaks the agent file's own standing assumption.** No human integration
+  demonstration exists — **and none was TESTED**; the only vaccine experiment is **one hepatoma line** whose
+  authors **say integration is unknown**. **The residual plasmid-DNA / SV40 claim is PEER-REVIEWED and
+  CONTESTED BETWEEN PEER-REVIEWED PAPERS** (**40913499**, **41390528**, **42599093**) — **not
+  "non-peer-reviewed claims only", which is what the agent file assumed.**
+- **Epidemiology: no study found can SEE a sarcoma, Ewing or CIC effect.** The detectable effect is roughly
+  **2.5–3-fold at best**, computed on **class upper-bound rates because no CIC-specific rate was found.**
+  **"The instruments cannot see an effect this small" ≠ "no effect"** — at this incidence those are
+  different statements and only the first is supported.
+- **Immune context: only antigen-specific T-cell memory and the IgG4 class switch are durable at ≥12
+  months.** Anything innate, NK, IFN or cytokine is **transient, conflicting, or not measured past ~8
+  months.** The **vaccine-and-ICI survival association is largely selection-confounded**, covers **NSCLC,
+  melanoma and RCC only**, and has **no sarcoma data** (causal reading 0.20).
+
+**Alkylator call: UNTOUCHED, confidence 0.80, examined at CLASS LEVEL ONLY.** Inflammation lowers CYP3A and
+CYP1A2 transiently in humans (**33341941**, **34473836**); the vaccine's pulse is small, ~24 h to 1 month
+(**38090597**). ⚠ **`CYP2B6` runs the OTHER WAY in vivo — the metabolic ratio ROSE ~100–120% in both human
+studies — so a suppression story for cyclophosphamide activation is UNSUPPORTED.** **Ifosfamide activation
+is multi-enzyme (CYP3A5, 2C19, 2B6, 2C9), so suppressing one enzyme gives no net direction** (**25934575**).
+**Interaction class 9 does not apply.** ⚠ **No vaccine-specific data on cytotoxic PK or P-gp were found at
+all — an UNTESTED QUESTION, not a null.** **One blunting route is documented but exposure-mismatched:**
+spike expressed from **DNA vectors** blunted chemotherapy-induced p53 targets **in cell lines**
+(**38709242**), confidence **0.10–0.15** that it operates after mRNA-LNP dosing.
+
+**Citation audit of the Era-A `mrna-vaccine-summary-v2.md`: 22 entries, 14 defective, 1 probable, 2
+unresolved, 5 clean.** **11 PMIDs resolve to unrelated papers; only 2 of its 15 are sound as cited.** Barda
+(**34432976**) is a **42-day adverse-event study, not cancer incidence** — entailment returned
+**contradiction (0.81)**. NCT04486378 is a **terminated colorectal ctDNA trial, not urothelial.** The
+*"Doerfler 2022 rebuttal"* **is not found**, and the Doerfler paper that exists **argues integration is
+possible.** The Ndeupen finding is **mouse**, species stripped. **v1 shares 12 of 14 defective identifiers.**
+⚠ **v2 says "the patient" ×23 and contains a test-ordering line — a `SCOPE.md` §4 breach of the same class
+as the `findings-ranking.md` §D row retracted tonight, in a DIFFERENT file.** **Not carried forward; not
+retro-edited** (ADR-0025 §1). ⚠ **Most of v2's conclusions survive DIRECTIONALLY — but they were
+RE-DERIVED from sources read tonight, not re-asserted.** **This is the fourth vector spine audited and the
+fourth to come back defective; the base rate, not any single file, is the finding.**
+
+**Fifteen items the lane had to disregard in its agent definition**, all addressed in
+`pending-claude-dir-n17/mrna-vaccine-lead.md` — which is **why the lane could name them rather than trip
+over them**. The ones that matter beyond this lane: it has **no `SCOPE.md` block at all** and its specialist
+hand-off **omits the scope boundaries**; its *"Wave 2 is blocked until this file exists, so write it even
+when the answer is null"* line **invites writing a null where nothing was tested**; it has **no alkylator
+lens**; the agent file and `sarcoma-output-schema` give **different output paths**;
+`sarcoma-chemo-interactions` **lacks interaction class 9** (carried by hand);
+`sarcoma-contract` carries **stale 26%, 14–46%, 0.36 and the tazemetostat 2026-03-09 date.**
+⚠ **`scripts/dispatch.py check` prints run v6 while tonight's paths are v7, so `dispatch.py gate` will not
+see this file** — a real gate defect, left for a daytime session.
+
+### 17. What the two lanes change about §12's priority list
+
+**Nothing is removed. Four items are added, and they sit BELOW items 1–2 (apply the pending dir; V4 is
+mandatory), which are unchanged.**
+
+- **2a. THE SINGLE CHEAPEST HIGH-VALUE COMPUTATION AVAILABLE: run `L-D1-LOADING-SPLIT`'s own kill criterion
+  — night 14's within-decile-percentile statistic on night 17's Arm D data.** Cached data, a known script,
+  a pre-registered criterion with both outcomes written down, and it settles a row that moved tonight. **It
+  is the only ranking-changing computation either lane left on the table.**
+- **2b. Read PMID 41554678** (CanSaRCC real-world CIC-rearranged outcomes). It **may trigger
+  `CASE-BASELINE.md` §8's last row** and **nobody has read its response numbers.** One fetch.
+- **2c. `L-MRNA-TMB-NOCOHORT`'s named-but-unsearched sources** — supplements, figures, GENIE/cBioPortal,
+  the BCOR / EWSR1-non-ETS phenocopy set. ADR-0026 requires the next pass to search them or re-state that
+  it did not.
+- **2d. `.claude/` infrastructure is now reported stale by THREE independent lanes** (V3 and mRNA tonight,
+  V2 on night 16): the tazemetostat date in **four** files, the retracted **14–46%** FISH range, the missing
+  **interaction class 9**, and the **v6/v7 `dispatch.py` gate mismatch.** **The recurrence is the finding.**
+  It needs an **owner-gated, attended** change — `pending-claude-dir-n17/` covers the two agent files but
+  **not the three skills.**
+
+⚠ **And add to §13's "do NOT" list:** **do not read `v3-summary-v7.md` §9.1 as a four-specialist ranking** —
+the Synthetic-Lethality candidates are in §9.4 only. **Do not read the mRNA summary's missing sections as
+null findings** — they are unwritten sections, and the specialists' files hold three of them. **Do not quote
+`[FH-N17.1]` as a live hypothesis**; it was killed the night it was generated and is retained as a `KILLED`
+row because a fired kill criterion is the most valuable entry in the register.
+
+---
+
+**BREAKTHROUGH CANDIDATES: none.**
+
+Nothing reached three independent high-confidence nights. Stated per candidate, because "none" is only
+honest if it is itemised: (1) the two `OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) **were not re-run** and
+remain **negative results and design constraints, not things to act on** — and ADR-0033 now touches
+`L-V34-HLAB`'s provenance. (2) The night's strongest new biological result,
+**`L-D1-TRANSACTIVATOR-RELEASE`** (*NLRC5* +2.6050 on direct CIC-DUX4 knockdown), is **contested 1–1 by
+design** against Sim 34's `K-34-C1` and is logged at **0.55** for that reason. (3) The headline replication
+**SPLIT** — `L-V4-NKLIGAND-BRANCH-PRESENT` gained a night on **presence** (0.80 → 0.85) while **losing its
+enrichment claim** (0.80 → 0.15), and **`CD276` — the one new druggable surface target this project had
+produced — was DEMOTED** from complete separation to Δ +0.3165, p = 0.11. (4) The one confidence **raise**,
+`L-D1-LOADING-SPLIT` to 0.40, is a **re-opening on a different statistic**, which ADR-0030 says is
+explicitly **not** a corroboration. (5) The night's highest-confidence rows — `L-METHOD-CACHED-RESOURCE-
+BLINDSPOT`, `L-METHOD-ESTIMATOR-PORTABLE`, `L-MRNA-V2-CITATION-DEFECT`, `L-V3-CITATION-INFRA-STALE` — are
+**constraints on this lane's own data and bookkeeping, which REMOVE confidence rather than adding any.**
+(6) Both lanes independently reported **BREAKTHROUGH CANDIDATES: none**, and both reached it before reading
+each other.
 
 ## Night 16 — 2026-12-27 (lanes drawn: **V2 and V1**; started by hand, not by the 1 AM automation)
 

@@ -293,3 +293,31 @@ Rank is defensibility as written, **not a testing recommendation, and it does no
 **CDK4/6 × cytotoxic:** 22751436 (*Cell Cycle* 2012); 22733811 (*J Biol Chem* 2012); 32546660 (*Mol Cancer Ther* 2020, review).
 **Ifosfamide / glutathione:** 7949243 (*Anti-Cancer Drugs* 1994); 2735940 (*Biochem Pharmacol* 1989); 8763899 (*Br J Cancer Suppl* 1996).
 **Data:** DepMap 24Q4 Public, figshare 27993248 (sha256 recomputed); ClinicalTrials.gov API v2 and openFDA `drugsfda` (2026-12-28); `simulation-output/leads-register.md` rows `L-D1-CRISPR-N0`, `L-V3-SLFN11`, `L-V3-PRC2dep` (read, not edited); `protocol-v5.md`; `CASE-BASELINE.md`; `v6/synthetic-lethality.md`.
+
+---
+
+## Addendum — ADR-0033 compliance, added by the night-17 ORCHESTRATOR, not by this specialist
+
+> **Provenance of this addendum.** The specialist flagged the gap itself in its final report and offered to
+> patch the file; the night-17 stop order was already in force, so the orchestrator wrote it instead rather
+> than restart the agent. **No number in this file changes.**
+
+**ADR-0033 was adopted on 2026-12-28, the same night this file was written**, so the file predates the rule
+it is now measured against. The rule: *a cohort claim reports its INDEPENDENT BIOLOGICAL UNITS, not only its
+rows; where `n_lines` and `n_patients` differ, the smaller is the n the claim rests on.*
+
+- **The 3 lines DepMap 24Q4 `Model.csv` labels `CIC-DUX4 Sarcoma` are 3 lines but 2 PATIENTS** —
+  `ACH-002795` and `ACH-002796` share `PatientID` `PT-5JIQX7` (both Female / 29Y; two xenograft passages of
+  one case). So **every "3 of 3 CIC lines" statement in §1.6 and §3 of this file is biologically "2 of 2
+  patients"**, and because the third line is `TE-441-T`, **any "survives dropping the contested line"
+  verdict here is really "survives reducing to a single patient."**
+- **The Ewing comparator has the same defect in a sharper form:** of 51 Ewing-labelled lines there are
+  **45 patients**, and `PT-IAac7b` contributes **five rows — A673 plus four engineered isogenic
+  derivatives of it.**
+- **This is PROVENANCE, not statistics.** It challenges no result in this file, requires no re-weighting,
+  and **does not turn an n = 3 direction into an n = 2 one** — it states what the n always was.
+
+**Separately confirmed as already correct:** §3.2's CDK wording agrees with night 16's refinement —
+*CDK6* is **not** a branch difference, *RB1*-lower is carried as an extreme by one of three lines,
+*CDK4* and *CCND1* are 3/3 below the Ewing median, and **CDK4 itself is UNMEASURED on the CIC branch**
+(`n = 0` in the CRISPR matrix; Cell Model Passport `SIDM01173` returns `"crispr_ko_available": false`).

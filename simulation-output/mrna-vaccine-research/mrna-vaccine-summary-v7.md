@@ -1,5 +1,57 @@
 # mRNA Vaccine Research Team — Summary (v7, night 17, 2026-12-28) — the first Era-B examination
 
+## ⚠ INCOMPLETE — stopped on the night-17 spending ceiling
+
+This file is an **examination that got partway**, not a finished brief and not a null. The mRNA axis is therefore **"examined, partially"**, which is a different state from UNEXAMINED and from "no documented effect".
+
+| Part | State |
+|---|---|
+| Header, scope, provenance | **Finished** |
+| §1 What this team had to disregard in its own agent definition (15 items) | **Finished** |
+| §2 Citation audit of Era-A `mrna-vaccine-summary-v2.md` (22 entries: 14 defective, 1 probable, 2 unresolved, 5 clean; v1 identifier-level only) | **Finished** |
+| §3 Immune Modulation | **Finished** (abstract-level, `[VERIFY]`) |
+| §4 Inflammatory Context | **Finished** |
+| §5 Genomic Stability | **Finished** |
+| §6 Oncogenesis Signal | **Finished** |
+| §7 Relevance to mRNA Cancer Vaccines (TMB, anti-PEG) | **NEVER WRITTEN AS A SECTION.** Findings exist in the specialist files: TMB is in `v7/oncogenic-risk.md` §3 and anti-PEG is in `v7/immune-effects.md` §C. The lead re-verified the TMB core itself (below). |
+| §8 Relevance to V2 and Relevance to V4 | **NEVER WRITTEN.** The specialists' flags are in `v7/oncogenic-risk.md` §5 and `v7/immune-effects.md` "Relevance flags for V4". |
+| §9 The alkylator call | **NEVER WRITTEN AS A SECTION.** The call was reached; its reasoning is in the box below, in brief. |
+| §10 Forward Hypotheses | **NEVER WRITTEN.** The specialists wrote them (immune-effects FH1-FH4, oncogenic-risk §6). |
+| §11 What I could not establish | **NEVER WRITTEN** by the lead. The specialists' lists are in their files. |
+| §12 Verification and red-team record | **NEVER WRITTEN.** The lead's `sarcoma-pre-output-check` red-team pass was **not run**. The specialists ran theirs. |
+| §13 Proposed register rows | **NEVER WRITTEN** here; they are in the orchestrator reply. |
+
+Wherever the body says "see §7-§12", that section does not exist yet.
+
+**Specialists.** Both landed and wrote their files under `simulation-output/mrna-vaccine-research/v7/`: `immune-effects.md` (Immunological Effects) and `oncogenic-risk.md` (Oncogenic Risk, with `oncogenic-risk-grounding.tsv`). **Neither was cut off. No specialist is running.** Their claims are abstract-level. The lead independently re-verified the 28 PMIDs that carry load-bearing claims and the existence of all 159 numeric PMIDs; it did not claim-check the other 131.
+
+**NER grounding:** ran (exit 0) for the lead team. The `mrna-immune-effects` team has no drug model, so vaccine products and chemotherapy agents were not tagged there.
+
+**Not done:** the lead's own `research_models.py entail` pass covered four claims only. Barda came back `contradiction`; the other three came back `neutral` and were re-read in the abstracts, where they hold. Docs 00-02 were not read.
+
+### Core conclusions, carried here so they are on disk (full reasoning not yet written up)
+
+- **Alkylator call: UNTOUCHED, confidence 0.80, examined at class level.** The *a priori* expectation is now an examination, but it is a thin one.
+  - **Vaccine-adjacent inflammation as a PK modifier.** Inflammation does lower CYP3A and CYP1A2 activity in humans, transiently, in the first days after the cytokine peak (hip surgery, 33341941, n=30; COVID-19, 34473836, n=28). The vaccine's IL-6/IFN pulse is small and lasts about 24 hours to 1 month (38090597).
+  - **CYP2B6 runs the opposite way in vivo.** Both human studies show the 2B6 metabolic ratio **rising** (+120% and +101%), against the hepatocyte-mRNA premise. A suppression story for cyclophosphamide activation is therefore unsupported.
+  - **Ifosfamide activation is multi-enzyme.** CYP3A5, CYP2C19, 2B6 and 2C9 all catalyse both the activating and the toxic N-dechloroethylation route, and inhibitors could not separate the pathways (25934575). No net direction follows from suppressing one enzyme. Cyclophosphamide activation is mainly 2B6 (34114066).
+  - **No vaccine-specific data on cytotoxic chemotherapy PK or P-gp were found in PubMed.** That is an untested question, not a null. Not searched: labels, regulatory files, CTCAE registries.
+  - **Class 9 (exposure-lowering) does not apply.** An IM vaccine is not an oral OATP1A2/2B1 inhibitor, and no direct chemical reactivity with the backbone agents is documented.
+  - **One documented blunting route exists but is exposure-mismatched.** Spike expressed from **DNA** vectors blunted chemotherapy-induced p53 targets in cancer cell lines (38709242, Preclinical-Cell, confidence 0.10-0.15 that it operates after mRNA-LNP dosing). The Era-B DDR read does not rest on p53 in its stated basis.
+  - **What would change the call to BLUNT:** a probe-cocktail study showing a >=40% CYP3A fall or a 2B6 fall after vaccination, any cytotoxic-PK study showing an exposure change, or a human replication of the p53 effect at mRNA-reachable exposure. **Kill criterion for UNTOUCHED:** any of these.
+- **TMB: no verified cohort-level TMB for CIC-rearranged sarcoma exists in the three named cohorts (confidence 0.85, lead-verified).**
+  - PMC9041083 (Connolly, 35178869) was re-read live. It says TMB was "reported as low in five patients… across different platforms without defined intervals", and one patient had 4.5 mut/Mb.
+  - PMC5468475 (28346326) and PMC10134374 (36537582) returned 0 hits for every mutational-burden keyword on an independent re-run of the lead's own sweep.
+  - Supplements, figures, GENIE/cBioPortal raw data and the D4 sub-entities (BCOR-altered, EWSR1-non-ETS) were **not searched**.
+  - CIC-specific observations are qualitatively low (27664537, 11 specimens, 409-gene panel; renal series n=4; one TMB-0 case that responded to nivolumab plus relatlimab, 40128305). Ewing is a P1 proxy only (about 0.15-0.24 mut/Mb by WGS; <10 mut/Mb on panels; rising at relapse).
+- **Anti-PEG: BNT162b2 gives a small boost.** Re-read in 35758934: IgG 1.78-fold and IgM 2.64-fold, against 13.1-fold and 68.5-fold for mRNA-1273.
+  - Durable (>6 months) elevation was seen only for mRNA-1273 (42477513).
+  - **No human data on a later mRNA-LNP therapeutic were found** (not found in PubMed; sponsor and trial documents not searched).
+  - The mouse effect is hepatic: pre-existing anti-PEG IgM markedly diminished **hepatic** translation but had only a minor effect at the IM site (40339658, re-read).
+  - Whether mRNA-4157's LNP contains a PEG-lipid, and whether the BNT122 RNA-lipoplex does, is **unresolved** (`[VERIFY]`).
+  - Confidence that prior BNT162b2 measurably constrains a later LNP mRNA vaccine in humans: **0.10**.
+
+
 **Summary:** First Era-B pass by this supplementary team (it is **not** a fifth vector, golden rule 8). It asks whether BNT162b2 / mRNA-LNP vaccination changes any biological context this simulation studies — immune/inflammatory state, genomic stability, tumour-incidence signal, chemotherapy pharmacology, and the feasibility of a future mRNA neoantigen vaccine — for the **disease-phenotype class** (small round-cell sarcoma, CIC-like / Ewing-like, no confirmed fusion, chemo-responsive). It answers two goal-facing questions directly: **(1) is there a verified TMB figure for CIC-rearranged sarcoma** (no cohort-level one exists in the three named cohorts; every CIC-specific observation is qualitatively low), and **(2) does anti-PEG / anti-LNP immunity from BNT162b2 constrain a later LNP-delivered mRNA therapeutic** (BNT162b2 induces a *small* anti-PEG boost; no human data on a later mRNA therapeutic were found; a mouse-only hepatic-delivery effect exists). It deliberately excludes any statement about any individual's vaccination, regimen, timing or tumour (`SCOPE.md` boundaries 1–5).
 
 **Confidence: medium-low overall.** Strong, replicated findings on a few narrow items (T-cell persistence, IgG4 class switch, BNT162b2's small anti-PEG boost, the TMB cohort contents); everything touching tumour immune context, chemotherapy PK, and sarcoma-specific incidence rests on retrospective cohorts, mouse data, or is **absent**. **Every number below is abstract-level unless marked "re-read live", and stays `[VERIFY]` against full text before entering any protocol version (ADR-0020).** No Era-B claim here is corroborated: this is **night 1** of this team's lane and nothing below may be counted as a second night.

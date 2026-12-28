@@ -1,5 +1,41 @@
 # V3 — Hot Patching — Vector Summary, run v7 (night 17, 2026-12-28)
 
+## ⚠ INCOMPLETE — stopped on the night-17 spending ceiling
+
+**This file was stopped mid-run and is published as a partial artifact with an honest boundary. It was
+written incrementally from before the first specialist landed, by instruction, precisely so that a stop
+would not erase the night.** `v3-summary-v6.md` is **untouched** and remains the baseline.
+
+### Section status
+
+| § | Section | Status |
+|---|---|---|
+| **1** | `MHC-I Upregulation Candidates` — trade-off wording, bridge status, branch problem, **Sim 44 Arm D** | **FINISHED** |
+| **2** | What this lane had to disregard in its own agent definition (6 items) | **FINISHED** |
+| **3** | Citation audit of V3's Era-B spine — **8 defects, D1–D8** | **FINISHED** (and bounded: abstract-level + 2 full texts, **not** 20 full texts — the count is a **floor**) |
+| **4** | `CONFLICT-1` response, incl. §4.2a and §4.2b | **FINISHED** |
+| **5** | Perishable status re-verified live 2026-12-28; p300/CBP feasibility band moves | **FINISHED** |
+| **6** | Forward Hypotheses — `[FH-N17.1]` (killed by literature the night it was generated), `[FH-N17.2]` | **FINISHED** |
+| **7** | What I could not establish, incl. red-team pass (§7.1), citation provenance (§7.2), grounding (§7.3) | **FINISHED** |
+| **8** | Proposed register rows — 1 re-opening + 2 updates + 7 new | **FINISHED** |
+| **9** | Ranked candidates, both tracks, `CONFLICT-2` | **PARTIAL** — the clinical table (9.1), dietary track (9.2) and `CONFLICT-2` (9.3) are written and merged from the Epigenetic, Differentiation and PROTAC/ASO files. ⚠ **The Synthetic-Lethality file landed as the stop order arrived and its candidates are NOT merged into 9.1** — they are summarised in §9.4 only, and §9.1's ranking does not account for them |
+| — | **Entailment check** (`research_models.py entail`) on this lane's load-bearing claims | **NEVER STARTED** |
+| — | Any new in-silico computation by this lane | **DELIBERATELY NOT RUN** — `K-N17-C` and the `L-D1-LOADING-SPLIT` statistic are **pre-registered, not executed** |
+
+### Specialists — all four landed; none was cut off
+
+| Specialist | Landed | File written under `v7/` |
+|---|---|---|
+| **Epigenetic Therapy** | ✅ yes | `v7/epigenetic-reprogramming.md` — 210 lines |
+| **Differentiation Therapy** | ✅ yes | `v7/differentiation-therapy.md` — 607 lines |
+| **PROTAC / ASO (clinical)** | ✅ yes | `v7/clinical-experimental.md` — 350 lines |
+| **Synthetic Lethality** | ✅ yes, **but it reported as the stop order arrived**, so it is read but **not merged** into §9.1 | `v7/synthetic-lethality.md` — 295 lines |
+
+**No specialist needed to be stopped; all four completed and wrote their file.** Their files are complete in
+their own right and the orchestrator should read them directly for anything §9 does not carry.
+
+---
+
 > **Research simulation / hypothesis generation only. NOT medical advice, NOT a diagnosis, NOT a
 > testing or treatment recommendation.** The unit of analysis is a **disease phenotype, not a person**
 > (`SCOPE.md`, normative). Nothing here assesses any individual's regimen, produces any dose, or tells
@@ -909,3 +945,50 @@ only** and **lowest for `RARA` and `RARG`** — and it is the outlier on **`ALDH
 (1.4854) and `DHRS3`**. **So the "machinery-rewired" reading of `L-D1-RETINOID-AXIS` is carried mostly by
 the two NCC lines, which the register itself says may not be independent.** That weakens the row's n from
 "3 lines" toward "2 possibly-non-independent lines + 1 contested line."
+
+### 9.4 Synthetic-Lethality — landed but NOT merged into §9.1 (the stop order arrived first)
+
+> ⚠ **Read `v7/synthetic-lethality.md` directly. The entries below are a faithful summary, but §9.1's
+> ranking does not account for them and no merge was performed.**
+
+**Headline, and it is negative: the persister thesis is NOT supported as a disease-specific result, and no
+persister-selective dependency exists in any round-cell resource the specialist could reach.** The run's
+contribution is a map of which node is state-gated, three hazard calls, and a design for the missing
+within-model comparison.
+
+| Candidate | Alkylator call | Compartment | F / R |
+|---|---|---|---|
+| **GPX4 / FSP1 axis**, with an HDACi as persister sensitiser | **UNTOUCHED** — but the **shared glutathione pool is an unmeasured safety unknown** | **Both.** Could **not** be made reservoir-selective | F5 / R0 (HDACi F3) |
+| **CDK4/6i × GPX4i** | ⚠ **BLUNTS** — documented antagonism of DNA-damaging cytotoxics in RB-proficient cells, **but sourced only for anthracycline, taxane and radiation in breast models** | **Bulk**, pushing cells toward an arrested state | F2 / R2 |
+| **ATR / CHK1 / WEE1** | **Potentiates; nothing blunts** | **Bulk — aimed at the already-solved problem.** Ewing mechanism is **EWS::FLI1/FET-contingent** | F3 / R2 (provisional) |
+| ***SLFN11*-loss state** (ATR/CHK1 re-sensitisation; glycerophospholipid arm) | **UNTOUCHED** | Resistant/relapse state; **moot if *SLFN11* is positive** — and it is **predicted positive at 0.937, never measured** | F5 / R0 |
+| **Sublethal-MOMP persister seeding by BH3 mimetics** | **UNTOUCHED acutely; DURABILITY HAZARD** — it *generates* the reservoir. Hazard to the held MCL1 line | Generates the reservoir | F4–F5 |
+
+**Computed (DepMap 24Q4; gates passed first; free choices declared before the run):**
+- **Assay census, ADR-0031 compliant:** **51 lines labelled Ewing — 24 with expression, 27 with CRISPR,
+  `n_both` = 17.** **The 3 CIC-DUX4-labelled lines have 0 CRISPR.**
+- *GPX4* dependence vs a mesenchymal score **replicates pan-cancer but mostly BETWEEN lineages**: raw
+  ρ **−0.316**, falling to **−0.111 within lineage**. A slow-cycling gradient is **absent** (−0.04 raw,
+  +0.05 within lineage). **Inside the 17 Ewing lines with both assays, nothing is visible.** *GPX4* is a
+  dependency in **27/27** Ewing lines in the CRISPR matrix — **so there is a ceiling.**
+- ⚠ **Pre-registered kill `K-V7-A` did not fire ONLY because the declared rule counted a raw,
+  lineage-confounded estimate. The specialist disclosed this and did not re-cut it.** That disclosure is
+  the right behaviour and it means the non-firing carries little.
+- **CIC branch, values given individually (TE441T / NCC-CDS1-X1-C1 / NCC-CDS1-X3-C1):** *AIFM2* (FSP1) **at
+  floor in 3/3**; ***ZEB1* above every Ewing line in 3/3** (new this run); *GCLM* **higher**, which cuts the
+  other way; ***CD99* lower — so the "CD99-high bulk" label does not describe these lines.** **A direction
+  at n = 3, mRNA prediction only, no CRISPR on this branch.**
+- ***SLFN11*-low → ATR/CHK1/WEE1 dependency: `K-V7-C` fired but is NON-INFORMATIVE** — those genes are
+  essential in **94–100%** of lines and the published synthetic lethality appears **only under drug**.
+  *(This is the ADR/`protocol-v5` §6.1 pattern again: a gate that cannot discriminate.)*
+
+**Three corrections it recorded (not fixed in place):**
+1. **`v3-summary-v6.md` and `chemosensitivity-ddr-cellstate-layer.md` attribute "CD99-high" to the 27 CRISPR
+   lines — joining two different cohorts** (the ADR-0031 standing example, now confirmed in V3's own files).
+2. **"GPX4-dependent persister" is a CLASS-LEVEL claim and has never been measured in a round-cell model.**
+3. **Calling CDK4/6i "bulk-directed" omitted the documented antagonism of DNA-damaging cytotoxics** — i.e.
+   the catalog under-stated a BLUNT risk.
+
+**Perishable, live 2026-12-28:** **`NCT06820957` is a new find** — it names **CIC-rearranged, EWSR1-non-ETS
+and BCOR sarcoma**, and was **TERMINATED for drug supply at n = 2.** **That closure is operational, not
+negative biology (R5-type, not R1/R2).**
