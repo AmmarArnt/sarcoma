@@ -269,6 +269,128 @@ forbids.
 was **pre-registered as NOT resolving K1** because presence is not engagement. **Nothing tonight needed it
 resolved and nothing modelled around it.** Say it again on night 18.
 
+### 10. Table rendering — and a correction to night 16's own report of it
+
+Night 16 recorded *"ten table rows in two Tier-1/2 files carry stray `|` characters and therefore render as
+mangled rows on GitHub"*, naming `leads-register.md` lines **152, 177, 194**. **A per-table column-count
+check tonight finds those three rows are WELL-FORMED: their pipes are ESCAPED and each carries the header's
+8 columns.** The claim was wrong for at least those three, and **the method that produced it — a raw grep
+for pipe characters — cannot distinguish an escaped pipe from a stray one.** Recorded as a correction to
+this lane's own work (ADR-0025), not as a criticism of the check being run.
+
+The per-table check **did** find three genuinely mangled rows, all a bare `\|Δ\|` inside a cell, in
+`findings-ranking.md`, `sims/00-INDEX.md` and this file. **All three are escaped tonight** — a
+content-preserving rendering repair, not a content change, so ADR-0025's don't-silently-overwrite rule does
+not apply; it is recorded anyway.
+
+⚠ **One mismatch is LEFT UNFIXED and recorded instead: `findings-ranking.md`'s MCL1 row has five cells
+against a six-column header — a MISSING FEASIBILITY CELL, not a stray pipe.** Repairing it means supplying
+a feasibility band, and **inventing one is worse than a mangled row.** It needs a human decision.
+
+### 11. Decisions this lane took without asking, with the alternative named
+
+| Decision | What was taken | The alternative |
+|---|---|---|
+| **This worktree was stale and `git checkout main` fails here** (`main` is checked out in the primary worktree) | **Branched directly off `origin/main` at `d0d6842`** | Reading the night-15 handoff and redoing finished work, which is the failure the task warned about |
+| **The two lanes could not message each other directly** | **Ran as Agent-tool subagents with the orchestrator relaying** — V3 received Sim 44's Arm D mid-flight with its caveats and its 1–1 contest attached | Starting them as Orca workers so they could `orca orchestration send` each other; rejected as the less reliable path on an unattended night, the same call night 16 made |
+| **The briefed defect "`immune-watchdog-expansion.md` still calls NCT05378425 recruiting" turned out to be FALSE** | **Verified the file and `git log`, found night 15's PR #61 had already fixed it, and WITHDREW BOTH of `vector-comparison.md`'s assertions in place** | Mechanically "fixing" an already-fixed file and reporting the task item as done, which would have hidden a real defect in the comparison document |
+| **ADR-0033's scope** | **Adopted WIDER than the candidate proposed, after finding the same defect on the Ewing branch** | Adopting it as the CIC-branch footnote it was raised as — which would have licensed the exact asymmetry ADR-0029 exists to prevent |
+| **The MCL1 row's missing cell** | **Recorded, not fixed** | Supplying a feasibility band, i.e. inventing one |
+| **`L-D1-TRANSACTIVATOR-RELEASE`'s confidence** | **0.55 — deliberately mid-range because the result is CONTESTED 1–1, not because the measurement is weak**, and the row says so | Scoring it on the strength of the measurement alone (which is the better-conditioned of the two arms) and burying the contest in a note |
+
+### 12. For night 18 — in priority order
+
+1. **Apply `handoff/pending-claude-dir-n17/` and ONLY it, then delete n15, n16 and n17** (§0).
+2. **V4 IS A MANDATORY LANE** (§1) — it is at the three-night staleness bound. **Audit `v4-lead.md`
+   in-session first; it has never been audited**, and ship `pending-claude-dir-n18/v4-lead.md`.
+3. **The cheap ADR-0033 completion: re-run Sim 40's cohort-identity addendum with a `PatientID` join and an
+   engineered-derivative flag**, and publish `n_lines` / `n_patients` / `n_derivative_rows` per cohort per
+   assay. A ten-line change to an existing script. It would make §4's "NOT COMPUTED" exact, and it bears on
+   `L-V34-HLAB` — an `OWNER-READY` row whose first night rests on `A673`, which sits under a `PatientID`
+   carrying five rows.
+4. **`L-V4-NKLIGAND-BRANCH-PRESENT`'s third night is already specified and declared: the panel in a
+   CIC-DUX4 cohort against an EWSR1::ETS EWING comparator on ONE platform** — the comparison that removes
+   tonight's four-way confound. **Searched: GSE60740, GSE34800. NOT searched: a GEO/ArrayExpress sweep for
+   a series carrying both entities, ICGC/TARGET sarcoma cohorts, any single-cell round-cell dataset.** The
+   next unsearched source is the GEO/ArrayExpress sweep.
+5. **`IB120` is now a known, usable resource — mine the rest of GSE60740's knockdown arm.** Tonight read
+   15 genes in it. **The whole transcriptome is on disk.** And **cross-check `IB120`'s label against
+   Cellosaurus and Cell Model Passport** — tonight it rests on one provider (the GEO submitter) and that is
+   recorded as NOT SEARCHED, never as agreement.
+6. **Enumerate the sample titles of every cached series under `sims/*/data/`.** §3 is why. This is the
+   single cheapest audit available and it already found one fourth cell line nobody knew was there.
+7. **`L-V1-POLII-THROTTLE`'s selectivity claim (PMID 42302177) was NOT verified** — carried unmet from
+   night 16's list.
+8. **The `leads-register` / `HANDOFF` night-numbering divergence** (§8) — a daytime job, not an unattended
+   one.
+9. **`findings-ranking.md`'s MCL1 row needs a feasibility cell from a human** (§10).
+
+### 13. ⚠ Do NOT do these
+
+- **Do not edit anything under `.claude/` from an unattended run.** It stops the night.
+- **Do not apply `pending-claude-dir-n15/` or `-n16/`.** Both are superseded by n17; applying more than one
+  copies an older `v1-lead.md` over a newer one.
+- **Do not re-run Sim 44**, and **do not re-read GSE60740 for the same 15 genes.** A second read of the same
+  dataset with the same estimator is **not** a second night — tonight's own reproduction gate is the proof
+  of that and is logged as an `OBSERVATION`, not a night.
+- **Do not credit `L-D1-MHCI` or `L-RC-ADENO-D1` a night for tonight's reproduction gate.** Neither is.
+- **Do not quote Sim 43's "4 of 7 HIGHER on the CIC branch" without tonight's tissue result beside it**,
+  and **do not write that the enrichment was "refuted in tissue"** — it was **not replicated against a
+  DIFFERENT comparator**, and four things changed at once.
+- **Do not quote `CD276` as "branch-enriched with complete separation"** outside a cell-line sentence. On
+  tissue it is Δ +0.3165, p = 0.11, **not** above the comparator maximum.
+- **Do not read Sim 44's `STEAP1` result as re-opening the STEAP1-CAR route.** It is near-background in
+  **both** entities in tissue.
+- **Do not read `MICA` as branch-absent.** It has **no probeset on GPL17811** — a coverage gap.
+- **Do not treat Arm D as closing `L-D1-CRISPR-N0`.** shRNA is a perturbation, not a dependency screen.
+- **Do not retract Sim 34's `K-34-C1`.** It is **contested 1–1**, and ADR-0030 forbids withdrawal until the
+  two runs are shown to have computed the same quantity — they did not.
+- **Do not quote Arm D's heavy-chain dissociation without the saturation caveat.** *HLA-B* starts at 10.30
+  on an array whose observed maximum is 14.63.
+- **Do not write that `TE441T` is a CIC-DUX4 line, and do not write that it is not** — use night 16's
+  permitted sentence. **And never run the fusion-call criterion in reverse**; an absent call is a
+  demonstrated false negative.
+- **Do not re-verify `NCT05378425`** — three checks, two nights, unchanged. **Do re-verify tazemetostat**;
+  it is the V3 feasibility ceiling and openFDA lags the Federal Register.
+- **Do not spend budget on archive.org.** Tenth consecutive nil.
+- **Do not re-run the night-16 items already marked spent**: the DepMap fusion lookup, the CDK panel split,
+  `K-41-B1`/`K-41-E0` (and **do not lower `K-41-E0`'s `n_both ≥ 8` bar later either**), the Cell Model
+  Passport enumeration, or night 15's 25 re-verified identifiers.
+- **Do not re-probe LINCS for A673 CRISPR-KO; do not chase `U2OS × NLRC5` overexpression; do not re-run
+  GSE165729 / GSE291596 / GSE279467 / GSE295623 / GSE295624 / GSE248116 / GSE202852 / GSE159377 /
+  GSE233194; do not keep listing repositories for `L-D1-MHCI-chromatin`'s CHROMATIN leg** (verified dead
+  end — but note the **transactivator** leg is live and moved tonight); **do not query another large panel
+  for `L-V4-FHV1`.**
+- **Do not treat `NCT07089992` or `NCT06414434` as an access route for anyone.** They are registry facts.
+  **Eligibility is determined by those trials' investigators and by no one else.**
+
+### 14. Verification and tooling record (2026-12-28, night 17)
+
+**Read live via NCBI E-utilities** (`scripts/pubmed_fetch.py`, every identifier fetched this session):
+**43243094**, **43241658**, **43241940** — all three resolve, all three real, all three returned abstracts.
+**Abstract-sourced claims remain `[VERIFY]`** (ADR-0020). **ClinicalTrials.gov v2:** `NCT05378425`
+re-verified — **`ACTIVE_NOT_RECRUITING`**, `lastUpdatePostDate` **2026-04-30 (ACTUAL)**, unchanged across
+three checks. **Checksums recomputed from the bytes on disk this session:** DepMap `Model.csv`
+`b7a0c138…dbdcfa` (**a SIXTH independent recomputation across six nights**, matching Sims 2, 14, 40, 41,
+43); `GSE60740_series_matrix.txt.gz` `710f7a3e…97594a` and `GPL17811_table.txt` `b68b1518…c7257191`, **both
+matching `sims/19-*/MANIFEST.md` exactly — a second independent recomputation four nights apart.** ⚠ **The
+GEO fetch date is 2026-12-21 (Sim 19's session), NOT tonight** — stated in Sim 44's `MANIFEST.md` §1a rather
+than implied, and a night re-verifying freshness must re-fetch. **Named coverage gap (ADR-0026):** `MICA`
+has **no probeset on GPL17811**. **Grounding:** `openmed_ner.py --check` **exit 0**; Sim 44 grounding
+**exit 0** — ⚠ **the class-I line (`HLA-A/B/C/E`, `B2M`, `TAP1`, `NLRC5`, `PSMB9`) and `ETV4`/`ETV5`
+returned NO SPAN** from the `v4-lead` team's models; **a NER coverage gap, recorded, with no score
+invented.** **`research_models.py`: NOT RUN by the orchestrator — a deliberate choice, not an exit-3
+failure** (three abstracts is below the threshold where reranking adds anything).
+
+**Registers:** `leads-register.md` **+8 rows** (154 → 162) plus two forward pointers on night-16 rows;
+`findings-ranking.md` gains **a fourth axis with its own section and maintenance rule**, one row
+**retracted in place and replaced**, and one new constraints entry. **Nothing was promoted. Nothing reached
+three independent high-confidence nights. The two `OWNER-READY` rows (`L-W1-K3`, `L-V34-HLAB`) were not
+re-run and are unchanged — and both remain negative results and design constraints, not things to act on.**
+⚠ **ADR-0033 now touches `L-V34-HLAB`'s provenance** (its first night rests on `A673`, one of five rows
+under a single `PatientID`, four of them engineered derivatives) — **a labelling consequence, not a
+challenge to the finding.**
+
 ## Night 16 — 2026-12-27 (lanes drawn: **V2 and V1**; started by hand, not by the 1 AM automation)
 
 **Branch `AmmarArnt/nightly-research-n16`, cut fresh from `origin/main` at `8088ece`.** Numbering taken

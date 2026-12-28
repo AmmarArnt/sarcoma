@@ -829,6 +829,83 @@ did not find — found here, in a CIC-DUX4-labelled line, under knockdown.**
 
 ## 9. Ranked candidates — DIETARY TRACK and CLINICAL / EXPERIMENTAL TRACK
 
-*(Populated from the four specialist files. Each entry: merged across specialists, strongest evidence tier
-kept, tagged `fusion-confirmed only` / `fusion-agnostic`, F-band + R-reason verified live, and a
-BLUNT / PROTECT / UNTOUCHED alkylator call.)*
+Merged across specialists — one entry per compound class, **strongest evidence tier kept**, both mechanisms
+credited where two specialists proposed the same class. Specialist files:
+`v7/epigenetic-reprogramming.md` · `v7/differentiation-therapy.md` · `v7/clinical-experimental.md` ·
+`v7/synthetic-lethality.md`.
+
+> **Nothing in these tables is a recommendation.** F-bands and R-reasons are **perishable from 2026-12-29**.
+
+### 9.1 CLINICAL / EXPERIMENTAL TRACK — ranked
+
+| # | Class | Mechanism (molecular) | Strongest tier | Evidence in CIC-DUX4 specifically? | Fusion tag | F-band / R-reason (live 2026-12-28) | **ALKYLATOR CALL** |
+|---|---|---|---|---|---|---|---|
+| **1** | **p300/CBP inhibition** — inobrodib, TT125-802; tool compounds iP300w, A-485, BT-O2C. *The bridge node, credited to both the Epigenetic and Differentiation specialists (MHC-I restoration **and** cell-cycle-exit / senescence).* | Loss of p300/CBP-dependent enhancer acetylation at fusion-bound sites → collapse of the CIC-DUX4 output programme (*ETV4* 655.7 → 4.1 FPKM) → arrest/senescence; **and restoration of MHC-I** | **`Preclinical-Animal`** — **PMID 41299516**, mouse CIC::DUX4: fusion inactivation **or p300/CBP inhibition restores MHC-I, "cold" → "hot"** | **YES — the only class with CIC-DUX4-direct in-vivo evidence.** ⚠ But the human in-silico counterpart **`L-D1-CAUSAL` fell to 0.25**, and the mouse and the in-silico evidence point opposite ways | **`fusion-confirmed only`** for the rationale (the dependency is the fusion's); **D4 branch unmeasured** | **F4** — **no open p300/CBP trial in any solid tumour; no sarcoma condition on any of the three** (§5). NCT03568656 COMPLETED, NCT06403436 COMPLETED, NCT04068597 RECRUITING but **haematological only**. **R0 for sarcoma** (never built for it); **NOT R1/R2** — `whyStopped` null, **no negative biology implied** | ⚠ **HAZARD FLAG — COMPETING SIGNS, NOT NETTABLE.** PROTECT-by-arrest (G1 exit shields from an S-phase-dependent alkylator) **vs** SENSITISE-by-repair-suppression. **And a third sign nobody had connected: p300/CBP is a coactivator for IFN-γ-driven *IRF1* (35902886) and for chemotherapy-induced MHC-I (33602823) — so it may remove the IMMUNE arm of the chemo response even if cytotoxicity is untouched.** No ifosfamide-specific datum exists |
+| **2** | **HDAC inhibition** — romidepsin, vorinostat, entinostat; HDAC1/2, HDAC3, HDAC6, HDAC8 isoform routes. *Merged entry: Epigenetic (class-I upregulation) **+** Differentiation (de-repression of differentiation genes, HDAC3–NCoR relief of RAR corepression).* | H3K27ac/H3K9ac gain at HDAC-bound regions → differentiation genes up; HDAC3–NCoR blocks MYOD-driven myogenesis; HDAC6 → SP1/p300 → ***EWSR1-FLI1* down** | **`Preclinical-Animal`** | **None direct.** Ewing: `HDAC1/2` CRISPR-KO blocks local xenograft growth and **mimics EZH2 RNAi** (34654445); `HDAC3` is an EWS-FLI1 target (31025088) — **all EWS-FLI1/EWS-ERG-dependent** | **`fusion-agnostic` in mechanism — CHECKED, and the Ewing sensitivity data are fusion-DEPENDENT**, so the check is only partly passed | **F4** (romidepsin, CTCL/PTCL) / **F3** (paediatric trials NCT04308330, NCT07888114). **R0** for MHC-I | ✅ **PROTECT — and it is the ONLY P1 alkylator datum in the whole run.** **PMID 41463266**: romidepsin synergised with doxorubicin and etoposide and *"increases the efficacy of the standard of care combinations VDC/IE"* in Ewing lines, and **romidepsin + ifosfamide/etoposide gave smaller tumours than IE alone in vivo**. `Preclinical-Animal`, Ewing / **P1**. **Mouse, not a clinical result** ⚠ **But it INHERITS `CONFLICT-2`**: HDAC1/2-inhibition-driven differentiation was **reversed by targeted p300 degradation** (40633623) — so entries 1 and 2 antagonise each other too |
+| **3** | **EZH2 inhibition** — tazemetostat, valemetostat, tulmimetostat | H3K27me3 removal at the bivalent *HLA-B* / *TAP1* / *PSMB8* / *PSMB9* promoters → module-wide de-repression | `Preclinical-Cell` — **two Ewing lines, one night** | **None. And the one piece of CIC-DUX4 chromatin evidence points AWAY** (`L-D1-MHCI-chromatin`) | `fusion-agnostic` mechanism; **checked on Ewing only, D1 unchecked and argued against** | **F5-US / F5-EU.** FDA approval of NDA 211723 withdrawn eff. **2026-06-22**; **no EU MA ever existed**; no sarcoma arm for any successor. **R4 (regulatory)** — triggered by a confirmatory-trial **safety** finding, **NOT R1**: the target was not invalidated | **UNTOUCHED-by-absence** (no EZH2i × ifosfamide datum). ⚠⚠ **BUT A HAZARD ON A DIFFERENT AXIS the alkylator lens does not capture: `L-V3-EZH2-CLASS-MYELOID` — hematologic second primary malignancies 5.7% vs 0% control, argued to be ON-TARGET class-level EZH2 biology (PMID 42599162, `Mechanistic`).** A clean alkylator call must not hide this |
+| **4** | **IFN-γ / JAK–STAT input** (recombinant IFN-γ) | Upstream of *NLRC5* / *CIITA*; raises class I + *TAP1/2* + tapasin + *LMP2/7* + β2m | `Clinical-Trial` (phase 0) / `Preclinical-Cell` | **Predicted BLUNTED AT THE RECEIVER — PMID 37092726: the CIC-DUX4 fusion containing the DUX4 CTD inhibits IFN-γ induction of ISGs** (§6) | **`fusion-agnostic` in mechanism — CHECKED, and the check FAILS for D1** | **F4** — approved for CGD and osteopetrosis, **no oncology indication**. Sarcoma: NCT01957709 **TERMINATED**, NCT03063632 COMPLETED. **R0** for round-cell | ⚠ **HAZARD — UNRESOLVED (BLUNT-risk).** Sustained IFN signalling is linked to chemo-/radio-resistance (19001271); the one Ewing in-vitro datum says IFN-γ did **not** alter chemosensitivity (17525260); *SLFN11* is itself an ISG and could cut the **other** way (30753225). ⚠ **And a documented fatal myocarditis with IFN-γ + high-dose cyclophosphamide (32269142)** — stated as literature, **not as advice about any person's regimen** |
+| **5** | **BET inhibition** | BRD4 bromodomain displacement from acetylated enhancers | `Preclinical-Cell` | **None. ⚠ And the June claim that BET/EZH2/CDK4 are CIC-DUX4 dependencies is UNSUPPORTED — audit defect D2** | `fusion-agnostic` mechanism | **F3** — NCT02419417 and NCT03936465 both **COMPLETED**. **R0** for MHC-I | **UNMEASURED** |
+| **6** | **DNMT inhibition** — decitabine, azacitidine | DNA hypomethylation → class-I and immune-response gene de-repression | `Preclinical-Animal` / **preprint** (42368028) | None | `fusion-agnostic` mechanism | **F4** (MDS). **R0** | **Direction unassignable for ifosfamide.** The located literature leans PROTECT/sensitise — but via ***MGMT* and *MLH1* with TEMOZOLOMIDE, a methylator, in glioma (P3). Ifosfamide is not a methylator.** A concentration- and class-mismatch flagged rather than glossed |
+| **7** | **CDK4/6 and CDK2 inhibition** | G1 arrest via CDK4/6–cyclin-D–RB, or CCNE1/CDK2 | `Preclinical-Cell` | ⚠ **Every CRISPR dependency number is an EWING-PROXY P1 NUMBER — `n = 0` CIC-DUX4 lines in the DepMap 24Q4 CRISPR matrix (`L-D1-CRISPR-N0`, 0.99)** | `fusion-agnostic` | varies by agent | ⚠ **BLUNT-RISK (HAZARD).** PMID 32109375 states antagonism with DNA-damaging agents as an expectation, **schedule-dependent** in pancreatic models. **And `CASE-BASELINE.md` §4: the alkylator CR requires cells in S-phase, while the relapse-seeding reservoir is slow-cycling — so a G1-arresting agent is aimed at the compartment already being handled AND may shield it** |
+| **8** | **BTX-A51** | CK1α / CDK7 / CDK9 multi-kinase | `Clinical-Trial` | — | `fusion-agnostic` | **ACTIVE_NOT_RECRUITING** (NCT06414434). ⚠ **It is the ONLY registered trial that names CIC-rearranged sarcoma as an eligible target** | **Not callable** — no data |
+| **HOLD** | **Junction ASOs · fusion-directed PROTACs/degraders · junction-specific vaccines/CAR-T/TCR-T · the MCL1 "re-arm the DUX4 death program" line** | require the fusion protein and a resolved junction | — | — | **`fusion-confirmed only` — DRIVER-CONTINGENT** | **HOLD.** Nothing new found on junction ASOs, fusion-directed degraders or CIC-DUX4 oligonucleotides. **Searched: PubMed, ClinicalTrials.gov. NOT searched: preprints, patents, company pipelines** (ADR-0026) | **Not callable.** MCL1: **still HOLD, still cardio-gated by prior anthracycline, still fusion-contingent** — drop-out across sweeps **99.1% → 91.3%** as D1 rose. **Neither over- nor under-stated** |
+
+### 9.2 DIETARY TRACK — thin by construction, and that is the honest report
+
+> **V3 has no Food, Supplement or Bioavailability specialist** — that capability sits in V1 (§2 row 6).
+> **This track is adjunctive at best and nothing in it is advanced as a candidate.**
+
+| Entry | Finding | Tier | Alkylator call |
+|---|---|---|---|
+| **Sulforaphane · butyrate · EGCG · curcumin** | **No tumour MHC-I measurement after dietary exposure, in ANY tumour type, was located.** Butyrate as an HDACi in Ewing: HDAC **IC50 1.5 mM**, G0/G1 arrest **IC50 0.68–0.76 mM** (29397557) — **mM in vitro vs systemic µM: a concentration mismatch of ~3 orders of magnitude** | `Mechanistic`, **P4** | **UNTOUCHED at food-level exposure.** **UNRESOLVED at supplement level** for the ROS-dependent part of the SOC mechanism. ⚠ Butyrate is **pro-metastatic in osteosarcoma** (40759300) |
+| **Isolated β-carotene / retinyl esters** | **DO NOT ADVANCE — documented human harm.** ATBC (8127329): lung-cancer incidence **+18%, 95% CI 3–36%**. CARET (8602180): **RR 1.28, 1.04–1.57** | `Clinical-Trial` — **harm** | **BLUNT signal** at pharmacologic retinol palmitate in one mouse cell study (32846153, abstract-only). **"Natural" is not "safe."** |
+| **Vitamin D / VDR** | **NOT ADVANCED.** `L-D1-VDR-AXIS`: *VDR* is **at the detection floor in BOTH branches** — Ewing median 0.2690, CIC-DUX4 median 0.0841 (TE441T 0.651 · NCCCDS1X1C1 0.084 · NCCCDS1X3C1 0.014). **No confidence assignable in either direction, and that is the finding.** The high-dose phase 3 (SOLARIS, 42545685) was **negative** | — | n/a. Deficiency correction is **host-level**, not a V3 candidate |
+
+### 9.3 `CONFLICT-2` — the Differentiation specialist's position, and it is WORSE than "retinoids vs p300/CBPi"
+
+**Position: the concern is LIVE, UNRESOLVED and ASYMMETRIC.** One arm (p300/CBP inhibition) has
+CIC-DUX4-direct evidence **including in vivo in an immunocompetent mouse**; the other (retinoid
+differentiation) has **none on this phenotype**. **The catalog should treat the retinoid arm as
+forward-lane and not additive until a co-treatment experiment exists.**
+
+| Proposition | Conf. |
+|---|---|
+| **P-a.** Retinoid transcription requires p300/CBP as a general mechanism | **0.80** (genetic double-KO, antisense, paralog ribozymes — **all non-sarcoma, P4**) |
+| **P-b.** …and that dependence holds at **pharmacologic** inhibitor exposure in this phenotype | **0.55** |
+| **P-c.** Neutral — no interaction | 0.30 |
+| **P-d.** Convergent — the retinoid *squelches* p300 off CIC-DUX4 targets | 0.15 |
+| **P-e.** **A retinoid adds independent, durable benefit on top of p300/CBP inhibition** | **0.10** |
+
+**Four things this lane did not expect, and all four matter:**
+1. **The conflict is NOT retinoid-specific — it reaches the shared HDACi entry.** HDAC1/2-inhibition-driven
+   differentiation was **reversed by targeted p300 degradation** in a CRC organoid (**PMID 40633623**).
+   **So entry 1 antagonises entry 2 as well as entry 3's successor** — V3's top two clinical entries are
+   mutually antagonistic on published evidence.
+2. **No paralog escape.** Retinoid-induced differentiation needs **p300, not CBP** (9607768), and
+   **CIC-DUX4 itself depends on p300** — both arms point at the same protein. And **PMID 40093518**:
+   existing p300/CBP inhibitors *"have so far been unable to differentiate between these closely related
+   proteins."*
+3. **The only p300/CBP-independent retinoid route is PCAF/KAT2B** (9620851, 14581481) — **cell-free /
+   overexpression evidence, never tested under p300/CBP catalytic inhibition.** `Mechanistic`, 0.25. ⚠ And
+   there is a branch-specific reason it may not help: **RIP140/*NRIP1*, which SUPPRESSES retinoid response,
+   is high in all three CIC-DUX4 lines — 5.35–5.86 vs Ewing 0.12, complete separation.**
+4. **The ONE published record pairing a p300/CBP inhibitor with a retinoid is a myeloma paper
+   (24416428), and it runs the alkylator-friendly way:** the inhibitor **C646 abolished an ATRA effect that
+   causes MELPHALAN resistance.** Melphalan is an alkylator. **That is the closest analogue in the
+   literature to this phenotype's central question, and it says the p300/CBP inhibitor REMOVED a
+   retinoid-driven alkylator-resistance effect.** ⚠ One paper, one disease, abstract-level, concentration
+   not stated → `[VERIFY]`. **Absence of a test is not evidence of additivity.**
+
+**Retinoid alkylator call: ⚠ BLUNT-RISK, BIDIRECTIONAL → HAZARD FLAG.** Against: G1 arrest, plus the
+retinoid → alkylator-resistance signal (24416428). For: **ALDH1A1/3A1 down-regulation sensitises to
+activated cyclophosphamide (15470086)** — and retinoid signalling *induces* ALDH1A1, so the retinoid would
+push the **wrong** way on the very enzymes that detoxify an oxazaphosphorine. **A concrete,
+mechanism-level hazard to the index phenotype's defining response, and it is the first time this lane has
+had one.** **No ifosfamide-specific retinoid study exists.**
+
+⚠ **A correction to this lane's own briefing of its specialist, recorded (ADR-0025 §1): `TE441T` is NOT the
+line with the highest retinoid-receptor values across the board.** It is highest for **`RXRA` and `VDR`
+only** and **lowest for `RARA` and `RARG`** — and it is the outlier on **`ALDH1A1` (1.5261), `ALDH1A3`
+(1.4854) and `DHRS3`**. **So the "machinery-rewired" reading of `L-D1-RETINOID-AXIS` is carried mostly by
+the two NCC lines, which the register itself says may not be independent.** That weakens the row's n from
+"3 lines" toward "2 possibly-non-independent lines + 1 contested line."
