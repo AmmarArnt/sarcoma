@@ -243,9 +243,10 @@ corrected definition that exists and has never been applied.**
 **content** audit, not an identifier audit — the dispatch's warning is correct that **a grep-based
 identifier audit is blind to most of these classes**, and the column below says so for each.
 
-**Defect count: 3 confirmed defects IN V3's Era-B citation spine (one of them new tonight, and it is a
-recovery as much as a defect), plus 2 defects OUTSIDE the spine — one in a source V3 cites, one in live
-agent/skill infrastructure. 0 fabricated identifiers across 22 PMIDs.**
+**Defect count: 7 — of which 5 are IN V3's Era-B citation spine (D1, D2, D3, D6, D7; D3 is a recovery as
+much as a defect and D7 is resolved tonight), 1 is in a source V3 cites (D4), and 1 is in live
+agent/skill infrastructure (D5). 0 fabricated identifiers across 24 PMIDs re-fetched this session.**
+**Exactly 1 of the 7 would be found by a grep-based identifier audit.**
 
 > ⚠ **The audit's own error rate, recorded rather than smoothed (ADR-0025 §1).** This audit initially
 > scored **two further defects against PMID 38438376** — that the repository quotes only the *CCND1* half
@@ -268,6 +269,9 @@ agent/skill infrastructure. 0 fabricated identifiers across 22 PMIDs.**
 | **D3** | **The pair D1 + D2 together** | — | **NEW TONIGHT, and it is a correction the lane owes June: the two misattributions are a SWAP, not two independent errors.** **PMC10814785 contains `dCBP-1` ×17**; PMC8511258 contains `iP300w` ×103 and `dCBP-1` ×0. **The correct source for a dCBP-1 claim is PMC10814785 / PMID 38275898; the correct source for an iP300w claim is PMC8511258.** | Identifier swap between two papers on the same topic | **NO.** Both identifiers are real, both resolve, both are on-topic. Only a **term-level full-text grep against the specific claim** finds it — which is what was run tonight. |
 | **D4** | **PMID 42599162** (Clin Cancer Res 2026) — the class-level EZH2i safety anchor | Resolves; abstract read in full tonight. | **Not a defect in V3's citation — a defect IN THE CITED SOURCE, which is a different and under-appreciated category.** The paper's own abstract states: *"In March 2026, Ipsen voluntarily withdrew … tazemetostat (Tazverik) **from all markets and indications**."* **Both the date and the scope are wrong against the primary record**: the **FDA approval** withdrawal was effective **2026-06-22**, and it was **not** "all markets" — HUTCHMED (China/HK/Macau) and Eisai (Japan) acted separately and **no EU marketing authorisation ever existed.** The paper's *scientific* argument is unaffected; its regulatory sentence is not quotable. | **Defect in a cited source** — the citation is correct, the source is wrong about a perishable fact | **NO.** Nothing about the identifier or the quotation is wrong. Only checking the **primary record** (Federal Register) against the secondary literature finds it — which is exactly why `docs/09` routes a withdrawal-of-approval question there. |
 | **D5** | **The string `2026-03-09` as tazemetostat's withdrawal date, in FOUR live `.claude` files** — enumerated by `grep -rln "2026-03-09" .claude/` tonight: **`agents/v3-lead.md`** · **`skills/sarcoma-contract/SKILL.md`** (line 79) · **`skills/sarcoma-vector-context/SKILL.md`** · **`skills/sarcoma-orchestrator-intake/SKILL.md`** | — | **Stale perishable fact in live project infrastructure, and THREE of the four are SKILLS — so this is not a V3 problem.** `sarcoma-contract` is loaded by **every lead, every sub-agent and the orchestrator**; `sarcoma-orchestrator-intake` by the orchestrator; `sarcoma-vector-context` by all four vectors. **Every agent in the project is currently handed the wrong date, and this lane was handed it twice tonight** (agent file + contract skill). Correct: **FDA approval of NDA 211723, all three indications, withdrawn effective 2026-06-22.** `sarcoma-contract` **also** carries the retracted FISH range **"14–46%"** at line 23 (correct: **14–43%**, the 46% upper bound retracted 2026-12-19) — the only file in `.claude/` that does. | **Stale perishable fact in shared infrastructure** | **YES — these are the ONLY defects in the whole audit a grep WOULD find.** `grep -rn "2026-03-09" .claude/` → 4 files; `grep -rn "14–46" .claude/` → 1 file. **That is the audit's own lesson, quantified: 1 grep-findable defect class out of 5, and the 4 that matter most to the science are invisible to it.** ⚠ **`.claude/` was off limits tonight; this is RECORDED, not fixed** (ADR-0025 §1). It needs an owner-gated change. |
+
+| **D6** | **PMID 18657862**, as rendered by **`protocol-v5` §4** — *"what correlated with lysis was **NKG2D and DNAM-1 ligand density**"* | Resolves; abstract read in full. | **NOT SUPPORTED BY THE ABSTRACT.** What the paper reports is **receptor-dependence shown by blockade** (*"critically **depended on** the combination of NKG2D and DNAM-1 signaling, since **blocking** either of these receptors abrogated lysis"*) plus the separate fact that EWS lines and primary cells **express** those ligands. **It never reports a density–lysis correlation.** Found independently by the Epigenetic specialist and confirmed against the abstract this lane had already fetched. ⚠ **This lane's own first draft of §4.2 reproduced the same overstatement and has been corrected in place, with the correction recorded** (§4.2a). | Right-identifier-on-a-**subtly**-wrong-claim | **NO.** The identifier is right, the paper is right, the direction is right — only the **inferential step** is invented. This is the hardest class in the whole taxonomy and the one most likely to propagate, because the wrong version is the version that supports an argument. |
+| **D7** | **`CASE-BASELINE.md` §5a** lists *"DUX4-STAT1/ISG antagonism"* among CIC-DUX4-direct evidence **without an identifier** | — | **The claim is TRUE and the source exists** — **PMID 37092726**, eLife 2023;12:e82057, verified live tonight — **but the baseline carries it with no identifier**, which places it in the audit's largest class (*"named sources with no resolvable identifier at all"* — 11 such across the three Era-A audits). **It is load-bearing: it is the mechanism that kills `[FH-N17.1]` (§6).** | Named source with **no resolvable identifier** | **PARTIALLY.** A grep for *"DUX4-STAT1"* finds the *phrase*; nothing tells a grep whether an identifier is attached or whether the claim is sound. **Resolved tonight: the identifier is PMID 37092726 and it is on-target** (*"the CIC-DUX4 fusion containing the DUX4 CTD in a sarcoma cell line inhibit IFNγ induction of ISGs"*). **Proposed: attach it.** |
 
 ### 3.1 Clean rows — checked and found sound
 
@@ -321,12 +325,49 @@ From V3's own Sim 17, **carried as Ewing / P1, two lines, one night, not re-deri
 | arm | genes | direction | NK consequence |
 |---|---|---|---|
 | **inhibitory heavy chain** | *HLA-B* +1.15 (RDES, p = 4.1 × 10⁻⁴), +3.54 (SKES1) | **up** | removes missing-self; **enables CD8** |
-| **activating** | *ULBP1* +0.71/+0.50, *ULBP2* +1.03, *ULBP3* +0.36/+1.18 | **up** | **raises NKG2D ligand density — the variable PMID 18657862 found actually correlated with lysis in Ewing** |
+| **activating** | *ULBP1* +0.71/+0.50, *ULBP2* +1.03, *ULBP3* +0.36/+1.18 | **up** | **raises NKG2D ligand supply — the receptor pair PMID 18657862 showed Ewing lysis DEPENDS on** (see the correction in §4.2a: *not* "ligand density correlated with lysis") |
 | **inhibitory brake** | *HLA-E* +0.65 (RDES) | **up** | **arms NKG2A** |
 
 > **The specific sentence "raising class I therefore antagonises NK" quotes one of three arms.** The arm it
 > omits is the one the Ewing NK literature identifies as operative. **Nobody has written this down**, and
 > it is why `CONFLICT-1`'s mechanism is narrower than its wording.
+
+### 4.2a ⚠ A DEFECT FOUND IN THE CATALOG'S OWN WORDING — and in this lane's first draft of it
+
+**Found by the Epigenetic specialist tonight, independently, and confirmed against the abstract this lane
+had already fetched.** `protocol-v5` §4 renders PMID 18657862 as: *"what correlated with lysis was **NKG2D
+and DNAM-1 ligand density**."* **That is not in the abstract.** What the abstract supports, verbatim, is:
+*"NK cell cytotoxicity to EWS cells critically **depended on the combination of NKG2D and DNAM-1
+signaling**, since **blocking** either of these receptors abrogated lysis by resting NK cells"* — plus the
+separate observation that EWS lines and primary tumour cells **express** ligands for those receptors.
+
+> **Receptor-dependence shown by blockade ≠ a ligand-density–lysis correlation.** The paper never reports
+> the correlation. **This is the "right identifier on a subtly wrong claim" class**, and it matters because
+> the density framing is exactly what a "more ULBP therefore more lysis" argument leans on.
+
+**This lane's first draft of §4.2 reproduced the same overstatement and has been corrected above.
+Recorded, not quietly fixed** (ADR-0025 §1): **the audit caught a defect in its own output, which is the
+only reason it is credible when it reports one in someone else's.** **Logged as audit defect D6 (§3).**
+
+**Consequence for `[FH-N17.2]`:** the argument **survives and is unchanged in substance** — the activating
+arm still moves and Ewing lysis still *depends* on that receptor pair — but **the dose–response step is not
+published** and must not be implied. Confidence stays **0.65** on the disaggregation; **a claim that more
+ULBP yields more lysis is `[VERIFY]` and is not made here.**
+
+### 4.2b A third strand, from the Epigenetic specialist: `CONFLICT-1` is partly a conflict BETWEEN EFFECTOR ARMS, not between papers
+
+**Both PMID 21191066 and PMID 18657862 test NK killing only. Neither tests CD8 killing, and neither tests
+checkpoint blockade.** But **CLIN-9 is *epigenetic priming → checkpoint*** — a **CD8/checkpoint** route.
+
+> **So `CONFLICT-1` demotes a CD8/checkpoint hypothesis on the strength of two NK-cytotoxicity papers.**
+> Raising class I is **inhibitory for NK** and **enabling for CD8** — these are not the same sign, and the
+> two papers speak only to the first.
+
+⚠ **This does NOT restore CLIN-9, and this lane does not propose restoring it** — that call belongs to the
+V4 lead, and the honest basis for ninth place is still *"the net is unmeasured."* What it establishes is
+that **the demotion's evidentiary basis is cross-arm**, which is a different and weaker thing than
+*"published round-cell data point that way"* implies. **Confidence 0.85** that the two papers are NK-only
+(read directly from both abstracts).
 
 ### 4.3 A second, independent instance — from a different lever (new tonight)
 
@@ -489,20 +530,69 @@ druggable layer above a non-druggable transactivator is IFN-γ / JAK1-JAK2 / STA
 substantially more feasible intervention class than EZH2 inhibition**, with an entirely different and
 well-documented harm profile.
 
-**The strongest objection, stated against my own hypothesis.** The CIC-DUX4-direct literature includes
-**DUX4-mediated STAT1/ISG antagonism** (listed as CIC-DUX4-direct evidence in `CASE-BASELINE.md` §5a). **If
-the driver antagonises the ISG programme, the IFN route may be blocked at the very node that makes the
-transactivator hypothesis attractive** — which is self-undermining and is why the adequacy gate below is
-not optional. ⚠ **And a second objection: raising IFN tone also arms the brakes** — PD-L1, *HLA-E*
-(the NKG2A ligand, §4.2) and IDO1 all rise under IFN-γ. *One* of those is mitigated here: `L-NAD-kmo`
-established that ***IDO1*, *IDO2* and *TDO2* are ALL at the expression floor** in these lines, so the IDO
-brake specifically may be less available than it is generically. **PD-L1 and *HLA-E* are not mitigated.**
+### ⚠⚠ `[FH-N17.1]` WAS KILLED BY PUBLISHED LITERATURE ON THE NIGHT IT WAS GENERATED — and this is the most consequential result in this file
 
-**Confidence.** **0.55 that the layer argument is correct** — **capped at its parent row's 0.55 and
-deliberately not exceeding it**, since it inherits `L-D1-MHCI-chromatin` entirely. **0.00 offered that an
-IFN-axis intervention would produce benefit.** **0.40** that `[FH-N17.1]` and §1.3(b) describe the same
-mechanism (*NLRC5* needing IFN co-signal), which would make Sim 44 Arm D's dissociation the first
-observation consistent with it in a sarcoma line.
+**The self-undermining objection this lane raised against its own hypothesis is not speculative. It is
+published, on-target, and was found by the Epigenetic specialist and re-verified live by this lane tonight.**
+
+> **PMID 37092726** — *"Human DUX4 and mouse Dux interact with STAT1 and broadly inhibit
+> interferon-stimulated gene induction"*, **eLife** 2023;12:e82057, Spens/Tapscott (Fred Hutchinson).
+> **Verbatim from the abstract, re-fetched from NCBI 2026-12-28:**
+> - *"expression in cancers **suppresses IFNγ induction of major histocompatibility complex class I (MHC
+>   class I)** and contributes to immune evasion"*
+> - *"the DUX4 protein **interacts with STAT1** and broadly suppresses expression of IFNγ-stimulated genes
+>   by **decreasing bound STAT1 and Pol-II recruitment**"*; requires conserved **(L)LxxL(L) motifs in the
+>   carboxyterminal region of DUX4**, and **STAT1 Y701 phosphorylation enhances the interaction**
+> - and decisively: *"**the CIC-DUX4 fusion containing the DUX4 CTD in a sarcoma cell line inhibit IFNγ
+>   induction of ISGs**."*
+
+**`[FH-N17.1]` as originally stated proposed IFN-γ / JAK–STAT1 as the druggable layer above a non-druggable
+transactivator. The driver blocks exactly that layer, at exactly that node, in exactly that cell type.**
+**The hypothesis is KILLED in its monotherapy form, by literature, on the same night it was generated.**
+
+> **AND THIS IS THE FILE'S HEADLINE, because the two negatives converge.** On the **D1 branch — one of the
+> two joint-highest posteriors — BOTH candidate layers for V3's MHC-I bridge are compromised:**
+> - **chromatin**, because the class-I promoters look **competent** (`L-D1-MHCI-chromatin`: *HLA-B* carries
+>   H3K4me3 in 0/3 primary tumours and 0/4 cell-line samples as the least-active gene; *NLRC5*'s promoter
+>   open 7/7) — **there is little for an EZH2 inhibitor to de-repress**; and
+> - **IFN / transactivator**, because **the driver binds STAT1 and suppresses IFN-γ induction of MHC class
+>   I** (PMID 37092726).
+>
+> **Confidence that both layers are compromised on the D1 branch: 0.60.** `Mechanistic` + `Preclinical-Cell`.
+> **This is a NEGATIVE result about V3's own central idea and it is reported here, in V3's own summary.**
+
+**But the same mechanism makes a POSITIVE, testable prediction, and this is the reframing that survives.**
+If the block is **at STAT1, imposed by the DUX4 CTD**, then:
+1. **IFN-γ monotherapy is predicted to FAIL on the D1 branch** — the receiver is blocked, not the input.
+   *(This also means the existing `L-V4-IFN-INPUT` "input-limited" reading and this "receiver-blocked"
+   reading make **opposite predictions about exogenous IFN-γ** — flagged by the Epigenetic specialist, and
+   that is a clean discriminating experiment for V4's lane.)*
+2. **Removing or suppressing the driver should RESTORE IFN-γ responsiveness.** **Sim 44 Arm D is consistent
+   with the first half of this**: driver knockdown raised *NLRC5* — an **IFN-γ-induced** transactivator —
+   by **+2.6050 with no exogenous interferon at all.**
+3. **And it explains §1.3(2)'s dissociation better than either candidate there does:** driver removal
+   relieves the STAT1 block and lets the ISG-responsive arm (*NLRC5*, *TAP1*, *PSMB9*) rise, while the
+   heavy chains need an actual IFN-γ **input** that the culture never received. **That unifies the
+   dissociation, the tissue-vs-knockdown tension, and the DUX4–STAT1 mechanism in one account.**
+   **Confidence 0.45** that this account is correct — raised above the 0.40 given to the bare
+   IFN-co-signal reading in §1.3(b) because PMID 37092726 supplies the missing mechanism, and capped there
+   because **no experiment in this account has been run.**
+
+**Revised hypothesis, stated so it can fail:** *On the D1 branch the class-I block is at **STAT1**, imposed
+by the DUX4 CTD. Therefore **IFN-γ alone will not raise class I there**, and **driver-directed suppression
+is a prerequisite for, not an alternative to, an IFN-axis lever.*** Tier `Mechanistic`.
+
+⚠ **A second objection that survives independently: raising IFN tone arms the brakes.** PD-L1, *HLA-E* (the
+NKG2A ligand, §4.2) and IDO1 all rise under IFN-γ. **One is mitigated here** — `L-NAD-kmo` established
+*IDO1*, *IDO2* and *TDO2* are **all at the expression floor** in these lines. **PD-L1 and *HLA-E* are
+not.** ⚠ **A third: a documented fatal myocarditis with IFN-γ plus high-dose cyclophosphamide (PMID
+32269142, via the Epigenetic specialist, abstract-level).** **This phenotype's regimen is alkylator-based
+and it has had prior anthracycline.** That is a **class-level documented harm** on the IFN axis and it is
+stated here as literature, **not as advice about any person's regimen** (`SCOPE.md`).
+
+**Confidence, final.** **0.55 that the layer argument (suppression is transactivator-level) is correct** —
+**capped at its parent row's 0.55 and deliberately not exceeding it.** **0.00 that an IFN-axis intervention
+would produce benefit on this branch, and now with a published mechanism for why it would not.**
 
 **Falsifier `K-N17-A`, with its adequacy gate evaluated FIRST.** In a CIC-DUX4 model, stimulate with
 IFN-γ and measure the class-I module.
