@@ -281,7 +281,7 @@ is one in which a p300/CBP-independent coactivator route (§3.4) would be the on
 | **p300/CBP inhibition itself** (§3.6) | removes p300/CBP-dependent enhancer activity → cell-cycle arrest / senescence | CDS 34642317, 41299516; Ewing 39367409, 40890402 | it *is* the p300/CBP lesion | CDS: fusion-confirmed; Ewing: EWS::FLI1-dependent | §9 — **HAZARD flag, competing signs** |
 | **Class I HDAC inhibition** (HDAC1/2/3) | raises H3K27ac/H3K9ac at HDAC-bound regions → derepresses differentiation genes; HDAC3–NCoR blocks MYOD-driven myogenic differentiation | Ewing 34654445 (class I; **HDAC1/2 CRISPR-KO block local growth in xenografts**; increased endothelial and neuronal differentiation; **mimics EZH2 RNAi**), 31025088 (HDAC3 is an EWS-FLI1 target), 27956629 (RMS: HDAC3/NCoR) | **Yes in CRC organoid** (40633623) | Ewing: **EWS-FLI1/EWS-ERG-dependent** | §7, §9 — **SENSITISE-leaning** |
 | **Butyrate (as an HDACi)** | class I/IIa HDAC inhibition | Ewing 29397557: **HDAC IC50 1.5 mM (1 h), G0/G1 arrest IC50 0.68–0.76 mM (72 h)**, βIII-tubulin re-expressed | presumably (HDACi class) | Ewing lines | **mM vs systemic µM — mismatch**; **pro-metastatic in osteosarcoma (40759300)** |
-| **EZH2/PRC2 inhibition** | de-represses H3K27me3-marked genes; EZH2 held neuro-ectodermal/endothelial differentiation closed in EWS-FLI1 tumours (19289832, title-level, abstract not read) | RMS 37858275 (EZH2i + RA); synovial 39550391 | **opposite chromatin direction** to p300/CBPi | fusion-confirmed in each | ⚠ **0/27** round-cell lines EZH2-dependent — an **Ewing-proxy P1** number (`L-V3-PRC2dep`); de-repression ≠ dependency. Tazemetostat: FDA approval withdrawn eff. 2026-06-22 per `CLAUDE.md` (**carried, not re-fetched tonight**) |
+| **EZH2/PRC2 inhibition** | de-represses H3K27me3-marked genes; EWS/FLI1 binds the *EZH2* promoter and induces it; EZH2 maintains an undifferentiated phenotype and blocks endothelial and neuro-ectodermal differentiation, and **EZH2-mediated silencing depends on HDAC activity** (19289832, Ewing, abstract read) | RMS 37858275 (EZH2i + RA); synovial 39550391 | **opposite chromatin direction** to p300/CBPi | fusion-confirmed in each | ⚠ **0/27** round-cell lines EZH2-dependent — an **Ewing-proxy P1** number (`L-V3-PRC2dep`); de-repression ≠ dependency. Tazemetostat: FDA approval withdrawn eff. 2026-06-22 per `CLAUDE.md` (**carried, not re-fetched tonight**) |
 | **SUMOylation inhibition to unlock RA response** | SUMOylation silences ATRA-responsive genes in non-APL AML | 29487199 (2-D08, anacardic acid) | n/a — still RAR | AML | an *unlocking* strategy for the retinoid arm, not an independent route. ⚠ Anacardic acid is classically described as a HAT inhibitor `[no direct citation; recalled, VERIFY]` — in that paper it *enhanced* ATRA response and the authors attribute it to SUMO inhibition |
 | **Vitamin D / VDR** | — | not readable here | — | — | **not advanced** (§5) |
 
@@ -345,9 +345,9 @@ specialist owns the class landscape and the lead will merge.
 | **HDAC1/2** | HDAC1/2 catalytic inhibition → H3K27ac/H3K9ac gain at HDAC1/2-bound open chromatin → differentiation genes up; **reversed by p300 degradation** | 40633623 (CRC organoid) | P4 |
 | **HDAC1/2** (Ewing) | CRISPR-KO of individual class I HDACs (HDAC1, HDAC2) blocks invasiveness and local xenograft growth; HDACi mimic EZH2 RNAi; increased endothelial and neuronal differentiation; **synergy with an EED inhibitor** | 34654445 (Ewing) | **P1, EWS-FLI1+** |
 | **HDAC3** | EWS-FLI1 transcriptionally upregulates *HDAC3*; entinostat → G0/G1 arrest, ROS, DNA damage, HR impairment; HDAC3–NCoR blocks MYOD1 in RMS (the **NCoR/HDAC3** complex is also the canonical nuclear-receptor corepressor, so HDAC3 loss is the isoform-specific way to relieve RAR corepression) | 31025088 (Ewing, **EWS-FLI1/EWS-ERG-dependent sensitivity**), 27956629 (RMS) | P1 |
-| **HDAC6** | selective inhibition regulates *EWSR1-FLI1* expression through the *EWSR1* promoter | 34345016 (title only; abstract not read) `[VERIFY]` | P1 |
-| **HDAC8** | STAG2-mutant Ewing | 42677456 (title only; abstract not read) `[VERIFY]` | P1 |
-| **Pan / class I**, replication | HDACi downregulate RRM1/RRM2/CHK1/WEE1 and MCM2-7/CDT1 → **impaired DNA replication and replication-stress response**; also lower BRD4 protein | 40478628 (Ewing) | P1 |
+| **HDAC6** | active nuclear HDAC6 keeps SP1 acetylated, which supports binding of the **SP1/P300 activator complex** to the *EWSR1* and *EWSR1-FLI1* promoters; selective HDAC6 inhibition impairs that binding and **down-regulates *EWSR1-FLI1*** — i.e. **p300 sits upstream of the fusion gene's own expression in Ewing**, a second reason p300/CBP inhibition reaches the Ewing driver | 34345016 (Ewing; abstract read; mechanism claim abstract-level) | **P1, EWSR1-FLI1+ only** |
+| **HDAC8** | an enriched DepMap vulnerability in **STAG2-mutant Ewing**; CRISPR and an HDAC8 degrader (XY-09-36) confirm; framed as cohesin regulation — **a dependency/death route, not differentiation** | 42677456 (Ewing, DepMap-derived → **Ewing-proxy P1**) | P1 |
+| **Pan / class I**, replication (not differentiation) | HDACi downregulate RRM1/RRM2/CHK1/WEE1 and MCM2-7/CDT1 → **impaired DNA replication and replication-stress response**; also lower BRD4 protein | 40478628 (Ewing) | P1 |
 | HDACi + ATRA in primary non-APL AML | modest, donor-dependent CD11b gains; **authors state it does not establish restored retinoid signalling**; BET-bromodomain-annotated compounds were *enriched* for RARE-reporter activity, class I HDAC annotations were not | 43173910 | P4 |
 
 **Clinical precedent for the HDACi + retinoid pairing** (paediatric, not sarcoma-specific): PBTC-026 added vorinostat +
@@ -436,8 +436,9 @@ orders short. **No human PK puts a retinoid at tumour-tissue 5–10 µM.**
 - **Fenretinide:** no alkylator data. **UNTOUCHED by evidence (≠ neutral).** ROS-generating, so the ROS axis of ifosfamide is
   *a* hypothetical interaction; **not examined in any source fetched.**
 - **Dietary butyrate:** theoretical G0/G1 arrest at mM concentrations (29397557) is not reachable systemically; **UNTOUCHED**
-  at achievable exposure; separately **pro-metastatic** in osteosarcoma models (40759300: U2OS/143B/MG-63 migration via
-  Wnt/β-catenin; accelerated metastasis in vivo — species/route in the paper, not the abstract).
+  at achievable exposure; separately **pro-metastatic** in osteosarcoma models (40759300: butyrate supplementation raised migration of U2OS/143B/MG-63 cells via
+  Wnt/β-catenin; the abstract text I hold is truncated at "in vivo models further confirmed bu…", so the in-vivo
+  claim, its species and its route are `[VERIFY]` — v6 recorded accelerated pulmonary metastasis).
 - **Vitamin D, deficiency correction:** **UNTOUCHED.**
 
 ### 9.5 Chemo-interaction screen lines (`sarcoma-chemo-interactions`; pharmacology as literature, not applied to any person)
@@ -600,7 +601,7 @@ line; entinostat (class I) ± A-485/iP300w; readouts: H3K27ac CUT&Tag at differe
 **HDAC:** 34654445 · 31025088 · 27956629 · 29397557 · 41463266 · 40478628 · 31146004 (title-level only)
 **Vitamin D / dietary:** 42545685 · 43014140 · 41872253 · 32916897 · 35184385 · 31867158 · 40759300 · 8127329 · 8602180
 **Case / cell-cycle context (carried, re-fetched):** 40542203 · 38438376
-**Title-level only (abstract not read; flagged `[VERIFY]` where used):** 34345016 · 42677456 · 19289832
+**Also read at abstract level tonight:** 34345016 · 42677456 · 19289832 · 31146004 (HDACi-induced *ATP2A3* with p300 at the promoter, HCC; used only as a near-miss in §4)
 **Registry (ClinicalTrials.gov API v2, 2026-12-28):** NCT06403436 · NCT07355855 · NCT06528769 · NCT04068597 · NCT07772024 · NCT03568656 · NCT00217412
 **Unresolvable identifiers printed:** **0.** Named claims with `[no direct citation]`: the anacardic-acid HAT-inhibitor aside (§4) and the NRIP1 = RIP140
 alias (taken from Sim 40's own annotation, not a fetched source).

@@ -2442,7 +2442,7 @@ harder, not easier.**
 | Part | Pre-registered criterion | Outcome |
 |---|---|---|
 | A | **K-A1 adequacy, evaluated FIRST** | **PASSES** — *NAMPT* pan-cancer mean gene effect −0.4357. |
-| A | **K-A2 lineage specificity** | **Does not fire — by 0.0024, and that is not a result.** Δ −0.1024 against a |Δ| < 0.10 bar, **p = 0.295**, 8/27 lines below −0.5. **Honest reading: CRISPR dependency is NOT lineage-selective.** |
+| A | **K-A2 lineage specificity** | **Does not fire — by 0.0024, and that is not a result.** Δ −0.1024 against a \|Δ\| < 0.10 bar, **p = 0.295**, 8/27 lines below −0.5. **Honest reading: CRISPR dependency is NOT lineage-selective.** |
 | A | **K-A3 Preiss–Handler escape** | **FIRES.** *NAPRT* 59.7th pan-cancer percentile, **0/27 at floor**. The nicotinic-acid bypass is intact. |
 | B | **K-B0 assay adequacy, evaluated FIRST** | **PASSES in both arms** (26.3% / 20.9% never reach IC50; sd at the 100th percentile). |
 | B | **K-B1 no selective sensitivity** | **Does not fire, twice, independently.** |

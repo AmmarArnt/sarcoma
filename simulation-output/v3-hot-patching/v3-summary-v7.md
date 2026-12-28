@@ -243,10 +243,11 @@ corrected definition that exists and has never been applied.**
 **content** audit, not an identifier audit — the dispatch's warning is correct that **a grep-based
 identifier audit is blind to most of these classes**, and the column below says so for each.
 
-**Defect count: 7 — of which 5 are IN V3's Era-B citation spine (D1, D2, D3, D6, D7; D3 is a recovery as
-much as a defect and D7 is resolved tonight), 1 is in a source V3 cites (D4), and 1 is in live
-agent/skill infrastructure (D5). 0 fabricated identifiers across 24 PMIDs re-fetched this session.**
-**Exactly 1 of the 7 would be found by a grep-based identifier audit.**
+**Defect count: 8 — of which 6 are IN V3's Era-B citation and method spine (D1, D2, D3, D6, D7, D8; D3 is
+a recovery as much as a defect and D7 is resolved tonight), 1 is in a source V3 cites (D4), and 1 is in
+live agent/skill infrastructure (D5). 0 fabricated identifiers across 24 PMIDs re-fetched by this lane and
+~176 across the specialist files.**
+**Exactly 1 of the 8 — D5 — would be found by a grep-based identifier audit.**
 
 > ⚠ **The audit's own error rate, recorded rather than smoothed (ADR-0025 §1).** This audit initially
 > scored **two further defects against PMID 38438376** — that the repository quotes only the *CCND1* half
@@ -272,6 +273,8 @@ agent/skill infrastructure (D5). 0 fabricated identifiers across 24 PMIDs re-fet
 
 | **D6** | **PMID 18657862**, as rendered by **`protocol-v5` §4** — *"what correlated with lysis was **NKG2D and DNAM-1 ligand density**"* | Resolves; abstract read in full. | **NOT SUPPORTED BY THE ABSTRACT.** What the paper reports is **receptor-dependence shown by blockade** (*"critically **depended on** the combination of NKG2D and DNAM-1 signaling, since **blocking** either of these receptors abrogated lysis"*) plus the separate fact that EWS lines and primary cells **express** those ligands. **It never reports a density–lysis correlation.** Found independently by the Epigenetic specialist and confirmed against the abstract this lane had already fetched. ⚠ **This lane's own first draft of §4.2 reproduced the same overstatement and has been corrected in place, with the correction recorded** (§4.2a). | Right-identifier-on-a-**subtly**-wrong-claim | **NO.** The identifier is right, the paper is right, the direction is right — only the **inferential step** is invented. This is the hardest class in the whole taxonomy and the one most likely to propagate, because the wrong version is the version that supports an argument. |
 | **D7** | **`CASE-BASELINE.md` §5a** lists *"DUX4-STAT1/ISG antagonism"* among CIC-DUX4-direct evidence **without an identifier** | — | **The claim is TRUE and the source exists** — **PMID 37092726**, eLife 2023;12:e82057, verified live tonight — **but the baseline carries it with no identifier**, which places it in the audit's largest class (*"named sources with no resolvable identifier at all"* — 11 such across the three Era-A audits). **It is load-bearing: it is the mechanism that kills `[FH-N17.1]` (§6).** | Named source with **no resolvable identifier** | **PARTIALLY.** A grep for *"DUX4-STAT1"* finds the *phrase*; nothing tells a grep whether an identifier is attached or whether the claim is sound. **Resolved tonight: the identifier is PMID 37092726 and it is on-target** (*"the CIC-DUX4 fusion containing the DUX4 CTD in a sarcoma cell line inhibit IFNγ induction of ISGs"*). **Proposed: attach it.** |
+
+| **D8** | **`sims/34-d1-class-i-transactivator-newprovider/` describes iP300w as a "bromodomain inhibitor"** | — | **Wrong mode, and the consequence is structural, not cosmetic.** **PMID 40093518**'s abstract states iP300w binds the **HAT domain**. Found by the Differentiation specialist. **Every CIC-DUX4 p300/CBP datum this project rests on used a catalytic / HAT-directed tool or degrader** (iP300w 34642317; BT-O2C 40093518; A-485 28953875) — **while the clinical-grade agent, inobrodib, is a BROMODOMAIN inhibitor** (37995682). **So the agent the evidence is built on and the agent a patient could reach inhibit p300/CBP by different mechanisms, and the catalog has treated them as interchangeable.** PMID 35902886 shows the mode matters: **catalytic** p300/CBP inhibition, **not** BET inhibition, curtailed IRF1-driven transcription. | **Wrong mechanism attached to a right compound** — a variant of context-stripping | **NO.** Both compounds are real, both identifiers resolve, both are p300/CBP agents. Only reading the pharmacology finds it. ⚠ **Sim 34 was NOT edited** (ADR-0025 §1) — recorded here. |
 
 ### 3.1 Clean rows — checked and found sound
 
@@ -560,6 +563,27 @@ transactivator. The driver blocks exactly that layer, at exactly that node, in e
 >
 > **Confidence that both layers are compromised on the D1 branch: 0.60.** `Mechanistic` + `Preclinical-Cell`.
 > **This is a NEGATIVE result about V3's own central idea and it is reported here, in V3's own summary.**
+
+#### ⚠ The counter-evidence, found by BOTH specialists independently, and it does not refute the above — it completes it
+
+**PMID 41299516** (*Mol Cancer* 2025, `Preclinical-Animal`, **mouse CIC::DUX4 model**): **genetic
+inactivation of the fusion, OR p300/CBP inhibition, RESTORES MHC-I and converts the tumour from "cold" to
+"hot."** That is the **strongest positive evidence for the bridge on the D1 branch that exists**, and a
+pessimistic reading of §6 would be wrong to omit it.
+
+**It does not contradict the convergent negative — it confirms the REVISED prediction.** Note what the
+restoring interventions are: **fusion inactivation** and **p300/CBP inhibition**, i.e. **driver-directed
+suppression**. Neither is an EZH2 inhibitor and neither is an IFN-axis agent. **So the published picture on
+the D1 branch is exactly what the revised hypothesis states: class I is recoverable there by removing the
+driver, and NOT by pushing on chromatin (EZH2i) or on the interferon receiver (IFN-γ), because the driver
+blocks the latter at STAT1.**
+
+⚠ **Three bounds.** (1) It is a **mouse** model — `Preclinical-Animal`, and the in-silico human counterpart
+disagrees: **`L-D1-CAUSAL` fell to 0.25** on night 13. **The mouse in-vivo and the human in-silico evidence
+point opposite ways and this lane does not adjudicate between them.** (2) p300/CBP inhibition is
+**pleiotropic** — `L-D1-CAUSAL`'s own caution is that iP300w *"is not a clean fusion removal"* and the
+housekeeping collapse proves it. (3) **Reading it as support for a p300/CBP agent runs into §5: there is no
+open p300/CBP trial in any solid tumour and no sarcoma condition on any of the three.**
 
 **But the same mechanism makes a POSITIVE, testable prediction, and this is the reframing that survives.**
 If the block is **at STAT1, imposed by the DUX4 CTD**, then:
