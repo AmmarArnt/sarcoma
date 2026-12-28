@@ -98,6 +98,11 @@ sarcoma/
 │   ├── 07-openmed-models.md                 ← OpenMed NER model assignments per agent team
 │   ├── 08-evidence-confidence-scoring.md    ← Confidence axis: tier↔grade crosswalk + rubric
 │   ├── 09-verification-sources.md           ← Authoritative registries for live fact-checking
+│   ├── 10-evidence-transferability-...md    ← Directness ladder P0→P4
+│   ├── 11-hypothesis-steering-...md         ← Clinician steering + adversarial reasoning
+│   ├── 12-research-assist-models.md         ← Retrieval / dedupe / entailment layer (ADR-0024)
+│   ├── 13-artifact-index.md                 ← Which artifact answers which question
+│   ├── 14-sim-and-grounding-conventions.md  ← Sim, manifest, grounding + research-assist procedure
 │   ├── adr/                                 ← Architecture Decision Records (framework history)
 │   └── todo.md                              ← Thoughts, notes, and TODOs
 │

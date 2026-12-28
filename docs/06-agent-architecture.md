@@ -996,6 +996,13 @@ Model and effort are set in each agent's frontmatter (`.claude/agents/*.md`); th
 | Metastatic Disease Specialist | Opus | Synthesis over the five summaries, not primary literature search |
 | mRNA Vaccine Research Team Lead | Sonnet | Narrow, well-bounded question; "no effect" is a valid answer |
 | Literature specialists (sub-agents) | Sonnet | Tool-heavy literature search inside a tightly scoped brief |
+| Mechanical helpers — schema, output formatting, intake, vector-context assembly, register bookkeeping, link checking | Sonnet, or Haiku where the task is pure formatting | No judgment in the task; the reasoning stays with the agent that spawned it |
+| `sarcoma-output-schema` skill | Haiku (`model: haiku`) | Returns one role's output-file schema — lookup and formatting only |
+
+**Never omit `model` when spawning a mechanical helper** (cost discipline, 2026-12-28): omitting it
+inherits the spawning agent's model, which silently buys Opus — or Fable, under the orchestrator — for
+clerical work. The named specialist spawns already pass `model: sonnet`; the gap was the ad-hoc helpers.
+The global default subagent model is unset, so inheritance is the default behaviour.
 
 Whatever the model, the guardrails that matter most are unchanged: (a) no fabricated citations, (b) say what you could not establish, (c) an evidence tier on every entry, (d) clean separation of the dietary and clinical tracks. The orchestrator double-checks citations.
 

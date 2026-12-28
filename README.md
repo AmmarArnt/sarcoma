@@ -104,7 +104,7 @@ entirely.
 |---|---|---|
 | **1 — Read first** | Clinicians · patients · non-technical readers | `simulation-output/protocol-v5.md` (main catalog; v1–v4 retained as baselines) · `simulation-output/findings-ranking.md` · `simulation-output/forward-simulation/*-brief.md` (plain-language discussion briefs) · this `README.md` |
 | **2 — Hybrid** | Researchers · motivated readers | rest of `simulation-output/` (analytical layers: biomarker VoI, feasibility, host-biology, metastatic, per-vector summaries, tumorigenesis reverse-engineering) · `docs/00–05` (framing + domain knowledge) |
-| **3 — Contributor / LLM** | Developers · AI agents | `docs/06–09` + `docs/adr/` (agent architecture, evidence-scoring, verification sources, ADRs) · `sims/` (reproducible in-silico experiments) · `CLAUDE.md` (session operating guide) · `scripts/` (orchestration + NER) |
+| **3 — Contributor / LLM** | Developers · AI agents | `docs/06–14` + `docs/adr/` (agent architecture, evidence-scoring, verification sources, the artifact index, sim conventions, ADRs) · `sims/` (reproducible in-silico experiments) · `CLAUDE.md` (session operating guide) · `scripts/` (orchestration + NER) |
 | **4 — Machine / tooling** | Script runner · configs · caches | `.claude/` · `.prompts/` · `.venv/` · `.gitignore` · gitignored `sims/*/data/` |
 
 > **Convention:** dot-prefixed directories are Tier 4 (machine/config). Everything else is plain-named
