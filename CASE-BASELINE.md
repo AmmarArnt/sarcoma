@@ -65,6 +65,16 @@ Keeping these three columns apart is the whole point of this file.
 > cases) and short-read callers are documented to fail on CIC::DUX4 (**PMID 24950227**) — a fusion-negative
 > report is *weak* evidence of fusion absence. Do not let this baseline harden into "it's Ewing sarcoma."
 >
+> **Addendum 2026-12-28 (night 17), one line, owner-authorized, and the ONLY change made to this file in
+> that session — a worked instance of the sentence above, on checksummed data rather than by citation:
+> DepMap's own filtered fusion table (`OmicsFusionFiltered.csv`, 24Q4 Public, 11,409,659 B, sha256
+> `4c697522de4485e0f581655fe8e900db739e12d457c5debc3083ae0db3e630f6`, computed from the bytes received on
+> 2026-12-27) carries NO CIC-involving fusion call at all for `ACH-002795` / NCC-CDS1-X1-C1 — a line PMID
+> 31898195 independently reports as a patient-derived CIC-DUX4 line — i.e. a filtered short-read caller
+> demonstrably MISSES a real CIC::DUX4 junction inside this very branch, exactly as PMID 24950227
+> predicts. Read a positive fusion call as support and an ABSENT one as very nearly nothing.** (Sim 41
+> Addendum 3; ADR-0032.)
+>
 > *Corrections 2026-12-19:* the false-negative range was "14–46%" — **the 46% upper bound is retracted**;
 > three verified sources put the honest range at **14–43%**. The accompanying mechanistic gloss that callers
 > *"filter on the DUX4 repeats"* is **retracted as unsourced** — the caller failure is real, the stated

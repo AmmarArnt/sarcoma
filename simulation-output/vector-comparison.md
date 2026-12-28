@@ -486,7 +486,7 @@ round-cell lines tracks **NKG2D + DNAM-1 ligand density** and is merely *thresho
 | **CLIN-4** IL-15 superagonist (N-803) | `Clinical-Trial`, wrong indication | BLA 761336, approved **2024-04-22**, **NMIBC only** → **F3 for sarcoma.** |
 | **CLIN-5** allogeneic NK / CAR-NK | `Preclinical-Animal`, **with a direct negative** | **GD2-CAR-NK FAILED to clear Ewing xenografts (PMID 28197367).** `NCT02100891` (STIR) **TERMINATED for slow enrolment = R0, not R1** — no negative biology (ADR-0013). |
 | **CLIN-6** DC-lysate vaccine | `Clinical-Trial`, F4 | PMID 26823601 — **the only vaccine entry with round-cell-family clinical data.** |
-| **CLIN-8** NKG2A / TIGIT | `Clinical-Trial` — **phase-3 failures** | **SKYSCRAPER-01 OS HR 0.87, P = .22** (PMID 42507968). `NCT05378425` (NTX-1088, anti-PVR) is **ACTIVE_NOT_RECRUITING** — ⚠ **`immune-watchdog-expansion.md` is STALE and still says "recruiting."** **New from Sim 43:** `PVR` and `NECTIN2`, the TIGIT ligands, are **expressed on both branches**, so the TIGIT failure is **not** explained by ligand absence here. |
+| **CLIN-8** NKG2A / TIGIT | `Clinical-Trial` — **phase-3 failures** | **SKYSCRAPER-01 OS HR 0.87, P = .22** (PMID 42507968). `NCT05378425` (NTX-1088, anti-PVR) is **ACTIVE_NOT_RECRUITING** — ~~⚠ `immune-watchdog-expansion.md` is STALE and still says "recruiting."~~ **⚠ THIS FLAG IS WITHDRAWN, 2026-12-28 (night 17): the claim was FALSE when written.** `immune-watchdog-expansion.md` was corrected in **night 15's PR (#61, `8088ece`)**, which landed on `main` *before* this document was merged (#63, `d0d6842`); the file already read `ACTIVE_NOT_RECRUITING`, with a dated correction note. **The status reading above is correct and unchanged** (re-verified live a third time 2026-12-28: `ACTIVE_NOT_RECRUITING`, `lastUpdatePostDate` 2026-04-30 ACTUAL). What was wrong was **a provenance claim about another file's state, asserted without checking it** — the same error class as quoting a number without its assay. **New from Sim 43:** `PVR` and `NECTIN2`, the TIGIT ligands, are **expressed on both branches**, so the TIGIT failure is **not** explained by ligand absence here. |
 | **CLIN-9** epigenetic priming → checkpoint | **DEMOTED from first to ninth; 0.25** | Carried as **possibly CATEGORICALLY MIS-SPECIFIED** — see `CONFLICT-1` in §3. |
 | **CLIN-10** mutanome vaccine | `Theoretical` | **No verified TMB figure exists for CIC-rearranged sarcoma.** Carries the UNEXAMINED mRNA dependency **C-1** (§5). |
 | **CLIN-11** oncolytic virus | `Clinical-Trial` (signal), `Theoretical` (here) | `NCT03069378` T-VEC + pembrolizumab **ORR 30%**, ACTIVE_NOT_RECRUITING — but **Ewing/round-cell lines show LOW susceptibility and no CIC-DUX4 OV data exist.** |
@@ -852,8 +852,12 @@ to ask, and each one is recorded here rather than buried in the prose.
    finding. It is tagged `Preclinical-Cell` / one night throughout and must not be read as more.
 8. **I flagged the `findings-ranking.md` §D mRNA row for correction rather than editing it.** ADR-0025
    says corrections are recorded, not silently applied; and a Tier-1 register row is the maintainer's to
-   change. The same applies to `immune-watchdog-expansion.md`'s stale *"recruiting"* for `NCT05378425`,
-   which I flagged in §4 and did not edit.
+   change. ~~The same applies to `immune-watchdog-expansion.md`'s stale *"recruiting"* for
+   `NCT05378425`, which I flagged in §4 and did not edit.~~ **⚠ The second half of this judgment call was
+   made on a FALSE PREMISE and is withdrawn (night 17, 2026-12-28): that file was not stale — night 15's
+   PR #61 had already corrected it, before this document was merged.** The `findings-ranking.md` §D half of
+   the call stands and was acted on; the `immune-watchdog-expansion.md` half flagged a defect that did not
+   exist. See §4's withdrawal note.
 9. **I did not run `sarcoma-pre-output-check` as a spawned agent**, but I applied its red-team pass
    directly: *disconfirm* (§7.3 is the result of trying to disprove "V3 enables V4"), *alternative*
    (§7.5 asks whether a combination beats the single), *flip-test* (§8.1 names what would unseat V4),

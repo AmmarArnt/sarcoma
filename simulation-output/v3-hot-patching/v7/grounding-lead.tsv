@@ -1,0 +1,48 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	EZH2 PRC2	0.825	0	9
+oncology_detection_superclinical	Simple_chemical	EED SUZ12	0.382	10	19
+oncology_detection_superclinical	Gene_or_gene_product	H3K27me3 H3K4me3 H3K27ac	0.929	20	44
+oncology_detection_superclinical	Simple_chemical	tazemetostat valemetostat	0.949	45	70
+oncology_detection_superclinical	Gene_or_gene_product	p300 CBP EP300 CREBBP	0.822	71	92
+oncology_detection_superclinical	Simple_chemical	inobrodib	0.963	93	102
+oncology_detection_superclinical	Organism	CCS1477	0.437	103	110
+oncology_detection_superclinical	Organism	125	0.301	113	116
+oncology_detection_superclinical	Organism	802	0.317	117	120
+oncology_detection_superclinical	Organism	300w	0.480	123	127
+oncology_detection_superclinical	Gene_or_gene_product	dCBP-1
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 NLRC5	0.906	128	190
+oncology_detection_superclinical	Organism	CIITA	0.225	191	196
+oncology_detection_superclinical	Gene_or_gene_product	RFX5 RFXAP RFXANK
+IRF1 STAT1 JAK1 JAK2 interferon gamma NKG2D NKG2A DNAM-1 ULBP1 ULBP2 ULBP3	0.926	197	289
+oncology_detection_superclinical	Organism	MICA MICB	0.429	290	299
+oncology_detection_superclinical	Gene_or_gene_product	PVR NECTIN2 CD276
+SLFN11 GPX4 MCL1 BCL2 CDK4 CDK6 CDK2 CDK9 CCND1 CCND2 CCNE1 SKP2 RB1 CDKN2A	0.902	300	393
+oncology_detection_superclinical	Simple_chemical	palbociclib abemaciclib	0.923	394	417
+oncology_detection_superclinical	Gene_or_gene_product	BRD4 BET bromodomain CIC DUX4 CIC-DUX4 EWSR1 FLI1 BCOR CCNB3	0.798	418	478
+oncology_detection_superclinical	Organism	ETV4 ETV5	0.598	479	488
+oncology_detection_superclinical	Gene_or_gene_product	SPRY4 DUSP6
+RARA RARB RARG RXRA VDR	0.870	489	524
+oncology_detection_superclinical	Simple_chemical	retinoic acid tretinoin	0.833	525	548
+oncology_detection_superclinical	Gene_or_gene_product	HDAC	0.616	549	553
+oncology_detection_superclinical	Simple_chemical	vorinostat entinostat romidepsin
+ifosfamide cyclophosphamide doxorubicin vincristine etoposide	0.861	554	648
+oncology_detection_superclinical	Cancer	small round cell sarcoma Ewing sarcoma CIC-rearranged sarcoma rhabdomyosarcoma fibrosarcoma	0.757	649	740
+pharma_detection_superclinical	CHEM	SUZ12	0.575	14	19
+pharma_detection_superclinical	CHEM	tazemetostat valemetostat	0.910	45	70
+pharma_detection_superclinical	CHEM	inobrodib CCS1477 TT125-802	0.847	93	120
+pharma_detection_superclinical	CHEM	palbociclib abemaciclib	0.916	394	417
+pharma_detection_superclinical	CHEM	retinoic acid tretinoin	0.923	525	548
+pharma_detection_superclinical	CHEM	vorinostat entinostat romidepsin
+ifosfamide cyclophosphamide doxorubicin vincristine etoposide	0.939	554	648
+protein_detection_pubmed	protein	EZH2	0.888	0	4
+protein_detection_pubmed	protein_complex	PRC2	0.720	5	9
+protein_detection_pubmed	protein_familiy_or_group	EED	0.715	10	13
+protein_detection_pubmed	protein	SUZ12	0.885	14	19
+protein_detection_pubmed	protein	p300 CBP EP300 CREBBP	0.928	71	92
+protein_detection_pubmed	protein	dCBP-1
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 NLRC5 CIITA RFX5 RFXAP RFXANK
+IRF1 STAT1 JAK1 JAK2 interferon gamma NKG2D NKG2A DNAM-1 ULBP1 ULBP2 ULBP3 MICA MICB PVR NECTIN2 CD276
+SLFN11 GPX4 MCL1 BCL2 CDK4 CDK6 CDK2 CDK9 CCND1 CCND2 CCNE1 SKP2 RB1 CDKN2A	0.911	128	393
+protein_detection_pubmed	protein	BRD4	0.935	418	422
+protein_detection_pubmed	protein	EWSR1 FLI1 BCOR CCNB3 ETV4 ETV5 SPRY4 DUSP6
+RARA RARB RARG RXRA VDR	0.936	457	524

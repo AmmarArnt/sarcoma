@@ -313,3 +313,57 @@ HTTP 403 Cloudflare interstitial on the export link; and the Cell Model Passport
 stopping rule and discarded**.
 
 **Nothing from this scan entered the evidence base. No finding, no row, no re-weighting.**
+
+---
+
+## Night 17 — 2026-12-28 · four sources, one thin keep, three verified nils
+
+**Full write-up: `simulation-output/evidence-refresh-2026-12-28-night17.md`.**
+
+**⚠ Provenance of the scan, stated the same way night 16's was: the four source queries were run by the
+COORDINATOR before dispatch, not by this lane, which was instructed not to spend budget re-running them.
+So the SEARCH COVERAGE below is a coordinator result, not an independent orchestrator verification.** What
+the orchestrator **did** verify itself: **all three kept identifiers were re-fetched live from NCBI
+E-utilities this session via `scripts/pubmed_fetch.py`. All three resolve, all three are real, all three
+returned abstracts.** No identifier here is taken on trust.
+
+| Source | In-window result | Why the nil is a real nil |
+|---|---|---|
+| **Europe PMC** | **3 KEPT** (peer-reviewed), **1 dropped**, **0 preprints** | a dedicated `SRC:"PPR"` query over the window returned **0** — a true nil, not an exclusion |
+| **ClinicalTrials.gov v2** | **NIL RETURN** | the same query over 7 days returns **16** studies. **2026-12-27 was a Sunday**; the registry does not post weekend updates |
+| **CTIS (EU)** | **NIL RETURN** | 114 sarcoma records, **both pages fetched** at size 100, sorted on `lastUpdated` **client-side because CTIS accepts its `sort` parameter and then ignores it**. Newest record **23/12/2026** (`2023-509500-15-00`, REGOMUNE) |
+| **archive.org** | **NIL RETURN — the TENTH consecutive night** | the query works (40 items over 7 days) and **every one** is the bulk machine-written *"Second Medical Opinion (2027)"* / *"Segunda Opinión Médica"* series, EN+ES duplicates, one per subtype. **Standing instruction: spend no further budget on this source** |
+
+**Conference abstracts correctly not checked** — ASCO, ESMO and CTOS are all outside their windows in late
+December.
+
+**KEPT (3), and NONE of them changes anything:**
+
+- **PMID 43243094** — *Molecular Heterogeneity of Spindle Cell Sarcomas with Tyrosine Kinase
+  Rearrangement*, *Lab Invest*, 2026-12-27. **The only one with any bearing, and the bearing is
+  methodological, not biological.** n = 12 **fusion-POSITIVE SPINDLE CELL** sarcomas — spindle not round
+  cell, fusion-positive being the defining negation of the index phenotype → **Directness P2, confidence
+  0.05 that it transfers, alkylator call UNTOUCHED, `[VERIFY]` (abstract only).** Worth one line: it is a
+  contemporary demonstration that **a methylation SNP array resolves a morphologically-defined sarcoma
+  group into distinct entities**, which is the mechanism `CASE-BASELINE.md` §8 names as able to move this
+  baseline in either direction. ⚠ **Its headline — "all detected rearrangements are potentially
+  targetable" — is a SELECTION EFFECT of studying fusion-positive cases, and the index phenotype is by
+  definition in the complement of that set. Read it as a precise description of what this subgroup is
+  EXCLUDED from, not as a route it could take.** ⚠ And **not** as *"fusion-negative means untargetable"* —
+  a fusion-negative report is weak evidence of fusion absence and D1 still holds ~0.311.
+- **PMID 43241658** — skull base chordoma vs chondrosarcoma imaging review, *Eur J Radiol*. **P3, no
+  bearing.** Kept as real subtype research.
+- **PMID 43241940** — rectovaginal GIST case report, *BMJ Case Rep*. **P3, no bearing.** Kept as a real
+  case report.
+
+**DROPPED (1): PMID 43243040** (*Injury*) — sarcoma appears only in passing in a microvascular
+reconstruction series. Not subtype research.
+
+**Also re-verified live tonight:** `NCT05378425` **`ACTIVE_NOT_RECRUITING`**, `lastUpdatePostDate`
+**2026-04-30 (ACTUAL)** — unchanged across three verifications. **And one claim REFUTED:**
+`vector-comparison.md` asserted that `immune-watchdog-expansion.md` *"is STALE and still says
+recruiting"*; **it is not, and was not when that was written** — night 15's PR #61 (`8088ece`) corrected it
+before the comparison merged. **Both assertions withdrawn in place.**
+
+**Nothing from this scan entered the evidence base. No finding, no row, no re-weighting, no `protocol-vN`
+promotion.**

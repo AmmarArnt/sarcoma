@@ -122,7 +122,17 @@ Canonical wording lives in the `sarcoma-contract` skill; this is the summary.
    branch, the **expression** Ewing cohort (24 lines) and the **CRISPR** Ewing cohort (27 lines) share
    only **17** lines (Sim 40). **The CIC-DUX4 branch has 3 lines with expression and `n = 0` with
    CRISPR** — so every CRISPR number anywhere in this repository, in any vector, is an **Ewing-proxy
-   P1** number, and the V1 cell-cycle and `GPX4` figures are the standing examples. **Confirmed in a
+   P1** number, and the V1 cell-cycle and `GPX4` figures are the standing examples.
+   **ADR-0033 corollary: a cohort claim names its INDEPENDENT UNITS, not just its rows.** Report
+   `n_lines` **and** `n_patients`, and flag any row that is an **engineered derivative** of another row in
+   the same cohort; where the two differ, **the smaller is the n the claim rests on**. The CIC-DUX4 branch
+   is **3 lines but 2 PATIENTS** (`ACH-002795`/`ACH-002796` share `PatientID` `PT-5JIQX7`, both Female/29Y,
+   two xenograft passages of one case) — so every "3 of 3 CIC-DUX4 lines" is biologically "2 of 2
+   patients", and because the third line is `TE441T`, **every "survives dropping the contested line"
+   verdict is really "survives reducing to a single patient."** The comparator branch has the same defect
+   and a sharper variety of it: of 51 Ewing-labelled lines there are **45 patients**, and `PT-IAac7b`
+   contributes **five rows — A673 plus four engineered isogenic derivatives of it**. A provenance rule: it
+   challenges no result, requires no re-weighting, and existing artifacts are **not** retrofitted. **Confirmed in a
    second resource (Sim 41): Cell Model Passport `SIDM01173` returns `"crispr_ko_available": false`, so
    Project Score / Sanger has no CRISPR data for `TE-441-T` either.**
    **ADR-0032 corollary: the LABEL itself is an annotation with a provider, and the providers disagree.**

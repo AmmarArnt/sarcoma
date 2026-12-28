@@ -1,0 +1,9 @@
+EZH2 PRC2 EED SUZ12 H3K27me3 H3K4me3 H3K27ac tazemetostat valemetostat
+p300 CBP EP300 CREBBP inobrodib CCS1477 TT125-802 iP300w dCBP-1
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 NLRC5 CIITA RFX5 RFXAP RFXANK
+IRF1 STAT1 JAK1 JAK2 interferon gamma NKG2D NKG2A DNAM-1 ULBP1 ULBP2 ULBP3 MICA MICB PVR NECTIN2 CD276
+SLFN11 GPX4 MCL1 BCL2 CDK4 CDK6 CDK2 CDK9 CCND1 CCND2 CCNE1 SKP2 RB1 CDKN2A palbociclib abemaciclib
+BRD4 BET bromodomain CIC DUX4 CIC-DUX4 EWSR1 FLI1 BCOR CCNB3 ETV4 ETV5 SPRY4 DUSP6
+RARA RARB RARG RXRA VDR retinoic acid tretinoin HDAC vorinostat entinostat romidepsin
+ifosfamide cyclophosphamide doxorubicin vincristine etoposide
+small round cell sarcoma Ewing sarcoma CIC-rearranged sarcoma rhabdomyosarcoma fibrosarcoma

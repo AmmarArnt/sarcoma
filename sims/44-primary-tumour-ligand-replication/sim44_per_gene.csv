@@ -1,0 +1,46 @@
+arm,symbol,entrez,probeset,platform_description,measurable,median_group_a,median_group_b,delta_median_diff,a_min,a_max,b_min,b_max,a_at_or_below_floor,a_n,median_a_at_or_below_floor,a_above_b_max,mannwhitney_p,cliffs_delta,note,panel
+A_activating,ULBP1,80329,80329_at,UL16 binding protein 1,True,2.2579,2.2709,-0.013,2.1905,2.3845,2.228,2.2913,0.0,14.0,False,False,0.360061919504644,-0.2653,,
+A_activating,ULBP2,80328,80328_at,UL16 binding protein 2,True,3.7743,2.6776,1.0967,2.5572,5.2232,2.5236,2.775,0.0,14.0,False,True,0.004231166150670795,0.7551,,
+A_activating,ULBP3,79465,79465_at,UL16 binding protein 3,True,2.5327,2.5506,-0.0179,2.397,3.4948,2.4658,2.5759,0.0,14.0,False,False,0.6888200894392846,0.1224,,
+A_activating,MICA,4276,,,False,,,,,,,,,,,,,,NO PROBESET ON GPL17811,
+A_activating,MICB,4277,4277_at,MHC class I polypeptide-related sequence B,True,8.6517,8.9908,-0.3391,3.5709,11.4245,7.1188,9.6811,0.0,14.0,False,False,0.91312349501204,-0.0408,,
+A_activating,PVR,5817,5817_at,poliovirus receptor,True,2.6635,3.3221,-0.6586,2.5207,2.7556,2.998,4.9395,0.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A_activating,NECTIN2,5819,5819_at,poliovirus receptor-related 2 (herpesvirus entry mediator B),True,4.9584,5.3404,-0.382,4.0852,5.3708,4.1079,5.5233,0.0,14.0,False,False,0.44296525627794986,-0.2245,,
+B_cd276,CD276,80381,80381_at,CD276 molecule,True,6.8285,6.512,0.3165,6.2868,7.678,6.0805,7.3646,0.0,14.0,False,False,0.11007911936704508,0.449,,
+C_removals,STEAP1,26872,26872_at,six transmembrane epithelial antigen of the prostate 1,True,2.4467,2.7569,-0.3102,2.3901,7.7485,2.4294,6.0695,0.0,14.0,False,False,0.14895080839353286,-0.4082,,
+C_removals,IL1RAP,3556,3556_at,interleukin 1 receptor accessory protein,True,4.2398,3.4109,0.829,3.498,5.582,3.2879,3.5401,0.0,14.0,False,True,3.439972480220158e-05,0.9796,,
+C_removals,ENPP1,5167,5167_at,ectonucleotide pyrophosphatase/phosphodiesterase 1,True,2.5142,8.4261,-5.912,2.3709,3.3357,7.939,8.9775,0.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A0_classI,HLA-A,3105,3105_at,"major histocompatibility complex, class I, A",True,10.7479,13.5665,-2.8186,9.2121,12.1292,13.1061,14.0085,0.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A0_classI,HLA-B,3106,3106_at,"major histocompatibility complex, class I, B",True,10.3265,12.8519,-2.5253,8.3861,11.8012,11.962,13.6676,0.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A0_classI,HLA-C,3107,3107_at,"major histocompatibility complex, class I, C",True,10.4039,13.0786,-2.6747,8.2541,12.0289,12.3452,13.4542,0.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A0_classI,B2M,567,567_at,beta-2-microglobulin,True,13.2598,14.428,-1.1682,12.0123,13.9043,14.1632,14.596,0.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A0_classI,TAP1,6890,6890_at,"transporter 1, ATP-binding cassette, sub-family B (MDR/TAP)",True,5.6843,8.2963,-2.612,3.8459,7.1237,7.7935,9.496,0.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A0_classI,NLRC5,84166,84166_at,"NLR family, CARD domain containing 5",True,3.6728,5.6331,-1.9603,2.2294,5.5279,4.3418,7.0863,0.0,14.0,False,False,0.0005159958720330237,-0.8776,,
+A0_classI,PSMB9,5698,5698_at,"proteasome (prosome, macropain) subunit, beta type, 9 (large multifunctional peptidase 2)",True,2.2605,6.7658,-4.5053,1.815,4.92,4.9348,8.2904,7.0,14.0,False,False,1.719986240110079e-05,-1.0,,
+A0_classI,HLA-E,3133,3133_at,"major histocompatibility complex, class I, E",True,9.4601,10.4458,-0.9856,7.8656,10.1622,9.3434,10.9756,0.0,14.0,False,False,0.004231166150670795,-0.7551,,
+A0_housekeeping,ACTB,60,60_at,"actin, beta",True,11.6313,11.477,0.1542,10.9856,12.7156,10.7287,12.3581,0.0,14.0,False,False,0.48796009631922954,0.2041,,
+A0_housekeeping,GAPDH,2597,2597_at,glyceraldehyde-3-phosphate dehydrogenase,True,14.6049,14.8499,-0.2451,13.9964,15.0303,14.6608,15.002,0.0,14.0,False,False,0.010032748144870882,-0.7143,,
+A0_housekeeping,TUBB,203068,203068_at,"tubulin, beta class I",True,11.9631,10.3477,1.6153,10.1494,12.8802,10.1295,11.5932,0.0,14.0,False,True,0.0011351909184726522,0.8367,,
+A0_housekeeping,RPL13A,23521,23521_at,ribosomal protein L13a,True,14.9694,14.5473,0.422,14.5899,15.1103,14.2402,14.6887,0.0,14.0,False,True,0.00012039903680770554,0.9388,,
+A0_housekeeping,PPIA,5478,5478_at,peptidylprolyl isomerase A (cyclophilin A),True,9.8966,9.2933,0.6033,9.0698,10.8325,8.6524,10.0874,0.0,14.0,False,False,0.009683522531819744,0.6939,,
+D0_cictargets,ETV4,2118,2118_at,ets variant 4,True,5.3623,9.3275,-3.9652,4.0913,5.879,9.1585,9.4966,0.0,4.0,False,False,,,,
+D0_cictargets,ETV5,2119,2119_at,ets variant 5,True,8.7371,11.3076,-2.5704,8.0672,9.2471,11.2669,11.3483,0.0,4.0,False,False,,,,
+D0_cictargets,DUSP6,1848,1848_at,dual specificity phosphatase 6,True,9.725,11.1058,-1.3808,9.0933,10.2108,11.0632,11.1483,0.0,4.0,False,False,,,,
+D0_cictargets,SPRY4,81848,81848_at,sprouty homolog 4 (Drosophila),True,4.636,7.4333,-2.7973,4.0607,5.7268,7.3639,7.5027,0.0,4.0,False,False,,,,
+D0_cictargets,CCND2,894,894_at,cyclin D2,True,7.8603,7.7677,0.0926,7.5187,7.9855,7.7076,7.8277,0.0,4.0,False,True,,,,
+D1_activating_ligand,ULBP1,80329,80329_at,UL16 binding protein 1,True,2.324,2.333,-0.009,2.3036,2.3344,2.3307,2.3353,0.0,4.0,False,False,,,,activating ligand
+D1_activating_ligand,ULBP2,80328,80328_at,UL16 binding protein 2,True,5.8449,4.6931,1.1518,5.5779,6.1881,4.6542,4.7321,0.0,4.0,False,True,,,,activating ligand
+D1_activating_ligand,ULBP3,79465,79465_at,UL16 binding protein 3,True,2.578,2.6047,-0.0267,2.5688,2.6081,2.6024,2.607,0.0,4.0,False,False,,,,activating ligand
+D1_activating_ligand,MICA,4276,,,False,,,,,,,,,,,,,,NO PROBESET ON GPL17811,activating ligand
+D1_activating_ligand,MICB,4277,4277_at,MHC class I polypeptide-related sequence B,True,7.9536,7.2516,0.702,7.5151,8.2422,7.2017,7.3015,0.0,4.0,False,True,,,,activating ligand
+D1_activating_ligand,PVR,5817,5817_at,poliovirus receptor,True,2.9615,2.7875,0.1741,2.8629,3.0327,2.7872,2.7877,0.0,4.0,False,True,,,,activating ligand
+D1_activating_ligand,NECTIN2,5819,5819_at,poliovirus receptor-related 2 (herpesvirus entry mediator B),True,4.8141,5.4754,-0.6613,4.8083,5.3101,5.3569,5.5939,0.0,4.0,False,False,,,,activating ligand
+D1_CD276,CD276,80381,80381_at,CD276 molecule,True,6.1088,6.6811,-0.5723,5.7931,6.4092,6.6797,6.6825,0.0,4.0,False,False,,,,CD276
+D1_class_I_/_presentation,HLA-A,3105,3105_at,"major histocompatibility complex, class I, A",True,7.4731,6.9091,0.564,7.0193,8.049,6.3568,7.4613,0.0,4.0,False,True,,,,class I / presentation
+D1_class_I_/_presentation,HLA-B,3106,3106_at,"major histocompatibility complex, class I, B",True,10.3389,10.301,0.0379,10.3281,10.4676,10.1839,10.4181,0.0,4.0,False,False,,,,class I / presentation
+D1_class_I_/_presentation,HLA-C,3107,3107_at,"major histocompatibility complex, class I, C",True,10.9285,10.865,0.0636,10.6816,11.1458,10.8321,10.8978,0.0,4.0,False,True,,,,class I / presentation
+D1_class_I_/_presentation,B2M,567,567_at,beta-2-microglobulin,True,14.0359,13.5185,0.5175,13.9055,14.2055,13.4256,13.6113,0.0,4.0,False,True,,,,class I / presentation
+D1_class_I_/_presentation,TAP1,6890,6890_at,"transporter 1, ATP-binding cassette, sub-family B (MDR/TAP)",True,8.9041,7.2871,1.617,8.407,9.2143,7.2852,7.2889,0.0,4.0,False,True,,,,class I / presentation
+D1_class_I_/_presentation,NLRC5,84166,84166_at,"NLR family, CARD domain containing 5",True,6.2272,3.6222,2.605,5.1436,7.0954,3.6012,3.6432,0.0,4.0,False,True,,,,class I / presentation
+D1_class_I_/_presentation,PSMB9,5698,5698_at,"proteasome (prosome, macropain) subunit, beta type, 9 (large multifunctional peptidase 2)",True,6.3698,5.7531,0.6167,6.3047,6.6413,5.6977,5.8085,0.0,4.0,False,True,,,,class I / presentation
+D1_class_I_/_presentation,HLA-E,3133,3133_at,"major histocompatibility complex, class I, E",True,8.483,8.2182,0.2648,8.398,8.7149,8.1989,8.2374,0.0,4.0,False,True,,,,class I / presentation
