@@ -589,6 +589,58 @@ proposed to V1's lane, not claimed by this one.**
 10. **The entire dietary track**, as a structural matter — V3 has no food, supplement or bioavailability
     specialist (§2 row 6).
 
+### 7.1 Red-team pass on this lane's own leading hypothesis (ADR-0017, mandatory, one pass)
+
+Run against **`[FH-N17.1]`**, the transactivator → IFN-γ/JAK–STAT1 layer argument.
+
+1. **Load-bearing assumption.** That **`L-D1-MHCI-chromatin` is correct** — that class-I promoters on the D1
+   branch really are chromatin-competent while the module is transcriptionally low. Everything in
+   `[FH-N17.1]` is downstream of it.
+2. **Disconfirmation — and this is the uncomfortable one.** The strongest evidence against the
+   *therapeutic* form of the hypothesis is **inside V3's own data, from tonight**: *NLRC5* **+2.6050** and
+   *HLA-B* **+0.0379** in Sim 44 Arm D. **If raising the transactivator by 2.6 log2 units does not raise the
+   heavy chain, the transactivator is not a sufficient lever** — which attacks the hypothesis harder than
+   any paper does. ⚠ **And the honest self-audit finding: this lane did NOT search for disconfirmation as
+   hard as for support. The disconfirming result was handed to it by the orchestrator.** The supporting
+   citation (PMID 40820374) was sought; the refuting observation was not.
+3. **Best alternative, and it sits OUTSIDE V1–V4.** That the class-I module is low on the D1 branch
+   because of **lineage identity rather than any suppressive lesion** — a mesenchymal / neural-crest-like
+   state with constitutively low presentation and **nothing to release at either layer**. That fits all
+   three awkward facts at once: *HLA-B* reading **high** in `IB120` culture, the module reading **low** in
+   tissue, and the heavy chains **not responding** to driver removal. **It is a cell-of-origin claim, so it
+   belongs to the Tumorigenesis / Cell-of-Origin Reverse-Engineering supplementary team (ADR-0007) — it is
+   FLAGGED for them and deliberately NOT forced into V3** (golden rule 8).
+4. **Flip test.** If the load-bearing assumption is wrong, **`[FH-N17.1]` does not survive — it collapses
+   entirely.** Tagged **assumption-contingent** *and* **driver-contingent (D1-branch-specific)**.
+5. **Steer audit — stated plainly.** The orchestrator's dispatch **named this question as the one it most
+   wanted answered and suggested the IFN-γ/JAK–STAT angle by name.** This lane is therefore **partly
+   confirming a steer, not purely testing one.** What makes it a test rather than a confirmation: (a) the
+   **DUX4–ISG antagonism objection**, which the steer did not supply and which could kill the hypothesis;
+   (b) the **adequacy gate**, which converts a would-be negative into *"uninformative"* rather than letting
+   it be scored as support; (c) reporting Sim 44's dissociation as cutting **against V3's own bridge**.
+   **A steer reframes the search; it does not supply an evidence tier, and `[FH-N17.1]` is tagged
+   `Mechanistic` at 0.55 — capped at its parent row — for that reason.**
+
+### 7.2 Citation provenance note
+
+**Every PMID printed in this file was fetched from NCBI in this session (2026-12-28)** — with **two named
+exceptions**: **PMID 35982377** and **PMID 33409716**, which appear only inside §3's withdrawal note and are
+**quoted as `sims/41-cdk-axis-branch-split/RESULTS.md` cites them, NOT re-fetched tonight.** They carry
+`[VERIFY]` at this lane's hands.
+
+### 7.3 Grounding
+
+`scripts/openmed_ner.py --team v3-lead` — **RAN, exit 0**, three models
+(`oncology_detection_superclinical` + a chemical model + a protein model), **47 entity rows** →
+`simulation-output/v3-hot-patching/v7/grounding-lead.tsv`. **No entity went entirely unrecognised by all
+three models.** ⚠ **Limitations, recorded rather than glossed:** the input was read as prose, so adjacent
+terms were merged into single spans (e.g. `H3K27me3 H3K4me3 H3K27ac` as one `Gene_or_gene_product` at
+0.929); **`TT125-802` was fragmented into `125` / `802` and typed `Organism`**, and **`iP300w` into `300w`**
+— i.e. **the two agent codes most load-bearing for §5 are the two the grounder handled worst.**
+`CCS1477` was typed `Organism` (0.437) by one model and correctly `CHEM` by another. **Grounding confirms
+these are recognised biomedical terms; it is not fact-checking and tells you nothing about whether a trial
+closed** (§5 is where that was done).
+
 ---
 
 *(Sections 8–9 — ranked candidates with track separation, and proposed register rows — are written as the
