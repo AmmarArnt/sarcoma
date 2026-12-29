@@ -1,0 +1,471 @@
+{
+  "sim": 45,
+  "arm": "B2",
+  "date": "2026-12-29",
+  "night": 18,
+  "n_cached_files": 277,
+  "n_geo_files": 41,
+  "n_not_enumerated": 236,
+  "accessions": [
+    {
+      "accession": "GPL17811",
+      "files": [
+        "GPL17811_table.txt",
+        "GPL17811_table.txt"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 1,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GPL570",
+      "files": [
+        "GPL570_table.txt"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 1,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE159377",
+      "files": [
+        "GSE159377_family.soft.gz",
+        "GSE159377_gene_exp_with_symbol.xls.gz"
+      ],
+      "how": [
+        "GEO-HEADER",
+        "SKIPPED-BINARY"
+      ],
+      "n_labels": 17,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE165032",
+      "files": [
+        "GSE165032_RAW_Counts.txt.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 9,
+      "entity_hits": [
+        "CIC-DUX4_sarcoma_1",
+        "CIC-DUX4_sarcoma_2",
+        "CIC-DUX4_sarcoma_3",
+        "CIC-DUX4_sarcoma_4",
+        "Ewing_sarcoma_1",
+        "Ewing_sarcoma_2",
+        "Ewing_sarcoma_3",
+        "Ewing_sarcoma_4"
+      ],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE165729",
+      "files": [
+        "GSE165729_Bosnakovski_etal_FPKM_Expression_Values.csv.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 11,
+      "entity_hits": [],
+      "perturbation_hits": [
+        "Control Rep1 FPKM",
+        "Control Rep2 FPKM",
+        "Control Rep3 FPKM"
+      ]
+    },
+    {
+      "accession": "GSE176400",
+      "files": [
+        "GSE176400_filelist.txt",
+        "GSE176400_samples.json"
+      ],
+      "how": [
+        "COLUMN-HEADERS",
+        "JSON-TEXT"
+      ],
+      "n_labels": 100,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE202852",
+      "files": [
+        "GSE202852_processed_data.tsv.gz",
+        "GSE202852_family.soft.gz",
+        "GSE202852_processed_data.tsv.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS",
+        "GEO-HEADER"
+      ],
+      "n_labels": 155,
+      "entity_hits": [],
+      "perturbation_hits": [
+        "knock-down (kd): siCT",
+        "knock-down (kd): siNLRC5"
+      ]
+    },
+    {
+      "accession": "GSE22064",
+      "files": [
+        "GSE22064_family.soft.gz"
+      ],
+      "how": [
+        "GEO-HEADER"
+      ],
+      "n_labels": 15,
+      "entity_hits": [],
+      "perturbation_hits": [
+        "Jurkat T cells expressing GFP-pcDNA3.1 vector"
+      ]
+    },
+    {
+      "accession": "GSE233194",
+      "files": [
+        "GSE233194_TDM_DESeq2_log2_plus1_normalized_count.csv.gz",
+        "GSE233194_TDMa_DESeq2_log2_plus1_normalized_count.csv.gz",
+        "GSE233194_VIVO_DESeq2_log2_plus1_normalized_count.csv.gz",
+        "GSE233194_family.soft.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS",
+        "GEO-HEADER"
+      ],
+      "n_labels": 60,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE245914",
+      "files": [
+        "GSE245914_RAW.tar"
+      ],
+      "how": [
+        "SKIPPED-BINARY"
+      ],
+      "n_labels": 0,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE248040",
+      "files": [
+        "GSE248040_filelist.txt"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 5,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE248116",
+      "files": [
+        "GSE248116_All_samples_data_counts.tsv.gz",
+        "GSE248116_family.soft.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS",
+        "GEO-HEADER"
+      ],
+      "n_labels": 31,
+      "entity_hits": [
+        "L3_CDS1_CIC_DUX4_KDQ_Rep1",
+        "L3_CDS1_CIC_DUX4_KDS_Rep1",
+        "L4_CDS2_CIC_DUX4_KDQ_Rep1",
+        "L4_CDS2_CIC_DUX4_KDS_Rep1",
+        "cell type: Human CIC-DUX4 sarcoma cell line",
+        "treatment: siRNAQ against CIC-DUX4",
+        "treatment: siRNAS against CIC-DUX4"
+      ],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE277083",
+      "files": [
+        "GSE277083_cell_metadata_blood.txt.gz",
+        "GSE277083_cell_metadata_primary.txt.gz",
+        "GSE277083_counts_matrix_blood.txt.gz",
+        "GSE277083_counts_matrix_primary.txt.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 830,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE279467",
+      "files": [
+        "GSE279467_gene_counts.txt.gz",
+        "GSE279467_log2cpm.txt.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 6,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE285015",
+      "files": [
+        "GSE285015_DESeq2.xlsx",
+        "GSE285015_isoform_counts.txt.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS",
+        "SKIPPED-BINARY"
+      ],
+      "n_labels": 25,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE291060",
+      "files": [
+        "GSE291060_salmon.merged.gene_counts.tsv.gz",
+        "GSE291060_sample_metadata.tsv.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 177,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE291134",
+      "files": [
+        "GSE291134_macs2_peak_files.tar.gz"
+      ],
+      "how": [
+        "SKIPPED-BINARY"
+      ],
+      "n_labels": 0,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE291596",
+      "files": [
+        "GSE291596_RAW.tar"
+      ],
+      "how": [
+        "SKIPPED-BINARY"
+      ],
+      "n_labels": 0,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE295623",
+      "files": [
+        "GSE295623_family.soft.gz",
+        "GSE295623_logcpm_May2024.txt.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS",
+        "GEO-HEADER"
+      ],
+      "n_labels": 74,
+      "entity_hits": [
+        "293T, HA-CIC(ex18)::NUTM1(ex3), replicate 1",
+        "293T, HA-CIC(ex18)::NUTM1(ex3), replicate 2",
+        "293T, HA-CIC(ex18)::NUTM1(ex3), replicate 3",
+        "293T, HA-CIC(ex20)::NUTM1(ex6) E mutant, replicate 1",
+        "293T, HA-CIC(ex20)::NUTM1(ex6) E mutant, replicate 2",
+        "293T, HA-CIC(ex20)::NUTM1(ex6) E mutant, replicate 3",
+        "293T, HA-CIC(ex20)::NUTM1(ex6) dTAD, replicate 1",
+        "293T, HA-CIC(ex20)::NUTM1(ex6) dTAD, replicate 2",
+        "293T, HA-CIC(ex20)::NUTM1(ex6) dTAD, replicate 3",
+        "293T, HA-CIC(ex20)::NUTM1(ex6), replicate 1",
+        "293T, HA-CIC(ex20)::NUTM1(ex6), replicate 2",
+        "293T, HA-CIC(ex20)::NUTM1(ex6), replicate 3",
+        "293T, HA-CIC::DUX4, replicate 1",
+        "293T, HA-CIC::DUX4, replicate 2",
+        "293T, HA-CIC::DUX4, replicate 3",
+        "293T, HA-CIC::LEUTX, replicate 1",
+        "293T, HA-CIC::LEUTX, replicate 2",
+        "293T, HA-CIC::LEUTX, replicate 3",
+        "genetic modification: HA-CIC(ex18)::NUTM1(ex3) overexpression",
+        "genetic modification: HA-CIC(ex20)::NUTM1(ex6) E mutant overexpression",
+        "genetic modification: HA-CIC(ex20)::NUTM1(ex6) dTAD overexpression",
+        "genetic modification: HA-CIC(ex20)::NUTM1(ex6) overexpression",
+        "genetic modification: HA-CIC::DUX4 overexpression",
+        "genetic modification: HA-CIC::LEUTX overexpression"
+      ],
+      "perturbation_hits": [
+        "293T, empty vector, replicate 1",
+        "293T, empty vector, replicate 2",
+        "293T, empty vector, replicate 3",
+        "genetic modification: empty vector transfected"
+      ]
+    },
+    {
+      "accession": "GSE295624",
+      "files": [
+        "GSE295624_family.soft.gz",
+        "GSE295624_logcpm_April2023.txt.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS",
+        "GEO-HEADER"
+      ],
+      "n_labels": 34,
+      "entity_hits": [
+        "293T, HA-CIC(ex20)::NUTM1(ex6), replicate 1 (April 2023 Dataset)",
+        "293T, HA-CIC(ex20)::NUTM1(ex6), replicate 2 (April 2023 Dataset)",
+        "293T, HA-CIC(ex20)::NUTM1(ex6), replicate 3 (April 2023 Dataset)",
+        "293T, HA-CIC::DUX4, replicate 1 (April 2023 Dataset)",
+        "293T, HA-CIC::DUX4, replicate 2 (April 2023 Dataset)",
+        "293T, HA-CIC::DUX4, replicate 3 (April 2023 Dataset)",
+        "genetic modification: HA-CIC(ex20)::NUTM1(ex6) overexpression",
+        "genetic modification: HA-CIC::DUX4 overexpression"
+      ],
+      "perturbation_hits": [
+        "293T, empty vector, replicate 1 (April 2023 Dataset)",
+        "293T, empty vector, replicate 2 (April 2023 Dataset)",
+        "293T, empty vector, replicate 3 (April 2023 Dataset)",
+        "genetic modification: empty vector transfected"
+      ]
+    },
+    {
+      "accession": "GSE328405",
+      "files": [
+        "GSE328405_counts.txt.gz"
+      ],
+      "how": [
+        "COLUMN-HEADERS"
+      ],
+      "n_labels": 1,
+      "entity_hits": [],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE34800",
+      "files": [
+        "GSE34800_series_matrix.txt.gz"
+      ],
+      "how": [
+        "GEO-HEADER"
+      ],
+      "n_labels": 47,
+      "entity_hits": [
+        "Ewing negative sample EWN330T",
+        "Ewing negative sample EWN985T",
+        "Ewing negative sample EWN986T",
+        "Ewing negative sample EWN987T",
+        "Ewing negative sample EWN991T",
+        "Ewing negative sample EWN993T",
+        "Ewing negative sample EWN994T",
+        "Ewing negative sample EWN995T",
+        "Ewing negative sample EWN996T",
+        "Ewing negative sample EWN997T",
+        "Ewing positive sample EW1000T",
+        "Ewing positive sample EW1001T",
+        "Ewing positive sample EW1003T",
+        "Ewing positive sample EW999T",
+        "fusion: BCOR-CCNB3",
+        "pathology: Ewing sarcoma",
+        "pathology: Poorly differentiated small round cell sarcoma",
+        "pathology: Undifferenciated small round cell malignant tumour"
+      ],
+      "perturbation_hits": []
+    },
+    {
+      "accession": "GSE60740",
+      "files": [
+        "GSE60740_series_matrix.txt.gz",
+        "GSE60740_series_matrix.txt.gz"
+      ],
+      "how": [
+        "GEO-HEADER"
+      ],
+      "n_labels": 43,
+      "entity_hits": [
+        "CIC-DUX4 tumor biopsy",
+        "CIC-DUX4 tumor biopsy, sample EWN1069T",
+        "CIC-DUX4 tumor biopsy, sample EWN1072T",
+        "CIC-DUX4 tumor biopsy, sample EWN1073T",
+        "CIC-DUX4 tumor biopsy, sample EWN1074T",
+        "CIC-DUX4 tumor biopsy, sample EWN1075T",
+        "CIC-DUX4 tumor biopsy, sample EWN1076T",
+        "CIC-DUX4 tumor biopsy, sample EWN1077T",
+        "CIC-DUX4 tumor biopsy, sample EWN1078T",
+        "CIC-DUX4 tumor biopsy, sample EWN1079T",
+        "CIC-DUX4 tumor biopsy, sample EWN1081T",
+        "CIC-DUX4 tumor biopsy, sample EWN1082T",
+        "CIC-DUX4 tumor biopsy, sample EWN1084T",
+        "CIC-DUX4 tumor biopsy, sample EWN989T",
+        "CIC-DUX4 tumor biopsy, sample OD_089",
+        "EWSR1-NFATc2 tumor",
+        "EWSR1-NFATc2 tumor biopsy",
+        "EWSR1-NFATc2 tumor biopsy, sample EW327T",
+        "EWSR1-NFATc2 tumor biopsy, sample EW331T",
+        "EWSR1-NFATc2 tumor biopsy, sample EW335T",
+        "EWSR1-NFATc2 tumor biopsy, sample EW697T",
+        "EWSR1-NFATc2 tumor biopsy, sample L1231",
+        "EWSR1-NFATc2 tumor biopsy, sample L1857",
+        "EWSR1-NFATc2 tumor, sample RUS2",
+        "IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)",
+        "IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)",
+        "IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)",
+        "IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)",
+        "IB120 cell line transfected with empty vector (replicate1)",
+        "IB120 cell line transfected with empty vector (replicate2)",
+        "hMSC cell line expressing EWSR1-NFATc2 (replicate1)",
+        "hMSC cell line expressing EWSR1-NFATc2 (replicate2)",
+        "tissue: CIC-DUX4 tumor biopsy",
+        "tissue: EWSR1-NFATc2 tumor",
+        "tissue: EWSR1-NFATc2 tumor biopsy",
+        "tissue: IB120 cell line"
+      ],
+      "perturbation_hits": [
+        "IB120 cell line transfected with empty vector (replicate1)",
+        "IB120 cell line transfected with empty vector (replicate2)",
+        "hMSC cell line transfected with empty vector (replicate1)",
+        "hMSC cell line transfected with empty vector (replicate2)"
+      ]
+    }
+  ],
+  "mentioned_in_results": {
+    "GSE285015": true,
+    "GSE291134": true,
+    "GPL17811": true,
+    "GPL570": true,
+    "GSE34800": true,
+    "GSE60740": true,
+    "GSE176400": true,
+    "GSE248040": true,
+    "GSE202852": true,
+    "GSE22064": true,
+    "GSE277083": true,
+    "GSE291060": true,
+    "GSE165032": true,
+    "GSE328405": true,
+    "GSE245914": true,
+    "GSE165729": true,
+    "GSE279467": true,
+    "GSE291596": true,
+    "GSE159377": true,
+    "GSE233194": true,
+    "GSE248116": true,
+    "GSE295623": true,
+    "GSE295624": true
+  },
+  "K-45-B2_fires": false,
+  "unmentioned_with_arms": []
+}

@@ -1,0 +1,32 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma
+Ewing sarcoma
+rhabdomyosarcoma
+round cell sarcoma	0.805	0	66
+oncology_detection_superclinical	Cell	CIC
+DUX4	0.482	67	75
+oncology_detection_superclinical	Gene_or_gene_product	NUTM1
+EWSR1
+NFATc2
+STAG2
+NLRC5
+p300	0.903	76	111
+genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.934	0	8
+genome_detection_bioclinical	GENE/PROTEIN	CIC
+DUX4
+NUTM1
+EWSR1
+NFATc2
+STAG2
+NLRC5
+p300	0.922	67	111
+genome_detection_bioclinical	GENE/PROTEIN	IB120	0.869	127	132
+protein_detection_pubmed	protein	CIC-DUX4	0.877	0	8
+protein_detection_pubmed	protein	CIC
+DUX4
+NUTM1
+EWSR1
+NFATc2
+STAG2
+NLRC5
+p300	0.911	67	111
