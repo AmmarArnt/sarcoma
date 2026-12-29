@@ -987,7 +987,7 @@ Run `python scripts/dispatch.py` first — it validates the venv, the output tre
 
 ### Recommended Models
 
-Model and effort are set in each agent's frontmatter (`.claude/agents/*.md`); the leads pass `model` when they spawn specialists. Rationale in ADR-0023.
+Effort is set in each agent's frontmatter (the loader stub, `.claude/agents/*.md`); `model` is passed explicitly at spawn, and the per-agent value is recorded in `agent-mandates/README.md`. The leads pass `model` when they spawn specialists. Rationale in ADR-0023, amended by ADR-0036 (an agent definition is a loader stub in `.claude/agents/` plus the live mandate in `agent-mandates/<name>.md` — the mandate is what to read and where to edit).
 
 | Role | Model | Why |
 |---|---|---|
