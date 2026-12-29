@@ -3934,3 +3934,17 @@ updates, and — **notably — the retraction/correction watch that caught the 2
 Night 14 (2026-12-26, second run of the day): no row reached high confidence on three or more independent nights. Tonight's two headlines are **a verified absence** (the LINCS CRISPR-KO arm holds no sarcoma line of any kind) and **a refutation of this lane's own one-night-old claim** (`L-D1-LOADING-SPLIT` 0.50 → 0.20, and the refutation is silent on the immunoproteasome half because HEK293T does not express it). The one positive — *NLRC5* activation raising the class-I module while the interferon programme falls — is **post-hoc, in mouse melanoma (P4), and its in-vivo arm is excluded by a pre-registered confound**, so `L-V34-NLRC5-FUNC` moved 0.85 → **0.88 only**. The two `OWNER-READY` rows were not re-run and are unchanged, and `L-W1-K3` is still a negative result and a design constraint. Full reasoning in the Night 14 section above. Nights 13, 12, 11, 10 and 9 were also NONE. Carol applies the bar; this lane does not contact the owner.
 
 BREAKTHROUGH CANDIDATES: none
+
+---
+
+## ⚠ FILE-LEVEL BREAKTHROUGH LINE (most recent night; this file is reverse-chronological)
+
+**BREAKTHROUGH CANDIDATES (night 18, 2026-12-29): none.** One row reached the three-night bar on paper —
+**`L-V1-CDK-BRANCHDIFF`** — and it is **deliberately held at `CORROBORATED`**: its third night's
+comparator and assay changed together (the same four-way confound night 17 used to refuse a *negative*
+replication), ADR-0033 reduces its first two nights to two patients and, dropping the contested line, to
+one, and the same night demoted what the finding means from a throttle to a marker. **The night's two
+strongest results are both NEGATIVE and both fired against the lane that proposed them** (`VTCN1`/B7-H4
+is not a replacement antigen; `CCND2` is driver-dependent). **`CD274`/PD-L1 as one IFN-axis deficit is
+the most interesting new mechanism and it is one night old, fusion-contingent, and a hazard as much as a
+lever.** **Nothing here should reach the owner.** Full reasoning: night 18 §11.
