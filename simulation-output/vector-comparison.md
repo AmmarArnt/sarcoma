@@ -23,6 +23,32 @@ confidence**; this one is ordered by **contribution to a single stated goal.**
 
 ---
 
+## ⚠ CURRENCY NOTE — night 18 (2026-12-29). Read this before any section below
+
+This document was written on 2026-12-27 against `main` at `03492c6`. **Two nights of results have landed
+since, and both of them went AGAINST this document's V4 sections.** The affected passages are **annotated
+in place** rather than rewritten — §4's ligand and `CD276` paragraphs, §4's coverage table, §7.4's antigen
+choice, and §9 item 7 — and the original wording is preserved in each so a reader who quoted it can find
+it.
+
+**What changed, in one block:**
+
+| This document says | What now holds |
+|---|---|
+| the activating-ligand panel is **4 of 7 higher** on the CIC branch (Sim 43, lines) | **PRESENCE replicated in 14 primary tumours from 14 patients and is now a 2-night finding (0.85). ENRICHMENT did not: 1 of 6, `ULBP3` +1.96 → −0.0179, and `PVR` REVERSED with complete separation downward.** ⚠ **Four things changed at once — write "not replicated against a DIFFERENT comparator", never "refuted in tissue"** |
+| **`CD276`** is branch-enriched with complete separation and is *"the only new druggable surface target this lane has produced"* | **DEMOTED to direction only** — Δ +0.3165, p = 0.11, **not above the comparator maximum**, which is the form the claim took |
+| §7.4: the V4-internal pairing *"should be rebuilt on"* `CD276` | ⚠⚠ **V4 HAS NO VALIDATED REPLACEMENT ANTIGEN.** The substitute search ran on night 18 and **failed**: `VTCN1`/B7-H4 is below the expressed bar in **24/24 Ewing and 3/3 CIC lines** (round-cell sarcoma generally, not a branch property); `ICOSLG` clears the comparator maximum by **0.0066 log₂ — a tie — with an unresolved sign**; `NCR3LG1`/B7-H6 reads **lower** on the CIC branch, cutting **against** missing-self |
+| V4 ranks first on the strength of a new surface target | **V4 still ranks first — for a CHANGED REASON.** Not because it has a target (**tonight it has none**), but because it is the only vector whose central premise was **tested in 14 primary tumours from 14 patients and survived**, and the only one that can now **explain its own clinical failures mechanistically**: `CD274`/PD-L1 is at array background on this branch with complete separation downward, and because `CD274` is an **ISG**, low PD-L1 + low class I + low `PSMB9` + low `TAP1` is **one IFN-axis deficit, not four facts** |
+| the `NLRC5` → `HLA-B` relationship reads as a causal chain under tissue co-suppression | **DEMOTED to a correlation inside a tumour-type contrast.** `HLA-B` in `IB120` is 10.3010 and the CIC-DUX4 tumour median is 10.3265 — **the line is already at the branch level and driver removal leaves it there**, while `TAP1`, `NLRC5`, `IRF1`, `CD274` and `ULBP2` all move. **A hard ceiling is EXCLUDED by measurement** (the `HLA-B` probeset reaches 13.6676 in the same series; night 17's 14.6250 was the whole-array maximum over all probesets, the wrong quantity) — **COMPRESSION is not excluded** |
+
+⚠ **And the one that cuts across the whole document: a transactivator lever on this branch moves the
+activating/inhibitory ratio the RIGHT way for NK (`ULBP2` +1.1518) and the WRONG way for T cells
+(`HLA-B` +0.0379, `HLA-E` +0.2648). The V3 → V4 bridge fails for the route it was built for and
+incidentally favours the route the architecture did not intend it for** — which is **consistent with
+`CONFLICT-1`, not independent of it.**
+
+---
+
 ## 0. The question, and why nobody has answered it
 
 The goal, in the plainest statement of it the project has:
