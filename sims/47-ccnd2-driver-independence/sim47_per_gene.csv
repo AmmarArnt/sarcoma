@@ -1,0 +1,26 @@
+arm,symbol,entrez,probeset,measurable,platform_description,median_a,median_b,delta_median_diff,a_min,a_max,b_min,b_max,a_n,b_n,a_at_or_below_floor,median_a_at_or_below_floor,a_median_above_b_max,mannwhitney_p,cliffs_delta
+A_tissue,CCND1,595,595_at,True,cyclin D1,10.4773,9.0847,1.3926,8.5415,11.3554,8.2336,10.4827,14,7,0,False,False,0.0056415548675610595,0.7347
+A_tissue,CCND2,894,894_at,True,cyclin D2,9.8525,7.2251,2.6274,7.8133,10.7736,6.5793,8.3135,14,7,0,False,True,6.879944960440316e-05,0.9592
+A_tissue,CCNE1,898,898_at,True,cyclin E1,9.5788,4.7636,4.8152,7.9932,10.6551,3.4,6.5516,14,7,0,False,True,1.719986240110079e-05,1.0
+A_tissue,CDK2,1017,1017_at,True,cyclin-dependent kinase 2,7.5851,6.1977,1.3873,6.8018,8.5352,5.7555,7.3573,14,7,0,False,True,0.0002063983488132095,0.9184
+A_tissue,CDK4,1019,1019_at,True,cyclin-dependent kinase 4,10.6662,9.5917,1.0745,10.1036,11.1067,8.8259,10.5572,14,7,0,False,True,0.0002063983488132095,0.9184
+A_tissue,CDK6,1021,1021_at,True,cyclin-dependent kinase 6,3.162,3.4501,-0.2881,3.034,5.8656,3.3008,4.6637,14,7,0,False,False,0.01585827313381493,-0.6531
+A_tissue,RB1,5925,5925_at,True,retinoblastoma 1,6.1299,7.1322,-1.0023,5.1727,7.0285,6.287,8.0804,14,7,0,False,False,0.000326797385620915,-0.898
+A_tissue,CDKN2A,1029,1029_at,True,cyclin-dependent kinase inhibitor 2A,4.9951,3.0427,1.9523,3.819,5.7573,2.8639,4.0339,14,7,0,False,True,0.0002063983488132095,0.9184
+A_tissue,SKP2,6502,6502_at,True,"S-phase kinase-associated protein 2, E3 ubiquitin protein ligase",3.7273,3.1824,0.5448,3.272,5.3573,2.9755,3.8133,14,7,0,False,False,0.01585827313381493,0.6531
+A_tissue,POLE,5426,5426_at,True,"polymerase (DNA directed), epsilon, catalytic subunit",11.9176,6.4993,5.4183,11.3776,12.8647,5.2153,7.1325,14,7,0,False,True,1.719986240110079e-05,1.0
+B_knockdown,CCND1,595,595_at,True,cyclin D1,10.4203,11.5617,-1.1413,9.7908,10.6849,11.4627,11.6606,4,2,0,False,False,,
+B_knockdown,CCND2,894,894_at,True,cyclin D2,7.8603,7.7677,0.0926,7.5187,7.9855,7.7076,7.8277,4,2,0,False,True,,
+B_knockdown,CCNE1,898,898_at,True,cyclin E1,7.0959,9.7137,-2.6178,6.8469,7.3046,9.6666,9.7608,4,2,0,False,False,,
+B_knockdown,CDK2,1017,1017_at,True,cyclin-dependent kinase 2,6.8289,7.9974,-1.1685,6.4748,7.2892,7.9277,8.0671,4,2,0,False,False,,
+B_knockdown,CDK4,1019,1019_at,True,cyclin-dependent kinase 4,9.5512,10.1379,-0.5867,9.2063,10.091,10.101,10.1748,4,2,0,False,False,,
+B_knockdown,CDK6,1021,1021_at,True,cyclin-dependent kinase 6,3.7869,3.7545,0.0325,3.392,4.2877,3.5672,3.9417,4,2,0,False,False,,
+B_knockdown,RB1,5925,5925_at,True,retinoblastoma 1,7.0073,7.0355,-0.0283,6.7896,7.2998,6.8939,7.1771,4,2,0,False,False,,
+B_knockdown,CDKN2A,1029,1029_at,True,cyclin-dependent kinase inhibitor 2A,2.8608,2.8793,-0.0185,2.837,2.9205,2.8311,2.9274,4,2,0,False,False,,
+B_knockdown,SKP2,6502,6502_at,True,"S-phase kinase-associated protein 2, E3 ubiquitin protein ligase",5.0924,4.9747,0.1176,3.9569,5.591,4.9276,5.0218,4,2,0,False,True,,
+B_knockdown,POLE,5426,5426_at,True,"polymerase (DNA directed), epsilon, catalytic subunit",5.1492,10.1396,-4.9904,3.4174,6.3313,9.9423,10.3368,4,2,0,False,False,,
+B_knockdown,ETV4,2118,2118_at,True,ets variant 4,5.3623,9.3275,-3.9652,4.0913,5.879,9.1585,9.4966,4,2,0,False,False,,
+B_knockdown,ETV5,2119,2119_at,True,ets variant 5,8.7371,11.3076,-2.5704,8.0672,9.2471,11.2669,11.3483,4,2,0,False,False,,
+B_knockdown,DUSP6,1848,1848_at,True,dual specificity phosphatase 6,9.725,11.1058,-1.3808,9.0933,10.2108,11.0632,11.1483,4,2,0,False,False,,
+B_knockdown,SPRY4,81848,81848_at,True,sprouty homolog 4 (Drosophila),4.636,7.4333,-2.7973,4.0607,5.7268,7.3639,7.5027,4,2,0,False,False,,
+B_knockdown,CCND2,894,894_at,True,cyclin D2,7.8603,7.7677,0.0926,7.5187,7.9855,7.7076,7.8277,4,2,0,False,True,,

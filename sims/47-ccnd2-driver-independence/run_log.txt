@@ -1,0 +1,330 @@
+================================================================================================
+Sim 47 -- Is `CCND2`'s CIC-DUX4-branch elevation DRIVER-INDEPENDENT?
+          + the first computational test of the UBE3A literature item
+V1 (Rate Limiting) lane -- night 18 -- 2026-12-29
+Research simulation only.  Not medical advice, not a diagnosis, not about anyone.
+================================================================================================
+
+## 0. Provenance -- sha256 RECOMPUTED FROM THE BYTES ON DISK THIS SESSION (ADR-0027)
+   No checksum below is copied from a landing page.  Source URLs are in MANIFEST.md.
+  GSE60740_series_matrix.txt.gz                            3,292,549 B  sha256 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a
+  GPL17811_table.txt                                       1,014,879 B  sha256 b68b1518cb2e3f13753a9adf3990ff222d6cee014c00203f217d32ab7c257191
+  Model.csv                                                  645,696 B  sha256 b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa
+  OmicsExpressionProteinCodingGenesTPMLogp1.csv          506,628,654 B  sha256 2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56
+  CRISPRGeneEffect.csv                                   428,678,699 B  sha256 3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b
+   GSE60740 / GPL17811 were downloaded by Sim 19 on 2026-12-21; the DepMap 24Q4 files
+   on 2026-12-20.  Nothing was downloaded in this session; this run makes NO claim
+   that either source still serves identical bytes today.
+
+  GPL17811: 18,898 unique Entrez IDs with a probeset.
+
+## 1. Cohorts -- ASSAY NAMED PER ADR-0031, INDEPENDENT UNITS PER ADR-0033
+  | cohort | n_lines/samples | n_patients | assay | label provider |
+  |---|---|---|---|---|
+  | CIC-DUX4 primary tumour biopsy | 14 | **14** (one biopsy per case; no derivative rows) | GSE60740 / GPL17811 array | GEO submitter (Institut Curie / Delattre) |
+  | EWSR1-NFATc2 primary tumour biopsy (THE COMPARATOR) | 7 | **7** | same | same |
+  | `IB120` + CIC-DUX4 shRNA | 4 | **1 line, 1 patient** (2 shRNAs x 2 replicates of ONE line) | same | same -- ONE PROVIDER |
+  | `IB120` + empty vector | 2 | **1 line, 1 patient** | same | same |
+
+  *** ADR-0033, stated here and not in a footnote: arm B's n_patients is ONE.  Four
+  shRNA samples are two hairpins x two replicates of a SINGLE cell line from a SINGLE
+  case.  The independent unit is the line, not the sample. ***
+  *** ADR-0032: `IB120`'s disease label rests on ONE provider, the GEO submitter.
+  Cellosaurus and Cell Model Passport were NOT SEARCHED for it in this run.  Recorded
+  as NOT SEARCHED, never as agreement. ***
+
+================================================================================================
+## 2. ARM A -- `K-47-A0` ADEQUACY GATE, EVALUATED BEFORE ANY CONTRAST IS INTERPRETED
+================================================================================================
+
+  ARRAY DETECTION FLOOR (FREE CHOICE 4) = 2.1546 log2 intensity units = the 10th percentile
+  of all 398,160 probeset x sample values in the two primary-tumour cohorts
+  pooled.  NOT the log2(TPM+1) >= 1.0 RNA-seq bar; the two are never interchanged.
+
+### (i) Probe coverage for the decision-critical genes
+    CCND1    entrez 595     probeset 595_at         measurable
+    CCND2    entrez 894     probeset 894_at         measurable
+    CCNE1    entrez 898     probeset 898_at         measurable
+    CDK2     entrez 1017    probeset 1017_at        measurable
+    CDK4     entrez 1019    probeset 1019_at        measurable
+    CDK6     entrez 1021    probeset 1021_at        measurable
+    RB1      entrez 5925    probeset 5925_at        measurable
+    CDKN2A   entrez 1029    probeset 1029_at        measurable
+    SKP2     entrez 6502    probeset 6502_at        measurable
+    POLE     entrez 5426    probeset 5426_at        measurable
+    UBE3A    entrez 7337    probeset 7337_at        measurable
+    -> decision-critical (`CCND2` + `CCNE1`) both measurable: True
+
+### (ii) Group assignment from sample STRINGS (never column position)
+    CIC-DUX4 primary = 14 (bar 14); EWSR1-NFATc2 primary = 7 (bar 7)  -> True
+
+### (iii) Housekeeping control -- at most 1 of 5 moving by > 1.0 log2
+    ACTB     delta  +0.1542
+    GAPDH    delta  -0.2451
+    TUBB     delta  +1.6153
+    RPL13A   delta  +0.4220
+    PPIA     delta  +0.6033
+    movers: 1 of 5 ['TUBB']  -> True
+
+### (iv) REPRODUCTION of Sim 44's tissue numbers -- the same-quantity check (ADR-0030)
+    HLA-B    Sim 44  -2.5253  this run  -2.5253  |diff| 0.0000  MATCH
+    NLRC5    Sim 44  -1.9603  this run  -1.9603  |diff| 0.0000  MATCH
+    -> reproduction gate: True
+
+  **`K-47-A0` = PASS** (coverage True, groups True, housekeeping True, reproduction True)
+
+================================================================================================
+## 3. ARM A -- the CDK panel in CIC-DUX4 PRIMARY TUMOURS (14) vs EWSR1-NFATc2 (7)
+================================================================================================
+  Estimator: median/median, ARITHMETIC DIFFERENCE OF MEDIANS on the array's native
+  log2 scale.  No pseudocount, no fold change.  MWU p and Cliff's delta are
+  DESCRIPTIVE and are used in NO criterion (FREE CHOICE 8).
+
+  | gene | CIC med (n=14) | NFATc2 med (n=7) | delta | CIC min..max | cmp min..max | CIC med > cmp MAX? | at/below floor | Cliff d | MWU p |
+  |---|---|---|---|---|---|---|---|---|---|
+  | *CCND1* | 10.4773 | 9.0847 | **+1.3926** | 8.5415..11.3554 | 8.2336..10.4827 | no | 0/14 | 0.7347 | 0.005642 |
+  | *CCND2* | 9.8525 | 7.2251 | **+2.6274** | 7.8133..10.7736 | 6.5793..8.3135 | **YES** | 0/14 | 0.9592 | 6.88e-05 |
+  | *CCNE1* | 9.5788 | 4.7636 | **+4.8152** | 7.9932..10.6551 | 3.4000..6.5516 | **YES** | 0/14 | 1.0 | 1.72e-05 |
+  | *CDK2* | 7.5851 | 6.1977 | **+1.3873** | 6.8018..8.5352 | 5.7555..7.3573 | **YES** | 0/14 | 0.9184 | 0.0002064 |
+  | *CDK4* | 10.6662 | 9.5917 | **+1.0745** | 10.1036..11.1067 | 8.8259..10.5572 | **YES** | 0/14 | 0.9184 | 0.0002064 |
+  | *CDK6* | 3.1620 | 3.4501 | **-0.2881** | 3.0340..5.8656 | 3.3008..4.6637 | no | 0/14 | -0.6531 | 0.01586 |
+  | *RB1* | 6.1299 | 7.1322 | **-1.0023** | 5.1727..7.0285 | 6.2870..8.0804 | no | 0/14 | -0.898 | 0.0003268 |
+  | *CDKN2A* | 4.9951 | 3.0427 | **+1.9523** | 3.8190..5.7573 | 2.8639..4.0339 | **YES** | 0/14 | 0.9184 | 0.0002064 |
+  | *SKP2* | 3.7273 | 3.1824 | **+0.5448** | 3.2720..5.3573 | 2.9755..3.8133 | no | 0/14 | 0.6531 | 0.01586 |
+  | *POLE* | 11.9176 | 6.4993 | **+5.4183** | 11.3776..12.8647 | 5.2153..7.1325 | **YES** | 0/14 | 1.0 | 1.72e-05 |
+
+  **`K-47-A1` outcome = `c_REPLICATES`**  (`CCND2` delta +2.6274; CIC median 9.8525 vs comparator MAXIMUM 8.3135)
+  *** AND THE PRE-DECLARED CONFOUND, restated because it is binding: this arm's
+  comparator is 7 EWSR1-NFATc2 PRIMARY TUMOURS on an ARRAY.  Sim 41's was 24 DepMap
+  EWING CELL LINES on RNA-seq.  THERE IS NO EWSR1-FLI1 ARM IN GSE60740.  Comparator
+  and assay both change, and this run CANNOT separate them. ***
+
+================================================================================================
+## 4. ARM B -- `IB120` CIC-DUX4 shRNA (n=4) vs empty vector (n=2)
+================================================================================================
+  `K-47-B0` REPRODUCTION GATE FIRST (ADR-0030: establish the two runs computed the
+  SAME QUANTITY before treating any figure as wrong).
+
+  | gene | Sim 44 | this run | |diff| | match? |
+  |---|---|---|---|---|
+  | *ETV4* | -3.9652 | **-3.9652** | 0.0000 | MATCH |
+  | *ETV5* | -2.5704 | **-2.5704** | 0.0000 | MATCH |
+  | *DUSP6* | -1.3808 | **-1.3808** | 0.0000 | MATCH |
+  | *SPRY4* | -2.7973 | **-2.7973** | 0.0000 | MATCH |
+  | *CCND2* | +0.0926 | **+0.0926** | 0.0000 | MATCH |
+
+  **`K-47-B0` = PASS**
+  Action gate re-derived: 4 of 5 fall below -0.5 -> ['ETV4', 'ETV5', 'DUSP6', 'SPRY4']
+  *** SAY '4 of 5', NEVER '5 of 5'. ***
+
+  SATURATION PROBE (FREE CHOICE 7, declared pre-run): top-decile cut of all
+  113,760 probeset x sample values in the 6 `IB120` samples = 9.0894 log2.
+    `CCND2` empty-vector median = 7.7677  -> NOT in the saturating decile
+    Baselines of the genes that DID fall, for comparability:
+      *ETV4  * empty-vector median   9.3275  delta -3.9652
+      *ETV5  * empty-vector median  11.3076  delta -2.5704
+      *DUSP6 * empty-vector median  11.1058  delta -1.3808
+      *SPRY4 * empty-vector median   7.4333  delta -2.7973
+    Movers at a baseline within 2.0 log2 of `CCND2`'s: ['ETV4', 'SPRY4']
+
+  The rest of the CDK panel in the knockdown arm -- NEVER READ BEFORE in this arm:
+  | gene | shRNA med | empty-vector med | delta | moves (>1.0)? | ev at/below floor? |
+  |---|---|---|---|---|---|
+  | *CCND1* | 10.4203 | 11.5617 | **-1.1413** | **MOVES** | no |
+  | *CCND2* | 7.8603 | 7.7677 | **+0.0926** | no | no |
+  | *CCNE1* | 7.0959 | 9.7137 | **-2.6178** | **MOVES** | no |
+  | *CDK2* | 6.8289 | 7.9974 | **-1.1685** | **MOVES** | no |
+  | *CDK4* | 9.5512 | 10.1379 | **-0.5867** | no | no |
+  | *CDK6* | 3.7869 | 3.7545 | **+0.0325** | no | no |
+  | *RB1* | 7.0073 | 7.0355 | **-0.0283** | no | no |
+  | *CDKN2A* | 2.8608 | 2.8793 | **-0.0185** | no | no |
+  | *SKP2* | 5.0924 | 4.9747 | **+0.1176** | no | no |
+  | *POLE* | 5.1492 | 10.1396 | **-4.9904** | **MOVES** | no |
+  (`IB120` array floor, 10th percentile of the 6 IB120 samples = 2.1851.)
+
+  **`K-47-B1` outcome = `SURVIVES_THIS_NIGHT_driver_independence_not_excluded`**
+
+================================================================================================
+## 5. ARM C -- `UBE3A`: branch split, knockdown movement, and an EWING-PROXY
+   CRISPR read.  Tonight's literature item, put to data already on disk.
+================================================================================================
+
+  Labelling resource and field (ADR-0032): DepMap 24Q4 `Model.csv`, `OncotreeSubtype`.  2,105 rows.
+  expression columns resolved: 18/18; missing none
+
+### ADR-0031 + ADR-0033 -- assay coverage AND independent units, one row per branch
+  | branch (DepMap 24Q4 `Model.csv`.`OncotreeSubtype`) | labelled | in 24Q4 EXPRESSION | in 24Q4 CRISPR | **n_both** | **n_patients (expression)** |
+  |---|---|---|---|---|---|
+  | `Ewing Sarcoma` | 51 | 24 | 27 | **17** | **23** |
+  | `CIC-DUX4 Sarcoma` | 3 | 3 | 0 | **0** | **2** |
+
+  Per-patient breakdown of the CIC-DUX4 expression branch (ADR-0033 -- the smaller
+  n is the n the claim rests on):
+    ACH-000772  TE441T       PatientID PT-nDp3Xt  (rows from this patient in the branch: 1)
+    ACH-002795  NCCCDS1X1C1  PatientID PT-5JIQX7  (rows from this patient in the branch: 2)
+    ACH-002796  NCCCDS1X3C1  PatientID PT-5JIQX7  (rows from this patient in the branch: 2)
+  -> **3 LINES but 2 PATIENTS.**  Every '3 of 3 CIC-DUX4 lines' in this lane is biologically '2 of 2 patients'.
+  Ewing expression branch: 24 lines / 23 patients; patients contributing >1 row: {'PT-NX1XUV': 2}
+  Ewing CRISPR branch: 27 lines / 26 patients.
+  *** `L-D1-CRISPR-N0` holds and is re-derived here from the positive side: n_both on the CIC-DUX4 branch = 0.  EVERY CRISPR NUMBER BELOW IS AN
+  EWING-PROXY P1 NUMBER. ***
+
+### `K-47-C0` ADEQUACY, EVALUATED FIRST
+    (i) `UBE3A` in DepMap expression: True; in DepMap CRISPR: True; on GPL17811: True
+    (ii) sign-convention control: pan-essential median gene effect in the 27 Ewing CRISPR lines must be <= -1.0
+         *** `POLR2A` HAS NO COLUMN IN THE 24Q4 CRISPR MATRIX -- a RESOURCE GAP,
+         never a zero and never 'not essential' (ADR-0026, defect D-47-2). ***
+         POLR2B   median gene effect -2.5166
+         RPL13A   median gene effect -1.8271
+         SNRPD1   median gene effect -2.7299
+         -> all 3 controls <= -1.0: True
+  **`K-47-C0` = PASS**
+
+### C(i) `UBE3A` branch split -- DepMap 24Q4 EXPRESSION, log2(TPM+1)
+  Estimator: median/median, arithmetic difference of medians.  No pseudocount.
+  | gene | Ewing med (n=24) | Ewing min..max | **the 3 CIC values, individually** | CIC med | delta | >Ewing med | >Ewing MAX |
+  |---|---|---|---|---|---|---|---|
+  | *UBE3A* | 5.1720 | 4.5717..5.9695 | TE441T **5.7274** / NCCCDS1X1C1 **5.4578** / NCCCDS1X3C1 **5.3642** | 5.4578 | **+0.2858** | 3/3 | 0/3 |
+  | *CCND2* | 2.3484 | 0.0000..4.8565 | TE441T **5.0605** / NCCCDS1X1C1 **7.3003** / NCCCDS1X3C1 **7.3907** | 7.3003 | **+4.9519** | 3/3 | 3/3 |
+  | *CCNE1* | 3.1212 | 1.4060..4.5466 | TE441T **5.8649** / NCCCDS1X1C1 **4.916** / NCCCDS1X3C1 **5.4002** | 5.4002 | **+2.2790** | 3/3 | 3/3 |
+  | *CDK4* | 8.2470 | 7.2056..9.2057 | TE441T **7.9738** / NCCCDS1X1C1 **7.549** / NCCCDS1X3C1 **7.6387** | 7.6387 | **-0.6083** | 0/3 | 0/3 |
+  | *CCND1* | 8.9696 | 7.1418..10.2569 | TE441T **8.0868** / NCCCDS1X1C1 **7.6092** / NCCCDS1X3C1 **7.5294** | 7.6092 | **-1.3605** | 0/3 | 0/3 |
+
+### C(ii) `UBE3A` in the `IB120` CIC-DUX4 knockdown arm
+    shRNA median 8.9884 vs empty vector 8.8725  ->  delta **+0.1159** (does NOT move, bar 1.0)
+
+### C(iii) `UBE3A` CRISPR gene effect -- EWING-PROXY P1, `n_both` on the CIC branch = 0
+  | gene | median GE (27 Ewing CRISPR lines) | min..max | lines <= -0.5 | median GE (all lines) | lines in matrix |
+  |---|---|---|---|---|---|
+  | *UBE3A* | **-0.0757** | -0.4291..+0.3539 | **0/27** | -0.0646 | 1,178 |
+  | *POLR2B* | **-2.5166** | -3.1306..-1.4239 | **27/27** | -2.4108 | 1,178 |
+  | *RPL13A* | **-1.8271** | -2.3197..-1.2072 | **12/12** | -1.8969 | 349 |
+  | *SNRPD1* | **-2.7299** | -3.2620..-1.5974 | **27/27** | -2.6331 | 1,178 |
+  | *BRD4* | **-0.9514** | -1.3991..-0.5322 | **27/27** | -0.9691 | 1,178 |
+  | *EP300* | **-0.2807** | -0.7854..+0.3274 | **6/27** | -0.2745 | 1,178 |
+  | *CREBBP* | **+0.1567** | -0.4166..+0.8205 | **0/27** | +0.0114 | 1,178 |
+  | *CDK9* | **-1.5709** | -1.9250..-0.7780 | **27/27** | -1.4551 | 1,178 |
+  | *CDK4* | **-1.4715** | -2.7417..-0.1665 | **24/27** | -0.6177 | 1,178 |
+  | *CDK6* | **-0.0403** | -0.2755..+0.1710 | **0/27** | -0.5046 | 1,178 |
+  | *CCND1* | **-1.5286** | -2.9013..+0.2994 | **24/27** | -0.8446 | 1,178 |
+  | *CCND2* | **-0.0111** | -0.3416..+0.2206 | **0/27** | -0.0779 | 1,178 |
+  | *CCNE1* | **-0.1252** | -0.4623..+0.0923 | **0/27** | -0.1513 | 1,178 |
+  | *RB1* | **+0.2416** | -0.0348..+0.6040 | **0/27** | +0.2237 | 1,178 |
+  | *CDK2* | **-0.5162** | -1.1695..-0.1257 | **17/27** | -0.6239 | 1,178 |
+  | *SKP2* | **-0.4629** | -1.5584..-0.1827 | **10/27** | -0.5763 | 1,178 |
+
+  **`K-47-C1` outcome = `SURVIVES`**  (above Ewing median in 3/3 lines = 3/2 patients; moves on knockdown: False)
+  *** SCOPE, declared before the run and binding: this criterion tests ONLY the
+  ENRICHMENT reading.  It CANNOT falsify the Front Oncol 2026 claim that UBE3A is a
+  transcriptional coactivator ESSENTIAL for CIC::DUX4 biology -- a coactivator can be
+  an essential dependency at CONSTANT EXPRESSION, and expression is not dependency. ***
+
+================================================================================================
+## 6. ARM E -- GSE248116: a SECOND, INDEPENDENT CIC-DUX4 KNOCKDOWN PROVIDER
+   CDS1 + CDS2 lines, siRNA-Q and siRNA-S against CIC-DUX4, RNA-seq COUNTS.
+   Relayed to this lane by the orchestrator; read by Sim 39 for OTHER genes and
+   NEVER for `CCND2`, so this is new work on a cached resource, not a re-run.
+================================================================================================
+
+  ESTIMATOR, declared before the computation (ADR-0030): counts -> CPM
+  (= count / library total x 1e6, library total over ALL genes in the matrix) ->
+  contrast = **log2((CPM_knockdown + 1) / (CPM_control + 1))**.  The PSEUDOCOUNT IS
+  +1 ON THE CPM SCALE and it is part of the contrast statistic.  n = 1 vs 1 per
+  contrast, so there is NO aggregation inside a contrast; the four contrasts are
+  reported INDIVIDUALLY and their MEDIAN is reported separately as a summary.
+
+  Matrix 57,820 genes x 10 samples.  Library totals: 19,383,558 .. 66,258,794 counts.
+  Samples: ['L3_CDS1_CTRL_Rep1', 'L3_CDS1_CIC_DUX4_KDQ_Rep1', 'L3_CDS1_CIC_DUX4_KDS_Rep1', 'L4_CDS2_CTRL_Rep1', 'L4_CDS2_CIC_DUX4_KDQ_Rep1', 'L4_CDS2_CIC_DUX4_KDS_Rep1', 'CDS2_Degrader_Exp_A_control', 'CDS2_Degrader_Exp_A_100_mM', 'CDS2_Degrader_Exp_B_control', 'CDS2_Degrader_Exp_B_100_mM']
+  Knockdown-pair columns missing: none
+
+  | gene | CDS1/KDQ | CDS1/KDS | CDS2/KDQ | CDS2/KDS | **median of 4** | ctrl CPM CDS1 / CDS2 |
+  |---|---|---|---|---|---|---|
+  | *ETV4* | -2.8590 | -1.0654 | -1.4344 | -1.3966 | **-1.4155** | 1027.88 / 1505.93 |
+  | *ETV5* | -3.2462 | -1.2537 | -1.6039 | -1.4570 | **-1.5305** | 1100.73 / 1453.49 |
+  | *DUSP6* | +1.4308 | +0.7865 | -1.0993 | -1.2950 | **-0.1564** | 76.66 / 129.38 |
+  | *SPRY4* | -0.4907 | -0.8986 | -1.5128 | -1.6776 | **-1.2057** | 302.21 / 272.53 |
+  | *CCND2* | -1.4676 | -0.7465 | -1.2494 | -1.2571 | **-1.2532** | 987.20 / 766.19 |
+  | *CCND1* | -1.8786 | -0.8015 | -2.1301 | -1.8886 | **-1.8836** | 906.22 / 1228.54 |
+  | *CCNE1* | -2.6504 | -1.5831 | -1.4145 | -1.2069 | **-1.4988** | 211.26 / 66.83 |
+  | *CDK4* | -0.6491 | -0.6651 | -0.5078 | -0.6034 | **-0.6262** | 304.01 / 189.65 |
+  | *CDK6* | -0.0114 | +0.1300 | -0.1402 | -0.1402 | **-0.0758** | 0.05 / 0.10 |
+  | *RB1* | +0.7786 | +0.9336 | -0.1125 | +0.3489 | **+0.5637** | 6.76 / 21.68 |
+  | *CDKN2A* | +0.1114 | +0.1790 | -0.2601 | +0.0387 | **+0.0751** | 40.20 / 40.81 |
+  | *UBE3A* | +0.4040 | +0.1539 | +0.1308 | +0.1260 | **+0.1424** | 80.43 / 108.66 |
+  | *ACTB* | -0.7019 | -0.6985 | -0.1777 | -0.0058 | **-0.4381** | 3734.51 / 3215.02 |
+  | *GAPDH* | -1.3035 | -1.0649 | -0.7934 | -0.4858 | **-0.9291** | 2986.56 / 2041.77 |
+  | *RPL13A* | -0.1315 | -0.2317 | -0.1200 | -0.1955 | **-0.1635** | 1786.64 / 1441.85 |
+
+  ### `K-47-E0` ACTION GATE, EVALUATED FIRST -- the FOUR non-`CCND2` targets
+    falls (median of 4 contrasts < -0.5): 3 of 4 -> ['ETV4', 'ETV5', 'SPRY4']
+    housekeeping movers (|median| > 1.0): 0 of 3 -> []
+  **`K-47-E0` = PASS**  (bar: >= 3 of 4)
+    *** `CCND2` is EXCLUDED from this gate on purpose: it is the gene under test,
+    and Sim 44's five-gene gate contained it.  Stated pre-run. ***
+
+  `CCND2`: falls in **4 of 4** knockdown contrasts (bar for the kill: >= 3 of 4); median -1.2532
+  **`K-47-E1` outcome = `KILLED_ccnd2_falls_on_a_second_provider`**
+
+  ### `K-47-E2` EXPLORATORY -- the p300 DEGRADER arm (dGBP1, CDS2), NO criterion
+  | gene | Exp_A | Exp_B | median | |
+  |---|---|---|---|---|
+  | *ETV4* | -1.9208 | -0.9859 | **-1.4533** | FALLS |
+  | *CCND2* | -1.8028 | -1.5567 | **-1.6797** | FALLS |
+  | *CCND1* | -0.6707 | -0.7649 | **-0.7178** | FALLS |
+  | *CCNE1* | -2.2752 | -1.6314 | **-1.9533** | FALLS |
+  | *CDK4* | -0.9161 | -0.1935 | **-0.5548** | FALLS |
+  | *UBE3A* | +0.3645 | -0.0685 | **+0.1480** |  |
+  | *ACTB* | +0.1155 | +0.2394 | **+0.1774** |  |
+  Compare Sim 34 (night 11, a DIFFERENT line and a bromodomain INHIBITOR rather than
+  a degrader): `CCND2` -1.833.  A degrader and an inhibitor are not the same
+  perturbation and this is a comparison, not a reproduction.
+
+================================================================================================
+## 7. ARM F -- GSE165032: 4 CIC-DUX4 vs 4 Ewing patient-derived models (3rd resource)
+================================================================================================
+  ESTIMATOR (ADR-0030): counts -> CPM per sample -> MEDIAN over the 4 models per
+  group -> contrast = log2((med_CIC + pc)/(med_Ewing + pc)).  Reported at BOTH
+  pc = +1 (Sim 29's choice -- so the reproduction compares the SAME QUANTITY) and
+  pc = +0.5 (the ADR-0030 clarification).  A DIFFERING PSEUDOCOUNT IS A DIFFERENT
+  QUANTITY, NOT A FAILED REPRODUCTION.
+
+  23,710 genes; CIC-DUX4 models n = 4, Ewing n = 4.  **n_patients NOT ESTABLISHED from this file** -- the series gives
+  no PatientID field, so ADR-0033's independent-unit count cannot be verified here
+  and is recorded as UNKNOWN rather than assumed to be 4.
+
+  | gene | CIC median CPM | Ewing median CPM | **contrast pc=+1** | contrast pc=+0.5 |
+  |---|---|---|---|---|
+  | *ETV4* | 1410.369 | 0.202 | **+10.1975** | +10.9729 |
+  | *CCND2* | 1699.977 | 792.494 | **+1.1001** | +1.1006 |
+  | *CCND1* | 679.240 | 1856.236 | **-1.4490** | -1.4497 |
+  | *CCNE1* | 49.012 | 4.284 | **+3.2425** | +3.3714 |
+  | *CDK4* | 105.288 | 91.085 | **+0.2069** | +0.2080 |
+  | *CDK6* | 15.412 | 30.535 | **-0.9422** | -0.9638 |
+  | *RB1* | 37.053 | 71.717 | **-0.9343** | -0.9434 |
+  | *CDKN2A* | 19.170 | 9.944 | **+0.8821** | +0.9133 |
+  | *UBE3A* | 126.628 | 176.228 | **-0.4737** | -0.4752 |
+  | *ACTB* | 3135.775 | 2452.711 | **+0.3543** | +0.3544 |
+  | *GAPDH* | 2003.873 | 1521.396 | **+0.3972** | +0.3973 |
+
+  **`K-47-F0` entity control = PASS** (*ETV4* contrast 10.1975, must be > 0)
+  **`K-47-F1` outcome = `AGREES_ccnd2_elevated_on_cic_side`**  (`CCND2` contrast pc=+1 1.1001; Sim 29's published entity-control figure for the same
+  gene in the same series is **+1.10**, and the comparison below is a SAME-QUANTITY
+  check under ADR-0030, not an independent night.)
+    |this run (pc=+1) - Sim 29 (+1.10)| = 0.0001
+
+================================================================================================
+## 8. CRITERIA SUMMARY
+================================================================================================
+  | criterion | pre-registered statement | outcome |
+  |---|---|---|
+  | `K-47-A0` | adequacy: coverage + 14/7 groups + housekeeping <=1/5 + reproduce Sim 44's tissue *HLA-B*/-*NLRC5* to 0.001 | **PASS** |
+  | `K-47-A1` | `CCND2` tissue replication, three declared outcomes | **c_REPLICATES** |
+  | `K-47-B0` | reproduce Sim 44's five `K-44-D0` values to 0.001 | **PASS** |
+  | `K-47-B1` | `CCND2` driver-independence in `IB120` | **SURVIVES_THIS_NIGHT_driver_independence_not_excluded** |
+  | `K-47-C0` | `UBE3A` present + `POLR2A` sign control <= -1.0 | **PASS** |
+  | `K-47-C1` | `UBE3A` branch-ENRICHMENT reading (scope-limited) | **SURVIVES** |
+  | `K-47-E0` | GSE248116 action gate, 4 non-`CCND2` targets, >= 3 of 4 fall | **PASS** |
+  | `K-47-E1` | `CCND2` falls in >= 3 of 4 contrasts on a SECOND provider => killed | **KILLED_ccnd2_falls_on_a_second_provider** |
+  | `K-47-E2` | exploratory p300-degrader arm, no bar set in advance | reported |
+  | `K-47-F0` | GSE165032 entity control, *ETV4* higher on the CIC side | **PASS** |
+  | `K-47-F1` | `CCND2` elevated on the CIC side in the third resource | **AGREES_ccnd2_elevated_on_cic_side** |

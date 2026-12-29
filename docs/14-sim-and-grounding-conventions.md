@@ -49,6 +49,18 @@ Conventions for a new sim:
   branch-*absence* claim is made, because it scales with how close the suppressed group sits to zero. Write
   `log2((med_A + 0.5)/(med_B + 0.5))`, never "log₂ fold change" — and a differing pseudocount is **a
   different quantity, not a failed reproduction**.
+- **Check a pre-registered criterion against the defect it was written for (ADR-0034, 2026-12-29).**
+  ADR-0030 makes a run **reproducible**; it says nothing about whether the quantity is the **right** one.
+  So every criterion states **which defect it would catch**, not merely what fires it — and **where the
+  lane already has a recorded instance of that defect, state whether the criterion would have fired on
+  it.** **A criterion the known instance would have PASSED is mis-specified, and its non-firing is
+  reported at near-zero confidence rather than as a clean result.** Sim 45's worked example: `K-45-B2`
+  asked whether any cached accession carrying a perturbation arm is **unmentioned** in a `RESULTS.md`,
+  did not fire — and `GSE60740` **was** mentioned, by Sims 19/29/32, on the very night its `IB120` arm
+  went unread, so the motivating instance passes the test. Reported at **0.15**. A satisfied-but-
+  mis-specified criterion is **recorded, not deleted** (ADR-0025 §1). This is the mirror of the
+  evaluate-the-adequacy-gate-first rule: **a gate can be too easy to clear as well as impossible**, and
+  clearing an easy one is reported as weakly as failing an impossible one.
 - **Name the assay that measured the cohort (ADR-0031, 2026-12-27).** Not "the 27 Ewing lines" but "the
   27 Ewing lines **in the DepMap 24Q4 CRISPR matrix**". Any claim joining two assays must report
   **`n_both`** — the number of lines in which *both* things were measured — and that, not the larger

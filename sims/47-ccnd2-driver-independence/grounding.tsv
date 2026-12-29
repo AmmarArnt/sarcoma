@@ -1,0 +1,64 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	palbociclib
+triptolide
+Minnelide
+ifosfamide
+cyclophosphamide
+vincristine
+doxorubicin	0.850	215	299
+chemical_detection_pubmed	CHEM	curcumin
+piperine
+sulforaphane	0.857	310	340
+pharma_detection_superclinical	CHEM	palbociclib
+triptolide
+Minnelide
+ifosfamide
+cyclophosphamide
+vincristine
+doxorubicin
+etoposide
+curcumin
+piperine
+sulforaphane	0.841	215	340
+oncology_detection_superclinical	Gene_or_gene_product	CCND2
+CCNE1
+CCND1
+CDK2
+CDK4
+CDK6
+RB1
+CDKN2A
+SKP2
+POLE
+UBE3A
+BRD4	0.868	0	64
+oncology_detection_superclinical	Organism	EP300	0.328	65	70
+oncology_detection_superclinical	Gene_or_gene_product	CREBBP
+CDK9
+POLR2B
+RPL13A
+SNRPD1	0.936	71	103
+oncology_detection_superclinical	Organism	ETV4
+ETV5	0.931	104	113
+oncology_detection_superclinical	Gene_or_gene_product	DUSP6
+SPRY4
+NLRC5
+HLA-B	0.852	114	137
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma
+Ewing sarcoma	0.694	138	168
+oncology_detection_superclinical	Cell	EWSR1	0.336	169	174
+oncology_detection_superclinical	Gene_or_gene_product	1	0.698	173	174
+oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.861	175	181
+oncology_detection_superclinical	Cancer	sarcoma
+small round-cell sarcoma	0.786	182	214
+oncology_detection_superclinical	Simple_chemical	palbociclib
+triptolide
+Minnelide
+ifosfamide
+cyclophosphamide
+vincristine
+doxorubicin
+etoposide
+curcumin
+piperine
+sulforaphane	0.840	215	340

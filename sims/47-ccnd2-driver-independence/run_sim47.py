@@ -688,11 +688,20 @@ def main() -> int:
     ube3a_geo_ok = cov.get("UBE3A", False)
     say(f"    (i) `UBE3A` in DepMap expression: {ube3a_expr_ok}; in DepMap CRISPR: "
         f"{ube3a_crispr_ok}; on GPL17811: {ube3a_geo_ok}")
-    polr2a_med = (float(np.median(crispr.loc[ew_c, "POLR2A"].dropna()))
-                  if "POLR2A" in crispr.columns else None)
-    sign_ok = polr2a_med is not None and polr2a_med <= -1.0
-    say(f"    (ii) sign-convention control `POLR2A` median gene effect in the {len(ew_c)} "
-        f"Ewing CRISPR lines = {polr2a_med:.4f} (bar <= -1.0) -> {sign_ok}")
+    say("    (ii) sign-convention control: pan-essential median gene effect in the "
+        f"{len(ew_c)} Ewing CRISPR lines must be <= -1.0")
+    say("         *** `POLR2A` HAS NO COLUMN IN THE 24Q4 CRISPR MATRIX -- a RESOURCE GAP,")
+    say("         never a zero and never 'not essential' (ADR-0026, defect D-47-2). ***")
+    pan_meds = {}
+    for g in PANESSENTIAL_CONTROLS:
+        if g in crispr.columns:
+            pan_meds[g] = round(float(np.median(crispr.loc[ew_c, g].dropna())), 4)
+            say(f"         {g:<8} median gene effect {pan_meds[g]:+.4f}")
+        else:
+            say(f"         {g:<8} NOT IN THE MATRIX")
+    polr2a_med = pan_meds.get("POLR2B")
+    sign_ok = bool(pan_meds) and all(v <= -1.0 for v in pan_meds.values())
+    say(f"         -> all {len(pan_meds)} controls <= -1.0: {sign_ok}")
     c0_pass = ube3a_expr_ok and sign_ok
     say(f"  **`K-47-C0` = {'PASS' if c0_pass else 'FAIL'}**")
 
@@ -748,7 +757,7 @@ def main() -> int:
         "| median GE (all lines) | lines in matrix |")
     say("  |---|---|---|---|---|---|")
     crispr_rows = []
-    for g in ["UBE3A", "POLR2A", "BRD4", "EP300", "CREBBP", "CDK9", "CDK4", "CDK6",
+    for g in ["UBE3A", "POLR2B", "RPL13A", "SNRPD1", "BRD4", "EP300", "CREBBP", "CDK9", "CDK4", "CDK6",
               "CCND1", "CCND2", "CCNE1", "RB1", "CDK2", "SKP2"]:
         if g not in crispr.columns:
             say(f"  | *{g}* | NOT IN THE CRISPR MATRIX -- not measurable |||||")
@@ -778,7 +787,7 @@ def main() -> int:
     say("  transcriptional coactivator ESSENTIAL for CIC::DUX4 biology -- a coactivator can be")
     say("  an essential dependency at CONSTANT EXPRESSION, and expression is not dependency. ***")
     verdict["arms"]["C"] = {"criterion_gate": "K-47-C0", "gate_pass": bool(c0_pass),
-                           "polr2a_median_ge_ewing": polr2a_med,
+                           "panessential_median_ge_ewing": pan_meds, "polr2a_in_matrix": False,
                            "criterion": "K-47-C1", "outcome": c1,
                            "expression_branch_split": dm_rows,
                            "ube3a_knockdown": ube3a_kd,

@@ -1,0 +1,1266 @@
+{
+  "sim": 47,
+  "night": 18,
+  "date": "2026-12-29",
+  "arms": {
+    "A_gate": {
+      "criterion": "K-47-A0",
+      "pass": true,
+      "coverage": true,
+      "groups": true,
+      "housekeeping_movers": [
+        "TUBB"
+      ],
+      "reproduction": true,
+      "array_floor": 2.1546
+    },
+    "A": {
+      "criterion": "K-47-A1",
+      "outcome": "c_REPLICATES",
+      "ccnd2": {
+        "symbol": "CCND2",
+        "entrez": 894,
+        "probeset": "894_at",
+        "measurable": true,
+        "platform_description": "cyclin D2",
+        "median_a": 9.8525,
+        "median_b": 7.2251,
+        "delta_median_diff": 2.6274,
+        "a_min": 7.8133,
+        "a_max": 10.7736,
+        "b_min": 6.5793,
+        "b_max": 8.3135,
+        "a_n": 14,
+        "b_n": 7,
+        "a_at_or_below_floor": 0,
+        "median_a_at_or_below_floor": false,
+        "a_median_above_b_max": true,
+        "mannwhitney_p": 6.879944960440316e-05,
+        "cliffs_delta": 0.9592
+      },
+      "panel": [
+        {
+          "symbol": "CCND1",
+          "entrez": 595,
+          "probeset": "595_at",
+          "measurable": true,
+          "platform_description": "cyclin D1",
+          "median_a": 10.4773,
+          "median_b": 9.0847,
+          "delta_median_diff": 1.3926,
+          "a_min": 8.5415,
+          "a_max": 11.3554,
+          "b_min": 8.2336,
+          "b_max": 10.4827,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false,
+          "mannwhitney_p": 0.0056415548675610595,
+          "cliffs_delta": 0.7347
+        },
+        {
+          "symbol": "CCND2",
+          "entrez": 894,
+          "probeset": "894_at",
+          "measurable": true,
+          "platform_description": "cyclin D2",
+          "median_a": 9.8525,
+          "median_b": 7.2251,
+          "delta_median_diff": 2.6274,
+          "a_min": 7.8133,
+          "a_max": 10.7736,
+          "b_min": 6.5793,
+          "b_max": 8.3135,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true,
+          "mannwhitney_p": 6.879944960440316e-05,
+          "cliffs_delta": 0.9592
+        },
+        {
+          "symbol": "CCNE1",
+          "entrez": 898,
+          "probeset": "898_at",
+          "measurable": true,
+          "platform_description": "cyclin E1",
+          "median_a": 9.5788,
+          "median_b": 4.7636,
+          "delta_median_diff": 4.8152,
+          "a_min": 7.9932,
+          "a_max": 10.6551,
+          "b_min": 3.4,
+          "b_max": 6.5516,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true,
+          "mannwhitney_p": 1.719986240110079e-05,
+          "cliffs_delta": 1.0
+        },
+        {
+          "symbol": "CDK2",
+          "entrez": 1017,
+          "probeset": "1017_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase 2",
+          "median_a": 7.5851,
+          "median_b": 6.1977,
+          "delta_median_diff": 1.3873,
+          "a_min": 6.8018,
+          "a_max": 8.5352,
+          "b_min": 5.7555,
+          "b_max": 7.3573,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true,
+          "mannwhitney_p": 0.0002063983488132095,
+          "cliffs_delta": 0.9184
+        },
+        {
+          "symbol": "CDK4",
+          "entrez": 1019,
+          "probeset": "1019_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase 4",
+          "median_a": 10.6662,
+          "median_b": 9.5917,
+          "delta_median_diff": 1.0745,
+          "a_min": 10.1036,
+          "a_max": 11.1067,
+          "b_min": 8.8259,
+          "b_max": 10.5572,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true,
+          "mannwhitney_p": 0.0002063983488132095,
+          "cliffs_delta": 0.9184
+        },
+        {
+          "symbol": "CDK6",
+          "entrez": 1021,
+          "probeset": "1021_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase 6",
+          "median_a": 3.162,
+          "median_b": 3.4501,
+          "delta_median_diff": -0.2881,
+          "a_min": 3.034,
+          "a_max": 5.8656,
+          "b_min": 3.3008,
+          "b_max": 4.6637,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false,
+          "mannwhitney_p": 0.01585827313381493,
+          "cliffs_delta": -0.6531
+        },
+        {
+          "symbol": "RB1",
+          "entrez": 5925,
+          "probeset": "5925_at",
+          "measurable": true,
+          "platform_description": "retinoblastoma 1",
+          "median_a": 6.1299,
+          "median_b": 7.1322,
+          "delta_median_diff": -1.0023,
+          "a_min": 5.1727,
+          "a_max": 7.0285,
+          "b_min": 6.287,
+          "b_max": 8.0804,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false,
+          "mannwhitney_p": 0.000326797385620915,
+          "cliffs_delta": -0.898
+        },
+        {
+          "symbol": "CDKN2A",
+          "entrez": 1029,
+          "probeset": "1029_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase inhibitor 2A",
+          "median_a": 4.9951,
+          "median_b": 3.0427,
+          "delta_median_diff": 1.9523,
+          "a_min": 3.819,
+          "a_max": 5.7573,
+          "b_min": 2.8639,
+          "b_max": 4.0339,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true,
+          "mannwhitney_p": 0.0002063983488132095,
+          "cliffs_delta": 0.9184
+        },
+        {
+          "symbol": "SKP2",
+          "entrez": 6502,
+          "probeset": "6502_at",
+          "measurable": true,
+          "platform_description": "S-phase kinase-associated protein 2, E3 ubiquitin protein ligase",
+          "median_a": 3.7273,
+          "median_b": 3.1824,
+          "delta_median_diff": 0.5448,
+          "a_min": 3.272,
+          "a_max": 5.3573,
+          "b_min": 2.9755,
+          "b_max": 3.8133,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false,
+          "mannwhitney_p": 0.01585827313381493,
+          "cliffs_delta": 0.6531
+        },
+        {
+          "symbol": "POLE",
+          "entrez": 5426,
+          "probeset": "5426_at",
+          "measurable": true,
+          "platform_description": "polymerase (DNA directed), epsilon, catalytic subunit",
+          "median_a": 11.9176,
+          "median_b": 6.4993,
+          "delta_median_diff": 5.4183,
+          "a_min": 11.3776,
+          "a_max": 12.8647,
+          "b_min": 5.2153,
+          "b_max": 7.1325,
+          "a_n": 14,
+          "b_n": 7,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true,
+          "mannwhitney_p": 1.719986240110079e-05,
+          "cliffs_delta": 1.0
+        }
+      ],
+      "comparator": "EWSR1-NFATc2 primary tumours, n=7",
+      "confound_declared_pre_run": true
+    },
+    "B": {
+      "criterion_gate": "K-47-B0",
+      "gate_pass": true,
+      "criterion": "K-47-B1",
+      "outcome": "SURVIVES_THIS_NIGHT_driver_independence_not_excluded",
+      "action_gate_fell": [
+        "ETV4",
+        "ETV5",
+        "DUSP6",
+        "SPRY4"
+      ],
+      "n_fell_of_5": 4,
+      "ccnd2_delta": 0.0926,
+      "ccnd2_empty_vector_median": 7.7677,
+      "saturation_cut": 9.0894,
+      "ccnd2_in_saturating_decile": false,
+      "comparable_movers": [
+        "ETV4",
+        "SPRY4"
+      ],
+      "cdk_panel_knockdown": [
+        {
+          "symbol": "CCND1",
+          "entrez": 595,
+          "probeset": "595_at",
+          "measurable": true,
+          "platform_description": "cyclin D1",
+          "median_a": 10.4203,
+          "median_b": 11.5617,
+          "delta_median_diff": -1.1413,
+          "a_min": 9.7908,
+          "a_max": 10.6849,
+          "b_min": 11.4627,
+          "b_max": 11.6606,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        },
+        {
+          "symbol": "CCND2",
+          "entrez": 894,
+          "probeset": "894_at",
+          "measurable": true,
+          "platform_description": "cyclin D2",
+          "median_a": 7.8603,
+          "median_b": 7.7677,
+          "delta_median_diff": 0.0926,
+          "a_min": 7.5187,
+          "a_max": 7.9855,
+          "b_min": 7.7076,
+          "b_max": 7.8277,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true
+        },
+        {
+          "symbol": "CCNE1",
+          "entrez": 898,
+          "probeset": "898_at",
+          "measurable": true,
+          "platform_description": "cyclin E1",
+          "median_a": 7.0959,
+          "median_b": 9.7137,
+          "delta_median_diff": -2.6178,
+          "a_min": 6.8469,
+          "a_max": 7.3046,
+          "b_min": 9.6666,
+          "b_max": 9.7608,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        },
+        {
+          "symbol": "CDK2",
+          "entrez": 1017,
+          "probeset": "1017_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase 2",
+          "median_a": 6.8289,
+          "median_b": 7.9974,
+          "delta_median_diff": -1.1685,
+          "a_min": 6.4748,
+          "a_max": 7.2892,
+          "b_min": 7.9277,
+          "b_max": 8.0671,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        },
+        {
+          "symbol": "CDK4",
+          "entrez": 1019,
+          "probeset": "1019_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase 4",
+          "median_a": 9.5512,
+          "median_b": 10.1379,
+          "delta_median_diff": -0.5867,
+          "a_min": 9.2063,
+          "a_max": 10.091,
+          "b_min": 10.101,
+          "b_max": 10.1748,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        },
+        {
+          "symbol": "CDK6",
+          "entrez": 1021,
+          "probeset": "1021_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase 6",
+          "median_a": 3.7869,
+          "median_b": 3.7545,
+          "delta_median_diff": 0.0325,
+          "a_min": 3.392,
+          "a_max": 4.2877,
+          "b_min": 3.5672,
+          "b_max": 3.9417,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        },
+        {
+          "symbol": "RB1",
+          "entrez": 5925,
+          "probeset": "5925_at",
+          "measurable": true,
+          "platform_description": "retinoblastoma 1",
+          "median_a": 7.0073,
+          "median_b": 7.0355,
+          "delta_median_diff": -0.0283,
+          "a_min": 6.7896,
+          "a_max": 7.2998,
+          "b_min": 6.8939,
+          "b_max": 7.1771,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        },
+        {
+          "symbol": "CDKN2A",
+          "entrez": 1029,
+          "probeset": "1029_at",
+          "measurable": true,
+          "platform_description": "cyclin-dependent kinase inhibitor 2A",
+          "median_a": 2.8608,
+          "median_b": 2.8793,
+          "delta_median_diff": -0.0185,
+          "a_min": 2.837,
+          "a_max": 2.9205,
+          "b_min": 2.8311,
+          "b_max": 2.9274,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        },
+        {
+          "symbol": "SKP2",
+          "entrez": 6502,
+          "probeset": "6502_at",
+          "measurable": true,
+          "platform_description": "S-phase kinase-associated protein 2, E3 ubiquitin protein ligase",
+          "median_a": 5.0924,
+          "median_b": 4.9747,
+          "delta_median_diff": 0.1176,
+          "a_min": 3.9569,
+          "a_max": 5.591,
+          "b_min": 4.9276,
+          "b_max": 5.0218,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": true
+        },
+        {
+          "symbol": "POLE",
+          "entrez": 5426,
+          "probeset": "5426_at",
+          "measurable": true,
+          "platform_description": "polymerase (DNA directed), epsilon, catalytic subunit",
+          "median_a": 5.1492,
+          "median_b": 10.1396,
+          "delta_median_diff": -4.9904,
+          "a_min": 3.4174,
+          "a_max": 6.3313,
+          "b_min": 9.9423,
+          "b_max": 10.3368,
+          "a_n": 4,
+          "b_n": 2,
+          "a_at_or_below_floor": 0,
+          "median_a_at_or_below_floor": false,
+          "a_median_above_b_max": false
+        }
+      ],
+      "n_lines": 1,
+      "n_patients": 1
+    },
+    "C": {
+      "criterion_gate": "K-47-C0",
+      "gate_pass": true,
+      "panessential_median_ge_ewing": {
+        "POLR2B": -2.5166,
+        "RPL13A": -1.8271,
+        "SNRPD1": -2.7299
+      },
+      "polr2a_in_matrix": false,
+      "criterion": "K-47-C1",
+      "outcome": "SURVIVES",
+      "expression_branch_split": [
+        {
+          "gene": "UBE3A",
+          "measurable": true,
+          "ewing_median": 5.172,
+          "ewing_min": 4.5717,
+          "ewing_max": 5.9695,
+          "ewing_n": 24,
+          "cic_values": {
+            "TE441T": 5.7274,
+            "NCCCDS1X1C1": 5.4578,
+            "NCCCDS1X3C1": 5.3642
+          },
+          "cic_median": 5.4578,
+          "delta_median_diff": 0.2858,
+          "n_cic_above_ewing_median": 3,
+          "n_cic_above_ewing_max": 0,
+          "ewing_n_at_floor": 0,
+          "cic_n_at_floor": 0
+        },
+        {
+          "gene": "CCND2",
+          "measurable": true,
+          "ewing_median": 2.3484,
+          "ewing_min": 0.0,
+          "ewing_max": 4.8565,
+          "ewing_n": 24,
+          "cic_values": {
+            "TE441T": 5.0605,
+            "NCCCDS1X1C1": 7.3003,
+            "NCCCDS1X3C1": 7.3907
+          },
+          "cic_median": 7.3003,
+          "delta_median_diff": 4.9519,
+          "n_cic_above_ewing_median": 3,
+          "n_cic_above_ewing_max": 3,
+          "ewing_n_at_floor": 2,
+          "cic_n_at_floor": 0
+        },
+        {
+          "gene": "CCNE1",
+          "measurable": true,
+          "ewing_median": 3.1212,
+          "ewing_min": 1.406,
+          "ewing_max": 4.5466,
+          "ewing_n": 24,
+          "cic_values": {
+            "TE441T": 5.8649,
+            "NCCCDS1X1C1": 4.916,
+            "NCCCDS1X3C1": 5.4002
+          },
+          "cic_median": 5.4002,
+          "delta_median_diff": 2.279,
+          "n_cic_above_ewing_median": 3,
+          "n_cic_above_ewing_max": 3,
+          "ewing_n_at_floor": 0,
+          "cic_n_at_floor": 0
+        },
+        {
+          "gene": "CDK4",
+          "measurable": true,
+          "ewing_median": 8.247,
+          "ewing_min": 7.2056,
+          "ewing_max": 9.2057,
+          "ewing_n": 24,
+          "cic_values": {
+            "TE441T": 7.9738,
+            "NCCCDS1X1C1": 7.549,
+            "NCCCDS1X3C1": 7.6387
+          },
+          "cic_median": 7.6387,
+          "delta_median_diff": -0.6083,
+          "n_cic_above_ewing_median": 0,
+          "n_cic_above_ewing_max": 0,
+          "ewing_n_at_floor": 0,
+          "cic_n_at_floor": 0
+        },
+        {
+          "gene": "CCND1",
+          "measurable": true,
+          "ewing_median": 8.9696,
+          "ewing_min": 7.1418,
+          "ewing_max": 10.2569,
+          "ewing_n": 24,
+          "cic_values": {
+            "TE441T": 8.0868,
+            "NCCCDS1X1C1": 7.6092,
+            "NCCCDS1X3C1": 7.5294
+          },
+          "cic_median": 7.6092,
+          "delta_median_diff": -1.3605,
+          "n_cic_above_ewing_median": 0,
+          "n_cic_above_ewing_max": 0,
+          "ewing_n_at_floor": 0,
+          "cic_n_at_floor": 0
+        }
+      ],
+      "ube3a_knockdown": {
+        "symbol": "UBE3A",
+        "entrez": 7337,
+        "probeset": "7337_at",
+        "measurable": true,
+        "platform_description": "ubiquitin protein ligase E3A",
+        "median_a": 8.9884,
+        "median_b": 8.8725,
+        "delta_median_diff": 0.1159,
+        "a_min": 8.8734,
+        "a_max": 9.1451,
+        "b_min": 8.8352,
+        "b_max": 8.9098,
+        "a_n": 4,
+        "b_n": 2,
+        "a_at_or_below_floor": 0,
+        "median_a_at_or_below_floor": false,
+        "a_median_above_b_max": true
+      },
+      "crispr_ewing_proxy": [
+        {
+          "gene": "UBE3A",
+          "ewing_median_ge": -0.0757,
+          "ewing_min": -0.4291,
+          "ewing_max": 0.3539,
+          "ewing_n_dependent": 0,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.0646,
+          "all_n": 1178
+        },
+        {
+          "gene": "POLR2B",
+          "ewing_median_ge": -2.5166,
+          "ewing_min": -3.1306,
+          "ewing_max": -1.4239,
+          "ewing_n_dependent": 27,
+          "ewing_n": 27,
+          "all_lines_median_ge": -2.4108,
+          "all_n": 1178
+        },
+        {
+          "gene": "RPL13A",
+          "ewing_median_ge": -1.8271,
+          "ewing_min": -2.3197,
+          "ewing_max": -1.2072,
+          "ewing_n_dependent": 12,
+          "ewing_n": 12,
+          "all_lines_median_ge": -1.8969,
+          "all_n": 349
+        },
+        {
+          "gene": "SNRPD1",
+          "ewing_median_ge": -2.7299,
+          "ewing_min": -3.262,
+          "ewing_max": -1.5974,
+          "ewing_n_dependent": 27,
+          "ewing_n": 27,
+          "all_lines_median_ge": -2.6331,
+          "all_n": 1178
+        },
+        {
+          "gene": "BRD4",
+          "ewing_median_ge": -0.9514,
+          "ewing_min": -1.3991,
+          "ewing_max": -0.5322,
+          "ewing_n_dependent": 27,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.9691,
+          "all_n": 1178
+        },
+        {
+          "gene": "EP300",
+          "ewing_median_ge": -0.2807,
+          "ewing_min": -0.7854,
+          "ewing_max": 0.3274,
+          "ewing_n_dependent": 6,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.2745,
+          "all_n": 1178
+        },
+        {
+          "gene": "CREBBP",
+          "ewing_median_ge": 0.1567,
+          "ewing_min": -0.4166,
+          "ewing_max": 0.8205,
+          "ewing_n_dependent": 0,
+          "ewing_n": 27,
+          "all_lines_median_ge": 0.0114,
+          "all_n": 1178
+        },
+        {
+          "gene": "CDK9",
+          "ewing_median_ge": -1.5709,
+          "ewing_min": -1.925,
+          "ewing_max": -0.778,
+          "ewing_n_dependent": 27,
+          "ewing_n": 27,
+          "all_lines_median_ge": -1.4551,
+          "all_n": 1178
+        },
+        {
+          "gene": "CDK4",
+          "ewing_median_ge": -1.4715,
+          "ewing_min": -2.7417,
+          "ewing_max": -0.1665,
+          "ewing_n_dependent": 24,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.6177,
+          "all_n": 1178
+        },
+        {
+          "gene": "CDK6",
+          "ewing_median_ge": -0.0403,
+          "ewing_min": -0.2755,
+          "ewing_max": 0.171,
+          "ewing_n_dependent": 0,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.5046,
+          "all_n": 1178
+        },
+        {
+          "gene": "CCND1",
+          "ewing_median_ge": -1.5286,
+          "ewing_min": -2.9013,
+          "ewing_max": 0.2994,
+          "ewing_n_dependent": 24,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.8446,
+          "all_n": 1178
+        },
+        {
+          "gene": "CCND2",
+          "ewing_median_ge": -0.0111,
+          "ewing_min": -0.3416,
+          "ewing_max": 0.2206,
+          "ewing_n_dependent": 0,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.0779,
+          "all_n": 1178
+        },
+        {
+          "gene": "CCNE1",
+          "ewing_median_ge": -0.1252,
+          "ewing_min": -0.4623,
+          "ewing_max": 0.0923,
+          "ewing_n_dependent": 0,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.1513,
+          "all_n": 1178
+        },
+        {
+          "gene": "RB1",
+          "ewing_median_ge": 0.2416,
+          "ewing_min": -0.0348,
+          "ewing_max": 0.604,
+          "ewing_n_dependent": 0,
+          "ewing_n": 27,
+          "all_lines_median_ge": 0.2237,
+          "all_n": 1178
+        },
+        {
+          "gene": "CDK2",
+          "ewing_median_ge": -0.5162,
+          "ewing_min": -1.1695,
+          "ewing_max": -0.1257,
+          "ewing_n_dependent": 17,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.6239,
+          "all_n": 1178
+        },
+        {
+          "gene": "SKP2",
+          "ewing_median_ge": -0.4629,
+          "ewing_min": -1.5584,
+          "ewing_max": -0.1827,
+          "ewing_n_dependent": 10,
+          "ewing_n": 27,
+          "all_lines_median_ge": -0.5763,
+          "all_n": 1178
+        }
+      ],
+      "n_both_cic": 0,
+      "n_both_ewing": 17,
+      "cic_n_lines": 3,
+      "cic_n_patients": 2,
+      "ewing_n_lines_expression": 24,
+      "ewing_n_patients_expression": 23,
+      "scope_note": "tests the ENRICHMENT reading only; cannot falsify an essential-dependency claim"
+    },
+    "E": {
+      "series": "GSE248116",
+      "criterion_gate": "K-47-E0",
+      "gate_pass": true,
+      "gate_fell": [
+        "ETV4",
+        "ETV5",
+        "SPRY4"
+      ],
+      "housekeeping_movers": [],
+      "criterion": "K-47-E1",
+      "outcome": "KILLED_ccnd2_falls_on_a_second_provider",
+      "estimator": "log2((CPM_kd + 1)/(CPM_ctrl + 1)), pseudocount +1 on CPM",
+      "per_gene": {
+        "ETV4": {
+          "deltas": [
+            -2.859,
+            -1.0654,
+            -1.4344,
+            -1.3966
+          ],
+          "median": -1.4155,
+          "ctrl_cpm_cds1": 1027.8815,
+          "ctrl_cpm_cds2": 1505.9328,
+          "gene_id": "ENSG00000175832_ETV4",
+          "n_fell": 4
+        },
+        "ETV5": {
+          "deltas": [
+            -3.2462,
+            -1.2537,
+            -1.6039,
+            -1.457
+          ],
+          "median": -1.5305,
+          "ctrl_cpm_cds1": 1100.7267,
+          "ctrl_cpm_cds2": 1453.4887,
+          "gene_id": "ENSG00000244405_ETV5",
+          "n_fell": 4
+        },
+        "DUSP6": {
+          "deltas": [
+            1.4308,
+            0.7865,
+            -1.0993,
+            -1.295
+          ],
+          "median": -0.1564,
+          "ctrl_cpm_cds1": 76.6629,
+          "ctrl_cpm_cds2": 129.3758,
+          "gene_id": "ENSG00000139318_DUSP6",
+          "n_fell": 2
+        },
+        "SPRY4": {
+          "deltas": [
+            -0.4907,
+            -0.8986,
+            -1.5128,
+            -1.6776
+          ],
+          "median": -1.2057,
+          "ctrl_cpm_cds1": 302.2149,
+          "ctrl_cpm_cds2": 272.5259,
+          "gene_id": "ENSG00000187678_SPRY4",
+          "n_fell": 3
+        },
+        "CCND2": {
+          "deltas": [
+            -1.4676,
+            -0.7465,
+            -1.2494,
+            -1.2571
+          ],
+          "median": -1.2532,
+          "ctrl_cpm_cds1": 987.2032,
+          "ctrl_cpm_cds2": 766.1907,
+          "gene_id": "ENSG00000118971_CCND2",
+          "n_fell": 4
+        },
+        "CCND1": {
+          "deltas": [
+            -1.8786,
+            -0.8015,
+            -2.1301,
+            -1.8886
+          ],
+          "median": -1.8836,
+          "ctrl_cpm_cds1": 906.2206,
+          "ctrl_cpm_cds2": 1228.5354,
+          "gene_id": "ENSG00000110092_CCND1",
+          "n_fell": 4
+        },
+        "CCNE1": {
+          "deltas": [
+            -2.6504,
+            -1.5831,
+            -1.4145,
+            -1.2069
+          ],
+          "median": -1.4988,
+          "ctrl_cpm_cds1": 211.2615,
+          "ctrl_cpm_cds2": 66.8306,
+          "gene_id": "ENSG00000105173_CCNE1",
+          "n_fell": 4
+        },
+        "CDK4": {
+          "deltas": [
+            -0.6491,
+            -0.6651,
+            -0.5078,
+            -0.6034
+          ],
+          "median": -0.6262,
+          "ctrl_cpm_cds1": 304.0061,
+          "ctrl_cpm_cds2": 189.6479,
+          "gene_id": "ENSG00000135446_CDK4",
+          "n_fell": 4
+        },
+        "CDK6": {
+          "deltas": [
+            -0.0114,
+            0.13,
+            -0.1402,
+            -0.1402
+          ],
+          "median": -0.0758,
+          "ctrl_cpm_cds1": 0.0516,
+          "ctrl_cpm_cds2": 0.102,
+          "gene_id": "ENSG00000105810_CDK6",
+          "n_fell": 0
+        },
+        "RB1": {
+          "deltas": [
+            0.7786,
+            0.9336,
+            -0.1125,
+            0.3489
+          ],
+          "median": 0.5637,
+          "ctrl_cpm_cds1": 6.7583,
+          "ctrl_cpm_cds2": 21.6817,
+          "gene_id": "ENSG00000139687_RB1",
+          "n_fell": 0
+        },
+        "CDKN2A": {
+          "deltas": [
+            0.1114,
+            0.179,
+            -0.2601,
+            0.0387
+          ],
+          "median": 0.0751,
+          "ctrl_cpm_cds1": 40.2047,
+          "ctrl_cpm_cds2": 40.8126,
+          "gene_id": "ENSG00000147889_CDKN2A",
+          "n_fell": 0
+        },
+        "UBE3A": {
+          "deltas": [
+            0.404,
+            0.1539,
+            0.1308,
+            0.126
+          ],
+          "median": 0.1424,
+          "ctrl_cpm_cds1": 80.4285,
+          "ctrl_cpm_cds2": 108.6635,
+          "gene_id": "ENSG00000114062_UBE3A",
+          "n_fell": 0
+        },
+        "ACTB": {
+          "deltas": [
+            -0.7019,
+            -0.6985,
+            -0.1777,
+            -0.0058
+          ],
+          "median": -0.4381,
+          "ctrl_cpm_cds1": 3734.5126,
+          "ctrl_cpm_cds2": 3215.0194,
+          "gene_id": "ENSG00000075624_ACTB",
+          "n_fell": 2
+        },
+        "GAPDH": {
+          "deltas": [
+            -1.3035,
+            -1.0649,
+            -0.7934,
+            -0.4858
+          ],
+          "median": -0.9291,
+          "ctrl_cpm_cds1": 2986.5591,
+          "ctrl_cpm_cds2": 2041.7652,
+          "gene_id": "ENSG00000111640_GAPDH",
+          "n_fell": 3
+        },
+        "RPL13A": {
+          "deltas": [
+            -0.1315,
+            -0.2317,
+            -0.12,
+            -0.1955
+          ],
+          "median": -0.1635,
+          "ctrl_cpm_cds1": 1786.6436,
+          "ctrl_cpm_cds2": 1441.8489,
+          "gene_id": "ENSG00000142541_RPL13A",
+          "n_fell": 0
+        }
+      },
+      "degrader_exploratory": {
+        "ETV4": {
+          "deltas": [
+            -1.9208,
+            -0.9859
+          ],
+          "median": -1.4533
+        },
+        "CCND2": {
+          "deltas": [
+            -1.8028,
+            -1.5567
+          ],
+          "median": -1.6797
+        },
+        "CCND1": {
+          "deltas": [
+            -0.6707,
+            -0.7649
+          ],
+          "median": -0.7178
+        },
+        "CCNE1": {
+          "deltas": [
+            -2.2752,
+            -1.6314
+          ],
+          "median": -1.9533
+        },
+        "CDK4": {
+          "deltas": [
+            -0.9161,
+            -0.1935
+          ],
+          "median": -0.5548
+        },
+        "UBE3A": {
+          "deltas": [
+            0.3645,
+            -0.0685
+          ],
+          "median": 0.148
+        },
+        "ACTB": {
+          "deltas": [
+            0.1155,
+            0.2394
+          ],
+          "median": 0.1774
+        }
+      },
+      "n_lines": 2,
+      "n_patients": "NOT ESTABLISHED from the SOFT file",
+      "label_provider": "GEO submitter only; Cellosaurus NOT SEARCHED"
+    },
+    "F": {
+      "series": "GSE165032",
+      "criterion_gate": "K-47-F0",
+      "gate_pass": true,
+      "criterion": "K-47-F1",
+      "outcome": "AGREES_ccnd2_elevated_on_cic_side",
+      "rows": [
+        {
+          "gene": "ETV4",
+          "measurable": true,
+          "cic_cpm": [
+            1084.515,
+            1544.117,
+            1276.621,
+            2003.17
+          ],
+          "ewing_cpm": [
+            0.135,
+            0.344,
+            0.078,
+            0.269
+          ],
+          "cic_median_cpm": 1410.3688,
+          "ewing_median_cpm": 0.2019,
+          "contrast_pc1": 10.1975,
+          "contrast_pc05": 10.9729
+        },
+        {
+          "gene": "CCND2",
+          "measurable": true,
+          "cic_cpm": [
+            1463.352,
+            3192.669,
+            1633.925,
+            1766.03
+          ],
+          "ewing_cpm": [
+            535.801,
+            1026.257,
+            877.278,
+            707.709
+          ],
+          "cic_median_cpm": 1699.9772,
+          "ewing_median_cpm": 792.4936,
+          "contrast_pc1": 1.1001,
+          "contrast_pc05": 1.1006
+        },
+        {
+          "gene": "CCND1",
+          "measurable": true,
+          "cic_cpm": [
+            949.236,
+            704.372,
+            654.109,
+            588.677
+          ],
+          "ewing_cpm": [
+            868.354,
+            2449.031,
+            2107.362,
+            1605.11
+          ],
+          "cic_median_cpm": 679.2405,
+          "ewing_median_cpm": 1856.2361,
+          "contrast_pc1": -1.449,
+          "contrast_pc05": -1.4497
+        },
+        {
+          "gene": "CCNE1",
+          "measurable": true,
+          "cic_cpm": [
+            190.003,
+            61.541,
+            26.576,
+            36.483
+          ],
+          "ewing_cpm": [
+            1.616,
+            3.675,
+            4.894,
+            9.332
+          ],
+          "cic_median_cpm": 49.0118,
+          "ewing_median_cpm": 4.2841,
+          "contrast_pc1": 3.2425,
+          "contrast_pc05": 3.3714
+        },
+        {
+          "gene": "CDK4",
+          "measurable": true,
+          "cic_cpm": [
+            96.365,
+            146.493,
+            104.528,
+            106.048
+          ],
+          "ewing_cpm": [
+            57.244,
+            100.134,
+            88.94,
+            93.231
+          ],
+          "cic_median_cpm": 105.288,
+          "ewing_median_cpm": 91.0851,
+          "contrast_pc1": 0.2069,
+          "contrast_pc05": 0.208
+        },
+        {
+          "gene": "CDK6",
+          "measurable": true,
+          "cic_cpm": [
+            15.365,
+            1.756,
+            26.943,
+            15.459
+          ],
+          "ewing_cpm": [
+            87.819,
+            27.33,
+            9.01,
+            33.739
+          ],
+          "cic_median_cpm": 15.412,
+          "ewing_median_cpm": 30.5345,
+          "contrast_pc1": -0.9422,
+          "contrast_pc05": -0.9638
+        },
+        {
+          "gene": "RB1",
+          "measurable": true,
+          "cic_cpm": [
+            59.4,
+            30.018,
+            44.089,
+            8.657
+          ],
+          "ewing_cpm": [
+            80.276,
+            63.158,
+            53.985,
+            97.986
+          ],
+          "cic_median_cpm": 37.0534,
+          "ewing_median_cpm": 71.7169,
+          "contrast_pc1": -0.9343,
+          "contrast_pc05": -0.9434
+        },
+        {
+          "gene": "CDKN2A",
+          "measurable": true,
+          "cic_cpm": [
+            26.221,
+            16.389,
+            7.042,
+            21.952
+          ],
+          "ewing_cpm": [
+            2.963,
+            16.995,
+            12.351,
+            7.537
+          ],
+          "cic_median_cpm": 19.1701,
+          "ewing_median_cpm": 9.944,
+          "contrast_pc1": 0.8821,
+          "contrast_pc05": 0.9133
+        },
+        {
+          "gene": "UBE3A",
+          "measurable": true,
+          "cic_cpm": [
+            306.076,
+            136.543,
+            116.713,
+            106.358
+          ],
+          "ewing_cpm": [
+            142.571,
+            183.617,
+            180.442,
+            172.015
+          ],
+          "cic_median_cpm": 126.6282,
+          "ewing_median_cpm": 176.2285,
+          "contrast_pc1": -0.4737,
+          "contrast_pc05": -0.4752
+        },
+        {
+          "gene": "ACTB",
+          "measurable": true,
+          "cic_cpm": [
+            1748.217,
+            3343.009,
+            3611.438,
+            2928.542
+          ],
+          "ewing_cpm": [
+            2895.051,
+            2010.371,
+            1115.667,
+            2961.037
+          ],
+          "cic_median_cpm": 3135.7753,
+          "ewing_median_cpm": 2452.7112,
+          "contrast_pc1": 0.3543,
+          "contrast_pc05": 0.3544
+        },
+        {
+          "gene": "GAPDH",
+          "measurable": true,
+          "cic_cpm": [
+            2193.469,
+            1814.277,
+            2248.17,
+            1631.537
+          ],
+          "ewing_cpm": [
+            1321.791,
+            2669.739,
+            1721.0,
+            1241.609
+          ],
+          "cic_median_cpm": 2003.8731,
+          "ewing_median_cpm": 1521.3955,
+          "contrast_pc1": 0.3972,
+          "contrast_pc05": 0.3973
+        }
+      ],
+      "n_lines": 4,
+      "n_patients": "NOT ESTABLISHED",
+      "sim29_published_ccnd2": 1.1
+    }
+  }
+}
