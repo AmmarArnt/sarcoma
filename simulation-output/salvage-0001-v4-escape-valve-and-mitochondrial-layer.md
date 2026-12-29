@@ -95,6 +95,32 @@ hazards for the *same* structural reason, and neither branch saw it.
 - **Abstracts are not full text.** Under ADR-0020 a claim sourced only from an abstract stays `[VERIFY]`
   against the live full source. "Verified" below means **the record exists and its abstract states the
   claim**, which is what the branches could not establish for anything.
+- **⚠ Amended 2026-12-29, after merge: a correction audit this file should have run the first time.** The
+  original pass read 40 records and **checked none of them for correction or retraction notices.** That gap
+  has now been closed by querying the `CommentsCorrections` block of **all 40** records (E-utilities, single
+  `efetch`, 40/40 parsed). **Five carry a notice.** The audit, and what each does to the claim it supports,
+  is §1a below. **One of the five — the paper behind this salvage's `S-A3` hazard — has a correction whose
+  content is paywalled and remains unread**, so it is recorded as *unknown*, not as *benign*. **A correction
+  nobody looked at is the defect this project's own checks have caught before** (ADR-0034): a check is not
+  passed by an argument that never tested the thing it was written for, and "errata are usually clerical"
+  is exactly such an argument.
+
+### 1a. Correction audit of all 40 cited records (added 2026-12-29)
+
+**5 of 40 carry a `CommentsCorrections` notice.** Nothing in the audit retracts anything, nothing changes an
+examination state, and **no lead is withdrawn** — but two sourcing qualifications and one disclosure fact
+come out of it.
+
+| Cited record | Notice | Content | Effect on the claim here |
+|---|---|---|---|
+| **32109375** (`S-A3`) | **Erratum** PMID **33049208**, *Cancer Cell* 2020;38(4):584 | ⚠ **NOT RETRIEVED — paywalled.** No abstract, no PMC copy for erratum or original, no OA full text, HTTP 403 from publisher, key-gated text-mining endpoint | **UNKNOWN.** One of four legs downgraded to `[VERIFY — uncorrected-source]`; hazard stands on the other three. See `S-A3` and §7 item 14 |
+| **39843734** (`S-B7`) | **Publisher Correction** PMID **39948434**, *Nature* 2025;639(8053):E5 | **Read in full (PMC11882446).** A figure-panel **label**: the far-left panel of Fig. 1c read "Bulk TIL02" and is amended to "Bulk TIL04" | **None.** Purely clerical; touches no result |
+| **39843734** (`S-B7`) | **Author Correction** PMID **40715527**, *Nature* 2025;644(8076):E33 | **Read in full (PMC12350160).** ⚠ **A DATA correction, not clerical:** "calculation and transcription errors in the data for **Fig. 5g, Extended Data Fig. 7c,g and Extended Data Fig. 8e**"; corrected data "has led to **minor changes in the graphs**"; figures and Source data updated, originals supplied for comparison | **Partial — see `S-B7`.** The corrected panels are the *functional* readouts, not the mechanism ones. **The notice makes no statement that the conclusions are unaffected** |
+| **41225624** (`S-B8`) | **Correction** PMID **42576238**, *J Hematol Oncol* 2026;19(1):54 | **Read in full (PMC13459379).** An **omitted Competing Interests statement**: inventors on patent applications covering BCL-xL PROTACs **including DT2216**; co-founders, equity holders, employees and consultants of **Dialectic Therapeutics**, which is developing DT2216 | **No data changed** — but a disclosure fact that belongs beside a feasibility claim. See `S-B8` |
+| **29414764** (`S-C5`) | **Erratum** PMID **29961712**, *J Lipid Res* 2018;59(7):1311 | ⚠ **NOT RETRIEVED.** PMC6027912 exists but holds metadata only, with no body text in the OA XML | **UNKNOWN**, on a minor supporting row of the wrong-signed register's ketogenic entry. Recorded, unread |
+
+**40909561** also returns an `UpdateIn` pointing at **41090785** — that is the preprint-to-published link
+already handled in `S-B8`, not a correction. **The remaining 35 records carry no notice of any kind.**
 - **Perishable facts** (regulatory and trial status) were **not** re-verified except where noted. Under
   golden rule 1 and `docs/09` they do not carry across sessions. Treat every F-band here as inherited.
 - **Grounding** (`scripts/openmed_ner.py --team v4-lead`, 70 entities): **RAN, exit 0.** As on previous
@@ -206,6 +232,50 @@ additionally "**prevent recovery from multiple DNA-damaging agents**," which the
 repression of **homologous-recombination proteins required for recovery from chromosomal damage**. One
 nuance the abstract also carries and which must travel with the citation: *sequential* administration
 **after** a taxane **did** cooperate in pancreatic models. The antagonism claim is about **concurrency**.
+
+> **⚠ CORRECTION NOTICE ON THE SOURCE, CONFIRMED TO EXIST AND NOT READ — amended 2026-12-29.**
+> **PMID 32109375 carries a published erratum: PMID 33049208, *Cancer Cell* 2020 Oct 12;38(4):584, DOI
+> 10.1016/j.ccell.2020.09.012.** Confirmed from three independent records this session: NCBI E-utilities
+> returns `CommentsCorrections RefType="ErratumFor"` pointing at 32109375 (and the reciprocal `ErratumIn`
+> on the original), Europe PMC returns `type: "Erratum for"`, and Crossref returns `type: erratum` with
+> `update-to` the original DOI, dated 2020-10-12.
+>
+> **Its content could not be retrieved, so what it corrects is UNKNOWN.** PubMed carries no abstract for
+> it; neither the erratum nor the original has a PMC copy; Europe PMC and Semantic Scholar both resolve to
+> the publisher landing page with no free full text; and cell.com and ScienceDirect both return HTTP 403 to
+> automated requests while the DOI resolves to a redirect stub. The Elsevier text-mining endpoint requires
+> a key this project does not hold.
+>
+> **This is deliberately NOT recorded as "the correction does not affect the claim."** Nothing read this
+> session supports that, and an erratum assumed clerical because errata are usually clerical is exactly the
+> defect class ADR-0034 exists to catch — a criterion satisfied by an argument that never tested the thing
+> it was written for. **Whether the erratum touches the homologous-recombination or
+> chemotherapy-recovery result is an open question, recorded as open** (§7 item 14).
+>
+> **What the amendment costs this hazard, stated precisely.** The hazard has **four legs and only one of
+> them is exposed**:
+> - **Leg 1 — the general mechanism — unaffected.** That cell-cycle-entry blockade interferes with an
+>   S-phase-targeting agent is stated in that abstract as **a prior expectation of the field, not as the
+>   paper's novel result**, and it is independently entailed by `CASE-BASELINE.md` §4's own reading that the
+>   alkylator complete response requires cells in S-phase. An erratum to this paper cannot reach it.
+> - **Leg 2 — this repository's own prediction — unaffected.** `v7/clinical-experimental.md` §4 predicts
+>   the antagonism independently, across a set of four sources.
+> - **Leg 3 — CDK4 not driver-robust, unmeasured on the CIC branch — unaffected.** No dependence on this
+>   paper at all.
+> - **Leg 4 — the specific result: repression of homologous-recombination proteins, and prevention of
+>   recovery from multiple DNA-damaging agents — EXPOSED.** This *is* that paper's own finding and it *is*
+>   the kind of result an erratum could touch. **It is accordingly downgraded to
+>   `[VERIFY — uncorrected-source]`: cited as what the abstract of the uncorrected record states, pending a
+>   reading of the erratum, and not relied on alone.**
+>
+> **Net: the hazard stands, on legs 1–3, and its strongest single citation is now qualified.** Nothing
+> about the BLUNTS call changes, because the call never rested on leg 4 by itself. **What would close
+> this:** one reading of a single printed page — Cancer Cell 38(4):584 — by anyone with institutional
+> access or an ordinary browser.
+>
+> Separately and not a correction: the original also carries a `CommentIn`, PMID 32183946 (*Cancer Cell*
+> 2020;37(3):265–267), which is editorial commentary, not an erratum, and was not read either.
+
 Two further positions converge against the branch's package, and it predates both:
 1. **CDK4 is not driver-robust** and is **unmeasured on the CIC branch** (CLAUDE.md §1; ADR-0029 — a
    round-cell claim must be split by driver branch, and this one is not).
@@ -216,8 +286,8 @@ Two further positions converge against the branch's package, and it predates bot
 logic in `S-A2` does not depend on it; the branch's *headline package* does.
 **Alkylator call: BLUNTS when concurrent.** An agent that prevents cell-cycle entry works against a
 response whose own mechanism requires cells in S-phase, and the same agent class is reported to impair
-recovery from DNA damage. **Reported as a hazard.** It is the structural objection, and the same one falls
-on `S-B9`.
+recovery from DNA damage — the second clause now carrying `[VERIFY — uncorrected-source]` per the box
+above. **Reported as a hazard.** It is the structural objection, and the same one falls on `S-B9`.
 
 ### S-A4 · The β2-microglobulin-loss null control — the brake is specific to the restoration path
 **Mechanism.** Under antigen-presentation loss there is no surface classical class I, therefore no VL9
@@ -428,6 +498,38 @@ senescence, with defects in effector function and memory formation**, and impair
 vitro and in vivo. `Preclinical-Cell/Animal` plus human TIL sequencing. The same paper reports mitochondrial-
 DNA mutation in tumour tissue as a **poor** prognostic factor for checkpoint inhibitors in melanoma and
 non-small-cell lung cancer — the published conflict set out in `S-B5`.
+
+> **⚠ TWO CORRECTION NOTICES ON THIS SOURCE, BOTH READ — amended 2026-12-29.** The §1a audit found that
+> PMID 39843734 carries **two** notices, neither of which the original pass had looked at. Both were
+> retrieved in full from PMC.
+> - **Publisher Correction (PMID 39948434):** a figure-panel label, "Bulk TIL02" → "Bulk TIL04" in Fig. 1c.
+>   **Clerical. No effect.**
+> - **Author Correction (PMID 40715527): a data correction.** "Calculation and transcription errors" in
+>   **Fig. 5g, Extended Data Fig. 7c and 7g, and Extended Data Fig. 8e**; the corrected data "has led to
+>   **minor changes in the graphs**"; figures and Source data were updated and the originals supplied for
+>   comparison. **The notice does not state that the conclusions are unaffected** — that sentence, common in
+>   such notices, is absent, and its absence is reported rather than read either way.
+>
+> **Which panels those are, from the paper's own captions (PMC11798832), because it decides the reach:**
+> **Fig. 5g** is the **killing assay** — DsRed⁻ versus DsRed⁺ CD8⁺ T cells sorted from the TILs of
+> wild-type-mitochondria versus mutated-mitochondria tumours, against OVA targets (n = 4 per group).
+> **Extended Data Fig. 7c** is tumour growth in **CD8⁺-T-cell-depleted** mice and **7g** tumour growth in
+> **SCID** mice (n = 6 per group) — the two immunodeficiency controls. **Extended Data Fig. 8e** is
+> **MC-38 and B16-OVA tumour growth under anti-PD-1 in *Tfam*-floxed versus *Tfam*-floxed *Cd4*cre mice** —
+> the genetic T-cell-mitochondrial-dysfunction arm of the checkpoint-response claim.
+>
+> **So the correction lands on the functional readouts and not on the mechanism ones, which is the half
+> this lead does not depend on.** `S-B7`'s value here is the **unmeasured-axis argument** and the
+> **mtDNA-variant-sharing readout** — and the variant-sharing observation, the mitophagy-escape mechanism
+> and the homoplasmic-replacement finding are in **none** of the corrected panels. What *is* corrected is
+> the **magnitude of the functional consequence** (killing, tumour growth, anti-PD-1 response). Accordingly:
+> the measurement argument is **unaffected**; the claims "defects in effector function" and "impaired
+> antitumour immunity in vivo" are **`[VERIFY — corrected-figures]`**, to be quoted from the corrected
+> version rather than the original; and because **ED Fig. 8e sits in the supporting set for the
+> checkpoint-response arm**, the published conflict with `S-B5` should be re-read against the corrected
+> figures before anyone tries to resolve it. **The lead is not withdrawn and its state does not change** —
+> it was `UNEXAMINED` in this disease before the audit and it still is.
+
 **State.** **`UNEXAMINED`, and entirely absent from this repository** — no artifact on `main` mentions
 mitochondrial transfer at all. Directness **P3**; **no sarcoma data**.
 **Why it is the branch's best structural find.** The catalog's immune programme measures the **tumour's**
@@ -479,7 +581,19 @@ persister reservoir may depend on BCL-XL more than the bulk — with a falsifier
 reads of 2026-12-03/2026-12-27 (NCT04886622 **COMPLETED**, n = 20; NCT06620302 **ACTIVE_NOT_RECRUITING**;
 NCT06964009 **RECRUITING**) and the phase-1 platelet-sparing data at **PMID 41225624** (*J Hematol Oncol*
 2025, *First in human phase 1 study of DT2216, a selective BCL-xL degrader, in patients with
-relapsed/refractory solid malignancies* — existence and title **verified live this session**). It also
+relapsed/refractory solid malignancies* — existence and title **verified live this session**).
+
+> **⚠ A CORRECTION ON THAT PHASE-1 PAPER, READ — amended 2026-12-29.** The §1a audit found PMID 41225624
+> carries a correction, **PMID 42576238** (*J Hematol Oncol* 2026;19(1):54), retrieved in full from
+> PMC13459379. **It changes no data and no result**: the original article "erroneously omits a Competing
+> Interests statement", which the notice supplies. The omitted disclosure is substantial and is recorded
+> here because it sits directly beside a feasibility claim — authors are **inventors on patent applications
+> covering BCL-xL PROTACs including DT2216**, and the set includes **co-founders, equity holders, employees
+> and consultants of Dialectic Therapeutics, the company developing DT2216**. **This is not a reason to
+> discount the trial's safety or pharmacokinetic findings**, which stand as published; it is context that
+> belongs with any future reading of its efficacy framing, and the kind of fact a catalog should carry
+> rather than rediscover. The platelet-sparing claim itself is additionally supported by the independent
+> preclinical work above. It also
 carries something the branch could not: a **CIC-branch expression read** — *BCL2L1* lower in 3/3 CIC lines,
 Δ −1.156, with *MCL1* not differing. That read is **mRNA, n = 3 lines / 2 patients (ADR-0033), and the CIC
 branch has n = 0 CRISPR (ADR-0031)** — **a direction, not a dependency**.
@@ -849,6 +963,32 @@ third hazard, and the one with the lowest barrier to being acted on.
 13. **Grounding is partial.** It ran and exited 0; the parse recovered clean spans for 29 of 90 rows, with
     the mis-labels listed in §1. Terms inside merged spans are **not individually confirmed**, and grounding
     would not be fact-checking even if they were.
+14. **What the erratum on PMID 32109375 corrects** (`S-A3`, added 2026-12-29). **The erratum's existence is
+    established** from three independent records — E-utilities `ErratumFor`/`ErratumIn`, Europe PMC
+    `Erratum for`, Crossref `type: erratum` with `update-to` — as **PMID 33049208**, *Cancer Cell* 2020 Oct
+    12;**38(4):584**. **Its content is not.** No abstract in PubMed, no PMC copy for either the erratum or
+    the original, no open-access full text via Europe PMC or Semantic Scholar, HTTP 403 from cell.com and
+    ScienceDirect, a redirect stub at the DOI, and a key-gated publisher text-mining endpoint. So **whether
+    it touches the homologous-recombination or chemotherapy-recovery result is unknown, and is recorded as
+    unknown rather than assumed benign.** The hazard it partly sources stands on three unexposed legs;
+    the exposed leg is marked `[VERIFY — uncorrected-source]`. **One reading of one printed page closes
+    this**, and until it is read nobody should upgrade that leg. The original's `CommentIn` (PMID 32183946)
+    is commentary, not a correction, and was also not read.
+15. **What the erratum on PMID 29414764 corrects** (`S-C5` ketogenic row, added 2026-12-29). PMID
+    **29961712**, *J Lipid Res* 2018;59(7):1311. The record exists and PMC6027912 is present, but the
+    open-access XML carries **metadata only, with no body text**, so the content was not retrieved. A minor
+    supporting row rather than a load-bearing one — the ketogenic entry rests primarily on PMID 28261475,
+    which carries no notice — but it is **recorded as unread rather than passed over**.
+16. **Whether the corrected figures change the magnitude of PMID 39843734's functional claims** (`S-B7`,
+    added 2026-12-29). The Author Correction was read and the corrected panels identified precisely, but
+    **the corrected values themselves were not read** — the notice characterises the changes as "minor" and
+    supplies the originals for comparison, and **it makes no statement that the conclusions are unaffected**.
+    The mechanism claims this lead depends on are in none of the corrected panels; the functional-magnitude
+    claims are marked `[VERIFY — corrected-figures]`. Anyone resolving the `S-B5`/`S-B7` conflict on the
+    sign of mtDNA burden for checkpoint response **must read the corrected ED Fig. 8e, not the original**.
+17. **Whether any of the 40 records carries a notice issued after 2026-12-29.** The audit in §1a is a
+    snapshot. Correction and retraction status is **perishable like any other live status** (golden rule 1,
+    `docs/09`) and the audit needs re-running, not inheriting, on any session that leans on these citations.
 
 ---
 
@@ -860,7 +1000,7 @@ mandatory and is the first thing to read.**
 | # | Lead | Vector | Tier → here | Directness | Examination state | **Alkylator response** |
 |---|---|---|---|---|---|---|
 | `S-B9` | Mitochondrial one-carbon / SHMT2 dependency in Ewing | V1 | `Preclinical-Cell/Animal` → `Theoretical` | **P1** (Ewing branch only, ADR-0029) | **`UNEXAMINED`** — absent from this repo | ⚠ **BLUNTS** — G1→early-S arrest and nucleotide depletion against an S-phase-dependent response |
-| `S-B7` | Tumour→T-cell mitochondrial transfer, homoplasmic replacement | V4 | `Preclinical-Cell/Animal` + human TIL seq | P3 | **`UNEXAMINED`** — absent from this repo | **UNTOUCHED** |
+| `S-B7` | Tumour→T-cell mitochondrial transfer, homoplasmic replacement | V4 | `Preclinical-Cell/Animal` + human TIL seq | P3 | **`UNEXAMINED`** — absent from this repo. ⚠ **source carries 2 corrections, both read (§1a)**: mechanism panels untouched, functional-magnitude panels corrected | **UNTOUCHED** |
 | `S-B6` | NK mitochondrial fragmentation (mTOR–Drp1) as the effector failure mode | V4 | `Preclinical-Animal` + human correlative | P3 | **`UNEXAMINED`** in sarcoma | **UNTOUCHED** |
 | `S-C5` | The wrong-signed register | host / V2 boundary | `Preclinical-Cell` → `Mechanistic` | P4 | harm signals `EXAMINED`; mechanism **`UNEXAMINED`** | ⚠ **BLUNTS** the reactive-oxygen-dependent half of the regimen class |
 | `S-C3` | Structured exercise after adjuvant chemotherapy | host / V4 | **`Clinical-Trial` (phase 3)** | P3 | `EXAMINED` positive in colon; none in sarcoma | **UNTOUCHED** |
@@ -874,10 +1014,10 @@ mandatory and is the first thing to read.**
 | `S-B11` | GPX4 row and oxidative-phosphorylation-high phenotype as one vulnerability | V3 / reservoir | classification claim | P4 | `EXAMINED — PARTIAL` on the CIC branch | **UNTOUCHED** |
 | `S-A5` | "Stay interferon-cold" | V4 | logic + `Preclinical` | P1/P3 | `EXAMINED — PARTIAL`; sign kept, sequencing dropped | **UNTOUCHED** |
 | `S-A1` | HLA-E surface display downstream of class-I peptide supply | V4 | `Established` | P3 | **`ALREADY STANDING`** | **UNTOUCHED** |
-| `S-B8` | Reservoir BH3 node is BCL-XL not MCL1 | V3 | `Preclinical-Animal` (peer-reviewed) → `Theoretical` | P3→P4 | **`ALREADY STANDING`**, better on `main`; alkylator half unconfirmed | **PROTECTS** acute (anthracycline-shown) / ⚠ **HAZARD** durability |
+| `S-B8` | Reservoir BH3 node is BCL-XL not MCL1 | V3 | `Preclinical-Animal` (peer-reviewed) → `Theoretical` | P3→P4 | **`ALREADY STANDING`**, better on `main`; alkylator half unconfirmed | **PROTECTS** acute (anthracycline-shown) / ⚠ **HAZARD** durability ⚠ **phase-1 citation carries a read correction (§1a): omitted competing-interests statement, no data changed** |
 | `S-A2` | Anti-NKG2A load-bearing on the class-I-restoration arm | V3→V4 | Boolean over `Established` edges, vs `Preclinical-Cell/Animal` | P1 for the test, P3/P4 for the model | **`EXAMINED — NEGATIVE`** on the antigen-specific T-cell arm; **`UNEXAMINED`** on the NK arm | **UNTOUCHED** |
 | `S-B10` | Glycerophospholipid biosynthesis on the SLFN11-negative branch | V3 | — | — | **`EXAMINED — NEGATIVE`**, criterion did not fire | claimed PROTECTS — **withdrawn with its premise** |
-| `S-A3` | CDK4/6 inhibition as the arrest half of the escape-valve package | V3→V4 | — | unmeasured on CIC branch | **`EXAMINED — NEGATIVE`**, superseded | ⚠ **BLUNTS** when concurrent — now directly sourced |
+| `S-A3` | CDK4/6 inhibition as the arrest half of the escape-valve package | V3→V4 | — | unmeasured on CIC branch | **`EXAMINED — NEGATIVE`**, superseded | ⚠ **BLUNTS** when concurrent — now directly sourced ⚠ **source carries an UNREAD, paywalled erratum (§1a) — one of four legs marked `[VERIFY — uncorrected-source]`; hazard stands on the other three** |
 
 **`S-A6` is deliberately absent from this table.** It is not a lead but a **study design** — the first
 branch's pre-registered falsifier, restated in §2 against the fact that half of it has in effect already
