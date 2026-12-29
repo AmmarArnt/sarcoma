@@ -51,6 +51,45 @@ without asking. **You own any PR you open until it is ready; only the owner appr
 
 ---
 
+## ✅ NIGHT NUMBERING — CANONICAL, and the divergence is RESOLVED (daytime, 2026-12-29 · **ADR-0037**)
+
+**Read this before writing a `## Night N` heading.** The divergence flagged on night 17 (§8) and carried
+on night 18 (§7) is settled: **this file's section headings were right at every row** and
+`simulation-output/leads-register.md`'s `Night` column was **one ahead from 2026-12-27**. The register is
+corrected, with every changed cell carrying its prior value inline. **Nothing in the night sections below
+was renumbered.**
+
+**The sequence was derived from `origin/main`, not from either file** — the per-night branch
+(`AmmarArnt/nightly-research-n<N>`) and PR title are written at the start of each run and are independent
+of both. **The last four nights: 15 = 2026-12-27 (#61) · 16 = 2026-12-27 (#62) · 17 = 2026-12-28 (#64) ·
+18 = 2026-12-29 (#66). So the next night is 19.** The full night → date → PR → merge-commit table is in
+**ADR-0037 §2a** and in the register's **Night-numbering reconciliation** section.
+
+**The cause:** **PR #63 (`AmmarArnt/vector-comparison`, Sim 43, merged 2026-12-27 22:44 CET) was a daytime
+cross-vector comparison, not a 1 AM run** — and the register put `17` in its rows' `Night` cells anyway.
+One off-by-one, six cells, and every later night inherited it.
+
+### The rule — what consumes a night number
+
+| Case | Consumes a number? |
+|---|---|
+| **A run that writes a `## Night N` section here** | **Yes.** The section is the unit — governance-only nights included (night 2 is the precedent). |
+| **A LOST run** — dies before writing a section (a `.claude/` permission prompt at step 1, a crash, a usage limit before any artifact) | **NO. The next run takes that number.** ⚠ **Record the loss anyway** — a dated line in the next night's section naming what failed. A lost night is a fact about the lane; it is not a number. |
+| **A RESTARTED run**, same date, same lanes | **One number.** The restart continues the night it restarted. |
+| **TWO runs in one calendar day** (hand-started second run, catch-up) | **TWO numbers** — already the practice and the correct one: 2026-12-25 holds nights 10, 11 and 12. Night numbers count **RUNS, never calendar nights.** Say which it was in the heading. |
+| **A DAYTIME or non-nightly lane** — cross-vector comparison, salvage, audit, cost reduction, a `dispatch.py` run-`N` cycle, an issue-runner pass | **NO, never.** Its register rows read **`NOT A NIGHT INDEX`**. **This is the defect ADR-0037 exists to prevent.** |
+
+**Authority, for the next time they disagree:** **this file is authoritative for the night INDEX**; the
+register is authoritative for **how many independent nights a LEAD has accrued**. Neither is authoritative
+for the other's quantity, and the index is settled from `origin/main` rather than by preferring a file.
+**The DATE remains authoritative on every register row.**
+
+⚠ **Three counters, do not conflate them:** the **night index** (this file) · the **run number `N`**
+(`dispatch.py`; **run 6 is not night 6** — it landed as PR #60 between nights 14 and 15) · the **sim
+number** (`sims/00-INDEX.md`, taken from `origin/main`, never from a stale branch).
+
+---
+
 ## Night 18 — 2026-12-29 (lanes chosen by STALENESS: **V4** and **V1**)
 
 **Branch `AmmarArnt/nightly-research-n18`, cut fresh from `origin/main` at `3dfc2df`** — which carries
@@ -287,6 +326,12 @@ the right one.
 | **`orchestrator.md` is unaudited and the budget was 37%** | **Left untouched and named as night 19's item** | A rushed audit of the file that governs synthesis |
 | **The night-numbering divergence** | **Carried, with the register's rows labelled `19` and the date authoritative** | Renumbering unattended, which would rewrite every row's promotion history |
 
+⚠ **UPDATE (daytime, 2026-12-29 — ADR-0037): the last row of that table is now RESOLVED, and carrying it
+was the right decision.** This night was **18**, as this file said; the register's `19` was the inflated
+sequence and is corrected in place with the old value visible. **Renumbering unattended would indeed have
+rewritten the promotion history — and it turned out not to need rewriting: no lead's night COUNT changed.**
+See the **NIGHT NUMBERING** block at the top of this file.
+
 ### 8. K1 — unresolved for a SEVENTEENTH consecutive night
 
 **Immune-infiltrate data on the index phenotype does not exist.** ⚠ **And tonight's candidate answer is
@@ -318,7 +363,11 @@ thing to a K1 answer in seventeen nights, and it is a review — which is itself
    ADR-0034 (§4).
 7. **`findings-ranking.md`'s MCL1 row still needs a feasibility cell from a human** — carried unmet from
    night 17; inventing one is worse than a mangled row.
-8. **The `leads-register` / `HANDOFF` night-numbering divergence** — a **daytime** job (§7).
+8. ~~**The `leads-register` / `HANDOFF` night-numbering divergence** — a **daytime** job (§7).~~ ✅ **DONE
+   in a daytime session, 2026-12-29 — ADR-0037.** The sequence was derived from `origin/main`: **this
+   file was right, the register was `+1` from 2026-12-27, and the register is corrected with every changed
+   cell carrying its prior value.** **Night 19 is 2026-12-30 and takes the number `19`.** Read the **NIGHT
+   NUMBERING** block at the top of this file before writing tonight's heading.
 
 ### 10. ⚠ Do NOT do these
 
@@ -605,6 +654,14 @@ register's own sequence makes tonight **`18`**, and the register's night-17 sect
 unattended would renumber the promotion history of every row**, which is the kind of silent edit ADR-0025
 forbids.
 
+✅ **RESOLVED in a daytime session, 2026-12-29 — ADR-0037. This section's text is left exactly as night 17
+wrote it, because it is an honest account of a decision taken under uncertainty and the decision was
+correct.** The outcome: **this file's headings were right at every row** (2026-12-28 = night 17 = PR #64 =
+`AmmarArnt/nightly-research-n17` = merge `c8e5f8d`), the register's `Night` column was **`+1`** from the
+Sim 43 cross-vector lane onward, and the register is corrected in place with each prior value visible.
+**No lead's night COUNT changed, so the promotion history this section was protecting never needed
+rewriting.** See the **NIGHT NUMBERING** block at the top of this file.
+
 ### 9. K1 — unresolved for a FIFTEENTH consecutive night
 
 **Immune-infiltrate data on the index phenotype does not exist.** Only `L-W1-K1-bound` at P1, and that row
@@ -663,8 +720,8 @@ a feasibility band, and **inventing one is worse than a mangled row.** It needs 
    single cheapest audit available and it already found one fourth cell line nobody knew was there.
 7. **`L-V1-POLII-THROTTLE`'s selectivity claim (PMID 42302177) was NOT verified** — carried unmet from
    night 16's list.
-8. **The `leads-register` / `HANDOFF` night-numbering divergence** (§8) — a daytime job, not an unattended
-   one.
+8. ~~**The `leads-register` / `HANDOFF` night-numbering divergence** (§8) — a daytime job, not an unattended
+   one.~~ ✅ **DONE 2026-12-29 — ADR-0037** (carried unmet through night 18; see §8 above).
 9. **`findings-ranking.md`'s MCL1 row needs a feasibility cell from a human** (§10).
 
 ### 13. ⚠ Do NOT do these
