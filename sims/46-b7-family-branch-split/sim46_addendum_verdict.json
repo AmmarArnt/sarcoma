@@ -1,0 +1,306 @@
+{
+  "K-46-D0": {
+    "saturation": {
+      "HLA-B": {
+        "probeset": "3106_at",
+        "ib120_ev": 10.300965935,
+        "probeset_max_in_series": 13.66764498,
+        "argmax_sample": "GSM1486552",
+        "headroom_log2": 3.3666790449999997,
+        "series_wide_max_all_probesets": 15.8604482
+      },
+      "HLA-A": {
+        "probeset": "3105_at",
+        "ib120_ev": 6.909073476,
+        "probeset_max_in_series": 14.00848147,
+        "argmax_sample": "GSM1486548",
+        "headroom_log2": 7.099407994,
+        "series_wide_max_all_probesets": 15.8604482
+      },
+      "B2M": {
+        "probeset": "567_at",
+        "ib120_ev": 13.518470855,
+        "probeset_max_in_series": 14.59603714,
+        "argmax_sample": "GSM1486552",
+        "headroom_log2": 1.0775662849999996,
+        "series_wide_max_all_probesets": 15.8604482
+      },
+      "NLRC5": {
+        "probeset": "84166_at",
+        "ib120_ev": 3.622210732,
+        "probeset_max_in_series": 7.095372894,
+        "argmax_sample": "GSM1486559",
+        "headroom_log2": 3.4731621619999995,
+        "series_wide_max_all_probesets": 15.8604482
+      }
+    },
+    "reading": "HARD CEILING EXCLUDED on this probeset; COMPRESSION remains UNEXCLUDED and must be carried in the sentence",
+    "hla_b_headroom": 3.3666790449999997
+  },
+  "K-46-D1": {
+    "fires": true,
+    "per_gene": {
+      "RFX5": {
+        "probeset": "5993_at",
+        "cic_med": 7.6325667955,
+        "cmp_med": 7.937974187,
+        "delta_tissue": -0.3054073915000002,
+        "cic_above_floor": true,
+        "margin_above_floor": 5.4779667955,
+        "mwu_p": 0.25452356381148955,
+        "ev_med": 8.375181464499999,
+        "sh_med": 7.773910835500001,
+        "delta_kd": -0.6012706289999983
+      },
+      "RFXAP": {
+        "probeset": "5994_at",
+        "cic_med": 4.1915872735,
+        "cmp_med": 3.109418493,
+        "delta_tissue": 1.0821687804999995,
+        "cic_above_floor": true,
+        "margin_above_floor": 2.0369872735,
+        "mwu_p": 1.719986240110079e-05,
+        "ev_med": 3.7637499845,
+        "sh_med": 2.9577446094999997,
+        "delta_kd": -0.8060053750000002
+      },
+      "RFXANK": {
+        "probeset": "8625_at",
+        "cic_med": 8.203159818500001,
+        "cmp_med": 6.805782958,
+        "delta_tissue": 1.3973768605000014,
+        "cic_above_floor": true,
+        "margin_above_floor": 6.048559818500001,
+        "mwu_p": 0.0007739938080495355,
+        "ev_med": 7.690557669,
+        "sh_med": 7.947646819000001,
+        "delta_kd": 0.25708915000000054
+      },
+      "NFYA": {
+        "probeset": "4800_at",
+        "cic_med": 5.0848281315,
+        "cmp_med": 4.602781714,
+        "delta_tissue": 0.4820464175000003,
+        "cic_above_floor": true,
+        "margin_above_floor": 2.9302281315000003,
+        "mwu_p": 0.03089095287237702,
+        "ev_med": 4.729215373500001,
+        "sh_med": 4.481373046,
+        "delta_kd": -0.2478423275000008
+      },
+      "NFYB": {
+        "probeset": "4801_at",
+        "cic_med": 7.1384642385,
+        "cmp_med": 6.253477372,
+        "delta_tissue": 0.8849868665000002,
+        "cic_above_floor": true,
+        "margin_above_floor": 4.983864238500001,
+        "mwu_p": 0.0007739938080495355,
+        "ev_med": 7.2433608525,
+        "sh_med": 7.0490924715,
+        "delta_kd": -0.19426838100000055
+      },
+      "NFYC": {
+        "probeset": "4802_at",
+        "cic_med": 6.61508833,
+        "cmp_med": 6.253099916,
+        "delta_tissue": 0.3619884139999998,
+        "cic_above_floor": true,
+        "margin_above_floor": 4.4604883300000004,
+        "mwu_p": 0.12846577227382183,
+        "ev_med": 6.482506776499999,
+        "sh_med": 6.037713512,
+        "delta_kd": -0.44479326449999945
+      },
+      "CREB1": {
+        "probeset": "1385_at",
+        "cic_med": 7.0071659534999995,
+        "cmp_med": 7.254331713,
+        "delta_tissue": -0.24716575950000053,
+        "cic_above_floor": true,
+        "margin_above_floor": 4.852565953499999,
+        "mwu_p": 0.01585827313381493,
+        "ev_med": 6.900011329,
+        "sh_med": 6.458692624499999,
+        "delta_kd": -0.44131870450000044
+      },
+      "ATF1": {
+        "probeset": "466_at",
+        "cic_med": 6.7942200305,
+        "cmp_med": 7.240179818,
+        "delta_tissue": -0.44595978749999965,
+        "cic_above_floor": true,
+        "margin_above_floor": 4.6396200305,
+        "mwu_p": 0.055624355005159956,
+        "ev_med": 6.8767112125,
+        "sh_med": 7.3772799515,
+        "delta_kd": 0.5005687390000002
+      }
+    }
+  },
+  "K-46-D2": {
+    "no_criterion": true,
+    "per_gene": {
+      "IFNGR1": {
+        "probeset": "3459_at",
+        "cic_med": 9.782340068,
+        "cmp_med": 9.952579822,
+        "delta_tissue": -0.1702397540000007,
+        "cic_above_floor": true,
+        "margin_above_floor": 7.627740068,
+        "mwu_p": 0.3223082215342278,
+        "ev_med": 8.824325449,
+        "sh_med": 9.560719031,
+        "delta_kd": 0.7363935819999998
+      },
+      "IFNGR2": {
+        "probeset": "3460_at",
+        "cic_med": 9.390492252,
+        "cmp_med": 10.36035809,
+        "delta_tissue": -0.9698658380000005,
+        "cic_above_floor": true,
+        "margin_above_floor": 7.235892251999999,
+        "mwu_p": 3.439972480220158e-05,
+        "ev_med": 9.813043421,
+        "sh_med": 9.8686701905,
+        "delta_kd": 0.055626769499999895
+      },
+      "JAK1": {
+        "probeset": "3716_at",
+        "cic_med": 7.7733569215,
+        "cmp_med": 7.56458811,
+        "delta_tissue": 0.2087688114999997,
+        "cic_above_floor": true,
+        "margin_above_floor": 5.618756921499999,
+        "mwu_p": 0.28716890264877887,
+        "ev_med": 8.5740560165,
+        "sh_med": 8.850444172500001,
+        "delta_kd": 0.2763881560000012
+      },
+      "JAK2": {
+        "probeset": "3717_at",
+        "cic_med": 6.6982738600000005,
+        "cmp_med": 8.221935228,
+        "delta_tissue": -1.523661367999999,
+        "cic_above_floor": true,
+        "margin_above_floor": 4.54367386,
+        "mwu_p": 0.03787409700722394,
+        "ev_med": 6.886406018000001,
+        "sh_med": 6.1620046325,
+        "delta_kd": -0.7244013855000002
+      },
+      "STAT1": {
+        "probeset": "6772_at",
+        "cic_med": 5.735624368,
+        "cmp_med": 7.277809298,
+        "delta_tissue": -1.5421849300000003,
+        "cic_above_floor": true,
+        "margin_above_floor": 3.581024368,
+        "mwu_p": 1.719986240110079e-05,
+        "ev_med": 6.485921655,
+        "sh_med": 7.0294908845,
+        "delta_kd": 0.5435692295000001
+      },
+      "IRF1": {
+        "probeset": "3659_at",
+        "cic_med": 3.8599187405000004,
+        "cmp_med": 5.920212595,
+        "delta_tissue": -2.0602938544999994,
+        "cic_above_floor": true,
+        "margin_above_floor": 1.7053187405000005,
+        "mwu_p": 0.0056415548675610595,
+        "ev_med": 4.2477667795,
+        "sh_med": 6.1088033035,
+        "delta_kd": 1.8610365240000002
+      }
+    }
+  },
+  "K-46-D3": {
+    "per_gene": {
+      "CIITA": {
+        "probeset": "4261_at",
+        "cic_med": 2.009443168,
+        "cmp_med": 2.026442258,
+        "delta_tissue": -0.016999090000000106,
+        "cic_above_floor": false,
+        "margin_above_floor": -0.14515683200000007,
+        "mwu_p": 0.012469900240798073,
+        "ev_med": 2.0522886155,
+        "sh_med": 2.04628236,
+        "delta_kd": -0.006006255500000002
+      },
+      "NLRC5": {
+        "probeset": "84166_at",
+        "cic_med": 3.6728235135,
+        "cmp_med": 5.633125005,
+        "delta_tissue": -1.9603014915,
+        "cic_above_floor": true,
+        "margin_above_floor": 1.5182235135000002,
+        "mwu_p": 0.0005159958720330237,
+        "ev_med": 3.622210732,
+        "sh_med": 6.227204498500001,
+        "delta_kd": 2.6049937665000007
+      },
+      "HLA-B": {
+        "probeset": "3106_at",
+        "cic_med": 10.326535895,
+        "cmp_med": 12.85185483,
+        "delta_tissue": -2.5253189350000014,
+        "cic_above_floor": true,
+        "margin_above_floor": 8.171935894999999,
+        "mwu_p": 1.719986240110079e-05,
+        "ev_med": 10.300965935,
+        "sh_med": 10.338879185,
+        "delta_kd": 0.03791324999999901
+      },
+      "HLA-A": {
+        "probeset": "3105_at",
+        "cic_med": 10.747902975,
+        "cmp_med": 13.5665308,
+        "delta_tissue": -2.818627825,
+        "cic_above_floor": true,
+        "margin_above_floor": 8.593302975,
+        "mwu_p": 1.719986240110079e-05,
+        "ev_med": 6.909073476,
+        "sh_med": 7.473091845,
+        "delta_kd": 0.5640183690000002
+      },
+      "B2M": {
+        "probeset": "567_at",
+        "cic_med": 13.259835905,
+        "cmp_med": 14.42800378,
+        "delta_tissue": -1.168167875,
+        "cic_above_floor": true,
+        "margin_above_floor": 11.105235904999999,
+        "mwu_p": 1.719986240110079e-05,
+        "ev_med": 13.518470855,
+        "sh_med": 14.035944415,
+        "delta_kd": 0.5174735599999991
+      },
+      "TAP1": {
+        "probeset": "6890_at",
+        "cic_med": 5.684312701,
+        "cmp_med": 8.296262928,
+        "delta_tissue": -2.6119502270000012,
+        "cic_above_floor": true,
+        "margin_above_floor": 3.529712701,
+        "mwu_p": 1.719986240110079e-05,
+        "ev_med": 7.2870548005,
+        "sh_med": 8.904076358,
+        "delta_kd": 1.6170215574999993
+      },
+      "PSMB9": {
+        "probeset": "5698_at",
+        "cic_med": 2.2605003669999997,
+        "cmp_med": 6.765849426,
+        "delta_tissue": -4.505349059,
+        "cic_above_floor": true,
+        "margin_above_floor": 0.10590036699999983,
+        "mwu_p": 1.719986240110079e-05,
+        "ev_med": 5.7530885865,
+        "sh_med": 6.3697900025,
+        "delta_kd": 0.6167014160000006
+      }
+    }
+  }
+}
