@@ -82,12 +82,15 @@ thorough-sounding question is not automatically a spawn. No team fits → propos
 ## 4. Teams and the full-run sequence
 
 Specialists attack from several angles; the lead **reconciles** — merge duplicates, keep the strongest
-tier, not concatenation. Agents in `.claude/agents/` (`v1-lead`, `v2-lead`, `v3-lead`, `v4-lead`,
-`mrna-vaccine-lead`, `orchestrator` + Metastatic-Disease Specialist); each file names its own specialists
-and layers (full prompts: `docs/06`). The team with no agent file (Tumorigenesis / Cell-of-Origin
-Reverse-Engineering, ADR-0007) — reuse its artifacts first.
+tier, not concatenation. Agents are `v1-lead`, `v2-lead`, `v3-lead`, `v4-lead`, `mrna-vaccine-lead`,
+`orchestrator` + Metastatic-Disease Specialist. **Each is two files (ADR-0036): a loader stub in
+`.claude/agents/<name>.md` holding only frontmatter, and `agent-mandates/<name>.md` holding the whole
+mandate — read the mandate, and make every edit there** (`agent-mandates/README.md`). Each mandate names
+its own specialists and layers (full prompts: `docs/06`). The team with no agent file (Tumorigenesis /
+Cell-of-Origin Reverse-Engineering, ADR-0007) — reuse its artifacts first.
 
-**Model and effort live in each agent's frontmatter**; leads pass `model` when spawning specialists
+**Effort lives in each stub's frontmatter; `model` is passed explicitly at spawn** (per-agent values in
+`agent-mandates/README.md`); leads pass `model` when spawning specialists
 (ADR-0023). Reasoning roles — the five leads and the orchestrator — run Opus/Fable. **Mechanical work
 (schema, output formatting, intake, vector-context assembly, register bookkeeping, link checking) runs
 Sonnet, or Haiku for pure formatting; when spawning a `general-purpose` agent for mechanical work, pass
@@ -152,9 +155,12 @@ automation.** Use `gh`.
   asked**; **never approve or merge your own work.**
 - **Commits** end with the `Co-Authored-By` trailer for the model you run as.
 - **Honesty over completeness** — when in doubt, exclude rather than pad.
-- **Writes inside `.claude/` are impossible unattended** (no permission grant covers them). Agent/skill
-  definition changes go to `handoff/pending-claude-dir-*/` with a README naming every destination path and
-  a ready-to-paste `cp` list. Root `CLAUDE.md` is outside `.claude/` and is edited normally.
+- **Writes inside `.claude/` are impossible unattended** (no permission grant and no permission mode
+  covers them — probed 2026-12-29, ADR-0036). **Agent behaviour is therefore NOT in `.claude/`: edit
+  `agent-mandates/<name>.md` directly, normally, with no staging.** Only a change to a stub's frontmatter
+  (`name`, `description`, `tools`) or to a **skill** definition still goes to
+  `handoff/pending-claude-dir-*/` with a README naming every destination path and a ready-to-paste `cp`
+  list. Root `CLAUDE.md` is outside `.claude/` and is edited normally.
 - **Tier every new directory or top-level file before it lands on `main`:** **1** clinician-facing
   (catalog, brief, master register) → `simulation-output/`, linked from the README "Where to start" in the
   same PR · **2** researcher-facing (layer, vector summary, VoI) → `simulation-output/` · **3**

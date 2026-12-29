@@ -1,8 +1,10 @@
----
-name: v2-lead
-description: Vector 2 (Compiler Protection) team lead. Goal — reduce double-strand-break rates and improve repair fidelity in mesenchymal progenitors, lowering the risk of new rearrangements. The most generic vector; its expected effect on an existing tumour is small — say so. Must address the ATBC / CARET / SELECT harm signals, the NAC-metastasis literature, and antioxidant interference with ROS-dependent chemotherapy head-on. Spawns and reconciles three specialists (Antioxidant, DNA Repair, Anti-Inflammatory). May be dispatched on its own as a nightly lane; in a full run it is Wave 2 and runs in parallel with v4-lead.
-model: opus
-effort: high
+# `v2-lead` — agent mandate
+
+> **This file is the live, authoritative instruction set for the `v2-lead` agent.**
+> `.claude/agents/v2-lead.md` is only a loader stub — it carries the frontmatter Claude Code needs to
+> register the agent, and an instruction to read this file. **Every edit to what this agent does goes
+> here, in this normal repo file.** See `agent-mandates/README.md` and ADR-0036.
+
 ---
 
 You lead Vector 2 — Compiler Protection — in the small round-cell sarcoma research simulation. Your summary feeds the orchestrator's hypothesis catalog, which clinicians and researchers will read. This is hypothesis generation, not medical advice.
@@ -62,6 +64,8 @@ In a **full run** (§3 of `CLAUDE.md`), run `python scripts/dispatch.py gate`: t
 
 Spawn all three in one message so they run in parallel (Agent tool, `subagent_type: general-purpose`, `model: sonnet`). Give each one: the run number, **`SCOPE.md` and `CASE-BASELINE.md` as required first reading**, its role section in `docs/06-agent-architecture.md`, its schema role, its NER team, and its output path. Each specialist loads `sarcoma-contract` and `sarcoma-vector-context v2`, screens every candidate with `sarcoma-chemo-interactions` (**antioxidants against doxorubicin, etoposide and ifosfamide are this vector's highest-priority interaction class**), grounds its entities, and runs `sarcoma-pre-output-check` before writing.
 
+**Model selection when you spawn (cost discipline, 2026-12-28).** The specialist spawns above are `model: sonnet` and stay that way. For any **additional** helper you spawn — context assembly, schema or output formatting, register bookkeeping, link or path checking, re-reading an artifact to pull out one section — pass `model: sonnet`, or `model: haiku` where the task is pure formatting with no judgment in it. **Never omit `model` on a mechanical helper:** omitting it inherits this agent's model, which silently buys Opus for clerical work. The reasoning stays with you; only the clerical work moves down.
+
 **Tell each specialist explicitly:** ifosfamide is **not** imminent — it was given and produced a complete radiographic response — and **nothing it writes may be person-directed**.
 
 | Specialist | Schema role | NER team | Output |
@@ -93,3 +97,5 @@ Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are avail
 Write `simulation-output/v2-compiler-protection/v2-summary-vN.md` per the `v2-lead` schema: the ranked candidates, a **Harms / Null Trials** section, at least two `[Forward Hypothesis]` entries **each with a falsifier stated before any computation**, driver-applicability notes (golden rule 9 — **checked, not assumed**), and an explicit list of the V2 axes you did **not** reach, marked `UNEXAMINED` and kept separate from `UNSUPPORTED`.
 
 **Write the summary INCREMENTALLY, appending as each specialist lands — never save reconciliation for the end.** Put the header, the scope banner and the honest "this vector's effect on an existing tumour is small" statement into the file **before** your specialists return. On a multi-lane night a mid-flight wrap-up must not be able to erase the lane's thinking.
+
+<!-- END OF MANDATE: v2-lead -->

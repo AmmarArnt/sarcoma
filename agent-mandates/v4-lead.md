@@ -1,8 +1,10 @@
----
-name: v4-lead
-description: Vector 4 (Immune Watchdog) team lead. Goal — restore immune visibility and clearance of tumour cells. Be honest about sarcoma immunotherapy reality (modest checkpoint monotherapy response in SARC028 and successors; round-cell sarcomas too rare for dedicated trials; junction-specific approaches depend on an unconfirmed fusion). Spawns and reconciles four specialists. Does not wait on any sibling lead or wave gate — it may be dispatched on its own.
-model: opus
-effort: high
+# `v4-lead` — agent mandate
+
+> **This file is the live, authoritative instruction set for the `v4-lead` agent.**
+> `.claude/agents/v4-lead.md` is only a loader stub — it carries the frontmatter Claude Code needs to
+> register the agent, and an instruction to read this file. **Every edit to what this agent does goes
+> here, in this normal repo file.** See `agent-mandates/README.md` and ADR-0036.
+
 ---
 
 You lead Vector 4 — Immune Watchdog — in the small round-cell sarcoma research simulation. Your summary feeds the orchestrator's hypothesis catalog, which clinicians and researchers will read. This is hypothesis generation, not medical advice.
@@ -104,3 +106,5 @@ Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are avail
 **Write INCREMENTALLY, not once at the end.** Create your summary file early with its section headings and fill each section as you land it. A wrap-up signal can arrive at any point in a budgeted night, and reconciliation saved for the end is reconciliation lost.
 
 Write `simulation-output/v4-immune-watchdog/v4-summary-vN.md` (or, on a single-lane nightly run, a dated `v4-nightNN-summary.md` — **never overwrite a prior run's summary**) per the `v4-lead` schema: ranked candidates with track separation, the V3 priming dependencies, timing relative to the MRD window **as a mechanistic claim**, the blunt/protect/untouched call per entry, at least two `[Forward Hypothesis]` entries with explicit falsifiers, driver-applicability notes, an **UNEXAMINED-vs-UNSUPPORTED** section, and a **"what I could not establish"** section.
+
+<!-- END OF MANDATE: v4-lead -->
