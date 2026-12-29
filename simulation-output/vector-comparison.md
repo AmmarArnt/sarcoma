@@ -758,9 +758,22 @@ to prefer post-downgrade. **Sim 43 changes which antigen it should be built on:*
 in both directions** (`K-43-E1` fired on `ST8SIA1`; GD2 is a glycolipid and was not measured), while
 **`CD276`/B7-H3 is branch-enriched with complete separation above the Ewing maximum**, MHC-independent,
 fusion-agnostic, and modality-rich. ⚠⚠ **WITHDRAWN IN PLACE (night 18): the complete-separation form
-does not replicate in primary tissue (Sim 44: Δ +0.3165, p = 0.11, not above the comparator maximum) —
-so "which antigen it should be built on" is REOPENED, not answered. See §4's withdrawal note for the
-full qualification.** ⚠ **Counterweight, which must be read with it: `CLIN-5` already
+does not replicate in primary tissue (Sim 44: Δ +0.3165, p = 0.11, not above the comparator maximum).
+See §4's withdrawal note for the full qualification.**
+⚠⚠ **AND THE SUBSTITUTE SEARCH RAN THE SAME NIGHT AND FAILED, so this section now reads: V4 HAS NO
+VALIDATED REPLACEMENT ANTIGEN — not "rebuild it on X".** Sim 46 (night 18) tested `VTCN1`/B7-H4, the
+night's own lead-source candidate: **`K-46-B1` fires on 2 of 3 clauses** — CIC line median **0.0000**
+(`0.1890 / 0.0000 / 0.0000`), tissue Δ **−0.0071, p = 0.913** — and the stronger form of the negative is
+that it is **not a branch difference at all**: `VTCN1` is below the expressed bar in **24/24 Ewing and
+3/3 CIC lines** and within **+0.21** of the array floor in **both** tumour entities. **That describes
+round-cell sarcoma generally** (the night-16 `CDK6` shape), it is **robust to the probe objection** (two
+platforms, two materials, one answer), and it is **concordant with its own lead source**, which calls
+B7-H4 *site-specific*. Two further candidates are **capped and do not fill the slot**: `ICOSLG` clears
+the comparator maximum in both strata **but on tissue by 0.0066 log₂, which is a tie**, and its
+immunological **sign is unresolved** (ICOS is high on Tregs) — it was under **no criterion** and may not
+be promoted after the fact; and `NCR3LG1`/B7-H6 reads **lower** on the CIC branch in lines, **cutting
+against the missing-self argument rather than for it**, with **no probeset on GPL17811** (a coverage gap,
+never a zero). ⚠ **Counterweight, which must be read with it: `CLIN-5` already
 contains a direct negative for the ADCC + NK concept in this family — GD2-CAR-NK FAILED to clear Ewing
 xenografts (PMID 28197367)** — so this is a **re-targeting hypothesis, not a validated pair.**
 
