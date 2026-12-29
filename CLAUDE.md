@@ -154,6 +154,10 @@ automation.** Use `gh`.
   (`git worktree add -b sim-<topic> ../sarcoma-<topic> <base>`). **Don't merge to `main` or push unless
   asked**; **never approve or merge your own work.**
 - **Commits** end with the `Co-Authored-By` trailer for the model you run as.
+- **Night numbering** is the ordinal of the `## Night N` section in `handoff/HANDOFF.md`, anchored to
+  that night's PR on `origin/main`; only an executed night consumes a number, a daytime lane never does,
+  and `handoff/HANDOFF.md` is authoritative for the index while `simulation-output/leads-register.md` is
+  authoritative for how many nights a lead has accrued (ADR-0037).
 - **Honesty over completeness** — when in doubt, exclude rather than pad.
 - **Writes inside `.claude/` are impossible unattended** (no permission grant and no permission mode
   covers them — probed 2026-12-29, ADR-0036). **Agent behaviour is therefore NOT in `.claude/`: edit
