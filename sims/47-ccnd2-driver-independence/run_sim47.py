@@ -118,6 +118,50 @@ K-47-B1  THE KILL CRITERION FOR ARM B.  The hypothesis under test is (a) -- `CCN
          no p-value, transcript only, array platform, and shRNA is a PERTURBATION, not a
          dependency screen. ***
 
+K-47-E0  ADEQUACY / ACTION GATE, arm E -- GSE248116, a SECOND, INDEPENDENT CIC-DUX4
+         KNOCKDOWN PROVIDER (CDS1 + CDS2 lines, siRNA-Q and siRNA-S against CIC-DUX4,
+         RNA-seq counts; relayed to this lane by the orchestrator, read by Sim 39 for
+         OTHER genes and never for `CCND2`).
+         *** THE CANONICAL-TARGET ACTION GATE HERE EXCLUDES `CCND2`, DELIBERATELY AND
+         FOR A STATED REASON: `CCND2` is the gene under test, and Sim 44's `K-44-D0`
+         included it in the gate it was being judged against.  Using a five-gene gate
+         containing the test gene makes "4 of 5" partly circular.  This gate is the FOUR
+         non-`CCND2` targets {ETV4, ETV5, DUSP6, SPRY4} and the bar is >= 3 of 4 falling
+         by more than 0.5 log2 in the median of the four knockdown contrasts. ***
+         FAILING IT => the knockdown did not demonstrably act and arm E supports no
+         verdict about `CCND2` in either direction.
+
+K-47-E1  THE KILL CRITERION FOR ARM E, and the sharpest falsifier in this run, because it
+         is a SECOND PROVIDER ON A SECOND PLATFORM rather than a reread of the first:
+         driver-independence is **KILLED** if `CCND2` falls by more than 0.5 log2 in
+         **>= 3 of the 4** knockdown contrasts (2 lines x 2 siRNAs, each reported
+         individually and never only as a pooled number).
+         It **SURVIVES A SECOND INDEPENDENT NIGHT ON THE DATA AXIS** if it does not.
+         Arm E is also where the SATURATION alternative (hypothesis (b)) is addressed
+         properly: GSE248116 is RNA-seq counts, which do not saturate the way an array
+         does, so if `CCND2` fails to fall HERE TOO, hypothesis (b) is substantially
+         weakened by a route arm B cannot provide.
+
+K-47-E2  EXPLORATORY, NO CRITERION FIRES -- the p300 degrader arm (dGBP1, CDS2, two
+         experiments) in the SAME series.  Sim 34's iP300w arm reported `CCND2` FALLING
+         (-1.833) under p300/CBP bromodomain inhibition.  If a p300 DEGRADER also drops
+         `CCND2` while CIC-DUX4 knockdown does not, that is a DISSOCIATION: `CCND2` would
+         be coactivator-amplitude-dependent but not acutely fusion-target-dependent.
+         Recorded as exploratory because no bar was set for it in advance.
+
+K-47-F0  ADEQUACY / ENTITY CONTROL, arm F -- GSE165032, 4 CIC-DUX4 vs 4 Ewing
+         patient-derived models (the THIRD resource; read by Sim 29, whose `K-29-A0(a)`
+         entity control reports `CCND2` **+1.10** on the CIC side).  Gate: *ETV4* must
+         read higher on the CIC-DUX4 side, reproducing Sim 29's direction.
+
+K-47-F1  THE KILL CRITERION FOR ARM F: the GSE165032 leg of the three-resource
+         convergence DIES if `CCND2` is NOT higher on the CIC-DUX4 side (contrast <= 0).
+         *** ADR-0030, declared before the run: this arm reports the contrast at BOTH
+         pseudocount +1 (Sim 29's choice, so the two runs compute the SAME QUANTITY and
+         the reproduction is meaningful) AND +0.5 (the ADR-0030 clarification's choice),
+         because a differing pseudocount is A DIFFERENT QUANTITY, NOT A FAILED
+         REPRODUCTION, and the divergence is largest where a group sits near zero. ***
+
 K-47-C0  ADEQUACY, arm C: (i) `UBE3A` has a row/column in each matrix it is read from;
          if it does not, that leg is NOT MEASURABLE (ADR-0026), never zero.  (ii) CRISPR
          sign-convention control: `POLR2A` median gene effect in the Ewing cohort is
@@ -181,6 +225,9 @@ REPO = HERE.parent.parent
 
 MATRIX = DATA / "GSE60740_series_matrix.txt.gz"
 PLATFORM = DATA / "GPL17811_table.txt"
+KD2_COUNTS = DATA / "GSE248116_All_samples_data_counts.tsv.gz"
+KD2_SOFT = DATA / "GSE248116_family.soft.gz"
+PDX_COUNTS = DATA / "GSE165032_RAW_Counts.txt.gz"
 MODEL_CSV = DATA / "Model.csv"
 EXPR_CSV = DATA / "OmicsExpressionProteinCodingGenesTPMLogp1.csv"
 CRISPR_CSV = DATA / "CRISPRGeneEffect.csv"
@@ -205,7 +252,14 @@ PANEL_CDK = {
 PANEL_UBE3A = {7337: "UBE3A"}
 PANEL_HOUSEKEEPING = {60: "ACTB", 2597: "GAPDH", 203068: "TUBB", 23521: "RPL13A", 5478: "PPIA"}
 PANEL_CICTARGETS = {2118: "ETV4", 2119: "ETV5", 1848: "DUSP6", 81848: "SPRY4", 894: "CCND2"}
-PANEL_REPRO = {3106: "HLA-B", 260436: "NLRC5"}   # K-47-A0(iv), Sim 44's tissue anchors
+# K-47-A0(iv), Sim 44's tissue anchors.
+# DEFECT D-47-1, RECORDED NOT SILENTLY FIXED (ADR-0025 section 1): the first execution of
+# this script used Entrez 260436 for NLRC5 and the reproduction gate FAILED at -0.0068 vs
+# Sim 44's -1.9603.  ADR-0030 requires checking that the two runs computed the SAME
+# QUANTITY before any figure is treated as wrong.  They did not: 260436 is FDCSP
+# ("follicular dendritic cell secreted protein"); NLRC5 is 84166, which is what Sim 44
+# used.  SIM 44's FIGURE IS NOT CHALLENGED -- this run's gene mapping was wrong.
+PANEL_REPRO = {3106: "HLA-B", 84166: "NLRC5"}
 
 # Sim 44's published K-44-D0 values -- the reproduction target for K-47-B0
 SIM44_D0 = {"ETV4": -3.9652, "ETV5": -2.5704, "SPRY4": -2.7973, "DUSP6": -1.3808,
@@ -214,7 +268,15 @@ SIM44_D0 = {"ETV4": -3.9652, "ETV5": -2.5704, "SPRY4": -2.7973, "DUSP6": -1.3808
 SIM44_TISSUE = {"HLA-B": -2.5253, "NLRC5": -1.9603}
 
 DEPMAP_GENES = ["UBE3A", "CCND1", "CCND2", "CCNE1", "CDK2", "CDK4", "CDK6", "RB1",
-                "CDKN2A", "SKP2", "POLE", "BRD4", "EP300", "CREBBP", "CDK9", "POLR2A"]
+                "CDKN2A", "SKP2", "POLE", "BRD4", "EP300", "CREBBP", "CDK9",
+                # DEFECT D-47-2, RECORDED NOT SILENTLY FIXED: the first execution used
+                # `POLR2A` as the CRISPR sign-convention control and crashed, because
+                # **`POLR2A` HAS NO COLUMN IN THE DepMap 24Q4 CRISPR MATRIX.**  That is a
+                # RESOURCE GAP -- not a zero, and emphatically not "POLR2A is not
+                # essential" (ADR-0026).  The control is now THREE present pan-essentials
+                # so the adequacy gate does not rest on a single gene.
+                "POLR2B", "RPL13A", "SNRPD1"]
+PANESSENTIAL_CONTROLS = ["POLR2B", "RPL13A", "SNRPD1"]
 DEPMAP_DECISION_CRITICAL = ["UBE3A", "CCND2", "CCNE1"]
 
 LOG: list[str] = []
@@ -728,9 +790,192 @@ def main() -> int:
                            "scope_note": ("tests the ENRICHMENT reading only; cannot falsify "
                                           "an essential-dependency claim")}
 
+    # ============================= ARM E -- GSE248116, SECOND INDEPENDENT KNOCKDOWN PROVIDER
+    say("\n" + "=" * 96)
+    say("## 6. ARM E -- GSE248116: a SECOND, INDEPENDENT CIC-DUX4 KNOCKDOWN PROVIDER")
+    say("   CDS1 + CDS2 lines, siRNA-Q and siRNA-S against CIC-DUX4, RNA-seq COUNTS.")
+    say("   Relayed to this lane by the orchestrator; read by Sim 39 for OTHER genes and")
+    say("   NEVER for `CCND2`, so this is new work on a cached resource, not a re-run.")
+    say("=" * 96)
+    say("\n  ESTIMATOR, declared before the computation (ADR-0030): counts -> CPM")
+    say("  (= count / library total x 1e6, library total over ALL genes in the matrix) ->")
+    say("  contrast = **log2((CPM_knockdown + 1) / (CPM_control + 1))**.  The PSEUDOCOUNT IS")
+    say("  +1 ON THE CPM SCALE and it is part of the contrast statistic.  n = 1 vs 1 per")
+    say("  contrast, so there is NO aggregation inside a contrast; the four contrasts are")
+    say("  reported INDIVIDUALLY and their MEDIAN is reported separately as a summary.")
+
+    kd2 = pd.read_csv(KD2_COUNTS, sep="\t", index_col=0, compression="gzip")
+    kd2.columns = [c.strip('"').strip('\u201c').strip('\u201d') for c in kd2.columns]
+    kd2.index = [str(i).strip('"') for i in kd2.index]
+    sym_of = {i: i.split("_", 1)[1] if "_" in i else i for i in kd2.index}
+    libtot = kd2.sum(axis=0)
+    cpm2 = kd2.divide(libtot, axis=1) * 1e6
+    say(f"\n  Matrix {kd2.shape[0]:,} genes x {kd2.shape[1]} samples.  Library totals: "
+        f"{libtot.min():,.0f} .. {libtot.max():,.0f} counts.")
+    say(f"  Samples: {list(kd2.columns)}")
+
+    PAIRS = [("CDS1", "KDQ", "L3_CDS1_CIC_DUX4_KDQ_Rep1", "L3_CDS1_CTRL_Rep1"),
+             ("CDS1", "KDS", "L3_CDS1_CIC_DUX4_KDS_Rep1", "L3_CDS1_CTRL_Rep1"),
+             ("CDS2", "KDQ", "L4_CDS2_CIC_DUX4_KDQ_Rep1", "L4_CDS2_CTRL_Rep1"),
+             ("CDS2", "KDS", "L4_CDS2_CIC_DUX4_KDS_Rep1", "L4_CDS2_CTRL_Rep1")]
+    DEG = [("Exp_A", "CDS2_Degrader_Exp_A_100_mM", "CDS2_Degrader_Exp_A_control"),
+           ("Exp_B", "CDS2_Degrader_Exp_B_100_mM", "CDS2_Degrader_Exp_B_control")]
+    missing_cols = [c for _, _, a, b in PAIRS for c in (a, b) if c not in cpm2.columns]
+    say(f"  Knockdown-pair columns missing: {missing_cols or 'none'}")
+
+    def e_contrast(symbol, a_col, b_col):
+        ids = [i for i in kd2.index if sym_of[i] == symbol]
+        if not ids:
+            return None
+        i = max(ids, key=lambda x: float(kd2.loc[x].sum()))
+        ca, cb = float(cpm2.loc[i, a_col]), float(cpm2.loc[i, b_col])
+        return {"gene": symbol, "gene_id": i, "cpm_a": round(ca, 4), "cpm_b": round(cb, 4),
+                "delta_log2_pc1": round(float(np.log2((ca + 1.0) / (cb + 1.0))), 4)}
+
+    E_GENES = ["ETV4", "ETV5", "DUSP6", "SPRY4", "CCND2", "CCND1", "CCNE1", "CDK4",
+               "CDK6", "RB1", "CDKN2A", "UBE3A", "ACTB", "GAPDH", "RPL13A"]
+    say("\n  | gene | CDS1/KDQ | CDS1/KDS | CDS2/KDQ | CDS2/KDS | **median of 4** | ctrl CPM "
+        "CDS1 / CDS2 |")
+    say("  |---|---|---|---|---|---|---|")
+    e_table: dict[str, dict] = {}
+    for g in E_GENES:
+        cells = []
+        for line, si, a, b in PAIRS:
+            r = e_contrast(g, a, b) if not missing_cols else None
+            cells.append(r)
+        if any(c is None for c in cells):
+            say(f"  | *{g}* | NOT FOUND IN GSE248116 -- not measurable, never zero |||||| ")
+            continue
+        ds = [c["delta_log2_pc1"] for c in cells]
+        med = float(np.median(ds))
+        e_table[g] = {"deltas": ds, "median": round(med, 4),
+                      "ctrl_cpm_cds1": cells[0]["cpm_b"], "ctrl_cpm_cds2": cells[2]["cpm_b"],
+                      "gene_id": cells[0]["gene_id"],
+                      "n_fell": int(sum(1 for x in ds if x < FALL_BAR))}
+        say(f"  | *{g}* | {ds[0]:+.4f} | {ds[1]:+.4f} | {ds[2]:+.4f} | {ds[3]:+.4f} | "
+            f"**{med:+.4f}** | {cells[0]['cpm_b']:.2f} / {cells[2]['cpm_b']:.2f} |")
+
+    say("\n  ### `K-47-E0` ACTION GATE, EVALUATED FIRST -- the FOUR non-`CCND2` targets")
+    gate_genes = ["ETV4", "ETV5", "DUSP6", "SPRY4"]
+    gate_fell = [g for g in gate_genes if g in e_table and e_table[g]["median"] < FALL_BAR]
+    hk_e = [g for g in ("ACTB", "GAPDH", "RPL13A")
+            if g in e_table and abs(e_table[g]["median"]) > MOVE_BAR]
+    e0_pass = len(gate_fell) >= 3
+    say(f"    falls (median of 4 contrasts < {FALL_BAR}): {len(gate_fell)} of 4 -> {gate_fell}")
+    say(f"    housekeeping movers (|median| > {MOVE_BAR}): {len(hk_e)} of 3 -> {hk_e}")
+    say(f"  **`K-47-E0` = {'PASS' if e0_pass else 'FAIL'}**  (bar: >= 3 of 4)")
+    say("    *** `CCND2` is EXCLUDED from this gate on purpose: it is the gene under test,")
+    say("    and Sim 44's five-gene gate contained it.  Stated pre-run. ***")
+
+    if not e0_pass:
+        e1 = "GATE_FAILED_no_verdict_either_way"
+    elif "CCND2" not in e_table:
+        e1 = "CCND2_NOT_MEASURABLE"
+    elif e_table["CCND2"]["n_fell"] >= 3:
+        e1 = "KILLED_ccnd2_falls_on_a_second_provider"
+    else:
+        e1 = "SURVIVES_second_independent_provider"
+    if "CCND2" in e_table:
+        say(f"\n  `CCND2`: falls in **{e_table['CCND2']['n_fell']} of 4** knockdown contrasts "
+            f"(bar for the kill: >= 3 of 4); median {e_table['CCND2']['median']:+.4f}")
+    say(f"  **`K-47-E1` outcome = `{e1}`**")
+
+    say("\n  ### `K-47-E2` EXPLORATORY -- the p300 DEGRADER arm (dGBP1, CDS2), NO criterion")
+    say("  | gene | Exp_A | Exp_B | median | |")
+    say("  |---|---|---|---|---|")
+    deg_table = {}
+    for g in ["ETV4", "CCND2", "CCND1", "CCNE1", "CDK4", "UBE3A", "ACTB"]:
+        cells = [e_contrast(g, a, b) for _, a, b in DEG]
+        if any(c is None for c in cells):
+            continue
+        ds = [c["delta_log2_pc1"] for c in cells]
+        deg_table[g] = {"deltas": ds, "median": round(float(np.median(ds)), 4)}
+        say(f"  | *{g}* | {ds[0]:+.4f} | {ds[1]:+.4f} | **{np.median(ds):+.4f}** | "
+            f"{'FALLS' if np.median(ds) < FALL_BAR else ''} |")
+    say("  Compare Sim 34 (night 11, a DIFFERENT line and a bromodomain INHIBITOR rather than")
+    say("  a degrader): `CCND2` -1.833.  A degrader and an inhibitor are not the same")
+    say("  perturbation and this is a comparison, not a reproduction.")
+
+    verdict["arms"]["E"] = {"series": "GSE248116", "criterion_gate": "K-47-E0",
+                           "gate_pass": bool(e0_pass), "gate_fell": gate_fell,
+                           "housekeeping_movers": hk_e,
+                           "criterion": "K-47-E1", "outcome": e1,
+                           "estimator": "log2((CPM_kd + 1)/(CPM_ctrl + 1)), pseudocount +1 on CPM",
+                           "per_gene": e_table, "degrader_exploratory": deg_table,
+                           "n_lines": 2, "n_patients": "NOT ESTABLISHED from the SOFT file",
+                           "label_provider": "GEO submitter only; Cellosaurus NOT SEARCHED"}
+
+    # ============================================= ARM F -- GSE165032, the THIRD resource
+    say("\n" + "=" * 96)
+    say("## 7. ARM F -- GSE165032: 4 CIC-DUX4 vs 4 Ewing patient-derived models (3rd resource)")
+    say("=" * 96)
+    say("  ESTIMATOR (ADR-0030): counts -> CPM per sample -> MEDIAN over the 4 models per")
+    say("  group -> contrast = log2((med_CIC + pc)/(med_Ewing + pc)).  Reported at BOTH")
+    say("  pc = +1 (Sim 29's choice -- so the reproduction compares the SAME QUANTITY) and")
+    say("  pc = +0.5 (the ADR-0030 clarification).  A DIFFERING PSEUDOCOUNT IS A DIFFERENT")
+    say("  QUANTITY, NOT A FAILED REPRODUCTION.")
+
+    pdx = pd.read_csv(PDX_COUNTS, sep="\t", index_col=0, compression="gzip")
+    pdx.index = [str(i).strip('"') for i in pdx.index]
+    cic_cols = [c for c in pdx.columns if "CIC-DUX4" in c]
+    ew_cols = [c for c in pdx.columns if "Ewing" in c]
+    cpm_pdx = pdx.divide(pdx.sum(axis=0), axis=1) * 1e6
+    say(f"\n  {pdx.shape[0]:,} genes; CIC-DUX4 models n = {len(cic_cols)}, Ewing n = "
+        f"{len(ew_cols)}.  **n_patients NOT ESTABLISHED from this file** -- the series gives")
+    say("  no PatientID field, so ADR-0033's independent-unit count cannot be verified here")
+    say("  and is recorded as UNKNOWN rather than assumed to be 4.")
+
+    def f_row(symbol):
+        if symbol not in cpm_pdx.index:
+            return {"gene": symbol, "measurable": False}
+        a = cpm_pdx.loc[symbol, cic_cols].astype(float).values
+        b = cpm_pdx.loc[symbol, ew_cols].astype(float).values
+        ma, mb = float(np.median(a)), float(np.median(b))
+        return {"gene": symbol, "measurable": True,
+                "cic_cpm": [round(float(x), 3) for x in a],
+                "ewing_cpm": [round(float(x), 3) for x in b],
+                "cic_median_cpm": round(ma, 4), "ewing_median_cpm": round(mb, 4),
+                "contrast_pc1": round(float(np.log2((ma + 1.0) / (mb + 1.0))), 4),
+                "contrast_pc05": round(float(np.log2((ma + 0.5) / (mb + 0.5))), 4)}
+
+    say("\n  | gene | CIC median CPM | Ewing median CPM | **contrast pc=+1** | contrast pc=+0.5 |")
+    say("  |---|---|---|---|---|")
+    f_rows = [f_row(g) for g in ["ETV4", "CCND2", "CCND1", "CCNE1", "CDK4", "CDK6", "RB1",
+                                 "CDKN2A", "UBE3A", "ACTB", "GAPDH"]]
+    for r in f_rows:
+        if not r["measurable"]:
+            say(f"  | *{r['gene']}* | NOT IN THE MATRIX -- not measurable, never zero ||||")
+            continue
+        say(f"  | *{r['gene']}* | {r['cic_median_cpm']:.3f} | {r['ewing_median_cpm']:.3f} | "
+            f"**{r['contrast_pc1']:+.4f}** | {r['contrast_pc05']:+.4f} |")
+
+    etv4_f = next(r for r in f_rows if r["gene"] == "ETV4")
+    f0_pass = etv4_f.get("measurable") and etv4_f["contrast_pc1"] > 0
+    say(f"\n  **`K-47-F0` entity control = {'PASS' if f0_pass else 'FAIL'}** "
+        f"(*ETV4* contrast {etv4_f.get('contrast_pc1')}, must be > 0)")
+    ccnd2_f = next(r for r in f_rows if r["gene"] == "CCND2")
+    if not f0_pass:
+        f1 = "GATE_FAILED_no_verdict"
+    elif not ccnd2_f.get("measurable") or ccnd2_f["contrast_pc1"] <= 0:
+        f1 = "DIES_ccnd2_not_elevated_in_this_resource"
+    else:
+        f1 = "AGREES_ccnd2_elevated_on_cic_side"
+    say(f"  **`K-47-F1` outcome = `{f1}`**  (`CCND2` contrast pc=+1 "
+        f"{ccnd2_f.get('contrast_pc1')}; Sim 29's published entity-control figure for the same")
+    say("  gene in the same series is **+1.10**, and the comparison below is a SAME-QUANTITY")
+    say("  check under ADR-0030, not an independent night.)")
+    if ccnd2_f.get("measurable"):
+        say(f"    |this run (pc=+1) - Sim 29 (+1.10)| = "
+            f"{abs(ccnd2_f['contrast_pc1'] - 1.10):.4f}")
+    verdict["arms"]["F"] = {"series": "GSE165032", "criterion_gate": "K-47-F0",
+                           "gate_pass": bool(f0_pass), "criterion": "K-47-F1",
+                           "outcome": f1, "rows": f_rows,
+                           "n_lines": len(cic_cols), "n_patients": "NOT ESTABLISHED",
+                           "sim29_published_ccnd2": 1.10}
+
     # ------------------------------------------------------------------------- outputs
     say("\n" + "=" * 96)
-    say("## 6. CRITERIA SUMMARY")
+    say("## 8. CRITERIA SUMMARY")
     say("=" * 96)
     say("  | criterion | pre-registered statement | outcome |")
     say("  |---|---|---|")
@@ -743,6 +988,14 @@ def main() -> int:
     say(f"  | `K-47-C0` | `UBE3A` present + `POLR2A` sign control <= -1.0 "
         f"| **{'PASS' if c0_pass else 'FAIL'}** |")
     say(f"  | `K-47-C1` | `UBE3A` branch-ENRICHMENT reading (scope-limited) | **{c1}** |")
+    say(f"  | `K-47-E0` | GSE248116 action gate, 4 non-`CCND2` targets, >= 3 of 4 fall "
+        f"| **{'PASS' if e0_pass else 'FAIL'}** |")
+    say(f"  | `K-47-E1` | `CCND2` falls in >= 3 of 4 contrasts on a SECOND provider => killed "
+        f"| **{e1}** |")
+    say(f"  | `K-47-E2` | exploratory p300-degrader arm, no bar set in advance | reported |")
+    say(f"  | `K-47-F0` | GSE165032 entity control, *ETV4* higher on the CIC side "
+        f"| **{'PASS' if f0_pass else 'FAIL'}** |")
+    say(f"  | `K-47-F1` | `CCND2` elevated on the CIC side in the third resource | **{f1}** |")
 
     (HERE / "sim47_verdict.json").write_text(json.dumps(verdict, indent=2, default=str))
     rows = []
