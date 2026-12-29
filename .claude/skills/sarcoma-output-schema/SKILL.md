@@ -1,6 +1,7 @@
 ---
 name: sarcoma-output-schema
 description: Returns the output-file schema for a specific agent role in the CIC-rearranged sarcoma simulation. Invoke with one of the role arguments (v1-lead, v2-lead, v3-lead, v4-lead, food-specialist, supplement-specialist, bioavailability-specialist, antioxidant-specialist, dna-repair-specialist, anti-inflammatory-specialist, epigenetic-therapy-specialist, differentiation-therapy-specialist, protac-aso-specialist, synthetic-lethality-specialist, checkpoint-tcell-specialist, nk-cell-specialist, microbiome-immune-specialist, neoantigen-vaccine-specialist, mrna-vaccine-lead, mrna-immune-effects, mrna-oncogenic-risk, metastatic-specialist, orchestrator). Source: docs/06-agent-architecture.md.
+model: haiku
 ---
 
 # Role-Specific Output Schemas
@@ -151,7 +152,7 @@ Confidence: [high/medium/low] — [1-sentence why]
 
 V3-lead additional requirement: `MHC-I Upregulation Candidates` section at the **top** for V4 lead and orchestrator.
 
-V2-lead additional requirement: `Harms / Null Trials` section addressing ATBC, CARET, SELECT, NAC/Sayin 2014 head-on. The V2 lead must also incorporate the mRNA Vaccine Research Team's findings on inflammatory context before finalizing.
+V2-lead additional requirement: `Harms / Null Trials` section addressing ATBC, CARET, SELECT and the NAC counter-flags head-on (**⚠ corrected night 16, both PMIDs read live: Le Gal 2015 PMID 26446958 = melanoma METASTASIS; Sayin 2014 PMID 24477002 = LUNG CANCER PROGRESSION — cite the endpoint you mean**). The V2 lead must also incorporate the mRNA Vaccine Research Team's findings on inflammatory context before finalizing.
 
 V4-lead additional requirement: must incorporate (a) the V3 MHC-I Upregulation Candidates section before finalizing, and (b) the mRNA Vaccine Research Team's findings on immune modulation before finalizing.
 
@@ -196,7 +197,7 @@ Fields per compound: fat- vs water-soluble + meal-timing · first-pass magnitude
 
 Output: `simulation-output/v2-compiler-protection/antioxidant-protocol.md`
 
-Must address: ROS sources in TME · endogenous antioxidant system (SOD, catalase, GPx) · dietary polyphenols vs isolated high-dose · ATBC / CARET / SELECT trials and proposed mechanisms for harm · NAC/metastasis (Sayin 2014 and follow-up) · antioxidant+chemo concerns.
+Must address: ROS sources in TME · endogenous antioxidant system (SOD, catalase, GPx) · dietary polyphenols vs isolated high-dose · ATBC / CARET / SELECT trials and proposed mechanisms for harm · NAC/metastasis (**Le Gal 2015, PMID 26446958** — and **Sayin 2014, PMID 24477002, which is LUNG CANCER PROGRESSION, not metastasis**; corrected night 16) · antioxidant+chemo concerns.
 
 **Must include a `DO NOT RECOMMEND` section** enumerating high-dose supplement interventions the literature contraindicates.
 
