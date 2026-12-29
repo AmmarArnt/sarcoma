@@ -47,6 +47,19 @@ activating/inhibitory ratio the RIGHT way for NK (`ULBP2` +1.1518) and the WRONG
 incidentally favours the route the architecture did not intend it for** — which is **consistent with
 `CONFLICT-1`, not independent of it.**
 
+**And V1's sections changed too, in the same night and in both directions:**
+
+| This document says | What now holds |
+|---|---|
+| §1's alkylator hazard is **pharmacokinetic** — a compound lowering backbone **exposure**, priced at 0.20 transfer | ⚠⚠ **There is now a PHARMACODYNAMIC hazard on the alkylator limb itself: PMID 12097302, dietary curcumin INHIBITED cyclophosphamide-induced tumour regression IN VIVO.** Not a reduced dose reaching the tumour — **the damage response blunted at the target.** And the PK half moved **both ways**: the class widened to **seven human PK studies**, while transfer to **this** backbone narrowed to **~0.10 or below**, because an input-side mechanism cannot lower an injected drug's exposure. **See §1's amendment; the ranking is unchanged** |
+| `CCND2`/`CCNE1` above the Ewing maximum is V1's cell-cycle rationale | **The ELEVATION replicated in 14 primary tumours from 14 patients with complete separation — and the same night DEMOTED what it means: `CCND2` falls in 4 of 4 contrasts on a second, independent knockdown provider, so it is a DOWNSTREAM, FUSION-DRIVEN READ-OUT, not an independent throttle.** A marker, not a route, and **driver-contingent** |
+| **nothing** about `UBE3A` | **Tested the morning it published and absent from every resource this lane can reach** — not branch-enriched, **lower** in primary models, unmoved by knockdown in both providers, **0 of 27** in Ewing CRISPR where `BRD4` is −0.9514 in 27/27. ⚠ **This does NOT refute PMID 43246215**, whose mechanism is protein–protein and invisible to a transcript matrix; `n_both` on the CIC branch is **0** |
+
+⚠ **One row was HELD BACK deliberately and the reasoning is in the register: `L-V1-CDK-BRANCHDIFF` reached
+three nights and is NOT promoted to `OWNER-READY`**, because the third night's **comparator and assay
+changed together** — the same four-way confound night 17 used to refuse a *negative* replication, and
+applying it to one sign and not the other is the asymmetry ADR-0029 exists to prevent.
+
 ---
 
 ## 0. The question, and why nobody has answered it
@@ -199,6 +212,34 @@ project's screening checklist had **no axis for it at all** until night 16.
 against this phenotype sits inside V1, not inside V2.** That is a reason to rank V1 below the vectors
 that carry no such hazard, independent of whether V1 is on the immunotherapy path at all — which it is
 not.
+
+> ### ⚠⚠ AMENDMENT, night 18 (2026-12-29): this section UNDERSTATES the hazard, and the understatement is in one word
+>
+> Everything above describes a **PHARMACOKINETIC** hazard — a compound lowering a backbone agent's
+> **exposure**. **There is now a PHARMACODYNAMIC one on the alkylator limb itself, and it is direct and
+> in vivo: PMID 12097302 — dietary curcumin INHIBITED cyclophosphamide-induced tumour regression in an
+> animal**, and blocked mechlorethamine and doxorubicin apoptosis in vitro. **That is not a reduced dose
+> reaching the tumour; it is the damage response itself being blunted at the target**, on the limb that
+> produced over 95% necrosis and a complete radiographic response in this phenotype. Logged as
+> `L-V1-CURCUMIN-ALKYLATOR-BLUNT`, **0.70** that the observation is real (`[VERIFY]`, abstract level) and
+> **0.25** that it transfers at achievable exposure — the ~1 µM effect concentration is **~26–150× above
+> best-formulation free curcumin** and **≥ ~500× above typical** (PMID 40487425). ⚠ **NOT REPLICATED in
+> either direction since 2002, established this session rather than assumed; not in Ewing or CIC-DUX4;
+> and the deciding variable — the tumour's NRF2/ALDH state — is UNMEASURED.**
+>
+> ⚠ **And the PK half moved in BOTH directions the same night.** The exposure-lowering class **widened to
+> seven human PK studies** (a review reporting 72% of analyses with decreased exposure), so the direction
+> is firmer than the 0.90 above; **but the transfer to THIS backbone is bounded FURTHER, from 0.20 to
+> ~0.10 or below**, by the same mechanism that makes it real — half-life is unchanged in nearly every
+> study, so the effect is **reduced input**, and **an input-side mechanism cannot lower the exposure of an
+> injected drug.** Both transporter routes that do exist for IV agents run the **other** way: inhibiting
+> hepatic OATP uptake of doxorubicin points to **higher** plasma exposure, and inhibiting hOCT2 renal
+> uptake of ifosfamide (PMID 21077648) points to **lower toxicity**. **The gap between 0.90 and ~0.10 is
+> the finding, and both halves must be quoted together.**
+>
+> **Net effect on the ranking: none — V1 stays third.** The conclusion this section draws is unchanged
+> and if anything better supported; what changes is that **the hazard is now of two kinds and the
+> pharmacodynamic one is the harder of the two to bound.**
 
 ---
 
