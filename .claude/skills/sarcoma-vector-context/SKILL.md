@@ -79,7 +79,7 @@ Reverse the translocation · eliminate fusion protein · substitute for a clinic
 |---|---|---|
 | Vitamin C | Radical scavenging; cofactor for collagen and α-KG-dependent dioxygenases | Mechanistic (dietary); high-dose IV is clinical, not dietary |
 | Vitamin E (mixed tocopherols) | Lipid-phase radical scavenging | Mechanistic |
-| NAC | Glutathione precursor | Preclinical-Cell; **Sayin 2014: NAC accelerated metastasis in mouse melanoma — flag as ambiguous** |
+| NAC | Glutathione precursor | Preclinical-Animal; **⚠ ATTRIBUTION CORRECTED 2026-12-27 (night 16), both PMIDs read live — this row conflated TWO papers.** The **melanoma-METASTASIS** result is **Le Gal 2015, *Sci Transl Med*, PMID 26446958**. **Sayin 2014 is PMID 24477002 and is LUNG CANCER PROGRESSION** (*"Antioxidants accelerate lung cancer progression in mice"*) — **not melanoma and not metastasis**. Both are real and both counter-flag NAC; **cite the one whose endpoint you mean** — flag as ambiguous |
 | Dietary polyphenols broadly | Multi-target antioxidant + signaling | Dietary-Observational |
 
 ### B. Improve DNA repair fidelity

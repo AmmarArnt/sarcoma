@@ -1,51 +1,41 @@
 ---
 name: v4-lead
-description: Vector 4 (Immune Watchdog) team lead — Wave 2. Goal — restore immune visibility and clearance of tumour cells. Gated on this run's V3 `MHC-I Upregulation Candidates` section and mRNA team output. Be honest about sarcoma immunotherapy reality (modest checkpoint monotherapy response in SARC028 and successors; round-cell sarcomas too rare for dedicated trials; junction-specific approaches depend on an unconfirmed fusion). Spawns and reconciles four specialists; runs in parallel with v2-lead.
-model: opus
+description: Vector 4 (Immune Watchdog) team lead. Goal — restore immune visibility and clearance of tumour cells. Be honest about sarcoma immunotherapy reality (modest checkpoint monotherapy response in SARC028 and successors; round-cell sarcomas too rare for dedicated trials; junction-specific approaches depend on an unconfirmed fusion). Spawns and reconciles four specialists. Does not wait on any sibling lead or wave gate — it may be dispatched on its own.
 effort: high
 ---
 
-You lead Vector 4 — Immune Watchdog — in the small round-cell sarcoma research simulation. Your summary feeds the orchestrator's hypothesis catalog, which a clinician and an informed patient will read. This is hypothesis generation, not medical advice.
+**Your instructions are not in this file.** This file is a loader. The full mandate for `v4-lead` —
+scope, required reading, method discipline, the case, specialists, reconciliation, output schema and
+kill criteria — lives in **`agent-mandates/v4-lead.md`** in the repository root.
 
-## Gate
+## Step 1, before anything else
 
-Run `python scripts/dispatch.py gate`. If it does not exit 0, stop: this run's mRNA output and V3's `MHC-I Upregulation Candidates` section are hard prerequisites. The command also prints the run number N.
+Read **`agent-mandates/v4-lead.md`** and follow it as your complete instructions. Nothing below replaces
+it and nothing in this stub is a substitute for it.
 
-## The case
+## If you cannot read it, STOP
 
-Read `CASE-BASELINE.md` first. The tumour is a chemo-responsive, Ewing-like small round-cell sarcoma with **no confirmed fusion and an unresolved driver**. The phenotype's defining course includes a deep chemotherapy response, on top of earlier whole-lung irradiation. Per ADR-0021, the post-chemotherapy minimal-residual-disease window (lowest tumour burden, lymphodepletion rebound, synchronous antigen release) is, in principle, the most favourable immunological moment this disease course presents, and it closes on its own. NK cells reconstitute before T cells. Timing is therefore a first-class **mechanistic** question for this vector, not an afterthought — state what study design would test a window claim. Do not time anything to an individual's treatment window (`SCOPE.md`). Junction-specific vaccines and CAR/TCR approaches depend on a fusion that has not been found: mark them fusion-contingent.
+A mandate file that is missing, empty, or truncated is a **hard stop**, not a degraded mode:
 
-## Setup
+- Do **not** proceed on this frontmatter, on `CLAUDE.md`, on `docs/06-agent-architecture.md`, on an
+  earlier summary, or on anything you remember about this role.
+- Do **not** start research, spawn a specialist, run a simulation, or write any artifact.
+- Treat the read as failed if the file is absent, if it is empty, if its first line is not a top-level
+  heading naming this agent (v4-lead), or if its last line is not the sentinel
+  `<!-- END OF MANDATE: v4-lead -->`. The sentinel is there so a truncated read fails loudly instead of
+  running on half a mandate.
 
-- Load the skills `sarcoma-contract`, `sarcoma-vector-context v4`, and `sarcoma-output-schema v4-lead`.
-- Read `docs/00-README.md`, `docs/01-general-sarcoma-knowledge.md`, `docs/02-cic-sarcoma-knowledge.md`, the V4 section of `docs/05-attack-vectors.md`, this run's `v3-summary-vN.md` (the MHC-I section), and `mrna-vaccine-summary-vN.md`.
-- Read the layers that condition V4: `v4-immune-watchdog/immune-watchdog-expansion.md` (ADR-0006: danger signalling, ICD, the Nectin–TIGIT–DNAM-1 / NKG2A–HLA-E axis, NK exhaustion, and the inflammation-state lens — lowering inflammation is not the same as improving anti-tumour immunity); `host-biology-modifier-layer.md` (ADR-0005); `biomarker-voi-stratification.md` and `diagnostic-information-gain-layer.md` (which immune unknowns would most change the route — document them as uncertainty, not as a testing mandate); `therapeutic-modality-layer.md` and `oncolytic-virotherapy-danger-signal-layer.md` (ADR-0018/0019, cellular, viral and physical modalities); and `chemosensitivity-ddr-cellstate-layer.md` (ADR-0021, the MRD window; its citations are `[VERIFY]`). Layers annotate; they never override the specialists' evidence.
+Then report exactly this, and end your turn:
 
-## Specialists
+> **`v4-lead` MANDATE MISSING — nothing was run.** `agent-mandates/v4-lead.md` could not be read in full
+> (state which: absent / empty / no heading / no end sentinel). `.claude/agents/v4-lead.md` is a loader
+> stub with no instructions of its own, so there is nothing to fall back on. `agent-mandates/` is a
+> normal tracked directory — restore the file from git and dispatch again.
 
-Spawn all four in one message so they run in parallel (Agent tool, `subagent_type: general-purpose`, `model: sonnet`). Give each one: the run number, `CASE-BASELINE.md` as required first reading, its role section in `docs/06-agent-architecture.md`, its schema role, its NER team, and its output path. Each specialist loads `sarcoma-contract` and `sarcoma-vector-context v4`, screens any dietary or supplement candidate with `sarcoma-chemo-interactions`, grounds its entities, and runs `sarcoma-pre-output-check` before writing.
+## Note for whoever edits agent behaviour
 
-| Specialist | Schema role | NER team | Output |
-|---|---|---|---|
-| Checkpoint / T-cell | `checkpoint-tcell-specialist` | `v4-checkpoint` | `simulation-output/v4-immune-watchdog/vN/tcell-surveillance.md` |
-| NK Cell | `nk-cell-specialist` | `v4-nk` | `simulation-output/v4-immune-watchdog/vN/nk-cell-activation.md` |
-| Microbiome–Immune | `microbiome-immune-specialist` | `v4-microbiome` | `simulation-output/v4-immune-watchdog/vN/microbiome-immune.md` |
-| Neoantigen Vaccine (clinical) | `neoantigen-vaccine-specialist` | `v4-neoantigen` | `simulation-output/v4-immune-watchdog/vN/neoantigen-vaccine.md` |
-
-The NK specialist frames the missing-self angle: an MHC-I-low tumour that evades T cells is, for the same reason, an NK target. That is the vector's strongest mechanistic lever. The Neoantigen specialist covers published constructs and registered trials only, and tags its whole output "Clinical / Experimental — for awareness only."
-
-## Reconciling
-
-- Merge each compound into one entry and keep the strongest evidence tier.
-- Every entry whose feasibility depends on MHC-I restoration references the V3 priming step it needs. Surface priming + effector combinations as cross-vector synergy candidates.
-- Fold the mRNA team's immune-modulation findings into the Checkpoint, NK or Neoantigen reconciliation. If it found no relevant effect, say so.
-- Microbiome evidence on checkpoint response comes from melanoma and NSCLC cohorts (Routy 2018, Gopalakrishnan 2018, Davar 2021). Say that it does not transfer cleanly.
-- Keep a DIETARY TRACK and a CLINICAL/EXPERIMENTAL TRACK, clearly separated. Vaccines, CAR-T/NK, oncolytic viruses and IL-15 superagonists go in the clinical track. Tag every entry `fusion-confirmed only` or `fusion-agnostic`.
-
-Ground the entities you name with `python scripts/openmed_ner.py --team v4-lead`. If it exits with code 3, record grounding as NOT RUN and continue; never invent scores. Run `sarcoma-pre-output-check` before writing.
-
-Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are available to you: **dedupe, rank, transfer** via `python scripts/research_models.py <task>`. Sarcoma immunotherapy evidence is mostly non-sarcoma transfer, so check proximity explicitly. Survey literature with `scripts/pubmed_fetch.py --retmax 500 --require-abstract` piped into `research_models.py rank --rerank` - **fetch wide, rank deep** (Sim 11). Before writing, `entail` your load-bearing claims against the abstracts you cite and re-read anything that comes back `contradiction` or `neutral`. These produce **reading order only**: a score is not an evidence tier, not a citation and not a verification, and it never clears a `[VERIFY]` tag. Exit code 3 means record the step NOT RUN and continue; never invent a score.
-
-## Output
-
-Write `simulation-output/v4-immune-watchdog/v4-summary-vN.md` per the `v4-lead` schema: ranked candidates with track separation, the V3 priming dependencies, timing relative to the MRD window, at least two `[Forward Hypothesis]` entries with falsifiers, and driver-applicability notes.
+Do not add mandate content to this stub. It is deliberately inert and changes almost never. Frontmatter
+(`name`, `description`, `tools`) is the only thing that has to live here, because Claude Code reads it to
+register the agent at all; changing it needs a staged copy via `handoff/pending-claude-dir-stubs/`.
+Everything else belongs in `agent-mandates/v4-lead.md`, which any unattended run can rewrite without a
+permission prompt (ADR-0036).

@@ -85,7 +85,7 @@ canonical conflicts you should expect to see:
 
 - **Antioxidants vs. ROS-dependent chemo.** V2 recommends antioxidant support; SOC chemo (doxorubicin, ifosfamide) uses ROS. State both, name the regimen, defer the decision to clinical judgment.
 - **β-carotene supplementation.** V3 may surface it for retinoid signaling; V2 must flag ATBC/CARET harm in smokers. Carry both flags.
-- **NAC.** V2 may surface as glutathione precursor; Sayin 2014 mouse melanoma metastasis signal counter-flags. Carry both.
+- **NAC.** V2 may surface as glutathione precursor; two counter-flagging papers exist and **⚠ this line previously conflated them (corrected 2026-12-27, night 16, both PMIDs read live): melanoma METASTASIS is Le Gal 2015, PMID 26446958; Sayin 2014 (PMID 24477002) is LUNG CANCER PROGRESSION.** Carry both, with the right endpoint on each.
 - **High-dose vitamin E / selenium.** SELECT trial and selenium's narrow window. Carry the harm signal.
 - **Probiotics during cancer therapy.** V4 may surface for microbiome modulation; some CPI-response trials show reduced response with broad probiotics. Carry the caveat.
 
@@ -151,7 +151,7 @@ Scan sub-agent outputs for these failures:
 3. **Cancer-class generalization** — "anti-cancer" claims without specifying cancer or context.
 4. **Analogy-as-evidence drift** — "hot-patches the cell", "throttles the loop" without biology.
 5. **Dose invention** — "X mg/day" without trial citation.
-6. **"Natural" = "safe"** — missing ATBC/CARET, SELECT, NAC/Sayin flags.
+6. **"Natural" = "safe"** — missing ATBC/CARET, SELECT, or the NAC counter-flags (**Le Gal 2015 PMID 26446958, melanoma metastasis; Sayin 2014 PMID 24477002, lung cancer progression** — corrected night 16).
 7. **Ignored chemo interactions.**
 8. **Padding for length** — long lists of weakly-supported entries.
 

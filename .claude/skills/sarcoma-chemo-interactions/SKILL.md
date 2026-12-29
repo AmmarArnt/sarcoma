@@ -61,6 +61,31 @@ Garlic, ginkgo, high-dose fish oil, vitamin E, curcumin — relevant when chemo 
 
 Ifosfamide is nephrotoxic; doxorubicin is cardiotoxic. Concurrent supplements with renal or hepatic load (e.g., high-dose NSAID-like polyphenols) compound the burden.
 
+### 9. ⚠ Exposure-LOWERING: intestinal uptake-transporter inhibition and direct chemical reactivity
+
+**ADDED 2026-12-27 (night 16). Classes 1–8 above screen in ONE direction only — whether a candidate
+*raises* drug exposure by inhibiting CYP3A4 or P-gp. There was no axis for the opposite sign, and both
+the V1 and the V2 lane found the gap independently on the same night.**
+
+Screen every candidate for these two as well:
+
+- **Intestinal uptake-transporter (OATP1A2 / OATP2B1) inhibition.** A polyphenol that inhibits influx at
+  the enterocyte **reduces** oral drug absorption. The anchor read live that night: **green tea extract
+  halved pazopanib exposure in humans — AUC₀₋t GMR 0.53 (90% CI 0.41–0.68), Cmax 0.44 — PMID 43009441**,
+  *Clin Pharmacol Ther* 2026, with four further human PK studies found by the V2 lane. **Every
+  interaction model in this repository had assumed polyphenols raise exposure.**
+- **Direct chemical reactivity** between a candidate and the agent itself (chelation, redox adduct
+  formation, binding in the gut lumen) — a physicochemical interaction, not a metabolic one, and
+  therefore invisible to a CYP/P-gp screen.
+
+**The declared bound, which travels with the class and must be stated whenever it is cited:** the
+mechanism may be **absorption-specific** (t½ ratio 1.12, close to unity, points at reduced absorption
+rather than induced clearance), and **four of the five VDC/IE backbone agents are given IV**, where an
+absorption mechanism cannot reach them. **But do not write "IV only, therefore irrelevant" — oral
+etoposide IS used in relapsed Ewing sarcoma (PMID 39713774)**, which the V2 lane reported against its own
+hypothesis. **Confidence: 0.85 that the exposure-lowering class is real; 0.20 that it transfers to the IV
+backbone.** Register rows: `L-V1-POLYPHENOL-EXPOSURE-DROP`, `L-V2-INTERACTION-AXIS-GAP`.
+
 ## Output Format for Each Screened Compound
 
 When a vector lead or sub-agent reports a compound in the dietary/supplement track, the screening line should read:
