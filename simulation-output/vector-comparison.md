@@ -23,6 +23,45 @@ confidence**; this one is ordered by **contribution to a single stated goal.**
 
 ---
 
+## ⚠ CURRENCY NOTE — night 18 (2026-12-29). Read this before any section below
+
+This document was written on 2026-12-27 against `main` at `03492c6`. **Two nights of results have landed
+since, and both of them went AGAINST this document's V4 sections.** The affected passages are **annotated
+in place** rather than rewritten — §4's ligand and `CD276` paragraphs, §4's coverage table, §7.4's antigen
+choice, and §9 item 7 — and the original wording is preserved in each so a reader who quoted it can find
+it.
+
+**What changed, in one block:**
+
+| This document says | What now holds |
+|---|---|
+| the activating-ligand panel is **4 of 7 higher** on the CIC branch (Sim 43, lines) | **PRESENCE replicated in 14 primary tumours from 14 patients and is now a 2-night finding (0.85). ENRICHMENT did not: 1 of 6, `ULBP3` +1.96 → −0.0179, and `PVR` REVERSED with complete separation downward.** ⚠ **Four things changed at once — write "not replicated against a DIFFERENT comparator", never "refuted in tissue"** |
+| **`CD276`** is branch-enriched with complete separation and is *"the only new druggable surface target this lane has produced"* | **DEMOTED to direction only** — Δ +0.3165, p = 0.11, **not above the comparator maximum**, which is the form the claim took |
+| §7.4: the V4-internal pairing *"should be rebuilt on"* `CD276` | ⚠⚠ **V4 HAS NO VALIDATED REPLACEMENT ANTIGEN.** The substitute search ran on night 18 and **failed**: `VTCN1`/B7-H4 is below the expressed bar in **24/24 Ewing and 3/3 CIC lines** (round-cell sarcoma generally, not a branch property); `ICOSLG` clears the comparator maximum by **0.0066 log₂ — a tie — with an unresolved sign**; `NCR3LG1`/B7-H6 reads **lower** on the CIC branch, cutting **against** missing-self |
+| V4 ranks first on the strength of a new surface target | **V4 still ranks first — for a CHANGED REASON.** Not because it has a target (**tonight it has none**), but because it is the only vector whose central premise was **tested in 14 primary tumours from 14 patients and survived**, and the only one that can now **explain its own clinical failures mechanistically**: `CD274`/PD-L1 is at array background on this branch with complete separation downward, and because `CD274` is an **ISG**, low PD-L1 + low class I + low `PSMB9` + low `TAP1` is **one IFN-axis deficit, not four facts** |
+| the `NLRC5` → `HLA-B` relationship reads as a causal chain under tissue co-suppression | **DEMOTED to a correlation inside a tumour-type contrast.** `HLA-B` in `IB120` is 10.3010 and the CIC-DUX4 tumour median is 10.3265 — **the line is already at the branch level and driver removal leaves it there**, while `TAP1`, `NLRC5`, `IRF1`, `CD274` and `ULBP2` all move. **A hard ceiling is EXCLUDED by measurement** (the `HLA-B` probeset reaches 13.6676 in the same series; night 17's 14.6250 was the whole-array maximum over all probesets, the wrong quantity) — **COMPRESSION is not excluded** |
+
+⚠ **And the one that cuts across the whole document: a transactivator lever on this branch moves the
+activating/inhibitory ratio the RIGHT way for NK (`ULBP2` +1.1518) and the WRONG way for T cells
+(`HLA-B` +0.0379, `HLA-E` +0.2648). The V3 → V4 bridge fails for the route it was built for and
+incidentally favours the route the architecture did not intend it for** — which is **consistent with
+`CONFLICT-1`, not independent of it.**
+
+**And V1's sections changed too, in the same night and in both directions:**
+
+| This document says | What now holds |
+|---|---|
+| §1's alkylator hazard is **pharmacokinetic** — a compound lowering backbone **exposure**, priced at 0.20 transfer | ⚠⚠ **There is now a PHARMACODYNAMIC hazard on the alkylator limb itself: PMID 12097302, dietary curcumin INHIBITED cyclophosphamide-induced tumour regression IN VIVO.** Not a reduced dose reaching the tumour — **the damage response blunted at the target.** And the PK half moved **both ways**: the class widened to **seven human PK studies**, while transfer to **this** backbone narrowed to **~0.10 or below**, because an input-side mechanism cannot lower an injected drug's exposure. **See §1's amendment; the ranking is unchanged** |
+| `CCND2`/`CCNE1` above the Ewing maximum is V1's cell-cycle rationale | **The ELEVATION replicated in 14 primary tumours from 14 patients with complete separation — and the same night DEMOTED what it means: `CCND2` falls in 4 of 4 contrasts on a second, independent knockdown provider, so it is a DOWNSTREAM, FUSION-DRIVEN READ-OUT, not an independent throttle.** A marker, not a route, and **driver-contingent** |
+| **nothing** about `UBE3A` | **Tested the morning it published and absent from every resource this lane can reach** — not branch-enriched, **lower** in primary models, unmoved by knockdown in both providers, **0 of 27** in Ewing CRISPR where `BRD4` is −0.9514 in 27/27. ⚠ **This does NOT refute PMID 43246215**, whose mechanism is protein–protein and invisible to a transcript matrix; `n_both` on the CIC branch is **0** |
+
+⚠ **One row was HELD BACK deliberately and the reasoning is in the register: `L-V1-CDK-BRANCHDIFF` reached
+three nights and is NOT promoted to `OWNER-READY`**, because the third night's **comparator and assay
+changed together** — the same four-way confound night 17 used to refuse a *negative* replication, and
+applying it to one sign and not the other is the asymmetry ADR-0029 exists to prevent.
+
+---
+
 ## 0. The question, and why nobody has answered it
 
 The goal, in the plainest statement of it the project has:
@@ -173,6 +212,34 @@ project's screening checklist had **no axis for it at all** until night 16.
 against this phenotype sits inside V1, not inside V2.** That is a reason to rank V1 below the vectors
 that carry no such hazard, independent of whether V1 is on the immunotherapy path at all — which it is
 not.
+
+> ### ⚠⚠ AMENDMENT, night 18 (2026-12-29): this section UNDERSTATES the hazard, and the understatement is in one word
+>
+> Everything above describes a **PHARMACOKINETIC** hazard — a compound lowering a backbone agent's
+> **exposure**. **There is now a PHARMACODYNAMIC one on the alkylator limb itself, and it is direct and
+> in vivo: PMID 12097302 — dietary curcumin INHIBITED cyclophosphamide-induced tumour regression in an
+> animal**, and blocked mechlorethamine and doxorubicin apoptosis in vitro. **That is not a reduced dose
+> reaching the tumour; it is the damage response itself being blunted at the target**, on the limb that
+> produced over 95% necrosis and a complete radiographic response in this phenotype. Logged as
+> `L-V1-CURCUMIN-ALKYLATOR-BLUNT`, **0.70** that the observation is real (`[VERIFY]`, abstract level) and
+> **0.25** that it transfers at achievable exposure — the ~1 µM effect concentration is **~26–150× above
+> best-formulation free curcumin** and **≥ ~500× above typical** (PMID 40487425). ⚠ **NOT REPLICATED in
+> either direction since 2002, established this session rather than assumed; not in Ewing or CIC-DUX4;
+> and the deciding variable — the tumour's NRF2/ALDH state — is UNMEASURED.**
+>
+> ⚠ **And the PK half moved in BOTH directions the same night.** The exposure-lowering class **widened to
+> seven human PK studies** (a review reporting 72% of analyses with decreased exposure), so the direction
+> is firmer than the 0.90 above; **but the transfer to THIS backbone is bounded FURTHER, from 0.20 to
+> ~0.10 or below**, by the same mechanism that makes it real — half-life is unchanged in nearly every
+> study, so the effect is **reduced input**, and **an input-side mechanism cannot lower the exposure of an
+> injected drug.** Both transporter routes that do exist for IV agents run the **other** way: inhibiting
+> hepatic OATP uptake of doxorubicin points to **higher** plasma exposure, and inhibiting hOCT2 renal
+> uptake of ifosfamide (PMID 21077648) points to **lower toxicity**. **The gap between 0.90 and ~0.10 is
+> the finding, and both halves must be quoted together.**
+>
+> **Net effect on the ranking: none — V1 stays third.** The conclusion this section draws is unchanged
+> and if anything better supported; what changes is that **the hazard is now of two kinds and the
+> pharmacodynamic one is the harder of the two to bound.**
 
 ---
 
@@ -460,12 +527,36 @@ round-cell lines tracks **NKG2D + DNAM-1 ligand density** and is merely *thresho
 > **MHC-independent**, **fusion-agnostic**, ADC- and CAR-addressable, and survives dropping the contested
 > line. **It is the only new druggable surface target this lane has produced.**
 >
+> ⚠⚠ **WITHDRAWN IN PLACE (night 18, 2026-12-29; the wording above is preserved so a reader who quoted
+> it can find it). The complete-separation form of this claim DOES NOT REPLICATE in primary tissue.**
+> Sim 44 (night 17; **14 CIC-DUX4 primary tumour biopsies, 14 patients**, GSE60740 / GPL17811) gives
+> `CD276` **Δ +0.3165, p = 0.11, NOT above the comparator maximum** — and *above the comparator maximum*
+> is the form this claim took. **Direction only.** Night 17's handoff required this paragraph to be
+> re-read with that attached; the annotation was not made that night and is made now.
+> ⚠ **Two further qualifications, both mandatory wherever this is cited.** (1) **The comparator, the
+> platform and the material changed at the same time** (3 CIC lines vs 24 **Ewing** lines → 14 CIC
+> tumours vs 7 **EWSR1-NFATc2** tumours, array) — **four simultaneous changes**, so this reads
+> *"not replicated against a DIFFERENT comparator"*, **never** *"refuted in tissue."* (2) ADR-0033:
+> *"survives dropping the contested line"* above is really **"survives reducing to a single patient"**,
+> because the branch is **3 lines but 2 patients** and the third line is the contested `TE441T` — and
+> Sim 45 (night 18) confirms that the shared-patient pair sits **inside the expression matrix** the
+> claim was computed against, not merely inside the label table.
+>
 > **And three Ewing-derived routes are removed from this branch**, all specificity-clean: **`STEAP1`
 > Δ −7.38** (Ewing median 7.4933, **0/24** Ewing lines below the bar; CIC **0.4330 / 0.1110 / 0.0841**) —
 > the largest clean branch difference the lane has produced, which **ends the STEAP1-CAR route on this
 > branch**; **`IL1RAP` Δ −5.17**, which is the **EWSR1::FLI1-induced control returning exactly the answer
 > the biology predicts** and is therefore evidence the method reads real signal; **`ENPP1` Δ −2.93**,
 > independently reproducing night 9.
+>
+> ⚠ **Night-18 annotation on two of those three.** **`STEAP1`: the route STAYS CLOSED but the KIND of
+> claim closing it changes** — in primary tissue Δ −7.38 → **−0.3102 (p = 0.149)**, near-background in
+> **BOTH** entities (+0.29 / +0.60 above the array floor), so the branch *difference* vanishes while the
+> near-*absence* broadens. **Do not read Sim 44 as re-opening the STEAP1-CAR route.** **`IL1RAP`
+> REVERSED to +0.8290**, exactly as Sim 44's script pre-declared it might: it is EWSR1::FLI1-induced and
+> the tissue comparator is **NFATc2, not an ETS fusion**, so its Sim 43 role as a positive control
+> **does not transfer** — which means the "evidence the method reads real signal" argument above holds
+> for Sim 43 and must not be carried to Sim 44. **`ENPP1` is unaffected.**
 >
 > ⚠ **What Sim 43 does NOT establish, carried with every citation of it:** it is **transcript, never
 > surface protein and never surface density** — and density is the quantity PMID 18657862 actually
@@ -531,7 +622,7 @@ And the blunt clinical objection: **the nearest checkpoint cohort to this diseas
 | | |
 |---|---|
 | **Nights V4 has been a lane** | **the second-most-examined vector — nights 3, 4, 5, 6, 8, 9, 10, 15**, plus Sim 43 today. |
-| **EXAMINED and supported** | the AND-gate's **necessity** (4 nights, `OWNER-READY`); class-I-low on the D1 branch (2 nights, transcript); **the activating-ligand premise on the CIC branch (1 night, NEW — Sim 43)**; **`CD276` branch-enrichment (1 night, NEW)**. |
+| **EXAMINED and supported** | the AND-gate's **necessity** (4 nights, `OWNER-READY`); class-I-low on the D1 branch (2 nights, transcript); the activating-ligand **PRESENCE** premise on the CIC branch (**2 nights** — Sim 43 lines, Sim 44 primary tissue, **0.85**). ⚠⚠ **UPDATED night 18: two entries in this cell as originally written are now WRONG and are corrected rather than left. (a) The activating-ligand ENRICHMENT half moved to UNSUPPORTED-against-a-different-comparator — Sim 43's 4-of-7-higher became 1 of 6 in tissue, `ULBP3` +1.96 → −0.0179 (p = 0.689), and `PVR` REVERSED with complete separation downward (δ = −1.000, p = 1.7 × 10⁻⁵). (b) `CD276` branch-enrichment is DEMOTED to direction-only (Δ +0.3165, p = 0.11, not above the comparator maximum).** Both carry the four-simultaneous-changes caveat: *"not replicated against a DIFFERENT comparator"*, never *"refuted in tissue."* |
 | **EXAMINED and UNSUPPORTED — killed** | **`L-W1-K3-suff`** (sufficiency) — killed **twice** (n4, n5). **`L-W1-K3-notgate`** HLA-E half — killed n5, **pre-registered**. **`L-W1-A`** — killed n3. **CLIN-9's framing** — demoted and flagged mis-specified. **STEAP1 / IL1RAP / ENPP1 as routes on this branch — newly killed by Sim 43.** |
 | **UNEXAMINED** | **whether any immune effector engages this tumour at all (K1).** Also: **`L-V4-GDT-GD2` is UNOWNED by any specialist** — no agent in `.claude/agents/` has the γδ-T arm in scope, which is a coverage gap in the *team structure*, not in the evidence. |
 | **BLOCKED, not zero** | surface pMHC-I and the immunopeptidome (`NOT RUN`, not runnable in silico); NK cytotoxicity against any CIC-DUX4 line (**no such assay exists in any source read**); every dependency question on this branch (`n = 0` CRISPR). |
@@ -733,7 +824,23 @@ or allogeneic-NK effector leg** — antibody supplies targeting, IL-15 supplies 
 to prefer post-downgrade. **Sim 43 changes which antigen it should be built on:** GD2 is now **unresolved
 in both directions** (`K-43-E1` fired on `ST8SIA1`; GD2 is a glycolipid and was not measured), while
 **`CD276`/B7-H3 is branch-enriched with complete separation above the Ewing maximum**, MHC-independent,
-fusion-agnostic, and modality-rich. ⚠ **Counterweight, which must be read with it: `CLIN-5` already
+fusion-agnostic, and modality-rich. ⚠⚠ **WITHDRAWN IN PLACE (night 18): the complete-separation form
+does not replicate in primary tissue (Sim 44: Δ +0.3165, p = 0.11, not above the comparator maximum).
+See §4's withdrawal note for the full qualification.**
+⚠⚠ **AND THE SUBSTITUTE SEARCH RAN THE SAME NIGHT AND FAILED, so this section now reads: V4 HAS NO
+VALIDATED REPLACEMENT ANTIGEN — not "rebuild it on X".** Sim 46 (night 18) tested `VTCN1`/B7-H4, the
+night's own lead-source candidate: **`K-46-B1` fires on 2 of 3 clauses** — CIC line median **0.0000**
+(`0.1890 / 0.0000 / 0.0000`), tissue Δ **−0.0071, p = 0.913** — and the stronger form of the negative is
+that it is **not a branch difference at all**: `VTCN1` is below the expressed bar in **24/24 Ewing and
+3/3 CIC lines** and within **+0.21** of the array floor in **both** tumour entities. **That describes
+round-cell sarcoma generally** (the night-16 `CDK6` shape), it is **robust to the probe objection** (two
+platforms, two materials, one answer), and it is **concordant with its own lead source**, which calls
+B7-H4 *site-specific*. Two further candidates are **capped and do not fill the slot**: `ICOSLG` clears
+the comparator maximum in both strata **but on tissue by 0.0066 log₂, which is a tie**, and its
+immunological **sign is unresolved** (ICOS is high on Tregs) — it was under **no criterion** and may not
+be promoted after the fact; and `NCR3LG1`/B7-H6 reads **lower** on the CIC branch in lines, **cutting
+against the missing-self argument rather than for it**, with **no probeset on GPL17811** (a coverage gap,
+never a zero). ⚠ **Counterweight, which must be read with it: `CLIN-5` already
 contains a direct negative for the ADCC + NK concept in this family — GD2-CAR-NK FAILED to clear Ewing
 xenografts (PMID 28197367)** — so this is a **re-targeting hypothesis, not a validated pair.**
 
@@ -850,6 +957,10 @@ to ask, and each one is recorded here rather than buried in the prose.
 7. **I named `CD276`/B7-H3 as the antigen the V4-internal pairing should be rebuilt on.** That is my
    inference from one night of Sim 43 data plus the published modality landscape, **not** a catalog
    finding. It is tagged `Preclinical-Cell` / one night throughout and must not be read as more.
+   ⚠⚠ **AND IT DID NOT HOLD. Sim 44 (night 17) demoted `CD276` to Δ +0.3165, p = 0.11, NOT above the
+   comparator maximum — and the one-night tag on this item is exactly what made that an acceptable
+   outcome rather than a retraction of a load-bearing claim.** Recorded night 18 as the worked example
+   of why the tag was worth writing: the self-caveat was correct and the inference was wrong.
 8. **I flagged the `findings-ranking.md` §D mRNA row for correction rather than editing it.** ADR-0025
    says corrections are recorded, not silently applied; and a Tier-1 register row is the maintainer's to
    change. ~~The same applies to `immune-watchdog-expansion.md`'s stale *"recruiting"* for

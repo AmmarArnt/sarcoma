@@ -1,0 +1,39 @@
+CCND2
+CCNE1
+CCND1
+CDK2
+CDK4
+CDK6
+RB1
+CDKN2A
+SKP2
+POLE
+UBE3A
+BRD4
+EP300
+CREBBP
+CDK9
+POLR2B
+RPL13A
+SNRPD1
+ETV4
+ETV5
+DUSP6
+SPRY4
+NLRC5
+HLA-B
+CIC-DUX4 sarcoma
+Ewing sarcoma
+EWSR1-NFATc2 sarcoma
+small round-cell sarcoma
+palbociclib
+triptolide
+Minnelide
+ifosfamide
+cyclophosphamide
+vincristine
+doxorubicin
+etoposide
+curcumin
+piperine
+sulforaphane

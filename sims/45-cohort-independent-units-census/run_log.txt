@@ -1,0 +1,108 @@
+==============================================================================
+Sim 45 — ADR-0033 completion: independent units per cohort per assay
+==============================================================================
+
+--- BRANCH: CIC-DUX4 (DepMap 24Q4 Model.csv OncotreeSubtype, verbatim) ---
+cell          n_rows  n_patients  n_eng  n_nullPID
+LABELLED           3           2      0          0
+EXPRESSION         3           2      0          0
+CRISPR             0           0      0          0
+BOTH               0           0      0          0
+  LABELLED multi-row patients: {'PT-5JIQX7': ['ACH-002795', 'ACH-002796']}
+  EXPRESSION multi-row patients: {'PT-5JIQX7': ['ACH-002795', 'ACH-002796']}
+
+--- BRANCH: Ewing (DepMap 24Q4 Model.csv OncotreeSubtype, verbatim) ---
+cell          n_rows  n_patients  n_eng  n_nullPID
+LABELLED          51          45      4          0
+EXPRESSION        24          23      0          0
+CRISPR            27          26      0          0
+BOTH              17          17      0          0
+  LABELLED multi-row patients: {'PT-IAac7b': ['ACH-000052', 'ACH-001007', 'ACH-001008', 'ACH-001009', 'ACH-001010'], 'PT-wGDMGe': ['ACH-000039', 'ACH-002160'], 'PT-NX1XUV': ['ACH-001029', 'ACH-001034']}
+  LABELLED EngineeredModel rows: ['ACH-001007', 'ACH-001008', 'ACH-001009', 'ACH-001010']
+  EXPRESSION multi-row patients: {'PT-NX1XUV': ['ACH-001029', 'ACH-001034']}
+  CRISPR multi-row patients: {'PT-wGDMGe': ['ACH-000039', 'ACH-002160']}
+
+--- A673 and its PatientID siblings (L-V34-HLAB provenance) ---
+{
+  "a673_modelids": [
+    "ACH-000052"
+  ],
+  "patient_ids": [
+    "PT-IAac7b"
+  ],
+  "sibling_rows": [
+    {
+      "ModelID": "ACH-000052",
+      "CellLineName": "A-673",
+      "EngineeredModel": null,
+      "EngineeredModelDetails": null,
+      "in_expression": true,
+      "in_crispr": true
+    },
+    {
+      "ModelID": "ACH-001007",
+      "CellLineName": "A673STAG2KO16",
+      "EngineeredModel": "genetic knockout",
+      "EngineeredModelDetails": null,
+      "in_expression": false,
+      "in_crispr": false
+    },
+    {
+      "ModelID": "ACH-001008",
+      "CellLineName": "A673STAG2KO45",
+      "EngineeredModel": "genetic knockout",
+      "EngineeredModelDetails": null,
+      "in_expression": false,
+      "in_crispr": false
+    },
+    {
+      "ModelID": "ACH-001009",
+      "CellLineName": "A673STAG2NT14",
+      "EngineeredModel": "genetic knockout",
+      "EngineeredModelDetails": null,
+      "in_expression": false,
+      "in_crispr": false
+    },
+    {
+      "ModelID": "ACH-001010",
+      "CellLineName": "A673STAG2NT23",
+      "EngineeredModel": "genetic knockout",
+      "EngineeredModelDetails": null,
+      "in_expression": false,
+      "in_crispr": false
+    }
+  ]
+}
+
+K-45-A1 FIRES
+
+==============================================================================
+Sim 45 Arm B — cached GEO series inventory
+==============================================================================
+cached series matrices found: 3
+
+sims/19-bcor-ccnb3-shh-premise/data/GSE34800_series_matrix.txt.gz
+  sha256 75df8633692240601358f34e6841934065de3b4ee1d33323bc41133931e98580
+  n_samples(title) 14
+  titles: ['Ewing negative sample EWN985T', 'Ewing negative sample EWN986T', 'Ewing negative sample EWN987T', 'Ewing negative sample EWN991T', 'Ewing negative sample EWN993T', 'Ewing negative sample EWN994T', 'Ewing negative sample EWN995T', 'Ewing negative sample EWN996T', 'Ewing negative sample EWN997T', 'Ewing negative sample EWN330T', 'Ewing positive sample EW999T', 'Ewing positive sample EW1000T', 'Ewing positive sample EW1001T', 'Ewing positive sample EW1003T']
+  source_names: ['Samples from case n°1000', 'Samples from case n°1001', 'Samples from case n°1003', 'Samples from case n°330', 'Samples from case n°985', 'Samples from case n°986', 'Samples from case n°987', 'Samples from case n°991', 'Samples from case n°993', 'Samples from case n°994', 'Samples from case n°995', 'Samples from case n°996', 'Samples from case n°997', 'Samples from case n°999']
+  PERTURBATION vocab hits: []
+  ENTITY vocab hits: ['Ewing negative sample EWN330T', 'Ewing negative sample EWN985T', 'Ewing negative sample EWN986T', 'Ewing negative sample EWN987T', 'Ewing negative sample EWN991T', 'Ewing negative sample EWN993T', 'Ewing negative sample EWN994T', 'Ewing negative sample EWN995T', 'Ewing negative sample EWN996T', 'Ewing negative sample EWN997T', 'Ewing positive sample EW1000T', 'Ewing positive sample EW1001T', 'Ewing positive sample EW1003T', 'Ewing positive sample EW999T']
+
+sims/19-bcor-ccnb3-shh-premise/data/GSE60740_series_matrix.txt.gz
+  sha256 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a
+  n_samples(title) 31
+  titles: ['CIC-DUX4 tumor biopsy, sample OD_089', 'CIC-DUX4 tumor biopsy, sample EWN1069T', 'CIC-DUX4 tumor biopsy, sample EWN1072T', 'CIC-DUX4 tumor biopsy, sample EWN1073T', 'CIC-DUX4 tumor biopsy, sample EWN1074T', 'CIC-DUX4 tumor biopsy, sample EWN1075T', 'CIC-DUX4 tumor biopsy, sample EWN1076T', 'CIC-DUX4 tumor biopsy, sample EWN1077T', 'CIC-DUX4 tumor biopsy, sample EWN1078T', 'CIC-DUX4 tumor biopsy, sample EWN1079T', 'CIC-DUX4 tumor biopsy, sample EWN1081T', 'CIC-DUX4 tumor biopsy, sample EWN1082T', 'CIC-DUX4 tumor biopsy, sample EWN1084T', 'CIC-DUX4 tumor biopsy, sample EWN989T', 'EWSR1-NFATc2 tumor biopsy, sample EW327T', 'EWSR1-NFATc2 tumor biopsy, sample EW331T', 'EWSR1-NFATc2 tumor biopsy, sample EW335T', 'EWSR1-NFATc2 tumor biopsy, sample EW697T', 'EWSR1-NFATc2 tumor biopsy, sample L1231', 'EWSR1-NFATc2 tumor biopsy, sample L1857', 'EWSR1-NFATc2 tumor, sample RUS2', 'hMSC cell line expressing EWSR1-NFATc2 (replicate1)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate2)', 'hMSC cell line transfected with empty vector (replicate1)', 'hMSC cell line transfected with empty vector (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)', 'IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)']
+  source_names: ['CIC-DUX4 tumor biopsy', 'EWSR1-NFATc2 tumor', 'EWSR1-NFATc2 tumor biopsy', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)', 'IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate1)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate2)', 'hMSC cell line transfected with empty vector (replicate1)', 'hMSC cell line transfected with empty vector (replicate2)']
+  PERTURBATION vocab hits: ['IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)', 'hMSC cell line transfected with empty vector (replicate1)', 'hMSC cell line transfected with empty vector (replicate2)']
+  ENTITY vocab hits: ['CIC-DUX4 tumor biopsy', 'CIC-DUX4 tumor biopsy, sample EWN1069T', 'CIC-DUX4 tumor biopsy, sample EWN1072T', 'CIC-DUX4 tumor biopsy, sample EWN1073T', 'CIC-DUX4 tumor biopsy, sample EWN1074T', 'CIC-DUX4 tumor biopsy, sample EWN1075T', 'CIC-DUX4 tumor biopsy, sample EWN1076T', 'CIC-DUX4 tumor biopsy, sample EWN1077T', 'CIC-DUX4 tumor biopsy, sample EWN1078T', 'CIC-DUX4 tumor biopsy, sample EWN1079T', 'CIC-DUX4 tumor biopsy, sample EWN1081T', 'CIC-DUX4 tumor biopsy, sample EWN1082T', 'CIC-DUX4 tumor biopsy, sample EWN1084T', 'CIC-DUX4 tumor biopsy, sample EWN989T', 'CIC-DUX4 tumor biopsy, sample OD_089', 'EWSR1-NFATc2 tumor', 'EWSR1-NFATc2 tumor biopsy', 'EWSR1-NFATc2 tumor biopsy, sample EW327T', 'EWSR1-NFATc2 tumor biopsy, sample EW331T', 'EWSR1-NFATc2 tumor biopsy, sample EW335T', 'EWSR1-NFATc2 tumor biopsy, sample EW697T', 'EWSR1-NFATc2 tumor biopsy, sample L1231', 'EWSR1-NFATc2 tumor biopsy, sample L1857', 'EWSR1-NFATc2 tumor, sample RUS2', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)', 'IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate1)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate2)']
+
+sims/44-primary-tumour-ligand-replication/data/GSE60740_series_matrix.txt.gz
+  sha256 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a
+  n_samples(title) 31
+  titles: ['CIC-DUX4 tumor biopsy, sample OD_089', 'CIC-DUX4 tumor biopsy, sample EWN1069T', 'CIC-DUX4 tumor biopsy, sample EWN1072T', 'CIC-DUX4 tumor biopsy, sample EWN1073T', 'CIC-DUX4 tumor biopsy, sample EWN1074T', 'CIC-DUX4 tumor biopsy, sample EWN1075T', 'CIC-DUX4 tumor biopsy, sample EWN1076T', 'CIC-DUX4 tumor biopsy, sample EWN1077T', 'CIC-DUX4 tumor biopsy, sample EWN1078T', 'CIC-DUX4 tumor biopsy, sample EWN1079T', 'CIC-DUX4 tumor biopsy, sample EWN1081T', 'CIC-DUX4 tumor biopsy, sample EWN1082T', 'CIC-DUX4 tumor biopsy, sample EWN1084T', 'CIC-DUX4 tumor biopsy, sample EWN989T', 'EWSR1-NFATc2 tumor biopsy, sample EW327T', 'EWSR1-NFATc2 tumor biopsy, sample EW331T', 'EWSR1-NFATc2 tumor biopsy, sample EW335T', 'EWSR1-NFATc2 tumor biopsy, sample EW697T', 'EWSR1-NFATc2 tumor biopsy, sample L1231', 'EWSR1-NFATc2 tumor biopsy, sample L1857', 'EWSR1-NFATc2 tumor, sample RUS2', 'hMSC cell line expressing EWSR1-NFATc2 (replicate1)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate2)', 'hMSC cell line transfected with empty vector (replicate1)', 'hMSC cell line transfected with empty vector (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)', 'IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)']
+  source_names: ['CIC-DUX4 tumor biopsy', 'EWSR1-NFATc2 tumor', 'EWSR1-NFATc2 tumor biopsy', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)', 'IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate1)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate2)', 'hMSC cell line transfected with empty vector (replicate1)', 'hMSC cell line transfected with empty vector (replicate2)']
+  PERTURBATION vocab hits: ['IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)', 'hMSC cell line transfected with empty vector (replicate1)', 'hMSC cell line transfected with empty vector (replicate2)']
+  ENTITY vocab hits: ['CIC-DUX4 tumor biopsy', 'CIC-DUX4 tumor biopsy, sample EWN1069T', 'CIC-DUX4 tumor biopsy, sample EWN1072T', 'CIC-DUX4 tumor biopsy, sample EWN1073T', 'CIC-DUX4 tumor biopsy, sample EWN1074T', 'CIC-DUX4 tumor biopsy, sample EWN1075T', 'CIC-DUX4 tumor biopsy, sample EWN1076T', 'CIC-DUX4 tumor biopsy, sample EWN1077T', 'CIC-DUX4 tumor biopsy, sample EWN1078T', 'CIC-DUX4 tumor biopsy, sample EWN1079T', 'CIC-DUX4 tumor biopsy, sample EWN1081T', 'CIC-DUX4 tumor biopsy, sample EWN1082T', 'CIC-DUX4 tumor biopsy, sample EWN1084T', 'CIC-DUX4 tumor biopsy, sample EWN989T', 'CIC-DUX4 tumor biopsy, sample OD_089', 'EWSR1-NFATc2 tumor', 'EWSR1-NFATc2 tumor biopsy', 'EWSR1-NFATc2 tumor biopsy, sample EW327T', 'EWSR1-NFATc2 tumor biopsy, sample EW331T', 'EWSR1-NFATc2 tumor biopsy, sample EW335T', 'EWSR1-NFATc2 tumor biopsy, sample EW697T', 'EWSR1-NFATc2 tumor biopsy, sample L1231', 'EWSR1-NFATc2 tumor biopsy, sample L1857', 'EWSR1-NFATc2 tumor, sample RUS2', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)', 'IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate1)', 'hMSC cell line expressing EWSR1-NFATc2 (replicate2)']
+
+wrote sim45_verdict.json

@@ -1,0 +1,40 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.957	383	396
+disease_detection_superclinical	DISEASE	round cell sarcoma rhabdomyosarcoma
+gastrointestinal stromal tumor osteosarcoma chondrosarcoma chordoma liposarcoma	0.892	403	518
+oncology_detection_superclinical	Gene_or_gene_product	VTCN1 B7	0.898	0	8
+oncology_detection_superclinical	Gene_or_gene_product	H4 CD276 B7	0.865	9	20
+oncology_detection_superclinical	Gene_or_gene_product	H3 CD274 PD-L1 PDCD1LG2 PD-L2 NCR3LG1 B7	0.900	21	61
+oncology_detection_superclinical	Gene_or_gene_product	H6 HHLA2 B7	0.856	62	73
+oncology_detection_superclinical	Gene_or_gene_product	H7 VSIR VISTA	0.834	74	87
+oncology_detection_superclinical	Gene_or_gene_product	CD275
+PVR CD155 NECTIN2 CD112 ULBP2 NKG2D STEAP1	0.885	100	148
+oncology_detection_superclinical	Organism	MICB	0.473	154	158
+oncology_detection_superclinical	Gene_or_gene_product	TIGIT CD96 PVRIG DNAM-1
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 NLRC5	0.891	159	238
+oncology_detection_superclinical	Gene_or_gene_product	NKG2A
+RFX5 RFXAP RFXANK NFYA NFYB	0.865	245	278
+oncology_detection_superclinical	Organism	NFYC	0.173	279	283
+oncology_detection_superclinical	Gene_or_gene_product	CREB1 ATF1
+IFNGR1 IFNGR2 JAK1 JAK2 STAT1 IRF1 interferon gamma
+CIC DUX4 CIC-DUX4 EWSR1 NFATc2 FLI1	0.874	284	382
+oncology_detection_superclinical	Cancer	Ewing sarcoma small round cell sarcoma rhabdomyosarcoma
+gastrointestinal stromal tumor osteosarcoma chondrosarcoma chordoma liposarcoma	0.816	383	518
+oncology_detection_superclinical	Simple_chemical	pembrolizumab atezolizumab dostarlimab lifileucel nivolumab ipilimumab	0.946	519	589
+oncology_detection_superclinical	Cell	natural killer cell cytotoxic T lymphocyte macrophage regulatory T cell tumor-infiltrating lymphocyte	0.755	590	691
+oncology_detection_superclinical	Gene_or_gene_product	interleukin-15 CAR-T CAR-NK GPC3 glypican-3 GD2 ST8SIA1 B4GALNT1	0.876	692	756
+oncology_detection_superclinical	Simple_chemical	vincristine doxorubicin cyclophosphamide ifosfamide etoposide
+LYZ	0.806	757	822
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRA CTSS SPP1 osteopontin	0.746	823	852
+anatomy_detection_electramed	Anatomy	VTCN1 B7-H4 CD276 B7	0.866	0	20
+anatomy_detection_electramed	Anatomy	H3	0.751	21	23
+anatomy_detection_electramed	Anatomy	1 B7-H6 HHLA2 B7-H7	0.714	57	76
+anatomy_detection_electramed	Anatomy	VISTA ICOSLG ICOS CD275
+PVR CD155	0.909	82	115
+anatomy_detection_electramed	Anatomy	2 CD112	0.610	122	129
+anatomy_detection_electramed	Anatomy	2	0.529	134	135
+anatomy_detection_electramed	Anatomy	HLA-B	0.517	189	194
+anatomy_detection_electramed	Anatomy	4 CIC-DUX4 EWSR1 NFATc2 FLI1 Ewing sarcoma small round cell sarcoma rhabdomyosarcoma
+gastrointestinal stromal tumor osteosarcoma chondrosarcoma chordoma liposarcoma	0.804	354	518
+anatomy_detection_electramed	Anatomy	natural killer cell	0.851	590	609
+anatomy_detection_electramed	Anatomy	T lymphocyte macrophage regulatory T cell tumor-infiltrating lymphocyte	0.942	620	691

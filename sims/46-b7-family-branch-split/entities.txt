@@ -1,0 +1,12 @@
+VTCN1 B7-H4 CD276 B7-H3 CD274 PD-L1 PDCD1LG2 PD-L2 NCR3LG1 B7-H6 HHLA2 B7-H7 VSIR VISTA ICOSLG ICOS CD275
+PVR CD155 NECTIN2 CD112 ULBP2 NKG2D STEAP1 MICA MICB TIGIT CD96 PVRIG DNAM-1
+HLA-A HLA-B HLA-C HLA-E B2M TAP1 TAP2 PSMB8 PSMB9 NLRC5 CIITA NKG2A
+RFX5 RFXAP RFXANK NFYA NFYB NFYC CREB1 ATF1
+IFNGR1 IFNGR2 JAK1 JAK2 STAT1 IRF1 interferon gamma
+CIC DUX4 CIC-DUX4 EWSR1 NFATc2 FLI1 Ewing sarcoma small round cell sarcoma rhabdomyosarcoma
+gastrointestinal stromal tumor osteosarcoma chondrosarcoma chordoma liposarcoma
+pembrolizumab atezolizumab dostarlimab lifileucel nivolumab ipilimumab
+natural killer cell cytotoxic T lymphocyte macrophage regulatory T cell tumor-infiltrating lymphocyte
+interleukin-15 CAR-T CAR-NK GPC3 glypican-3 GD2 ST8SIA1 B4GALNT1
+vincristine doxorubicin cyclophosphamide ifosfamide etoposide
+LYZ HLA-DRA CTSS SPP1 osteopontin

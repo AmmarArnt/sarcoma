@@ -1,0 +1,107 @@
+==============================================================================
+Sim 45 ARM B2 — widened cached-resource inventory
+==============================================================================
+cached files under sims/*/data/: 277
+  GEO-derived (GSE*/GPL*):       41
+  NOT title-enumerated (scope):  236  <- declared bound, not an absence
+
+GPL17811  files=['GPL17811_table.txt', 'GPL17811_table.txt']  how=['COLUMN-HEADERS']  n_labels=1
+  no vocabulary hits; sample of labels: ['^PLATFORM = GPL17811']
+
+GPL570  files=['GPL570_table.txt']  how=['COLUMN-HEADERS']  n_labels=1
+  no vocabulary hits; sample of labels: ['^PLATFORM = GPL570']
+
+GSE159377  files=['GSE159377_family.soft.gz', 'GSE159377_gene_exp_with_symbol.xls.gz']  how=['GEO-HEADER', 'SKIPPED-BINARY']  n_labels=17
+  no vocabulary hits; sample of labels: ['GSM4827513', 'GSM4827514', 'GSM4827515', 'GSM4827516', 'GSM4827517', 'GSM4827518', 'cell type: human umbilical vein endothelial cells', 'genotype: wild type']
+
+GSE165032  files=['GSE165032_RAW_Counts.txt.gz']  how=['COLUMN-HEADERS']  n_labels=9
+  ENTITY hits (8): ['CIC-DUX4_sarcoma_1', 'CIC-DUX4_sarcoma_2', 'CIC-DUX4_sarcoma_3', 'CIC-DUX4_sarcoma_4', 'Ewing_sarcoma_1', 'Ewing_sarcoma_2', 'Ewing_sarcoma_3', 'Ewing_sarcoma_4']
+
+GSE165729  files=['GSE165729_Bosnakovski_etal_FPKM_Expression_Values.csv.gz']  how=['COLUMN-HEADERS']  n_labels=11
+  PERTURB hits (3): ['Control Rep1 FPKM', 'Control Rep2 FPKM', 'Control Rep3 FPKM']
+
+GSE176400  files=['GSE176400_filelist.txt', 'GSE176400_samples.json']  how=['COLUMN-HEADERS', 'JSON-TEXT']  n_labels=100
+  no vocabulary hits; sample of labels: ['#Archive/File', 'A673', 'CHLA10', 'CHLA25', 'ERG', 'EW1', 'EW22', 'EW24']
+
+GSE202852  files=['GSE202852_processed_data.tsv.gz', 'GSE202852_family.soft.gz', 'GSE202852_processed_data.tsv.gz']  how=['COLUMN-HEADERS', 'GEO-HEADER']  n_labels=155
+  PERTURB hits (2): ['knock-down (kd): siCT', 'knock-down (kd): siNLRC5']
+
+GSE22064  files=['GSE22064_family.soft.gz']  how=['GEO-HEADER']  n_labels=15
+  PERTURB hits (1): ['Jurkat T cells expressing GFP-pcDNA3.1 vector']
+
+GSE233194  files=['GSE233194_TDM_DESeq2_log2_plus1_normalized_count.csv.gz', 'GSE233194_TDMa_DESeq2_log2_plus1_normalized_count.csv.gz', 'GSE233194_VIVO_DESeq2_log2_plus1_normalized_count.csv.gz', 'GSE233194_family.soft.gz']  how=['COLUMN-HEADERS', 'GEO-HEADER']  n_labels=60
+  no vocabulary hits; sample of labels: ['B16F10-TDM_sgNlrc5_Rep1', 'B16F10-TDM_sgNlrc5_Rep2', 'B16F10-TDM_sgScramble_Rep1', 'B16F10-TDM_sgScramble_Rep2', 'B16F10-TDMa_sgNlrc5_Rep1', 'B16F10-TDMa_sgNlrc5_Rep2', 'B16F10-TDMa_sgScramble_Rep1', 'B16F10-TDMa_sgScramble_Rep2']
+
+GSE245914  files=['GSE245914_RAW.tar']  how=['SKIPPED-BINARY']  n_labels=0
+  no vocabulary hits; sample of labels: []
+
+GSE248040  files=['GSE248040_filelist.txt']  how=['COLUMN-HEADERS']  n_labels=5
+  no vocabulary hits; sample of labels: ['#Archive/File', 'Name', 'Size', 'Time', 'Type']
+
+GSE248116  files=['GSE248116_All_samples_data_counts.tsv.gz', 'GSE248116_family.soft.gz']  how=['COLUMN-HEADERS', 'GEO-HEADER']  n_labels=31
+  ENTITY hits (7): ['L3_CDS1_CIC_DUX4_KDQ_Rep1', 'L3_CDS1_CIC_DUX4_KDS_Rep1', 'L4_CDS2_CIC_DUX4_KDQ_Rep1', 'L4_CDS2_CIC_DUX4_KDS_Rep1', 'cell type: Human CIC-DUX4 sarcoma cell line', 'treatment: siRNAQ against CIC-DUX4', 'treatment: siRNAS against CIC-DUX4']
+
+GSE277083  files=['GSE277083_cell_metadata_blood.txt.gz', 'GSE277083_cell_metadata_primary.txt.gz', 'GSE277083_counts_matrix_blood.txt.gz', 'GSE277083_counts_matrix_primary.txt.gz']  how=['COLUMN-HEADERS']  n_labels=830
+  no vocabulary hits; sample of labels: ['AAACCCAGTTAGCTAC-3', 'AAACCCAGTTCGAACT-3', 'AAACCTGCATAGACTC-12', 'AAACGAAGTACCTGTA-3', 'AAACGAAGTGACTGTT-3', 'AAACGAATCTACGGGC-3', 'AAACGAATCTCATGGA-3', 'AAACGAATCTTTCCGG-3']
+
+GSE279467  files=['GSE279467_gene_counts.txt.gz', 'GSE279467_log2cpm.txt.gz']  how=['COLUMN-HEADERS']  n_labels=6
+  no vocabulary hits; sample of labels: ['ENSG_ID', 'Gene', 'X1_control_1', 'X1_control_2', 'X1_siPOLE_1', 'X1_siPOLE_2']
+
+GSE285015  files=['GSE285015_DESeq2.xlsx', 'GSE285015_isoform_counts.txt.gz']  how=['COLUMN-HEADERS', 'SKIPPED-BINARY']  n_labels=25
+  no vocabulary hits; sample of labels: ['RDES_DMSO_RNA_Rep1', 'RDES_DMSO_RNA_Rep2', 'RDES_DMSO_RNA_Rep3', 'RDES_Ent_RNA_Rep1', 'RDES_Ent_RNA_Rep2', 'RDES_Ent_RNA_Rep3', 'RDES_TE_RNA_Rep1', 'RDES_TE_RNA_Rep2']
+
+GSE291060  files=['GSE291060_salmon.merged.gene_counts.tsv.gz', 'GSE291060_sample_metadata.tsv.gz']  how=['COLUMN-HEADERS']  n_labels=177
+  no vocabulary hits; sample of labels: ['A2.2_14day_0nM_dTAG_0day_washout_rep1', 'A2.2_14day_0nM_dTAG_0day_washout_rep2', 'A2.2_14day_0nM_dTAG_7day_washout_rep1', 'A2.2_14day_0nM_dTAG_7day_washout_rep2', 'A2.2_14day_1.5nM_dTAG_0day_washout_rep1', 'A2.2_14day_1.5nM_dTAG_0day_washout_rep2', 'A2.2_14day_1.5nM_dTAG_7day_washout_rep1', 'A2.2_14day_1.5nM_dTAG_7day_washout_rep2']
+
+GSE291134  files=['GSE291134_macs2_peak_files.tar.gz']  how=['SKIPPED-BINARY']  n_labels=0
+  no vocabulary hits; sample of labels: []
+
+GSE291596  files=['GSE291596_RAW.tar']  how=['SKIPPED-BINARY']  n_labels=0
+  no vocabulary hits; sample of labels: []
+
+GSE295623  files=['GSE295623_family.soft.gz', 'GSE295623_logcpm_May2024.txt.gz']  how=['COLUMN-HEADERS', 'GEO-HEADER']  n_labels=74
+  ENTITY hits (24): ['293T, HA-CIC(ex18)::NUTM1(ex3), replicate 1', '293T, HA-CIC(ex18)::NUTM1(ex3), replicate 2', '293T, HA-CIC(ex18)::NUTM1(ex3), replicate 3', '293T, HA-CIC(ex20)::NUTM1(ex6) E mutant, replicate 1', '293T, HA-CIC(ex20)::NUTM1(ex6) E mutant, replicate 2', '293T, HA-CIC(ex20)::NUTM1(ex6) E mutant, replicate 3', '293T, HA-CIC(ex20)::NUTM1(ex6) dTAD, replicate 1', '293T, HA-CIC(ex20)::NUTM1(ex6) dTAD, replicate 2', '293T, HA-CIC(ex20)::NUTM1(ex6) dTAD, replicate 3', '293T, HA-CIC(ex20)::NUTM1(ex6), replicate 1', '293T, HA-CIC(ex20)::NUTM1(ex6), replicate 2', '293T, HA-CIC(ex20)::NUTM1(ex6), replicate 3'] ...
+  PERTURB hits (4): ['293T, empty vector, replicate 1', '293T, empty vector, replicate 2', '293T, empty vector, replicate 3', 'genetic modification: empty vector transfected']
+
+GSE295624  files=['GSE295624_family.soft.gz', 'GSE295624_logcpm_April2023.txt.gz']  how=['COLUMN-HEADERS', 'GEO-HEADER']  n_labels=34
+  ENTITY hits (8): ['293T, HA-CIC(ex20)::NUTM1(ex6), replicate 1 (April 2023 Dataset)', '293T, HA-CIC(ex20)::NUTM1(ex6), replicate 2 (April 2023 Dataset)', '293T, HA-CIC(ex20)::NUTM1(ex6), replicate 3 (April 2023 Dataset)', '293T, HA-CIC::DUX4, replicate 1 (April 2023 Dataset)', '293T, HA-CIC::DUX4, replicate 2 (April 2023 Dataset)', '293T, HA-CIC::DUX4, replicate 3 (April 2023 Dataset)', 'genetic modification: HA-CIC(ex20)::NUTM1(ex6) overexpression', 'genetic modification: HA-CIC::DUX4 overexpression']
+  PERTURB hits (4): ['293T, empty vector, replicate 1 (April 2023 Dataset)', '293T, empty vector, replicate 2 (April 2023 Dataset)', '293T, empty vector, replicate 3 (April 2023 Dataset)', 'genetic modification: empty vector transfected']
+
+GSE328405  files=['GSE328405_counts.txt.gz']  how=['COLUMN-HEADERS']  n_labels=1
+  no vocabulary hits; sample of labels: ['# Program:featureCounts v2.0.3; Command:"featureCounts" "-T" "8" "-p" "-B" "-C" "-a" "genome/hg38_star150_ensembl/Homo_sapiens.GRCh38.108.gtf" "-o" "counts.txt" "aligned/Kitra-12h-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-12h-R2.Aligned.sortedByCoord.out.bam" "aligned/Kitra-24h-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-24h-R2.Aligned.sortedByCoord.out.bam" "aligned/Kitra-2h-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-2h-R2.Aligned.sortedByCoord.out.bam" "aligned/Kitra-48h-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-48h-R2.Aligned.sortedByCoord.out.bam" "aligned/Kitra-4h-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-4h-R2.Aligned.sortedByCoord.out.bam" "aligned/Kitra-72h-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-72h-R2.Aligned.sortedByCoord.out.bam" "aligned/Kitra-8h-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-8h-R2.Aligned.sortedByCoord.out.bam" "aligned/Kitra-NT-R1.Aligned.sortedByCoord.out.bam" "aligned/Kitra-NT-R2.Aligned.sortedByCoord.out.bam']
+
+GSE34800  files=['GSE34800_series_matrix.txt.gz']  how=['GEO-HEADER']  n_labels=47
+  ENTITY hits (18): ['Ewing negative sample EWN330T', 'Ewing negative sample EWN985T', 'Ewing negative sample EWN986T', 'Ewing negative sample EWN987T', 'Ewing negative sample EWN991T', 'Ewing negative sample EWN993T', 'Ewing negative sample EWN994T', 'Ewing negative sample EWN995T', 'Ewing negative sample EWN996T', 'Ewing negative sample EWN997T', 'Ewing positive sample EW1000T', 'Ewing positive sample EW1001T'] ...
+
+GSE60740  files=['GSE60740_series_matrix.txt.gz', 'GSE60740_series_matrix.txt.gz']  how=['GEO-HEADER']  n_labels=43
+  ENTITY hits (36): ['CIC-DUX4 tumor biopsy', 'CIC-DUX4 tumor biopsy, sample EWN1069T', 'CIC-DUX4 tumor biopsy, sample EWN1072T', 'CIC-DUX4 tumor biopsy, sample EWN1073T', 'CIC-DUX4 tumor biopsy, sample EWN1074T', 'CIC-DUX4 tumor biopsy, sample EWN1075T', 'CIC-DUX4 tumor biopsy, sample EWN1076T', 'CIC-DUX4 tumor biopsy, sample EWN1077T', 'CIC-DUX4 tumor biopsy, sample EWN1078T', 'CIC-DUX4 tumor biopsy, sample EWN1079T', 'CIC-DUX4 tumor biopsy, sample EWN1081T', 'CIC-DUX4 tumor biopsy, sample EWN1082T'] ...
+  PERTURB hits (4): ['IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)', 'hMSC cell line transfected with empty vector (replicate1)', 'hMSC cell line transfected with empty vector (replicate2)']
+
+--- accession mentioned in some sims/*/RESULTS.md? ---
+  GPL17811     YES
+  GPL570       YES
+  GSE159377    YES
+  GSE165032    YES
+  GSE165729    YES
+  GSE176400    YES
+  GSE202852    YES
+  GSE22064     YES
+  GSE233194    YES
+  GSE245914    YES
+  GSE248040    YES
+  GSE248116    YES
+  GSE277083    YES
+  GSE279467    YES
+  GSE285015    YES
+  GSE291060    YES
+  GSE291134    YES
+  GSE291596    YES
+  GSE295623    YES
+  GSE295624    YES
+  GSE328405    YES
+  GSE34800     YES
+  GSE60740     YES
+
+K-45-B2 DOES NOT FIRE
+
+wrote sim45_armb2_verdict.json

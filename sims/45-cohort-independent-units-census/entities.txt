@@ -1,0 +1,15 @@
+CIC-DUX4 sarcoma
+Ewing sarcoma
+rhabdomyosarcoma
+round cell sarcoma
+CIC
+DUX4
+NUTM1
+EWSR1
+NFATc2
+STAG2
+NLRC5
+p300
+A-673
+TE-441-T
+IB120

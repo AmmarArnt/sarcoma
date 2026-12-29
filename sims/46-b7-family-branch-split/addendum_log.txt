@@ -1,0 +1,65 @@
+========================================================================================
+SIM 46 ADDENDUM -- enhanceosome / IFN receiver / saturation measurement
+night 18 (2026-12-29) -- criteria declared in the docstring BEFORE this run
+========================================================================================
+groups: CIC tissue 14 | cmp tissue 7 | IB120 EV 2 | IB120 shRNA 4 | hMSC 4
+DETECTION FLOOR carried from run_sim46.py: 2.1546
+
+========================================================================================
+[K-46-D0] SATURATION -- a MEASUREMENT that replaces an assertion with a number
+The night-17 argument used the maximum of the WHOLE ARRAY over all probesets (14.6250).
+The relevant quantity is the maximum attained BY THAT PROBESET within THIS series.
+========================================================================================
+  HLA-B   probeset    3106_at  IB120-EV 10.3010  MAX for this probeset anywhere in the 31 samples 13.6676 (GSM1486552)  HEADROOM +3.3667 log2
+  HLA-A   probeset    3105_at  IB120-EV  6.9091  MAX for this probeset anywhere in the 31 samples 14.0085 (GSM1486548)  HEADROOM +7.0994 log2
+  B2M     probeset     567_at  IB120-EV 13.5185  MAX for this probeset anywhere in the 31 samples 14.5960 (GSM1486552)  HEADROOM +1.0776 log2
+  NLRC5   probeset   84166_at  IB120-EV  3.6222  MAX for this probeset anywhere in the 31 samples  7.0954 (GSM1486559)  HEADROOM +3.4732 log2
+
+  (for reference, the series-wide maximum over ALL probesets is 15.8604 -- the figure night 17 used)
+
+  >>> K-46-D0 reading, per the rule declared before the number was seen: HARD CEILING EXCLUDED on this probeset; COMPRESSION remains UNEXCLUDED and must be carried in the sentence
+
+========================================================================================
+[K-46-D1] SXY ENHANCEOSOME SUFFICIENCY -- designed to fire
+========================================================================================
+gene       CICmed   cmpmed   dTISSUE  >floor   margin      MWUp  IB120EV  IB120sh      dKD
+RFX5       7.6326   7.9380   -0.3054    True  +5.4780  2.55e-01   8.3752   7.7739  -0.6013
+RFXAP      4.1916   3.1094   +1.0822    True  +2.0370  1.72e-05   3.7637   2.9577  -0.8060
+RFXANK     8.2032   6.8058   +1.3974    True  +6.0486  7.74e-04   7.6906   7.9476  +0.2571
+NFYA       5.0848   4.6028   +0.4820    True  +2.9302  3.09e-02   4.7292   4.4814  -0.2478
+NFYB       7.1385   6.2535   +0.8850    True  +4.9839  7.74e-04   7.2434   7.0491  -0.1943
+NFYC       6.6151   6.2531   +0.3620    True  +4.4605  1.28e-01   6.4825   6.0377  -0.4448
+CREB1      7.0072   7.2543   -0.2472    True  +4.8526  1.59e-02   6.9000   6.4587  -0.4413
+ATF1       6.7942   7.2402   -0.4460    True  +4.6396  5.56e-02   6.8767   7.3773  +0.5006
+
+  >>> K-46-D1 FIRES -- a missing enhanceosome component CANNOT be the explanation
+
+========================================================================================
+[K-46-D2] IFN RECEIVER -- REPORTED, NO CRITERION ATTACHED (declared in advance).
+Transcript abundance of a receptor CANNOT establish that signalling works, and PMID
+37092726's mechanism is protein-interaction-level (DUX4 binds STAT1, reducing bound
+STAT1 and Pol-II at ISG promoters) -- an expression table CANNOT see it.  An
+intact-looking receiver here does NOT refute that paper.
+========================================================================================
+gene       CICmed   cmpmed   dTISSUE   margin      MWUp  IB120EV  IB120sh      dKD
+IFNGR1     9.7823   9.9526   -0.1702  +7.6277  3.22e-01   8.8243   9.5607  +0.7364
+IFNGR2     9.3905  10.3604   -0.9699  +7.2359  3.44e-05   9.8130   9.8687  +0.0556
+JAK1       7.7734   7.5646   +0.2088  +5.6188  2.87e-01   8.5741   8.8504  +0.2764
+JAK2       6.6983   8.2219   -1.5237  +4.5437  3.79e-02   6.8864   6.1620  -0.7244
+STAT1      5.7356   7.2778   -1.5422  +3.5810  1.72e-05   6.4859   7.0295  +0.5436
+IRF1       3.8599   5.9202   -2.0603  +1.7053  5.64e-03   4.2478   6.1088  +1.8610
+
+========================================================================================
+[K-46-D3] CONTROLS -- `CIITA` class-II specificity control + the contested nodes
+========================================================================================
+gene       CICmed   cmpmed   dTISSUE   margin  IB120EV  IB120sh      dKD
+CIITA      2.0094   2.0264   -0.0170  -0.1452   2.0523   2.0463  -0.0060
+NLRC5      3.6728   5.6331   -1.9603  +1.5182   3.6222   6.2272  +2.6050
+HLA-B     10.3265  12.8519   -2.5253  +8.1719  10.3010  10.3389  +0.0379
+HLA-A     10.7479  13.5665   -2.8186  +8.5933   6.9091   7.4731  +0.5640
+B2M       13.2598  14.4280   -1.1682 +11.1052  13.5185  14.0359  +0.5175
+TAP1       5.6843   8.2963   -2.6120  +3.5297   7.2871   8.9041  +1.6170
+PSMB9      2.2605   6.7658   -4.5053  +0.1059   5.7531   6.3698  +0.6167
+
+wrote sim46_addendum_verdict.json, addendum_log.txt
+DONE

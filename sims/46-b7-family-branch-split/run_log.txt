@@ -1,0 +1,239 @@
+========================================================================================
+SIM 46 -- B7-family branch split; night 18 (2026-12-29); V4 lane
+========================================================================================
+
+[K-46-A0] ADEQUACY GATE -- EVALUATED FIRST, BEFORE ANY STATISTIC IT QUALIFIES
+
+--- (i) COVERAGE: GPL17811 probeset resolution, by Entrez gene ID ---
+  VTCN1      Entrez 79679    79679_at       V-set domain containing T cell activation inhibitor 1
+  CD276      Entrez 80381    80381_at       CD276 molecule
+  CD274      Entrez 29126    29126_at       CD274 molecule
+  PDCD1LG2   Entrez 80380    80380_at       programmed cell death 1 ligand 2
+  NCR3LG1    Entrez 374383   NO PROBESET -- COVERAGE GAP, never a zero (ADR-0026)
+  HHLA2      Entrez 11148    11148_at       HERV-H LTR-associating 2
+  VSIR       Entrez 64115    64115_at       chromosome 10 open reading frame 54
+  ICOSLG     Entrez 23308    23308_at       inducible T-cell co-stimulator ligand
+  PVR        Entrez 5817     5817_at        poliovirus receptor
+  NECTIN2    Entrez 5819     5819_at        poliovirus receptor-related 2 (herpesvirus entry mediator B)
+  ULBP2      Entrez 80328    80328_at       UL16 binding protein 2
+  STEAP1     Entrez 26872    26872_at       six transmembrane epithelial antigen of the prostate 1
+  HLA-A      Entrez 3105     3105_at        major histocompatibility complex, class I, A
+  HLA-B      Entrez 3106     3106_at        major histocompatibility complex, class I, B
+  HLA-C      Entrez 3107     3107_at        major histocompatibility complex, class I, C
+  HLA-E      Entrez 3133     3133_at        major histocompatibility complex, class I, E
+  B2M        Entrez 567      567_at         beta-2-microglobulin
+  TAP1       Entrez 6890     6890_at        transporter 1, ATP-binding cassette, sub-family B (MDR/TAP)
+  TAP2       Entrez 6891     6891_at        transporter 2, ATP-binding cassette, sub-family B (MDR/TAP)
+  PSMB8      Entrez 5696     5696_at        proteasome (prosome, macropain) subunit, beta type, 8 (large m
+  PSMB9      Entrez 5698     5698_at        proteasome (prosome, macropain) subunit, beta type, 9 (large m
+  NLRC5      Entrez 84166    84166_at       NLR family, CARD domain containing 5
+  ACTB       Entrez 60       60_at          actin, beta
+  GAPDH      Entrez 2597     2597_at        glyceraldehyde-3-phosphate dehydrogenase
+  TUBB       Entrez 203068   203068_at      tubulin, beta class I
+  RPL13A     Entrez 23521    23521_at       ribosomal protein L13a
+  PPIA       Entrez 5478     5478_at        peptidylprolyl isomerase A (cyclophilin A)
+
+  UNDER CRITERION -> VTCN1 probeset = 79679_at
+  DepMap 24Q4 expression column for VTCN1 = VTCN1 (79679)
+  DepMap panel columns ABSENT: none
+  (i) COVERAGE for the gene UNDER CRITERION: PASS
+
+--- (ii) GROUP ASSIGNMENT: by SAMPLE TITLE STRING, never by column position ---
+  cic_tissue   n = 14  ['GSM1486533', 'GSM1486534', 'GSM1486535', 'GSM1486536', 'GSM1486537', 'GSM1486538', 'GSM1486539', 'GSM1486540', 'GSM1486541', 'GSM1486542', 'GSM1486543', 'GSM1486544', 'GSM1486545', 'GSM1486546']
+  cmp_tissue   n =  7  ['GSM1486547', 'GSM1486548', 'GSM1486549', 'GSM1486550', 'GSM1486551', 'GSM1486552', 'GSM1486553']
+  ib120_ev     n =  2  ['GSM1486562', 'GSM1486563']
+  ib120_sh     n =  4  ['GSM1486558', 'GSM1486559', 'GSM1486560', 'GSM1486561']
+  hmsc         n =  4  ['GSM1486554', 'GSM1486555', 'GSM1486556', 'GSM1486557']
+  tissue/series group assignment: PASS (expected {'cic_tissue': 14, 'cmp_tissue': 7, 'ib120_ev': 2, 'ib120_sh': 4, 'hmsc': 4})
+
+  DepMap 24Q4 `Model.csv`, field `OncotreeSubtype`:
+    labelled `CIC-DUX4 Sarcoma`: 3 lines
+    labelled `Ewing Sarcoma`   : 51 lines
+      ACH-000772  TE441T  RRID=CVCL_1754  PatientID=PT-nDp3Xt  Female/14.0
+      ACH-002795  NCCCDS1X1C1  RRID=CVCL_YL54  PatientID=PT-5JIQX7  Female/29.0
+      ACH-002796  NCCCDS1X3C1  RRID=CVCL_YL55  PatientID=PT-5JIQX7  Female/29.0
+    ADR-0033 independent units: CIC-DUX4 3 lines / 2 PATIENTS; Ewing 51 lines / 45 patients
+
+--- loading GSE60740 series matrix ---
+  matrix: 18960 probesets x 31 samples
+  DETECTION FLOOR (10th pctl, 21 primary-tumour samples pooled) = 2.1546   [Sim 44: 2.1546]
+
+--- (iii) HOUSEKEEPING (Arm A), declared bar |delta| > 1.0, at most 1 of 5 ---
+  ACTB       delta +0.1542
+  GAPDH      delta -0.2451
+  TUBB       delta +1.6153  <-- mover
+  RPL13A     delta +0.4220
+  PPIA       delta +0.6033
+  (iii) PASS -- 1 mover(s): ['TUBB']
+
+--- (iv) REPRODUCTION GATE ---
+  TISSUE half -- night 5 `L-D1-MHCI` deltas (tolerance 0.01):
+    HLA-A    this run -2.8186  published -2.82  diff +0.0014  OK
+    HLA-B    this run -2.5253  published -2.53  diff +0.0047  OK
+    HLA-C    this run -2.6747  published -2.68  diff +0.0053  OK
+    B2M      this run -1.1682  published -1.17  diff +0.0018  OK
+    TAP1     this run -2.6120  published -2.61  diff -0.0020  OK
+    NLRC5    this run -1.9603  published -1.96  diff -0.0003  OK
+    PSMB9    this run -4.5053  published -4.51  diff +0.0047  OK
+    HLA-E    this run -0.9856  published -0.99  diff +0.0044  OK
+    CD276    this run +0.3165  Sim 44 +0.3165  OK
+    FLOOR    this run 2.1546  Sim 44 2.1546  OK
+  TISSUE half: PASS (8/8 MHC-I within tol, CD276 True, floor True)
+
+--- loading DepMap 24Q4 expression for the panel columns (streamed) ---
+  CIC-DUX4 lines WITH AN EXPRESSION ROW (ADR-0031, assay named): 3 -> ['ACH-000772', 'ACH-002795', 'ACH-002796']
+  Ewing lines WITH AN EXPRESSION ROW in the 24Q4 EXPRESSION matrix: 24
+  (ii) line group assignment: PASS
+
+  LINE half reproduction (tolerance 0.05):
+    CD276    this run +2.5767  Sim 43 +2.58  diff -0.0033  OK
+    STEAP1   this run -7.3823  Sim 43 -7.38  diff -0.0023  OK
+  LINE half: PASS
+
+>>> ARM A (tissue) INTERPRETABLE: True
+>>> ARM B (lines)  INTERPRETABLE: True
+>>> ARM C is EXPLORATORY by declaration (K-46-C0) regardless of the above
+
+========================================================================================
+ARM A -- PRIMARY TUMOUR TISSUE: 14 CIC-DUX4 / 14 patients vs 7 EWSR1-NFATc2
+estimator median/median, arithmetic difference, native log2 array intensity,
+no pseudocount, no fold change; DETECTION FLOOR 2.1546
+========================================================================================
+
+-- UNDER CRITERION --
+gene         CICmed   cmpmed     delta   cmpMAX  >cmpMAX  floorMgn  at/below   cliff      MWUp
+VTCN1        2.3595   2.3665   -0.0071   2.3934    False   +0.2049   0/14     -0.041  9.13e-01
+
+-- B7 FAMILY (context) --
+gene         CICmed   cmpmed     delta   cmpMAX  >cmpMAX  floorMgn  at/below   cliff      MWUp
+CD276        6.8285   6.5120   +0.3165   7.3646    False   +4.6739   0/14     +0.449  1.10e-01
+CD274        2.2966   3.3369   -1.0403   5.3943    False   +0.1420   0/14     -1.000  1.72e-05
+PDCD1LG2     2.2502   2.2780   -0.0277   4.0939    False   +0.0956   0/14     -0.857  7.74e-04
+NCR3LG1    NO PROBESET -- COVERAGE GAP, never a zero (ADR-0026)
+HHLA2        2.9160   2.9000   +0.0160   2.9773    False   +0.7614   0/14     -0.143  6.36e-01
+VSIR         2.6462   4.9347   -2.2885   5.6311    False   +0.4916   0/14     -0.898  3.27e-04
+ICOSLG       3.1095   2.5272   +0.5824   3.1029     True   +0.9549   0/14     +0.878  5.16e-04
+
+-- SIM43/44 LIGANDS (context) --
+gene         CICmed   cmpmed     delta   cmpMAX  >cmpMAX  floorMgn  at/below   cliff      MWUp
+PVR          2.6635   3.3221   -0.6586   4.9395    False   +0.5089   0/14     -1.000  1.72e-05
+NECTIN2      4.9584   5.3404   -0.3820   5.5233    False   +2.8038   0/14     -0.224  4.43e-01
+ULBP2        3.7743   2.6776   +1.0967   2.7750     True   +1.6197   0/14     +0.755  4.23e-03
+STEAP1       2.4467   2.7569   -0.3102   6.0695    False   +0.2921   0/14     -0.408  1.49e-01
+
+-- CLASS-I MODULE (context) --
+gene         CICmed   cmpmed     delta   cmpMAX  >cmpMAX  floorMgn  at/below   cliff      MWUp
+HLA-A       10.7479  13.5665   -2.8186  14.0085    False   +8.5933   0/14     -1.000  1.72e-05
+HLA-B       10.3265  12.8519   -2.5253  13.6676    False   +8.1719   0/14     -1.000  1.72e-05
+HLA-C       10.4039  13.0786   -2.6747  13.4542    False   +8.2493   0/14     -1.000  1.72e-05
+HLA-E        9.4601  10.4458   -0.9856  10.9756    False   +7.3055   0/14     -0.755  4.23e-03
+B2M         13.2598  14.4280   -1.1682  14.5960    False  +11.1052   0/14     -1.000  1.72e-05
+TAP1         5.6843   8.2963   -2.6120   9.4960    False   +3.5297   0/14     -1.000  1.72e-05
+TAP2         2.3325   2.3477   -0.0152   2.3555    False   +0.1779   0/14     -0.694  9.68e-03
+PSMB8        4.3932   7.3820   -2.9887   8.5427    False   +2.2386   0/14     -0.918  2.06e-04
+PSMB9        2.2605   6.7658   -4.5053   8.2904    False   +0.1059   7/14     -1.000  1.72e-05
+NLRC5        3.6728   5.6331   -1.9603   7.0863    False   +1.5182   0/14     -0.878  5.16e-04
+
+========================================================================================
+ARM B -- CELL LINES, DepMap 24Q4 expression matrix
+the 3 lines DepMap 24Q4 `Model.csv` labels `CIC-DUX4 Sarcoma` in `OncotreeSubtype`,
+one of which Cellosaurus labels Rhabdomyosarcoma under the same RRID, and for which
+DepMap's own fusion table carries a `CIC--DUX4` junction call (ADR-0032);
+3 lines / 2 PATIENTS (ADR-0033).  n = 3 IS A DIRECTION, NOT A PROBABILITY.
+CRISPR coverage on this branch is n = 0 -- no dependency claim is made here.
+========================================================================================
+
+-- UNDER CRITERION --
+gene          EWmed    EWmin    EWmax   CICmed     delta  <EWmed  >EWmax   CIC values (individually, ADR-0029)
+VTCN1        0.0426   0.0000   0.5460   0.0000   -0.0426   2/3    0/3    [0.1890, 0.0000, 0.0000]
+
+-- B7 FAMILY (context) --
+gene          EWmed    EWmin    EWmax   CICmed     delta  <EWmed  >EWmax   CIC values (individually, ADR-0029)
+CD276        4.7832   3.7856   5.6628   7.3598   +2.5767   0/3    3/3    [7.8779, 6.2730, 7.3598]
+CD274        0.0356   0.0000   0.6960   0.0144   -0.0213   2/3    0/3    [0.2265, 0.0000, 0.0144]
+PDCD1LG2     0.0144   0.0000   0.5261   0.0000   -0.0144   3/3    0/3    [0.0000, 0.0000, 0.0000]
+NCR3LG1      1.6200   0.1635   3.8032   0.6960   -0.9240   3/3    0/3    [1.5509, 0.6960, 0.4222]
+HHLA2        0.0426   0.0000   0.1506   0.0000   -0.0426   2/3    0/3    [0.1506, 0.0000, 0.0000]
+VSIR         0.3044   0.0000   2.3730   0.0000   -0.3044   3/3    0/3    [0.1375, 0.0000, 0.0000]
+ICOSLG       0.2628   0.0000   1.5410   5.6398   +5.3770   0/3    3/3    [5.8883, 5.1018, 5.6398]
+
+-- SIM43/44 LIGANDS (context) --
+gene          EWmed    EWmin    EWmax   CICmed     delta  <EWmed  >EWmax   CIC values (individually, ADR-0029)
+PVR          4.0036   3.0268   5.2380   3.1811   -0.8225   3/3    0/3    [3.4515, 3.1811, 3.0704]
+NECTIN2      4.7906   3.5838   6.2083   6.2428   +1.4522   0/3    2/3    [6.8489, 6.2428, 6.0961]
+ULBP2        1.5969   0.0000   2.7592   2.6369   +1.0400   0/3    1/3    [3.3320, 2.0976, 2.6369]
+STEAP1       7.4933   4.3561   8.8161   0.1110   -7.3823   3/3    0/3    [0.4330, 0.1110, 0.0841]
+
+-- CLASS-I MODULE (context) --
+gene          EWmed    EWmin    EWmax   CICmed     delta  <EWmed  >EWmax   CIC values (individually, ADR-0029)
+HLA-A        7.8100   5.5534  10.0745   2.7613   -5.0487   3/3    0/3    [2.7613, 2.9279, 2.1440]
+HLA-B        4.5463   0.3561  10.5339   2.7824   -1.7639   3/3    0/3    [3.3190, 2.0670, 2.7824]
+HLA-C        4.8159   2.7506  10.3826   0.2987   -4.5173   3/3    0/3    [2.5033, 0.2016, 0.2987]
+HLA-E        4.9794   3.3896   7.3129   6.1125   +1.1331   0/3    0/3    [6.0659, 6.1125, 6.4033]
+B2M         10.6007   9.4252  12.8378   8.5781   -2.0227   3/3    0/3    [8.3930, 8.5781, 9.8791]
+TAP1         3.4502   0.5656   6.4506   2.5084   -0.9418   3/3    0/3    [2.5084, 0.9782, 3.1010]
+TAP2         2.2598   0.4114   5.3409   3.1293   +0.8695   0/3    0/3    [3.4222, 2.3951, 3.1293]
+PSMB8        1.1260   0.0566   6.6598   1.6599   +0.5340   0/3    0/3    [2.7970, 1.1699, 1.6599]
+PSMB9        1.1276   0.1110   5.8405   1.6554   +0.5277   1/3    0/3    [1.6599, 0.0286, 1.6554]
+NLRC5        0.8196   0.0566   4.7613   1.2928   +0.4732   1/3    0/3    [1.4594, 0.4330, 1.2928]
+
+========================================================================================
+ARM C -- MATERIAL-AXIS DECOMPOSITION (EXPLORATORY, K-46-C0; NO CRITERION FIRES)
+same platform (GPL17811), same provider, same BRANCH; ONLY the material axis varies.
+IB120 empty-vector CELL LINE n = 2  vs  CIC-DUX4 PRIMARY TUMOURS n = 14.
+n = 2 IS A DIRECTION AND NOTHING MORE.  No p-value and no Cliff's delta is computed.
+It decomposes ONE of Sim 44's FOUR confounded axes and CANNOT adjudicate the confound.
+========================================================================================
+gene        IB120_EV  CICtissue  delta_mat  IB120_sh  delta_KD
+VTCN1         2.4650     2.3595    +0.1055    2.4293   -0.0357
+CD276         6.6811     6.8285    -0.1474    6.1088   -0.5723
+CD274         2.3204     2.2966    +0.0238    6.1981   +3.8777
+PDCD1LG2      2.3037     2.2502    +0.0534    2.6222   +0.3185
+HHLA2         3.1448     2.9160    +0.2289    3.1415   -0.0034
+VSIR          2.7166     2.6462    +0.0704    2.6946   -0.0220
+ICOSLG        2.5930     3.1095    -0.5165    2.4838   -0.1093
+PVR           2.7875     2.6635    +0.1240    2.9615   +0.1741
+NECTIN2       5.4754     4.9584    +0.5170    4.8141   -0.6613
+ULBP2         4.6931     3.7743    +0.9188    5.8449   +1.1518
+STEAP1        2.4691     2.4467    +0.0225    2.4656   -0.0036
+HLA-A         6.9091    10.7479    -3.8388    7.4731   +0.5640
+HLA-B        10.3010    10.3265    -0.0256   10.3389   +0.0379
+HLA-C        10.8650    10.4039    +0.4610   10.9285   +0.0636
+HLA-E         8.2182     9.4601    -1.2419    8.4830   +0.2648
+B2M          13.5185    13.2598    +0.2586   14.0359   +0.5175
+TAP1          7.2871     5.6843    +1.6027    8.9041   +1.6170
+TAP2          2.5079     2.3325    +0.1754    2.4356   -0.0724
+PSMB8         7.6413     4.3932    +3.2481    7.9517   +0.3104
+PSMB9         5.7531     2.2605    +3.4926    6.3698   +0.6167
+NLRC5         3.6222     3.6728    -0.0506    6.2272   +2.6050
+
+  MEDIAN |material delta| over the non-housekeeping panel: 0.2289  (n = 21 genes)
+  Read this as: how much the SAME GENES move when ONLY the material changes, on one
+  platform.  It is a magnitude for comparison with Sim 44's enrichment losses, not a
+  claim about any gene.
+
+========================================================================================
+CRITERIA -- evaluated exactly as declared in the docstring above
+========================================================================================
+
+[K-46-B1] -- `VTCN1`/B7-H4 as a viable CD276 replacement for the s7.4 pairing
+  (a) CIC-DUX4 TISSUE median <= floor?            2.3595 vs 2.1546  -> False
+  (b) CIC-DUX4 LINE median < EXPRESSED bar (1.0)? 0.0000  -> True
+  (c) TISSUE delta <= 0?                          -0.0071  -> True
+  >>> K-46-B1 FIRES -- the claim FAILS
+
+[K-46-B2] -- the STRONGER claim: complete separation in BOTH strata
+  (a) all 3 CIC line values > Ewing MAX?   0/3 (Ewing max 0.5460)  -> False
+  (b) CIC tissue median > comparator MAX?  2.3595 vs 2.3934  -> False
+  >>> K-46-B2 DOES NOT PASS
+
+[K-46-C0] Arm C EXPLORATORY -- NO CRITERION EVALUATED. As declared.
+
+--- input checksums, computed THIS SESSION from the bytes on disk (ADR-0027) ---
+  GSE60740_series_matrix.txt.gz                             3292549 B  710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a
+  GPL17811_table.txt                                        1014879 B  b68b1518cb2e3f13753a9adf3990ff222d6cee014c00203f217d32ab7c257191
+  OmicsExpressionProteinCodingGenesTPMLogp1.csv           506628654 B  2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56
+  Model.csv                                                  645696 B  b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa
+
+wrote sim46_verdict.json, sim46_per_gene.csv, run_log.txt
+DONE
