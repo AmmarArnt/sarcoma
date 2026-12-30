@@ -789,8 +789,8 @@ its three source papers are one laboratory.** The one positive, **cyclin E1 prot
 fusion-NEGATIVE round-cell tumours (PMID 38703529)**, is **ONE NIGHT OLD, n = 13, a single centre, a TMA,
 abstract-level, a MARKER and not a therapy, and the paper's own survival correlation was NOT
 significant.** **`L-V1-CDK-BRANCHDIFF` stays HELD at `CORROBORATED`** — and tonight makes both its genes
-**markers rather than throttles**, which is an argument for the hold. **Nothing here should reach the
-owner.** Full reasoning: night 20 §10.
+**markers rather than throttles**, which is an argument for the hold. ⚠⚠ **And the Metastatic Disease Specialist graded 8 of the 10 claims BULK-BOUND — a CRISPR screen, an `LN_IC50` and a bulk knockdown transcriptome cannot report a non-dividing cell's dependency — so tonight's clean negatives are negatives IN THE BULK and say nothing about the reservoir; it also added the night's only new BLUNT-direction call, on V1's and V3's SHARED premise rather than on any compound (lowering fusion output is a published route INTO dormancy, 0.30, `UNEXAMINED` as tested).** **Nothing here should reach the
+owner.** Full reasoning: night 20 §10 and §4b.
 
 ---
 
@@ -5146,8 +5146,8 @@ pilot-cohort data posted at all, i.e. a coverage gap for this class rather than 
 **cyclin E1 protein in 61.5% of fusion-NEGATIVE round-cell tumours (PMID 38703529)**, is **ONE NIGHT OLD,
 n = 13, a single centre, a TMA, abstract-level, a MARKER and not a therapy — and the paper's own survival
 correlation was NOT significant.** **`L-V1-CDK-BRANCHDIFF` stays HELD at `CORROBORATED`**, and tonight
-makes both its genes **markers rather than throttles**, which is an argument for the hold. **Nothing here
-should reach the owner.** Full reasoning: night 20 §10.
+makes both its genes **markers rather than throttles**, which is an argument for the hold. ⚠⚠ **And the Metastatic Disease Specialist graded 8 of the 10 claims BULK-BOUND — a CRISPR screen, an `LN_IC50` and a bulk knockdown transcriptome cannot report a non-dividing cell's dependency — so tonight's clean negatives are negatives IN THE BULK and say nothing about the reservoir; it also added the night's only new BLUNT-direction call, on V1's and V3's SHARED premise rather than on any compound (lowering fusion output is a published route INTO dormancy, 0.30, `UNEXAMINED` as tested).** **Nothing here
+should reach the owner.** Full reasoning: night 20 §10 and §4b.
 
 <details><summary>Previous night's line (night 19, 2026-12-30) — kept for the record</summary>
 
