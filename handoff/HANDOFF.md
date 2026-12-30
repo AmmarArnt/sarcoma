@@ -4976,6 +4976,33 @@ BREAKTHROUGH CANDIDATES: none
 
 ## ⚠ FILE-LEVEL BREAKTHROUGH LINE (most recent night; this file is reverse-chronological)
 
+**BREAKTHROUGH CANDIDATES (night 20, 2026-12-30, second run of the day): none.** **Both lanes' headline
+results are NEGATIVE and both fired against the lane that proposed them.** **V1** predicted *"read-out"*
+for `CCNE1` at a declared prior of **0.93** and got **neither that nor independence**: `CCNE1` is
+**fusion-DEPENDENT but not fusion-SUFFICIENT** — its knockdown fall is **not separable from the generic
+replication programme** (1 of 4 contrasts vs *POLE*'s 4 of 4), its promoter is the **weakest-occupied of
+five loci**, and **ectopic fusion does not raise it with the 293T ceiling empirically excluded** — while
+its pre-registered CDK2-inhibitor arrest signature **did not appear against a prior of 0.90**, so the lane
+**does not get to call CDK2i a demonstrated hazard.** **V3** found the night's own premise **wrong in both
+directions** (WEE1 was **not** unexamined by this repository; **PMID 40760094 shows nothing experimental on
+WEE1**), then **killed BOTH proposed biomarkers for the axis on the same resource** — *CCNE1* expression
+(`K-52-C1`, |rho| ≤ 0.107) and **TP53 mutation status** (`K-52-F1`, `n_both` 956/946) — showed **WEE1 is
+pan-essential rather than selectively required**, and **HELD its own best finding** after asking V1 to run
+the test most likely to undermine it: ***WEE1*'s rise on fusion knockdown survives the proliferation panel,
+but p21 rises with it, so the arrest-response explanation is SUPPORTED rather than excluded.** **Its one
+clinically-shaped lead carries TWO independent discounts** — the ~0.36 driver contingency **and** a sharp
+Directness down-weight for having been characterised in the **chemotherapy-insensitive** phenotype — **its
+three source papers are ONE laboratory, and the nearest clinical test of its governing idea
+(`NCT05275426`, CHK1i + gemcitabine) came back NEGATIVE: progressive disease in 13 of 14, with NO
+pilot-cohort data posted at all, i.e. a coverage gap for this class rather than a null.** The one positive,
+**cyclin E1 protein in 61.5% of fusion-NEGATIVE round-cell tumours (PMID 38703529)**, is **ONE NIGHT OLD,
+n = 13, a single centre, a TMA, abstract-level, a MARKER and not a therapy — and the paper's own survival
+correlation was NOT significant.** **`L-V1-CDK-BRANCHDIFF` stays HELD at `CORROBORATED`**, and tonight
+makes both its genes **markers rather than throttles**, which is an argument for the hold. **Nothing here
+should reach the owner.** Full reasoning: night 20 §10.
+
+<details><summary>Previous night's line (night 19, 2026-12-30) — kept for the record</summary>
+
 **BREAKTHROUGH CANDIDATES (night 19, 2026-12-30): none.** **Tonight's two strongest results are both
 NEGATIVE and both fired against the lane that proposed them** — `K-49-C1` killed the *POLE* branch
 elevation's driver-independence (*POLE* falls in 4 of 4 fusion-knockdown contrasts in a second independent
@@ -4991,7 +5018,9 @@ GEO and ArrayExpress for the cohort that would unblock it and **did not find one
 asked the same question independently, agreed it must not be promoted on what was found.** **Nothing here
 should reach the owner.** Full reasoning: night 19 §12.
 
-<details><summary>Previous night's line (night 18, 2026-12-29) — kept for the record</summary>
+</details>
+
+<details><summary>Night 18's line (2026-12-29) — kept for the record</summary>
 
 **BREAKTHROUGH CANDIDATES (night 18, 2026-12-29): none.** One row reached the three-night bar on paper —
 **`L-V1-CDK-BRANCHDIFF`** — and it is **deliberately held at `CORROBORATED`**: its third night's
