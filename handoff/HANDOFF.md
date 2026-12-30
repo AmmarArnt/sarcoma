@@ -268,6 +268,252 @@ and swept the two lanes' in-flight specialist files into the Sim 51 commit.** No
 was disrupted, **but that commit's message does not describe part of its contents.** Explicit paths were
 used for every commit after it. **Do not `git add -A` while lanes are running.**
 
+### 6. LANE 1 — V2 Compiler Protection (MANDATORY, three-night bound). Sim 49, on `claude-fable-5-2`
+
+`sims/49-pole-branch-provenance/` · `simulation-output/v2-compiler-protection/v2-night19-summary.md`.
+**The pre-registered kill criterion fired against the hypothesis night 18 handed the lane.**
+
+- ⚠⚠ **`K-49-C1` FIRES: *POLE* FALLS in 4 of 4 fusion-knockdown contrasts in `GSE248116`
+  (−3.80 / −1.78 / −1.76 / −1.92), beyond a 20-gene replication panel in 4 of 4. The branch elevation is a
+  FUSION-DRIVEN READ-OUT, so it is DRIVER-CONTINGENT** — live on ~0.36 of the posterior (D1+D2) and
+  **silent on the rest**. ⚠ **Structurally identical to night 18's `CCND2` demotion: the SECOND time a
+  second knockdown provider has converted an attractive "independent throttle" into a downstream read-out.
+  That is now a pattern to EXPECT, not a surprise — and it is the cheapest test this project has.**
+- ⭐ **The lane declared its prior BEFORE the test — *"a replication with a stated prior of about 0.90, not
+  a blind test"*.** The honest framing, and the one most easily omitted.
+- **Surviving:** `K-49-G0` reproduces the handed figure to **0.0000**; `K-49-A1` **excess over the
+  replication programme +3.6798**, with **0 of 20** panel genes reaching *POLE*; `K-49-B1` elevated vs
+  Ewing in **both** resources — **+2.64** DepMap lines (**+2.60 without the contested `TE441T`**), **+5.16**
+  GSE165032.
+- ⚠⚠ **THE TRAP WAS REPORTED IN THE DIRECTION IT POINTS, which is the hardest thing the night asked:
+  the elevation holds on every provenance leg, and conditional on a CIC-class driver that is MILD PRESSURE
+  AGAINST THIS PROJECT'S OWN "repair-limited" PREMISE.** **Mild, and all three bounds are the lane's own:**
+  the drug-response bridge is **≈ zero**, ***POLE2/3/4* are NOT co-elevated** (so it is not a holoenzyme
+  signature), and **nothing ties Pol-ε ABUNDANCE to CROSSLINK repair** — the repair class this phenotype's
+  response actually tests.
+- **Two directions died, including the one that would have made it actionable.** *"POLE*-high ⇒ resistant"*
+  is **`UNSUPPORTED`, and so is its reverse**: `K-49-D1` **INDETERMINATE**, median partial ρ **+0.011**
+  GDSC2 / **+0.023** GDSC1, 33 agents at adequate n, `n_both` **714**, 286 unique drugs. **ACSL4 competence
+  on the CIC branch KILLED as a direction — 11.4th percentile, 3 lines / 2 patients** (Ewing survives only
+  marginally at 31.7th). ⚠ **That bites the handed HSP90 axis: the ferroptosis-execution arm reads LOW on
+  the branch the mechanism would have to work in.** **`K-49-S1` did NOT confirm *SLFN11*-low in tissue —
+  ambiguous by design, infiltrate cannot be excluded, declared in advance.**
+- ⚠⚠ **THE LOAD-BEARING PHENOTYPE CALL, AND THE LANE REFUSED TO COLLAPSE IT: the HSP90 / ACSL4 / Nrf2-HO-1
+  chemosensitisation axis is SPLIT THREE WAYS — `PROTECT` where shown (0.65 / 0.20), `UNEXAMINED` in this
+  class, and `BLUNT`-CAPABLE where TP53 is null (0.25) — and the lane then named TP53 STATUS IN THIS CLASS
+  AS SOMETHING IT COULD NOT ESTABLISH, i.e. it identified the unmeasured variable on which its own call's
+  SIGN depends.** **Do not quote any one third of that call alone.** **No readout exists: the GIST paper
+  (PMID 43247758) adds a ferroptotic route but NO evidence in this class, and there is NO ferroptosis
+  inducer in GDSC1 *or* GDSC2** — extending night 16's `L-V2-GDSC2-FERROPTOSIS-BLOCK` to a second resource.
+- **All 19 leads carry a call:** **6 BLUNT or BLUNT-leaning, 3 PROTECT or PROTECT-leaning, 2 UNTOUCHED,
+  8 `UNEXAMINED`.** Highest real-confidence hazard: **fish oil / 16:4(n-3), 0.85 real / 0.20 transfer**,
+  on **cisplatin mouse models only** — quote both numbers together. ⚠⚠ **And the harm literature's
+  endpoints are NAMED rather than borrowed: β-carotene, vitamin E and selenium are `UNEXAMINED` here
+  because ATBC / CARET / SELECT document harm on INCIDENCE endpoints, not on an alkylator response — a
+  distinction this repository has previously blurred.**
+- **The lane fired at its own earlier work twice and at its own unplanned reads once, all RECORDED not
+  fixed away:** its night-16 *"no antioxidant × ifosfamide study exists"* is **WRONG (two exist, both
+  null)**; its *"1 of 5 backbone agents screened"* row is **too narrow — doxorubicin and etoposide are in
+  GDSC1**, a correction that **weakens its own prior stall**; and a late pass **walked back two UNPLANNED
+  tissue reads it had overstated** (*ALDH1A1* **heterogeneous in tissue, range to 10.47**; tissue *HMOX1*
+  **does NOT separate, δ −0.16, p = 0.585**) — **both under NO criterion, caught by the lane itself.**
+- ⭐ **It declined to assign an attrition class to `NCT05252416` because the registry record carries no stop
+  reason** — refusing to infer a reason it had been invited to look for (ADR-0013 discipline).
+
+### 7. LANE 2 — `mrna-vaccine-research` (drawn at random). On `claude-opus-5`
+
+`simulation-output/mrna-vaccine-research/mrna-night19-summary.md` + `night19/`. **No sim, so Sim 50 is
+free.** **Three of six criteria fired, two against its own brief or its own prior wording.**
+
+- ⭐ **THE ONE POSITIVE, AND IT ARRIVES WITH ITS OWN REFUTATION ATTACHED. PRAME: 8/8 in CIC-rearranged
+  sarcoma vs 2/10 Ewing** (whole tissue sections, clone **QR005**, PMID **37477762**, *Virchows Arch* 2023,
+  350 cases — **re-verified live by the orchestrator**) **plus one RNA-seq-confirmed CIC::DUX4 case
+  (PMID 40599504) = 9/9 across TWO independent providers.** **JUNCTION-AGNOSTIC** — which is why it
+  matters: **V4 has had no replacement surface antigen since `VTCN1` died on night 18.**
+  ⚠⚠ **IT COLLIDES HEAD-ON WITH V4's OWN STRONGEST NEW MECHANISM: PRAME is a NUCLEAR antigen requiring
+  proteasome → TAP → HLA-I, and the CIC branch's ONE IFN-AXIS DEFICIT is exactly that chain. THE BRANCH
+  WITH THE ANTIGEN IS THE BRANCH THAT CANNOT PRESENT IT. NOT independent of `L-V4-IFN-INPUT` — do not count
+  them as two facts.** Held at **`EXPLORING`, 1 night**: the contrast is **arithmetic on 18 patients**, the
+  8 labels are **one pathology provider** and **IHC with molecular confirmation NOT established** (the
+  lane's own load-bearing assumption), and the **source paper's own title flags "imperfect specificity."**
+- ⚠⚠ **A FIFTH CITATION-DEFECT CLASS, THE FIRST FOUND OUTWARD: PMID 40599504 states TWICE that PRAME "has
+  not been reported" in CIC-rearranged sarcoma — TWO YEARS AFTER 37477762 reported 8 of 8.** **The
+  dangerous direction is the opposite of the intuitive one: an unchecked novelty claim makes a
+  WELL-REPLICATED finding look like an n-of-1.** → **ADR-0038** (written tonight). **A grep cannot find it:
+  every identifier resolves and every citation points where its author meant.**
+- **`K-19-B` fired against the night's OWN BRIEF:** the osteosarcoma ICB review (PMID 43247692) the scan
+  handed it as a delivery source contains **NO LNP and NO mRNA-vaccine content at all — zero hits**; its
+  delivery material is **hydrogels and scaffolds, none a route to a small lung nodule.** **The
+  orchestrator's scan nominated it; the lane returned it empty.**
+- **The scan's own best antigen pointer CHECKED AND KILLED:** NY-ESO-1 **1/6** and MAGE-A4 **0/6** in the
+  only round-cell-adjacent stratum, **none trial-eligible**; the series' own sentence read in PMC. ⚠ **NO
+  CIC-rearranged and NO undifferentiated-round-cell category among the 64 — a COVERAGE GAP, never a null**
+  — and the assay is a **TMA, not whole sections.** **0.10, and that 0.10 is a BOUND FROM A 6-CASE STRATUM.**
+- **`K-19-D` fired against THIS LANE'S OWN NIGHT-17 WORDING.** Night 17 wrote *"none of the studies found
+  reports a sarcoma stratum with a count."* **Wrong:** the Korean national series (PMID **42919412**,
+  36,024,394 individuals, 176 months) carries **bone 9,247 and soft-tissue 21,719 with counts**, bone
+  **RR 0.923 (99% CI 0.714–1.195)**. **Recorded, not retro-edited. The conclusion SURVIVES ON A BETTER
+  BASIS — a real stratum count instead of a class upper-bound rate, 0.80 → 0.85** — and ⚠⚠ **it still reads
+  *"the instruments cannot see an effect this small"*, NEVER *"no effect."***
+- **`K-19-A` did not fire AND the lane found it too easy to clear**, applying **ADR-0034 to its own
+  pre-registration**: 8/8 clears a bar 8/80 would not, **because no `n` was ever written into it.**
+- ⭐ **It DECLINED thread (a) — the citation re-audit — by applying the independence test to it and getting
+  `NO — same run` on all four axes.** `L-MRNA-V2-CITATION-DEFECT` carried unchanged, **no night credited**,
+  `mrna-vaccine-summary-v2.md` untouched. **Refusing to manufacture an independent night when the budget
+  was there to spend is the behaviour the register exists to produce.**
+- ⚠ **11 of 11 leads carry a call. NO lead is BLUNT, NO lead is PROTECT — and the lane says plainly THAT IS
+  NOT A CLEAN BILL OF HEALTH: 8 of 11 are `UNEXAMINED`, because its "untouched" immunology was mostly
+  unexamined.** **One hazard named precisely so its absence cannot be read as its refutation: vaccination →
+  neutropenia → reduced DELIVERED DOSE INTENSITY, 0.10 — the ONE route that would blunt with NO
+  pharmacokinetic change, i.e. the form night 17's PK examination structurally could not have seen.**
+
+### 8. The guild worked, and it corrected the orchestrator
+
+**Two relays each way; the lanes could not message each other, so the orchestrator carried them.**
+
+1. **→ V2: `GSE279467`**, sent mid-flight because its title is the V2 lane's own gene. ⚠⚠ **AND THE LANE
+   FALSIFIED THE RELAY. `GSE279467` IS A siPOLE SERIES, NOT A FUSION KNOCKDOWN** — the lane read it **at
+   sample level**, which the orchestrator had explicitly not done, so its **Arm P is VOID** and its
+   knockdown **failed the positive-control gate**; the lane **did not lower the bar.** **The QUESTION was
+   right and the DATASET named to answer it was WRONG.** The lane answered from **`GSE248116`** instead,
+   where `K-49-C1` fired. ⚠ **Independently confirmed afterwards: the published paper behind that series
+   is PMID 40760094, and its own abstract is a POLE-LOSS study.** **STANDING LESSON: a relay sent on a
+   title and a platform string, without a sample-level read, can hand a lane a dataset that cannot answer
+   the question it is sent to answer. Read the samples before naming the resource.**
+2. **→ V2: the mRNA lane's five findings**, which **arrived after Sim 49 had closed and reopened no arm** —
+   recorded as such rather than retrofitted. **V2's §7 now reads: the mRNA inflammatory-context axis is
+   EXAMINED AT PLATFORM LEVEL and NULL OR UNSUPPORTED ON EVERY EXAMINED LEG, on capped searches, with NO
+   ONCOLOGY ENDPOINT ANYWHERE — NARROWED, NOT CLOSED.** Better than either "UNEXAMINED" or "no effect".
+3. **→ mRNA, from V2:** its human Nrf2 null (PMID 40733716) is **blood**, while Sim 49 saw — unplanned and
+   under no criterion — **tumour *HMOX1* rising on fusion knockdown in two providers and *NFE2L2* lower in
+   CIC-DUX4 tissue** (tissue *HMOX1* does **not** separate). **A platform-ROS → tumour-Nrf2 hypothesis
+   needs a tumour-compartment readout.** ⚠ **V2 also caught an arithmetic problem in the other lane's
+   source: PMID 40733716's abstract states 246 nurses but its subgroups sum to 251 (97 + 119 + 35), and the
+   vaccination-count null is a SECONDARY statement — read the full text before leaning on the n.**
+4. **→ mRNA, from V2:** a sibling defect class, **"identifier correct, `n` conflated"** — which is what
+   produced tonight's `CASE-BASELINE.md` §1 correction. **And: Routy 2018 (PMID 29097494) carries an
+   erratum, PMID 42986980, UNREAD.**
+
+### 9. K1 — unresolved for an EIGHTEENTH consecutive night
+
+**Immune-infiltrate data on the index phenotype does not exist.** Night 18's candidate answer — the
+*Tumor Immune Microenvironment of Undifferentiated Spindle and Small Round Cell Sarcomas* **PREPRINT**
+(`10.20944/preprints202612.2830.v1`) — **is a LITERATURE REVIEW: no cohort, no assay, no original data**,
+and its full text was **not retrieved** (Akamai bot page; Europe PMC HTTP 500), so **its CIC case count is
+still NOT VERIFIED.** **It remains the closest thing to a K1 answer in eighteen nights, and it is a review,
+which is itself the finding.** ⚠ **Tonight's PRAME result is NOT a K1 answer either** — it is antigen
+expression, not immune infiltrate. **Say it again on night 20.**
+
+### 10. For night 20 — in priority order
+
+1. ⚠⚠ **V3 IS A MANDATORY LANE** — three-night bound (§0). **The second lane is a V1 / V4 draw at
+   staleness 2.** **V3 arrives with night 18's standing item attached: RE-VERIFY TAZEMETOSTAT** (approval
+   withdrawn effective 2026-06-22; **openFDA lags the Federal Register**). Tonight deliberately did not
+   (§5).
+2. **The cheapest open test in the project, and it has now worked twice: TAKE ANY ATTRACTIVE "INDEPENDENT"
+   BRANCH ELEVATION TO A SECOND KNOCKDOWN PROVIDER FIRST.** `CCND2` (night 18) and *POLE* (tonight) both
+   collapsed to driver-contingent read-outs on exactly that test. **`CCNE1` Δ +4.8152, δ = 1.0 is the next
+   obvious candidate and has NOT had it** — ⚠ **and PMID 40760094 says CIC::DUX4 drives `CCNE1` directly,
+   so the expected answer is "read-out", which makes it a cheap and genuinely falsifiable prediction to
+   register in advance.**
+3. ⭐ **WEE1 is a NAMED, UNEXAMINED dependency** (PMID 40760094: CIC::DUX4 → `CCNE1` → G1/S compromise →
+   **dependence on the G2/M checkpoint kinase WEE1**). **No vector has examined it.** It is **`UNEXAMINED`,
+   not supported**, it is **driver-contingent**, and ⚠ **the phenotype lens must be applied before anything
+   else: a G2/M checkpoint inhibitor in a tumour that responds to alkylators is a BLUNT/PROTECT question
+   first and a mechanism second.**
+4. **PRAME needs its second night, and the night it needs is a PRESENTATION night, not another expression
+   night** (§7). **The collision with `L-V4-IFN-INPUT` is the thing to test, not to restate.**
+5. **Mine `GSE248117` (n = 54) and `GSE248040` (n = 44)** — the rest of the GSE248116 study is **98 further
+   samples under two sibling accessions** (§2), **CIC-DUX4 only**.
+6. **The two-entity cohort: the next source is a GEO `db=gsm` SAMPLE-LEVEL search, and it is CHEAPER than
+   ICGC/TARGET** (§2). **Also re-run Sim 51 with a higher `retmax`** — two queries were truncated at 60
+   against counts of 136 and 167.
+7. **`findings-ranking.md`'s MCL1 feasibility cell STILL needs a human** — carried unmet from nights 17 and
+   18; **tonight made the gap explicit and named what would fill it, and still did not invent a band** (§5).
+8. **Cross-check `IB120`, `CDS1`, `CDS2` against Cellosaurus and Cell Model Passport** — carried from night
+   18 priority 5. **V2 read three cell-line labels from Cellosaurus tonight; `TE441T` remains
+   UNRESOLVED (Cellosaurus: rhabdomyosarcoma; DepMap: CIC-DUX4).**
+9. **Patient counts behind GSE248116 and GSE165032 are NOT ESTABLISHED** (ADR-0033) — `GSE248116` carries
+   **no patient id at all**, which is a resource gap, not a zero.
+
+### 11. ⚠ Do NOT do these
+
+- **Do not report D1 as leading, and do not write "not CIC-DUX4"** (~26% still holds).
+- ⚠⚠ **Do not read Sim 49 as showing this tumour is POLE-high or repair-proficient.** The elevation is
+  **driver-contingent**, and **both** *POLE*-high readings are **`UNSUPPORTED`**.
+- ⚠⚠ **Do not cite `GSE279467` as a fusion-knockdown resource.** It is **siPOLE**, its knockdown failed the
+  positive-control gate, and the orchestrator's own relay was wrong about it.
+- **Do not quote any one third of the HSP90 / ACSL4 / Nrf2-HO-1 call alone.** It is **split three ways**
+  and its sign depends on **TP53 status, which is unestablished in this class.**
+- **Do not quote fish oil / 16:4(n-3)'s 0.85 without its 0.20 transfer bound**, or
+  `L-V1-POLYPHENOL-EXPOSURE-DROP`'s 0.90 without its ≤ ~0.10.
+- ⚠ **Do not cite ATBC / CARET / SELECT as evidence about an ALKYLATOR RESPONSE.** They document harm on
+  **incidence endpoints**. They remain load-bearing counter-examples — for the thing they measured.
+- ⚠⚠ **Do not count PRAME and the IFN-axis deficit as two facts.** PRAME is nuclear and needs
+  proteasome → TAP → HLA-I; the deficit is that chain.
+- **Do not treat tonight's PRAME result as a K1 answer.** Antigen expression is not immune infiltrate.
+- **Do not read the mRNA epidemiology as "no effect."** It is *"the instruments cannot see an effect this
+  small"*, and for a disease at this incidence those are different statements.
+- **Do not reuse `K-46-B1` clause (b) as written** (night 18), and **do not reuse `K-19-A` as written** —
+  the lane itself found it too easy to clear.
+- **Do not credit a night for a reproduction gate** — `K-49-G0` is a gate.
+- **Do not enter the model comparison in `findings-ranking.md` or the leads register**, and **do not change
+  any agent definition on the strength of it** (§1).
+- **Do not `git add -A` while lanes are running** (§5).
+- **Do not spend budget on archive.org.** Twelfth consecutive nil.
+- **Do not re-run Sims 45, 46, 47 or 49**, and **do not re-read GSE60740 for the genes Sims 44/46/47/49
+  read.**
+
+### 12. Verification and tooling record (2026-12-30, night 19)
+
+**Read live from NCBI this session:** by the **orchestrator** — **33049208** (the erratum; `pubtype`
+*Published Erratum*, citation and DOI exact), **37477762**, **40599504**, **42919412** (PRAME and
+epidemiology spot-checks), **40542203** and **40760094** (the `CASE-BASELINE.md` §1 correction). By the
+**V2 lane** — **32 PMIDs** re-fetched and read at abstract level, including the four from the mRNA relay;
+**`NCT05252416`** and **`NCT01798485`** from the registry; **three cell-line labels from Cellosaurus**;
+**`GSE279467` at SAMPLE level**. By the **mRNA lane** — **43252078, 43247692, 43247089, 37477762, 40599504,
+42919412, 41013858**, **PMC13916490** full text, and **`NCT06422806`** via the ClinicalTrials.gov v2 API at
+**00:33Z**.
+
+**Sim 51 — ADR-0027 remote API reads: served-object fingerprints, NO sha256**, ten reads in
+`raw/FINGERPRINTS.tsv`. ⚠ **One `esummary` read returned HTTP 429 — rate-limited, NOT empty — and was
+re-issued; both attempts recorded.** **Sim 49 — real data from five resources** (GSE60740, GSE248116,
+GSE165032, DepMap 24Q4, GDSC1+GDSC2), with the **detection floor (tissue 2.1546, `IB120` 2.1851),
+estimator, thresholds and pseudocount declared in the script before the run.**
+
+**Grounding:** Sim 51 **exit 0, 37 rows** — ⚠ **coverage gap recorded, the THIRD consecutive night one has
+been: 5 of 24 entities returned NO SPAN and ALL FIVE are bare gene symbols (`POLE`, `CDK2`, `CDK9`, `MYC`,
+`CBP`), while the spelled-out "DNA polymerase epsilon" grounded fine.** mRNA lane **exit 0, 69 rows**, with
+a gap on product names (`mRNA-4157` 0.445, `PEG-lipid` 0.379). **No score was invented anywhere.**
+⚠ **`research_models.py entail` FAILED IN BOTH DIRECTIONS IN ONE NIGHT** — `neutral` 0.8013 on a claim
+present *verbatim* in its premise, and 0.97 "entailment" on an association-only paper scored as causation;
+**both re-read by hand**, and the V2 lane **did not run it at lead level at all**, reading abstracts
+directly instead. **Named resource gaps:** no ferroptosis inducer in **GDSC1 or GDSC2**; `GSE248116`
+carries **no patient id**; `TE441T`'s entity **unresolved** between Cellosaurus and DepMap.
+
+**Registers:** `leads-register.md` **+27 rows** (4 orchestrator, 11 mRNA, 12 V2), with **two UPDATE rows
+credited NO night** and one row's night count **settled downward to 1** by the orchestrator against the
+lane's open question. `findings-ranking.md` gains **§U with 17 rows**, every one carrying a
+blunt/protect/untouched call or `UNEXAMINED`, plus the **MCL1 feasibility cell made explicit without
+inventing a band**. **`CASE-BASELINE.md` §1 corrected** (a Tier-1 file, verified live first).
+**`agent-mandates/orchestrator.md` audited** and **`v2-lead.md`'s output paths fixed**. **ADR-0038
+written.** **Nothing was promoted. No lead reached three independent high-confidence nights.** **The two
+`OWNER-READY` rows were not re-run and are unchanged; both remain negative results and design
+constraints.**
+
+**BREAKTHROUGH CANDIDATES:** **none.** **Tonight's two strongest results are both NEGATIVE and both fired
+against the lane that proposed them** — *POLE* is a driver-contingent read-out (`K-49-C1`), and the scan's
+own best antigen pointer, NY-ESO-1/MAGE-A4, is near-absent in the only stratum that exists. **The one
+positive, PRAME 8/8 vs 2/10, is ONE NIGHT OLD, rests on 18 patients from a single pathology provider with
+molecular confirmation NOT established, and arrives with its own refutation attached: PRAME is a nuclear
+antigen requiring proteasome → TAP → HLA-I, which is precisely the chain the CIC branch's one IFN-axis
+deficit disables — so it is NOT independent of `L-V4-IFN-INPUT` and the branch with the antigen is the
+branch that cannot present it.** **`L-V1-CDK-BRANCHDIFF` stays HELD** — Sim 51 searched for the cohort that
+would unblock it and **did not find one**, and **both lane leads, asked independently, agreed it must not
+be promoted on what was found.** **Nothing here should reach the owner.**
+
+---
+
 ## Night 18 — 2026-12-29 (lanes chosen by STALENESS: **V4** and **V1**)
 
 **Branch `AmmarArnt/nightly-research-n18`, cut fresh from `origin/main` at `3dfc2df`** — which carries
@@ -4174,6 +4420,23 @@ BREAKTHROUGH CANDIDATES: none
 
 ## ⚠ FILE-LEVEL BREAKTHROUGH LINE (most recent night; this file is reverse-chronological)
 
+**BREAKTHROUGH CANDIDATES (night 19, 2026-12-30): none.** **Tonight's two strongest results are both
+NEGATIVE and both fired against the lane that proposed them** — `K-49-C1` killed the *POLE* branch
+elevation's driver-independence (*POLE* falls in 4 of 4 fusion-knockdown contrasts in a second independent
+provider, so it is a **driver-contingent read-out**, live on ~0.36 of the posterior), and the scan's own
+best antigen pointer, **NY-ESO-1 / MAGE-A4, is near-absent** in the only round-cell-adjacent stratum that
+exists. **The one positive — PRAME 8/8 in CIC-rearranged sarcoma vs 2/10 Ewing, junction-agnostic, V4's
+first candidate antigen since `VTCN1` died — is ONE NIGHT OLD, rests on 18 patients from a SINGLE pathology
+provider with molecular confirmation NOT established, and arrives with its own refutation attached: PRAME
+is a NUCLEAR antigen requiring proteasome → TAP → HLA-I, which is precisely the chain the CIC branch's one
+IFN-axis deficit disables. THE BRANCH WITH THE ANTIGEN IS THE BRANCH THAT CANNOT PRESENT IT, and it is NOT
+independent of `L-V4-IFN-INPUT`.** **`L-V1-CDK-BRANCHDIFF` stays HELD at `CORROBORATED`**: Sim 51 searched
+GEO and ArrayExpress for the cohort that would unblock it and **did not find one**, and **both lane leads,
+asked the same question independently, agreed it must not be promoted on what was found.** **Nothing here
+should reach the owner.** Full reasoning: night 19 §12.
+
+<details><summary>Previous night's line (night 18, 2026-12-29) — kept for the record</summary>
+
 **BREAKTHROUGH CANDIDATES (night 18, 2026-12-29): none.** One row reached the three-night bar on paper —
 **`L-V1-CDK-BRANCHDIFF`** — and it is **deliberately held at `CORROBORATED`**: its third night's
 comparator and assay changed together (the same four-way confound night 17 used to refuse a *negative*
@@ -4183,3 +4446,5 @@ strongest results are both NEGATIVE and both fired against the lane that propose
 is not a replacement antigen; `CCND2` is driver-dependent). **`CD274`/PD-L1 as one IFN-axis deficit is
 the most interesting new mechanism and it is one night old, fusion-contingent, and a hazard as much as a
 lever.** **Nothing here should reach the owner.** Full reasoning: night 18 §11.
+
+</details>
