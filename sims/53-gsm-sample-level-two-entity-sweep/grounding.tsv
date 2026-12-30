@@ -1,0 +1,30 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Cell	CIC-DUX4
+CIC	0.354	0	12
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.432	14	18
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.705	19	41
+oncology_detection_superclinical	Cell	CIC	0.218	42	45
+oncology_detection_superclinical	Gene_or_gene_product	NUTM1
+ATXN1	0.828	47	58
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.858	60	64
+oncology_detection_superclinical	Cancer	capicua	0.568	65	72
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.942	73	78
+oncology_detection_superclinical	Gene_or_gene_product	ETS	0.933	80	83
+oncology_detection_superclinical	Cancer	Ewing sarcoma
+undifferentiated round cell sarcoma
+high-grade neuroepithelial tumor	0.800	84	166
+oncology_detection_superclinical	Cellular_component	DNA	0.241	167	170
+oncology_detection_superclinical	Cell	HEK293T	0.606	183	190
+oncology_detection_superclinical	Gene_or_gene_product	cyclin E1	0.921	191	200
+oncology_detection_superclinical	Cell	CCNE1
+WEE1
+ETV4	0.502	201	216
+oncology_detection_superclinical	Cancer	DUSP6
+patient-derived xenograft	0.696	217	248
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.473	0	8
+pharma_detection_superclinical	CHEM	CIC-rearranged	0.582	19	33
+disease_detection_superclinical	DISEASE	sarcoma	0.958	34	41
+disease_detection_superclinical	DISEASE	capicua	0.960	65	72
+disease_detection_superclinical	DISEASE	Ewing sarcoma
+undifferentiated round cell sarcoma	0.873	84	133
+disease_detection_superclinical	DISEASE	neuroepithelial tumor	0.955	145	166

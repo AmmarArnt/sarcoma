@@ -1,0 +1,48 @@
+gsm-level  "CIC-DUX4"                                    count=  116 returned=116
+gsm-level  "CIC::DUX4"                                   count=  116 returned=116
+gsm-level  "CIC-rearranged"                              count=   19 returned=19
+gsm-level  "CIC rearranged"                              count=   19 returned=19
+gsm-level  "CIC-fused"                                   count=    3 returned=3
+gsm-level  "CIC fusion"                                  count=   13 returned=13
+gsm-level  "CIC-NUTM1"                                   count=    0 returned=0
+gsm-level  "CIC::NUTM1"                                  count=    0 returned=0
+gsm-level  "undifferentiated round cell sarcoma"         count=    0 returned=0
+gsm-level  "Ewing-like sarcoma"                          count=    1 returned=1
+gsm-level union: 152 sample records; failed queries: []
+series reachable from those samples: 19
+gse-level  CIC-DUX4                                      count=   20 returned=20
+gse-level  CIC-rearranged                                count=   12 returned=12
+gse-level  CIC::DUX4                                     count=   23 returned=23
+gse-level  undifferentiated round cell sarcoma           count=   10 returned=10
+series from un-truncated series-level queries: 31
+K-53-G0 adequacy gate: recovered ['GSE245914', 'GSE248116', 'GSE60740'] of ['GSE245914', 'GSE248116', 'GSE60740'] -> PASS
+total distinct series: 35; NEW relative to Sim 51's 26: 9
+
+GSE39262  n=51 GPL96 [Homo sapiens] Expression profiling by array via=+gse cic_gsm_hits=0
+   Human sarcoma cell lines and untransformed cells
+
+GSE51334  n=993 GPL5648;5668;9973;14965;15656;5666;5729;5646;11620;9115;8840;9052;11154;13112;9156;15651;9250;5669;10999;15436;5649;15225;9185;5644;5667 [Homo sapiens; Mus musculus] Other via=+gse cic_gsm_hits=0
+   DNA replication-timing boundaries separate stable chromosome domains with cell-type-specific functions
+
+GSE56900  n=2 GPL11154 [Homo sapiens] Expression profiling by high throughput sequencing via=+gse cic_gsm_hits=0
+   RUNX3 Facilitates Growth of Ewing Sarcoma Cells
+
+GSE223546  n=13 GPL21145;13534 [Homo sapiens] Methylation profiling by array via=gsm cic_gsm_hits=13
+   Pediatric-type high-grade neuroepithelial tumors with CIC gene fusion share a common DNA methylation signature
+
+GSE257294  n=2 GPL21306 [Drosophila melanogaster] Genome binding/occupancy profiling by high throughput sequencing via=gsm cic_gsm_hits=2
+   TF ChIP-seq from whole organism (ENCSR073PHL)
+
+GSE257679  n=1 GPL21306 [Drosophila melanogaster] Genome binding/occupancy profiling by high throughput sequencing via=gsm cic_gsm_hits=1
+   Control ChIP-seq from whole organism (ENCSR860XAM)
+
+GSE295624  n=9 GPL24676 [Homo sapiens] Expression profiling by high throughput sequencing via=+gse cic_gsm_hits=0
+   First Generation Tools for the Modeling of Capicua-Family Fusion Oncoprotein-Driven Cancers (April 2023 Dataset)
+
+GSE295625  n=6 GPL34284 [Homo sapiens] Expression profiling by high throughput sequencing via=+gse cic_gsm_hits=0
+   First Generation Tools for the Modeling of Capicua-Family Fusion Oncoprotein-Driven Cancers (February 2025 Dataset)
+
+GSE320108  n=20 GPL24106 [Homo sapiens] Methylation profiling by high throughput sequencing via=gsm cic_gsm_hits=1
+   Integrating copy number, methylation, and fusion detection in one assay: A Nanopore sequencing approach for pediatric and adults’ rare tumors diagnosis
+
+failed queries (a failure is NOT a nil): []

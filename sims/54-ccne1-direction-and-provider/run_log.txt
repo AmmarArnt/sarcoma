@@ -1,0 +1,323 @@
+Sim 54 - CCNE1 on a genuinely independent axis. V1 lane, night 20.
+UTC now: 2026-12-30T05:48:46.292059+00:00
+python 3.13.18 numpy 2.4.6
+DECLARED PRIOR: P(CCNE1 is a driver-contingent read-out) = 0.93
+This is a REPLICATION WITH A LOOK ALREADY TAKEN on the knockdown axis;
+arms A, B and D are the independent ones; arm C credits NO night.
+
+======================================================================================
+ARM A - GSE295624, ectopic CIC::DUX4 / CIC::NUTM1 in 293T (gain-of-function)
+======================================================================================
+Group assignment from GEO !Sample_description 'Library name:' - NOT guessed:
+  A1,A2,A3 = 293T empty vector            (GSM8953892-894)
+  B1,B2,B3 = 293T HA-CIC(ex20)::NUTM1(ex6) (GSM8953895-897)
+  D1,D2,D3 = 293T HA-CIC::DUX4             (GSM8953898-900)
+Transient transfection, RNA at 48 h, replicates transfected on separate days.
+n_patients = 1 BY CONSTRUCTION (one immortalised cell line). ADR-0033.
+
+provider logcpm: 15811 symbols, columns ['A1', 'A2', 'A3', 'B1', 'B2', 'B3', 'D1', 'D2', 'D3']
+counts matrix: 62700 Ensembl genes x 9 samples, cols ['A1', 'A2', 'A3', 'B1', 'B2', 'B3', 'D1', 'D2', 'D3']
+
+======================================================================================
+K-54-A0 - ADEQUACY GATE, EVALUATED FIRST
+======================================================================================
+(i) presence, provider logcpm (symbols): {'ETV1': True, 'ETV4': True, 'ETV5': True, 'DUSP6': True, 'CCNE1': True}
+(i) presence, counts via Ensembl map  : {'ETV1': True, 'ETV4': True, 'ETV5': True, 'DUSP6': True, 'CCNE1': True}
+    ETV4: secondary {'EV': -0.699457731142321, 'NUTM1': 8.424426538607841, 'DUX4': 8.208568470106531} | primary {'EV_CPM': 0.534831733765517, 'NUTM1': 7.075221420032586, 'DUX4': 6.901015611912597, 'NUTM1_CPM': 205.97345213120457, 'DUX4_CPM': 182.43131086973005}
+    ETV5: secondary {'EV': -0.0925215348194837, 'NUTM1': 8.346540824608184, 'DUX4': 7.944138345792624} | primary {'EV_CPM': 0.861673348844444, 'NUTM1': 7.323796270586182, 'DUX4': 6.963487137806715, 'NUTM1_CPM': 297.2537007606385, 'DUX4_CPM': 231.33892973984504}
+    DUSP6: secondary {'EV': -1.21056992859601, 'NUTM1': 7.16954893787541, 'DUX4': 6.092920554108811} | primary {'EV_CPM': 0.34694380383519774, 'NUTM1': 5.512831562912547, 'DUX4': 4.499269038672218, 'NUTM1_CPM': 60.50028640502555, 'DUX4_CPM': 29.46242100609336}
+(ii) median(ETV4,ETV5,DUSP6) rise, SECONDARY: CIC::NUTM1 +8.3465 | CIC::DUX4 +7.9441   (bar > +1.0 under BOTH)
+(ii) same, PRIMARY statistic: CIC::NUTM1 +7.0752 | CIC::DUX4 +6.9010
+(iii) housekeeping (secondary): {'ACTB': {'NUTM1': 0.2774, 'DUX4': 0.063}, 'GAPDH': {'NUTM1': -0.0315, 'DUX4': -0.158}, 'RPL13A': {'NUTM1': -0.0249, 'DUX4': -0.0889}, 'PPIA': {'NUTM1': -0.0097, 'DUX4': -0.0875}, 'TUBB': {'NUTM1': -0.0738, 'DUX4': -0.1431}}
+(iii) movers: 0 of 5 (bar <= 1)
+
+*** K-54-A0 = PASS  [(i) True (ii) True (iii) True]
+
+======================================================================================
+K-54-A2 - CEILING PROBE (declared pre-run, cannot be chosen after A1)
+======================================================================================
+genes with EV median CPM >= 10.0: 10055
+CCNE1 EV median CPM = 29.548 -> percentile 30.10 among expressed genes
+*** K-54-A2 = BELOW_TOP_DECILE_ceiling_EXCLUDED_as_the_explanation
+
+======================================================================================
+ARM A panel - all targets, SECONDARY (provider log2-CPM) and PRIMARY
+======================================================================================
+gene       EV_logcpm  NUTM1_sec   DUX4_sec  NUTM1_pri   DUX4_pri     EV_CPM
+CCNE1         4.8743    +0.5375    +0.5723    +0.4722    +0.5461      29.55
+CDK2          6.8814    -0.1031    -0.0567    -0.1405    -0.0540     117.85
+ETV1          1.3660    +4.6917    +3.6190    +4.2219    +3.2108       2.53
+ETV4         -0.6995    +8.4244    +8.2086    +7.0752    +6.9010       0.53
+ETV5         -0.0925    +8.3465    +7.9441    +7.3238    +6.9635       0.86
+DUSP6        -1.2106    +7.1695    +6.0929    +5.5128    +4.4993       0.35
+CCND2         5.3637    -0.0842    +0.0446    -0.1341    +0.0450      41.52
+POLE          7.8745    +1.0269    +0.9200    +0.9846    +0.9382     234.66
+CCND1         6.4019    +2.2666    +1.4375    +2.2159    +1.4301      84.50
+CDK4          8.2224    -0.0705    -0.0229    -0.1035    -0.0165     301.73
+CDK6          6.8367    -0.0873    -0.1717    -0.1393    -0.1689     115.42
+RB1           5.6977    +0.1329    -0.0968    +0.1123    -0.0794      51.83
+CDKN2A        8.4209    +0.1814    -0.0717    +0.1219    -0.0712     347.70
+CDKN1A        4.8110    -0.1194    -0.0860    -0.1476    -0.0819      28.28
+MYC           7.6190    +0.0088    -0.1181    -0.0243    -0.1112     198.57
+WEE1          6.0602    +0.4738    +0.0681    +0.4350    +0.0704      66.90
+CHEK1         5.9287    +0.0965    +0.2013    +0.0418    +0.2048      61.47
+E2F1          6.5866    -0.0014    +0.0497    -0.0251    +0.0568      96.41
+MKI67         8.2419    +0.0930    -0.0750    +0.0398    -0.0734     305.83
+SPRY4        -3.4938   +10.0383    +8.9696    +6.5208    +5.5260       0.00
+POLE2         4.8100    -0.1302    -0.0933    -0.1830    -0.0900      28.38
+POLE3         7.3003    +0.0392    +0.0405    -0.0148    +0.0352     159.19
+POLE4         5.3333    -0.0461    -0.0987    -0.0969    -0.0903      40.65
+POLD1         7.4766    +0.0095    +0.0896    -0.0237    +0.0905     179.89
+POLA1         6.6842    -0.0773    -0.0780    -0.0951    -0.0612     102.78
+PRIM1         4.9748    -0.3485    -0.2829       +nan       +nan        nan
+PCNA          7.9258    +0.1036    -0.0939    +0.0493    -0.0872     245.64
+MCM2          8.9828    +0.0451    -0.0257    -0.0080    -0.0243     511.16
+MCM3          8.6242    -0.0277    -0.0326    -0.0876    -0.0323     400.32
+MCM4          9.2786    -0.0410    -0.0656    -0.0920    -0.0561     626.22
+MCM5          8.2636    -0.0947    +0.1058    -0.1276    +0.1069     310.46
+MCM6          8.0111    +0.1571    +0.0169    +0.0966    -0.0014     261.71
+MCM7          9.4318    +0.2605    +0.0143    +0.2010    -0.0040     700.75
+GINS2         6.6450    -0.1012    -0.0403    -0.1392    -0.0446     101.47
+CDC45         6.8646    -0.0950    +0.0324    -0.1539    +0.0139     118.17
+RFC4          6.2531    +0.0004    +0.0396    -0.0580    +0.0346      77.31
+MKI67         8.2419    +0.0930    -0.0750    +0.0398    -0.0734     305.83
+TOP2A         8.9084    -0.0937    -0.1094       +nan       +nan        nan
+RRM2          7.9029    +0.0506    -0.0111       +nan       +nan        nan
+TYMS          7.2051    -0.0366    -0.2069       +nan       +nan        nan
+
+======================================================================================
+K-54-A1 - THE DIRECTION TEST
+======================================================================================
+CCNE1 under ectopic CIC::DUX4   : secondary +0.5723 | primary +0.5461
+CCNE1 under ectopic CIC::NUTM1  : secondary +0.5375 | primary +0.4722
+bars: > +1.0 READOUT | |d| <= 1.0 INDETERMINATE | < -1.0 CONTRADICTS
+
+*** K-54-A1 = INDETERMINATE_ceiling_not_excluded
+*** DECLARED IN ADVANCE: a FLAT CCNE1 in 293T is NOT evidence of driver-
+*** independence. 293T carries SV40 large T and adenoviral E1A; RB and p53
+*** function are compromised and E2F is already de-repressed.
+
+======================================================================================
+ARM C - GSE248116: CCNE1 MINUS the replication panel (METHOD ONLY, NO NIGHT)
+======================================================================================
+DECLARED IN ADVANCE: this arm is on data ALREADY READ by Sims 47 and 49.
+It credits NO night. It computes a quantity Sim 49 computed for POLE and
+never computed for CCNE1.
+⚠ D-54-1: 81453 of 578200 values are NON-INTEGER. The file is named 'counts' but is not purely integer. K-54-C0 adjudicates same-quantity.
+matrix (57820, 10), columns: ['L3_CDS1_CTRL_Rep1', 'L3_CDS1_CIC_DUX4_KDQ_Rep1', 'L3_CDS1_CIC_DUX4_KDS_Rep1', 'L4_CDS2_CTRL_Rep1', 'L4_CDS2_CIC_DUX4_KDQ_Rep1', 'L4_CDS2_CIC_DUX4_KDS_Rep1', 'CDS2_Degrader_Exp_A_control', 'CDS2_Degrader_Exp_A_100_mM', 'CDS2_Degrader_Exp_B_control', 'CDS2_Degrader_Exp_B_100_mM']
+
+======================================================================================
+K-54-C0 - REPRODUCTION GATE (A GATE - CREDITS NO NIGHT), EVALUATED FIRST
+======================================================================================
+contrast   CCNE1 exp  CCNE1 got      |d|  panel exp  panel got      |d|
+CDS1/Q       -2.6504    -2.6504   0.0000    -1.5188    -1.5188   0.0000
+CDS1/S       -1.5831    -1.5831   0.0000    -1.2105    -1.2105   0.0000
+CDS2/Q       -1.4145    -1.4145   0.0000    -1.0517    -1.0517   0.0000
+CDS2/S       -1.2069    -1.2069   0.0000    -1.2513    -1.2513   0.0000
+
+*** K-54-C0 = PASS (bar 0.01). THIS IS A GATE AND
+*** CREDITS NO NIGHT.
+
+======================================================================================
+K-54-C1 - CCNE1 MINUS the 20-gene replication-panel median, per contrast
+======================================================================================
+Sim 49 published both columns side by side and never subtracted them.
+contrast      CCNE1  panel med    margin  beyond -0.5?
+CDS1/Q      -2.6504    -1.5188   -1.1316           YES
+CDS1/S      -1.5831    -1.2105   -0.3726            no
+CDS2/Q      -1.4145    -1.0517   -0.3628            no
+CDS2/S      -1.2069    -1.2513   +0.0445            no
+
+beyond -0.5 in 1 of 4 (bar >= 3)
+*** K-54-C1 = NOT_SEPARABLE_FROM_THE_PROLIFERATION_PROGRAMME
+
+For comparison, Sim 49's POLE margins were -2.2810 / -0.5678 / -0.7099 /
+-0.6686 -> 4 of 4 beyond -0.5 (POLE_FALLS_BEYOND_THE_PANEL).
+
+SENSITIVITY (D-54-2) - the same margin under two other panel choices:
+  PANEL_V1_N20 (this run's first, wrong, list): margins [-1.2241, -0.4128, -0.5012, 0.0166] -> 2 of 4 beyond -0.5 -> NOT_SEPARABLE_FROM_THE_PROLIFERATION_PROGRAMME
+  Sim 49's PUBLISHED medians: margins [-1.1316, -0.3726, -0.3628, 0.0444] -> 1 of 4 beyond -0.5 -> NOT_SEPARABLE_FROM_THE_PROLIFERATION_PROGRAMME
+  => THE VERDICT IS ROBUST TO THE PANEL CHOICE: no choice reaches the 3-of-4 bar.
+
+======================================================================================
+ARM D - GSE291596: tagtociclib 200 nM vs DMSO, CIC01 and CIC02 (PMID 42972022)
+======================================================================================
+Group assignment from GEO !Sample_title - NOT guessed. 3 vs 3 per line.
+⚠ A CDK2 INHIBITOR IS A DRUG AND THIS IS A CELL-LINE EXPERIMENT. Nothing here
+  is a recommendation, a dose, or a statement about any individual.
+  GSM8838196_RNA-C1.counts.txt.gz: 57500 rows
+  GSM8838197_RNA-C2.counts.txt.gz: 57500 rows
+  GSM8838198_RNA-C3.counts.txt.gz: 57500 rows
+  GSM8838199_RNA-C4.counts.txt.gz: 57500 rows
+  GSM8838200_RNA-C5.counts.txt.gz: 57500 rows
+  GSM8838201_RNA-C6.counts.txt.gz: 57500 rows
+  GSM8838202_RNA-C7.counts.txt.gz: 57500 rows
+  GSM8838203_RNA-C8.counts.txt.gz: 57500 rows
+  GSM8838204_RNA-C9.counts.txt.gz: 57500 rows
+  GSM8838205_RNA-C10.counts.txt.gz: 57500 rows
+  GSM8838206_RNA-C11.counts.txt.gz: 57500 rows
+  GSM8838207_RNA-C12.counts.txt.gz: 57500 rows
+genes common to all 12: 57500
+
+======================================================================================
+K-54-D0 - ADEQUACY GATE, EVALUATED FIRST
+======================================================================================
+(i) group sizes: {('CIC01', 'DMSO'): 3, ('CIC01', 'TAG'): 3, ('CIC02', 'DMSO'): 3, ('CIC02', 'TAG'): 3}
+(iii) genes at control CPM >= 10.0: {'CIC01': 9258, 'CIC02': 8739} (bar >= 7000 each)
+(ii) housekeeping: {'ACTB': {'CIC01': -0.1249, 'CIC02': -0.0901}, 'GAPDH': {'CIC01': -0.075, 'CIC02': 0.031}, 'RPL13A': {'CIC01': -0.1544, 'CIC02': 0.0502}, 'PPIA': {'CIC01': 0.0528, 'CIC02': -0.003}, 'TUBB': {'CIC01': -0.0334, 'CIC02': 0.1891}}
+(ii) movers: 0 of 5 (bar <= 1)
+
+*** K-54-D0 = PASS [(i) True (ii) True (iii) True]
+
+======================================================================================
+ARM D - the panel under CDK2 inhibition
+======================================================================================
+gene           CIC01      CIC02  DMSO CPM 01  DMSO CPM 02
+CCNE1        +0.3582    +0.7174       281.80        32.35
+CDK2         +0.1186    +0.1791        63.30        52.08
+ETV1         +0.0288    +0.0235       547.36       345.40
+ETV4         -0.2339    -0.1697       776.20       613.96
+ETV5         -0.2131    -0.1427       771.94       735.36
+DUSP6        -0.2143    -0.3485        23.16        37.53
+CCND2        +0.0342    -0.0473       704.89       951.63
+POLE         -0.0612    -0.0093      1444.75       750.29
+CCND1        +0.1834    +0.3202       768.99       538.41
+CDK4         +0.0513    +0.1109       328.38       168.00
+CDK6         +0.3451    +0.2347         6.64        43.14
+RB1          +0.0271    +0.3694        18.12        14.68
+CDKN2A       +0.0323    -0.1466       139.54        66.71
+CDKN1A       +0.0137    +0.3266       307.18         4.28
+MYC          -0.0915    -0.1930       283.22       193.80
+WEE1         -0.0086    -0.0174        44.84        26.46
+CHEK1        -0.0632    +0.0762        31.99        21.16
+E2F1         -0.0379    +0.2069        67.73        48.53
+MKI67        -0.1543    +0.1150       258.15       203.04
+SPRY4        -0.1969    +0.1169        68.20        41.51
+POLE2        +0.2321    +0.2139         8.86         5.13
+POLE3        -0.0378    +0.1657       114.79        71.54
+POLE4        -0.0447    +0.2130        14.49         9.46
+POLD1        -0.1779    +0.0813       136.87       108.67
+POLA1        +0.1795    +0.4415        45.19        41.98
+PRIM1                ABSENT - coverage gap, never a zero
+PCNA         +0.0515    -0.0055       178.23       112.01
+MCM2         -0.0813    +0.2375       230.36       133.48
+MCM3         +0.0018    +0.2836       235.51       187.42
+MCM4         +0.1827    +0.4157       305.89       124.89
+MCM5         +0.0701    +0.2489       154.52        69.68
+MCM6         +0.0904    +0.2888       148.43        62.06
+MCM7         -0.1003    +0.1903       352.77       242.41
+GINS2        -0.0601    +0.1730        55.54        43.69
+CDC45        +0.0753    +0.2928        37.36        22.58
+RFC4         +0.1029    +0.0451        30.87        26.73
+MKI67        -0.1543    +0.1150       258.15       203.04
+TOP2A                ABSENT - coverage gap, never a zero
+RRM2                 ABSENT - coverage gap, never a zero
+TYMS                 ABSENT - coverage gap, never a zero
+
+======================================================================================
+K-54-D1 - THE PHENOTYPE-LENS TEST (a hazard question, not a therapeutic one)
+======================================================================================
+CIC01: replication-panel median = +0.0267 (n=16 of 20)
+CIC02: replication-panel median = +0.2135 (n=16 of 20)
+bar: panel median < -0.5 in BOTH lines
+
+*** K-54-D1 = ARREST_SIGNATURE_NOT_ESTABLISHED_on_this_bar
+
+======================================================================================
+K-54-D2 - EXPLORATORY, NO BAR SET IN ADVANCE (disclosed as such)
+======================================================================================
+  CCNE1    CIC01    +0.3582  CIC02    +0.7174
+  CDK2     CIC01    +0.1186  CIC02    +0.1791
+  MYC      CIC01    -0.0915  CIC02    -0.1930
+  E2F1     CIC01    -0.0379  CIC02    +0.2069
+  CDKN1A   CIC01    +0.0137  CIC02    +0.3266
+  WEE1     CIC01    -0.0086  CIC02    -0.0174
+  POLE     CIC01    -0.0612  CIC02    -0.0093
+  CCND2    CIC01    +0.0342  CIC02    -0.0473
+Promoted on nothing. Hypothesis-generating only.
+
+======================================================================================
+ARM B - GSE248040: DUX4 MNase-ChIP occupancy, CDS1 + CDS2 (hg19 bigWigs)
+======================================================================================
+ADR-0027: these are REMOTE RANGE READS of served objects ->
+SERVED-OBJECT FINGERPRINT, NO sha256.
+⚠ The bigWigs are CPM-normalised (bamCoverage), NOT spike-in normalised, so a
+  ratio to the MATCHED INPUT is the only defensible statistic here.
+pyBigWig 0.3.30
+hg19 TSS fetched LIVE from UCSC api.genome.ucsc.edu (ncbiRefSeqCurated), never from memory:
+  CCNE1: {'chrom': 'chr19', 'strand': '+', 'tss': 30302897, 'tx': 'NM_001322262.2', 'txStart': 30302897, 'txEnd': 30315219, 'n_tx_with_this_name2': 4, 'all_tss': [30302897]}
+  ETV4: {'chrom': 'chr17', 'strand': '-', 'tss': 41623708, 'tx': 'NM_001079675.5', 'txStart': 41605213, 'txEnd': 41623708, 'n_tx_with_this_name2': 8, 'all_tss': [41607803, 41623267, 41623708]}
+  ETV5: {'chrom': 'chr3', 'strand': '-', 'tss': 185826878, 'tx': 'NM_004454.3', 'txStart': 185764102, 'txEnd': 185826878, 'n_tx_with_this_name2': 1, 'all_tss': [185826878]}
+  DUSP6: {'chrom': 'chr12', 'strand': '-', 'tss': 89746278, 'tx': 'NM_001946.4', 'txStart': 89741011, 'txEnd': 89746278, 'n_tx_with_this_name2': 2, 'all_tss': [89746278]}
+  CCND2: {'chrom': 'chr12', 'strand': '+', 'tss': 4382927, 'tx': 'NM_001759.4', 'txStart': 4382927, 'txEnd': 4414519, 'n_tx_with_this_name2': 1, 'all_tss': [4382927]}
+  POLE: {'chrom': 'chr12', 'strand': '-', 'tss': 133263928, 'tx': 'NM_006231.4', 'txStart': 133200347, 'txEnd': 133263928, 'n_tx_with_this_name2': 1, 'all_tss': [133263928]}
+
+windows (TSS +/- 2000 bp; DESERT verified live to have ZERO ncbiRefSeqCurated genes within +/-250 kb):
+  CCNE1: chr19:30300897-30304897
+  ETV4: chr17:41621708-41625708
+  ETV5: chr3:185824878-185828878
+  DUSP6: chr12:89744278-89748278
+  CCND2: chr12:4380927-4384927
+  POLE: chr12:133261928-133265928
+  DESERT: chr4:35000000-35002000
+  CDS1_DUX4_1: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 346, 'sumData': 308974548, 'sumSquared': 663999953}
+  CDS1_DUX4_2: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 307, 'sumData': 308977456, 'sumSquared': 510070619}
+  CDS1_Input_1: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 386, 'sumData': 308973817, 'sumSquared': 742772155}
+  CDS1_Input_2: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 358, 'sumData': 308974645, 'sumSquared': 675670355}
+  CDS2_DUX4_1: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 117, 'sumData': 308984002, 'sumSquared': 171514172}
+  CDS2_DUX4_2: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 139, 'sumData': 308983064, 'sumSquared': 193454969}
+  CDS2_Input_1: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 198, 'sumData': 308981094, 'sumSquared': 297500042}
+  CDS2_Input_2: 297 chroms, header {'version': 4, 'nLevels': 8, 'nBasesCovered': 3234834689, 'minVal': 0, 'maxVal': 196, 'sumData': 308981350, 'sumSquared': 300356185}
+
+mean coverage per window:
+track               CCNE1       ETV4       ETV5      DUSP6      CCND2       POLE     DESERT
+CDS1_DUX4_1        0.1806     0.6048     0.6771     0.5127     0.1845     0.8239     0.1127
+CDS1_DUX4_2        0.1508     0.6520     0.7196     0.5384     0.2143     0.5089     0.1239
+CDS1_Input_1       0.0429     0.0834     0.0630     0.0564     0.0375     0.0400     0.1325
+CDS1_Input_2       0.0556     0.0888     0.0769     0.0623     0.0468     0.0287     0.1227
+CDS2_DUX4_1        0.1389     0.5251     0.5167     0.3888     0.1485     0.8468     0.0558
+CDS2_DUX4_2        0.1526     0.6022     0.6206     0.4062     0.1808     0.7609     0.0987
+CDS2_Input_1       0.0422     0.0649     0.0766     0.0398     0.0426     0.0132     0.1492
+CDS2_Input_2       0.0649     0.0833     0.0777     0.0739     0.0333     0.0247     0.1379
+
+======================================================================================
+K-54-B0 - ADEQUACY GATE, EVALUATED FIRST
+======================================================================================
+(i) all loci resolvable on every served chrom list: True 
+(ii) POSITIVE CONTROL - DUX4/Input over ETV4 and ETV5 promoters (bar >= 2.0 in BOTH lines):
+    ETV4: CDS1_1=7.251 CDS1_2=7.339 CDS2_1=8.090 CDS2_2=7.232
+    ETV5: CDS1_1=10.749 CDS1_2=9.362 CDS2_1=6.742 CDS2_2=7.990
+(ii) => True
+(iii) NEGATIVE CONTROL - gene desert (bar < 1.5): CDS1_1=0.850 CDS1_2=1.010 CDS2_1=0.374 CDS2_2=0.716
+(iii) => True
+
+*** K-54-B0 = PASS [(i) True (ii) True (iii) True]
+
+======================================================================================
+K-54-B1 - DUX4 occupancy at the CCNE1 promoter
+======================================================================================
+locus         CDS1_1     CDS1_2     CDS2_1     CDS2_2
+CCNE1          4.215      2.714      3.291      2.352
+ETV4           7.251      7.339      8.090      7.232
+ETV5          10.749      9.362      6.742      7.990
+DUSP6          9.088      8.646      9.761      5.499
+CCND2          4.921      4.574      3.484      5.433
+POLE          20.620     17.727     64.183     30.837
+DESERT         0.850      1.010      0.374      0.716
+
+CCNE1: 4 of 4 replicates >= 2.0; 0 < 1.5
+*** K-54-B1 = OCCUPIED
+
+======================================================================================
+CRITERIA SUMMARY
+======================================================================================
+  K-54-A0: PASS
+  K-54-A1: INDETERMINATE_ceiling_not_excluded
+  K-54-A2: BELOW_TOP_DECILE_ceiling_EXCLUDED_as_the_explanation
+  K-54-B0: PASS
+  K-54-B1: OCCUPIED
+  K-54-C0: PASS
+  K-54-C1: NOT_SEPARABLE_FROM_THE_PROLIFERATION_PROGRAMME
+  K-54-D0: PASS
+  K-54-D1: ARREST_SIGNATURE_NOT_ESTABLISHED_on_this_bar
+  K-54-D2: EXPLORATORY_no_bar

@@ -56,7 +56,25 @@ functional DDR assay) — and whose clinical course is correspondingly poor:
 > upregulation compromising the G1/S transition and conferring a dependence on the G2/M checkpoint kinase
 > WEE1** — which meets night 18's unexplained `CCNE1` Δ **+4.8152, Cliff's δ = 1.0** in CIC-DUX4 primary
 > tumours from the other side. **Logged here as a pointer; no vector has examined WEE1 and it is
-> `UNEXAMINED`, not supported.** 5-year OS **43%** vs **77%** in
+> `UNEXAMINED`, not supported.**
+>
+> **⚠ Correction to the sentence just above, 2026-12-30 (night 20) — the SOURCE was wrong, the pointer
+> stands.** PMID 40760094 is **not** the primary source for the *CCNE1* → G1/S → WEE1 dependency; it
+> restates it as background and its own result is *POLE*. The primary sources, both abstracts read live
+> from NCBI on 2026-12-30: **PMID 31329165** (*J Clin Invest* 2019, doi 10.1172/JCI126366 — *CCNE1* and
+> *ETV4* as direct, "neomorphic" CIC-DUX4 targets, and a dependence on the CCNE–CDK2 complex) and
+> **PMID 35315355** (*JCI Insight* 2022, doi 10.1172/jci.insight.152293 — WEE1 as a vulnerability in
+> patient-derived CIC-DUX4 sarcoma, genetic and pharmacologic, in vitro and in vivo). **Two consequences
+> for how this baseline reads it:** (i) PMID 35315355's own first sentence frames CIC-DUX4 sarcoma as
+> *"chemotherapy-insensitive"* — the vulnerability was characterised in the phenotype this baseline is
+> **not** (§5a: down-weight sharply); (ii) all three papers come from **one laboratory**, so they are not
+> three independent providers. ~~**WEE1 was unexamined *by this repository*, not by the literature.**~~
+> **— struck the same night, because it is also wrong:** the V3 lane had examined WEE1 **twice** before
+> night 19 called it `UNEXAMINED` (`simulation-output/v3-hot-patching/v6/synthetic-lethality.md`, night 14,
+> and `v7/synthetic-lethality.md` §1.5/§3.3, night 17, which already cites PMID 35315355). **The accurate
+> statement: WEE1 was examined by V3 as an Ewing-proxy and pan-cancer question, and had not been examined
+> against the CIC-branch knockdown, gain-of-function or drug-response data until night 20.** What the
+> vectors found then is in `handoff/HANDOFF.md`, night 20. 5-year OS **43%** vs **77%** in
 stage- and age-matched Ewing sarcoma (**PMID 28346326**, n=115), median OS **18 months** (**PMID
 36537582**, n=79), and in advanced disease a median duration of systemic treatment response of **2.1
 months** (**PMID 35178869**, n=18). The chemo-sensitive phenotype is the one expected of the

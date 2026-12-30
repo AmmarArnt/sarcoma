@@ -1,0 +1,21 @@
+WEE1 kinase is the G2/M checkpoint kinase examined in this simulation.
+PKMYT1 is the membrane-associated tyrosine and threonine specific cdc2-inhibitory kinase.
+CDK1 is cyclin-dependent kinase 1.
+CDK2 is cyclin-dependent kinase 2.
+Cyclin E1 is encoded by CCNE1 and cyclin E2 by CCNE2.
+CDC25A, CDC25B and CDC25C are cell division cycle 25 phosphatases.
+CHEK1 encodes checkpoint kinase 1 and ATR encodes ataxia telangiectasia and Rad3-related protein kinase.
+Adavosertib, also called MK-1775 or AZD1775, is a WEE1 inhibitor.
+Azenosertib is a WEE1 inhibitor and lunresertib is a PKMYT1 inhibitor.
+CIC-DUX4 sarcoma is a small round-cell sarcoma driven by the CIC-DUX4 fusion oncoprotein.
+Ewing sarcoma is driven by EWSR1-FLI1 and related EWSR1-ETS fusions.
+DNA polymerase epsilon catalytic subunit is encoded by POLE.
+ETV1, ETV4 and ETV5 are ETS transcription factors; DUSP6 and SPRY4 are negative feedback regulators of ERK signalling.
+Ifosfamide and cyclophosphamide are oxazaphosphorine alkylating agents.
+Vincristine, doxorubicin and etoposide are used with them in the VDC/IE regimen.
+Rhabdomyosarcoma is a soft tissue sarcoma included here only as a cell line label.
+Tazemetostat is an EZH2 methyltransferase inhibitor.
+TP53 hotspot missense and truncating mutation classes do not separate MK-1775 LN_IC50
+CDKN1A encodes p21 and rises on CIC fusion knockdown alongside WEE1
+PKMYT1 falls on fusion knockdown while WEE1 rises, so the paralogues are not co-regulated
+LY2880070 is an oral CHK1 inhibitor combined with low-dose gemcitabine in Ewing sarcoma

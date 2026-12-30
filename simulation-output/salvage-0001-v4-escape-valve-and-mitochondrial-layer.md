@@ -241,6 +241,23 @@ repression of **homologous-recombination proteins required for recovery from chr
 nuance the abstract also carries and which must travel with the citation: *sequential* administration
 **after** a taxane **did** cooperate in pancreatic models. The antagonism claim is about **concurrency**.
 
+> **⚠ FLAGGED 2026-12-30 (night 20) — NOT a retraction; the DIRECTION of one leg is in question and the row's
+> owner should check it.** Raised by the V3 lane's Synthetic-Lethality specialist and then checked by the
+> night-20 orchestrator against the abstract of PMID 32109375 as served by NCBI on 2026-12-30. Two things
+> in the paragraph above read more strongly than the abstract does: **(i)** the sentence *"not expected to
+> cooperate with DNA-damaging or antimitotic chemotherapies … interfering with S-phase- or mitosis-targeting
+> agents"* is the abstract's statement of the **prior expectation**, which the paper then qualifies — it is
+> not the paper's finding; **(ii)** *"prevent recovery from multiple DNA-damaging agents"* describes the
+> **tumour cells'** recovery, via repression of homologous-recombination proteins, when the inhibitor is
+> given **after** the cytotoxic — i.e. in that paper the HR leg is the mechanism of **cooperation**, not of
+> blunting. **What survives unchanged:** the concurrency concern (G1 arrest during an S-phase-dependent
+> agent), which rests on mechanism and on other sources — the V3 specialist names PMIDs 22751436 and
+> 22733811 as the concurrent-arrest precedents, **both unread by the orchestrator, `[VERIFY]`**. **So `S-A3`
+> should be read as a CONCURRENCY- and SEQUENCE-dependent hazard, and the "`BLUNTS` on all four legs"
+> wording in `handoff/HANDOFF.md` night 19 §4 over-counts: the HR leg does not point toward blunting.**
+> Nothing here is a statement about sequencing anyone's therapy (`SCOPE.md` §3–4); it is a statement about
+> what one abstract says. V4 owns this row and is mandatory on night 21.
+>
 > **✔ CLOSED 2026-12-30 — `[VERIFY — uncorrected-source]` LIFTED from the homologous-recombination leg; the
 > erratum below was READ.** The repository owner personally read erratum **PMID 33049208**, *Cancer Cell*
 > 2020;**38(4):584**, DOI **10.1016/j.ccell.2020.09.012**, on **2026-12-29**, via the publisher's own journal
