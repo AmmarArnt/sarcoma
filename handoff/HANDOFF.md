@@ -274,6 +274,21 @@ field is an enum, so `opus` is the only form it accepts; what it resolved to is 
   paper's finding that *CCNE1* KNOCKDOWN reduced sensitivity — "required" and "grades the response" are
   different claims.** **`K-52-B1` did NOT fire — 23 round-cell lines are screened, so this is a real
   negative and NOT a resource gap** (unlike night 16's ferroptosis block).
+- ⭐⭐ **`K-52-F1` FIRES TOO, AND IT WAS RUN TONIGHT RATHER THAN DEFERRED: TP53 *mutation status* does not
+  separate WEE1-inhibitor response either** — 4 comparisons, `n_both` **956 / 946**, all three classes
+  (hotspot-missense / truncating / wild-type) above the adequacy gate, **nothing clears 0.30 ln-units and
+  nothing reaches p < 0.05.** ⚠⚠ **It AFFIRMATIVELY DE-INTERPRETS arm C's own `TP53` mRNA hit** (−0.2213,
+  `n_both` 699 — the only gene that cleared |rho| ≥ 0.20), **which was uninterpretable as p53 status
+  anyway, because mRNA abundance is not p53 function and missense-mutant p53 is frequently stabilised and
+  highly expressed. Do not quote that mRNA correlation in either direction.** **So BOTH proposed
+  biomarkers for this axis are dead on the same resource.** ⚠ **Confidence held down to 0.80 by the lane
+  itself: DepMap's `no-call` group is NOT wild-type, and that contamination biases toward the null** —
+  `OmicsSomaticMutationsProfile.csv` (502 MB) is the named next source and was **NOT obtained.** ⚠ **And
+  neither GDSC compound is a selective WEE1 inhibitor** (GDSC2 MK-1775 is annotated WEE1 + PLK1), so all
+  three negative legs rest on **multi-target** compounds — the lane said so itself.
+- ⭐ **A provenance upgrade worth adopting beyond this lane: both re-used DepMap matrices were verified
+  against FIGSHARE'S OWN `computed_md5`, with a mismatch coded as a hard fail.** Two HTTP calls, and it
+  catches something **no self-recorded hash can** — a release file silently replaced upstream.
 - ⭐ **`K-52-D1` fires on *WEE1* and on nothing else, in the direction nobody predicted: *WEE1* transcript
   RISES on fusion knockdown (+0.909 `GSE248116`, +0.914 `IB120` — two platforms, two providers, two
   medians agreeing to 0.0053) while the WHOLE EXECUTION MODULE FALLS** (*CCNE1* −1.50/−2.62, *CDK1*
@@ -479,13 +494,14 @@ stratum, not immune infiltrate — and ⚠ **V4 was NOT A LANE TONIGHT, so every
    *WEE1*'s rise travels with a p21 rise (§4). **The discriminating experiments, both runnable on bytes
    already fingerprinted: DUX4 occupancy at the *WEE1* locus in `GSE248040`** (one window, the bigWigs are
    in Sim 54's `MANIFEST.md`), **and an equal-magnitude arrest imposed by an unrelated route.**
-3. **The `TP53` join — it would move TWO lanes.** Sim 52's only gene clearing |rho| ≥ 0.20 against
-   WEE1i `LN_IC50` is **`TP53` mRNA (−0.2213, `n_both` 699)** — ⚠ **uninterpretable as p53 STATUS, because
-   mRNA abundance is not p53 function and missense-mutant p53 is frequently stabilised and highly
-   expressed. Do not quote it either way.** **Join DepMap's somatic-mutation table (hotspot-missense /
-   truncating / wild-type declared before the read).** **This meets night 19's V2 result from the other
-   side: the HSP90/ACSL4/Nrf2-HO-1 call is BLUNT-capable where TP53 is null, and V2 named TP53 status in
-   this class as something it could not establish.**
+3. ⚠ **The `TP53` join was ALREADY RUN tonight — do NOT re-run it as new work.** `K-52-F1` fired
+   (§4): TP53 **mutation status** does not separate WEE1i response, `n_both` 956/946. **What is left is
+   one specific thing: the `no-call` group is not wild-type, and `OmicsSomaticMutationsProfile.csv`
+   (502 MB) — the named next source — was NOT obtained.** ⚠ **This still meets night 19's V2 result from
+   the other side** (the HSP90/ACSL4/Nrf2-HO-1 call is BLUNT-capable where TP53 is null, and V2 named TP53
+   status in this class as something it could not establish) — **but note what tonight's result does and
+   does not do for V2: it is a PAN-CANCER drug-response negative, and TP53 status IN THIS TUMOUR CLASS
+   remains NOT ESTABLISHED. The join cannot establish it, and nothing tonight did.**
 4. **`NCT03568656`'s results, first posted 2026-09-25, are UNREAD** — a p300/CBP study, on V3's axis.
 5. **Read `GSE248040`'s H3K27ac under siCTRL vs fusion knockdown at the *WEE1* / *PKMYT1* / *CCNE1* loci
    and at *HLA-B* / *NLRC5* / *TAP1* / *PSMB8-9*** — V3 pre-registered it and did not run it. ⚠ **No DUX4
@@ -500,7 +516,11 @@ stratum, not immune infiltrate — and ⚠ **V4 was NOT A LANE TONIGHT, so every
 9. **The two-entity cohort: GEO is now CLOSED at both series and sample level** (§1). **The next sources
    are SRA, EGA, dbGaP, cBioPortal and ICGC/TARGET — and the next ones are CONTROLLED-ACCESS, which is a
    RESOURCE BOUNDARY and must be said as one, never as "no dataset exists".**
-10. **Runnable and not run, from V1's own red-team pass: per-tumour CDKN2A against the detection floor**
+10. ⭐ **Adopt V3's provenance upgrade project-wide: verify a re-used remote object against the
+    REPOSITORY'S OWN published checksum** (figshare `computed_md5` for DepMap), not only against a hash we
+    recorded ourselves — two HTTP calls, and it is the only way to catch a release file replaced upstream.
+    **A candidate ADR if a second night finds it useful; not written tonight.**
+11. **Runnable and not run, from V1's own red-team pass: per-tumour CDKN2A against the detection floor**
     (the P1 discriminating test, data on disk), and ⚠ ***CCNE1* COPY NUMBER was never searched at all** —
     it belongs to no current vector.
 
@@ -521,6 +541,12 @@ stratum, not immune infiltrate — and ⚠ **V4 was NOT A LANE TONIGHT, so every
   lowered.**
 - ⚠ **Do not treat "no published WEE1i × alkylator antagonism" as a safety finding.** It is a **gap in the
   literature**, the sign is **schedule-set in ≥ 4 systems**, and the documented harm is **toxicity**.
+- ⚠⚠ **Do not quote Sim 52 arm C's `TP53` mRNA correlation (−0.2213) in EITHER direction.** mRNA
+  abundance is not p53 function, and `K-52-F1` — TP53 **mutation status**, `n_both` 956/946 — found no
+  separation at all. **And do not read `K-52-F1` as establishing TP53 status in this tumour class: it is a
+  pan-cancer drug-response negative and that status is still NOT ESTABLISHED.**
+- ⚠ **Do not read any of Sim 52's three WEE1 drug-response legs as being about a SELECTIVE WEE1
+  inhibitor** — GDSC2's MK-1775 is annotated WEE1 + PLK1, and all three rest on multi-target compounds.
 - ⚠⚠ **Do not say SYMPHONY-1 was stopped** — `NCT04224493` is ACTIVE_NOT_RECRUITING to 2029 — and **do not
   quote a second-primary-malignancy rate: none was read.**
 - ⚠ **Do not check a withdrawal of approval against openFDA.** Three endpoints still carry the drug as
@@ -580,6 +606,12 @@ the four double-colon fusion names return no clean span, while spelled-out forms
 ground fine. **No score was invented anywhere.** **`research_models.py` was NOT RUN by either lane** —
 night 19 saw it fail in both directions in one night, and every load-bearing abstract was read directly
 from NCBI instead.
+
+⭐ **A provenance habit worth keeping, introduced by V3: both re-used DepMap matrices were checked
+against figshare's own `computed_md5` with a mismatch coded as a HARD FAIL** — which catches an upstream
+replacement that a self-recorded hash cannot. **V3's own citation audit: 17 of 17 PMIDs verified live,
+17 of 17 titles consistent with the claim attached, ZERO fabrications — and four claims were WEAKENED by
+that audit while none was upgraded.**
 
 **Registers:** both lanes handed over **ready-to-paste `PROPOSED REGISTER ROWS` / `PROPOSED
 FINDINGS-RANKING ROWS` / `PROPOSED SIM INDEX ROW`** sections **and edited none of those files themselves**
