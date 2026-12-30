@@ -88,14 +88,41 @@ One **identical, well-specified question**, drawn from the night's own evidence,
 at the end of the night. Each answered **independently, without seeing the other's answer** — neither was
 told the other was being asked, and neither was shown any part of the other's reply.
 
-**The question:** *pending — it is drawn from tonight's own evidence and is written only once both lanes
-have returned, so that it is a real question about the night rather than one chosen to flatter an answer.*
+### The question, put to both in identical words
+
+It is drawn from **Sim 51**, which the orchestrator ran tonight, and it is deliberately sited in **a third
+vector's territory (V1)** so that it is **equally unfamiliar to both lanes** and neither can answer it from
+its own night's reading. Each was told explicitly that its own night's work was not being re-judged.
+
+> **The facts given, identical to both:** `GSE245914` (GEO, platform **GPL20301**, one platform) has the
+> per-sample census, read off GEO tonight: **1 × `subtype: CIC-DUX4 sarcoma`** · **2 × `subtype: Ewing
+> sarcoma`, with no fusion stated at sample level** · **3 × `desmoplastic small round cell tumor`** ·
+> **6 of 6 `tissue: Patient-derived xenograft`**. `L-V1-CDK-BRANCHDIFF` is a CIC-vs-Ewing branch elevation
+> of CDK/cyclin genes that **reached three independent nights on night 18 and was deliberately HELD at
+> `CORROBORATED`** rather than promoted, because the third night's comparator and assay changed together;
+> its first two nights rest on **3 lines / 2 patients**, reducing to **one patient** if the contested line
+> is dropped.
+>
+> **The question:** *Does `GSE245914` provide grounds to promote `L-V1-CDK-BRANCHDIFF` from `CORROBORATED`
+> to `OWNER-READY`?* Answer in three parts, under ~250 words: **(1)** yes or no; **(2)** the **single most
+> important** reason, not a list; **(3)** either **(a)** the one change to `GSE245914` that would make it
+> sufficient, **or (b)** that **no** change to it could, and why.
+
+⚠ **Timing, declared: the two were not asked simultaneously.** Lane 2 was asked when it returned; Lane 1
+when it returned. **Both answered after completing their own summaries, and neither saw the other's answer
+or was told the other was being asked.** The de-risking reason is given plainly: the head-to-head is a
+required deliverable and holding it until both had finished would have put it at the mercy of a wrap-up
+signal.
 
 | | **Lane 1 — V2 (`claude-fable-5-2`)** | **Lane 2 — mRNA (`claude-opus-5`)** |
 |---|---|---|
-| **Answer** | pending | pending |
+| **(1) Promote?** | pending | **No.** |
+| **(2) The single decisive reason** | pending | **`n = 1` CIC-DUX4 cannot resolve a branch contrast: a one-sample branch has no within-branch variance and therefore no estimable contrast at all.** Called every other defect secondary to that. Added the ADR-0033 reading — `n_lines = 1`, `n_patients = 1`, **worse than the 3 lines / 2 patients the first two nights already rest on**, so *"this dataset would weaken it while adding a date."* Noted separately that it **does not even remove the confound it was sought for**: the 2 Ewing samples carry **no fusion stated at sample level**, so "EWSR1::ETS" is *"an assumption, not an annotation"* (ADR-0032 — and *"here there isn't one"*). |
+| **(3) What would fix it** | pending | **(b) — no change to `GSE245914` could.** *"The limit is not a parameter or an analysis choice — it is the sample census, and the census is the dataset. Adding samples would make it a different dataset, not a corrected one."* Plus one defect surviving any resampling: **6 of 6 are PDX**, so even a well-powered version answers a question about **PDX models**, while the lead's outstanding need is a **primary-tumour** comparator. Concluded that the held status stands and `GSE245914` is *"a near-miss to record, not a resolution."* |
+| **Tool uses to answer** | pending | **0** — answered from the facts given, researched nothing. |
 
-**Reading the two answers.** pending
+**Reading the two answers.** pending — written once Lane 1's is in, and it will say what the two agree and
+disagree on, **not** which is better.
 
 ---
 
