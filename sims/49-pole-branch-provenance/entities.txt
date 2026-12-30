@@ -1,0 +1,20 @@
+POLE is the catalytic subunit of DNA polymerase epsilon.
+POLE2, POLE3 and POLE4 are accessory subunits of DNA polymerase epsilon.
+CIC-DUX4 sarcoma is a small round-cell sarcoma.
+Ewing sarcoma is driven by the EWSR1-FLI1 fusion.
+EWSR1-NFATc2 sarcoma is a round-cell sarcoma.
+SLFN11 sensitises cells to DNA-damaging agents.
+CCNE1 encodes cyclin E1 and activates CDK2.
+ALDH1A1 and ALDH3A1 detoxify aldophosphamide.
+Ifosfamide and cyclophosphamide are oxazaphosphorine alkylating agents.
+Doxorubicin and etoposide are topoisomerase II poisons.
+Cisplatin, oxaliplatin and mitomycin C are DNA crosslinking agents.
+ACSL4 is required for ferroptosis execution.
+GPX4 detoxifies lipid hydroperoxides.
+HMOX1 encodes heme oxygenase 1.
+NFE2L2 encodes the transcription factor NRF2.
+HSP90AA1 and HSP90AB1 encode HSP90.
+Luminespib, tanespimycin and SNX-2112 are HSP90 inhibitors.
+ETV4 and ETV5 are CIC-DUX4 target genes.
+MKI67, PCNA and MCM2 are proliferation markers.
+CDKN1A encodes p21.

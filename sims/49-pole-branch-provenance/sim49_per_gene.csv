@@ -1,0 +1,164 @@
+arm,gene,delta,med_a,med_b
+"A(i) replication / S-phase panel, tissue",POLE2,2.1535,7.323,5.1696
+"A(i) replication / S-phase panel, tissue",POLE3,0.789,8.4196,7.6306
+"A(i) replication / S-phase panel, tissue",POLE4,0.4985,6.1686,5.67
+"A(i) replication / S-phase panel, tissue",POLD1,2.7015,7.5961,4.8946
+"A(i) replication / S-phase panel, tissue",POLA1,0.8198,6.5431,5.7233
+"A(i) replication / S-phase panel, tissue",PRIM1,1.6211,6.4472,4.8261
+"A(i) replication / S-phase panel, tissue",PCNA,0.7197,11.2793,10.5596
+"A(i) replication / S-phase panel, tissue",MCM2,2.796,9.2153,6.4192
+"A(i) replication / S-phase panel, tissue",MCM3,2.0943,9.8877,7.7934
+"A(i) replication / S-phase panel, tissue",MCM4,1.5219,6.6431,5.1212
+"A(i) replication / S-phase panel, tissue",MCM5,1.6069,7.641,6.0341
+"A(i) replication / S-phase panel, tissue",MCM6,1.2615,6.8156,5.554
+"A(i) replication / S-phase panel, tissue",MCM7,1.6709,8.7397,7.0688
+"A(i) replication / S-phase panel, tissue",GINS2,3.8693,8.5796,4.7103
+"A(i) replication / S-phase panel, tissue",CDC45,2.0199,6.6345,4.6145
+"A(i) replication / S-phase panel, tissue",RFC4,1.6397,9.1375,7.4978
+"A(i) replication / S-phase panel, tissue",MKI67,1.8062,6.0968,4.2906
+"A(i) replication / S-phase panel, tissue",TOP2A,3.2608,10.5943,7.3335
+"A(i) replication / S-phase panel, tissue",RRM2,2.5504,9.7402,7.1898
+"A(i) replication / S-phase panel, tissue",TYMS,2.0514,12.0368,9.9853
+A(ii) the same panel in the IB120 knockd,POLE2,-3.0894,4.6011,7.6905
+A(ii) the same panel in the IB120 knockd,POLE3,-0.9735,8.8144,9.7879
+A(ii) the same panel in the IB120 knockd,POLE4,0.8469,3.9062,3.0593
+A(ii) the same panel in the IB120 knockd,POLD1,-1.5139,5.0058,6.5198
+A(ii) the same panel in the IB120 knockd,POLA1,-2.5467,4.3417,6.8884
+A(ii) the same panel in the IB120 knockd,PRIM1,-4.3038,2.6804,6.9842
+A(ii) the same panel in the IB120 knockd,PCNA,-1.4615,10.7937,12.2552
+A(ii) the same panel in the IB120 knockd,MCM2,-3.0593,4.6295,7.6888
+A(ii) the same panel in the IB120 knockd,MCM3,-2.4269,7.2944,9.7213
+A(ii) the same panel in the IB120 knockd,MCM4,-1.772,5.1581,6.9301
+A(ii) the same panel in the IB120 knockd,MCM5,-2.6774,4.4435,7.121
+A(ii) the same panel in the IB120 knockd,MCM6,-1.4972,5.1757,6.6729
+A(ii) the same panel in the IB120 knockd,MCM7,-2.6258,4.8722,7.498
+A(ii) the same panel in the IB120 knockd,GINS2,-3.549,4.8764,8.4254
+A(ii) the same panel in the IB120 knockd,CDC45,-2.7747,4.3081,7.0828
+A(ii) the same panel in the IB120 knockd,RFC4,-2.0157,7.0639,9.0796
+A(ii) the same panel in the IB120 knockd,MKI67,-2.6891,3.3995,6.0886
+A(ii) the same panel in the IB120 knockd,TOP2A,-3.4175,7.8244,11.2419
+A(ii) the same panel in the IB120 knockd,RRM2,-4.1263,7.4089,11.5352
+A(ii) the same panel in the IB120 knockd,TYMS,-1.2469,11.4496,12.6965
+A(iii) DDR / alkylator-determinant panel,SLFN11,-2.1614,4.1639,6.3253
+A(iii) DDR / alkylator-determinant panel,ATM,-0.7824,7.5225,8.305
+A(iii) DDR / alkylator-determinant panel,ATR,0.1434,7.8667,7.7233
+A(iii) DDR / alkylator-determinant panel,CHEK1,2.8237,6.6869,3.8632
+A(iii) DDR / alkylator-determinant panel,BRCA1,0.9851,6.1559,5.1708
+A(iii) DDR / alkylator-determinant panel,BRCA2,0.298,4.1585,3.8605
+A(iii) DDR / alkylator-determinant panel,RAD51,0.9986,4.7762,3.7776
+A(iii) DDR / alkylator-determinant panel,FANCA,0.4999,3.8914,3.3915
+A(iii) DDR / alkylator-determinant panel,FANCD2,1.8025,7.2864,5.4839
+A(iii) DDR / alkylator-determinant panel,PARP1,0.8471,10.7923,9.9453
+A(iii) DDR / alkylator-determinant panel,MGMT,0.0403,6.5149,6.4746
+A(iii) DDR / alkylator-determinant panel,XRCC5,0.9773,11.3303,10.353
+A(iii) DDR / alkylator-determinant panel,PRKDC,1.5747,9.5616,7.9869
+A(iii) DDR / alkylator-determinant panel,LIG4,-0.7148,5.456,6.1707
+A(iii) DDR / alkylator-determinant panel,ERCC1,0.253,8.4266,8.1736
+A(iii) DDR / alkylator-determinant panel,XPA,0.3294,7.8574,7.528
+A(iii) DDR / alkylator-determinant panel,APEX1,1.5882,11.9491,10.3609
+A(iii) DDR / alkylator-determinant panel,XRCC1,0.8583,6.9016,6.0434
+A(iii) DDR / alkylator-determinant panel,POLB,0.5139,8.6882,8.1743
+A(iii) DDR / alkylator-determinant panel,ALDH1A1,-2.2813,2.6542,4.9354
+A(iii) DDR / alkylator-determinant panel,ALDH3A1,-0.0065,2.1263,2.1328
+A(iii) DDR / alkylator-determinant panel,GSTP1,0.9942,10.0899,9.0958
+A(iii) DDR / alkylator-determinant panel,GSTA1,-0.0145,2.2898,2.3043
+A(iii) DDR / alkylator-determinant panel,CCNE1,4.8152,9.5788,4.7636
+A(iii) DDR / alkylator-determinant panel,CDKN1A,0.5077,9.2158,8.7081
+A(iii) DDR / alkylator-determinant panel,TP53,-0.007,3.7838,3.7908
+A(iii) DDR / alkylator-determinant panel,MDM2,0.0007,4.2413,4.2406
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",LPCAT3,0.4529,5.1409,4.688
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",ACSL3,0.8355,10.2015,9.366
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",SCD,1.4201,4.4577,3.0377
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",GPX4,-1.0417,10.6844,11.7261
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",SLC7A11,0.0698,3.2002,3.1304
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",AIFM2,-0.0096,2.126,2.1357
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",NFE2L2,-1.2171,8.5511,9.7682
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",KEAP1,0.7328,8.7005,7.9678
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",HMOX1,-1.1558,6.2872,7.4431
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",NQO1,0.1279,3.306,3.178
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",GCLM,2.9088,9.1488,6.24
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",HSP90AA1,0.519,13.6297,13.1107
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",HSP90AB1,1.7675,12.5717,10.8042
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",TFRC,1.5544,9.9773,8.4229
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",FTH1,-2.3888,8.8605,11.2493
+"A(iv) ferroptosis / HSP90 / NRF2 panel, ",TXNRD1,1.3792,8.5737,7.1945
+A(v) selected genes in the IB120 knockdo,SLFN11,-0.0642,3.1276,3.1918
+A(v) selected genes in the IB120 knockdo,CCNE1,-2.6178,7.0959,9.7137
+A(v) selected genes in the IB120 knockdo,CDKN1A,1.0687,12.5172,11.4485
+A(v) selected genes in the IB120 knockdo,MGMT,0.3449,6.2978,5.953
+A(v) selected genes in the IB120 knockdo,ALDH1A1,-0.0073,2.7342,2.7414
+A(v) selected genes in the IB120 knockdo,ALDH3A1,-0.0346,2.1564,2.191
+A(v) selected genes in the IB120 knockdo,GPX4,0.3131,11.472,11.1589
+A(v) selected genes in the IB120 knockdo,HMOX1,3.1049,6.4274,3.3225
+A(v) selected genes in the IB120 knockdo,NFE2L2,0.9101,10.2196,9.3095
+B_depmap,POLE,2.6358,8.228,5.5922
+B_depmap,POLE2,-1.0645,3.1827,4.2471
+B_depmap,POLE3,-0.7736,5.9088,6.6824
+B_depmap,POLE4,-2.0075,3.2479,5.2554
+B_depmap,POLD1,-1.4432,4.0426,5.4858
+B_depmap,POLA1,-1.7242,3.0514,4.7756
+B_depmap,PRIM1,-0.9183,4.7866,5.7049
+B_depmap,PCNA,-1.0252,7.7028,8.728
+B_depmap,MCM2,-1.164,5.5185,6.6825
+B_depmap,MCM3,-1.1151,6.4046,7.5197
+B_depmap,MCM4,-1.4938,6.0492,7.543
+B_depmap,MCM5,-0.9623,5.4168,6.3791
+B_depmap,MCM6,-0.7135,5.5999,6.3134
+B_depmap,MCM7,-1.2914,6.9905,8.2819
+B_depmap,GINS2,0.1741,4.4783,4.3043
+B_depmap,CDC45,-1.0149,4.717,5.7319
+B_depmap,RFC4,-1.5707,5.2456,6.8163
+B_depmap,MKI67,-1.0202,4.6724,5.6926
+B_depmap,TOP2A,-0.3647,7.3802,7.7448
+B_depmap,RRM2,-1.139,6.0648,7.2038
+B_depmap,TYMS,0.0324,7.8701,7.8377
+B_depmap,ACTB,0.0391,11.1026,11.0635
+B_depmap,GAPDH,-0.4588,11.5046,11.9634
+B_depmap,TUBB,-1.149,9.5634,10.7124
+B_depmap,RPL13A,0.7476,12.3885,11.6409
+B_depmap,PPIA,-0.2985,11.7803,12.0789
+B_depmap,SLFN11,-6.2366,0.275,6.5116
+B_depmap,ATM,0.8956,4.8555,3.9599
+B_depmap,ATR,-0.655,3.1651,3.8201
+B_depmap,CHEK1,-0.6869,4.5741,5.261
+B_depmap,BRCA1,-1.0523,3.4476,4.4998
+B_depmap,BRCA2,-1.5157,1.5261,3.0418
+B_depmap,RAD51,-0.0812,4.6035,4.6847
+B_depmap,FANCA,-1.2519,3.9373,5.1892
+B_depmap,FANCD2,-0.4293,4.3356,4.7649
+B_depmap,PARP1,0.3511,7.9896,7.6385
+B_depmap,MGMT,-0.0419,4.6229,4.6648
+B_depmap,XRCC5,-0.6358,7.4453,8.0812
+B_depmap,XRCC6,-0.6353,8.1122,8.7476
+B_depmap,PRKDC,-1.1908,6.6295,7.8203
+B_depmap,LIG4,-0.6462,2.2449,2.8911
+B_depmap,ERCC1,0.0152,5.9411,5.9259
+B_depmap,XPA,-0.6775,3.3923,4.0698
+B_depmap,APEX1,-0.6294,7.7785,8.4079
+B_depmap,XRCC1,-0.3275,4.9208,5.2483
+B_depmap,POLB,-1.2587,4.204,5.4627
+B_depmap,ALDH1A1,-3.5854,0.0,3.5854
+B_depmap,ALDH3A1,0.1387,0.263,0.1243
+B_depmap,GSTP1,-0.8228,8.8675,9.6902
+B_depmap,GSTA1,0.0,0.0,0.0
+B_depmap,CCNE1,2.279,5.4002,3.1212
+B_depmap,CDKN1A,2.2027,5.7803,3.5776
+B_depmap,TP53,0.0894,6.2416,6.1523
+B_depmap,MDM2,1.0833,5.6767,4.5933
+B_depmap,ACSL4,-0.8673,3.272,4.1394
+B_depmap,LPCAT3,-0.6005,4.2578,4.8583
+B_depmap,ACSL3,1.0723,6.2352,5.1628
+B_depmap,SCD,0.0398,7.6651,7.6253
+B_depmap,GPX4,-0.8846,7.1569,8.0415
+B_depmap,SLC7A11,-1.8764,1.1953,3.0717
+B_depmap,AIFM2,-1.4755,0.7398,2.2153
+B_depmap,NFE2L2,-0.278,5.2114,5.4894
+B_depmap,KEAP1,0.4044,5.5708,5.1664
+B_depmap,HMOX1,-0.064,2.3016,2.3656
+B_depmap,NQO1,-0.5409,3.5619,4.1028
+B_depmap,GCLM,1.9468,5.1135,3.1667
+B_depmap,HSP90AA1,-0.7927,8.9599,9.7526
+B_depmap,HSP90AB1,0.1859,10.3362,10.1503
+B_depmap,TFRC,-0.195,5.9628,6.1578
+B_depmap,FTH1,-1.4736,9.0419,10.5154
+B_depmap,TXNRD1,-0.5161,6.2542,6.7702

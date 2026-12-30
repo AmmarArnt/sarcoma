@@ -1,0 +1,58 @@
+model	label	text	confidence	start	end
+dna_detection_supermedical	protein	POLE	0.824	0	4
+dna_detection_supermedical	protein	catalytic subunit	0.827	12	29
+dna_detection_supermedical	protein	DNA polymerase epsilon	0.931	33	55
+dna_detection_supermedical	protein	POLE2	0.782	57	62
+dna_detection_supermedical	protein	POLE3	0.793	64	69
+dna_detection_supermedical	protein	POLE4	0.804	74	79
+dna_detection_supermedical	protein	DNA polymerase epsilon	0.927	106	128
+dna_detection_supermedical	protein	EWSR1	0.590	209	214
+dna_detection_supermedical	protein	FLI1	0.575	215	219
+dna_detection_supermedical	protein	SLFN11	0.717	274	280
+dna_detection_supermedical	protein	CCNE1	0.912	322	327
+dna_detection_supermedical	protein	cyclin E1	0.916	336	345
+dna_detection_supermedical	protein	CDK2	0.929	360	364
+dna_detection_supermedical	protein	ALDH1A1	0.916	366	373
+dna_detection_supermedical	protein	ALDH3A1	0.928	378	385
+dna_detection_supermedical	protein	topoisomerase II	0.908	514	530
+dna_detection_supermedical	protein	ACSL4	0.834	608	613
+dna_detection_supermedical	protein	GPX4	0.652	653	657
+dna_detection_supermedical	DNA	HMOX1	0.516	691	696
+dna_detection_supermedical	protein	heme oxygenase 1	0.923	705	721
+dna_detection_supermedical	protein	NFE2L2	0.503	723	729
+dna_detection_supermedical	DNA	2L2	0.462	726	729
+dna_detection_supermedical	protein	2	0.472	728	729
+dna_detection_supermedical	protein	transcription factor NRF2	0.842	742	767
+dna_detection_supermedical	protein	HSP90AA1	0.793	769	777
+dna_detection_supermedical	protein	HSP90AB1	0.806	782	790
+dna_detection_supermedical	protein	HSP90	0.926	798	803
+dna_detection_supermedical	protein	HSP90	0.911	847	852
+dna_detection_supermedical	DNA	ETV4	0.936	865	869
+dna_detection_supermedical	DNA	ETV5	0.918	874	878
+dna_detection_supermedical	DNA	CIC-DUX4 target genes	0.933	883	904
+dna_detection_supermedical	protein	MKI67	0.907	906	911
+dna_detection_supermedical	protein	PCNA	0.900	913	917
+dna_detection_supermedical	protein	MCM2	0.895	922	926
+dna_detection_supermedical	protein	proliferation markers	0.546	931	952
+dna_detection_supermedical	protein	CDKN1A	0.890	954	960
+dna_detection_supermedical	protein	p21	0.904	969	972
+chemical_detection_pubmed	CHEM	aldophosphamide	0.940	395	410
+chemical_detection_pubmed	CHEM	Ifosfamide	0.941	412	422
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.940	427	443
+chemical_detection_pubmed	CHEM	oxazaphosphorine	0.939	448	464
+chemical_detection_pubmed	CHEM	Doxorubicin	0.941	484	495
+chemical_detection_pubmed	CHEM	etoposide	0.940	500	509
+chemical_detection_pubmed	CHEM	Cisplatin	0.939	540	549
+chemical_detection_pubmed	CHEM	oxaliplatin	0.939	551	562
+chemical_detection_pubmed	CHEM	mitomycin C	0.948	567	578
+chemical_detection_pubmed	CHEM	hydroperoxides	0.915	675	689
+chemical_detection_pubmed	CHEM	Luminespib	0.938	805	815
+chemical_detection_pubmed	CHEM	tanespimycin	0.941	817	829
+chemical_detection_pubmed	CHEM	SNX-2112	0.949	834	842
+disease_detection_superclinical	DISEASE	sarcoma	0.941	139	146
+disease_detection_superclinical	DISEASE	sarcoma	0.894	169	176
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.954	178	191
+disease_detection_superclinical	DISEASE	sarcoma	0.943	241	248
+disease_detection_superclinical	DISEASE	sarcoma	0.908	265	272
+disease_detection_superclinical	DISEASE	ferroptosis	0.762	630	641
+disease_detection_superclinical	DISEASE	proliferation	0.691	931	944
