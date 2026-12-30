@@ -1,0 +1,18 @@
+CIC-DUX4
+CIC::DUX4
+CIC-rearranged sarcoma
+CIC::NUTM1
+ATXN1::DUX4
+capicua
+EWSR1::ETS
+Ewing sarcoma
+undifferentiated round cell sarcoma
+high-grade neuroepithelial tumor
+DNA methylation
+HEK293T
+cyclin E1
+CCNE1
+WEE1
+ETV4
+DUSP6
+patient-derived xenograft

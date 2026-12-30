@@ -1,0 +1,124 @@
+[
+ {
+  "series": "GSE39262",
+  "found_via": "+gse",
+  "n_samples": 51,
+  "gpl": "96",
+  "taxon": "Homo sapiens",
+  "gdstype": "Expression profiling by array",
+  "title": "Human sarcoma cell lines and untransformed cells",
+  "summary": "This study was performed with an overall aim to compare gene expression prolife in human sarcoma cell lines and in primary untransformed cells.",
+  "cic_labelled_samples_hit": 0,
+  "example_sample_titles": []
+ },
+ {
+  "series": "GSE51334",
+  "found_via": "+gse",
+  "n_samples": 993,
+  "gpl": "5648;5668;9973;14965;15656;5666;5729;5646;11620;9115;8840;9052;11154;13112;9156;15651;9250;5669;10999;15436;5649;15225;9185;5644;5667",
+  "taxon": "Homo sapiens; Mus musculus",
+  "gdstype": "Other",
+  "title": "DNA replication-timing boundaries separate stable chromosome domains with cell-type-specific functions",
+  "summary": "Eukaryotic chromosomes replicate in a temporal order known as the replication-timing program. In mammals, replication timing is cell type-specific with at least half the genome switching replication timing during development, primarily in units of 400-800 kilobases ('replication domains;), whose positions are preserved in different cell types, conserved between species, and appear to confine long-range effects of chromosome rearrangements. Early and late replication correlate, respectively, with open and closed three-dimensional chromatin compartments identified by high-resolution chromosome c",
+  "cic_labelled_samples_hit": 0,
+  "example_sample_titles": []
+ },
+ {
+  "series": "GSE56900",
+  "found_via": "+gse",
+  "n_samples": 2,
+  "gpl": "11154",
+  "taxon": "Homo sapiens",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "title": "RUNX3 Facilitates Growth of Ewing Sarcoma Cells",
+  "summary": "Ewing sarcoma is an aggressive pediatric small round cell tumor that predominantly occurs in bone.  Approximately 85% of Ewing sarcomas harbor the EWS/FLI fusion protein, which arises from a chromosomal translocation, t(11:22)(q24:q12). EWS/FLI interacts with numerous lineage-essential transcription factors to maintain mesenchymal progenitors in an undifferentiated state. We previously showed that EWS/FLI binds the osteogenic transcription factor RUNX2 and prevents osteoblast differentiation. In this study, we investigated the role of another Runt-domain protein, RUNX3, in Ewing sarcoma.  RUNX",
+  "cic_labelled_samples_hit": 0,
+  "example_sample_titles": []
+ },
+ {
+  "series": "GSE223546",
+  "found_via": "gsm",
+  "n_samples": 13,
+  "gpl": "21145;13534",
+  "taxon": "Homo sapiens",
+  "gdstype": "Methylation profiling by array",
+  "title": "Pediatric-type high-grade neuroepithelial tumors with\u00a0CIC\u00a0gene fusion share a common DNA methylation signature",
+  "summary": "Pediatric neoplasms in the central nervous system show an extensive clinical and molecular heterogeneity. Molecular genetic testing contributes to accurate diagnosis and enables an optimal clinical management of affected children. Unsupervised visualization of genome-wide DNA methylation array data revealed a molecularly distinct type of pediatric high-grade neuroepithelial tumor with fusions involving the capicua transcriptional repressor (CIC) gene, with the most common fusion being CIC::LEUTX. Histopathological review demonstrated a morphologically heterogeneous group of high-grade neuroepi",
+  "cic_labelled_samples_hit": 13,
+  "example_sample_titles": [
+   "HGNET CIC fusion-positive case 1",
+   "HGNET CIC fusion-positive case 2",
+   "HGNET CIC fusion-positive case 3",
+   "HGNET CIC fusion-positive case 4",
+   "HGNET CIC fusion-positive case 5",
+   "HGNET CIC fusion-positive case 6"
+  ]
+ },
+ {
+  "series": "GSE257294",
+  "found_via": "gsm",
+  "n_samples": 2,
+  "gpl": "21306",
+  "taxon": "Drosophila melanogaster",
+  "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+  "title": "TF ChIP-seq from whole organism (ENCSR073PHL)",
+  "summary": "ChIP-seq on transgenic flies expressing cic-eGFP fusion proteins. The IP was performed using an anti-GFP antibody.  For data usage terms and conditions, please refer to http://www.genome.gov/27528022 and http://www.genome.gov/Pages/Research/ENCODE/ENCODE_Data_Use_Policy_for_External_Users_03-07-14.pdf",
+  "cic_labelled_samples_hit": 2,
+  "example_sample_titles": [
+   "TF ChIP-seq from whole organism (ENCLB064JOT)",
+   "TF ChIP-seq from whole organism (ENCLB102QIA)"
+  ]
+ },
+ {
+  "series": "GSE257679",
+  "found_via": "gsm",
+  "n_samples": 1,
+  "gpl": "21306",
+  "taxon": "Drosophila melanogaster",
+  "gdstype": "Genome binding/occupancy profiling by high throughput sequencing",
+  "title": "Control ChIP-seq from whole organism (ENCSR860XAM)",
+  "summary": "Input control for ChIP-seq on transgenic flies expressing cic-eGFP fusion proteins.  For data usage terms and conditions, please refer to http://www.genome.gov/27528022 and http://www.genome.gov/Pages/Research/ENCODE/ENCODE_Data_Use_Policy_for_External_Users_03-07-14.pdf",
+  "cic_labelled_samples_hit": 1,
+  "example_sample_titles": [
+   "Control ChIP-seq from whole organism (ENCLB593AHV)"
+  ]
+ },
+ {
+  "series": "GSE295624",
+  "found_via": "+gse",
+  "n_samples": 9,
+  "gpl": "24676",
+  "taxon": "Homo sapiens",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "title": "First Generation Tools for the Modeling of Capicua-Family Fusion Oncoprotein-Driven Cancers (April 2023 Dataset)",
+  "summary": "The rearrangement of separate genes into neomorphic fusion oncogenes can occur after chromosomal damage and repair, causing cancer. In the case of sarcomas, several tumor types are driven by fusion oncogenes comprised of various partner genes. We study fusions involving capicua (CIC), a developmental transcriptional repressor whose fusion to 3' partner genes including DUX4, NUTM1, and LEUTX drives devastating tumors of the soft tissue, central nervous system, and spine. Here we develop the first tools to investigate previously understudied fusions of CIC and ATXN1 and express them in 293T cell",
+  "cic_labelled_samples_hit": 0,
+  "example_sample_titles": []
+ },
+ {
+  "series": "GSE295625",
+  "found_via": "+gse",
+  "n_samples": 6,
+  "gpl": "34284",
+  "taxon": "Homo sapiens",
+  "gdstype": "Expression profiling by high throughput sequencing",
+  "title": "First Generation Tools for the Modeling of Capicua-Family Fusion Oncoprotein-Driven Cancers (February 2025 Dataset)",
+  "summary": "The rearrangement of separate genes into neomorphic fusion oncogenes can occur after chromosomal damage and repair, causing cancer. In the case of sarcomas, several tumor types are driven by fusion oncogenes comprised of various partner genes. We study fusions involving capicua (CIC), a developmental transcriptional repressor whose fusion to 3' partner genes including DUX4, NUTM1, and LEUTX drives devastating tumors of the soft tissue, central nervous system, and spine. Here we develop the first tools to investigate previously understudied fusions of CIC and ATXN1 and express them in 293T cell",
+  "cic_labelled_samples_hit": 0,
+  "example_sample_titles": []
+ },
+ {
+  "series": "GSE320108",
+  "found_via": "gsm",
+  "n_samples": 20,
+  "gpl": "24106",
+  "taxon": "Homo sapiens",
+  "gdstype": "Methylation profiling by high throughput sequencing",
+  "title": "Integrating copy number, methylation, and fusion detection in one assay: A Nanopore sequencing approach for pediatric and adults\u2019 rare tumors diagnosis",
+  "summary": "Recent advances in sequencing technologies have significantly refined tumor characterization by enabling detailed analysis of genetic alterations, transcriptomic profiles, and DNA methylation patterns. Combined with pathological data, these molecular insights have become essential for accurate tumor classification at diagnosis, allowing for more precise prognostic assessment and the implementation of the most appropriate therapeutic strategies. Currently, obtaining this comprehensive molecular information requires the use of multiple techniques, often leading to extended turnaround times and h",
+  "cic_labelled_samples_hit": 1,
+  "example_sample_titles": [
+   "Mesenchymal chondrosarcoma or Ewing like tumor"
+  ]
+ }
+]
