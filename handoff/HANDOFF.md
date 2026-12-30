@@ -634,6 +634,20 @@ owner.** **Nothing was promoted. No lead reached three independent high-confiden
 `OWNER-READY` rows were not re-run and are unchanged — both remain negative results and design
 constraints.**
 
+⭐ **The usage guard measured against a FABLE orchestrator for the first time — and it works unchanged.**
+`check.sh` was **not** modified. Its `/usage` parse found both lines it needs (`session=30% week=11%
+day=7of7 threshold=70%` at 09:22, logged to `usage.log`, no `wrapped-up` marker written), so the third
+`Current week (Fable)` line that nothing parses **did not break anything** — it is simply ignored, and the
+weekly gate it feeds off is the all-models line, which still exists. **Two things worth knowing for a
+future night:** (1) `check.sh` has a `#!/bin/zsh` shebang and uses zsh's `print -r --`, so invoking it as
+`bash check.sh` fails at line 22 with `print: command not found` — run it as `zsh check.sh` or by path,
+never under `bash`; (2) the AFFORD clamp is inert on **day 7 of 7** (`DAYSLEFT = 1` ⇒ AFFORD ≈ 391), so
+tonight's threshold was the plain 70% cap and the weekly safety net was never exercised — its stale 4.4
+ratio (flagged in the script's own comment) **remains unmeasured on the new plan.** ⚠ **A Fable
+orchestrator is markedly cheaper per unit of work than night 19's:** the session line sat flat at **26%
+for the 40 minutes** covering both lanes' reconciliation and only reached **30%** after it, against a 70%
+budget — **night 20 finished at well under half its allowance.**
+
 **BREAKTHROUGH CANDIDATES (night 20, 2026-12-30): none.** **Both lanes' headline results are NEGATIVE and
 both fired against the lane that proposed them.** V1 predicted *"read-out"* for `CCNE1` at a declared prior
 of **0.93** and got neither that nor independence — **fusion-DEPENDENT but not fusion-SUFFICIENT**, with its
