@@ -1,0 +1,175 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	WEE1	0.944	0	4
+oncology_detection_superclinical	Gene_or_gene_product	PKMYT1	0.945	71	77
+oncology_detection_superclinical	Cellular_component	membrane-associated	0.535	85	104
+oncology_detection_superclinical	Gene_or_gene_product	cdc2	0.943	137	141
+oncology_detection_superclinical	Gene_or_gene_product	inhibitory	0.918	142	152
+oncology_detection_superclinical	Gene_or_gene_product	CDK1	0.920	161	165
+oncology_detection_superclinical	Gene_or_gene_product	cyclin-dependent kinase 1	0.882	169	194
+oncology_detection_superclinical	Gene_or_gene_product	CDK2	0.919	196	200
+oncology_detection_superclinical	Gene_or_gene_product	cyclin-dependent kinase 2.
+Cyclin E1	0.860	204	240
+oncology_detection_superclinical	Gene_or_gene_product	CCNE1	0.933	255	260
+oncology_detection_superclinical	Gene_or_gene_product	cyclin E2	0.899	265	274
+oncology_detection_superclinical	Gene_or_gene_product	CCNE2	0.926	278	283
+oncology_detection_superclinical	Gene_or_gene_product	CDC25A	0.931	285	291
+oncology_detection_superclinical	Gene_or_gene_product	CDC25B	0.928	293	299
+oncology_detection_superclinical	Gene_or_gene_product	CDC25C	0.932	304	310
+oncology_detection_superclinical	Cell	cell	0.684	315	319
+oncology_detection_superclinical	Gene_or_gene_product	CHEK1	0.939	352	357
+oncology_detection_superclinical	Gene_or_gene_product	checkpoint kinase 1	0.928	366	385
+oncology_detection_superclinical	Gene_or_gene_product	ATR	0.940	390	393
+oncology_detection_superclinical	Gene_or_gene_product	ataxia telangiectasia	0.913	402	423
+oncology_detection_superclinical	Gene_or_gene_product	Rad3	0.936	428	432
+oncology_detection_superclinical	Gene_or_gene_product	related protein kinase	0.906	433	455
+oncology_detection_superclinical	Simple_chemical	Adavosertib	0.969	457	468
+oncology_detection_superclinical	Simple_chemical	MK-1775	0.943	482	489
+oncology_detection_superclinical	Simple_chemical	AZD1775	0.960	493	500
+oncology_detection_superclinical	Gene_or_gene_product	WEE1	0.930	507	511
+oncology_detection_superclinical	Simple_chemical	Azenosertib	0.970	523	534
+oncology_detection_superclinical	Gene_or_gene_product	WEE1	0.926	540	544
+oncology_detection_superclinical	Simple_chemical	lunresertib	0.969	559	570
+oncology_detection_superclinical	Gene_or_gene_product	PKMYT1	0.939	576	582
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.913	594	610
+oncology_detection_superclinical	Cancer	round-cell sarcoma	0.901	622	640
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.933	655	663
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.956	684	697
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.931	711	716
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.933	717	721
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.934	734	739
+oncology_detection_superclinical	Gene_or_gene_product	ETS	0.938	740	743
+oncology_detection_superclinical	Gene_or_gene_product	DNA polymerase epsilon catalytic subunit	0.922	753	793
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.946	808	812
+oncology_detection_superclinical	Gene_or_gene_product	ETV1	0.931	814	818
+oncology_detection_superclinical	Gene_or_gene_product	ETV4	0.921	820	824
+oncology_detection_superclinical	Gene_or_gene_product	ETV5	0.916	829	833
+oncology_detection_superclinical	Gene_or_gene_product	ETS	0.917	838	841
+oncology_detection_superclinical	Gene_or_gene_product	DUSP6	0.944	865	870
+oncology_detection_superclinical	Gene_or_gene_product	SPRY4	0.945	875	880
+oncology_detection_superclinical	Gene_or_gene_product	ERK	0.939	917	920
+oncology_detection_superclinical	Simple_chemical	Ifosfamide	0.965	933	943
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.936	948	964
+oncology_detection_superclinical	Simple_chemical	oxazaphosphorine	0.934	969	985
+oncology_detection_superclinical	Simple_chemical	Vincristine	0.957	1005	1016
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.930	1018	1029
+oncology_detection_superclinical	Simple_chemical	etoposide	0.964	1034	1043
+oncology_detection_superclinical	Cancer	Rhabdomyosarcoma	0.958	1086	1102
+oncology_detection_superclinical	Cancer	soft tissue sarcoma	0.951	1108	1127
+oncology_detection_superclinical	Cell	cell line	0.955	1152	1161
+oncology_detection_superclinical	Simple_chemical	Tazemetostat	0.963	1169	1181
+oncology_detection_superclinical	Gene_or_gene_product	EZH2	0.948	1188	1192
+oncology_detection_superclinical	Gene_or_gene_product	TP53	0.941	1222	1226
+oncology_detection_superclinical	Organism	_IC50	0.358	1302	1307
+oncology_detection_superclinical	Gene_or_gene_product	CDKN1A	0.948	1308	1314
+oncology_detection_superclinical	Gene_or_gene_product	p21	0.944	1323	1326
+oncology_detection_superclinical	Simple_chemical	CIC	0.439	1340	1343
+oncology_detection_superclinical	Gene_or_gene_product	WEE1
+PKMYT1	0.946	1371	1382
+oncology_detection_superclinical	Gene_or_gene_product	WEE1	0.946	1415	1419
+oncology_detection_superclinical	Simple_chemical	LY2880070	0.944	1466	1475
+oncology_detection_superclinical	Gene_or_gene_product	CHK1	0.946	1487	1491
+oncology_detection_superclinical	Simple_chemical	gemcitabine	0.941	1525	1536
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.959	1540	1553
+genome_detection_bioclinical	GENE/PROTEIN	WEE1 kinase	0.904	0	11
+genome_detection_bioclinical	GENE/PROTEIN	G2/M checkpoint kinase	0.922	19	41
+genome_detection_bioclinical	GENE/PROTEIN	PKMYT1	0.948	71	77
+genome_detection_bioclinical	GENE/PROTEIN	cdc2-inhibitory kinase	0.903	137	159
+genome_detection_bioclinical	GENE/PROTEIN	CDK1	0.943	161	165
+genome_detection_bioclinical	GENE/PROTEIN	cyclin-dependent kinase 1	0.938	169	194
+genome_detection_bioclinical	GENE/PROTEIN	CDK2	0.949	196	200
+genome_detection_bioclinical	GENE/PROTEIN	cyclin-dependent kinase 2	0.933	204	229
+genome_detection_bioclinical	GENE/PROTEIN	Cyclin E1	0.949	231	240
+genome_detection_bioclinical	GENE/PROTEIN	CCNE1	0.950	255	260
+genome_detection_bioclinical	GENE/PROTEIN	cyclin E2	0.950	265	274
+genome_detection_bioclinical	GENE/PROTEIN	CCNE2	0.953	278	283
+genome_detection_bioclinical	GENE/PROTEIN	CDC25A	0.949	285	291
+genome_detection_bioclinical	GENE/PROTEIN	CDC25B	0.956	293	299
+genome_detection_bioclinical	GENE/PROTEIN	CDC25C	0.953	304	310
+genome_detection_bioclinical	GENE/PROTEIN	cell division cycle 25	0.721	315	337
+genome_detection_bioclinical	GENE/PROTEIN	CHEK1	0.945	352	357
+genome_detection_bioclinical	GENE/PROTEIN	checkpoint kinase 1	0.951	366	385
+genome_detection_bioclinical	GENE/PROTEIN	ATR	0.941	390	393
+genome_detection_bioclinical	GENE/PROTEIN	ataxia telangiectasia	0.779	402	423
+genome_detection_bioclinical	GENE/PROTEIN	Rad3-related protein kinase	0.928	428	455
+genome_detection_bioclinical	GENE/PROTEIN	MK-1775	0.780	482	489
+genome_detection_bioclinical	GENE/PROTEIN	AZD1775	0.707	493	500
+genome_detection_bioclinical	GENE/PROTEIN	WEE1	0.950	507	511
+genome_detection_bioclinical	GENE/PROTEIN	WEE1	0.919	540	544
+genome_detection_bioclinical	GENE/PROTEIN	PKMYT1	0.953	576	582
+genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.812	594	602
+genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.945	655	663
+genome_detection_bioclinical	GENE/PROTEIN	EWSR1	0.952	711	716
+genome_detection_bioclinical	GENE/PROTEIN	FLI1	0.948	717	721
+genome_detection_bioclinical	GENE/PROTEIN	EWSR1	0.948	734	739
+genome_detection_bioclinical	GENE/PROTEIN	ETS	0.930	740	743
+genome_detection_bioclinical	GENE/PROTEIN	DNA polymerase epsilon catalytic subunit	0.921	753	793
+genome_detection_bioclinical	GENE/PROTEIN	ETV1	0.926	814	818
+genome_detection_bioclinical	GENE/PROTEIN	ETV4	0.926	820	824
+genome_detection_bioclinical	GENE/PROTEIN	ETV5	0.928	829	833
+genome_detection_bioclinical	GENE/PROTEIN	ETS transcription factors	0.910	838	863
+genome_detection_bioclinical	GENE/PROTEIN	DUSP6	0.951	865	870
+genome_detection_bioclinical	GENE/PROTEIN	SPRY4	0.949	875	880
+genome_detection_bioclinical	GENE/PROTEIN	ERK	0.953	917	920
+genome_detection_bioclinical	GENE/PROTEIN	IE	0.752	1074	1076
+genome_detection_bioclinical	GENE/PROTEIN	EZH2 methyltransferase	0.943	1188	1210
+genome_detection_bioclinical	GENE/PROTEIN	TP53 hotspot	0.816	1222	1234
+genome_detection_bioclinical	GENE/PROTEIN	LN_IC50
+CDKN1A	0.841	1300	1314
+genome_detection_bioclinical	GENE/PROTEIN	p21	0.905	1323	1326
+genome_detection_bioclinical	GENE/PROTEIN	CIC	0.824	1340	1343
+genome_detection_bioclinical	GENE/PROTEIN	WEE1
+PKMYT1	0.944	1371	1382
+genome_detection_bioclinical	GENE/PROTEIN	WEE1	0.950	1415	1419
+genome_detection_bioclinical	GENE/PROTEIN	CHK1	0.942	1487	1491
+protein_detection_pubmed	protein	WEE1	0.934	0	4
+protein_detection_pubmed	protein_familiy_or_group	kinase	0.683	5	11
+protein_detection_pubmed	protein_familiy_or_group	kinase	0.627	35	41
+protein_detection_pubmed	protein	PKMYT1	0.932	71	77
+protein_detection_pubmed	protein_familiy_or_group	tyrosine and threonine specific	0.692	105	136
+protein_detection_pubmed	protein	cdc2	0.699	137	141
+protein_detection_pubmed	protein_familiy_or_group	kinase	0.319	153	159
+protein_detection_pubmed	protein	CDK1	0.934	161	165
+protein_detection_pubmed	protein	cyclin-dependent kinase 1	0.941	169	194
+protein_detection_pubmed	protein	CDK2	0.928	196	200
+protein_detection_pubmed	protein	cyclin-dependent kinase 2	0.943	204	229
+protein_detection_pubmed	protein	Cyclin E1	0.939	231	240
+protein_detection_pubmed	protein	CCNE1	0.934	255	260
+protein_detection_pubmed	protein	cyclin E2	0.939	265	274
+protein_detection_pubmed	protein	CCNE2	0.931	278	283
+protein_detection_pubmed	protein	CDC25A	0.930	285	291
+protein_detection_pubmed	protein	CDC25B	0.928	293	299
+protein_detection_pubmed	protein	CDC25C	0.933	304	310
+protein_detection_pubmed	protein_familiy_or_group	cell division cycle 25 phosphatases	0.627	315	350
+protein_detection_pubmed	protein	CHEK1	0.937	352	357
+protein_detection_pubmed	protein	checkpoint kinase 1	0.940	366	385
+protein_detection_pubmed	protein	ATR	0.929	390	393
+protein_detection_pubmed	protein	ataxia telangiectasia and Rad3-related protein kinase	0.940	402	455
+protein_detection_pubmed	protein	WEE1	0.937	507	511
+protein_detection_pubmed	protein	WEE1	0.937	540	544
+protein_detection_pubmed	protein	PKMYT1	0.935	576	582
+protein_detection_pubmed	protein	CIC-DUX4	0.894	594	602
+protein_detection_pubmed	protein	CIC-DUX4	0.925	655	663
+protein_detection_pubmed	protein	EWSR1	0.934	711	716
+protein_detection_pubmed	protein	FLI1	0.934	717	721
+protein_detection_pubmed	protein	EWSR1	0.934	734	739
+protein_detection_pubmed	protein	ETS	0.933	740	743
+protein_detection_pubmed	protein	DNA polymerase epsilon catalytic subunit	0.922	753	793
+protein_detection_pubmed	protein	POLE	0.921	808	812
+protein_detection_pubmed	protein	ETV1	0.934	814	818
+protein_detection_pubmed	protein	ETV4	0.928	820	824
+protein_detection_pubmed	protein	ETV5	0.930	829	833
+protein_detection_pubmed	protein	ETS	0.930	838	841
+protein_detection_pubmed	protein_familiy_or_group	transcription factors	0.947	842	863
+protein_detection_pubmed	protein	DUSP6	0.934	865	870
+protein_detection_pubmed	protein	SPRY4	0.933	875	880
+protein_detection_pubmed	protein_familiy_or_group	ERK	0.943	917	920
+protein_detection_pubmed	protein	EZH2	0.929	1188	1192
+protein_detection_pubmed	protein_familiy_or_group	methyltransferase	0.923	1193	1210
+protein_detection_pubmed	protein	TP53	0.934	1222	1226
+protein_detection_pubmed	protein	CDKN1A	0.931	1308	1314
+protein_detection_pubmed	protein	p21	0.927	1323	1326
+protein_detection_pubmed	protein	CIC	0.905	1340	1343
+protein_detection_pubmed	protein	WEE1
+PKMYT1	0.906	1371	1382
+protein_detection_pubmed	protein	WEE1	0.929	1415	1419
+protein_detection_pubmed	protein	CHK1	0.933	1487	1491

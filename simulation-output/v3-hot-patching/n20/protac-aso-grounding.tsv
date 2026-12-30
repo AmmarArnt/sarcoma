@@ -1,0 +1,145 @@
+model	label	text	confidence	start	end
+pharma_detection_superclinical	CHEM	inobrodib	0.852	116	125
+pharma_detection_superclinical	CHEM	CCS1477	0.702	127	134
+pharma_detection_superclinical	CHEM	TT125-802	0.886	137	146
+pharma_detection_superclinical	CHEM	pocenbrodib	0.827	148	159
+pharma_detection_superclinical	CHEM	ZEN-3694	0.888	220	228
+pharma_detection_superclinical	CHEM	ARV-771	0.827	230	237
+pharma_detection_superclinical	CHEM	GNE-987	0.898	239	246
+pharma_detection_superclinical	CHEM	ARV-825	0.822	248	255
+pharma_detection_superclinical	CHEM	vepdegestrant	0.848	257	270
+pharma_detection_superclinical	CHEM	BLU-222	0.867	331	338
+pharma_detection_superclinical	CHEM	tagtociclib	0.922	340	351
+pharma_detection_superclinical	CHEM	tuvusertib	0.871	382	392
+pharma_detection_superclinical	CHEM	LY2880070	0.846	394	403
+pharma_detection_superclinical	CHEM	elimusertib	0.849	405	416
+pharma_detection_superclinical	CHEM	azenosertib	0.915	418	429
+pharma_detection_superclinical	CHEM	adavosertib
+tazemetostat	0.844	431	455
+pharma_detection_superclinical	CHEM	DT2216	0.661	491	497
+pharma_detection_superclinical	CHEM	ST-01156	0.923	507	515
+pharma_detection_superclinical	CHEM	ifosfamide	0.951	523	533
+pharma_detection_superclinical	CHEM	doxorubicin	0.929	535	546
+pharma_detection_superclinical	CHEM	vincristine	0.932	548	559
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.934	561	577
+pharma_detection_superclinical	CHEM	etoposide	0.935	579	588
+pharma_detection_superclinical	CHEM	gemcitabine	0.933	590	601
+pharma_detection_superclinical	CHEM	irinotecan	0.947	603	613
+pharma_detection_superclinical	CHEM	paclitaxel	0.938	615	625
+pharma_detection_superclinical	CHEM	danvatirsen	0.739	667	678
+pharma_detection_superclinical	CHEM	trabedersen	0.678	680	691
+pharma_detection_superclinical	CHEM	1001	0.474	695	699
+oncology_detection_superclinical	Cancer	CIC	0.793	0	3
+oncology_detection_superclinical	Cancer	DUX4 sarcoma	0.647	5	17
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.722	19	41
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.836	43	56
+oncology_detection_superclinical	Cancer	osteosarcoma	0.769	58	70
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.944	72	77
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.919	79	83
+oncology_detection_superclinical	Gene_or_gene_product	BCOR
+p300	0.786	85	94
+oncology_detection_superclinical	Gene_or_gene_product	CBP	0.923	96	99
+oncology_detection_superclinical	Gene_or_gene_product	EP300	0.924	101	106
+oncology_detection_superclinical	Gene_or_gene_product	CREBBP	0.943	108	114
+oncology_detection_superclinical	Simple_chemical	inobrodib	0.966	116	125
+oncology_detection_superclinical	Simple_chemical	CCS1477	0.549	127	134
+oncology_detection_superclinical	Simple_chemical	TT125	0.845	137	142
+oncology_detection_superclinical	Simple_chemical	802	0.850	143	146
+oncology_detection_superclinical	Simple_chemical	pocenbrodib	0.964	148	159
+oncology_detection_superclinical	Simple_chemical	EP31670	0.713	161	168
+oncology_detection_superclinical	Simple_chemical	iP300w	0.567	170	176
+oncology_detection_superclinical	Gene_or_gene_product	JQAD1	0.911	178	183
+oncology_detection_superclinical	Simple_chemical	BT-O2C	0.603	185	191
+oncology_detection_superclinical	Organism	UBE3A	0.330	193	198
+oncology_detection_superclinical	Gene_or_gene_product	3A	0.425	196	198
+oncology_detection_superclinical	Organism	A	0.634	197	198
+oncology_detection_superclinical	Gene_or_gene_product	BRD4	0.873	199	203
+oncology_detection_superclinical	Gene_or_gene_product	BET	0.932	205	208
+oncology_detection_superclinical	Simple_chemical	ZEN-3694	0.823	220	228
+oncology_detection_superclinical	Simple_chemical	ARV-771	0.827	230	237
+oncology_detection_superclinical	Simple_chemical	GNE-987	0.755	239	246
+oncology_detection_superclinical	Simple_chemical	ARV-825	0.870	248	255
+oncology_detection_superclinical	Simple_chemical	vepdegestrant	0.953	257	270
+oncology_detection_superclinical	Gene_or_gene_product	CDK2	0.766	271	275
+oncology_detection_superclinical	Gene_or_gene_product	CDK4	0.925	277	281
+oncology_detection_superclinical	Gene_or_gene_product	CDK6	0.919	283	287
+oncology_detection_superclinical	Gene_or_gene_product	CDK9	0.923	289	293
+oncology_detection_superclinical	Gene_or_gene_product	CCNE1	0.941	295	300
+oncology_detection_superclinical	Gene_or_gene_product	cyclin E1	0.876	302	311
+oncology_detection_superclinical	Cell	NKT3964	0.721	313	320
+oncology_detection_superclinical	Cell	NKT5097	0.704	322	329
+oncology_detection_superclinical	Simple_chemical	BLU-222	0.898	331	338
+oncology_detection_superclinical	Simple_chemical	tagtociclib	0.957	340	351
+oncology_detection_superclinical	Gene_or_gene_product	RB1
+WEE1	0.778	353	361
+oncology_detection_superclinical	Gene_or_gene_product	PKMYT1	0.939	363	369
+oncology_detection_superclinical	Gene_or_gene_product	ATR	0.927	371	374
+oncology_detection_superclinical	Gene_or_gene_product	CHK1	0.926	376	380
+oncology_detection_superclinical	Simple_chemical	tuvusertib	0.957	382	392
+oncology_detection_superclinical	Simple_chemical	LY2880070	0.929	394	403
+oncology_detection_superclinical	Simple_chemical	elimusertib	0.957	405	416
+oncology_detection_superclinical	Simple_chemical	azenosertib	0.960	418	429
+oncology_detection_superclinical	Simple_chemical	adavosertib
+tazemetostat	0.908	431	455
+oncology_detection_superclinical	Gene_or_gene_product	EZH2	0.937	457	461
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.916	463	469
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.914	471	475
+oncology_detection_superclinical	Gene_or_gene_product	MHC-I	0.938	477	482
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.924	484	489
+oncology_detection_superclinical	Simple_chemical	DT2216	0.571	491	497
+oncology_detection_superclinical	Gene_or_gene_product	BCL-XL	0.939	499	505
+oncology_detection_superclinical	Simple_chemical	ST-01156	0.689	507	515
+oncology_detection_superclinical	Simple_chemical	RBM39
+ifosfamide	0.642	517	533
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.928	535	546
+oncology_detection_superclinical	Simple_chemical	vincristine	0.956	548	559
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.927	561	577
+oncology_detection_superclinical	Simple_chemical	etoposide	0.956	579	588
+oncology_detection_superclinical	Simple_chemical	gemcitabine	0.930	590	601
+oncology_detection_superclinical	Simple_chemical	irinotecan	0.950	603	613
+oncology_detection_superclinical	Simple_chemical	paclitaxel	0.902	615	625
+oncology_detection_superclinical	Simple_chemical	danvatirsen	0.966	667	678
+oncology_detection_superclinical	Simple_chemical	trabedersen	0.970	680	691
+oncology_detection_superclinical	Simple_chemical	BP1001	0.880	693	699
+oncology_detection_superclinical	Simple_chemical	A	0.718	700	701
+oncology_detection_superclinical	Gene_or_gene_product	STAT3	0.938	703	708
+oncology_detection_superclinical	Gene_or_gene_product	GRB2	0.930	710	714
+oncology_detection_superclinical	Gene_or_gene_product	EphA2	0.941	716	721
+oncology_detection_superclinical	Gene_or_gene_product	CD47	0.929	723	727
+protein_detection_pubmed	protein	CIC	0.612	0	3
+protein_detection_pubmed	protein	DUX4	0.532	5	9
+protein_detection_pubmed	protein	CIC-rearranged	0.487	19	33
+protein_detection_pubmed	protein	EWSR1	0.935	72	77
+protein_detection_pubmed	protein	FLI1	0.937	79	83
+protein_detection_pubmed	protein	BCOR
+p300	0.936	85	94
+protein_detection_pubmed	protein	CBP	0.933	96	99
+protein_detection_pubmed	protein	EP300	0.935	101	106
+protein_detection_pubmed	protein	CREBBP	0.915	108	114
+protein_detection_pubmed	protein	BT-O2C	0.643	185	191
+protein_detection_pubmed	protein	UBE3A
+BRD4	0.932	193	203
+protein_detection_pubmed	protein	CDK2	0.938	271	275
+protein_detection_pubmed	protein	CDK4	0.937	277	281
+protein_detection_pubmed	protein	CDK6	0.935	283	287
+protein_detection_pubmed	protein	CDK9	0.934	289	293
+protein_detection_pubmed	protein	CCNE1	0.936	295	300
+protein_detection_pubmed	protein	cyclin E1	0.926	302	311
+protein_detection_pubmed	protein	RB1
+WEE1	0.918	353	361
+protein_detection_pubmed	protein	PKMYT1	0.933	363	369
+protein_detection_pubmed	protein	ATR	0.927	371	374
+protein_detection_pubmed	protein	CHK1	0.933	376	380
+protein_detection_pubmed	protein	EZH2	0.932	457	461
+protein_detection_pubmed	protein	SLFN11	0.937	463	469
+protein_detection_pubmed	protein	POLE	0.911	471	475
+protein_detection_pubmed	protein_familiy_or_group	MHC-I	0.950	477	482
+protein_detection_pubmed	protein	HLA-B	0.927	484	489
+protein_detection_pubmed	protein	BCL-XL	0.937	499	505
+protein_detection_pubmed	protein	RBM39	0.926	517	522
+protein_detection_pubmed	protein	BP1001	0.774	693	699
+protein_detection_pubmed	protein	A	0.428	700	701
+protein_detection_pubmed	protein	STAT3	0.926	703	708
+protein_detection_pubmed	protein	GRB2	0.938	710	714
+protein_detection_pubmed	protein	EphA2	0.935	716	721
+protein_detection_pubmed	protein	CD47	0.932	723	727

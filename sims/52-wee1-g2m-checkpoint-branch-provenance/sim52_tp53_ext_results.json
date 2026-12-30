@@ -1,0 +1,73 @@
+{
+  "declared": {
+    "T1_effect_lnIC50": 0.3,
+    "T2_p": 0.05,
+    "T3_min_n": 30,
+    "estimator": "median difference + two-sided Mann-Whitney U",
+    "pseudocount": "none; LN_IC50 is provider-supplied and not recomputed",
+    "scope": "PAN-CANCER ONLY; TP53 status in the index tumour class is NOT ESTABLISHED"
+  },
+  "provenance_damaging_md5_match": true,
+  "class_counts_resource_wide": {
+    "hotspot": 874,
+    "damaging": 268,
+    "no-call": 787
+  },
+  "results": {
+    "MK-1775": {
+      "n_lines": 956,
+      "n_patients": 956,
+      "classes": {
+        "hotspot": {
+          "n": 488,
+          "median": 0.43490850000000003,
+          "adequate": true,
+          "diff_vs_nocall": 0.008142500000000052,
+          "p": 0.34424826356067684,
+          "clears": false
+        },
+        "damaging": {
+          "n": 147,
+          "median": 0.582317,
+          "adequate": true,
+          "diff_vs_nocall": 0.155551,
+          "p": 0.6119055120695361,
+          "clears": false
+        },
+        "no-call": {
+          "n": 321,
+          "median": 0.426766,
+          "adequate": true
+        }
+      }
+    },
+    "Wee1 Inhibitor": {
+      "n_lines": 946,
+      "n_patients": 946,
+      "classes": {
+        "hotspot": {
+          "n": 483,
+          "median": 1.825413,
+          "adequate": true,
+          "diff_vs_nocall": -0.010732000000000186,
+          "p": 0.6568275709983653,
+          "clears": false
+        },
+        "damaging": {
+          "n": 145,
+          "median": 1.831841,
+          "adequate": true,
+          "diff_vs_nocall": -0.0043040000000000855,
+          "p": 0.28672419169969265,
+          "clears": false
+        },
+        "no-call": {
+          "n": 318,
+          "median": 1.8361450000000001,
+          "adequate": true
+        }
+      }
+    }
+  },
+  "K-52-F1_fires": true
+}
