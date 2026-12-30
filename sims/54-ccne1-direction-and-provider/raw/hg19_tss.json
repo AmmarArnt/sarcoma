@@ -1,0 +1,76 @@
+{
+  "CCNE1": {
+    "chrom": "chr19",
+    "strand": "+",
+    "tss": 30302897,
+    "tx": "NM_001322262.2",
+    "txStart": 30302897,
+    "txEnd": 30315219,
+    "n_tx_with_this_name2": 4,
+    "all_tss": [
+      30302897
+    ]
+  },
+  "ETV4": {
+    "chrom": "chr17",
+    "strand": "-",
+    "tss": 41623708,
+    "tx": "NM_001079675.5",
+    "txStart": 41605213,
+    "txEnd": 41623708,
+    "n_tx_with_this_name2": 8,
+    "all_tss": [
+      41607803,
+      41623267,
+      41623708
+    ]
+  },
+  "ETV5": {
+    "chrom": "chr3",
+    "strand": "-",
+    "tss": 185826878,
+    "tx": "NM_004454.3",
+    "txStart": 185764102,
+    "txEnd": 185826878,
+    "n_tx_with_this_name2": 1,
+    "all_tss": [
+      185826878
+    ]
+  },
+  "DUSP6": {
+    "chrom": "chr12",
+    "strand": "-",
+    "tss": 89746278,
+    "tx": "NM_001946.4",
+    "txStart": 89741011,
+    "txEnd": 89746278,
+    "n_tx_with_this_name2": 2,
+    "all_tss": [
+      89746278
+    ]
+  },
+  "CCND2": {
+    "chrom": "chr12",
+    "strand": "+",
+    "tss": 4382927,
+    "tx": "NM_001759.4",
+    "txStart": 4382927,
+    "txEnd": 4414519,
+    "n_tx_with_this_name2": 1,
+    "all_tss": [
+      4382927
+    ]
+  },
+  "POLE": {
+    "chrom": "chr12",
+    "strand": "-",
+    "tss": 133263928,
+    "tx": "NM_006231.4",
+    "txStart": 133200347,
+    "txEnd": 133263928,
+    "n_tx_with_this_name2": 1,
+    "all_tss": [
+      133263928
+    ]
+  }
+}

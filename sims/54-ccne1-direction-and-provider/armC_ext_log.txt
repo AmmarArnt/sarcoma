@@ -1,0 +1,19 @@
+PKMYT1 present in matrix: True
+contrast   panel med      WEE1    PKMYT1     CCNE1      POLE     CHEK1    CDKN1A
+CDS1/Q       -1.5188   +0.8939   -2.3177   -2.6504   -3.7998   -0.0961   -0.0561
+CDS1/S       -1.2105   +0.9241   -1.8580   -1.5831   -1.7783   -0.2717   +0.2965
+CDS2/Q       -1.0517   +0.7586   -1.4496   -1.4145   -1.7616   -0.9197   +0.1788
+CDS2/S       -1.2513   +1.0380   -1.4685   -1.2069   -1.9199   -0.8478   +0.4804
+
+MARGIN vs panel        WEE1    PKMYT1     CCNE1      POLE     CHEK1    CDKN1A
+CDS1/Q              +2.4128   -0.7989   -1.1316   -2.2810   +1.4228   +1.4627
+CDS1/S              +2.1346   -0.6475   -0.3726   -0.5679   +0.9388   +1.5070
+CDS2/Q              +1.8103   -0.3979   -0.3628   -0.7100   +0.1320   +1.2305
+CDS2/S              +2.2894   -0.2172   +0.0445   -0.6685   +0.4036   +1.7317
+
+  WEE1: 4 of 4 contrasts RISE >+0.5 vs panel; 0 FALL <-0.5; median margin +2.2120
+  PKMYT1: 0 of 4 contrasts RISE >+0.5 vs panel; 2 FALL <-0.5; median margin -0.5227
+  CCNE1: 0 of 4 contrasts RISE >+0.5 vs panel; 1 FALL <-0.5; median margin -0.3677
+  POLE: 0 of 4 contrasts RISE >+0.5 vs panel; 4 FALL <-0.5; median margin -0.6892
+  CHEK1: 2 of 4 contrasts RISE >+0.5 vs panel; 0 FALL <-0.5; median margin +0.6712
+  CDKN1A: 4 of 4 contrasts RISE >+0.5 vs panel; 0 FALL <-0.5; median margin +1.4848

@@ -1,0 +1,4 @@
+{"studies":[
+{"protocolSection":{"identificationModule":{"nctId":"NCT05905341","briefTitle":"Study of PF-07224826, as a Single Agent or in Combination With Endocrine Therapy in Participants With Breast Cancer and Other Advanced Solid Tumors."},"statusModule":{"overallStatus":"WITHDRAWN"},"conditionsModule":{"conditions":["Breast Cancer","Ovarian Cancer","Liposarcoma","Non-small Cell Lung Cancer (NSCLC)","Endometrial","Solid Tumors"]}}},
+{"protocolSection":{"identificationModule":{"nctId":"NCT05252416","briefTitle":"(VELA) Study of BLU-222 in Advanced Solid Tumors"},"statusModule":{"overallStatus":"TERMINATED"},"conditionsModule":{"conditions":["Advanced Solid Tumors","HR+ Breast Cancer","CCNE1 Amplification","HER2-negative Breast Cancer","Ovarian Cancer","Endometrial Cancer","Gastric Cancer","Esophageal Adenocarcinoma","Carcinosarcoma"]}}}
+]}

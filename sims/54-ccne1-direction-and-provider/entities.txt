@@ -1,0 +1,68 @@
+CCNE1
+cyclin E1
+CDK2
+cyclin-dependent kinase 2
+CCND2
+cyclin D2
+CCND1
+cyclin D1
+CDK4
+CDK6
+POLE
+DNA polymerase epsilon catalytic subunit
+RB1
+retinoblastoma protein
+CDKN2A
+CDKN1A
+p21
+MYC
+E2F1
+WEE1
+WEE1 G2 checkpoint kinase
+CHEK1
+MKI67
+ETV1
+ETV4
+ETV5
+DUSP6
+SPRY4
+CIC-DUX4 sarcoma
+CIC-rearranged sarcoma
+CIC::NUTM1
+Ewing sarcoma
+small round cell sarcoma
+undifferentiated round cell sarcoma
+rhabdomyosarcoma
+tagtociclib
+PF-07104091
+palbociclib
+BLU-222
+adavosertib
+AZD1775
+BTX-A51
+KB-0742
+AZD4573
+ifosfamide
+cyclophosphamide
+4-hydroperoxycyclophosphamide
+doxorubicin
+etoposide
+vincristine
+curcumin
+piperine
+epigallocatechin gallate
+resveratrol
+quercetin
+sulforaphane
+berberine
+silibinin
+fisetin
+indole-3-carbinol
+caffeine
+ascorbate
+calcitriol
+p300
+EP300
+293T
+HEK293T
+SV40 large T antigen
