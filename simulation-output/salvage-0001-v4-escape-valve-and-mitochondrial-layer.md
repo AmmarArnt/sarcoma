@@ -100,7 +100,9 @@ hazards for the *same* structural reason, and neither branch saw it.
   has now been closed by querying the `CommentsCorrections` block of **all 40** records (E-utilities, single
   `efetch`, 40/40 parsed). **Five carry a notice.** The audit, and what each does to the claim it supports,
   is §1a below. **One of the five — the paper behind this salvage's `S-A3` hazard — has a correction whose
-  content is paywalled and remains unread**, so it is recorded as *unknown*, not as *benign*. **A correction
+  content is paywalled and remains unread**, so it is recorded as *unknown*, not as *benign*. *(2026-12-30:
+  it was not paywalled — cell.com serves it as Open Archive; only the DOI and ScienceDirect routes return 403.
+  It has been read; the closure is in the `✔ CLOSED` block of the `S-A3` box.)* **A correction
   nobody looked at is the defect this project's own checks have caught before** (ADR-0034): a check is not
   passed by an argument that never tested the thing it was written for, and "errata are usually clerical"
   is exactly such an argument.
@@ -113,11 +115,17 @@ come out of it.
 
 | Cited record | Notice | Content | Effect on the claim here |
 |---|---|---|---|
-| **32109375** (`S-A3`) | **Erratum** PMID **33049208**, *Cancer Cell* 2020;38(4):584 | ⚠ **NOT RETRIEVED — paywalled.** No abstract, no PMC copy for erratum or original, no OA full text, HTTP 403 from publisher, key-gated text-mining endpoint | **UNKNOWN.** One of four legs downgraded to `[VERIFY — uncorrected-source]`; hazard stands on the other three. See `S-A3` and §7 item 14 |
+| **32109375** (`S-A3`) | **Erratum** PMID **33049208**, *Cancer Cell* 2020;38(4):584 | ⚠ **NOT RETRIEVED — paywalled.** No abstract, no PMC copy for erratum or original, no OA full text, HTTP 403 from publisher, key-gated text-mining endpoint | **UNKNOWN.** One of four legs downgraded to `[VERIFY — uncorrected-source]`; hazard stands on the other three. See `S-A3` and §7 item 14 *(2026-12-30: not paywalled — cell.com Open Archive; only the DOI and ScienceDirect routes return 403. §7 item 14 is now vacant; the closure is in the `✔ CLOSED` block of the `S-A3` box)* |
 | **39843734** (`S-B7`) | **Publisher Correction** PMID **39948434**, *Nature* 2025;639(8053):E5 | **Read in full (PMC11882446).** A figure-panel **label**: the far-left panel of Fig. 1c read "Bulk TIL02" and is amended to "Bulk TIL04" | **None.** Purely clerical; touches no result |
 | **39843734** (`S-B7`) | **Author Correction** PMID **40715527**, *Nature* 2025;644(8076):E33 | **Read in full (PMC12350160).** ⚠ **A DATA correction, not clerical:** "calculation and transcription errors in the data for **Fig. 5g, Extended Data Fig. 7c,g and Extended Data Fig. 8e**"; corrected data "has led to **minor changes in the graphs**"; figures and Source data updated, originals supplied for comparison | **Partial — see `S-B7`.** The corrected panels are the *functional* readouts, not the mechanism ones. **The notice makes no statement that the conclusions are unaffected** |
 | **41225624** (`S-B8`) | **Correction** PMID **42576238**, *J Hematol Oncol* 2026;19(1):54 | **Read in full (PMC13459379).** An **omitted Competing Interests statement**: inventors on patent applications covering BCL-xL PROTACs **including DT2216**; co-founders, equity holders, employees and consultants of **Dialectic Therapeutics**, which is developing DT2216 | **No data changed** — but a disclosure fact that belongs beside a feasibility claim. See `S-B8` |
 | **29414764** (`S-C5`) | **Erratum** PMID **29961712**, *J Lipid Res* 2018;59(7):1311 | ⚠ **NOT RETRIEVED.** PMC6027912 exists but holds metadata only, with no body text in the OA XML | **UNKNOWN**, on a minor supporting row of the wrong-signed register's ketogenic entry. Recorded, unread |
+
+**Update 2026-12-30 — the `32109375` row above is closed.** Erratum PMID 33049208 was read by the owner on
+2026-12-29 and is Open Archive at cell.com, not paywalled; it corrects Figure 4B of the PDAC mouse model
+(duplicated Vehicle images in the T-to-P panels, revised online), states that the error does not affect any of
+the data or conclusions, and is an in-vivo imaging panel rather than an HR panel. The row is left as the
+2026-12-29 audit recorded it; `S-A3` carries the dated closure, and its "§7 item 14" pointer is now vacant.
 
 **40909561** also returns an `UpdateIn` pointing at **41090785** — that is the preprint-to-published link
 already handled in `S-B8`, not a correction. **The remaining 35 records carry no notice of any kind.**
@@ -233,7 +241,30 @@ repression of **homologous-recombination proteins required for recovery from chr
 nuance the abstract also carries and which must travel with the citation: *sequential* administration
 **after** a taxane **did** cooperate in pancreatic models. The antagonism claim is about **concurrency**.
 
-> **⚠ CORRECTION NOTICE ON THE SOURCE, CONFIRMED TO EXIST AND NOT READ — amended 2026-12-29.**
+> **✔ CLOSED 2026-12-30 — `[VERIFY — uncorrected-source]` LIFTED from the homologous-recombination leg; the
+> erratum below was READ.** The repository owner personally read erratum **PMID 33049208**, *Cancer Cell*
+> 2020;**38(4):584**, DOI **10.1016/j.ccell.2020.09.012**, on **2026-12-29**, via the publisher's own journal
+> front-end at **cell.com**. The paragraphs below this block are the **2026-12-29 state, kept as recorded**
+> (ADR-0025 §1) — they describe the item as it stood while it was open, and are superseded by this block.
+> 1. **It was not paywalled.** cell.com serves the erratum as **Open Archive**. Only the **DOI** route and the
+>    **ScienceDirect** route return HTTP 403; that was a statement about those routes, not about the article.
+>    The "paywalled" wording below is therefore wrong on its own terms and is preserved only as the record.
+> 2. **What it corrects is one in-vivo panel: Figure 4B of the pancreatic-ductal-adenocarcinoma (PDAC) mouse
+>    model.** The **Vehicle Day 1 and Day 7 images were duplicated into the T-to-P (paclitaxel then
+>    palbociclib) Day 1 and Day 7 panels.** The figure was **revised in the online version**.
+> 3. **The notice states in writing that the error does not affect any of the data or conclusions.** That is
+>    the notice's own statement, reported as such and not as this file's inference.
+> 4. **⚠ The narrowing — read this before reading the lift as support for the HR leg.** The corrected panel
+>    is **in-vivo imaging inside the *sequencing* arm. It is not a molecular homologous-recombination panel.**
+>    The erratum **never bore on the homologous-recombination mechanism itself.** The marker is lifted
+>    **because the source is now read, not because the HR leg was ever what the erratum was about.** Nothing
+>    in this closure is evidence for, or a vindication of, the HR leg; leg 4 stays cited as what that paper's
+>    abstract states, with the abstract-level caveat of ADR-0020 unchanged.
+> 5. **Net: the BLUNTS call now stands on all four legs.** §7 item 14, which carried the open question, is
+>    dropped (its number is left vacant rather than renumbering the entries after it).
+>
+> **⚠ CORRECTION NOTICE ON THE SOURCE, CONFIRMED TO EXIST AND NOT READ — amended 2026-12-29 (superseded by
+> the closure above).**
 > **PMID 32109375 carries a published erratum: PMID 33049208, *Cancer Cell* 2020 Oct 12;38(4):584, DOI
 > 10.1016/j.ccell.2020.09.012.** Confirmed from three independent records this session: NCBI E-utilities
 > returns `CommentsCorrections RefType="ErratumFor"` pointing at 32109375 (and the reciprocal `ErratumIn`
@@ -266,12 +297,14 @@ nuance the abstract also carries and which must travel with the citation: *seque
 >   recovery from multiple DNA-damaging agents — EXPOSED.** This *is* that paper's own finding and it *is*
 >   the kind of result an erratum could touch. **It is accordingly downgraded to
 >   `[VERIFY — uncorrected-source]`: cited as what the abstract of the uncorrected record states, pending a
->   reading of the erratum, and not relied on alone.**
+>   reading of the erratum, and not relied on alone.** *(2026-12-30: marker lifted — the erratum has been read
+>   and corrects a Figure 4B in-vivo imaging panel, not a molecular HR panel; see the closure block above.)*
 >
 > **Net: the hazard stands, on legs 1–3, and its strongest single citation is now qualified.** Nothing
 > about the BLUNTS call changes, because the call never rested on leg 4 by itself. **What would close
 > this:** one reading of a single printed page — Cancer Cell 38(4):584 — by anyone with institutional
-> access or an ordinary browser.
+> access or an ordinary browser. *(2026-12-30: done — read 2026-12-29; the hazard now stands on all four
+> legs. See the closure block above.)*
 >
 > Separately and not a correction: the original also carries a `CommentIn`, PMID 32183946 (*Cancer Cell*
 > 2020;37(3):265–267), which is editorial commentary, not an erratum, and was not read either.
@@ -286,8 +319,9 @@ Two further positions converge against the branch's package, and it predates bot
 logic in `S-A2` does not depend on it; the branch's *headline package* does.
 **Alkylator call: BLUNTS when concurrent.** An agent that prevents cell-cycle entry works against a
 response whose own mechanism requires cells in S-phase, and the same agent class is reported to impair
-recovery from DNA damage — the second clause now carrying `[VERIFY — uncorrected-source]` per the box
-above. **Reported as a hazard.** It is the structural objection, and the same one falls on `S-B9`.
+recovery from DNA damage — the second clause carried `[VERIFY — uncorrected-source]` per the box above
+until **2026-12-30, when the marker was lifted** on the owner's reading of the erratum (the BLUNTS call now
+stands on all four legs; the erratum corrected an in-vivo imaging panel, not the HR mechanism). **Reported as a hazard.** It is the structural objection, and the same one falls on `S-B9`.
 
 ### S-A4 · The β2-microglobulin-loss null control — the brake is specific to the restoration path
 **Mechanism.** Under antigen-presentation loss there is no surface classical class I, therefore no VL9
@@ -963,17 +997,6 @@ third hazard, and the one with the lowest barrier to being acted on.
 13. **Grounding is partial.** It ran and exited 0; the parse recovered clean spans for 29 of 90 rows, with
     the mis-labels listed in §1. Terms inside merged spans are **not individually confirmed**, and grounding
     would not be fact-checking even if they were.
-14. **What the erratum on PMID 32109375 corrects** (`S-A3`, added 2026-12-29). **The erratum's existence is
-    established** from three independent records — E-utilities `ErratumFor`/`ErratumIn`, Europe PMC
-    `Erratum for`, Crossref `type: erratum` with `update-to` — as **PMID 33049208**, *Cancer Cell* 2020 Oct
-    12;**38(4):584**. **Its content is not.** No abstract in PubMed, no PMC copy for either the erratum or
-    the original, no open-access full text via Europe PMC or Semantic Scholar, HTTP 403 from cell.com and
-    ScienceDirect, a redirect stub at the DOI, and a key-gated publisher text-mining endpoint. So **whether
-    it touches the homologous-recombination or chemotherapy-recovery result is unknown, and is recorded as
-    unknown rather than assumed benign.** The hazard it partly sources stands on three unexposed legs;
-    the exposed leg is marked `[VERIFY — uncorrected-source]`. **One reading of one printed page closes
-    this**, and until it is read nobody should upgrade that leg. The original's `CommentIn` (PMID 32183946)
-    is commentary, not a correction, and was also not read.
 15. **What the erratum on PMID 29414764 corrects** (`S-C5` ketogenic row, added 2026-12-29). PMID
     **29961712**, *J Lipid Res* 2018;59(7):1311. The record exists and PMC6027912 is present, but the
     open-access XML carries **metadata only, with no body text**, so the content was not retrieved. A minor
@@ -989,6 +1012,11 @@ third hazard, and the one with the lowest barrier to being acted on.
 17. **Whether any of the 40 records carries a notice issued after 2026-12-29.** The audit in §1a is a
     snapshot. Correction and retraction status is **perishable like any other live status** (golden rule 1,
     `docs/09`) and the audit needs re-running, not inheriting, on any session that leans on these citations.
+    **Method lesson, added 2026-12-30 (from the closure of the `S-A3` erratum, PMID 33049208, DOI
+    10.1016/j.ccell.2020.09.012, read by the owner 2026-12-29 at the cell.com route):** **try the publisher's
+    own journal front-end before recording a correction as unreadable.** A 403 from a DOI resolver or from
+    ScienceDirect is a statement about **those routes**, not about the article's availability — that
+    erratum had been recorded as "paywalled" and is Open Archive on cell.com.
 
 ---
 
@@ -1017,7 +1045,7 @@ mandatory and is the first thing to read.**
 | `S-B8` | Reservoir BH3 node is BCL-XL not MCL1 | V3 | `Preclinical-Animal` (peer-reviewed) → `Theoretical` | P3→P4 | **`ALREADY STANDING`**, better on `main`; alkylator half unconfirmed | **PROTECTS** acute (anthracycline-shown) / ⚠ **HAZARD** durability ⚠ **phase-1 citation carries a read correction (§1a): omitted competing-interests statement, no data changed** |
 | `S-A2` | Anti-NKG2A load-bearing on the class-I-restoration arm | V3→V4 | Boolean over `Established` edges, vs `Preclinical-Cell/Animal` | P1 for the test, P3/P4 for the model | **`EXAMINED — NEGATIVE`** on the antigen-specific T-cell arm; **`UNEXAMINED`** on the NK arm | **UNTOUCHED** |
 | `S-B10` | Glycerophospholipid biosynthesis on the SLFN11-negative branch | V3 | — | — | **`EXAMINED — NEGATIVE`**, criterion did not fire | claimed PROTECTS — **withdrawn with its premise** |
-| `S-A3` | CDK4/6 inhibition as the arrest half of the escape-valve package | V3→V4 | — | unmeasured on CIC branch | **`EXAMINED — NEGATIVE`**, superseded | ⚠ **BLUNTS** when concurrent — now directly sourced ⚠ **source carries an UNREAD, paywalled erratum (§1a) — one of four legs marked `[VERIFY — uncorrected-source]`; hazard stands on the other three** |
+| `S-A3` | CDK4/6 inhibition as the arrest half of the escape-valve package | V3→V4 | — | unmeasured on CIC branch | **`EXAMINED — NEGATIVE`**, superseded | ⚠ **BLUNTS** when concurrent — now directly sourced ⚠ **source carries an UNREAD, paywalled erratum (§1a) — one of four legs marked `[VERIFY — uncorrected-source]`; hazard stands on the other three** — **updated 2026-12-30: erratum read 2026-12-29 (Open Archive, not paywalled); corrects a Fig. 4B in-vivo imaging panel, not the HR mechanism; marker lifted; BLUNTS stands on all four legs** |
 
 **`S-A6` is deliberately absent from this table.** It is not a lead but a **study design** — the first
 branch's pre-registered falsifier, restated in §2 against the fact that half of it has in effect already
