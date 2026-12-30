@@ -68,8 +68,13 @@ functional DDR assay) — and whose clinical course is correspondingly poor:
 > for how this baseline reads it:** (i) PMID 35315355's own first sentence frames CIC-DUX4 sarcoma as
 > *"chemotherapy-insensitive"* — the vulnerability was characterised in the phenotype this baseline is
 > **not** (§5a: down-weight sharply); (ii) all three papers come from **one laboratory**, so they are not
-> three independent providers. **WEE1 was unexamined *by this repository*, not by the literature.** What
-> the vectors found when they examined it on night 20 is in `handoff/HANDOFF.md`, night 20. 5-year OS **43%** vs **77%** in
+> three independent providers. ~~**WEE1 was unexamined *by this repository*, not by the literature.**~~
+> **— struck the same night, because it is also wrong:** the V3 lane had examined WEE1 **twice** before
+> night 19 called it `UNEXAMINED` (`simulation-output/v3-hot-patching/v6/synthetic-lethality.md`, night 14,
+> and `v7/synthetic-lethality.md` §1.5/§3.3, night 17, which already cites PMID 35315355). **The accurate
+> statement: WEE1 was examined by V3 as an Ewing-proxy and pan-cancer question, and had not been examined
+> against the CIC-branch knockdown, gain-of-function or drug-response data until night 20.** What the
+> vectors found then is in `handoff/HANDOFF.md`, night 20. 5-year OS **43%** vs **77%** in
 stage- and age-matched Ewing sarcoma (**PMID 28346326**, n=115), median OS **18 months** (**PMID
 36537582**, n=79), and in advanced disease a median duration of systemic treatment response of **2.1
 months** (**PMID 35178869**, n=18). The chemo-sensitive phenotype is the one expected of the
