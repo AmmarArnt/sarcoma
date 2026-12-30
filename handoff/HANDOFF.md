@@ -90,6 +90,88 @@ number** (`sims/00-INDEX.md`, taken from `origin/main`, never from a stale branc
 
 ---
 
+## Night 20 — 2026-12-30, SECOND run of the day (lanes chosen by STALENESS: **V3** mandatory, **V1** drawn at random)
+
+> ⚠ **WRITTEN INCREMENTALLY. If this section stops at a `<!-- N20-PENDING -->` marker, the night was wrapped
+> up before that part landed — read the lane summaries directly:**
+> `simulation-output/v3-hot-patching/v3-night20-summary.md` and
+> `simulation-output/v1-rate-limiting/v1-night20-summary.md`.
+
+**Branch `AmmarArnt/nightly-research-n20`, cut fresh from `origin/main` at `02d84f8`** (night 19, PR #74).
+**Night number settled by ADR-0037: two runs in one calendar day are two numbers — night 19 was the first
+run of 2026-12-30, this is night 20.** Numbering taken from `origin/main`: **last ADR 0038; sims 52 (V3),
+53 (orchestrator), 54 (V1).**
+
+**The orchestrator ran on `claude-fable-5-2`** (the owner moved it on 2026-12-30). **Night 19's model
+comparison was NOT repeated, no comparison note was written, and `model-comparison-n19.md` was not
+opened.** **Both lane leads were spawned through the Agent tool with `model: opus` named explicitly** — the
+tool's `model` field is an enum (`opus`/`sonnet`/`haiku`/`fable`) and does not take a full model ID, so
+"`claude-opus-5`" was named in the only form the tool accepts; each lead was asked to report the model ID
+in its own system prompt (§<!-- N20-PENDING: lane model IDs -->). **No file under `.claude/` was written
+by anyone.**
+
+### 0. Lane selection, and the record night 21 needs
+
+| Vector | Last pass | Staleness as night 21 opens |
+|---|---|---|
+| **V1** | **night 20 (tonight)** | **1** |
+| V2 | night 19 | **2** |
+| **V3** | **night 20 (tonight)** | **1** |
+| **V4** | **night 18** | **⚠⚠ 3 — MUST BE A LANE ON NIGHT 21** |
+| `mrna-vaccine-research` | night 19 | **2** |
+
+> **NIGHT 21 MUST INCLUDE V4.** It is at the three-night bound. The second lane is a draw between V2 and
+> `mrna-vaccine-research` (both at 2).
+
+**Tonight's second lane (V1) was drawn AT RANDOM from the V1 / V4 tie at staleness 2**, before the spec was
+written, and was not re-rolled. Not a judgement about either vector.
+
+### 1. Sim 53 — the two-entity cohort, searched at SAMPLE level. It still does not exist in GEO
+
+`sims/53-gsm-sample-level-two-entity-sweep/`, run by the orchestrator in the main thread while the lanes
+worked. It executes night 19 §10 priority 6 and closes **Sim 51's own declared falsifier**.
+
+- ⚠⚠ **`K-53-A1` DOES NOT FIRE. THE STALL ON `L-V14-TWOENTITY-COHORT` IS NOT LIFTED**, so
+  `L-V1-CDK-BRANCHDIFF` gets no new comparator from GEO. The criterion is **`K-51-A1` unchanged** — three
+  clauses, clause (c) not droppable, and a one-sample CIC arm declared *not estimable* **before** the run.
+- **The nil is not a blind query: adequacy gate `K-53-G0` passes 3 of 3** (the sample-level search recovers
+  `GSE245914`, `GSE248116`, `GSE60740`). 152 GSM records → 19 series; the series-level re-issue → 31 series,
+  **none truncated**; 35 distinct, **9 new relative to Sim 51**, none qualifying.
+- ⚠ **Sim 51's "`retmax=60` truncated two queries (136 and 167)" was a mixed-entry-type artefact**: with
+  `gse[Entry Type]` the four counts are 20 / 12 / 23 / 10. Night 19's worry was right to register and is
+  now closed.
+- ⚠ **The near-miss, recorded so nobody runs with it: `GSE320108`** — 20 fresh-frozen tumours on ONE
+  platform, with Ewing and small-round-blue-cell entries. **Sample titles are REFERRAL diagnoses, no sample
+  carries a CIC label or any fusion, and it is METHYLATION, not expression.** Its paper was not read.
+- ⭐ **By-product, and the night's first relay: `GSE295624`** — 293T, ectopic **HA-CIC::DUX4 ×3** and
+  **HA-CIC::NUTM1 ×3** vs empty vector ×3, polyA RNA-seq at 48 h. **A GAIN-OF-FUNCTION direction this
+  project had never had, and the only D2-partner arm in any resource it has used.** **Read at sample level
+  BEFORE it was relayed** (ADR-0038 — the correction night 19's orchestrator earned), and sent to both
+  lanes with its limit attached in advance: **293T carries SV40 large T / adenoviral E1A, so a FLAT
+  *CCNE1* there is not evidence of independence.** Its two PMIDs (40463157, 41575738) are **unread by the
+  orchestrator**.
+- **Confidence: 0.97** the criterion does not fire on GEO as queried · **0.70** that no qualifying
+  expression series exists in GEO at all (up from 0.55) · **0.00** that none exists anywhere.
+  **Unsearched: SRA, EGA, dbGaP, cBioPortal, ICGC/TARGET, single-cell atlases** — and the next ones are
+  controlled-access, which is a resource boundary and must be said as one.
+
+### 2. ⚠ A defect of this night's own — a sim number, recorded not hidden
+
+**The orchestrator dispatched the V1 lane as "Sim 50"** on the strength of night 19 §7's *"so Sim 50 is
+free"*. **`sims/00-INDEX.md` says the opposite** — 49 and 50 were reserved at night 19's dispatch and
+*"do not reuse 49 or 50 on a later night"* — **and the index is the authority for sim numbers.** Caught
+within minutes while writing Sim 53's index row; the lane was told to rename to **Sim 54** before it had
+run anything. **Night 19's handoff line and night 19's index note contradict each other; the handoff line
+is the wrong one, and it is left in place with this note beside it rather than edited.** **Read
+`sims/00-INDEX.md` for the next number, not a handoff sentence.**
+
+<!-- N20-PENDING: §3 V3 lane · §4 V1 lane · §5 guild/relays · §6 decisions · §7 K1 · §8 for night 21 · §9 do-nots · §10 verification record · BREAKTHROUGH CANDIDATES -->
+
+**BREAKTHROUGH CANDIDATES:** *(provisional, written before the lanes reported — replaced at the end of the
+night)* **none.**
+
+---
+
 ## Night 19 — 2026-12-30 (lanes chosen by STALENESS: **V2** mandatory, **`mrna-vaccine-research`** drawn at random)
 
 **Branch `AmmarArnt/nightly-research-n19`, cut fresh from `origin/main` at `4cf1ca5`** — which carries
