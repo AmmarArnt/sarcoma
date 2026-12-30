@@ -1,0 +1,51 @@
+ifosfamide
+cyclophosphamide
+ifosfamide mustard
+4-hydroperoxycyclophosphamide
+aldophosphamide
+carboxyphosphamide
+acrolein
+chloroacetaldehyde
+ALDH1A1
+ALDH3A1
+glutathione
+glutathione S-transferase
+NRF2
+KEAP1
+BACH1
+HMOX1
+GPX4
+ACSL4
+FSP1
+HSP90
+ERO1A
+N-acetylcysteine
+curcumin
+sulforaphane
+vitamin E
+alpha-tocopherol
+beta-carotene
+selenium
+selenomethionine
+vitamin C
+ascorbic acid
+coenzyme Q10
+mesna
+amifostine
+WR-1065
+dexrazoxane
+topoisomerase II beta
+doxorubicin
+etoposide
+imatinib
+ferrostatin-1
+buthionine sulfoximine
+retinoic acid
+Ewing sarcoma
+gastrointestinal stromal tumor
+melanoma
+lung cancer
+prostate cancer
+hemorrhagic cystitis
+cardiomyopathy
+ferroptosis

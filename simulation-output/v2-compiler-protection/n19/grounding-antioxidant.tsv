@@ -1,0 +1,79 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	ifosfamide
+cyclophosphamide
+ifosfamide mustard
+4-hydroperoxycyclophosphamide
+aldophosphamide
+carboxyphosphamide
+acrolein
+chloroacetaldehyde	0.878	0	139
+chemical_detection_pubmed	CHEM	glutathione
+glutathione S-transferase	0.802	156	193
+chemical_detection_pubmed	CHEM	N-acetylcysteine
+curcumin
+sulforaphane
+vitamin E
+alpha-tocopherol
+beta-carotene
+selenium
+selenomethionine
+vitamin C
+ascorbic acid
+coenzyme Q10
+mesna
+amifostine
+WR-1065
+dexrazoxane	0.857	245	424
+chemical_detection_pubmed	CHEM	doxorubicin
+etoposide	0.888	447	468
+chemical_detection_pubmed	CHEM	ferrostatin-1
+buthionine sulfoximine
+retinoic acid	0.940	478	528
+oncology_detection_superclinical	Simple_chemical	ifosfamide
+cyclophosphamide
+ifosfamide mustard
+4	0.889	0	48
+oncology_detection_superclinical	Simple_chemical	hydroperoxycyclophosphamide
+aldophosphamide
+carboxyphosphamide
+acrolein
+chloroacetaldehyde	0.901	49	139
+oncology_detection_superclinical	Gene_or_gene_product	ALDH1A1
+ALDH3A1
+glutathione
+glutathione S-transferase
+NRF2
+KEAP1
+BACH1
+HMOX1
+GPX4
+ACSL4
+FSP1
+HSP90
+ERO1A	0.921	140	244
+oncology_detection_superclinical	Simple_chemical	N-acetylcysteine
+curcumin
+sulforaphane
+vitamin E
+alpha-tocopherol
+beta-carotene
+selenium
+selenomethionine
+vitamin C
+ascorbic acid
+coenzyme Q10
+mesna
+amifostine	0.890	245	404
+oncology_detection_superclinical	Simple_chemical	dexrazoxane	0.902	413	424
+oncology_detection_superclinical	Gene_or_gene_product	topoisomerase II beta	0.890	425	446
+oncology_detection_superclinical	Simple_chemical	doxorubicin
+etoposide
+imatinib	0.811	447	477
+oncology_detection_superclinical	Gene_or_gene_product	ferrostatin-1	0.933	478	491
+oncology_detection_superclinical	Simple_chemical	buthionine sulfoximine
+retinoic acid	0.921	492	528
+oncology_detection_superclinical	Cancer	Ewing sarcoma
+gastrointestinal stromal tumor
+melanoma
+lung cancer
+prostate cancer	0.625	529	610

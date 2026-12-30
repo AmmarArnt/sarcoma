@@ -1,0 +1,43 @@
+hexadeca-4,7,10,13-tetraenoic acid
+12-oxo-5,8,10-heptadecatrienoic acid
+12-S-hydroxy-5,8,10-heptadecatrienoic acid
+eicosapentaenoic acid
+docosahexaenoic acid
+lysophosphatidylcholine
+cisplatin
+oxaliplatin
+cyclophosphamide
+ifosfamide
+doxorubicin
+paclitaxel
+sorafenib
+indomethacin
+clodronate
+irinotecan
+4-hydroxycyclophosphamide
+chloroacetaldehyde
+midazolam
+simvastatin
+tocilizumab
+sarilumab
+ruxolitinib
+bupropion
+timosaponin A-III
+sarsasapogenin
+apocynin
+pazopanib
+epigallocatechin gallate
+curcumin
+quercetin
+resolvin E1
+maresin 1
+etoposide
+vincristine
+bortezomib
+parthenolide
+metformin
+Ewing sarcoma
+osteosarcoma
+soft tissue sarcoma
+non-small cell lung cancer
+breast cancer

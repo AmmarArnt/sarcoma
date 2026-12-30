@@ -1,0 +1,24 @@
+CIC-DUX4
+CIC::DUX4
+CIC-rearranged sarcoma
+CIC-NUTM2A
+EWSR1-FLI1
+EWSR1-NFATc2
+Ewing sarcoma
+desmoplastic small round cell tumor
+undifferentiated round cell sarcoma
+synovial sarcoma
+osteosarcoma
+BCOR-CCNB3
+VGLL2-NCOA2
+POLE
+DNA polymerase epsilon
+CDK2
+CDK9
+MYC
+capicua
+Minnelide
+p300
+CBP
+patient-derived xenograft
+DNA methylation

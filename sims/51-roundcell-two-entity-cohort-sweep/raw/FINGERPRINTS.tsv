@@ -1,0 +1,11 @@
+accessed_utc	resource	query	http	content_type	bytes	saved_as
+2026-12-30T00:20:30Z	geo_cic_dux4	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gds&retmax=60&retmode=json&term=CIC-DUX4	200	application/json; charset=UTF-8	1010	raw/geo_cic_dux4.json
+2026-12-30T00:20:30Z	geo_cic_rearranged	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gds&retmax=60&retmode=json&term=CIC-rearranged	200	application/json; charset=UTF-8	672	raw/geo_cic_rearranged.json
+2026-12-30T00:20:30Z	geo_cic_colon	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gds&retmax=60&retmode=json&term=CIC::DUX4	200	application/json; charset=UTF-8	1145	raw/geo_cic_colon.json
+2026-12-30T00:20:30Z	geo_urcs	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gds&retmax=60&retmode=json&term=undifferentiated+round+cell+sarcoma	200	application/json; charset=UTF-8	1182	raw/geo_urcs.json
+2026-12-30T00:20:30Z	geo_series_summaries	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gds&retmode=json&id=200328405,200328406,200328407,200291596,200289017,200289137,200279546,200279467,200276299,200272957,200269295,200248117,200248116,200248040,200245914,200241369,200241370,200241371,200221131,200217874,200206039,200165032,200165729,200090978,200060740,200295623	429	application/json	86	raw/geo_series_summaries.json
+2026-12-30T00:20:30Z	ae_cic_dux4	https://www.ebi.ac.uk/biostudies/api/v1/search?collection=arrayexpress&pageSize=25&query=CIC%2DDUX4	200	application/json;charset=UTF-8	896	raw/ae_cic_dux4.json
+2026-12-30T00:20:30Z	ae_cic_dux4_quoted	https://www.ebi.ac.uk/biostudies/api/v1/search?collection=arrayexpress&pageSize=25&query=%22CIC-DUX4%22	200	application/json;charset=UTF-8	900	raw/ae_cic_dux4_quoted.json
+2026-12-30T00:20:30Z	ae_cic_rearranged	https://www.ebi.ac.uk/biostudies/api/v1/search?collection=arrayexpress&pageSize=25&query=CIC-rearranged%20sarcoma	200	application/json;charset=UTF-8	14499	raw/ae_cic_rearranged.json
+2026-12-30T00:20:30Z	gse245914_samples	GEO acc.cgi targ=gsm form=text view=brief	200	geo/text	12781	raw/gse245914_samples.txt
+2026-12-30T00:20:54Z	geo_series_summaries_RETRY	same query; first attempt HTTP 429 rate-limited	200	application/json; charset=UTF-8	254909	raw/geo_series_summaries.json

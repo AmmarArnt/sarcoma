@@ -1,0 +1,66 @@
+POLE
+POLE2
+POLE3
+DNA polymerase epsilon
+CIC::DUX4
+CIC-DUX4 sarcoma
+Ewing sarcoma
+MKI67
+E2F1
+CCNE1
+cyclin E1
+CDK2
+CDK9
+WEE1
+ATR
+CHK1
+PKMYT1
+RAD51
+BRCA1
+BRCA2
+FANCA
+FANCD2
+PRKDC
+HSP90
+SLFN11
+RPA1
+CDT1
+RFWD3
+PRIMPOL
+TP53
+ARID1A
+GPX4
+TXNRD1
+LRP8
+NAMPT
+NAPRT
+PARP1
+ifosfamide
+cyclophosphamide
+melphalan
+mitomycin C
+cisplatin
+carboplatin
+temozolomide
+trabectedin
+ganetespib
+onalespib
+tanespimycin
+pimitespib
+withaferin A
+BLU-222
+tagtociclib
+zinc
+magnesium
+folic acid
+vitamin B12
+vitamin B6
+selenium
+nicotinamide riboside
+nicotinamide mononucleotide
+nicotinamide
+venetoclax
+hydroxyurea
+Fanconi anemia
+replication stress
+interstrand crosslink

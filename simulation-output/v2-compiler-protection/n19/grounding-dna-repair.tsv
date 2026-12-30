@@ -1,0 +1,172 @@
+model	label	text	confidence	start	end
+dna_detection_supermedical	protein	POLE
+POLE2
+POLE3
+DNA polymerase epsilon
+CIC	0.751	0	43
+dna_detection_supermedical	protein	DUX4
+CIC-DUX4	0.572	45	58
+dna_detection_supermedical	protein	E2F1
+CCNE1
+cyclin E1
+CDK2
+CDK9
+WEE1
+ATR
+CHK1
+PKMYT1
+RAD51
+BRCA1
+BRCA2
+FANCA
+FANCD2
+PRKDC
+HSP90
+SLFN11
+RPA1
+CDT1
+RFWD3
+PRIMPOL
+TP53	0.682	87	217
+dna_detection_supermedical	protein	GPX4	0.418	225	229
+dna_detection_supermedical	protein	PARP1	0.571	254	259
+dna_detection_supermedical	protein	vitamin B12
+vitamin B6	0.813	461	483
+genome_detection_bioclinical	GENE/PROTEIN	POLE
+POLE2
+POLE3
+DNA polymerase epsilon
+CIC	0.834	0	43
+genome_detection_bioclinical	GENE/PROTEIN	DUX4
+CIC-DUX4	0.772	45	58
+genome_detection_bioclinical	GENE/PROTEIN	MKI67
+E2F1
+CCNE1
+cyclin E1
+CDK2
+CDK9
+WEE1
+ATR
+CHK1
+PKMYT1
+RAD51
+BRCA1
+BRCA2
+FANCA
+FANCD2
+PRKDC
+HSP90
+SLFN11
+RPA1
+CDT1
+RFWD3
+PRIMPOL
+TP53
+ARID1A
+GPX4
+TXNRD1
+LRP8	0.922	81	241
+genome_detection_bioclinical	GENE/PROTEIN	PARP1	0.949	254	259
+genome_detection_bioclinical	GENE/PROTEIN	mitomycin C	0.649	298	309
+genome_detection_bioclinical	GENE/PROTEIN	trabectedin
+ganetespib
+onalespib	0.713	345	377
+genome_detection_bioclinical	GENE/PROTEIN	withaferin A
+BLU-222	0.819	402	422
+genome_detection_bioclinical	GENE/PROTEIN	B12	0.522	469	472
+genome_detection_bioclinical	GENE/PROTEIN	B6	0.480	481	483
+protein_detection_pubmed	protein	POLE
+POLE2
+POLE3
+DNA	0.875	0	20
+protein_detection_pubmed	protein_complex	polymerase	0.491	21	31
+protein_detection_pubmed	protein	epsilon	0.521	32	39
+protein_detection_pubmed	protein	MKI67
+E2F1
+CCNE1
+cyclin E1
+CDK2
+CDK9
+WEE1
+ATR
+CHK1
+PKMYT1
+RAD51
+BRCA1
+BRCA2
+FANCA
+FANCD2
+PRKDC
+HSP90
+SLFN11
+RPA1
+CDT1
+RFWD3
+PRIMPOL
+TP53
+ARID1A
+GPX4
+TXNRD1
+LRP8
+NAMPT
+NAPRT
+PARP1	0.904	81	259
+
+## second pass: --team v2-lead (chemicals/diseases)
+model	label	text	confidence	start	end
+dna_detection_supermedical	protein	POLE
+POLE2
+POLE3
+DNA polymerase epsilon
+CIC	0.751	0	43
+dna_detection_supermedical	protein	DUX4
+CIC-DUX4	0.572	45	58
+dna_detection_supermedical	protein	E2F1
+CCNE1
+cyclin E1
+CDK2
+CDK9
+WEE1
+ATR
+CHK1
+PKMYT1
+RAD51
+BRCA1
+BRCA2
+FANCA
+FANCD2
+PRKDC
+HSP90
+SLFN11
+RPA1
+CDT1
+RFWD3
+PRIMPOL
+TP53	0.682	87	217
+dna_detection_supermedical	protein	GPX4	0.418	225	229
+dna_detection_supermedical	protein	PARP1	0.571	254	259
+dna_detection_supermedical	protein	vitamin B12
+vitamin B6	0.813	461	483
+chemical_detection_pubmed	CHEM	ifosfamide
+cyclophosphamide
+melphalan
+mitomycin C	0.806	260	309
+chemical_detection_pubmed	CHEM	carboplatin
+temozolomide
+trabectedin	0.909	320	356
+chemical_detection_pubmed	CHEM	pimitespib
+withaferin A
+BLU-222
+tagtociclib
+zinc	0.875	391	439
+chemical_detection_pubmed	CHEM	folic acid
+vitamin B12
+vitamin B6
+selenium
+nicotinamide riboside
+nicotinamide mononucleotide
+nicotinamide	0.816	450	555
+chemical_detection_pubmed	CHEM	hydroxyurea	0.934	567	578
+disease_detection_superclinical	DISEASE	sarcoma
+Ewing sarcoma	0.958	59	80
+disease_detection_superclinical	DISEASE	Fanconi anemia	0.965	579	593
