@@ -407,6 +407,103 @@ field is an enum, so `opus` is the only form it accepts; what it resolved to is 
   derives from that lab's publications, so "two providers agree" is weaker than it looks.** ⭐ **What
   survives is why `IB120` matters: it is the ONE genuinely cross-source leg of the *WEE1* result.**
 
+### 4b. The Metastatic Disease Specialist (`model: opus`, named explicitly) — the compartment audit, and the one re-grading of a lane's conclusion
+
+**Artifact: `simulation-output/metastatic-disease-considerations-n20.md`** (909 lines, NEW;
+`metastatic-disease-considerations-v3.md` untouched). Mandated by `agent-mandates/orchestrator.md`; it ran
+concurrently with the handoff write-up, edited no register itself, spawned no helpers, and **ran no live
+registry query — every trial/regulatory fact in it is attributed to V1, V3 or the orchestrator with their
+timestamps and is perishable.** Grounding `openmed_ner.py --team orchestrator` **exit 0, 64 rows** (its TSV
+deliberately left uncommitted in `/tmp` — Tier 4 in a Tier 1/2 directory). **21 cited PMIDs all read
+first-hand, one full text; everything else `[VERIFY]`.**
+
+⭐ **The headline is a grading, not a finding: 8 of tonight's 10 named claims are `BULK-BOUND` or are
+compartment-invariant wiring statements with no therapeutic content; 1 is `COMPARTMENT-REASSIGNED`.** Its
+sharpest sentence is stronger than V3's own framing — **a CRISPR gene-effect screen, an `LN_IC50` and a bulk
+knockdown transcriptome are STRUCTURALLY INCAPABLE of reporting a non-dividing cell's dependency**, so WEE1
+pan-essentiality, BOTH dead biomarker bridges and the arrest-class hazard are statements about the bulk and
+**are not negatives in the reservoir** (stated in both directions). ⚠ **Invariance buys nothing
+therapeutically and must never be quoted as "it applies to metastatic disease."**
+
+⚠⚠ **It re-graded a night-20 conclusion of V3's — narrowed, not deleted.** V3's *"the unsolved problem is
+the persister reservoir and nothing here touches it"* is **correct for the axis as V3 MEASURED it and
+premature for the axis as PUBLISHED**: **PMID 43187590** (*Cell Death Dis* 2026, abstract **and** full text
+`PMC13870252` read) reports WEE1 and Myt1 holding CDK1 inactive (Myt1→Thr14, WEE1→Tyr15) in **endocycling
+drug-tolerant persisters created BY genotoxic chemotherapy**, with adavosertib or RP-6306 at 1 µM forcing
+mitotic catastrophe. ⚠ **Bounds all READ rather than inferred: PC3 / DU145 / MDA-MB-231 carcinoma,
+p53-MUTANT, in vitro only; cisplatin/etoposide/doxorubicin with ZERO occurrences of "ifosfamide" or
+"cyclophosphamide"; "sarcoma" 0 times, "xenograft" 0 times; the authors state in-vivo relevance is untested
+→ Directness P3, transfer confidence 0.15.** ⚠ **Its abstract's "p53-independent" means signalling INSIDE
+the state, NOT the cell's p53 status — do not quote it otherwise.**
+
+⭐⭐ **It reframes the *TP53* join three lanes want.** The endocycling route needs a p53-deficient cell, and
+in this family ***TP53* differs BY COMPARTMENT**: **5.1% pathogenic in localized Ewing at diagnosis** (PMID
+41183255, COG **AEWS18B1-Q**, prospective, n = 351) versus **documented SELECTION of *TP53*-altered clones at
+relapse** (PMID 42981545, Euro Ewing 2012 + CombinaiR3, **347 patients / 991 samples**). **So a DepMap or
+pan-cancer join — V3's `[FH-N20.5]`, already partly executed tonight as `K-52-F1` — answers the BULK question
+only: confidence it resolves the reservoir question 0.10.** ⚠ Both cohorts are `FET::ETS` Ewing (P1) and the
+index phenotype would be **excluded from both by its own fusion-negative status**.
+
+🔴 **ONE new BLUNT-direction call, and it lands on V1's and V3's SHARED PREMISE rather than on a compound:**
+every "throttle the programme" lever (BETi, p300/CBPi, CDK9, degraders, ASOs) works by lowering fusion
+output, and **in this family that is a published, single-cell-characterised route INTO dormancy** (PMID
+34997546: siRNA against `EWSR1/FLI1`, two dormant populations, ~1% dormant-like and 2–4% stem-like cells in
+an exponentially proliferating line *and* in xenografts, prolonged-dormant survival via **FAM134B-dependent
+autophagy**, re-entering cells MORE stem-like). **BLUNT-direction 0.30 / no net 0.60 / sensitise 0.10;
+`UNEXAMINED` as a tested interaction.** ⚠ **NOT an argument against those agents** — a smaller dormant
+reservoir may beat a large cycling tumour and **nothing measures the trade** — and ⭐ **hazard and lever share
+one denominator: on ~0.60 of the posterior there is no fusion to suppress.**
+
+**A named absence, and the most reusable thing in the file (ADR-0026 form, four searches named with dates):**
+**ZERO dormancy / persister / quiescence / MRD studies exist in CIC-rearranged or fusion-negative round-cell
+sarcoma — 67 CIC-metastasis records checked programmatically — and endocycling has never been looked for in
+ANY round-cell sarcoma.** In the Ewing family there are **exactly three on-point papers, all cell-line-based**
+(36148888 slow-cycling chemoresistant cells; 34997546 above; 30131386 a CDK4/6i **inducing quiescence**).
+**Every dormancy datum in this family is in `EWSR1::FLI1` Ewing — none in a CIC or fusion-negative tumour.**
+
+⭐⭐ **Two resources it names that nobody had flagged:** **PMID 36394520** — in Ewing, **MATCHED primary and
+metastatic tumours from the same patient differ in replication stress, WEE1 level and inhibitor
+sensitivity**, which is the direct answer to "does metastatic biology change this axis" and on this axis it
+measurably does (matched-pair *n* not stated); and **PMID 41813675** (*Nat Commun* 2026) — a **170-sample /
+74-patient primary–relapse–metastasis proteomic atlas, >10,000 proteins**, i.e. a named human dataset for
+**the protein falsifier both lanes said they could not run**. ⚠⚠ **NOT OPENED: reusability and gene coverage
+NOT ESTABLISHED; PRIDE / ProteomeXchange / the data-availability statement not searched.** Also upgraded:
+**fusion-agnostic ctDNA MRD in this family is `Clinical-Trial`, not `Mechanistic`** (PMIDs 42743455 — COG
+AEWS1221 + LEOPARD, 140 localized / 255 metastatic, baseline ctDNA HR 2.36 and 2.15 — and 42981545), ⚪
+**UNTOUCHED earned**, with ⚠⚠ **prognostic stratification in a trial cohort NOT a monitoring recommendation
+for anyone** and `None direct` in CIC.
+
+⚠ **Corrections it made, including to itself.** **Both lanes used PMIDs 28619757 and 36603130 for the
+arrest-then-release schedule argument and both are P2, NOT P1** — 28619757 is `SK-LMS1` leiomyosarcoma +
+`HT-1080` fibrosarcoma with a leiomyosarcoma PDX, 36603130 is pan-sarcoma naming no round-cell subtype; ⭐
+the same check returns a real denominator, **50% of 1,043 sarcoma specimens Rb-positive, and `RB1` status in
+THIS class is UNMEASURED and has not been named by any lane.** **PMID 42355429's "metastatic Ewing signature"
+is lung surfactant proteins and secretoglobins from resected lung metastases** — a contamination trap any
+future primary-vs-met contrast must pre-declare against (ADR-0030). **PMID 42865994 does NOT clear the
+layer's `[VERIFY]` on GPX4 "disjointness"** — its cells are bulk lines (⭐ but `FSP1` as a response modifier
+and GPX4 **degraders** are new here). **And its own: the CIC query was first run capped at `--retmax 40`,
+re-run at 300 gives 67 — recorded, not silently fixed (ADR-0025 §1); the *TP53* search returned its cap and
+is truncated.**
+
+**Phenotype lens, 12 items:** BLUNT-direction 1 · PROTECT-direction 2 · **UNTOUCHED (earned) 2** ·
+direction-conflicted/not-nettable 1 · `UNSUPPORTED` 1 · **`UNEXAMINED` 4** · methodology 1. **Could not
+establish:** which state this phenotype's reservoir occupies (**0.00 established**; `CASE-BASELINE.md` §4's
+slow-cycling model now **0.55, down from an implicit near-certainty**), whether CIC-DUX4 knockdown induces
+dormancy (0.30), any protein measurement, *TP53* and `RB1` in this class.
+
+**Its relays, carried here rather than re-numbered into §5** (they arrived after those eleven were closed):
+**→ V3**, its `[FH-N20.4]` is better supported on mechanism than 0.20 and weaker on transfer, and **its
+cheapest falsifier has a flaw — CFSE tracks cell DIVISION, not DNA replication, so an endocycling cell
+retains the dye exactly like a quiescent one; ploidy on the label-retaining fraction is the discriminator.**
+**→ V4 (mandatory night 21), three items are its:** abemaciclib's **interferon / antigen-presentation**
+response in Ewing models (an arrest-class agent carrying a V3→V4 bridge, unnoticed by both lanes); PMID
+41813675's neutrophil-vs-macrophage/T-cell prognostic associations across primary/relapse/metastasis; and
+v3's unchanged **MHC-I-low vs doubly-cold** fork. **→ orchestrator**, flagged and explicitly **NOT proposed**:
+autophagy/`FAM134B`, `FSP1` and polyamine-depletion ferroptosis **map onto none of the four fixed vectors** —
+candidate supplementary-team material, **never a fifth vector (golden rule 8), and a team needs the user's
+agreement.** **Decision taken: a row WAS added to `docs/13-artifact-index.md`** (it previously referenced
+`metastatic-disease-considerations.md` generically) — the specialist left that call to the orchestrator.
+
 ### 5. The guild — eleven relays, carried by the orchestrator, and they changed both lanes
 
 **The lanes still cannot message each other** (ADR: an Orca worker takes no `model` override; the Agent
