@@ -587,6 +587,10 @@ stratum, not immune infiltrate — and ⚠ **V4 was NOT A LANE TONIGHT, so every
    `mrna-vaccine-research` draw at staleness 2.** **V4 arrives with a specific item: `salvage-0001`'s
    `S-A3` BLUNTS call, whose HR leg this night flagged as pointing the OTHER way** (§5 relay 8). **It is
    V4's row; read PMID 32109375 in full, and PMIDs 22751436 / 22733811, before changing anything.**
+   ⭐ **And the Metastatic Disease Specialist handed V4 THREE more (§4b): abemaciclib's interferon /
+   antigen-presentation response in Ewing models — an arrest-class agent carrying a V3→V4 bridge that BOTH
+   lanes missed; PMID 41813675's neutrophil-vs-macrophage/T-cell prognostic associations across primary,
+   relapse and metastasis; and v3's unchanged MHC-I-low-vs-doubly-cold fork.**
 2. ⭐ **THE CHEAPEST OPEN TEST IS NOW THE ONE THAT SEPARATES ARREST-RESPONSE FROM DIRECT REGULATION.**
    *WEE1*'s rise travels with a p21 rise (§4). **The discriminating experiments, both runnable on bytes
    already fingerprinted: DUX4 occupancy at the *WEE1* locus in `GSE248040`** (one window, the bigWigs are
@@ -599,6 +603,13 @@ stratum, not immune infiltrate — and ⚠ **V4 was NOT A LANE TONIGHT, so every
    status in this class as something it could not establish) — **but note what tonight's result does and
    does not do for V2: it is a PAN-CANCER drug-response negative, and TP53 status IN THIS TUMOUR CLASS
    remains NOT ESTABLISHED. The join cannot establish it, and nothing tonight did.**
+   ⚠⚠ **AND THE METASTATIC SPECIALIST REFRAMED WHAT THE JOIN IS WORTH AT ALL (§4b): *TP53* in this family
+   DIFFERS BY COMPARTMENT** — 5.1% pathogenic in localized Ewing at diagnosis (PMID 41183255, COG, n = 351)
+   versus **documented selection of *TP53*-altered clones at relapse** (PMID 42981545, 347 patients / 991
+   samples). **A DepMap or pan-cancer join answers the BULK question only; confidence it resolves the
+   reservoir question is 0.10.** **So do not spend a night buying the 502 MB profile in the belief that it
+   settles the persister question — it settles the bulk question more completely, which is a smaller
+   prize than it looked at midnight.**
 4. **`NCT03568656`'s results, first posted 2026-09-25, are UNREAD** — a p300/CBP study, on V3's axis.
 5. **Read `GSE248040`'s H3K27ac under siCTRL vs fusion knockdown at the *WEE1* / *PKMYT1* / *CCNE1* loci
    and at *HLA-B* / *NLRC5* / *TAP1* / *PSMB8-9*** — V3 pre-registered it and did not run it. ⚠ **No DUX4
@@ -617,7 +628,22 @@ stratum, not immune infiltrate — and ⚠ **V4 was NOT A LANE TONIGHT, so every
     REPOSITORY'S OWN published checksum** (figshare `computed_md5` for DepMap), not only against a hash we
     recorded ourselves — two HTTP calls, and it is the only way to catch a release file replaced upstream.
     **A candidate ADR if a second night finds it useful; not written tonight.**
-11. **Runnable and not run, from V1's own red-team pass: per-tumour CDKN2A against the detection floor**
+11. ⭐⭐ **NEW, and the cheapest thing the metastatic lane opened (§4b): the *WEE1* rise as a
+    DORMANCY-ENTRY signature, runnable on `GSE248116` plus the dGBP1 arm with a dormancy panel
+    pre-declared from PMID 34997546 BEFORE the run (ADR-0030).** ⚠ **And a flaw in the falsifier V3 named:
+    CFSE tracks cell DIVISION, not DNA replication, so an endocycling cell retains the dye exactly like a
+    quiescent one — DNA content / ploidy on the label-retaining fraction is the discriminator.**
+12. ⚠ **A provenance repair both lanes owe: PMIDs 28619757 and 36603130, carried by V1 and V3 for the
+    arrest-then-release schedule argument, are leiomyosarcoma / fibrosarcoma / pan-sarcoma — P2, not P1
+    (§4b).** ⭐ **The same check hands night 21 a real denominator: 50% of 1,043 sarcoma specimens are
+    Rb-positive, and `RB1` STATUS IN THIS TUMOUR CLASS IS UNMEASURED AND HAS NOT BEEN NAMED BY ANY LANE**
+    — a candidate for `biomarker-voi-stratification.md` rather than for a vector.
+13. **The protein falsifier both lanes called their biggest gap now has a NAMED human resource: PMID
+    41813675, 170 samples / 74 patients across primary, relapse and metastasis, >10,000 proteins.** ⚠⚠
+    **NOT OPENED — reusability and gene coverage NOT ESTABLISHED, and PRIDE / ProteomeXchange / the
+    data-availability statement were not searched. Treat a missing gene there as a COVERAGE GAP (ADR-0026),
+    never as a null.**
+14. **Runnable and not run, from V1's own red-team pass: per-tumour CDKN2A against the detection floor**
     (the P1 discriminating test, data on disk), and ⚠ ***CCNE1* COPY NUMBER was never searched at all** —
     it belongs to no current vector.
 
