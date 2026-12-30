@@ -94,6 +94,8 @@ Research-assist models (`docs/12-research-assist-models.md`, ADR-0024) are avail
 
 ## Output
 
+⚠ **Output paths depend on how you were dispatched, and the `vN` form below is the FULL-CYCLE form (corrected night 19, flagged by the night-19 lane against its own definition).** In a **full cycle** (`dispatch.py` run N), write `v2-summary-vN.md` and put specialists under `vN/`. **When you are dispatched alone as a nightly lane, the dispatching session gives you the night-numbered paths — `v2-night<N>-summary.md` and specialists under `n<N>/` — and those take precedence**, because a solo lane consumes no `dispatch.py` run number (ADR-0037: the night index, the run number and the sim number are three different counters). ⚠ **Never write into a previous pass's directory**: night 16's `v6/` and night 19's `n19/` must both survive.
+
 Write `simulation-output/v2-compiler-protection/v2-summary-vN.md` per the `v2-lead` schema: the ranked candidates, a **Harms / Null Trials** section, at least two `[Forward Hypothesis]` entries **each with a falsifier stated before any computation**, driver-applicability notes (golden rule 9 — **checked, not assumed**), and an explicit list of the V2 axes you did **not** reach, marked `UNEXAMINED` and kept separate from `UNSUPPORTED`.
 
 **Write the summary INCREMENTALLY, appending as each specialist lands — never save reconciliation for the end.** Put the header, the scope banner and the honest "this vector's effect on an existing tumour is small" statement into the file **before** your specialists return. On a multi-lane night a mid-flight wrap-up must not be able to erase the lane's thinking.

@@ -1,0 +1,70 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	melanoma	0.952	43	51
+disease_detection_superclinical	DISEASE	sarcomas	0.940	91	99
+disease_detection_superclinical	DISEASE	Ewing sarcomas	0.927	112	126
+disease_detection_superclinical	DISEASE	synovial sarcoma	0.949	269	285
+disease_detection_superclinical	DISEASE	liposarcoma	0.942	308	319
+disease_detection_superclinical	DISEASE	sarcoma	0.960	543	550
+disease_detection_superclinical	DISEASE	sarcoma	0.952	949	956
+disease_detection_superclinical	DISEASE	osteosarcoma	0.959	1028	1040
+pharma_detection_superclinical	CHEM	BNT162b2	0.787	321	329
+pharma_detection_superclinical	CHEM	BNT122	0.711	416	422
+pharma_detection_superclinical	CHEM	uridine	0.926	460	467
+pharma_detection_superclinical	CHEM	mRNA-4157	0.445	483	492
+pharma_detection_superclinical	CHEM	Ifosfamide	0.944	644	654
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.943	659	675
+pharma_detection_superclinical	CHEM	oxazaphosphorine	0.934	694	710
+pharma_detection_superclinical	CHEM	Vincristine	0.932	779	790
+pharma_detection_superclinical	CHEM	doxorubicin	0.933	792	803
+pharma_detection_superclinical	CHEM	etoposide	0.939	808	817
+pharma_detection_superclinical	CHEM	Pembrolizumab	0.928	878	891
+pharma_detection_superclinical	CHEM	doxorubicin	0.944	897	908
+oncology_detection_superclinical	Gene_or_gene_product	PRAME	0.925	0	5
+oncology_detection_superclinical	Gene_or_gene_product	preferentially	0.770	7	21
+oncology_detection_superclinical	Gene_or_gene_product	antigen	0.631	32	39
+oncology_detection_superclinical	Cancer	melanoma	0.924	43	51
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcomas	0.862	76	99
+oncology_detection_superclinical	Cancer	Ewing sarcomas	0.933	112	126
+oncology_detection_superclinical	Tissue	tissue sections	0.470	136	151
+oncology_detection_superclinical	Gene_or_gene_product	NY-ESO-1	0.947	153	161
+oncology_detection_superclinical	Gene_or_gene_product	MAGE-A4	0.942	166	173
+oncology_detection_superclinical	Gene_or_gene_product	cancer-testis antigens	0.710	178	200
+oncology_detection_superclinical	Gene_or_gene_product	afamitresgene autoleucel	0.880	213	237
+oncology_detection_superclinical	Gene_or_gene_product	letetresgene autoleucel	0.908	242	265
+oncology_detection_superclinical	Cancer	synovial sarcoma	0.946	269	285
+oncology_detection_superclinical	Cancer	myxoid round cell liposarcoma	0.925	290	319
+oncology_detection_superclinical	Gene_or_gene_product	BNT162b2	0.762	321	329
+oncology_detection_superclinical	Organism	COVID-19	0.509	341	349
+oncology_detection_superclinical	Simple_chemical	PEG-lipid	0.379	405	414
+oncology_detection_superclinical	Gene_or_gene_product	BNT122	0.721	416	422
+oncology_detection_superclinical	Simple_chemical	cevumeran	0.861	432	441
+oncology_detection_superclinical	Simple_chemical	uridine	0.905	460	467
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.913	534	550
+oncology_detection_superclinical	Gene_or_gene_product	HLA class I	0.868	561	572
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.931	578	582
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.946	588	593
+oncology_detection_superclinical	Gene_or_gene_product	CD274 PD-L1	0.840	602	613
+oncology_detection_superclinical	Gene_or_gene_product	interferon	0.909	619	629
+oncology_detection_superclinical	Simple_chemical	Ifosfamide	0.959	644	654
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.909	659	675
+oncology_detection_superclinical	Simple_chemical	CYP-activated oxazaphosphorine	0.729	680	710
+oncology_detection_superclinical	Gene_or_gene_product	CYP3A4	0.941	735	741
+oncology_detection_superclinical	Gene_or_gene_product	CYP3A5	0.927	743	749
+oncology_detection_superclinical	Gene_or_gene_product	CYP2B6	0.938	751	757
+oncology_detection_superclinical	Gene_or_gene_product	CYP2C19	0.937	759	766
+oncology_detection_superclinical	Gene_or_gene_product	CYP2C9	0.934	771	777
+oncology_detection_superclinical	Simple_chemical	Vincristine	0.956	779	790
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.933	792	803
+oncology_detection_superclinical	Simple_chemical	etoposide	0.960	808	817
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.941	848	854
+oncology_detection_superclinical	Simple_chemical	Pembrolizumab	0.958	878	891
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.945	897	908
+oncology_detection_superclinical	Cancer	sarcoma	0.944	949	956
+oncology_detection_superclinical	Gene_or_gene_product	LYZ	0.907	958	961
+oncology_detection_superclinical	Gene_or_gene_product	HLA-DRA	0.948	963	970
+oncology_detection_superclinical	Gene_or_gene_product	CTSS	0.857	975	979
+oncology_detection_superclinical	Cancer	osteosarcoma	0.947	1028	1040
+oncology_detection_superclinical	Gene_or_gene_product	NFE2L2 Nrf2	0.908	1042	1053
+oncology_detection_superclinical	Gene_or_gene_product	HO-1	0.951	1058	1062
+oncology_detection_superclinical	Gene_or_gene_product	LINE-1	0.952	1092	1098
+oncology_detection_superclinical	Cellular_component	genomic	0.370	1122	1129

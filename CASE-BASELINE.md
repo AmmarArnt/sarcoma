@@ -23,7 +23,40 @@ resection (Jan 2025) and **complete radiographic resolution of relapsed lung nod
 ifosfamide** (2026). That chemo-responsiveness is **atypical for canonical CIC-DUX4**, which is
 **repair-proficient** on the one available molecular series — POLE upregulation and proficient DNA repair,
 Seligson et al. *npj Precis Oncol* 2025, **PMID 40542203** (n=39, pathway-expression evidence, not a
-functional DDR assay) — and whose clinical course is correspondingly poor: 5-year OS **43%** vs **77%** in
+functional DDR assay) — and whose clinical course is correspondingly poor:
+
+> **⚠ Two corrections to the sentence above, 2026-12-30 (night 19). The PREMISE SURVIVES AND IS NOW BETTER
+> SOURCED; the parenthesis does not.**
+>
+> **(a) The `n=39` attribution is withdrawn as written.** The V2 lane reports that **39 is that paper's DNA
+> cohort, not the cohort behind its pathway-expression evidence**, so attaching it to "pathway-expression
+> evidence" states the wrong denominator for the claim it qualifies. **The abstract was re-read live from
+> NCBI on 2026-12-30 and contains no `n` at all**, so this correction **withdraws the figure rather than
+> replacing it**: the right denominator is **NOT ESTABLISHED** here and needs the full text.
+> **"Pathway-expression evidence, not a functional DDR assay" still stands** — that half was never in
+> doubt and is the load-bearing half.
+>
+> **(b) A second, stronger source now exists, and it CUTS BOTH WAYS — add it rather than swapping it in:
+> PMID 40760094**, *"The CIC::DUX4 oncoprotein maintains DNA integrity through direct regulation of the
+> catalytic subunit of DNA polymerase epsilon (POLE)"* (abstract read live 2026-12-30; it is the published
+> paper behind **`GSE279467`**). It **credentials POLE as a direct CIC::DUX4 target**, with **POLE loss
+> increasing DNA damage and inducing p21-mediated senescence in vitro and in vivo.** ⚠⚠ **Read the
+> consequence carefully, because it is the opposite of the intuitive one: if POLE is a DIRECT FUSION
+> TARGET, then POLE upregulation is a property OF THE FUSION, not an independent property of this tumour's
+> repair machinery — so it is DRIVER-CONTINGENT, live on ~0.36 of the posterior (D1+D2) and SILENT on the
+> rest.** **Sim 49 reached this independently from knockdown data before the paper was located**
+> (`K-49-C1`: *POLE* falls in 4 of 4 fusion-knockdown contrasts in `GSE248116`, beyond a 20-gene
+> replication panel in 4 of 4). **Two routes, one answer.**
+>
+> **What this does NOT do:** it does not resolve the driver, it does not make the index phenotype
+> repair-proficient, and it does not license "this tumour is POLE-high." **Sim 49 also found that
+> *"POLE*-high ⇒ resistant to DNA-damaging agents" is `UNSUPPORTED`, and so is its reverse** (`K-49-D1`
+> INDETERMINATE; median partial ρ +0.011 GDSC2 / +0.023 GDSC1 across 33 agents, `n_both` 714). ⚠ **And the
+> same paper names a neighbouring dependency this baseline had not recorded: CIC::DUX4-mediated CCNE1
+> upregulation compromising the G1/S transition and conferring a dependence on the G2/M checkpoint kinase
+> WEE1** — which meets night 18's unexplained `CCNE1` Δ **+4.8152, Cliff's δ = 1.0** in CIC-DUX4 primary
+> tumours from the other side. **Logged here as a pointer; no vector has examined WEE1 and it is
+> `UNEXAMINED`, not supported.** 5-year OS **43%** vs **77%** in
 stage- and age-matched Ewing sarcoma (**PMID 28346326**, n=115), median OS **18 months** (**PMID
 36537582**, n=79), and in advanced disease a median duration of systemic treatment response of **2.1
 months** (**PMID 35178869**, n=18). The chemo-sensitive phenotype is the one expected of the

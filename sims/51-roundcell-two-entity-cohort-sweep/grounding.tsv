@@ -1,0 +1,38 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Cell	CIC-DUX4
+CIC	0.715	0	12
+oncology_detection_superclinical	Cell	DUX4	0.624	14	18
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.673	19	41
+oncology_detection_superclinical	Cell	CIC-NUTM2A	0.633	42	52
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.904	53	58
+oncology_detection_superclinical	Gene_or_gene_product	FLI1
+EWSR1	0.914	59	69
+oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.936	70	76
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.913	77	90
+oncology_detection_superclinical	Cancer	small round cell tumor
+undifferentiated round cell sarcoma
+synovial sarcoma
+osteosarcoma
+BCOR-CCNB3	0.802	104	203
+oncology_detection_superclinical	Gene_or_gene_product	VGLL2	0.932	204	209
+oncology_detection_superclinical	Gene_or_gene_product	NCOA2
+POLE
+DNA polymerase epsilon
+CDK2
+CDK9
+MYC	0.892	210	257
+oncology_detection_superclinical	Simple_chemical	capicua
+Minnelide	0.632	258	275
+oncology_detection_superclinical	Gene_or_gene_product	p300
+CBP	0.814	276	284
+oncology_detection_superclinical	Cancer	patient-derived xenograft	0.765	285	310
+oncology_detection_superclinical	Cellular_component	DNA	0.276	311	314
+pharma_detection_superclinical	CHEM	BCOR-CCNB3	0.552	193	203
+pharma_detection_superclinical	CHEM	Minnelide	0.953	266	275
+disease_detection_superclinical	DISEASE	sarcoma	0.955	34	41
+disease_detection_superclinical	DISEASE	Ewing sarcoma
+desmoplastic small round cell tumor	0.722	77	126
+disease_detection_superclinical	DISEASE	round cell sarcoma
+synovial sarcoma
+osteosarcoma	0.680	144	192
+disease_detection_superclinical	DISEASE	capicua	0.762	258	265

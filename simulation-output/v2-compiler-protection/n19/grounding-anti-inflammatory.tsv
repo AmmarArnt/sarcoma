@@ -1,0 +1,42 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	hexadeca-4,7,10,13-tetraenoic acid	0.940	0	34
+chemical_detection_pubmed	CHEM	12-oxo-5,8,10-heptadecatrienoic acid	0.941	37	73
+chemical_detection_pubmed	CHEM	12-S-hydroxy-5,8,10-heptadecatrienoic acid	0.942	76	118
+chemical_detection_pubmed	CHEM	eicosapentaenoic acid	0.942	121	142
+chemical_detection_pubmed	CHEM	docosahexaenoic acid	0.945	145	165
+chemical_detection_pubmed	CHEM	lysophosphatidylcholine	0.944	168	191
+chemical_detection_pubmed	CHEM	cisplatin	0.943	194	203
+chemical_detection_pubmed	CHEM	oxaliplatin	0.944	206	217
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.946	220	236
+chemical_detection_pubmed	CHEM	ifosfamide	0.948	239	249
+chemical_detection_pubmed	CHEM	doxorubicin	0.942	252	263
+chemical_detection_pubmed	CHEM	paclitaxel	0.939	266	276
+chemical_detection_pubmed	CHEM	sorafenib	0.947	279	288
+chemical_detection_pubmed	CHEM	indomethacin	0.946	291	303
+chemical_detection_pubmed	CHEM	clodronate	0.941	306	316
+chemical_detection_pubmed	CHEM	irinotecan	0.937	319	329
+chemical_detection_pubmed	CHEM	4-hydroxycyclophosphamide	0.944	332	357
+chemical_detection_pubmed	CHEM	chloroacetaldehyde	0.943	360	378
+chemical_detection_pubmed	CHEM	midazolam	0.937	381	390
+chemical_detection_pubmed	CHEM	simvastatin	0.942	393	404
+chemical_detection_pubmed	CHEM	ruxolitinib	0.934	433	444
+chemical_detection_pubmed	CHEM	bupropion	0.935	447	456
+chemical_detection_pubmed	CHEM	timosaponin A-III	0.941	459	476
+chemical_detection_pubmed	CHEM	sarsasapogenin	0.935	479	493
+chemical_detection_pubmed	CHEM	apocynin	0.937	496	504
+chemical_detection_pubmed	CHEM	pazopanib	0.941	507	516
+chemical_detection_pubmed	CHEM	epigallocatechin gallate	0.941	519	543
+chemical_detection_pubmed	CHEM	curcumin	0.938	546	554
+chemical_detection_pubmed	CHEM	quercetin	0.943	557	566
+chemical_detection_pubmed	CHEM	resolvin E1	0.944	569	580
+chemical_detection_pubmed	CHEM	maresin 1	0.923	583	592
+chemical_detection_pubmed	CHEM	etoposide	0.939	595	604
+chemical_detection_pubmed	CHEM	vincristine	0.932	607	618
+chemical_detection_pubmed	CHEM	bortezomib	0.937	621	631
+chemical_detection_pubmed	CHEM	parthenolide	0.941	634	646
+chemical_detection_pubmed	CHEM	metformin	0.935	649	658
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.957	661	674
+disease_detection_superclinical	DISEASE	osteosarcoma	0.925	677	689
+disease_detection_superclinical	DISEASE	soft tissue sarcoma	0.953	692	711
+disease_detection_superclinical	DISEASE	non-small cell lung cancer	0.926	714	740
+disease_detection_superclinical	DISEASE	breast cancer	0.956	743	756
