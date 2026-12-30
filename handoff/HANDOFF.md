@@ -615,8 +615,19 @@ that audit while none was upgraded.**
 
 **Registers:** both lanes handed over **ready-to-paste `PROPOSED REGISTER ROWS` / `PROPOSED
 FINDINGS-RANKING ROWS` / `PROPOSED SIM INDEX ROW`** sections **and edited none of those files themselves**
-(the lanes ran concurrently). **V1 proposes 8 new rows and 13 ranking rows; V3 proposes 12 rows and 12
-ranking rows**, including **two that V3 proposes at `NO — same run` against its own interest.** The
+(the lanes ran concurrently). **V1 proposed 8 register rows and 13 ranking rows; V3 proposed 14
+and 15** — `findings-ranking.md` gains **§V with 28 rows**, every one carrying a
+blunt/protect/untouched call or `UNEXAMINED`, and `leads-register.md` gains **22 rows** in two
+lane sections. ⭐ **THREE of V3's rows are proposed BY THE LANE ITSELF as crediting no night**
+(`L-V3-WEE1-PANESSENTIAL`, an estimator-only change against night 14; `L-V3-WEE1-ARREST-CONFOUND`, a
+method extension on already-read data; and the `IB120` control reproduction) — **against its own
+interest, and the orchestrator upheld all three.** ⚠ **A defect of the orchestrator's own, recorded in
+the register beside the corrected text (ADR-0025 §1): the sentence this orchestrator first wrote above
+those rows was wrong on THREE counts** — it said `NO — same night` where the register's phrase is
+`NO — same run`, it described `L-V3-IB120-ONE-PROVIDER` as a reproduction control when it is a labelling-
+provenance row, and it said two rows where there are three. **It was caught by the `model: sonnet`
+bookkeeping helper that applied the rows, which flagged four problems with it rather than pasting it
+silently** — the second night running that a mechanical helper has caught a reasoning agent's error. The
 orchestrator applied them. **`CASE-BASELINE.md` §1 corrected (twice, the second time against its own first
 wording); `salvage-0001`'s `S-A3` annotated as FLAGGED not retracted; three skill files staged for the
 owner.** **Nothing was promoted. No lead reached three independent high-confidence nights. The two
