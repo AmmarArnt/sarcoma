@@ -90,6 +90,184 @@ number** (`sims/00-INDEX.md`, taken from `origin/main`, never from a stale branc
 
 ---
 
+## Night 19 — 2026-12-30 (lanes chosen by STALENESS: **V2** mandatory, **`mrna-vaccine-research`** drawn at random)
+
+**Branch `AmmarArnt/nightly-research-n19`, cut fresh from `origin/main` at `4cf1ca5`** — which carries
+night 18 (#66), the two salvage PRs (#67, #68), the agent-definition split into loader stubs +
+`agent-mandates/` (#69, #70), the salvage register rows (#71) and the night-numbering reconciliation
+(#72, #73). Numbering taken from `origin/main`: **next sim was 49, next ADR was 0038.** **PR #74.**
+**Night number settled by ADR-0037: this is night 19**, and no renumbering was needed.
+
+✅ **Night 18 §0's "FIRST THING NIGHT 19 MUST DO" was ALREADY DONE before this night opened.**
+`handoff/pending-claude-dir-n18/` and the superseded `-n15/`, `-n16/`, `-n17/`, `-models/` are **gone from
+`origin/main`** — PRs #69 and #70 applied the whole backlog in a daytime session on 2026-12-29 and
+introduced the **loader-stub / `agent-mandates/` split (ADR-0036)**. ⚠ **That split is what made tonight's
+`orchestrator.md` audit possible at all from an unattended run**, and it is the single largest change to
+how this lane can work on itself. **`handoff/pending-claude-dir-stubs/` is the only staging directory left**
+and holds frontmatter-only changes.
+
+### 0. Lane selection, and the record night 20 needs
+
+Staleness, as night 19 opened — **verified against this file's night-18 §1 table first and agreed**:
+
+| Vector | Last pass | Staleness as night 20 opens |
+|---|---|---|
+| V1 | night 18 | **2** |
+| **V2** | **night 19 (tonight)** | **1** |
+| **V3** | **night 17** | **⚠⚠ 3 — MUST BE A LANE ON NIGHT 20** |
+| V4 | night 18 | **2** |
+| `mrna-vaccine-research` | **night 19 (tonight)** | **1** |
+
+> **NIGHT 20 MUST INCLUDE V3.** It is at the three-night bound. **The second lane is a draw between V1 and
+> V4 (both at 2).** ⚠ **And V3 arrives with a standing item attached: night 18 §10 says *"do re-verify
+> tazemetostat; openFDA lags the Federal Register."* Tonight deliberately did NOT** — see §5.
+
+**Tonight's second lane was drawn AT RANDOM** from the V3 / `mrna-vaccine-research` tie at staleness 2.
+**Recorded so nobody later reads the choice as a judgement about either vector.**
+
+### 1. ⚠ FOR NIGHT 19 ONLY — a model comparison, and where it is deliberately NOT recorded
+
+On the owner's request of 2026-12-29, the **V2 lane ran on `claude-fable-5-2`** and the
+**`mrna-vaccine-research` lane on `claude-opus-5`**. **Which lane got Fable was chosen at random**, recorded
+in the spec before either ran. **The model was named explicitly in each spawn; NO file under `.claude/` and
+no `agent-mandates/` lead file was edited to change a model.**
+
+**The note is `simulation-output/model-comparison-n19.md` and it records PROCESS ONLY.** ⚠⚠ **It is
+deliberately NOT in `findings-ranking.md` and NOT in `leads-register.md`** — it is a fact about our tooling,
+not about the disease, and entering it in either would put it on a promotion ladder it has no business on.
+**The two lanes have different subjects, so their findings are NOT comparable: do not rank the vectors by
+which model ran them, and do not read a lane's result as evidence about its model's science. One night on
+one lane settles nothing — change NO agent definition on the strength of it.**
+
+⚠ **A process deviation, declared in the note itself:** the spec says the lanes may reach each other
+directly with `orca orchestration send`. **They could not, and the orchestrator relayed instead** (as on
+nights 16–18). **An Orca worker is started with `--agent <name>` and takes NO `model` override; the Agent
+tool does** — so satisfying *"name the model explicitly in the spawn"* ruled out the only route that would
+have let the lanes talk. **That is a constraint of our tooling, not of either model**, and it is the first
+thing the exercise actually measured.
+
+### 2. Sim 51 — the comparison BOTH V1 and V4 are blocked on. Searched, and it does not deliver
+
+`sims/51-roundcell-two-entity-cohort-sweep/`, **run by the orchestrator in the main thread** so the lanes
+could spend their budget on reasoning. It executes night 18's **priority 4**. ⚠ **A SEARCH, not a
+biological claim in any vector — V1 and V4 were not lanes tonight and this does not open their axes.**
+
+- ⚠⚠ **`K-51-A1` DOES NOT FIRE. THE STALL IS NOT LIFTED.** 26 de-duplicated GSE series adjudicated against
+  three clauses pre-registered in `sweep.sh`: **(a)** ≥1 CIC **and** ≥1 **EWSR1::ETS** Ewing sample,
+  **(b)** one platform, **(c)** **primary tumour tissue**. None satisfies all three.
+- **But the statement moved from "not searched" to "searched, and these two repositories do not contain
+  it", and ARRAYEXPRESS IS CLOSED on this axis: its only `CIC-DUX4` hit, under BOTH the quoted and the
+  unquoted query form, is `E-GEOD-60740` — which IS `GSE60740`, the series night 18 already recorded as
+  searched and already rejected.** A genuine nil: HTTP 200, parseable JSON, both forms agreeing.
+- ⚠⚠ **THE SHARPER NEGATIVE, and the part a reader would otherwise get wrong: GEO DOES hold a one-platform
+  series carrying both entities — `GSE245914` — and it would make the comparison WORSE, not better.** Its
+  sample census, read tonight: **1 × CIC-DUX4 sarcoma, 2 × Ewing sarcoma, 3 × DSRCT, and 6 of 6
+  `tissue: Patient-derived xenograft`.** So **n = 1 on the CIC side** against DepMap's 3 lines / 2 patients,
+  **PDX rather than primary tissue**, and an **Ewing arm with NO fusion stated at sample level** (ADR-0032 —
+  the labelling resource is the GEO submitter and it did not say). **The blocker is not that nobody has
+  profiled both entities together; it is that every series that does is smaller, further from tissue, or
+  less molecularly specified than the comparison it would replace.** ⚠ **A lane reading "n = 6, both
+  entities, one platform" off a search result and running with it would be substituting a worse confound
+  for a known one.**
+- ⚠ **Clause (c) was the clause that failed, and it was NOT dropped to make the criterion fire.** That is
+  the **ADR-0034** failure mode — a gate made too easy to clear — and `K-46-B1` clause (b) is the standing
+  instance. **Recording that the temptation arose and was declined is part of the result.**
+- ⭐ **The by-product mattered the same night: `GSE279467` — *"The CIC::DUX4 oncoprotein maintains DNA
+  integrity through direct regulation of the catalytic subunit of DNA polymerase epsilon (POLE)"*** (n = 4,
+  GPL24676) — **relayed MID-FLIGHT to the V2 lane**, which night 18 handed *POLE* **+5.4183, Cliff's δ =
+  1.0**. ⚠⚠ **Handed over as a way for the arm to DIE, not as support: if the fusion DIRECTLY drives
+  *POLE*, a branch-level POLE elevation is a fusion-driven READ-OUT and therefore driver-contingent** —
+  structurally identical to night 18's `CCND2` demotion. **The paper is UNREAD: no PMID retrieved, sample
+  composition unread, the human platform string unconfirmed at sample level.** `[VERIFY]` throughout.
+- **`GSE248117` (n = 54) + `GSE248040` (n = 44): the "rest of GSE248116" night 18 asked for is 98 FURTHER
+  SAMPLES UNDER TWO SIBLING ACCESSIONS**, not extra columns of one series. ⚠ Both are **CIC-DUX4 only** —
+  depth on one branch, not breadth across two. **Also logged and NOT opened (golden rule 8): `GSE291596`,
+  CDK2+CDK9 co-targeting in CIC-rearranged sarcoma — colliding with tonight's TERMINATED `NCT05252416`
+  (VELA, BLU-222) on the same axis as the held `L-V1-CDK-BRANCHDIFF`.**
+- **ADR-0027 observed: remote API reads, so served-object fingerprints and NO sha256**, because a query
+  response is not a stable object. ⚠ **One `esummary` read returned HTTP 429 — RATE-LIMITED, NOT EMPTY —
+  and was re-issued; both attempts are rows in `raw/FINGERPRINTS.tsv`. A 429 read as a nil is how a sweep
+  invents an absence.**
+- **Confidence: 0.97** that the criterion does not fire on these two repositories as queried tonight (an
+  enumeration of saved responses) · **0.55** that no qualifying series exists in GEO at all · **0.00** in
+  any claim that none exists anywhere.
+- ⚠ **The next unsearched source is CHEAPER than the ones night 18 named: a GEO `db=gsm` SAMPLE-LEVEL
+  search.** A series whose *summary* never says "CIC" but whose *samples* are labelled CIC is invisible to
+  every query run tonight — the sweep's own declared falsifier. **Still unsearched: ICGC/TARGET, any
+  single-cell round-cell dataset, cBioPortal, SRA, EGA, dbGaP.** Also **`retmax=60` TRUNCATED two queries
+  (counts 136 and 167)**, which is a second, independent and cheaper-to-close way the sweep could be wrong.
+
+### 3. `orchestrator.md` audited — the last unaudited agent definition
+
+Night 18 §0/§9 priority 3. `agent-mandates/orchestrator.md`. **Fourteen findings; FOUR are DEFECTS, not
+omissions.**
+
+1. ⚠⚠ **NO `SCOPE.md` BLOCK AT ALL** — in the agent that writes the clinician-facing catalog and is the
+   **last filter** on person-directed content coming out of the lanes. **The filter was describing the
+   defect it was supposed to catch.**
+2. ⚠⚠ **A FALSE, PERSON-DIRECTED PHRASE, LIVE: *"the imminent ifosfamide context"*. Ifosfamide is NOT
+   imminent — it was administered and produced a complete radiographic response. THE IDENTICAL SENTENCE WAS
+   CORRECTED OUT OF `v2-lead.md` ON NIGHT 16 AND SURVIVED HERE FOR THREE FURTHER NIGHTS.** **This, not
+   finding 1, is the most consequential defect.**
+3. ⚠⚠ **A DEADLOCKING GATE: *"`dispatch.py ready` must pass … If it fails, stop"* — which CANNOT exit 0 on
+   a one- or two-lane night, i.e. on EVERY night since night 15.** Same defect class as `v4-lead.md`'s,
+   found on night 18. **Replaced with a three-row table distinguishing a full cycle, a nightly/partial run
+   and a daytime pass — not deleted.**
+4. ⚠⚠ **NO METHOD-DISCIPLINE BLOCK** — ADR-0025/0026/0027/0029/0030/0031/0032/0033/0034 **all absent** from
+   the one agent that reconciles cohort claims **across** lanes, **so a correctly-qualified lane claim is
+   laundered into an unqualified catalog sentence.** Written around that specific failure.
+
+Ten omissions fixed: the phenotype lens and why `UNTOUCHED` must be earned · `UNEXAMINED` vs `UNSUPPORTED` ·
+mandate item 5 and the `BREAKTHROUGH CANDIDATES:` line · the three binding `docs/13` register rules ·
+write-incrementally · partial-input handling · ADR-0037's three counters · reuse-first · ADR-0009 and golden
+rule 8 · the standing perishable corrections and the interaction map's exposure-lowering blind spot.
+
+⚠ **THE PATTERN ACROSS THREE AUDITED DEFINITIONS IS THE FINDING, not any one file: `mrna-vaccine-lead.md`
+(night 17), `v4-lead.md` (night 18) and `orchestrator.md` (tonight) EACH lacked a `SCOPE.md` block, and TWO
+OF THE THREE carried a gate that could never pass.** The **STANDING MANDATE items 1–4 are reproduced
+verbatim** — they are the canonical copy this file points at. **One night's audit is not a licence to
+rewrite a role.**
+
+### 4. The erratum item is CLOSED — and the narrowing is the load-bearing half
+
+`simulation-output/salvage-0001-v4-escape-valve-and-mitochondrial-layer.md`. The owner read erratum
+**PMID 33049208** (*Cancer Cell* 38(4):584, doi `10.1016/j.ccell.2020.09.012`) on 2026-12-29;
+**verified live against NCBI E-utilities tonight** — `pubtype` **"Published Erratum"**, citation and DOI
+exact, correcting *"CDK4/6 Inhibitors Impair Recovery from Cytotoxic Chemotherapy in Pancreatic
+Adenocarcinoma"* (PMID 32109375), the S-A3 source.
+
+- `[VERIFY - uncorrected-source]` **lifted from the homologous-recombination leg**; the **BLUNTS call now
+  stands on all four legs**; §7's "could not establish" item **dropped** (item 14 left **vacant**, not
+  renumbered).
+- ⚠⚠ **THE NARROWING: the corrected panel is Figure 4B of the PDAC mouse model — Vehicle Day 1/Day 7 images
+  duplicated into the T-to-P panels — i.e. IN-VIVO IMAGING INSIDE THE SEQUENCING ARM, not a molecular HR
+  panel. The erratum NEVER BORE on the HR mechanism itself. The marker is lifted because the source has
+  been READ, NOT because the HR leg was vindicated.** The notice states **in writing** that the error does
+  not affect any of the data or conclusions.
+- **It was NOT paywalled** — cell.com serves it as **Open Archive**; only the **DOI and ScienceDirect**
+  routes return **403**. **Method lesson added BESIDE the perishable-status note, not instead of it: try the
+  publisher's own journal front-end before recording a correction as unreadable.**
+- **Six further places that would otherwise have contradicted the closure are annotated in place and
+  dated, original wording preserved** (ADR-0025 §1) — including the two §1/§1a rows still reading
+  *"paywalled and remains unread"*. Done by a **`model: sonnet`** bookkeeping subagent; it flagged those two
+  itself rather than leaving them silently stale.
+
+### 5. Decisions this lane took without asking, with the alternative named
+
+| Decision | What was taken | The alternative |
+|---|---|---|
+| **The spec wanted the lanes to message each other; the model pin made that impossible** | **Agent tool with the model named explicitly, orchestrator relaying** — and the deviation declared in the comparison note | Orca workers, which can message each other but take **no `model` override** — i.e. abandoning the one requirement the night existed for |
+| **Sim 51's clause (c) was the clause that failed** | **Kept, and `K-51-A1` reported as NOT FIRING** | Dropping (c) so `GSE245914` would qualify — the ADR-0034 failure mode, and it would have substituted an n = 1 PDX confound for a known cell-line one |
+| **`GSE279467` landed mid-flight on the V2 lane's own gene** | **Relayed immediately, with the DIRECTION spelled out as a way for the arm to die**, and explicitly not as support | Holding it to the end-of-night synthesis, where it could no longer have changed what the lane ran |
+| **The MCL1 feasibility cell, unmet for two nights** | **Left empty, but the emptiness made EXPLICIT** — what would fill it, and a warning against the available shortcut (Sim 13 §7's cardio-gated F3–F4 is conditioned on a CIC-class driver and was not derived as this row's feasibility) | Inventing a band, or leaving a structurally short row that reads as an oversight |
+| **Tazemetostat re-verification (night 18 §10's standing item)** | **Deliberately NOT done, and handed to night 20 with V3** — it is V3's axis, V3 is mandatory on night 20, and nothing tonight restated the superseded reading | Spending budget re-verifying a status no lane tonight relied on |
+| **`orchestrator.md` had four defects in the file governing synthesis** | **Audited and fixed in `agent-mandates/`, with all fourteen findings listed in the file itself** | Leaving the last unaudited definition for a daytime session, which is how finding #2 survived three nights |
+
+⚠ **A defect of this night's own, recorded not rebased (ADR-0025 §1): commit `71266b8` used `git add -A`
+and swept the two lanes' in-flight specialist files into the Sim 51 commit.** Nothing was lost and no lane
+was disrupted, **but that commit's message does not describe part of its contents.** Explicit paths were
+used for every commit after it. **Do not `git add -A` while lanes are running.**
+
 ## Night 18 — 2026-12-29 (lanes chosen by STALENESS: **V4** and **V1**)
 
 **Branch `AmmarArnt/nightly-research-n18`, cut fresh from `origin/main` at `3dfc2df`** — which carries
