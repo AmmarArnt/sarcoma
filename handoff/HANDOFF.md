@@ -193,7 +193,108 @@ night was told to work in.
   conference abstracts are out of season. **A nil in five sources is a statement about five sources, never
   about the world** (ADR-0026).
 
-<!-- N21-PENDING: §2 the V4 lane · §3 the mRNA lane · §4 the guild relays · §5 K1 · §6 decisions taken without asking · §7 for night 22 · §8 do NOT do these · §9 verification and tooling record -->
+### 2. Two carried items closed by the orchestrator, because the vectors that own them were not lanes
+
+**Both are in `simulation-output/evidence-refresh-2026-12-31-night21.md` (§2a, §2b), with rows in
+`findings-ranking.md` §W and `leads-register.md`.** The precedent is night 20's, when its orchestrator read
+`NCT05275426`'s posted results itself rather than carrying *"the single highest-value unread item"* into
+another night.
+
+#### 2.1 ⚠⚠ `TE441T` — night 20 §8 priority 8, and the answer is worse than the question implied
+
+**Four API calls and one read of a file already on disk. This is the ADR-0032 cross-check of an `n ≤ 5`
+branch, and it had never been done.**
+
+- **DepMap 24Q4** calls `ACH-000772` / `SIDM01173` a **CIC-DUX4 Sarcoma** with an explicit
+  `ModelSubtypeFeatures = CIC_DUX4`. **Cellosaurus `CVCL_1754`** calls the same line
+  **`NCIt C3359 Rhabdomyosarcoma`** + `ORDO Orphanet_780 Rhabdomyosarcoma` and mentions **CIC and DUX4
+  nowhere.** **Cell Model Passports `SIDM01173`** calls it **`cancer_type` "Rhabdomyosarcoma"**.
+  ⚠ **No identifier ambiguity — Cellosaurus's own cross-references list `DepMap; ACH-000772` AND
+  `Cell_Model_Passport; SIDM01173` — and NO "Problematic cell line" flag. It is a straight DISEASE-LABEL
+  disagreement, 2:1, not a contamination report.**
+- ⚠⚠ **The cost, ENUMERATED not asserted: DepMap holds EXACTLY THREE CIC-DUX4 models, and the other two
+  (`NCCCDS1X1C1`, `NCCCDS1X3C1`) SHARE PATIENT `PT-5JIQX7`. So `TE441T` IS THE ENTIRE SECOND PATIENT, and
+  the standing ADR-0033 figure "3 lines, 2 patients" is 2 patients ONLY because this label holds. If it
+  is wrong, the CIC branch is 2 lines from ONE patient and those two are derivatives of each other.**
+  ⚠ The contested line is also **the only one of the three Cell Model Passports carries at all**, so it is
+  the line behind `SIDM01173`'s `"crispr_ko_available": false` — the fact the project quotes for the
+  CRISPR block.
+- ⚠ **It retracts NOTHING** (ADR-0030: a failed cross-check is not by itself grounds to retract an earlier
+  figure), and **confidence that DepMap's is the WRONG label is only 0.35** — **CIC-rearranged sarcoma was
+  not a recognised entity when this line was banked** (NBL collection, transferred to ATCC 1982), so **two
+  honest labels is the leading alternative and is stated as one.** ⚠ A PubMed query over all three name
+  forms × CIC / DUX4 / rhabdomyosarcoma returned **ZERO hits** — neither label rests on a citable
+  molecular re-call this search can find.
+- ⭐ **Sim 49 already demonstrated the fix: *POLE* is +2.64 with `TE441T` and +2.60 without it. PER-GENE
+  SENSITIVITY, not deletion.** ⚠⚠ **Dropping the line is REFUSED — it would take the branch to one patient
+  and is the ADR-0034 failure mode in a new costume.** ⭐ **The with-and-without pass is RUNNABLE ON DATA
+  ALREADY ON DISK, needs no fetch, and was DELIBERATELY NOT RUN: those figures are V1's and V3's rows and
+  neither was a lane.** `UNEXAMINED`, not infeasible.
+- **`IB120`, the other half: absent from Cellosaurus confirmed live** (`numFound: 0`), absent from DepMap
+  and CMP per standing records, **while its shRNA data exists and is used.** ⚠ **ATCC and DSMZ were NOT
+  queried, so priority 8 is only PARTLY closed.** Say *"not in these three resources"*, never *"not a real
+  line"*.
+
+#### 2.2 `NCT03568656`'s posted results — READ, closing night 20 §8 priority 4
+
+**CCS1477 / inobrodib, a p300/CBP bromodomain inhibitor (CellCentric) — ⭐ the exact molecule Sim 9 named
+in its OWN falsifier.** `COMPLETED` 2025-07-06, results first posted **2026-09-25**, actual enrolment
+**219**, PHASE1/2, **36 dose and schedule arms across Parts A–H**.
+
+- ⚠⚠ **IT ENROLS NO SARCOMA.** Conditions are mCRPC, metastatic breast, NSCLC, advanced solid tumours;
+  **the 3,481-character eligibility text contains "sarcoma" ZERO times** (its one *"soft tissue"* mention
+  is a RECIST phrase about mCRPC); no arm group mentions sarcoma. **A COVERAGE GAP, NOT A NULL — the
+  identical shape to `NCT05275426`, and NOT evidence about p300/CBP inhibition in round-cell sarcoma in
+  either direction.**
+- **What it DOES settle — the arm's "results-pending" framing is closed, and human tolerability is now a
+  real number: SERIOUS AEs 84/219 = 38.4%** (monotherapy 63/153 = **41.2%**, combination 21/66 =
+  **31.8%**).
+- ⚠⚠ **DO NOT QUOTE THE ALL-CAUSE DEATH FIGURE (174/219 = 79.5%) AS A SAFETY SIGNAL.** It is **all-cause
+  mortality over a follow-up of up to 363 weeks (~7 years)** in metastatic prostate, breast and lung
+  cancer — **not treatment-attributed**, and it reads as expected for that population and window.
+  ⚠ **The 97.7% "other AE" figure is an artefact of a posted `frequencyThreshold` of 0%** and is not a
+  signal either.
+- ⚠ **No comparator arm, no limitations text posted, and the record itself discloses
+  `certainAgreement.piSponsorEmployee = true`.** **Efficacy was deliberately NOT extracted** — the
+  secondary endpoints are **PSA and circulating-tumour-cell response in mCRPC**, which have no analogue in
+  this disease. No publication searched for.
+- ⭐ **Part H1, CCS1477 + atezolizumab, is the ONLY p300/CBP-inhibitor × CHECKPOINT human datum anywhere in
+  this project** — directly on the V3 → V4 bridge. ⚠⚠ **`n` = 7, 5 of 7 with a serious AE. SEVEN PATIENTS,
+  and NO inference is drawn from it: its EXISTENCE is the finding, not its numbers.**
+- ⭐ **A feasibility datum in itself: 36 dose/schedule arms in one study — once daily, twice weekly,
+  3-on/4-off, 4-on/3-off, 5-on/2-off, 10-on/4-off, BD, two formulations — is a programme searching HARD
+  for a therapeutic window.**
+
+### 3. ⚠ TWO DEFECTS OF THIS ORCHESTRATOR'S OWN, recorded not hidden (ADR-0025 §1)
+
+#### 3.1 The brief told V4 that bytes were already fingerprinted when they were not — and V4 caught it
+
+**My dispatch brief, repeating night 20 §8 item 4, told the V4 lane that the `GSE248040` H3K27ac bigWigs
+were *"already listed with fingerprints in Sim 54's `MANIFEST.md`."* **THEY ARE NOT THE SAME OBJECTS.**
+Sim 54 fingerprinted the **DUX4 ChIP** (`GSM7905083`–`86`, `GSM7905095`–`98`); the H3K27ac
+siCTRL/siQ/siS arm is **`GSM7905067`–`GSM7905072`** and had **never been fetched before tonight.**
+**The lane checked rather than trusting the brief, fetched and fingerprinted the right objects itself, and
+relayed the correction back.** ⚠ **Night 20's handoff sentence is left in place with this note beside it
+rather than edited** — the convention that caught the Sim-50 defect. **Anyone planning work on "bytes
+already fingerprinted" must check WHICH bytes.**
+
+#### 3.2 ⚠⚠ A dispatch error that could have cost a lane summary, caught in one tool round
+
+**Carrying V4's relay to the mRNA lane, the orchestrator spawned a SECOND `mrna-vaccine-lead` agent
+through the Agent tool instead of messaging the running one.** Two agents of the same type would have been
+writing **the same summary file**. **Caught within one tool round and stopped before it performed any
+write** — its last action was reading its own mandate — **and `mrna-night21-summary.md` was verified
+intact at 574 lines afterwards.** The relay was then delivered to the original agent with **`SendMessage`
+to its agent ID**, which is the correct mechanism and the one that preserves its context.
+
+> ⚠⚠ **Recorded prominently because an unattended night that LOST a lane summary to a double-write would
+> look exactly like this at step one, and would be very hard to diagnose afterwards.** **The rule for the
+> next orchestrator: to reach a RUNNING lane, use `SendMessage` with its agent ID. A fresh `Agent` call
+> starts a NEW agent with none of its context and a licence to overwrite its files.** The two lanes still
+> cannot message each other directly, so the orchestrator remains the relay — and this is the hazard that
+> role carries.
+
+<!-- N21-PENDING: §4 the V4 lane · §5 the mRNA lane · §6 the guild relays · §7 K1 · §8 decisions taken without asking · §9 for night 22 · §10 do NOT do these · §11 verification and tooling record -->
 
 ---
 
