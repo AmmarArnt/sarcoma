@@ -130,4 +130,90 @@ ends** — one trial terminated for drug supply after 2 patients, one completed 
 convention that an earlier protocol version is never overwritten is load-bearing, and because the file a
 clinician is pointed to is **v5**, which carries nothing on this drug to be stale.
 
-<!-- N21-PENDING: §3 the remaining kept list, §4 the two preprints, §5 what this refresh could not establish -->
+---
+
+## 3. The rest of the kept list — triaged, with who owns each item
+
+**Dispatch note, stated so it cannot be misread as a finding.** Two lanes ran tonight: **V4** (mandatory,
+staleness 3) and **`mrna-vaccine-research`**. **V1, V2 and V3 were NOT dispatched.** Every item below
+routed to a vector that was not a lane is therefore **`UNEXAMINED` — not yet examined — and never
+"found infeasible"** (ADR-0026, and the night-20 handoff's standing instruction to say this by name).
+
+### 3.1 Routed to a lane that ran tonight
+
+| Item | Routed to | Note |
+|---|---|---|
+| **PMID 43252078** — NY-ESO-1 / MAGE-A4 in 64 STS, Cureus, `10.7759/cureus.120393` | **V4 + mRNA** | ⚠ **ALREADY READ IN FULL on night 19** (PMC13916490) — re-appearing in a 24-hour scan does not make a paper new. **Triaged as already-read and NOT re-read.** Settled: NY-ESO-1 13/64, MAGE-A4 20/64; the age association **disappears after adjustment for synovial histology**; Ewing stratum **1/6 and 0/6, none trial-eligible**; **no CIC and no undifferentiated-small-round-cell category in the 64 at all — a COVERAGE GAP, not a null**; scoring **unblinded to diagnosis**. Both antigens stay **de-prioritised at 0.10**, a bound from a 6-case stratum |
+| **PMID 43255102** — senescence scores / immune contexture in osteosarcoma, Int J Immunogenet | **V4** | ⚠ **Verified real; PubMed returns NO ABSTRACT.** Sent as a **check on our own signature-based immune inference, not as a result.** A methodology item: it ranks **below** any real-data row (ADR-0009) |
+| **PMID 43253297** — FAP-targeted imaging → FAP-directed radioligand therapy, metastatic cardiac sarcoma | **mRNA** | A **stromal** target, so a delivery-vector question as much as an imaging one — and delivery to a small well-perfused lung nodule is what killed the mRNA lane's night-19 delivery item. ⚠ **A case report in a different entity** |
+| **PMID 43254928** — QSP modelling of OPB-171775, a PDE3A-SLFN12 molecular glue, in GIST | **mRNA** | Sent as **method** — a worked in-silico QSP-to-clinical-response pipeline in a sarcoma. ⚠ Note **`SLFN12`**: `SLFN11` appeared nights 3–4 and night 19's **`K-49-S1` did NOT confirm *SLFN11*-low in tissue** (ambiguous by design — infiltrate cannot be excluded). Whether the two share anything mechanistically relevant **is an open question and the answer may be no** |
+| **PMID 43253589** — two HDACi × doxorubicin, DNA repair | **mRNA → V2 handover** | §1. **The night's one method find** |
+
+### 3.2 Verified live, triaged by the orchestrator, and routed to a vector that was NOT a lane
+
+| Item | Verdict | State |
+|---|---|---|
+| **PMID 43252699** — *Timosaponin A-III induces apoptosis in osteosarcoma in association with upregulation of `NCF4` and suppression of TLR-PI3K-NF-κB*, Front Biosci, `10.31083/FBL56297`. **Abstract read live** | **Natural-product compound, osteosarcoma, in-vitro + CDX, mechanism screened by network pharmacology and transcriptomics.** ⚠ **The exposure-feasibility question comes FIRST, exactly as `L-V1-POLYPHENOL-EXPOSURE-DROP` was handled** — a saponin's achievable free plasma concentration against an in-vitro active concentration is the gate, and **no pharmacokinetic figure was read.** Tier `Preclinical-Cell`/`Preclinical-Animal`. **Phenotype lens: `UNEXAMINED`** — a compound that suppresses NF-κB sits on an axis where **lowering inflammation is not the same as improving anti-tumour immunity** (ADR-0006), and its interaction with a ROS-dependent backbone was not examined | ⚠ **`UNEXAMINED` — V1 was not a lane.** **Not "found infeasible."** No `sarcoma-chemo-interactions` screen was run, because running it on an unadvanced candidate would be vacuous |
+| **PMID 43251311** — *NTRK fusions in osteosarcoma: distinguishing passenger events from actionable drivers*, J Pathol Clin Res, `10.1002/2056-4538.70131` | ⚠ **Verified real. PubMed returns NO ABSTRACT, and PubMed dates it 2027, not 2026.** **It is triaged on its title alone and that is stated rather than hidden.** The passenger-vs-driver discipline is **genuinely the problem the fusion-negative stratum poses** — but a title is not evidence, and nothing is drawn from it | **`UNEXAMINED` — full text not retrieved.** A candidate read for a later night, flagged **not claimed** |
+| **PMID 43253917** — *Optimization of a subcutaneous EHE xenograft model*, Neoplasia, `10.1016/j.neo.2026.101451`. **Abstract read live** | **Rare-sarcoma model building, and it speaks to the "no model exists" stall class** — a patient-derived line used to optimise and validate a subcutaneous xenograft, 0.25–5 × 10⁶ cells/mouse, with growth, host tolerability, histopathology and IHC characterised. ⚠ **A different ultra-rare sarcoma.** Its transferable content is **procedural, not biological**: it is a worked example of what it takes to stand up a model in an entity with none | **Relevant to the standing stall class, NOT to any vector's biology.** No row proposed |
+| **PMID 43251975** — *The metabolic trilemma of osteosarcoma*, Front Oncol, `10.3389/fonc.2026.2005395`. **Abstract read live** | ⚠ **A NARRATIVE REVIEW, and it is not evidence of its own claims.** To its credit it says so, offering the trilemma as *"a falsifiable organizing framework, rather than as a new label for generic metabolic flexibility"* across lactate-coupled glycolysis, OXPHOS, and glutamine/serine-supported biosynthesis and redox | **No vector owns metabolic plasticity**, and night 20's metastatic lane already flagged that autophagy/`FAM134B`, `FSP1` and polyamine-depletion ferroptosis **map onto none of the four fixed vectors.** ⚠ **Candidate supplementary-team material, NEVER a fifth vector (golden rule 8), and a team needs the user's agreement** |
+
+### 3.3 Verified live, and they do not bear on this stratum — which is itself the answer
+
+Three items the scan flagged as worth a look were checked rather than assumed, and all three came back
+negative for this project. **Recording a checked negative is the point.**
+
+- **PMID 43256525** — *Rapidly enlarging post-menopausal uterine mass — undifferentiated uterine sarcoma*, Oncoscience, `10.18632/oncoscience.682` (also PMC13919384). **Abstract read live.** The scan asked whether its molecular workup says anything about the **uncharacterized stratum**, and expected it does not. ⚠ **It does not: the diagnosis was reached by histopathology and then confirmed by IMMUNOHISTOCHEMISTRY alone — no molecular workup is reported in the abstract at all.** "Undifferentiated" here is a gynaecological-pathology category, not this phenotype's driver-unresolved stratum. **Checked, negative, closed.**
+- **PMID 43251181** — *Multifocal soft tissue sarcomas after neoadjuvant chemoradiation for rectal cancer*, BMJ Case Rep, `10.1136/bcr-2026-276004`. **Abstract read live.** Two synchronous sarcomas **within the radiation field** in a man in his 40s. **A genuine therapy-related late-effect datum at `n = 1`** — but the axis is **RADIATION**, and this phenotype's standing late-effect question is about an **alkylator/anthracycline** backbone. **Adjacent, not on-axis.**
+- **PMID 43250286** — *Systemic histiocytic sarcoma following nodal marginal zone lymphoma: transdifferentiation and divergent clonal evolution*, Am J Dermatopathol, `10.1097/DAD.0000000000003518`. **Abstract read live.** ⭐ **The most interesting of the three, and still not ours:** BIOMED-2 PCR and NGS showed **identical immunoglobulin heavy- and light-chain rearrangements across all three tumours**, i.e. a documented **lineage transdifferentiation with a shared clonal origin and divergent evolution.** That is a real precedent for **lineage plasticity**, which is the Tumorigenesis / Cell-of-Origin team's axis (ADR-0007, the team with no agent file — **reuse its artifacts first**). ⚠ **But it is B-cell → histiocytic, a haematologic lineage, `n = 1`, and nothing connects it to a mesenchymal round-cell phenotype.** **Flagged for that team's artifact set, not proposed as a finding.**
+
+### 3.4 Off-axis — recorded as scanned, with no claim attached
+
+**Not independently verified by the orchestrator; coordinator scan only, and labelled as such.** Nuclear-medicine
+imaging in other entities (**43253594** synovial sarcoma `[68Ga]Ga-DOTA-TATE`/`[18F]FDG` discordance;
+**43253280** alveolar RMS `18F-FAPI-42`; **43257775** thyroid synovial sarcoma, **PubMed only**);
+clinical/outcomes work in other entities or at health-system level (**43253849** time to diagnosis and
+OS/HRQoL; **43257561** Kaposi real-world cohort, **PubMed only**; **43254715** hydrolyzed collagen and
+wound complications after irradiated extremity STS resection; **43252219** synchronous retroperitoneal
+liposarcoma; **43255169** low-grade endometrial stromal sarcoma; **43251182** extra-adrenal myelolipoma
+mimic; **43252136** nerve transfer after median-nerve MPNST resection; **PMC13918073** heparin-induced
+thrombocytopenia in cardiac angiosarcoma debulking; **43255320** vascularised fibular graft;
+**43251614** biopsychosocial rehabilitation feasibility; **43256514** epithelioid schwannoma, **PubMed
+only**). **None reaches the index phenotype class, and none is cited anywhere in this repository as a
+result of tonight's scan.**
+
+---
+
+## 4. The two preprints — **NOT PEER REVIEWED**, and labelled as such everywhere they appear
+
+Europe PMC source `PPR`, indexed 2026-12-30. ⚠ **Neither identifier was independently re-verified by the
+orchestrator** (Europe PMC `PPR` IDs are not PubMed UIDs and `pubmed_fetch.py` cannot resolve them);
+both are recorded on the coordinator's scan.
+
+- **[PREPRINT] PPR1404690** — *CDKN2A/B deletion predicts overall survival in gastrointestinal stromal tumor*, doi `10.64898/2026.12.21.26371195`. **Different entity, preprint tier.** ⚠ **It overlaps the cell-cycle / CDK work V1 and V3 did on night 20, and the overlap is the trap:** night 20 left **per-tumour `CDKN2A` against the detection floor** runnable on data already on disk, and ***CCNE1* copy number never searched at all** — and **both belong to no current vector.** A GIST prognostic preprint **does not license** either, and must not be cited to motivate them. **Preprint-tier evidence only, and a prognostic association in GIST transfers to this class at approximately nothing.**
+- **[PREPRINT] PPR1404127** — *Integrating non-coding RNAs into bone tumor diagnostics*, doi `10.20944/preprints202612.2900.v1`, **a Preprints.org posting.** Routed to the **mRNA lane for framing only.** **Preprint tier, and the posting venue is recorded because it bears on what the label is worth.**
+
+---
+
+## 5. What this refresh could NOT establish
+
+- **Full text for any item in §3.** Everything above is **abstract-level or title-level**, and **two of the
+  six verified PMIDs carry no abstract at all** (43255102, 43251311). Every claim drawn from them stays
+  `[VERIFY]` until a live full source is read (ADR-0020, `docs/09`).
+- **`GSE218036`'s sample composition** (§1). The "18 RNA-seq libraries at 24 h" is **the paper's number**,
+  not a sample-level read. **Nobody has opened the series**, no fingerprint exists, and under ADR-0038 it
+  must be read at sample level **before** it is relayed as a resource rather than as a citation.
+- **Whether `NCT06820957`'s drug-supply closure has any public follow-up** — whether the COG intends to
+  reopen the question. **Not searched.** `hasResults` is false and no publication was looked for.
+- **Any posted result for `NCT02389244`.** `hasResults` **false**, ~16 months after an **ACTUAL**
+  completion date of 2025-09-03. **No publication search was run tonight**, and the catalog's existing
+  note that no primary Cohort-E publication was found is **carried, not re-earned**.
+- **The two preprint identifiers, independently.** §4.
+- **Whether the two-source reconciliation missed anything.** Europe PMC returned 34 and PubMed 6, 4 of
+  them absent from Europe PMC — which means **the two sources genuinely disagree about coverage in this
+  window**, and nothing here establishes that a third source would not add more. **Scopus, Web of Science
+  and bioRxiv were NOT queried.** A nil in five sources is **a statement about five sources**, never
+  about the world (ADR-0026).
+- **Conference abstracts.** Out of season, correctly not checked — so **any late-December conference
+  activity is unmeasured, not absent.**
+
