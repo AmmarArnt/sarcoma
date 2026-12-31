@@ -132,6 +132,63 @@ clinician is pointed to is **v5**, which carries nothing on this drug to be stal
 
 ---
 
+## 2b. `NCT03568656`'s posted results — READ, closing night 20 §8 priority 4
+
+**Carried unread across several nights as *"a p300/CBP study, on V3's axis."* **V3 was not a lane
+tonight**, so the orchestrator read it, which is the precedent night 20 set when it read
+`NCT05275426`'s posted results itself rather than carrying *"the single highest-value unread item"*
+forward. **ClinicalTrials.gov v2 API, HTTP 200, 2026-12-31.**
+
+### 2b.1 What it is
+
+**`NCT03568656` — "Study to Evaluate CCS1477 in Advanced Tumours", CellCentric Ltd.** **CCS1477 is
+inobrodib, a p300/CBP bromodomain inhibitor** — ⭐ **the exact molecule Sim 9 named in its own falsifier**
+(*"falsifier = p300/CBPi (A-485/inobrodib) dissolution test"*). **PHASE1/PHASE2, `COMPLETED`**, start
+2018-07-23, completion **2025-07-06**, **actual enrolment 219**, **results first posted 2026-09-25**,
+`hasResults` **true**. **36 dose and schedule arms across Parts A–H**, with combination arms against
+**abiraterone, enzalutamide, darolutamide, olaparib and atezolizumab**.
+
+### 2b.2 ⚠⚠ The first thing to say about it, because it governs everything else
+
+> **It enrols NO SARCOMA.** Registered conditions: **metastatic castration-resistant prostate cancer,
+> metastatic breast cancer, non-small cell lung cancer, advanced solid tumours.** The eligibility text
+> (3,481 characters, read in full) contains the word **sarcoma zero times**; its single *"soft tissue"*
+> mention is a RECIST phrase about soft-tissue disease in mCRPC. **No arm group mentions sarcoma.**
+>
+> **For this tumour class that is a COVERAGE GAP, NOT A NULL** (ADR-0026) — the identical shape to
+> `NCT05275426`, and it must be cited that way. **It is not evidence about p300/CBP inhibition in
+> round-cell sarcoma, in either direction.**
+
+### 2b.3 What it DOES settle — human tolerability of a p300/CBP bromodomain inhibitor
+
+**The arm's "results-pending" framing is now closed: the results exist and have been read.** Aggregated
+across all 36 arms (each participant sits in exactly one arm; the at-risk sum **219** equals the actual
+enrolment, so the aggregation is coherent):
+
+| Quantity | Value | Reading |
+|---|---|---|
+| **Serious adverse events** | **84 / 219 = 38.4%** — monotherapy **63/153 = 41.2%**, combination **21/66 = 31.8%** | **The meaningful safety number.** ⚠ Advanced, heavily pretreated solid tumours; **no comparator arm** |
+| **All-cause deaths** | **174 / 219 = 79.5%** | ⚠⚠ **DO NOT QUOTE THIS AS A SAFETY SIGNAL.** It is **all-cause mortality over a follow-up of up to 363 weeks (~7 years)** in metastatic prostate, breast and lung cancer. **It is not treatment-attributed and reads as expected for the population and the window** |
+| **Other (non-serious) AEs** | **214 / 219 = 97.7%** | ⚠ **At a posted `frequencyThreshold` of 0%** — i.e. every event at any frequency is listed, so "almost everyone had an AE" is **an artefact of the threshold and is not a signal** |
+| **Schedule search** | **36 dose/schedule arms** in one study | ⭐ **Informative in itself.** A programme that spent 36 arms — once daily, twice weekly, 3-on/4-off, 4-on/3-off, 5-on/2-off, 10-on/4-off, BD, and two formulations — **is a programme searching hard for a therapeutic window.** That is a feasibility datum for any p300/CBP arm in this catalog |
+
+⭐ **And one arm is directly on the V3 → V4 bridge: Part H1, CCS1477 + atezolizumab** — the only
+**p300/CBP inhibitor × checkpoint inhibitor** human datum anywhere in this project. ⚠⚠ **`n` = 7, with
+5 of 7 reporting a serious AE. SEVEN PATIENTS. No inference of any kind is drawn from it** — it is
+recorded because its existence, not its numbers, is the finding.
+
+### 2b.4 What was not established, and one disclosure
+
+- ⚠ **No limitations or caveats text is posted** (`limitationsAndCaveats` absent).
+- ⚠ **A disclosure in the record itself, recorded because it bears on how the posting is read:
+  `certainAgreement.piSponsorEmployee` is `true`** — the principal investigator is a sponsor employee.
+- **Efficacy was NOT extracted.** The secondary outcomes are **PSA response and circulating-tumour-cell
+  response in mCRPC** — endpoints with no analogue in this disease — and no response-rate figure was
+  pulled. **Not an omission by accident: there is no transferable efficacy endpoint here.**
+- **No publication was searched for.**
+
+---
+
 ## 2a. ⚠⚠ The carried `TE441T` item, closed — and it is the most consequential thing this file contains
 
 **Night 20 §8 priority 8 handed night 21 a one-line item: *"`TE441T` remains UNRESOLVED between
