@@ -30,7 +30,9 @@
 >
 > **Maintenance:** this file is a **standing deliverable** (ADR-0009). When a new sim, team output, or
 > analysis produces a result that deserves to be compared against the others, **add a row here** in the
-> same commit/PR that adds the artifact. See "Maintenance rule" at the bottom. Last updated: **2026-12-27** (night 16, Group R)
+> same commit/PR that adds the artifact. See "Maintenance rule" at the bottom. Last updated: **2026-12-31** (night 21, Group W — V4's Sim 55, the mRNA lane's Sim 56, and the
+orchestrator's scan triage; the **blunt / protect / untouched alkylator axis** and the
+**UNEXAMINED vs UNSUPPORTED** distinction are carried as explicit columns from Group W onward)
 > (**night 14** — group **P**: two sims (**38**, **39**). **Night 13's `A673 × CRISPR Knockout` HTTP 504 is
 > resolved — from the POSITIVE side, because the identical request returned both `200 []` and `504` in one
 > session: a saturated census of the whole LINCS CRISPR-KO universe holds 8,800 signatures over 19 cell

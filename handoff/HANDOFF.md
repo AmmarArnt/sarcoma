@@ -490,7 +490,188 @@ interest — branch-level evidence now leans DOUBLY COLD (0.40), against this ve
 the fork asks about the INDEX RELAPSE CLONE, which is `K1`, so it stays formally `UNEXAMINED` for the index
 phenotype.** **Say it again on night 22.**
 
-<!-- N21-PENDING: §8 decisions taken without asking · §9 for night 22 · §10 do NOT do these · §11 verification and tooling record -->
+### 8. Decisions this lane took without asking, with the alternative named
+
+| Decision | What was taken | The alternative |
+|---|---|---|
+| **A perishable trial status went stale inside a RETAINED Era-A protocol (`protocol-v3.md` / `NCT02389244`)** | ⭐ **`ADR-0039` minted: the retained version is NEVER edited and the correction goes FORWARD.** `CLAUDE.md` §1 updated to match. ⚠ **Found independently by the V4 lane too, which also noted-and-did-not-edit** | Editing a superseded protocol version, which makes the Era-A record unauditable and sets the precedent that retained versions are mutable |
+| **V4's SIX "credit NO night" rows were missed in the first bookkeeping pass** | **Applied in a second pass.** ⚠ **The lane's own §13 prose says FOUR while its table lists SIX — the TABLE is taken as authoritative and the prose discrepancy is recorded, not edited away** | Applying four and losing two rows the lane proposed **against its own interest** |
+| **The mRNA lane's own two outputs disagreed on `FH-19-2`'s confidence (0.45 → 0.15 vs 0.55 → 0.25)** | **0.45 → 0.15 taken as canonical (two of three agreeing: its register row and its summary §12), with the prior value preserved inline** (ADR-0025 §1) | Picking one silently, or reporting both without saying which governs |
+| **V4's two METHODS rows were applied in lane order, above the mRNA lane's real-data rows** | **Moved to the END of §W as W-40/W-41**, matching the rule V4 itself asked for | Leaving a methods row above a real-data row, which is exactly what ADR-0009 forbids |
+| **The Sim 56 index row carried 4 cells against a 5-column header** | **A fifth cell supplied from the lane's OWN §9; its four cells left unchanged and unreworded** | Padding it with an empty cell (renders under the wrong headings) or rewriting the lane's text |
+| **`TE441T`'s label conflict touches every CIC-branch DepMap figure in the repository** | ⚠⚠ **NOTHING retracted and the line NOT dropped** (§2.1); the **per-gene sensitivity pass named as the fix and deliberately NOT run, because those figures are V1's and V3's rows and neither was a lane** | Dropping `TE441T` (takes the branch to ONE patient — ADR-0034's failure mode in a new costume) or recomputing another vector's headline numbers unasked |
+| **`NCT03568656` had been carried unread for several nights and V3 was not a lane** | **The orchestrator read it** (§2.2) — night 20's own precedent with `NCT05275426` | Carrying a named priority into a fifth night unread |
+| **Carrying V4's relay, I spawned a SECOND `mrna-vaccine-lead` instead of messaging the running one** | **Stopped within one tool round before any write; file verified intact; relay re-sent by `SendMessage`** (§3.2) | Two agents of one type writing one summary file — **the failure mode that silently destroys a lane's night** |
+
+### 9. For night 22 — in priority order
+
+1. ⚠⚠ **V2 IS A MANDATORY LANE** — it reaches the three-night bound (§0), and **tonight's random draw is
+   what deferred it. The bound does not forgive a deferral twice.** **The second lane is a V1 / V3 draw at
+   staleness 2.** **V2 arrives with THREE handed items, all from tonight's mRNA lane** (§6 relay 5): the
+   **HDACi × doxorubicin** divergence (0.20 repair-specific / **0.65 cell-cycle-confounded**), the
+   **completed-not-capped** `POLE`/`HSP90`/`ACSL4` × BNT162b2 negative, and the **CYP oxazaphosphorine
+   axis** at `UNTOUCHED` 0.80.
+2. ⭐⭐ **THE CHEAPEST OPEN ITEM IN THE REPOSITORY IS NOW THE `TE441T` SENSITIVITY PASS** (§2.1). **Every
+   CIC-branch DepMap figure should carry a with-and-without-`TE441T` pair, the way Sim 49 did for *POLE*
+   (+2.64 / +2.60). THE DATA IS ON DISK AND NO FETCH IS NEEDED.** It belongs to **V1 and V3**, so it
+   arrives naturally if either wins the second-lane draw. ⚠ **Do NOT drop the line.**
+3. ⚠⚠ **RETIRE night 20 §8 item 4. Do NOT carry it a fourth night.** Sim 55 answered it as
+   **not-answerable from `GSE248040`'s bytes** (§4.1). ⭐ **What replaces it is a real and narrower
+   question: is there ANY spike-in-normalised or ChIP-Rx H3K27ac dataset in this disease family?** **Not
+   searched by anyone.**
+4. ⭐⭐ **`RB1` STATUS IN THIS TUMOUR CLASS IS THE HIGHEST-VALUE UNMEASURED VARIABLE THE PROJECT HAS NAMED,
+   and tonight is the second night running it has surfaced from a different direction** (§4.2; night 20
+   §8 item 12). **Hazard and interferon-bridge benefit share that one gate.** It is a
+   `biomarker-voi-stratification.md` item rather than a vector's, and **nobody owns it.**
+5. **PMID 41813675's MATRIX is still not in hand** — the supplementary fetch returned **1,816 bytes of
+   HTML**. **`PRIDE PXD050234` is identified and NOT downloaded.** ⚠ **It is an EWING cohort — so it is a
+   protein falsifier for Ewing-proxy P1 claims, NOT a `K1` answer** (§4.3). **Treat a missing gene there as
+   a COVERAGE GAP** (ADR-0026).
+6. ⚠ **BOTH LANES NOW HAVE THE SAME PRE-REGISTRATION DEFECT AND IT IS GETTING WORSE, NOT BETTER.** The
+   mRNA lane mis-specified **three of six** criteria **in the same direction** (existence bars where
+   magnitude bars were needed), **second consecutive night**; V4 mis-specified a gate clause **in the
+   opposite direction** (too strict). ⭐ **The honest reading is that this project is now better at
+   DECLARING criteria than at CALIBRATING them.** **A candidate ADR if a third night sees it; not written
+   tonight.**
+7. **The `NCT03568656` follow-ons:** `GSE218036` must be **read at SAMPLE level before being relayed as a
+   resource** (ADR-0038, earned on exactly this mistake); and the **p300/CBP arm's feasibility band should
+   be re-read in light of a 36-dose-arm search for a therapeutic window** (§2.2).
+8. ⚠ **`findings-ranking.md`'s MCL1 feasibility cell STILL needs a human** — carried unmet from nights 17,
+   18, 19 **and 20**. **Night 21 did NOT invent a band either.**
+9. **`IB120` against ATCC and DSMZ** — the half of night 20 §8 priority 8 that is **still open** (§2.1).
+   **Cellosaurus is now confirmed negative; the other two were not queried.**
+10. ⚠ **V4's own biggest named gap is UNEXAMINED for a FOURTH night: ICI toxicity management vs alkylator
+    pharmacology** (steroid CYP3A4/CYP2B6 vs two CYP-activated prodrugs). **Budget went to the CDK4/6i axis
+    instead, which the lane examined properly — that was the right call and the gap is still the gap.**
+    ⚠ **NK and Microbiome specialists were NOT spawned tonight and the NK omission has a stated cost: every
+    NK ligand was left out of the Sim 55 panel.**
+11. **Night 20 §8 item 10 is still a CANDIDATE ADR and tonight did not test it** — verifying a re-used
+    remote object against the **repository's own published checksum**. ⚠ **Sim 55 used ADR-0027
+    served-object fingerprints on bigWigs, which is a different mechanism; the figshare `computed_md5`
+    habit was NOT exercised a second time.**
+12. **Still unexamined and owned by no vector:** per-tumour `CDKN2A` against the detection floor, and
+    ***CCNE1* copy number, never searched at all.** ⚠ **Both lanes flagged and neither took them, correctly.**
+
+### 10. ⚠ Do NOT do these
+
+- **Do not report D1 as leading, and do not write "not CIC-DUX4"** (~26% still holds). **D1 0.311 ≈ D4
+  0.306, overlapping CIs.**
+- ⚠⚠ **Do not quote ANY of Sim 55's class-I numbers in EITHER direction.** The gate failed. **In
+  particular do NOT quote `HLA-A` −0.6349 / −0.9002 as "`HLA-A` closes on driver removal" — it is AT THE
+  DETECTION FLOOR.** And **do not quote the 9-of-10-up reading either**: both estimators are indefensible
+  here.
+- ⚠⚠ **Do not say "`S-A3` BLUNTS on all four legs."** It is withdrawn (§4.2). **Leg 4 is the mechanism of
+  COOPERATION in the sequential schedule, leg 2 is our own prediction, leg 3 is a driver discount.** **The
+  hazard survives as CONCURRENCY- and RB-dependent**, on PMIDs 22751436 and 22733811.
+- ⚠ **Do not cite PMID 41813675 as a `K1` answer or as CIC-relevant.** **It is an EWING cohort: "CIC" 0,
+  "DUX4" 0, "fusion-negative" 0.** And **do not cite any gene as absent from it — the matrix was never
+  obtained.**
+- ⚠ **Do not say "abemaciclib specifically."** It is a **class effect**, from **one paper, from the
+  sponsor's own lab**, with **STAT1 necessity NOT ESTABLISHED** and **the only alkylator datum negative**
+  (abemaciclib + cyclophosphamide, no added benefit in PDX).
+- ⚠⚠ **Do not count PRAME as a second night for `L-V4-IFN-INPUT`, and do not count tonight's two lanes as
+  two PRAME nights.** Both lanes said independently: **one finding seen from two sides.**
+- ⚠ **Do not say `PRAME` discriminates D1 from D4.** `FH-19-2` is retired by its own falsifier
+  (**0.45 → 0.15**, p = 0.3509). ⭐ **Do say it is DRIVER-ROBUST, which is the useful half.**
+- ⚠ **Do not repeat night 19's "class-mismatched twice over" for mRNA-4157.** **Retracted** — route and
+  particle now match the mouse study; **only species mismatches.** **The anti-PEG bound SPLITS: ~0.04
+  IV-lipoplex / ~0.10 IM-LNP.** ⚠ **And `ALC-0159` is NOT PEG2000-DMG — Spikevax's lipid is.**
+- ⚠⚠ **Do not quote `NCT03568656`'s all-cause death figure (174/219) as a safety signal** — all-cause, up
+  to 363 weeks, metastatic prostate/breast/lung. **And do not cite the study as evidence about p300/CBP
+  inhibition in round-cell sarcoma: it enrols NO SARCOMA** (§2.2). ⚠ **Its 97.7% "other AE" rate is an
+  artefact of a `frequencyThreshold` of 0%.**
+- ⚠ **Do not treat `TE441T`'s label conflict as a retraction of anything, and do not drop the line**
+  (§2.1). **Confidence DepMap is the wrong one is only 0.35.**
+- **Do not cite "bytes already fingerprinted in Sim 54's `MANIFEST.md`" for the `GSE248040` H3K27ac arm.**
+  Those were the **DUX4 ChIP** samples (§3.1).
+- ⚠ **Do not use the Agent tool to reach a RUNNING lane. Use `SendMessage` with its agent ID** (§3.2).
+- **Do not spend budget on archive.org.** **Fourteenth consecutive nil.**
+- **Do not re-run Sims 45, 46, 47, 49, 51, 52, 53, 54, 55 or 56**, and **do not reuse 50, 55 or 56 as
+  directory numbers.**
+- **Do not re-read PMID 43252078** (read in full night 19), **and do not re-attempt the K1 preprint** — it
+  is a literature review with no cohort, no assay and no original data.
+- ⚠ **Do not check a withdrawal of approval against openFDA** — tazemetostat's (NDA 211723, all three
+  indications) was **withdrawn effective 2026-06-22** and openFDA lags the Federal Register. ⚠ **`CDK4` is
+  NOT driver-robust — it is UNMEASURED on the CIC branch.** ⚠ **Regional hyperthermia is
+  setting-dependent** — positive phase-3 in localized neoadjuvant STS, **negative** in advanced pretreated.
+- ⚠ **Do not cite `NCT05275426` as evidence in CIC-rearranged sarcoma** (one EWSR1::ETS arm only — a
+  coverage gap), and **do not say SYMPHONY-1 was stopped** (`NCT04224493` is ACTIVE_NOT_RECRUITING to 2029).
+
+### 11. Verification and tooling record (2026-12-31, night 21)
+
+**Read live this session — by the ORCHESTRATOR:** **nine PMIDs** via `scripts/pubmed_fetch.py`
+(43251311, 43253917, 43252699, 43251975, 43253589, 43255102, 43256525, 43251181, 43250286 — **all nine
+resolve; TWO carry NO ABSTRACT**); **five ClinicalTrials.gov v2 records** (`NCT06820957`, `NCT06414434`,
+`NCT07089992`, `NCT02389244`, **`NCT03568656` including its full posted results module**), all HTTP 200;
+**Cellosaurus** (`CVCL_1754` full record, and `IB120` → `numFound: 0`); **Cell Model Passports**
+(`SIDM01173` → sample `SIDS00409` → `cancer_type` **"Rhabdomyosarcoma"**; ⚠ **one endpoint failed honestly
+and is recorded: `ncit_classifications/110` returns HTTP 404, so the NCIt code behind CMP's label was NOT
+OBTAINED and is not guessed**); and **DepMap 24Q4 `Model.csv` enumerated in full — all 2,105 models.**
+**By V4:** three `S-A3` PMIDs (**32109375, 22751436, 22733811**, ⚠ **full text unobtainable for all
+three**), PMID **41813675** full text (`PMC13111610`), PMID **30131386**, canon PMID 28813415, four PRAME
+trial records, and `NCT07089992` / `NCT06414434` / `NCT02389244` re-verified independently of me.
+**By the mRNA lane:** PMID **39762422** full text, afami-cel / lete-cel regulatory status (**Tecelra
+converted to traditional approval 2026-06-17**), and the completed-not-capped PubMed sweeps.
+
+**Sims: 55 (V4), 56 (mRNA).** **Real data throughout** — `GSE248040` (**six bigWigs by remote range read,
+ADR-0027 served-object fingerprints, 0 fetch failures**), live UCSC hg19 `ncbiRefSeqCurated`,
+`GSE60740`/`GPL17811` (⭐ **both sha256 RECOMPUTED from the bytes on disk this session, not inherited**),
+DepMap 24Q4, NCBI E-utilities, Cellosaurus, Cell Model Passports. **Estimator, thresholds, detection floor
+and pseudocount declared in each script BEFORE its run (ADR-0030); every adequacy gate evaluated FIRST
+(ADR-0034), and ⭐ the one that FAILED was honoured rather than re-cut — third consecutive night.**
+
+**Grounding:** Sim 55 **exit 0, 55 rows**; Sim 56 run. **No score was invented anywhere.**
+**`research_models.py` was NOT RUN by either lane** — the third consecutive night, and load-bearing
+abstracts were read directly from NCBI instead.
+
+**Registers:** both lanes handed over **ready-to-paste** `PROPOSED REGISTER ROWS` / `PROPOSED
+FINDINGS-RANKING ROWS` / `PROPOSED SIM INDEX ROW` and **edited none of those files themselves**.
+`findings-ranking.md` gains **§W with 41 rows** (19 orchestrator + 11 V4 + 11 mRNA, the two methods rows
+placed LAST on purpose); `leads-register.md` gains **9 orchestrator + 8 V4 + 13 mRNA rows plus V4's six
+credit-NO-night rows**. ⭐⭐ **FOURTEEN rows across the two lanes are proposed BY THE LANES THEMSELVES as
+crediting no night, and the orchestrator upheld every one.** ⚠⚠ **FOUR defects in the bookkeeping pass were
+caught by the `model: sonnet` helper that applied the rows and FLAGGED them instead of pasting silently —
+the THIRD CONSECUTIVE NIGHT a mechanical helper has caught a reasoning agent's error** (§8): six missed
+rows, a lane disagreeing with itself on a confidence figure, a methods row above a real-data row, and a
+4-cell row under a 5-column header. **All three touched files validate at ZERO real cell-count mismatches
+once escaped pipes are discounted.** ⚠ **One residual inconsistency, recorded not resolved: §W now holds
+THREE different table shapes**, because neither lane's proposed columns matched §W's eight and forcing
+them would have put values under the wrong headings. **Nothing was promoted. No lead reached three
+independent high-confidence nights. The two `OWNER-READY` rows were not re-run and are unchanged — both
+remain negative results and design constraints.**
+
+⚠ **A usage note for the next night: `check.sh` was not modified and no `/usage` parse was performed by
+this orchestrator** — the wrap-up signal never arrived, so **the 70% threshold was never approached and
+the AFFORD clamp was not exercised.** **Night 21 finished well inside its allowance on `claude-opus-5`.**
+⚠ **`check.sh` still has a `#!/bin/zsh` shebang and uses zsh's `print -r --`: run it as `zsh check.sh` or
+by path, NEVER under `bash`.**
+
+**BREAKTHROUGH CANDIDATES (night 21, 2026-12-31): none.** **Both lanes reached that conclusion
+independently, before reading each other's, and both gave reasons that cut against their own work.**
+**V4's primary criterion fired at a declared prior of 0.35 — and its OWN adequacy gate then forbade it to
+read that firing as biology, so the lane's best result is a METHOD failure that RETIRES a question the
+handoff had carried for three nights**: `GSE248040`'s CPM-normalised H3K27ac cannot support a per-locus
+knockdown contrast when the perturbation removes the p300-recruiting fusion, and **the class-I verdict
+flips from 0-of-10-up to 9-of-10-up between two indefensible estimators.** Its one positive —
+**`CD274`/PD-L1 as the most-opened promoter of 22 under both estimators, exceeding `HLA-B` under both** —
+supports only the **WARNING half of `[FH-N18.1]`, not its premise**, and rests on **one cell line, zero
+biological replicates, no p-value**, fusion-contingent on a coin-flip posterior. It also **withdrew
+"`S-A3` BLUNTS on all four legs" from its own owner-facing box**, and found that **the surviving hazard
+and the interferon-bridge benefit share ONE `RB1` gate that is UNMEASURED in this class.** **The mRNA lane
+had the strongest night it has had — `PRAME` at the 96.85th percentile in 14 primary tumours, 0 of 14 at
+the detection floor, fusion-INDEPENDENT on a perturbation arm that could have killed it, and driver-robust
+across the 0.311/0.306 flip — and it still says none, for four reasons it supplied itself: two nights is
+not several; antigen AVAILABILITY was never the binding constraint and PRESENTATION still is; this result
+and V4's are ONE FINDING SEEN FROM TWO SIDES, not two; and a lane that mis-specified THREE of its SIX
+criteria in one night, in the same direction, for the SECOND CONSECUTIVE NIGHT, has not earned a
+breakthrough call.** The same lane **retired its own `FH-19-2`** and **retracted night 19's
+"class-mismatched twice over."** ⚠ **And the night's most consequential orchestrator finding is a
+PROVENANCE one that makes every existing CIC-branch cell-line number MORE caveated rather than less:
+`TE441T` is labelled CIC-DUX4 by DepMap and RHABDOMYOSARCOMA by both Cellosaurus and Cell Model Passports,
+and it is THE ENTIRE SECOND PATIENT of a branch the project reports as "3 lines, 2 patients."** **Nothing
+here should reach the owner.** Full reasoning: night 21 §2.1, §4.1, §4.2 and §5.4.
+
+---
 
 ---
 
@@ -5527,6 +5708,38 @@ BREAKTHROUGH CANDIDATES: none
 ---
 
 ## ⚠ FILE-LEVEL BREAKTHROUGH LINE (most recent night; this file is reverse-chronological)
+
+**BREAKTHROUGH CANDIDATES (night 21, 2026-12-31): none.** **Both lanes reached that conclusion
+independently, before reading each other's, and both gave reasons that cut against their own work.**
+**V4's primary criterion FIRED at a declared prior of 0.35 — and its OWN adequacy gate then forbade it to
+read that firing as biology** (all three housekeeping promoters fell concordantly, max |Δ| 1.0457 against
+a declared bar of 0.5; **the bar was NOT re-cut, third consecutive night**). **So the lane's best result is
+a METHOD failure that RETIRES a question the handoff had carried for three nights:** `GSE248040`'s
+CPM-normalised H3K27ac **cannot** support a per-locus knockdown contrast when the perturbation removes the
+**p300-recruiting** fusion, and **the class-I verdict FLIPS from 0-of-10-up to 9-of-10-up between two
+indefensible estimators.** Its one positive — **`CD274`/PD-L1 as the most-opened promoter of 22 under BOTH
+estimators, exceeding `HLA-B` under both** — supports only the **WARNING half of `[FH-N18.1]`, not its
+premise**, and rests on **one cell line, zero biological replicates, no p-value**, fusion-contingent on a
+coin-flip posterior. It also **WITHDREW "`S-A3` BLUNTS on all four legs" from its own owner-facing box**
+(leg 4 is the mechanism of **cooperation**, leg 2 is this project's own prediction, leg 3 a driver
+discount), and found that **the surviving hazard and the interferon-bridge benefit share ONE `RB1` gate
+that is UNMEASURED in this class.** **The mRNA lane had the strongest night it has had — `PRAME` at the
+96.85th percentile in 14 primary tumours / 14 patients, 0 of 14 at the detection floor,
+fusion-INDEPENDENT on a perturbation arm that could have killed it, and DRIVER-ROBUST across the
+0.311/0.306 flip — and it still says none, for four reasons it supplied itself:** two nights is not
+several; **antigen AVAILABILITY was never the binding constraint and PRESENTATION still is**; this result
+and V4's are **ONE FINDING SEEN FROM TWO SIDES, not two**; and **a lane that mis-specified THREE of its SIX
+criteria in one night, in the same direction, for the SECOND CONSECUTIVE NIGHT, has not earned a
+breakthrough call.** It also **retired its own `FH-19-2`** (PRAME does not discriminate D1 from D4,
+p = 0.3509) and **retracted night 19's "class-mismatched twice over"** for mRNA-4157. ⚠⚠ **And the night's
+most consequential orchestrator finding is a PROVENANCE one that makes every existing CIC-branch
+cell-line number MORE caveated rather than less: `TE441T` is labelled CIC-DUX4 by DepMap and
+RHABDOMYOSARCOMA by BOTH Cellosaurus and Cell Model Passports, and it is THE ENTIRE SECOND PATIENT of a
+branch this project reports as "3 lines, 2 patients"** — though **confidence that DepMap is the wrong one
+is only 0.35**, nothing was retracted, and **the line was NOT dropped.** **Nothing here should reach the
+owner.** Full reasoning: night 21 §2.1, §4.1, §4.2 and §5.4.
+
+---
 
 **BREAKTHROUGH CANDIDATES (night 20, 2026-12-30, second run of the day): none.** **Both lanes' headline
 results are NEGATIVE and both fired against the lane that proposed them.** **V1** predicted *"read-out"*
