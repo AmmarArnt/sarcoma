@@ -1,0 +1,66 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	melanoma	0.949	79	87
+disease_detection_superclinical	DISEASE	sarcoma	0.949	114	121
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.953	744	757
+disease_detection_superclinical	DISEASE	sarcoma	0.936	775	782
+disease_detection_superclinical	DISEASE	synovial sarcoma	0.958	784	800
+disease_detection_superclinical	DISEASE	myxoid
+liposarcoma	0.961	802	820
+disease_detection_superclinical	DISEASE	melanoma	0.945	825	833
+disease_detection_superclinical	DISEASE	tumour	0.790	996	1002
+pharma_detection_superclinical	CHEM	PRAME	0.725	0	5
+pharma_detection_superclinical	CHEM	NY-ESO-1	0.893	296	304
+pharma_detection_superclinical	CHEM	vincristine	0.948	879	890
+pharma_detection_superclinical	CHEM	doxorubicin	0.936	892	903
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.939	905	921
+pharma_detection_superclinical	CHEM	ifosfamide	0.949	923	933
+pharma_detection_superclinical	CHEM	etoposide	0.946	938	947
+oncology_detection_superclinical	Gene_or_gene_product	PRAME	0.944	0	5
+oncology_detection_superclinical	Gene_or_gene_product	cancer-testis antigen	0.854	9	30
+oncology_detection_superclinical	Cancer	melanoma	0.965	79	87
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma primary tumour biopsies	0.883	105	145
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.891	167	172
+oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.923	173	179
+oncology_detection_superclinical	Cancer	round cell sarcoma	0.790	180	198
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.854	203	208
+oncology_detection_superclinical	Gene_or_gene_product	MAGEA4	0.932	248	254
+oncology_detection_superclinical	Gene_or_gene_product	MAGEA1	0.934	256	262
+oncology_detection_superclinical	Gene_or_gene_product	CTAG2	0.928	267	272
+oncology_detection_superclinical	Gene_or_gene_product	CTAG1B	0.938	274	280
+oncology_detection_superclinical	Gene_or_gene_product	NY-ESO-1	0.943	296	304
+oncology_detection_superclinical	Gene_or_gene_product	MAGEA3	0.930	320	326
+oncology_detection_superclinical	Gene_or_gene_product	MAGEA2	0.935	331	337
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.902	405	413
+oncology_detection_superclinical	Cell	IB120 cell line	0.966	443	458
+oncology_detection_superclinical	Organism	ETV4	0.853	505	509
+oncology_detection_superclinical	Organism	ETV5	0.801	511	515
+oncology_detection_superclinical	Gene_or_gene_product	DUSP6	0.923	517	522
+oncology_detection_superclinical	Gene_or_gene_product	SPRY4	0.938	524	529
+oncology_detection_superclinical	Gene_or_gene_product	CCND2	0.938	534	539
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.941	568	573
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.926	575	580
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.928	582	587
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.932	589	592
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.935	594	598
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.942	600	605
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.938	607	612
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.938	614	619
+oncology_detection_superclinical	Gene_or_gene_product	ENPP1	0.944	624	629
+oncology_detection_superclinical	Gene_or_gene_product	ACTB	0.944	658	662
+oncology_detection_superclinical	Gene_or_gene_product	GAPDH	0.931	664	669
+oncology_detection_superclinical	Gene_or_gene_product	TUBB	0.939	671	675
+oncology_detection_superclinical	Gene_or_gene_product	RPL13A	0.949	677	683
+oncology_detection_superclinical	Gene_or_gene_product	PPIA	0.927	688	692
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.956	744	757
+oncology_detection_superclinical	Cancer	BCOR rearranged sarcoma	0.881	759	782
+oncology_detection_superclinical	Cancer	synovial sarcoma	0.941	784	800
+oncology_detection_superclinical	Cancer	myxoid
+liposarcoma	0.865	802	820
+oncology_detection_superclinical	Cancer	melanoma	0.890	825	833
+oncology_detection_superclinical	Simple_chemical	vincristine	0.959	879	890
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.918	892	903
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.921	905	921
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.948	923	933
+oncology_detection_superclinical	Simple_chemical	etoposide	0.960	938	947
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.943	949	955
+oncology_detection_superclinical	Cancer	tumour	0.949	996	1002

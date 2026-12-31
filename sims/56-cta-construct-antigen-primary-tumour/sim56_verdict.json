@@ -1,0 +1,25 @@
+{
+  "sim": 56,
+  "night": 21,
+  "date": "2026-12-31",
+  "floor": 2.1546,
+  "floor_percentile": 10.0,
+  "n_cic_primary_patients": 14,
+  "n_nfatc2_primary_patients": 7,
+  "gate_ii_group_assignment": true,
+  "gate_iii_housekeeping_pass": true,
+  "housekeeping_movers": 1,
+  "gate_iv_reproduction": "9/9 within +/-0.1",
+  "cta_not_measurable_on_platform": [
+    "CTAG1B/NY-ESO-1",
+    "MAGEA3",
+    "MAGEA2"
+  ],
+  "K_56_A1_PRAME_at_or_below_floor_FIRES": false,
+  "K_56_B1_MAGEA4_at_or_below_floor_FIRES": false,
+  "K_56_D0_knockdown_action_gate_PASS": true,
+  "K_56_D0_targets_fell": 4,
+  "K_56_D1_direction": "FUSION_INDEPENDENT_NO_MOVE",
+  "arm_B_comparator": "EWSR1-NFATc2 (n=7) -- NOT Ewing sarcoma; cannot test the CIC-vs-Ewing clause",
+  "scope": "TRANSCRIPT ONLY. Not protein, not peptide, not presentation. V4 owns presentation on night 21."
+}

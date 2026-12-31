@@ -1,0 +1,204 @@
+==============================================================================================
+Sim 56 -- CTA CONSTRUCT-ANTIGEN AVAILABILITY IN CIC-DUX4 PRIMARY TUMOURS (14 patients)
+          + the IB120 CIC-DUX4-shRNA arm: is PRAME expression FUSION-DRIVEN?
+Night 21 - 2026-12-31 - mrna-vaccine-research lane
+TRANSCRIPT ONLY.  NOT protein, NOT peptide, NOT presentation.  V4 owns presentation.
+==============================================================================================
+
+## 0. Provenance -- sha256 RECOMPUTED FROM THE BYTES ON DISK THIS SESSION (ADR-0027)
+  GSE60740_series_matrix.txt.gz       3,292,549 B  sha256 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a
+  GPL17811_table.txt                  1,014,879 B  sha256 b68b1518cb2e3f13753a9adf3990ff222d6cee014c00203f217d32ab7c257191
+  Downloaded by Sim 19 (2026-12-21) from GEO; re-used from this repo's cache.
+  NO NETWORK FETCH IN THIS SCRIPT.  Source URLs are in MANIFEST.md.
+
+  GPL17811: 18,898 unique Entrez IDs with a probeset.
+
+## 1. Cohorts -- ASSAY NAMED (ADR-0031), UNITS NAMED (ADR-0033), PROVIDER (ADR-0032)
+  Assay for EVERY cohort: GSE60740 / GPL17811, expression profiling BY ARRAY,
+  Entrez-ID custom-CDF probesets, submitter-supplied log2 intensities.
+  There is NO second assay in this run, so ADR-0031's `n_both` is satisfied
+  VACUOUSLY and is recorded as such rather than skipped.
+
+  | cohort | n_samples | n_patients | assay | label provider |
+  |---|---|---|---|---|
+  | CIC-DUX4 primary tumour biopsy | 14 | **14** | GPL17811 array | GEO submitter (Institut Curie / Delattre), `!Sample_characteristics_ch1` |
+  | EWSR1-NFATc2 primary tumour biopsy | 7 | **7** | GPL17811 array | same |
+  | IB120 + CIC-DUX4 shRNA (Arm D) | 4 | **1 line, 1 patient** | same | same |
+  | IB120 + empty vector (Arm D) | 2 | **1 line, 1 patient** | same | same |
+  | cell-line samples EXCLUDED from Arms A/B | 10 | - | same | same |
+
+  ADR-0032: these are PRIMARY TUMOUR BIOPSIES labelled by the submitting laboratory in
+  the GEO record -- a DIFFERENT label provider from DepMap, and the contested `TE441T`
+  cell-line label problem does NOT bite here.  It is still a SINGLE provider and is
+  recorded as one, never as agreement.
+  ADR-0033: Arms A/B are 14 and 7 patients.  **Arm D is ONE line from ONE patient** and
+  no Arm D number may be quoted as a cohort result.
+
+  Matrix: 18,960 probesets x 31 samples.
+  Value range across all cells: 1.1102 .. 15.8604
+  -> consistent with a log2 scale already applied by the submitter.  This script applies
+     NO further transform, NO pseudocount, and computes NO fold change (FREE CHOICE 1).
+
+  **ARRAY DETECTION FLOOR (FREE CHOICE 3) = 2.1546 log2 intensity units**
+  = the 10th percentile of all 398,160 probeset x sample values
+  in the two primary-tumour cohorts pooled.  Calibrated from THIS array's own
+  distribution.  It is NOT the `log2(TPM+1) >= 1.0` RNA-seq bar of Sims 40/41/43 and the
+  two are NEVER interchanged.  A group median at or below this value means
+  **NOT DISTINGUISHABLE FROM BACKGROUND**, not `absent`.
+
+==============================================================================================
+## 2. K-56-A0 -- ADEQUACY GATE, EVALUATED BEFORE ANY CONTRAST IS INTERPRETED (ADR-0034)
+==============================================================================================
+
+### (i) PROBE COVERAGE -- a missing probeset is a COVERAGE GAP, never a zero (ADR-0026)
+  MEASURABLE      PRAME              entrez 23532    probeset 23532_at       'preferentially expressed antigen in melanoma'
+  MEASURABLE      MAGEA4             entrez 4103     probeset 4103_at        'melanoma antigen family A, 4'
+  MEASURABLE      MAGEA1             entrez 4100     probeset 4100_at        'melanoma antigen family A, 1 (directs expression of antigen MZ2-E)'
+  MEASURABLE      CTAG2              entrez 30848    probeset 30848_at       'cancer/testis antigen 2'
+  ** NOT MEASURABLE ** CTAG1B/NY-ESO-1 entrez 1485     -- NO PROBESET ON GPL17811
+  ** NOT MEASURABLE ** MAGEA3          entrez 4102     -- NO PROBESET ON GPL17811
+  ** NOT MEASURABLE ** MAGEA2          entrez 4101     -- NO PROBESET ON GPL17811
+
+  CTA panel measurable: 4 of 7.
+  ** NOT MEASURABLE ON THIS PLATFORM: CTAG1B/NY-ESO-1, MAGEA3, MAGEA2 **
+  ** This run CANNOT test NY-ESO-1 in either direction.  Its absence from every
+     panel statistic below is a PLATFORM COVERAGE GAP, NOT a negative result, and
+     must never be quoted as one. **
+
+### (ii) GROUP ASSIGNMENT (from strings, never position)
+  CIC-DUX4 primary n = 14 (expected 14); EWSR1-NFATc2 primary n = 7 (expected 7)
+  -> PASS
+
+### (iii) HOUSEKEEPING GATE (FREE CHOICE 7)
+  ACTB     delta  +0.1542  
+  GAPDH    delta  -0.2451  
+  TUBB     delta  +1.6153  ** MOVER **
+  RPL13A   delta  +0.4220  
+  PPIA     delta  +0.6033  
+  movers = 1 (bar: <= 1) -> PASS
+
+### (iv) REPRODUCTION GATE -- PIPELINE VALIDATION ONLY
+  ** These class-I figures are used HERE PURELY to prove this pipeline computes the
+     same quantity this repository computed from this dataset on night 5.  V4 OWNS THE
+     PRESENTATION AXIS ON NIGHT 21.  No criterion of this run rests on them, they are
+     NOT a presentation finding, and they are NOT a second night for L-V4-IFN-INPUT. **
+  HLA-A    this run  -2.8186 | night 5  -2.82 | |diff| 0.0014 -> match
+  HLA-B    this run  -2.5253 | night 5  -2.53 | |diff| 0.0047 -> match
+  HLA-C    this run  -2.6747 | night 5  -2.68 | |diff| 0.0053 -> match
+  B2M      this run  -1.1682 | night 5  -1.17 | |diff| 0.0018 -> match
+  TAP1     this run  -2.6120 | night 5  -2.61 | |diff| 0.0020 -> match
+  NLRC5    this run  -1.9603 | night 5  -1.96 | |diff| 0.0003 -> match
+  PSMB9    this run  -4.5053 | night 5  -4.51 | |diff| 0.0047 -> match
+  HLA-E    this run  -0.9856 | night 5  -0.99 | |diff| 0.0044 -> match
+  ENPP1    this run  -5.9120 | night 10 -5.912 | |diff| 0.0000 -> match
+  reproduction: 9 / 9 within +/- 0.1
+
+  **ADEQUACY (ii)+(iii): PASS -- Arms A/B are interpretable**
+
+==============================================================================================
+## 3. ARMS A and B -- the CTA panel in CIC-DUX4 primary tumours
+==============================================================================================
+  Arm A = each CTA vs the ARRAY DETECTION FLOOR in the 14 CIC-DUX4 primary tumours.
+  Arm B = CIC-DUX4 vs the EWSR1-NFATc2 comparator (n = 7).
+  ** ARM B'S COMPARATOR IS *NOT* EWING SARCOMA.  EWSR1-NFATc2 is a DIFFERENT ENTITY
+     from EWSR1::ETS Ewing sarcoma and from the 10 Ewing cases in PMID 37477762.
+     Arm B therefore CANNOT test the 'CIC vs Ewing' differential clause of FH-19-1 and
+     DOES NOT CLAIM TO.  Declared before the computation. **
+
+  | gene | probeset | CIC median | CIC min..max | n at/below floor | median at/below floor? | NFATc2 median | delta | Cliff's d | MW p |
+  |---|---|---|---|---|---|---|---|---|---|
+  | **PRAME** | 23532_at | **10.6523** | 5.3191..11.3953 | 0/14 | **no** | 9.3272 | +1.3251 | 0.2653 | 0.3509 |
+  | **MAGEA4** | 4103_at | **2.6505** | 2.5290..4.6943 | 0/14 | **no** | 2.6424 | +0.0081 | 0.1224 | 0.6888 |
+  | **MAGEA1** | 4100_at | **2.2634** | 2.2176..2.2840 | 0/14 | **no** | 2.2934 | -0.0300 | -0.8776 | 0.000516 |
+  | **CTAG2** | 30848_at | **2.5476** | 2.4558..2.5923 | 0/14 | **no** | 2.5676 | -0.0200 | -0.3265 | 0.2545 |
+  | **CTAG1B/NY-ESO-1** | - | **NOT MEASURABLE** | - | - | - | - | - | - | - |
+  | **MAGEA3** | - | **NOT MEASURABLE** | - | - | - | - | - | - | - |
+  | **MAGEA2** | - | **NOT MEASURABLE** | - | - | - | - | - | - | - |
+
+### K-56-A1 -- THE PRE-REGISTERED FALSIFIER (clause 2 of FH-19-1)
+  PRAME CIC-DUX4 primary-tumour group median = 10.6523
+  ARRAY DETECTION FLOOR                      = 2.1546
+  per-sample values (n = 14): [11.0738, 5.3191, 11.3953, 9.864, 6.6916, 8.0773, 9.864, 10.0002, 10.6094, 10.9834, 11.1003, 10.8627, 11.0323, 10.6953]
+  samples at/below floor: 0 of 14
+
+  ** K-56-A1 DOES NOT FIRE.  Antigen AVAILABILITY survives its first test in real
+     tumour tissue, at 14 patients. **
+  ** THIS IS NECESSARY AND NOWHERE NEAR SUFFICIENT.  Transcript is the FIRST of
+     five links (transcript -> protein -> proteasome -> TAP -> pMHC-I).  It is NOT
+     a therapeutic claim and NOT a presentation claim. **
+
+### K-56-B1 -- MAGE-A4, closing part of night 19's coverage gap in the RIGHT entity
+  MAGEA4 CIC-DUX4 median = 2.6505 vs FLOOR 2.1546; 0/14 samples at/below floor
+  ** K-56-B1 DOES NOT FIRE -- MAGEA4 transcript is above floor here. **
+  ** NY-ESO-1 / CTAG1B IS NOT TESTED (no probeset).  Its absence is a PLATFORM
+     COVERAGE GAP and NOT a result about NY-ESO-1. **
+
+==============================================================================================
+## 4. RECONCILIATION with Sim 43's ALREADY-COMPUTED DepMap PRAME numbers
+==============================================================================================
+  ** Sim 43 (night 17) computed this two nights BEFORE night 19 pre-registered a
+     falsifier for it.  RECORDED as a bookkeeping defect, not quietly fixed
+     (ADR-0025 section 1).  The DepMap clause is NOT re-run tonight: it would be
+     `NO -- same run` on data, method and assumption. **
+
+  Sim 43, DepMap 24Q4 RNA-seq, log2(TPM+1):
+    Ewing  n = 24 LINES   median 5.5519  range 0.0566..8.4122  1 at floor
+    CIC    n = 3 LINES / 2 PATIENTS (ADR-0033)  median 6.4484  values [3.0618, 7.0178, 6.4484]
+    delta median +0.8965 log2  -> branch_absent = False, cic_expressed = True
+
+  ** THE HONEST READING OF SIM 43, WHICH NIGHT 19 DID NOT HAVE IN FRONT OF IT:
+     +0.8965 log2 is LESS THAN TWO-FOLD.  The DepMap transcript contrast does NOT
+     reproduce the MAGNITUDE of the IHC contrast (8/8 vs 2/10).  The CIC values are
+     HETEROGENEOUS and the low one (3.0618) is `TE441T`, the contested-label line, so
+     this is a row where ADR-0032 bites hardest.  6 of 24 EWING lines are also below
+     the expressed bar -- i.e. PRAME is heterogeneous in BOTH branches. **
+  ** Compared as DIRECTION and PRESENT/ABSENT only.  No number here is subtracted
+     from, divided by or pooled with a Sim 43 number (FREE CHOICE 3). **
+
+==============================================================================================
+## 5. ARM D -- IS PRAME EXPRESSION FUSION-DRIVEN?  (golden rule 9, CHECKED not assumed)
+==============================================================================================
+  IB120 + CIC-DUX4 shRNA n = 4  vs  IB120 + empty vector n = 2
+  ** ONE LINE, ONE PATIENT (ADR-0033).  No p-value is computed (FREE CHOICE 4). **
+
+### K-56-D0 -- PERTURBATION-ACTION GATE, EVALUATED BEFORE ANY ARM D READ-OUT
+  ETV4     shRNA  5.3623  EV  9.3275  delta  -3.9652  FELL
+  ETV5     shRNA  8.7371  EV 11.3076  delta  -2.5704  FELL
+  DUSP6    shRNA  9.7250  EV 11.1058  delta  -1.3808  FELL
+  SPRY4    shRNA  4.6360  EV  7.4333  delta  -2.7973  FELL
+  CCND2    shRNA  7.8603  EV  7.7677  delta  +0.0926  -
+  targets falling > 0.5 log2: 4 of 5 (bar: >= 3) -> **PASS**
+
+### K-56-D1 -- EXPLORATORY.  NO CRITERION FIRES.  Direction only.
+  PRAME    shRNA  9.7745  EV 10.0751  delta  -0.3006  does not move
+  MAGEA4   shRNA  2.7576  EV  2.7274  delta  +0.0302  does not move
+
+  ** DIRECTION: PRAME DOES NOT MOVE on CIC-DUX4 knockdown -> expression behaves
+     as FUSION-INDEPENDENT in this one line -> FAVOURABLE for a construct on a
+     coin-flip driver, because the antigen would not evaporate if the driver
+     turns out to be D4. **
+  ** ONE LINE, ONE PATIENT, ONE LABORATORY, n = 4 vs 2, NO p-value.  This is a
+     DIRECTION, not a result, and it cannot carry a register row on its own. **
+
+==============================================================================================
+## 6. VERDICT
+==============================================================================================
+  sim: 56
+  night: 21
+  date: 2026-12-31
+  floor: 2.1546
+  floor_percentile: 10.0
+  n_cic_primary_patients: 14
+  n_nfatc2_primary_patients: 7
+  gate_ii_group_assignment: True
+  gate_iii_housekeeping_pass: True
+  housekeeping_movers: 1
+  gate_iv_reproduction: 9/9 within +/-0.1
+  cta_not_measurable_on_platform: ['CTAG1B/NY-ESO-1', 'MAGEA3', 'MAGEA2']
+  K_56_A1_PRAME_at_or_below_floor_FIRES: False
+  K_56_B1_MAGEA4_at_or_below_floor_FIRES: False
+  K_56_D0_knockdown_action_gate_PASS: True
+  K_56_D0_targets_fell: 4
+  K_56_D1_direction: FUSION_INDEPENDENT_NO_MOVE
+  arm_B_comparator: EWSR1-NFATc2 (n=7) -- NOT Ewing sarcoma; cannot test the CIC-vs-Ewing clause
+  scope: TRANSCRIPT ONLY. Not protein, not peptide, not presentation. V4 owns presentation on night 21.
