@@ -132,6 +132,97 @@ clinician is pointed to is **v5**, which carries nothing on this drug to be stal
 
 ---
 
+## 2a. ⚠⚠ The carried `TE441T` item, closed — and it is the most consequential thing this file contains
+
+**Night 20 §8 priority 8 handed night 21 a one-line item: *"`TE441T` remains UNRESOLVED between
+Cellosaurus and DepMap."* It is now resolved, it took four API calls and one read of a file already on
+disk, and the answer is worse than the question implied.**
+
+**This is the ADR-0032 cross-check — *"name the labelling resource; cross-check an `n ≤ 5` branch"* — and
+the CIC branch is `n = 3`. It had never been done.**
+
+### 2a.1 What each resource says — the same line, the same Sanger ID, two different diseases
+
+| Resource | Identifier | Disease label | Read |
+|---|---|---|---|
+| **DepMap 24Q4** `Model.csv` | `ACH-000772`, `SangerModelID` **`SIDM01173`** | **`OncotreePrimaryDisease` = CIC-DUX4 Sarcoma**; `OncotreeSubtype` = CIC-DUX4 Sarcoma; **`ModelSubtypeFeatures` = `CIC_DUX4`** | `sims/47-ccnd2-driver-independence/data/Model.csv`, already on disk, 2,105 models |
+| **Cellosaurus** | **`CVCL_1754`**, "TE 441.T" (synonyms TE-441-T, TE441T) | ⚠ **`DI NCIt C3359 Rhabdomyosarcoma`** and **`DI ORDO Orphanet_780 Rhabdomyosarcoma`**. ⚠⚠ **The record mentions CIC nowhere, DUX4 nowhere, and sarcoma-NOS nowhere** | `api.cellosaurus.org`, HTTP 200, 2026-12-31 |
+| **Cell Model Passports** | **`SIDM01173`** (`sample SIDS00409`, `patient SIDP00352`) | ⚠ **`cancer_type` = "Rhabdomyosarcoma"**, tissue Soft Tissue, age at sampling 14, female | `api.cellmodelpassports.sanger.ac.uk`, HTTP 200, 2026-12-31 |
+
+**There is no identifier ambiguity to hide behind.** Cellosaurus's own cross-references list
+**`DepMap; ACH-000772`** and **`Cell_Model_Passport; SIDM01173`** — all three resources agree they are
+describing one line, and **two of the three call it rhabdomyosarcoma.** ⚠ **Cellosaurus carries NO
+"Problematic cell line" comment and NO misidentification flag** — this is not a contamination report, it
+is a straight **disease-label disagreement**.
+
+⚠ **And no paper was found on either side.** A PubMed query over `TE441T` / `TE 441.T` / `TE-441-T`
+combined with `CIC`, `DUX4` or `rhabdomyosarcoma` returned **ZERO hits**. **So neither label rests on a
+citable molecular re-call that this search can find** — both come from the resources themselves.
+**Searched: PubMed only.** **NOT searched: the seven PMIDs Cellosaurus's own `RX` lines carry** (20164919,
+22460905, 26589293, 27397505, 30894373, 31068700, 35839778), **ATCC `CRL-7767`'s own catalogue page, DSMZ,
+COSMIC-CLP, and the DepMap release notes that would say where the `CIC_DUX4` subtype feature came from.**
+⚠ **That is a resource boundary, not an absence** (ADR-0026). **One attempted call failed honestly and is
+recorded rather than worked around: the CMP `ncit_classifications/110` endpoint returns HTTP 404 — the
+NCIt code behind CMP's label was NOT OBTAINED and is not guessed.**
+
+### 2a.2 ⚠⚠ Why this is not a footnote — what it costs if DepMap is wrong
+
+**DepMap 24Q4 contains exactly THREE CIC-DUX4 models, and this file enumerated all three:**
+
+| Model | Line | Patient |
+|---|---|---|
+| `ACH-000772` | **`TE441T`** | **`PT-nDp3Xt`** |
+| `ACH-002795` | `NCCCDS1X1C1` | `PT-5JIQX7` |
+| `ACH-002796` | `NCCCDS1X3C1` | **`PT-5JIQX7` — the same patient** |
+
+> ⚠⚠ **`TE441T` IS THE ENTIRE SECOND PATIENT.** The repository's standing ADR-0033 figure for this branch
+> — **"3 lines, 2 patients"** — is **3 lines, 2 patients only because `TE441T` is counted as CIC-DUX4.**
+> **If that label is wrong, the CIC branch is 2 lines from ONE patient, and those two are derivatives of
+> each other.**
+
+**Every DepMap-derived CIC-branch number in this repository sits on that**, and ⚠ **the contested line is
+also the only one of the three that Cell Model Passports carries at all** — so it is the line behind
+`SIDM01173`'s `"crispr_ko_available": false`, the fact the project quotes for the CRISPR block.
+
+**What this does NOT do, stated plainly so the finding is not over-read:**
+
+- ⚠ **It does not establish that DepMap is wrong.** DepMap carries an explicit `ModelSubtypeFeatures`
+  value (`CIC_DUX4`), which is a deliberate annotation and not a default; a depositor may have
+  re-characterised a line that ATCC catalogued as rhabdomyosarcoma in 1982, and **CIC-rearranged sarcoma
+  was not a recognised entity when this line was banked** — which is a genuinely plausible route to two
+  honest labels. **Confidence DepMap's label is the wrong one: 0.35.** **Confidence the two labels
+  genuinely conflict and only one can be right: 0.95.**
+- ⚠ **It does not retract any existing number**, and under ADR-0030 a failed cross-check is **not by
+  itself grounds to retract an earlier figure**. Night 19's Sim 49 already reported ***POLE* at +2.64 with
+  `TE441T` and +2.60 without it** — a sensitivity analysis that, for that gene, shows the label barely
+  matters. ⭐ **That is the template: the fix is per-gene sensitivity, not deletion.**
+- ⚠ **It is a PROVENANCE finding, not a biological one** (ADR-0009), and it must never be ranked above a
+  real-data result.
+
+### 2a.3 `IB120`, the other half of the item — confirmed absent, and the absence is now three resources deep
+
+**Cellosaurus returns `numFound: 0` for `IB120`** (HTTP 200, 2026-12-31) — confirming night 20's finding
+rather than taking it on trust. Combined with the repository's standing records, `IB120` is **absent from
+Cellosaurus, absent from DepMap and absent from Cell Model Passport**, while **its shRNA data exists and
+is used** (GSE60740). ⚠ **ATCC and DSMZ were NOT queried for `IB120` — the two resources night 20 named
+and the item is therefore only PARTLY closed.** **Say "not in these three resources", never "not a real
+line."**
+
+### 2a.4 What should happen next, and what should not
+
+1. ⭐ **Cheapest and highest value: the per-gene sensitivity pass.** Every CIC-branch DepMap figure the
+   catalog quotes should carry a **with-and-without-`TE441T`** pair, the way Sim 49 did for *POLE*. **The
+   data is on disk and no fetch is needed.** ⚠ **It was NOT run tonight** — V1 and V3 were not lanes, the
+   figures belong to their rows, and an orchestrator recomputing another vector's headline numbers
+   unasked is the wrong order.
+2. **Read Cellosaurus's seven `RX` PMIDs and the ATCC `CRL-7767` page.** One of them may say where either
+   label came from. **Not done.**
+3. ⚠ **What should NOT happen: dropping `TE441T` from the branch.** It would take the branch to one
+   patient and make every contrast worse, which is the ADR-0034 failure mode in a new costume — making a
+   number look cleaner by shrinking what it rests on.
+
+---
+
 ## 3. The rest of the kept list — triaged, with who owns each item
 
 **Dispatch note, stated so it cannot be misread as a finding.** Two lanes ran tonight: **V4** (mandatory,
