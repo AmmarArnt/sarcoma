@@ -1,0 +1,4549 @@
+{
+ "downloadTime": "2026:12:31T00:18:27Z",
+ "downloadTimeStamp": 1798676307,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "hgFindMatches": "HGNC%3A44",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "transporter 2, ATP binding cassette subfamily B member"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32793192-32806516",
+     "hgFindMatches": "ENST00000374897.4_15",
+     "posName": "TAP2 (ENST00000374897.4_15)",
+     "highlight": null,
+     "canonical": true,
+     "description": "transporter 2, ATP binding cassette subfamily B member, transcript variant 1, A allele (from RefSeq NM_001290043.2)"
+    },
+    {
+     "position": "chr22:30855216-30868004",
+     "hgFindMatches": "ENST00000215812.9_7",
+     "posName": "SEC14L3 (ENST00000215812.9_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "SEC14 like lipid binding 3, transcript variant 1 (from RefSeq NM_174975.5)"
+    },
+    {
+     "position": "chr6:33267471-33281855",
+     "hgFindMatches": "ENST00000434618.7_10",
+     "posName": "TAPBP (ENST00000434618.7_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "TAP binding protein, transcript variant 1 (from RefSeq NM_003190.5)"
+    },
+    {
+     "position": "chr6:32812986-32821481",
+     "hgFindMatches": "ENST00000354258.5_10",
+     "posName": "TAP1 (ENST00000354258.5_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "transporter 1, ATP binding cassette subfamily B member, transcript variant 2 (from RefSeq NM_001292022.2)"
+    },
+    {
+     "position": "chr6:29910309-29913647",
+     "hgFindMatches": "ENST00000376809.10_12",
+     "posName": "HLA-A (ENST00000376809.10_12)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I, A, transcript variant 1 (A*03:01:01:01) (from RefSeq NM_002116.8)"
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "hgFindMatches": "ENST00000412585.7_10",
+     "posName": "HLA-B (ENST00000412585.7_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I, B (from RefSeq NM_005514.8)"
+    },
+    {
+     "position": "chr12:82746082-82752166",
+     "hgFindMatches": "ENST00000256151.8_8",
+     "posName": "CCDC59 (ENST00000256151.8_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "coiled-coil domain containing 59, transcript variant 1 (from RefSeq NM_014167.5)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789608-32806516",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4220531-4237287",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4025298-4038624",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043.2",
+     "posName": "NM_001290043.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4021715-4038624",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4130080-4143391",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043.2",
+     "posName": "NM_001290043.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4126504-4143391",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4250387-4263713",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043.2",
+     "posName": "NM_001290043.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4246804-4263713",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4074733-4087923",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544.3",
+     "posName": "NM_000544.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4071134-4087892",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4237721-4251044",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043.2",
+     "posName": "NM_001290043.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4234138-4251044",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4080359-4093549",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544.3",
+     "posName": "NM_000544.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4076761-4093518",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833.3",
+     "posName": "NM_018833.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043.2",
+     "posName": "NM_001290043.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4224129-4237318",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544.3",
+     "posName": "NM_000544.3",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806547",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_ssto_hap7:4220533-4237318",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4021717-4038655",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4126506-4143422",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_mann_hap4:4246806-4263744",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4071136-4087923",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4234140-4251075",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4076763-4093549",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_018833",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_018833) antigen peptide transporter 2 isoform 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4080359-4093549",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6:32793187-32806547",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6_cox_hap2:4237716-4251075",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6_dbb_hap3:4074733-4087923",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6_ssto_hap7:4224129-4237318",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6_qbl_hap6:4025293-4038655",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6_mcf_hap5:4130075-4143422",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6_mann_hap4:4250382-4263744",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_000544",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_000544) antigen peptide transporter 2 isoform 1"
+    },
+    {
+     "position": "chr6_mann_hap4:4250387-4263713",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    },
+    {
+     "position": "chr6_dbb_hap3:4074738-4087892",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    },
+    {
+     "position": "chr6_cox_hap2:4237721-4251044",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    },
+    {
+     "position": "chr6_mcf_hap5:4130080-4143391",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    },
+    {
+     "position": "chr6_apd_hap1:4080364-4093518",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    },
+    {
+     "position": "chr6_qbl_hap6:4025298-4038624",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    },
+    {
+     "position": "chr6_ssto_hap7:4224134-4237287",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001290043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290043) antigen peptide transporter 2 isoform 3"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32796710-32805818",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028816-4037924",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133598-4142696",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mann_hap4:4253905-4263013",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078089-4087197",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4241239-4250346",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4083715-4092823",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227485-4236593",
+     "hgFindMatches": "NM_001242747",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001242747) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227387-4236790",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028718-4038121",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133500-4142893",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mann_hap4:4253807-4263210",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4077991-4087394",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4241141-4250543",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4083617-4093020",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6:32796612-32806015",
+     "hgFindMatches": "NM_001279682",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001279682) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6:32796506-32806024",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4083652-4093029",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4241176-4250552",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133394-4142902",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mann_hap4:4253842-4263219",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078026-4087403",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227422-4236799",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028753-4038130",
+     "hgFindMatches": "NM_001206441",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206441) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227416-4236785",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028747-4038116",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133529-4142888",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_mann_hap4:4253836-4263205",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078020-4087389",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_cox_hap2:4241170-4250538",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_apd_hap1:4083646-4093015",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6:32796641-32806010",
+     "hgFindMatches": "NM_001281603",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001281603) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133493-4142890",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227380-4236785",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6:32796605-32806012",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028711-4038117",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_mann_hap4:4253800-4263206",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_dbb_hap3:4077984-4087391",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_cox_hap2:4241134-4250540",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_apd_hap1:4083610-4093017",
+     "hgFindMatches": "NM_001284495",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284495) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227121-4236799",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028753-4038130",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133244-4142897",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mann_hap4:4253842-4263219",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078026-4087403",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4241176-4250552",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4083652-4093024",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6:32796356-32806024",
+     "hgFindMatches": "NM_174222",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_174222) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6:32796761-32803553",
+     "hgFindMatches": "NM_001099357",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001099357) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078140-4084931",
+     "hgFindMatches": "NM_001099357",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001099357) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4241290-4248080",
+     "hgFindMatches": "NM_001099357",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001099357) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4084200-4090557",
+     "hgFindMatches": "NM_001099357",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001099357) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133649-4140430",
+     "hgFindMatches": "NM_001099357",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001099357) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133517-4142870",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078008-4087371",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_mann_hap4:4253880-4263187",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_apd_hap1:4083634-4092997",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6:32796629-32805992",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_cox_hap2:4241158-4250520",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227929-4236767",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028791-4038098",
+     "hgFindMatches": "NM_032056",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032056) antigen peptide transporter 2 precursor"
+    },
+    {
+     "position": "chr6_apd_hap1:4083634-4093015",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227928-4236785",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6:32796629-32806010",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4029259-4038116",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133517-4142888",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_mann_hap4:4254348-4263205",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078008-4087389",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4241158-4250538",
+     "hgFindMatches": "NM_011530",
+     "posName": "Tap2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_011530) antigen peptide transporter 2"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796313-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796287-32806525",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796282-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796277-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796262-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806579",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796360-32806521",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796313-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796287-32806543",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796287-32806525",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796282-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796277-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796262-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796313-32806543",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796287-32806525",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796282-32806530",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796277-32806547",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796262-32806561",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796313-32806543",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796287-32806525",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796282-32806530",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796277-32806547",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796262-32806561",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806179",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793195-32806459",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793211-32806499",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796382-32806516",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796479-32806499",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32800072-32800510",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32800072-32800510",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793187-32806547",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793187-32806547",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32800072-32800510",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793187-32806547",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793187-32806547",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32800072-32800510",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793187-32806547",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806516",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793187-32806547",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806516",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32800072-32800510",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "TAP2",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806547",
+     "hgFindMatches": "Tap2_76476",
+     "posName": "Tap2_76476",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32789610-32806547",
+     "hgFindMatches": "Tap2_37441",
+     "posName": "Tap2_37441",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "AF105151",
+     "hgFindMatches": "AF105151",
+     "posName": "AF105151",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF105151 - Homo sapiens Tap2 transporter isoform (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "AF176984",
+     "hgFindMatches": "AF176984",
+     "posName": "AF176984",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF176984 - Homo sapiens TAP2 protein (TAP2-G) mRNA, TAP2-G-*0104 allele, partial cds."
+    },
+    {
+     "position": "AY158086",
+     "hgFindMatches": "AY158086",
+     "posName": "AY158086",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY158086 - Homo sapiens SEC14p-like protein TAP2 mRNA, complete cds."
+    },
+    {
+     "position": "Z22935",
+     "hgFindMatches": "Z22935",
+     "posName": "Z22935",
+     "highlight": null,
+     "canonical": false,
+     "description": "Z22935 - H.sapiens TAP2B mRNA, complete CDS."
+    },
+    {
+     "position": "Z22936",
+     "hgFindMatches": "Z22936",
+     "posName": "Z22936",
+     "highlight": null,
+     "canonical": false,
+     "description": "Z22936 - H.sapiens TAP2E mRNA, complete CDS."
+    },
+    {
+     "position": "AB073779",
+     "hgFindMatches": "AB073779",
+     "posName": "AB073779",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB073779 - Homo sapiens TAP2 mRNA for ABC-transporter, complete cds."
+    },
+    {
+     "position": "AF078671",
+     "hgFindMatches": "AF078671",
+     "posName": "AF078671",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF078671 - Homo sapiens transporter 2 isoform (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "FM246456",
+     "hgFindMatches": "FM246456",
+     "posName": "FM246456",
+     "highlight": null,
+     "canonical": false,
+     "description": "FM246456 - Homo sapiens mRNA for truncated antigen peptide transporter 2, TAP2*0101 mutated allele."
+    },
+    {
+     "position": "L09191",
+     "hgFindMatches": "L09191",
+     "posName": "L09191",
+     "highlight": null,
+     "canonical": false,
+     "description": "L09191 - Human HLA class II antigen processing associated transporter (TAP2) mRNA, partial cds."
+    },
+    {
+     "position": "L10287",
+     "hgFindMatches": "L10287",
+     "posName": "L10287",
+     "highlight": null,
+     "canonical": false,
+     "description": "L10287 - Human HLA class II antigen processing associated transporter (TAP2) mRNA, partial cds."
+    },
+    {
+     "position": "U07844",
+     "hgFindMatches": "U07844",
+     "posName": "U07844",
+     "highlight": null,
+     "canonical": false,
+     "description": "U07844 - Human ABC transport protein (TAP2) mRNA, partial cds."
+    },
+    {
+     "position": "L09271",
+     "hgFindMatches": "L09271",
+     "posName": "L09271",
+     "highlight": null,
+     "canonical": false,
+     "description": "L09271 - Homo sapiens antigen processing protein (TAP2) mRNA fragment located in the HLA class II region."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "AF318024",
+     "hgFindMatches": "AF318024",
+     "posName": "AF318024",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF318024 - Bos taurus ABC transporter TAP2 mRNA, complete cds."
+    },
+    {
+     "position": "AF001155",
+     "hgFindMatches": "AF001155",
+     "posName": "AF001155",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF001155 - Mesocricetus auratus TAP2 (TAP2) mRNA, TAP2-BHK allele, partial cds."
+    },
+    {
+     "position": "AF001157",
+     "hgFindMatches": "AF001157",
+     "posName": "AF001157",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF001157 - Mesocricetus auratus TAP2 (TAP2) mRNA, TAP2-FF allele, partial cds."
+    },
+    {
+     "position": "U60087",
+     "hgFindMatches": "U60087",
+     "posName": "U60087",
+     "highlight": null,
+     "canonical": false,
+     "description": "U60087 - Mus musculus TAP2 (TAP2-d) mRNA, complete cds."
+    },
+    {
+     "position": "U60088",
+     "hgFindMatches": "U60088",
+     "posName": "U60088",
+     "highlight": null,
+     "canonical": false,
+     "description": "U60088 - Mus musculus TAP2 (TAP2-g7) mRNA, complete cds."
+    },
+    {
+     "position": "U60089",
+     "hgFindMatches": "U60089",
+     "posName": "U60089",
+     "highlight": null,
+     "canonical": false,
+     "description": "U60089 - Mus musculus TAP2 (TAP2-f) mRNA, complete cds."
+    },
+    {
+     "position": "U60090",
+     "hgFindMatches": "U60090",
+     "posName": "U60090",
+     "highlight": null,
+     "canonical": false,
+     "description": "U60090 - Mus musculus TAP2 (TAP2-k) mRNA, complete cds."
+    },
+    {
+     "position": "U60091",
+     "hgFindMatches": "U60091",
+     "posName": "U60091",
+     "highlight": null,
+     "canonical": false,
+     "description": "U60091 - Mus musculus castaneus TAP2 (TAP2-cas) mRNA, complete cds."
+    },
+    {
+     "position": "U60092",
+     "hgFindMatches": "U60092",
+     "posName": "U60092",
+     "highlight": null,
+     "canonical": false,
+     "description": "U60092 - Mus musculus castaneus TAP2 (TAP2-sw) mRNA, complete cds."
+    },
+    {
+     "position": "X75305",
+     "hgFindMatches": "X75305",
+     "posName": "X75305",
+     "highlight": null,
+     "canonical": false,
+     "description": "X75305 - R.norvegicus (PVG-RT1L, Lew) TAP2L mRNA."
+    },
+    {
+     "position": "X75306",
+     "hgFindMatches": "X75306",
+     "posName": "X75306",
+     "highlight": null,
+     "canonical": false,
+     "description": "X75306 - R.norvegicus (PVG-R1) TAP2C mRNA."
+    },
+    {
+     "position": "X75307",
+     "hgFindMatches": "X75307",
+     "posName": "X75307",
+     "highlight": null,
+     "canonical": false,
+     "description": "X75307 - R.norvegicus (PVG-R8) TAP2U mRNA."
+    },
+    {
+     "position": "AF032394",
+     "hgFindMatches": "AF032394",
+     "posName": "AF032394",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF032394 - Danio rerio TAP2 mRNA, partial cds."
+    },
+    {
+     "position": "BC091140",
+     "hgFindMatches": "BC091140",
+     "posName": "BC091140",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC091140 - Rattus norvegicus transporter 2, ATP-binding cassette, sub-family B (MDR/TAP), mRNA (cDNA clone MGC:108646 IMAGE:7381526), complete cds."
+    },
+    {
+     "position": "AF363580",
+     "hgFindMatches": "AF363580",
+     "posName": "AF363580",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF363580 - Ginglymostoma cirratum transporter associated with antigen processing TAP2 mRNA, partial cds."
+    },
+    {
+     "position": "JN656400",
+     "hgFindMatches": "JN656400",
+     "posName": "JN656400",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656400 - Canis lupus familiaris transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-004A allele, complete cds, alternatively spliced."
+    },
+    {
+     "position": "JN656401",
+     "hgFindMatches": "JN656401",
+     "posName": "JN656401",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656401 - Canis lupus familiaris transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-001B allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "JN656402",
+     "hgFindMatches": "JN656402",
+     "posName": "JN656402",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656402 - Canis lupus familiaris transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-002 allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "JN656403",
+     "hgFindMatches": "JN656403",
+     "posName": "JN656403",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656403 - Canis lupus familiaris transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-003 allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "JN656404",
+     "hgFindMatches": "JN656404",
+     "posName": "JN656404",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656404 - Canis lupus familiaris transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-004B allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "JN656405",
+     "hgFindMatches": "JN656405",
+     "posName": "JN656405",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656405 - Canis lupus familiaris transporter associated with antigen presentation 2 splice variant 1a (TAP2) mRNA, TAP2-001A allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "JN656406",
+     "hgFindMatches": "JN656406",
+     "posName": "JN656406",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656406 - Canis lupus familiaris transporter associated with antigen presentation 2 splice variant 1B (TAP2) mRNA, TAP2-007 allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "JN656407",
+     "hgFindMatches": "JN656407",
+     "posName": "JN656407",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656407 - Canis lupus familiaris transporter associated with antigen presentation 2 splice variant 2 (TAP2) mRNA, TAP2-004A allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "JN656408",
+     "hgFindMatches": "JN656408",
+     "posName": "JN656408",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN656408 - Canis lupus familiaris transporter associated with antigen presentation 2 splice variant 3 (TAP2) mRNA, TAP2-005 allele, partial cds, alternatively spliced."
+    },
+    {
+     "position": "L49032",
+     "hgFindMatches": "L49032",
+     "posName": "L49032",
+     "highlight": null,
+     "canonical": false,
+     "description": "L49032 - Gorilla gorilla ABC-transporter (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "L49033",
+     "hgFindMatches": "L49033",
+     "posName": "L49033",
+     "highlight": null,
+     "canonical": false,
+     "description": "L49033 - Gorilla gorilla ABC-transporter (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "L49034",
+     "hgFindMatches": "L49034",
+     "posName": "L49034",
+     "highlight": null,
+     "canonical": false,
+     "description": "L49034 - Gorilla gorilla ABC-transporter (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "L49035",
+     "hgFindMatches": "L49035",
+     "posName": "L49035",
+     "highlight": null,
+     "canonical": false,
+     "description": "L49035 - Gorilla gorilla ABC-transporter (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "AY889656",
+     "hgFindMatches": "AY889656",
+     "posName": "AY889656",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY889656 - Synthetic construct Homo sapiens clone FLH014036.01X transporter 2 (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "AY892113",
+     "hgFindMatches": "AY892113",
+     "posName": "AY892113",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY892113 - Synthetic construct Homo sapiens clone FLH014033.01L transporter 2 ATP-binding cassette sub-family B (TAP2) mRNA, partial cds."
+    },
+    {
+     "position": "JU323546",
+     "hgFindMatches": "JU323546",
+     "posName": "JU323546",
+     "highlight": null,
+     "canonical": false,
+     "description": "JU323546 - TSA: Macaca mulatta Mamu_540535 mRNA sequence."
+    },
+    {
+     "position": "JU325810",
+     "hgFindMatches": "JU325810",
+     "posName": "JU325810",
+     "highlight": null,
+     "canonical": false,
+     "description": "JU325810 - TSA: Macaca mulatta Mamu_517721 mRNA sequence."
+    },
+    {
+     "position": "JV048066",
+     "hgFindMatches": "JV048066",
+     "posName": "JV048066",
+     "highlight": null,
+     "canonical": false,
+     "description": "JV048066 - TSA: Macaca mulatta Mamu_428495 mRNA sequence."
+    },
+    {
+     "position": "JV048067",
+     "hgFindMatches": "JV048067",
+     "posName": "JV048067",
+     "highlight": null,
+     "canonical": false,
+     "description": "JV048067 - TSA: Macaca mulatta Mamu_428496 mRNA sequence."
+    },
+    {
+     "position": "AB033382",
+     "hgFindMatches": "AB033382",
+     "posName": "AB033382",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB033382 - Oryzias latipes TAP2 mRNA, partial cds."
+    },
+    {
+     "position": "AF108385",
+     "hgFindMatches": "AF108385",
+     "posName": "AF108385",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF108385 - Heterodontus francisci transporter associated with antigen processing 2 (TAP2) mRNA, complete cds."
+    },
+    {
+     "position": "AJ843262",
+     "hgFindMatches": "AJ843262",
+     "posName": "AJ843262",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ843262 - Gallus gallus partial mRNA for transporter associated with antigen processing 2 (TAP2 gene)."
+    },
+    {
+     "position": "AY294420",
+     "hgFindMatches": "AY294420",
+     "posName": "AY294420",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY294420 - Anas platyrhynchos transporter associated with antigen processing 2 (TAP2) mRNA, TAP2A allele, partial cds."
+    },
+    {
+     "position": "JF794484",
+     "hgFindMatches": "JF794484",
+     "posName": "JF794484",
+     "highlight": null,
+     "canonical": false,
+     "description": "JF794484 - Gallus gallus transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-B2 allele, complete cds."
+    },
+    {
+     "position": "JF794485",
+     "hgFindMatches": "JF794485",
+     "posName": "JF794485",
+     "highlight": null,
+     "canonical": false,
+     "description": "JF794485 - Gallus gallus transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-B4 allele, complete cds."
+    },
+    {
+     "position": "JF794486",
+     "hgFindMatches": "JF794486",
+     "posName": "JF794486",
+     "highlight": null,
+     "canonical": false,
+     "description": "JF794486 - Gallus gallus transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-B12 allele, complete cds."
+    },
+    {
+     "position": "JF794487",
+     "hgFindMatches": "JF794487",
+     "posName": "JF794487",
+     "highlight": null,
+     "canonical": false,
+     "description": "JF794487 - Gallus gallus transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-B14 allele, complete cds."
+    },
+    {
+     "position": "JF794488",
+     "hgFindMatches": "JF794488",
+     "posName": "JF794488",
+     "highlight": null,
+     "canonical": false,
+     "description": "JF794488 - Gallus gallus transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-B15 allele, complete cds."
+    },
+    {
+     "position": "JF794489",
+     "hgFindMatches": "JF794489",
+     "posName": "JF794489",
+     "highlight": null,
+     "canonical": false,
+     "description": "JF794489 - Gallus gallus transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-B19 allele, complete cds."
+    },
+    {
+     "position": "JF794490",
+     "hgFindMatches": "JF794490",
+     "posName": "JF794490",
+     "highlight": null,
+     "canonical": false,
+     "description": "JF794490 - Gallus gallus transporter associated with antigen presentation 2 (TAP2) mRNA, TAP2-B21 allele, complete cds."
+    },
+    {
+     "position": "BC005578",
+     "hgFindMatches": "BC005578",
+     "posName": "BC005578",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC005578 - Mus musculus transporter 2, ATP-binding cassette, sub-family B (MDR/TAP), mRNA (cDNA clone MGC:11732 IMAGE:3968225), complete cds."
+    },
+    {
+     "position": "BC051257",
+     "hgFindMatches": "BC051257",
+     "posName": "BC051257",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC051257 - Mus musculus transporter 2, ATP-binding cassette, sub-family B (MDR/TAP), mRNA (cDNA clone MGC:58908 IMAGE:6530488), complete cds."
+    },
+    {
+     "position": "CT010387",
+     "hgFindMatches": "CT010387",
+     "posName": "CT010387",
+     "highlight": null,
+     "canonical": false,
+     "description": "CT010387 - Mus musculus full open reading frame cDNA clone RZPDo836E0653D for gene Tap2, Transporter 2, ATP-binding cassette, sub-family B (MDR/TAP); complete cds, incl. stopcodon."
+    },
+    {
+     "position": "KC222902",
+     "hgFindMatches": "KC222902",
+     "posName": "KC222902",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222902 - Rattus norvegicus strain DA transporter 1 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222903",
+     "hgFindMatches": "KC222903",
+     "posName": "KC222903",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222903 - Rattus norvegicus strain DA.1F transporter 1 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222904",
+     "hgFindMatches": "KC222904",
+     "posName": "KC222904",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222904 - Rattus norvegicus strain DA.1I transporter 1 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222905",
+     "hgFindMatches": "KC222905",
+     "posName": "KC222905",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222905 - Rattus norvegicus strain DA.1H transporter 1 ATP-binding cassette sub-family B (Tap2) mRNA, partial cds."
+    },
+    {
+     "position": "KC222906",
+     "hgFindMatches": "KC222906",
+     "posName": "KC222906",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222906 - Rattus norvegicus strain DA.1U transporter 1 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222907",
+     "hgFindMatches": "KC222907",
+     "posName": "KC222907",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222907 - Rattus norvegicus strain DA transporter 2 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222908",
+     "hgFindMatches": "KC222908",
+     "posName": "KC222908",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222908 - Rattus norvegicus strain DA.1F transporter 2 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222909",
+     "hgFindMatches": "KC222909",
+     "posName": "KC222909",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222909 - Rattus norvegicus strain DA.1I transporter 2 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222910",
+     "hgFindMatches": "KC222910",
+     "posName": "KC222910",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222910 - Rattus norvegicus strain DA.1H transporter 2 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KC222911",
+     "hgFindMatches": "KC222911",
+     "posName": "KC222911",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222911 - Rattus norvegicus strain DA.1U transporter 2 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    },
+    {
+     "position": "KJ650229",
+     "hgFindMatches": "KJ650229",
+     "posName": "KJ650229",
+     "highlight": null,
+     "canonical": false,
+     "description": "KJ650229 - Mus musculus strain I/StSnEgYCit transporter 2 ATP-binding cassette sub-family B (Tap2) mRNA, complete cds."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr12:95867296-95908118",
+     "hgFindMatches": "ENST00000535095",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000535095)"
+    },
+    {
+     "position": "chr12:95867727-95909615",
+     "hgFindMatches": "ENST00000323666",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000323666)"
+    },
+    {
+     "position": "chr12:95867857-95908075",
+     "hgFindMatches": "ENST00000546753",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000546753)"
+    },
+    {
+     "position": "chr12:95867926-95908118",
+     "hgFindMatches": "ENST00000261220",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000261220)"
+    },
+    {
+     "position": "chr12:95867928-95888750",
+     "hgFindMatches": "ENST00000553151",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000553151)"
+    },
+    {
+     "position": "chr12:95867928-95879730",
+     "hgFindMatches": "ENST00000549502",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000549502)"
+    },
+    {
+     "position": "chr12:95867931-95908105",
+     "hgFindMatches": "ENST00000550777",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000550777)"
+    },
+    {
+     "position": "chr12:95867938-95908102",
+     "hgFindMatches": "ENST00000551840",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000551840)"
+    },
+    {
+     "position": "chr12:95869847-95877270",
+     "hgFindMatches": "ENST00000549136",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000549136)"
+    },
+    {
+     "position": "chr12:95878570-95888925",
+     "hgFindMatches": "ENST00000549808",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000549808)"
+    },
+    {
+     "position": "chr12:95879585-95887890",
+     "hgFindMatches": "ENST00000546478",
+     "posName": "METAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000546478)"
+    },
+    {
+     "position": "chr13:22104829-22105462",
+     "hgFindMatches": "ENST00000430308",
+     "posName": "FNTAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000430308)"
+    },
+    {
+     "position": "chr17:39202793-39203568",
+     "hgFindMatches": "ENST00000391419",
+     "posName": "KRTAP2-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000391419)"
+    },
+    {
+     "position": "chr17:39203043-39203519",
+     "hgFindMatches": "ENST00000542137",
+     "posName": "KRTAP2-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000542137)"
+    },
+    {
+     "position": "chr17:39210750-39211482",
+     "hgFindMatches": "ENST00000398477",
+     "posName": "KRTAP2-2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000398477)"
+    },
+    {
+     "position": "chr17:39211002-39211463",
+     "hgFindMatches": "ENST00000542910",
+     "posName": "KRTAP2-2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000542910)"
+    },
+    {
+     "position": "chr17:39215495-39216344",
+     "hgFindMatches": "ENST00000391418",
+     "posName": "KRTAP2-3",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000391418)"
+    },
+    {
+     "position": "chr17:39221369-39222131",
+     "hgFindMatches": "ENST00000394015",
+     "posName": "KRTAP2-4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000394015)"
+    },
+    {
+     "position": "chr17:39228198-39228593",
+     "hgFindMatches": "ENST00000446109",
+     "posName": "KRTAP2-5P",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000446109)"
+    },
+    {
+     "position": "chr17:39458078-39459103",
+     "hgFindMatches": "ENST00000391353",
+     "posName": "KRTAP29-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000391353)"
+    },
+    {
+     "position": "chr19:4324040-4338874",
+     "hgFindMatches": "ENST00000594605",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000594605)"
+    },
+    {
+     "position": "chr19:4324040-4338818",
+     "hgFindMatches": "ENST00000600324",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000600324)"
+    },
+    {
+     "position": "chr19:4324040-4328770",
+     "hgFindMatches": "ENST00000598443",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000598443)"
+    },
+    {
+     "position": "chr19:4324040-4326949",
+     "hgFindMatches": "ENST00000601956",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000601956)"
+    },
+    {
+     "position": "chr19:4324041-4342783",
+     "hgFindMatches": "ENST00000599736",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000599736)"
+    },
+    {
+     "position": "chr19:4324607-4328223",
+     "hgFindMatches": "ENST00000597593",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000597593)"
+    },
+    {
+     "position": "chr19:4324814-4327367",
+     "hgFindMatches": "ENST00000596242",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000596242)"
+    },
+    {
+     "position": "chr19:4324876-4327381",
+     "hgFindMatches": "ENST00000602007",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000602007)"
+    },
+    {
+     "position": "chr19:4325415-4328990",
+     "hgFindMatches": "ENST00000601179",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000601179)"
+    },
+    {
+     "position": "chr19:4325456-4338806",
+     "hgFindMatches": "ENST00000601482",
+     "posName": "STAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000601482)"
+    },
+    {
+     "position": "chr21:31653629-31655276",
+     "hgFindMatches": "ENST00000340345",
+     "posName": "KRTAP24-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000340345)"
+    },
+    {
+     "position": "chr21:31661463-31661832",
+     "hgFindMatches": "ENST00000416044",
+     "posName": "KRTAP25-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000416044)"
+    },
+    {
+     "position": "chr21:31691452-31692607",
+     "hgFindMatches": "ENST00000360542",
+     "posName": "KRTAP26-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000360542)"
+    },
+    {
+     "position": "chr21:31709331-31710012",
+     "hgFindMatches": "ENST00000382835",
+     "posName": "KRTAP27-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000382835)"
+    },
+    {
+     "position": "chr21:31720717-31720924",
+     "hgFindMatches": "ENST00000334160",
+     "posName": "KRTAP23-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000334160)"
+    },
+    {
+     "position": "chr21:31962424-31962716",
+     "hgFindMatches": "ENST00000382830",
+     "posName": "KRTAP22-2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000382830)"
+    },
+    {
+     "position": "chr21:31973414-31973612",
+     "hgFindMatches": "ENST00000334680",
+     "posName": "KRTAP22-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000334680)"
+    },
+    {
+     "position": "chr21:31988750-31989003",
+     "hgFindMatches": "ENST00000334664",
+     "posName": "KRTAP20-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000334664)"
+    },
+    {
+     "position": "chr21:31992946-31993169",
+     "hgFindMatches": "ENST00000382828",
+     "posName": "KRTAP20-4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000382828)"
+    },
+    {
+     "position": "chr21:32007555-32007938",
+     "hgFindMatches": "ENST00000330798",
+     "posName": "KRTAP20-2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000330798)"
+    },
+    {
+     "position": "chr21:32015183-32015455",
+     "hgFindMatches": "ENST00000382826",
+     "posName": "KRTAP20-3",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000382826)"
+    },
+    {
+     "position": "chr21:32090843-32091095",
+     "hgFindMatches": "ENST00000444335",
+     "posName": "KRTAP21-3",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000444335)"
+    },
+    {
+     "position": "chr21:32114098-32114913",
+     "hgFindMatches": "ENST00000454921",
+     "posName": "KRTAP21-4P",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000454921)"
+    },
+    {
+     "position": "chr21:32119112-32119551",
+     "hgFindMatches": "ENST00000333892",
+     "posName": "KRTAP21-2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000333892)"
+    },
+    {
+     "position": "chr21:32127439-32127746",
+     "hgFindMatches": "ENST00000335093",
+     "posName": "KRTAP21-1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000335093)"
+    },
+    {
+     "position": "chr6:32781544-32806599",
+     "hgFindMatches": "ENST00000452392",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000452392)"
+    },
+    {
+     "position": "chr6:32789610-32806504",
+     "hgFindMatches": "ENST00000374899",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000374899)"
+    },
+    {
+     "position": "chr6:32793192-32806557",
+     "hgFindMatches": "ENST00000374897",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000374897)"
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "hgFindMatches": "ENST00000464100",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000464100)"
+    },
+    {
+     "position": "chr6:32800072-32800510",
+     "hgFindMatches": "ENST00000485701",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000485701)"
+    },
+    {
+     "position": "chr6_apd_hap1:4076763-4093506",
+     "hgFindMatches": "ENST00000439425",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000439425)"
+    },
+    {
+     "position": "chr6_apd_hap1:4080370-4093559",
+     "hgFindMatches": "ENST00000455842",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000455842)"
+    },
+    {
+     "position": "chr6_apd_hap1:4083726-4085509",
+     "hgFindMatches": "ENST00000495854",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000495854)"
+    },
+    {
+     "position": "chr6_apd_hap1:4087077-4087515",
+     "hgFindMatches": "ENST00000490587",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000490587)"
+    },
+    {
+     "position": "chr6_cox_hap2:4234140-4251032",
+     "hgFindMatches": "ENST00000414145",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000414145)"
+    },
+    {
+     "position": "chr6_cox_hap2:4237721-4251085",
+     "hgFindMatches": "ENST00000443713",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000443713)"
+    },
+    {
+     "position": "chr6_cox_hap2:4241250-4243033",
+     "hgFindMatches": "ENST00000485043",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000485043)"
+    },
+    {
+     "position": "chr6_cox_hap2:4244601-4245039",
+     "hgFindMatches": "ENST00000463174",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000463174)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4071136-4087880",
+     "hgFindMatches": "ENST00000451907",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000451907)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4074744-4087933",
+     "hgFindMatches": "ENST00000452371",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000452371)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4078100-4079883",
+     "hgFindMatches": "ENST00000462883",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000462883)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4081451-4081889",
+     "hgFindMatches": "ENST00000468636",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000468636)"
+    },
+    {
+     "position": "chr6_mann_hap4:4246806-4263701",
+     "hgFindMatches": "ENST00000383119",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000383119)"
+    },
+    {
+     "position": "chr6_mann_hap4:4250387-4263754",
+     "hgFindMatches": "ENST00000383118",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000383118)"
+    },
+    {
+     "position": "chr6_mann_hap4:4253916-4255699",
+     "hgFindMatches": "ENST00000495722",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000495722)"
+    },
+    {
+     "position": "chr6_mann_hap4:4257267-4257705",
+     "hgFindMatches": "ENST00000474736",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000474736)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4126506-4143379",
+     "hgFindMatches": "ENST00000445986",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000445986)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4130080-4143432",
+     "hgFindMatches": "ENST00000419142",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000419142)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4133609-4135392",
+     "hgFindMatches": "ENST00000481574",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000481574)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4136960-4137398",
+     "hgFindMatches": "ENST00000460458",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000460458)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4021717-4038612",
+     "hgFindMatches": "ENST00000383240",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000383240)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4025298-4038665",
+     "hgFindMatches": "ENST00000383239",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000383239)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4028827-4030610",
+     "hgFindMatches": "ENST00000485516",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000485516)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4032178-4032616",
+     "hgFindMatches": "ENST00000469427",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000469427)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4220533-4237275",
+     "hgFindMatches": "ENST00000426977",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000426977)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4224134-4237328",
+     "hgFindMatches": "ENST00000457634",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000457634)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4227496-4229279",
+     "hgFindMatches": "ENST00000486525",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000486525)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4230847-4231285",
+     "hgFindMatches": "ENST00000490573",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000490573)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32789610-32806504",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076089",
+     "posName": "OTTHUMT00000076089",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4250387-4263754",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311510",
+     "posName": "OTTHUMT00000311510",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4253916-4255699",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311512",
+     "posName": "OTTHUMT00000311512",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4257267-4257705",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311513",
+     "posName": "OTTHUMT00000311513",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4126506-4143379",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312523",
+     "posName": "OTTHUMT00000312523",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4130080-4143432",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312522",
+     "posName": "OTTHUMT00000312522",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4133609-4135392",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312524",
+     "posName": "OTTHUMT00000312524",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4136960-4137398",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312525",
+     "posName": "OTTHUMT00000312525",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4021717-4038612",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000035322",
+     "posName": "OTTHUMT00000035322",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4025298-4038665",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000035321",
+     "posName": "OTTHUMT00000035321",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4028827-4030610",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314531",
+     "posName": "OTTHUMT00000314531",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4032178-4032616",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314530",
+     "posName": "OTTHUMT00000314530",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4220533-4237275",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000099558",
+     "posName": "OTTHUMT00000099558",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4224134-4237328",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000099528",
+     "posName": "OTTHUMT00000099528",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4227496-4229279",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315653",
+     "posName": "OTTHUMT00000315653",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4246806-4263701",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311511",
+     "posName": "OTTHUMT00000311511",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4081451-4081889",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310472",
+     "posName": "OTTHUMT00000310472",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32793192-32806557",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076088",
+     "posName": "OTTHUMT00000076088",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32796721-32798504",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076090",
+     "posName": "OTTHUMT00000076090",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32800072-32800510",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276176",
+     "posName": "OTTHUMT00000276176",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4076763-4093506",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309527",
+     "posName": "OTTHUMT00000309527",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4080370-4093559",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309526",
+     "posName": "OTTHUMT00000309526",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4083726-4085509",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309528",
+     "posName": "OTTHUMT00000309528",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4087077-4087515",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309529",
+     "posName": "OTTHUMT00000309529",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4234140-4251032",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076716",
+     "posName": "OTTHUMT00000076716",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4237721-4251085",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076715",
+     "posName": "OTTHUMT00000076715",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4241250-4243033",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315173",
+     "posName": "OTTHUMT00000315173",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4244601-4245039",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315172",
+     "posName": "OTTHUMT00000315172",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4071136-4087880",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310470",
+     "posName": "OTTHUMT00000310470",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4074744-4087933",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310469",
+     "posName": "OTTHUMT00000310469",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4078100-4079883",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310471",
+     "posName": "OTTHUMT00000310471",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4230847-4231285",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315652",
+     "posName": "OTTHUMT00000315652",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32793192-32806557",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000374897",
+     "posName": "ENST00000374897",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32789610-32806504",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000374899",
+     "posName": "ENST00000374899",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32781544-32806599",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000452392",
+     "posName": "ENST00000452392",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32781544-32806599",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000250264",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32789610-32806504",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000204267",
+     "posName": "TAP2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

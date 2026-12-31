@@ -1,0 +1,51 @@
+{
+ "downloadTime": "2026:12:31T00:19:23Z",
+ "downloadTimeStamp": 1798676363,
+ "genome": "hg19",
+ "dataTime": "2024-09-18T08:29:03",
+ "dataTimeStamp": 1726673343,
+ "trackType": "genePred",
+ "track": "ncbiRefSeqCurated",
+ "start": 29170581,
+ "end": 29228201,
+ "chrom": "chr8",
+ "ncbiRefSeqCurated": [
+  {
+   "bin": 807,
+   "name": "NM_057158.4",
+   "chrom": "chr8",
+   "strand": "-",
+   "txStart": 29190580,
+   "txEnd": 29206322,
+   "cdsStart": 29194542,
+   "cdsEnd": 29203046,
+   "exonCount": 5,
+   "exonStarts": "29190580,29195798,29197614,29202886,29205307,",
+   "exonEnds": "29194928,29196018,29197760,29203591,29206322,",
+   "score": 0,
+   "name2": "DUSP4",
+   "cdsStartStat": "cmpl",
+   "cdsEndStat": "cmpl",
+   "exonFrames": "1,0,1,0,-1,"
+  },
+  {
+   "bin": 807,
+   "name": "NM_001394.7",
+   "chrom": "chr8",
+   "strand": "-",
+   "txStart": 29190580,
+   "txEnd": 29208201,
+   "cdsStart": 29194542,
+   "cdsEnd": 29207795,
+   "exonCount": 4,
+   "exonStarts": "29190580,29195798,29197614,29207362,",
+   "exonEnds": "29194928,29196018,29197760,29208201,",
+   "score": 0,
+   "name2": "DUSP4",
+   "cdsStartStat": "cmpl",
+   "cdsEndStat": "cmpl",
+   "exonFrames": "1,0,1,0,"
+  }
+ ],
+ "itemsReturned": 2
+}

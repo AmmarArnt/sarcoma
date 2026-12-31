@@ -1,0 +1,3733 @@
+{
+ "downloadTime": "2026:12:31T00:18:36Z",
+ "downloadTimeStamp": 1798676316,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "hgFindMatches": "HGNC%3A9546",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "proteasome 20S subunit beta 9"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32821969-32827628",
+     "hgFindMatches": "ENST00000374859.3_4",
+     "posName": "PSMB9 (ENST00000374859.3_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "proteasome 20S subunit beta 9 (from RefSeq NM_002800.5)"
+    },
+    {
+     "position": "chr14:23511421-23513269",
+     "hgFindMatches": "ENST00000408907.5_5",
+     "posName": "PSMB11 (ENST00000408907.5_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "proteasome subunit beta 11 (from RefSeq NM_001099780.2)"
+    },
+    {
+     "position": "chr6:29523292-29527509",
+     "hgFindMatches": "ENST00000377050.5_8",
+     "posName": "UBD (ENST00000377050.5_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "ubiquitin D (from RefSeq NM_006398.4)"
+    },
+    {
+     "position": "chr13:29233267-29253096",
+     "hgFindMatches": "ENST00000380842.5_7",
+     "posName": "POMP (ENST00000380842.5_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "proteasome maturation protein (from RefSeq NM_015932.6)"
+    },
+    {
+     "position": "chr12:66741211-67072856",
+     "hgFindMatches": "ENST00000359742.9_14",
+     "posName": "GRIP1 (ENST00000359742.9_14)",
+     "highlight": null,
+     "canonical": true,
+     "description": "May play a role as a localized scaffold for the assembly of a  multiprotein signaling complex and as mediator of the trafficking of  its binding partners at specific subcellular location in neurons  (PubMed:10197531). Through complex formation with NSG1, GRIA2 and STX12  controls the intracellular fate of AMPAR and the endosomal sorting of  the GRIA2 subunit toward recycling and membrane targeting (By  similarity). (from UniProt Q9Y3R0)"
+    },
+    {
+     "position": "chr11:612555-615950",
+     "hgFindMatches": "ENST00000525445.6_12",
+     "posName": "IRF7 (ENST00000525445.6_12)",
+     "highlight": null,
+     "canonical": true,
+     "description": "interferon regulatory factor 7, transcript variant a (from RefSeq NM_001572.5)"
+    },
+    {
+     "position": "chrX:153706114-153707620",
+     "hgFindMatches": "ENST00000357360.5_7",
+     "posName": "LAGE3 (ENST00000357360.5_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "L antigen family member 3 (from RefSeq NM_006014.5)"
+    },
+    {
+     "position": "chr8:71022017-71316043",
+     "hgFindMatches": "ENST00000452400.7_7",
+     "posName": "NCOA2 (ENST00000452400.7_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "nuclear receptor coactivator 2, transcript variant 2 (from RefSeq NM_006540.4)"
+    },
+    {
+     "position": "chr20:46130631-46285616",
+     "hgFindMatches": "ENST00000371998.8_9",
+     "posName": "NCOA3 (ENST00000371998.8_9)",
+     "highlight": null,
+     "canonical": true,
+     "description": "nuclear receptor coactivator 3, transcript variant 1 (from RefSeq NM_181659.3)"
+    },
+    {
+     "position": "chr2:24714123-24993571",
+     "hgFindMatches": "ENST00000348332.8_4",
+     "posName": "NCOA1 (ENST00000348332.8_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "nuclear receptor coactivator 1, transcript variant 1 (from RefSeq NM_003743.5)"
+    },
+    {
+     "position": "chr9:127115744-127177721",
+     "hgFindMatches": "ENST00000259457.8_9",
+     "posName": "PSMB7 (ENST00000259457.8_9)",
+     "highlight": null,
+     "canonical": true,
+     "description": "proteasome 20S subunit beta 7 (from RefSeq NM_002799.4)"
+    },
+    {
+     "position": "chr4:101107027-101111625",
+     "hgFindMatches": "ENST00000273990.6_8",
+     "posName": "DDIT4L (ENST00000273990.6_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "DNA damage inducible transcript 4 like (from RefSeq NM_145244.4)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4108973-4114629",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4266497-4272158",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4103347-4109006",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4279165-4284825",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4158846-4164502",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4054076-4059736",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4252742-4258398",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800.5",
+     "posName": "NM_002800.5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6_qbl_hap6:4054076-4059736",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158846-4164502",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    },
+    {
+     "position": "chr6_mann_hap4:4279165-4284825",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103347-4109006",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    },
+    {
+     "position": "chr6_cox_hap2:4266497-4272158",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    },
+    {
+     "position": "chr6_apd_hap1:4108973-4114629",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252742-4258398",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_002800",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_002800) proteasome subunit beta type-9 precursor"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6_cox_hap2:4266515-4271846",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4108991-4114322",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103365-4108696",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4279183-4284515",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158864-4164195",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054094-4059426",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252760-4258091",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32821987-32827318",
+     "hgFindMatches": "NM_001283167",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001283167) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4254688-4257036",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4058371",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4268443-4270791",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4283460",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4107641",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4113267",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32826263",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4163140",
+     "hgFindMatches": "NM_001003660",
+     "posName": "psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001003660) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252717-4258348",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054051-4059700",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158821-4164465",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6_mann_hap4:4279140-4284789",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103322-4108970",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6_cox_hap2:4266472-4272122",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6_apd_hap1:4108948-4114592",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6:32821944-32827592",
+     "hgFindMatches": "NM_001194864",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001194864) proteasome subunit beta type-9 isoform 2"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054027-4059467",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158797-4164236",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4265568-4271887",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4108924-4114363",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32821920-32827359",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4251813-4258132",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4279107-4284556",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103298-4108737",
+     "hgFindMatches": "NM_001037961",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001037961) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4254688-4258090",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054083-4059519",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164293",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4279172-4284608",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103383-4108794",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4268443-4271845",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4109005-4114420",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32822043-32827416",
+     "hgFindMatches": "NM_001048086",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001048086) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4279176-4284511",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4266508-4271880",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4108984-4114363",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103358-4108737",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252753-4258125",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054087-4059422",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158857-4164229",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32821980-32827352",
+     "hgFindMatches": "NM_001034388",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001034388) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4279184-4284507",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103368-4108687",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4266518-4271838",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4108994-4114313",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32827310",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252763-4258083",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054095-4059418",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164186",
+     "hgFindMatches": "NM_012708",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_012708) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32822001-32827352",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252774-4258125",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054095-4059441",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158878-4164210",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4279184-4284530",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103368-4108711",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4266529-4271880",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4108994-4114337",
+     "hgFindMatches": "NM_013585",
+     "posName": "Psmb9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_013585) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32821936-32827592",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252709-4258348",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_apd_hap1:4108940-4114592",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158813-4164465",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054043-4059700",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_mann_hap4:4279132-4284789",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103314-4108970",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_cox_hap2:4266464-4272122",
+     "hgFindMatches": "NM_001376986",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001376986) proteasome subunit beta type-9 isoform 1"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164186",
+     "hgFindMatches": "NM_001123702",
+     "posName": "psmb9-a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123702) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4284506",
+     "hgFindMatches": "NM_001123702",
+     "posName": "psmb9-a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123702) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4108687",
+     "hgFindMatches": "NM_001123702",
+     "posName": "psmb9-a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123702) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4114313",
+     "hgFindMatches": "NM_001123702",
+     "posName": "psmb9-a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123702) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32827309",
+     "hgFindMatches": "NM_001123702",
+     "posName": "psmb9-a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123702) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4059351",
+     "hgFindMatches": "NM_001123702",
+     "posName": "psmb9-a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123702) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4254688-4258019",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4059354",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164123",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4284443",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4108624",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6_cox_hap2:4268443-4271774",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4114250",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6:32823915-32827246",
+     "hgFindMatches": "NM_001085870",
+     "posName": "psmb9.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001085870) proteasome subunit beta 9 S homeolog"
+    },
+    {
+     "position": "chr6_ssto_hap7:4254688-4258082",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4059417",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164186",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4284440",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4108687",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4268443-4271837",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4114313",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32827309",
+     "hgFindMatches": "NM_131391",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131391) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4114313",
+     "hgFindMatches": "NM_001123714",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123714) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32827309",
+     "hgFindMatches": "NM_001123714",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123714) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4059351",
+     "hgFindMatches": "NM_001123714",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123714) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164186",
+     "hgFindMatches": "NM_001123714",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123714) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4284506",
+     "hgFindMatches": "NM_001123714",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123714) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4108687",
+     "hgFindMatches": "NM_001123714",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001123714) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4108687",
+     "hgFindMatches": "NM_001124258",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001124258) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4114313",
+     "hgFindMatches": "NM_001124258",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001124258) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32827309",
+     "hgFindMatches": "NM_001124258",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001124258) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4059351",
+     "hgFindMatches": "NM_001124258",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001124258) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164186",
+     "hgFindMatches": "NM_001124258",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001124258) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4284506",
+     "hgFindMatches": "NM_001124258",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001124258) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32827309",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_cox_hap2:4268443-4271837",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4114203",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_ssto_hap7:4254688-4258082",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4059417",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4163140",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4284506",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4107641",
+     "hgFindMatches": "NM_001278827",
+     "posName": "psmb9a",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278827) proteasome subunit beta type-9"
+    },
+    {
+     "position": "chr6:32823915-32827243",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    },
+    {
+     "position": "chr6_cox_hap2:4268443-4271771",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    },
+    {
+     "position": "chr6_apd_hap1:4110919-4114247",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160792-4164120",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    },
+    {
+     "position": "chr6_mann_hap4:4281111-4284440",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105294-4108621",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    },
+    {
+     "position": "chr6_ssto_hap7:4254688-4258016",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    },
+    {
+     "position": "chr6_qbl_hap6:4056022-4059351",
+     "hgFindMatches": "NM_131678",
+     "posName": "psmb9b",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131678) proteasome subunit beta type-9b"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32850658",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32850658",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32828506",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827628",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32826849",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821934-32827362",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821952-32848421",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821964-32848438",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827358",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821993-32827362",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821920-32848268",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32850658",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32850658",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32826849",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827362",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32827628",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821104-32828506",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821962-32828506",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827362",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821962-32828506",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827362",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32828511",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821969-32827628",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PSMB9",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32821938-32827628",
+     "hgFindMatches": "Psmb9_49488",
+     "posName": "Psmb9_49488",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821938-32827628",
+     "hgFindMatches": "Psmb9_47914",
+     "posName": "Psmb9_47914",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC065513",
+     "hgFindMatches": "BC065513",
+     "posName": "BC065513",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC065513 - Homo sapiens proteasome (prosome, macropain) subunit, beta type, 9 (large multifunctional peptidase 2), mRNA (cDNA clone MGC:70470 IMAGE:5749985), complete cds."
+    },
+    {
+     "position": "CR541656",
+     "hgFindMatches": "CR541656",
+     "posName": "CR541656",
+     "highlight": null,
+     "canonical": false,
+     "description": "CR541656 - Homo sapiens full open reading frame cDNA clone RZPDo834B0927D for gene PSMB9, proteasome (prosome, macropain) subunit, beta type, 9 (large multifunctional protease 2); complete cds, without stopcodon."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC116364",
+     "hgFindMatches": "BC116364",
+     "posName": "BC116364",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC116364 - Mus musculus proteasome (prosome, macropain) subunit, beta type 9 (large multifunctional peptidase 2), mRNA (cDNA clone MGC:144233 IMAGE:40100021), complete cds."
+    },
+    {
+     "position": "BC165916",
+     "hgFindMatches": "BC165916",
+     "posName": "BC165916",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC165916 - Danio rerio proteasome (prosome, macropain) subunit, beta type, 9a, mRNA (cDNA clone MGC:193004 IMAGE:100061499), complete cds."
+    },
+    {
+     "position": "KF176327",
+     "hgFindMatches": "KF176327",
+     "posName": "KF176327",
+     "highlight": null,
+     "canonical": false,
+     "description": "KF176327 - Felis catus proteasome subunit beta type 9 (PSMB9) mRNA, partial cds."
+    },
+    {
+     "position": "KF218256",
+     "hgFindMatches": "KF218256",
+     "posName": "KF218256",
+     "highlight": null,
+     "canonical": false,
+     "description": "KF218256 - Lynx lynx proteasome subunit beta type 9 (PSMB9) mRNA, partial cds."
+    },
+    {
+     "position": "BC102963",
+     "hgFindMatches": "BC102963",
+     "posName": "BC102963",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC102963 - Bos taurus proteasome (prosome, macropain) subunit, beta type, 9 (large multifunctional peptidase 2), mRNA (cDNA clone MGC:128062 IMAGE:7956637), complete cds."
+    },
+    {
+     "position": "AY891059",
+     "hgFindMatches": "AY891059",
+     "posName": "AY891059",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY891059 - Synthetic construct Homo sapiens clone FLH007211.01L proteasome subunit beta type 9 (PSMB9) mRNA, partial cds."
+    },
+    {
+     "position": "AY891060",
+     "hgFindMatches": "AY891060",
+     "posName": "AY891060",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY891060 - Synthetic construct Homo sapiens clone FLH007212.01L proteasome subunit beta type 9 (PSMB9) mRNA, partial cds."
+    },
+    {
+     "position": "JU322675",
+     "hgFindMatches": "JU322675",
+     "posName": "JU322675",
+     "highlight": null,
+     "canonical": false,
+     "description": "JU322675 - TSA: Macaca mulatta Mamu_527095 mRNA sequence."
+    },
+    {
+     "position": "JU472417",
+     "hgFindMatches": "JU472417",
+     "posName": "JU472417",
+     "highlight": null,
+     "canonical": false,
+     "description": "JU472417 - TSA: Macaca mulatta Mamu_376435 mRNA sequence."
+    },
+    {
+     "position": "AB450978",
+     "hgFindMatches": "AB450978",
+     "posName": "AB450978",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB450978 - Oryzias latipes PSMB9 mRNA for proteasome subunit, beta type 9, complete cds, strain: cab."
+    },
+    {
+     "position": "AB450979",
+     "hgFindMatches": "AB450979",
+     "posName": "AB450979",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB450979 - Oryzias latipes PSMB9 mRNA for proteasome subunit, beta type 9, complete cds, strain: Hd-rR."
+    },
+    {
+     "position": "AB450980",
+     "hgFindMatches": "AB450980",
+     "posName": "AB450980",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB450980 - Oryzias latipes PSMB9 mRNA for proteasome subunit, beta type 9, complete cds, strain: HNI."
+    },
+    {
+     "position": "DQ403259",
+     "hgFindMatches": "DQ403259",
+     "posName": "DQ403259",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ403259 - Oncorhynchus mykiss proteasome subunit beta type 9 precursor (PSMB9) mRNA, partial cds."
+    },
+    {
+     "position": "EF607279",
+     "hgFindMatches": "EF607279",
+     "posName": "EF607279",
+     "highlight": null,
+     "canonical": false,
+     "description": "EF607279 - Clupea pallasii proteasome subunit beta type 9 protein (PSMB9) mRNA, complete cds."
+    },
+    {
+     "position": "KC814632",
+     "hgFindMatches": "KC814632",
+     "posName": "KC814632",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC814632 - Ginglymostoma cirratum clone NS_thymus.comp342321 proteasome subunit beta type-9 (PSMB9) mRNA, complete cds."
+    },
+    {
+     "position": "BC091161",
+     "hgFindMatches": "BC091161",
+     "posName": "BC091161",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC091161 - Rattus norvegicus proteasome (prosome, macropain) subunit, beta type 9 (large multifunctional peptidase 2), mRNA (cDNA clone MGC:108740 IMAGE:7366097), complete cds."
+    },
+    {
+     "position": "KC222887",
+     "hgFindMatches": "KC222887",
+     "posName": "KC222887",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222887 - Rattus norvegicus strain DA proteasome subunit beta type-9 (Psmb9) mRNA, complete cds."
+    },
+    {
+     "position": "KC222888",
+     "hgFindMatches": "KC222888",
+     "posName": "KC222888",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222888 - Rattus norvegicus strain DA.1F proteasome subunit beta type-9 (Psmb9) mRNA, complete cds."
+    },
+    {
+     "position": "KC222889",
+     "hgFindMatches": "KC222889",
+     "posName": "KC222889",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222889 - Rattus norvegicus strain DA.1I proteasome subunit beta type-9 (Psmb9) mRNA, complete cds."
+    },
+    {
+     "position": "KC222890",
+     "hgFindMatches": "KC222890",
+     "posName": "KC222890",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222890 - Rattus norvegicus strain DA.1H proteasome subunit beta type-9 (Psmb9) mRNA, complete cds."
+    },
+    {
+     "position": "KC222891",
+     "hgFindMatches": "KC222891",
+     "posName": "KC222891",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC222891 - Rattus norvegicus strain DA.1U proteasome subunit beta type-9 (Psmb9) mRNA, complete cds."
+    },
+    {
+     "position": "KJ650226",
+     "hgFindMatches": "KJ650226",
+     "posName": "KJ650226",
+     "highlight": null,
+     "canonical": false,
+     "description": "KJ650226 - Mus musculus strain I/StSnEgYCit proteasome subunit beta type 9 (Psmb9) mRNA, complete cds."
+    },
+    {
+     "position": "AB450981",
+     "hgFindMatches": "AB450981",
+     "posName": "AB450981",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB450981 - Oryzias latipes PSMB9-like mRNA for proteasome subunit, beta type 9-like, complete cds, strain: cab."
+    },
+    {
+     "position": "AB450982",
+     "hgFindMatches": "AB450982",
+     "posName": "AB450982",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB450982 - Oryzias latipes PSMB9-like mRNA for proteasome subunit, beta type 9-like, complete cds, strain: Hd-rR."
+    },
+    {
+     "position": "AF155579",
+     "hgFindMatches": "AF155579",
+     "posName": "AF155579",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF155579 - Danio rerio proteasome subunit beta 9A (PSMB9A) mRNA, PSMB9A*01 allele, complete cds."
+    },
+    {
+     "position": "AF155580",
+     "hgFindMatches": "AF155580",
+     "posName": "AF155580",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF155580 - Danio rerio proteasome subunit beta 9B (PSMB9B) mRNA, complete cds."
+    },
+    {
+     "position": "BC078384",
+     "hgFindMatches": "BC078384",
+     "posName": "BC078384",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC078384 - Danio rerio proteasome (prosome, macropain) subunit, beta type, 9a, mRNA (cDNA clone MGC:91842 IMAGE:7037481), complete cds."
+    },
+    {
+     "position": "BC169377",
+     "hgFindMatches": "BC169377",
+     "posName": "BC169377",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC169377 - Xenopus laevis proteasome (prosome, macropain) subunit, beta type, 9 (large multifunctional protease 2), mRNA (cDNA clone MGC:196104 IMAGE:9041011), complete cds."
+    },
+    {
+     "position": "BC169381",
+     "hgFindMatches": "BC169381",
+     "posName": "BC169381",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC169381 - Xenopus laevis proteasome (prosome, macropain) subunit, beta type, 9 (large multifunctional protease 2), mRNA (cDNA clone MGC:196108 IMAGE:9041015), complete cds."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32811913-32827362",
+     "hgFindMatches": "ENST00000395330",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000395330)"
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "hgFindMatches": "ENST00000414474",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000414474)"
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "hgFindMatches": "ENST00000464863",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000464863)"
+    },
+    {
+     "position": "chr6:32821938-32826347",
+     "hgFindMatches": "ENST00000453265",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000453265)"
+    },
+    {
+     "position": "chr6:32821938-32827362",
+     "hgFindMatches": "ENST00000374859",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000374859)"
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "hgFindMatches": "ENST00000467593",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000467593)"
+    },
+    {
+     "position": "chr6_apd_hap1:4098917-4114366",
+     "hgFindMatches": "ENST00000434083",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000434083)"
+    },
+    {
+     "position": "chr6_apd_hap1:4099617-4113218",
+     "hgFindMatches": "ENST00000455846",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000455846)"
+    },
+    {
+     "position": "chr6_apd_hap1:4108929-4113681",
+     "hgFindMatches": "ENST00000490282",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000490282)"
+    },
+    {
+     "position": "chr6_apd_hap1:4108942-4114366",
+     "hgFindMatches": "ENST00000427870",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000427870)"
+    },
+    {
+     "position": "chr6_apd_hap1:4108987-4134345",
+     "hgFindMatches": "ENST00000425855",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000425855)"
+    },
+    {
+     "position": "chr6_apd_hap1:4110878-4113503",
+     "hgFindMatches": "ENST00000468188",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000468188)"
+    },
+    {
+     "position": "chr6_cox_hap2:4256441-4271890",
+     "hgFindMatches": "ENST00000451862",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000451862)"
+    },
+    {
+     "position": "chr6_cox_hap2:4257141-4270742",
+     "hgFindMatches": "ENST00000417566",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000417566)"
+    },
+    {
+     "position": "chr6_cox_hap2:4266453-4271205",
+     "hgFindMatches": "ENST00000493704",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000493704)"
+    },
+    {
+     "position": "chr6_cox_hap2:4266466-4270875",
+     "hgFindMatches": "ENST00000548085",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000548085)"
+    },
+    {
+     "position": "chr6_cox_hap2:4266466-4271890",
+     "hgFindMatches": "ENST00000422729",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000422729)"
+    },
+    {
+     "position": "chr6_cox_hap2:4266533-4291892",
+     "hgFindMatches": "ENST00000445315",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000445315)"
+    },
+    {
+     "position": "chr6_cox_hap2:4268402-4271027",
+     "hgFindMatches": "ENST00000487731",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000487731)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4093291-4108740",
+     "hgFindMatches": "ENST00000399371",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000399371)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4093991-4107592",
+     "hgFindMatches": "ENST00000415658",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000415658)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103303-4108055",
+     "hgFindMatches": "ENST00000484631",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000484631)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103316-4107725",
+     "hgFindMatches": "ENST00000548018",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000548018)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103316-4108740",
+     "hgFindMatches": "ENST00000383114",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000383114)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4103383-4128695",
+     "hgFindMatches": "ENST00000399381",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000399381)"
+    },
+    {
+     "position": "chr6_dbb_hap3:4105253-4107877",
+     "hgFindMatches": "ENST00000496665",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000496665)"
+    },
+    {
+     "position": "chr6_mann_hap4:4269109-4284559",
+     "hgFindMatches": "ENST00000420182",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000420182)"
+    },
+    {
+     "position": "chr6_mann_hap4:4269809-4283411",
+     "hgFindMatches": "ENST00000413480",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000413480)"
+    },
+    {
+     "position": "chr6_mann_hap4:4279121-4283874",
+     "hgFindMatches": "ENST00000465469",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000465469)"
+    },
+    {
+     "position": "chr6_mann_hap4:4279134-4283544",
+     "hgFindMatches": "ENST00000546747",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000546747)"
+    },
+    {
+     "position": "chr6_mann_hap4:4279134-4284559",
+     "hgFindMatches": "ENST00000444284",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000444284)"
+    },
+    {
+     "position": "chr6_mann_hap4:4279201-4304560",
+     "hgFindMatches": "ENST00000448066",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000448066)"
+    },
+    {
+     "position": "chr6_mann_hap4:4281070-4283696",
+     "hgFindMatches": "ENST00000471670",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000471670)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4148790-4164239",
+     "hgFindMatches": "ENST00000422904",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000422904)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4149490-4163091",
+     "hgFindMatches": "ENST00000419512",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000419512)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158802-4163554",
+     "hgFindMatches": "ENST00000495780",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000495780)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158815-4164239",
+     "hgFindMatches": "ENST00000453059",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000453059)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4158860-4184205",
+     "hgFindMatches": "ENST00000418861",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000418861)"
+    },
+    {
+     "position": "chr6_mcf_hap5:4160751-4163376",
+     "hgFindMatches": "ENST00000490255",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000490255)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4044020-4059470",
+     "hgFindMatches": "ENST00000399607",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000399607)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4044720-4058322",
+     "hgFindMatches": "ENST00000434587",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000434587)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054032-4058785",
+     "hgFindMatches": "ENST00000473852",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000473852)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054045-4058455",
+     "hgFindMatches": "ENST00000552166",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000552166)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054045-4059470",
+     "hgFindMatches": "ENST00000383234",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000383234)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4054112-4079470",
+     "hgFindMatches": "ENST00000399619",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000399619)"
+    },
+    {
+     "position": "chr6_qbl_hap6:4055981-4058607",
+     "hgFindMatches": "ENST00000461032",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000461032)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4242686-4258135",
+     "hgFindMatches": "ENST00000439630",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000439630)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4243386-4256987",
+     "hgFindMatches": "ENST00000438515",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000438515)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252698-4257450",
+     "hgFindMatches": "ENST00000488916",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000488916)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252711-4258135",
+     "hgFindMatches": "ENST00000434471",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000434471)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4252756-4278104",
+     "hgFindMatches": "ENST00000423563",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000423563)"
+    },
+    {
+     "position": "chr6_ssto_hap7:4254647-4257272",
+     "hgFindMatches": "ENST00000478114",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000478114)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6_ssto_hap7:4254647-4257272",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315640",
+     "posName": "OTTHUMT00000315640",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4158860-4184205",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312650",
+     "posName": "OTTHUMT00000312650",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4158815-4164239",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312646",
+     "posName": "OTTHUMT00000312646",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4158802-4163554",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312649",
+     "posName": "OTTHUMT00000312649",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4149490-4163091",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312648",
+     "posName": "OTTHUMT00000312648",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4148790-4164239",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312647",
+     "posName": "OTTHUMT00000312647",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4281070-4283696",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311568",
+     "posName": "OTTHUMT00000311568",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4279201-4304560",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311567",
+     "posName": "OTTHUMT00000311567",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4279134-4284559",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311563",
+     "posName": "OTTHUMT00000311563",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4279121-4283874",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311566",
+     "posName": "OTTHUMT00000311566",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4269809-4283411",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311565",
+     "posName": "OTTHUMT00000311565",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:4160751-4163376",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000312651",
+     "posName": "OTTHUMT00000312651",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4044020-4059470",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314546",
+     "posName": "OTTHUMT00000314546",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4252756-4278104",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315639",
+     "posName": "OTTHUMT00000315639",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4252711-4258135",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276562",
+     "posName": "OTTHUMT00000276562",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4252698-4257450",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276563",
+     "posName": "OTTHUMT00000276563",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4243386-4256987",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315642",
+     "posName": "OTTHUMT00000315642",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:4242686-4258135",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315641",
+     "posName": "OTTHUMT00000315641",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4055981-4058607",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314545",
+     "posName": "OTTHUMT00000314545",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4054112-4079470",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314544",
+     "posName": "OTTHUMT00000314544",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4054045-4059470",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000035748",
+     "posName": "OTTHUMT00000035748",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4054032-4058785",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276592",
+     "posName": "OTTHUMT00000276592",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:4044720-4058322",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314547",
+     "posName": "OTTHUMT00000314547",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:4269109-4284559",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311564",
+     "posName": "OTTHUMT00000311564",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4105253-4107877",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310594",
+     "posName": "OTTHUMT00000310594",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4108987-4134345",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309552",
+     "posName": "OTTHUMT00000309552",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4108942-4114366",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309548",
+     "posName": "OTTHUMT00000309548",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4108929-4113681",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309551",
+     "posName": "OTTHUMT00000309551",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4099617-4113218",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309550",
+     "posName": "OTTHUMT00000309550",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4098917-4114366",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309549",
+     "posName": "OTTHUMT00000309549",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32823874-32826499",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276497",
+     "posName": "OTTHUMT00000276497",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32822005-32847364",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276496",
+     "posName": "OTTHUMT00000276496",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821938-32827362",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076624",
+     "posName": "OTTHUMT00000076624",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821925-32826677",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276495",
+     "posName": "OTTHUMT00000276495",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276219",
+     "posName": "OTTHUMT00000276219",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_apd_hap1:4110878-4113503",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000309553",
+     "posName": "OTTHUMT00000309553",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4256441-4271890",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315192",
+     "posName": "OTTHUMT00000315192",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4103383-4128695",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310593",
+     "posName": "OTTHUMT00000310593",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4103316-4108740",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310589",
+     "posName": "OTTHUMT00000310589",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4103303-4108055",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310592",
+     "posName": "OTTHUMT00000310592",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4093991-4107592",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310591",
+     "posName": "OTTHUMT00000310591",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_dbb_hap3:4093291-4108740",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000310590",
+     "posName": "OTTHUMT00000310590",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4268402-4271027",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315191",
+     "posName": "OTTHUMT00000315191",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4266533-4291892",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315190",
+     "posName": "OTTHUMT00000315190",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4266466-4271890",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000077355",
+     "posName": "OTTHUMT00000077355",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4266453-4271205",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276601",
+     "posName": "OTTHUMT00000276601",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:4257141-4270742",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315193",
+     "posName": "OTTHUMT00000315193",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000276218",
+     "posName": "OTTHUMT00000276218",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32821938-32827362",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000374859",
+     "posName": "ENST00000374859",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32811913-32827362",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000395330",
+     "posName": "ENST00000395330",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32812613-32826214",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000414474",
+     "posName": "ENST00000414474",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:32821938-32826347",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000453265",
+     "posName": "ENST00000453265",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:32821938-32827362",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000240065",
+     "posName": "PSMB9",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

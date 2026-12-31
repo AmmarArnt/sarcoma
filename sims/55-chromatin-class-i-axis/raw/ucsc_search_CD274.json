@@ -1,0 +1,1700 @@
+{
+ "downloadTime": "2026:12:31T00:18:47Z",
+ "downloadTimeStamp": 1798676327,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "hgFindMatches": "HGNC%3A17635",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "CD274 molecule"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450542-5470554",
+     "hgFindMatches": "ENST00000381577.4_4",
+     "posName": "CD274 (ENST00000381577.4_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD274 molecule, transcript variant 3 (from RefSeq NR_052005.2)"
+    },
+    {
+     "position": "chr16:66648653-66730646",
+     "hgFindMatches": "ENST00000394106.7_6",
+     "posName": "CMTM4 (ENST00000394106.7_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CKLF like MARVEL transmembrane domain containing 4, transcript variant 2 (from RefSeq NM_181521.3)"
+    },
+    {
+     "position": "chr3:32522804-32544344",
+     "hgFindMatches": "ENST00000205636.4_7",
+     "posName": "CMTM6 (ENST00000205636.4_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CKLF like MARVEL transmembrane domain containing 6 (from RefSeq NM_017801.3)"
+    },
+    {
+     "position": "chr2:242792036-242801046",
+     "hgFindMatches": "ENST00000334409.10_8",
+     "posName": "PDCD1 (ENST00000334409.10_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "programmed cell death 1 (from RefSeq NM_005018.3)"
+    },
+    {
+     "position": "chr3:119243140-119278461",
+     "hgFindMatches": "ENST00000264246.8_10",
+     "posName": "CD80 (ENST00000264246.8_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD80 molecule (from RefSeq NM_005191.4)"
+    },
+    {
+     "position": "chr8:130760442-130798870",
+     "hgFindMatches": "ENST00000276708.9_7",
+     "posName": "GSDMC (ENST00000276708.9_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "gasdermin C (from RefSeq NM_031415.3)"
+    },
+    {
+     "position": "chr10:45950033-46030819",
+     "hgFindMatches": "ENST00000453424.7_9",
+     "posName": "MARCHF8 (ENST00000453424.7_9)",
+     "highlight": null,
+     "canonical": true,
+     "description": "membrane associated ring-CH-type finger 8, transcript variant 4 (from RefSeq NM_001282866.2)"
+    },
+    {
+     "position": "chr16:730410-732801",
+     "hgFindMatches": "ENST00000219548.9_6",
+     "posName": "STUB1 (ENST00000219548.9_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "STIP1 homology and U-box containing protein 1, transcript variant 1 (from RefSeq NM_005861.4)"
+    },
+    {
+     "position": "chr3:49726990-49758962",
+     "hgFindMatches": "ENST00000327697.11_6",
+     "posName": "RNF123 (ENST00000327697.11_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "ring finger protein 123, transcript variant 1 (from RefSeq NM_022064.5)"
+    },
+    {
+     "position": "chr17:40465342-40540460",
+     "hgFindMatches": "ENST00000264657.10_10",
+     "posName": "STAT3 (ENST00000264657.10_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "signal transducer and activator of transcription 3, transcript variant 1 (from RefSeq NM_139276.3)"
+    },
+    {
+     "position": "chr11:13299337-13408813",
+     "hgFindMatches": "ENST00000403290.6_8",
+     "posName": "BMAL1 (ENST00000403290.6_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "basic helix-loop-helix ARNT like 1, transcript variant 27 (from RefSeq NR_147788.2)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450542-5463238",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001314029.2",
+     "posName": "NM_001314029.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001267706.2",
+     "posName": "NM_001267706.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_014143.4",
+     "posName": "NM_014143.4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_052005.2",
+     "posName": "NR_052005.2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_014143",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_014143) programmed cell death 1 ligand 1 isoform a precursor"
+    },
+    {
+     "position": "chr9:5450542-5463238",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001314029",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001314029) programmed cell death 1 ligand 1 isoform c precursor"
+    },
+    {
+     "position": "chr9:5450503-5470567",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001267706",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001267706) programmed cell death 1 ligand 1 isoform b precursor"
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_052005",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_052005) "
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001267706.2",
+     "posName": "CD274 molecule, transcript variant 2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001267706.2)"
+    },
+    {
+     "position": "chr9:5450542-5463238",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001314029.2",
+     "posName": "CD274 molecule, transcript variant 4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001314029.2)"
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_014143.4",
+     "posName": "CD274 molecule, transcript variant 1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_014143.4)"
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_052005.2",
+     "posName": "CD274 molecule, transcript variant 3",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_052005.2)"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5456107-5467898",
+     "hgFindMatches": "NM_001112639",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001112639) programmed cell death 1 ligand 1 precursor"
+    },
+    {
+     "position": "chr9:5456098-5467898",
+     "hgFindMatches": "NM_001083889",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001083889) programmed cell death 1 ligand 1 precursor"
+    },
+    {
+     "position": "chr9:5456092-5467897",
+     "hgFindMatches": "NM_001267747",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001267747) programmed cell death 1 ligand 1 precursor"
+    },
+    {
+     "position": "chr9:5457077-5463122",
+     "hgFindMatches": "NM_001025221",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001025221) programmed cell death 1 ligand 1 precursor"
+    },
+    {
+     "position": "chr9:5456107-5468472",
+     "hgFindMatches": "NM_001291972",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001291972) programmed cell death 1 ligand 1 precursor"
+    },
+    {
+     "position": "chr9:5457078-5463120",
+     "hgFindMatches": "NM_001191954",
+     "posName": "Cd274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001191954) programmed cell death 1 ligand 1 precursor"
+    },
+    {
+     "position": "chr9:5457077-5466809",
+     "hgFindMatches": "NM_001290917",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290917) programmed cell death 1 ligand 1 precursor"
+    },
+    {
+     "position": "chr9:5457077-5468285",
+     "hgFindMatches": "NM_001163412",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001163412) programmed cell death 1 ligand 1 precursor"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450542-5470554",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "CD274",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470567",
+     "hgFindMatches": "Cd274_VG19754",
+     "posName": "Cd274_VG19754",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450503-5470567",
+     "hgFindMatches": "Cd274_69117",
+     "posName": "Cd274_69117",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450503-5470567",
+     "hgFindMatches": "Cd274_45741",
+     "posName": "Cd274_45741",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "DQ836393",
+     "hgFindMatches": "DQ836393",
+     "posName": "DQ836393",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ836393 - Homo sapiens CD274 mRNA, partial cds."
+    },
+    {
+     "position": "BC069381",
+     "hgFindMatches": "BC069381",
+     "posName": "BC069381",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC069381 - Homo sapiens CD274 molecule, mRNA (cDNA clone MGC:96999 IMAGE:7262208), complete cds."
+    },
+    {
+     "position": "BC074984",
+     "hgFindMatches": "BC074984",
+     "posName": "BC074984",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC074984 - Homo sapiens CD274 molecule, mRNA (cDNA clone MGC:103912 IMAGE:30915301), complete cds."
+    },
+    {
+     "position": "BC113734",
+     "hgFindMatches": "BC113734",
+     "posName": "BC113734",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC113734 - Homo sapiens CD274 molecule, mRNA (cDNA clone MGC:142294 IMAGE:8322786), complete cds."
+    },
+    {
+     "position": "BC113736",
+     "hgFindMatches": "BC113736",
+     "posName": "BC113736",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC113736 - Homo sapiens CD274 molecule, mRNA (cDNA clone MGC:142296 IMAGE:8322788), complete cds."
+    },
+    {
+     "position": "DQ286582",
+     "hgFindMatches": "DQ286582",
+     "posName": "DQ286582",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ286582 - Homo sapiens CD274 antigen variant (CD274) mRNA, complete cds, alternatively spliced."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "KY075916",
+     "hgFindMatches": "KY075916",
+     "posName": "KY075916",
+     "highlight": null,
+     "canonical": false,
+     "description": "KY075916 - Sarcophilus harrisii CD274 (CD274) mRNA, complete cds."
+    },
+    {
+     "position": "JP007225",
+     "hgFindMatches": "JP007225",
+     "posName": "JP007225",
+     "highlight": null,
+     "canonical": false,
+     "description": "JP007225 - TSA: Mustela putorius furo MPF81002422contig1/1 mRNA sequence."
+    },
+    {
+     "position": "LC271174",
+     "hgFindMatches": "LC271174",
+     "posName": "LC271174",
+     "highlight": null,
+     "canonical": false,
+     "description": "LC271174 - Bos taurus CD274 mRNA for programmed cell death-ligand 1, complete cds, clone: 1."
+    },
+    {
+     "position": "LC271175",
+     "hgFindMatches": "LC271175",
+     "posName": "LC271175",
+     "highlight": null,
+     "canonical": false,
+     "description": "LC271175 - Bos grunniens CD274 mRNA for programmed cell death-ligand 1, complete cds, clone: 1."
+    },
+    {
+     "position": "JU475295",
+     "hgFindMatches": "JU475295",
+     "posName": "JU475295",
+     "highlight": null,
+     "canonical": false,
+     "description": "JU475295 - TSA: Macaca mulatta Mamu_375094 mRNA sequence."
+    },
+    {
+     "position": "LC545612",
+     "hgFindMatches": "LC545612",
+     "posName": "LC545612",
+     "highlight": null,
+     "canonical": false,
+     "description": "LC545612 - Equus caballus CD274 mRNA for programmed cell death 1 ligand 1, complete cds."
+    },
+    {
+     "position": "GQ904196",
+     "hgFindMatches": "GQ904196",
+     "posName": "GQ904196",
+     "highlight": null,
+     "canonical": false,
+     "description": "GQ904196 - Mus musculus strain C57BL/6J PD-L1 (Cd274) mRNA, complete cds."
+    },
+    {
+     "position": "GQ904197",
+     "hgFindMatches": "GQ904197",
+     "posName": "GQ904197",
+     "highlight": null,
+     "canonical": false,
+     "description": "GQ904197 - Mus spretus strain SEG/Pas PD-L1 (Cd274) mRNA, complete cds."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "hgFindMatches": "ENST00000381573",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000381573)"
+    },
+    {
+     "position": "chr9:5450525-5470547",
+     "hgFindMatches": "ENST00000381577",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000381577)"
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "hgFindMatches": "ENST00000498261",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000498261)"
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "hgFindMatches": "ENST00000474218",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000474218)"
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "hgFindMatches": "ENST00000492923",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000492923)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450525-5470547",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000051631",
+     "posName": "OTTHUMT00000051631",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5456114-5467866",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000207346",
+     "posName": "OTTHUMT00000207346",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5457384-5463238",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000051633",
+     "posName": "OTTHUMT00000051633",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5462935-5465912",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000051632",
+     "posName": "OTTHUMT00000051632",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450503-5470566",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000381573",
+     "posName": "ENST00000381573",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5450525-5470547",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000381577",
+     "posName": "ENST00000381577",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5450525-5470547",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000120217",
+     "posName": "CD274",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

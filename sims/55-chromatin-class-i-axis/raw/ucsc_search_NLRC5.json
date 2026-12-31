@@ -1,0 +1,5401 @@
+{
+ "downloadTime": "2026:12:31T00:18:42Z",
+ "downloadTimeStamp": 1798676322,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57117443",
+     "hgFindMatches": "HGNC%3A29933",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "NLR family CARD domain containing 5"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023469-57117432",
+     "hgFindMatches": "ENST00000688547.1_4",
+     "posName": "NLRC5 (ENST00000688547.1_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "NLR family CARD domain containing 5, transcript variant 35 (from RefSeq NR_169520.1)"
+    },
+    {
+     "position": "chr2:163123584-163175194",
+     "hgFindMatches": "ENST00000649979.2_13",
+     "posName": "IFIH1 (ENST00000649979.2_13)",
+     "highlight": null,
+     "canonical": true,
+     "description": "interferon induced with helicase C domain 1 (from RefSeq NM_022168.4)"
+    },
+    {
+     "position": "chr8:42128820-42189978",
+     "hgFindMatches": "ENST00000520810.6_8",
+     "posName": "IKBKB (ENST00000520810.6_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "inhibitor of nuclear factor kappa B kinase subunit beta, transcript variant 8 (from RefSeq NR_040009.2)"
+    },
+    {
+     "position": "chr9:32455300-32526194",
+     "hgFindMatches": "ENST00000379883.3_8",
+     "posName": "RIGI (ENST00000379883.3_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "RNA sensor RIG-I, transcript variant 1 (from RefSeq NM_014314.4)"
+    },
+    {
+     "position": "chr10:101948057-101989353",
+     "hgFindMatches": "ENST00000370397.8_9",
+     "posName": "CHUK (ENST00000370397.8_9)",
+     "highlight": null,
+     "canonical": true,
+     "description": "Serine kinase that plays an essential role in the NF-kappa-B  signaling pathway which is activated by multiple stimuli such as  inflammatory cytokines, bacterial or viral products, DNA damages or  other cellular stresses (PubMed:9244310, PubMed:9252186,  PubMed:9346484, PubMed:18626576). Acts as a part of the canonical IKK  complex in the conventional pathway of NF-kappa-B activation and  phosphorylates inhibitors of NF-kappa-B on serine residues  (PubMed:9244310, PubMed:9252186, PubMed:9346484, PubMed:18626576,  PubMed:35952808). These modifications allow polyubiquitination of the  inhibitors and subsequent degradation by the proteasome  (PubMed:9244310, PubMed:9252186, PubMed:9346484, PubMed:18626576). In  turn, free NF-kappa-B is translocated into the nucleus and activates  the transcription of hundreds of genes involved in immune response,  growth control, or protection against apoptosis (PubMed:9244310,  PubMed:9252186, PubMed:9346484, PubMed:18626576). Negatively regulates  the pathway by phosphorylating the scaffold protein TAXBP1 and thus  promoting the assembly of the A20/TNFAIP3 ubiquitin-editing complex  (composed of A20/TNFAIP3, TAX1BP1, and the E3 ligases ITCH and RNF11)  (PubMed:21765415). Therefore, CHUK plays a key role in the negative  feedback of NF-kappa-B canonical signaling to limit inflammatory gene  activation. As part of the non-canonical pathway of NF-kappa-B  activation, the MAP3K14-activated CHUK/IKKA homodimer phosphorylates  NFKB2/p100 associated with RelB, inducing its proteolytic processing to  NFKB2/p52 and the formation of NF-kappa-B RelB-p52 complexes  (PubMed:20501937). In turn, these complexes regulate genes encoding  molecules involved in B-cell survival and lymphoid organogenesis.  Participates also in the negative feedback of the non-canonical NF-  kappa-B signaling pathway by phosphorylating and destabilizing  MAP3K14/NIK. Within the nucleus, phosphorylates CREBBP and consequently  increases both its transcriptional and histone acetyltransferase  activities (PubMed:17434128). Modulates chromatin accessibility at NF-  kappa-B-responsive promoters by phosphorylating histones H3 at 'Ser-10'  that are subsequently acetylated at 'Lys-14' by CREBBP  (PubMed:12789342). Additionally, phosphorylates the CREBBP-interacting  protein NCOA3. Also phosphorylates FOXO3 and may regulate this pro-  apoptotic transcription factor (PubMed:15084260). Phosphorylates RIPK1  at 'Ser-25' which represses its kinase activity and consequently  prevents TNF-mediated RIPK1-dependent cell death (By similarity).  Phosphorylates AMBRA1 following mitophagy induction, promoting AMBRA1  interaction with ATG8 family proteins and its mitophagic activity  (PubMed:30217973). (from UniProt O15111)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023469-57082133",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384973.1",
+     "posName": "NM_001384973.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384951.1",
+     "posName": "NM_001384951.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384959.1",
+     "posName": "NM_001384959.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384956.1",
+     "posName": "NM_001384956.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384957.1",
+     "posName": "NM_001384957.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384953.1",
+     "posName": "NM_001384953.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384954.1",
+     "posName": "NM_001384954.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384950.1",
+     "posName": "NM_001384950.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169514.1",
+     "posName": "NR_169514.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169519.1",
+     "posName": "NR_169519.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169513.1",
+     "posName": "NR_169513.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169516.1",
+     "posName": "NR_169516.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169512.1",
+     "posName": "NR_169512.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169515.1",
+     "posName": "NR_169515.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169517.1",
+     "posName": "NR_169517.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169518.1",
+     "posName": "NR_169518.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_032206.5",
+     "posName": "NM_032206.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384955.1",
+     "posName": "NM_001384955.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384958.1",
+     "posName": "NM_001384958.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384972.1",
+     "posName": "NM_001384972.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384965.1",
+     "posName": "NM_001384965.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384968.1",
+     "posName": "NM_001384968.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384967.1",
+     "posName": "NM_001384967.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384966.1",
+     "posName": "NM_001384966.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384963.1",
+     "posName": "NM_001384963.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384962.1",
+     "posName": "NM_001384962.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384964.1",
+     "posName": "NM_001384964.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384961.1",
+     "posName": "NM_001384961.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57096687",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384971.1",
+     "posName": "NM_001384971.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57096687",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384970.1",
+     "posName": "NM_001384970.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57096687",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384969.1",
+     "posName": "NM_001384969.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384960.1",
+     "posName": "NM_001384960.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001330552.2",
+     "posName": "NM_001330552.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384952.1",
+     "posName": "NM_001384952.1",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169520.1",
+     "posName": "NR_169520.1",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023469-57096685",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384970",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384970) protein NLRC5 isoform 18"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384956",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384956) protein NLRC5 isoform 6"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384957",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384957) protein NLRC5 isoform 7"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384965",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384965) protein NLRC5 isoform 13"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384961",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384961) protein NLRC5 isoform 11"
+    },
+    {
+     "position": "chr16:57023469-57096685",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384969",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384969) protein NLRC5 isoform 17"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384955",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384955) protein NLRC5 isoform 5"
+    },
+    {
+     "position": "chr16:57023469-57082131",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384973",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384973) protein NLRC5 isoform 21"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384958",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384958) protein NLRC5 isoform 8"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384968",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384968) protein NLRC5 isoform 16"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384959",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384959) protein NLRC5 isoform 9"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384951",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384951) protein NLRC5 isoform 2"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384966",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384966) protein NLRC5 isoform 14"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384972",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384972) protein NLRC5 isoform 20"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384963",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384963) protein NLRC5 isoform 12"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384964",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384964) protein NLRC5 isoform 12"
+    },
+    {
+     "position": "chr16:57023469-57096685",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384971",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384971) protein NLRC5 isoform 19"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384960",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384960) protein NLRC5 isoform 10"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384967",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384967) protein NLRC5 isoform 15"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384953",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384953) protein NLRC5 isoform 3"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384950",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384950) protein NLRC5 isoform 1"
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384962",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384962) protein NLRC5 isoform 11"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384952",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384952) protein NLRC5 isoform 3"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001384954",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001384954) protein NLRC5 isoform 4"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169517",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169517) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169518",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169518) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169515",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169515) "
+    },
+    {
+     "position": "chr16:57023469-57095915",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169514",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169514) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169520",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169520) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169516",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169516) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169519",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169519) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169512",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169512) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NR_169513",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NR_169513) "
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_032206",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_032206) protein NLRC5 isoform 1"
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001330552",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001330552) protein NLRC5 isoform 2"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57054646-57116398",
+     "hgFindMatches": "NM_001033207",
+     "posName": "Nlrc5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001033207) protein NLRC5"
+    },
+    {
+     "position": "chr16:57054608-57117239",
+     "hgFindMatches": "NM_001278781",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001278781) protein NLRC5"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57118150",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57118150",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57095913",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57118150",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57118150",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054613-57118150",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57118150",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57118150",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57095913",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57118150",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57118150",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054613-57118150",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023419-57118150",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57117432",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054613-57117432",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023419-57118150",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023463-57117432",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054613-57117432",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023469-57117432",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "NLRC5",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "hgFindMatches": "Nlrc5_VG14226",
+     "posName": "Nlrc5_VG14226",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC050527",
+     "hgFindMatches": "BC050527",
+     "posName": "BC050527",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC050527 - Homo sapiens NLR family, CARD domain containing 5, mRNA (cDNA clone IMAGE:5589287), partial cds."
+    },
+    {
+     "position": "BC063566",
+     "hgFindMatches": "BC063566",
+     "posName": "BC063566",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC063566 - Homo sapiens NLR family, CARD domain containing 5, mRNA (cDNA clone IMAGE:4152674), partial cds."
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Unaligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "NR_169517",
+     "hgFindMatches": "NR_169517",
+     "posName": "NR_169517",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169517 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 32, non-coding RNA."
+    },
+    {
+     "position": "NR_169518",
+     "hgFindMatches": "NR_169518",
+     "posName": "NR_169518",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169518 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 33, non-coding RNA."
+    },
+    {
+     "position": "NR_169515",
+     "hgFindMatches": "NR_169515",
+     "posName": "NR_169515",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169515 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 30, non-coding RNA."
+    },
+    {
+     "position": "NR_169514",
+     "hgFindMatches": "NR_169514",
+     "posName": "NR_169514",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169514 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 29, non-coding RNA."
+    },
+    {
+     "position": "NR_169520",
+     "hgFindMatches": "NR_169520",
+     "posName": "NR_169520",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169520 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 35, non-coding RNA."
+    },
+    {
+     "position": "NR_169516",
+     "hgFindMatches": "NR_169516",
+     "posName": "NR_169516",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169516 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 31, non-coding RNA."
+    },
+    {
+     "position": "NR_169519",
+     "hgFindMatches": "NR_169519",
+     "posName": "NR_169519",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169519 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 34, non-coding RNA."
+    },
+    {
+     "position": "NR_169512",
+     "hgFindMatches": "NR_169512",
+     "posName": "NR_169512",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169512 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 27, non-coding RNA."
+    },
+    {
+     "position": "NR_169513",
+     "hgFindMatches": "NR_169513",
+     "posName": "NR_169513",
+     "highlight": null,
+     "canonical": false,
+     "description": "NR_169513 - Homo sapiens NLR family CARD domain containing 5 (NLRC5), transcript variant 28, non-coding RNA."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "KC514136",
+     "hgFindMatches": "KC514136",
+     "posName": "KC514136",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC514136 - Sus scrofa NLRC5 (NLRC5) mRNA, complete cds."
+    },
+    {
+     "position": "FJ889356",
+     "hgFindMatches": "FJ889356",
+     "posName": "FJ889356",
+     "highlight": null,
+     "canonical": false,
+     "description": "FJ889356 - Mus musculus NLRC5 (NLRC5) mRNA, complete cds."
+    },
+    {
+     "position": "JU477471",
+     "hgFindMatches": "JU477471",
+     "posName": "JU477471",
+     "highlight": null,
+     "canonical": false,
+     "description": "JU477471 - TSA: Macaca mulatta Mamu_364426 mRNA sequence."
+    },
+    {
+     "position": "KY905346",
+     "hgFindMatches": "KY905346",
+     "posName": "KY905346",
+     "highlight": null,
+     "canonical": false,
+     "description": "KY905346 - Larus michahellis NLR family CARD domain containing protein 5 (NLRC5) mRNA, partial cds."
+    },
+    {
+     "position": "MK328031",
+     "hgFindMatches": "MK328031",
+     "posName": "MK328031",
+     "highlight": null,
+     "canonical": false,
+     "description": "MK328031 - Channa punctata NOD-like receptor family CARD domain containing 5 (nlrc5) mRNA, complete cds."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023397-57082266",
+     "hgFindMatches": "ENST00000539881",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000539881)"
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "hgFindMatches": "ENST00000436936",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000436936)"
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "hgFindMatches": "ENST00000308149",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000308149)"
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "hgFindMatches": "ENST00000262510",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000262510)"
+    },
+    {
+     "position": "chr16:57023475-57055024",
+     "hgFindMatches": "ENST00000538273",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538273)"
+    },
+    {
+     "position": "chr16:57023475-57026356",
+     "hgFindMatches": "ENST00000543141",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000543141)"
+    },
+    {
+     "position": "chr16:57023506-57025038",
+     "hgFindMatches": "ENST00000535658",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000535658)"
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "hgFindMatches": "ENST00000544641",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000544641)"
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "hgFindMatches": "ENST00000538059",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538059)"
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "hgFindMatches": "ENST00000539144",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000539144)"
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "hgFindMatches": "ENST00000538805",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538805)"
+    },
+    {
+     "position": "chr16:57059674-57117431",
+     "hgFindMatches": "ENST00000545081",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000545081)"
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "hgFindMatches": "ENST00000538110",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538110)"
+    },
+    {
+     "position": "chr16:57060551-57063996",
+     "hgFindMatches": "ENST00000536231",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000536231)"
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "hgFindMatches": "ENST00000543030",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000543030)"
+    },
+    {
+     "position": "chr16:57068084-57117443",
+     "hgFindMatches": "ENST00000538453",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538453)"
+    },
+    {
+     "position": "chr16:57074600-57117436",
+     "hgFindMatches": "ENST00000540182",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000540182)"
+    },
+    {
+     "position": "chr16:57075233-57096656",
+     "hgFindMatches": "ENST00000538930",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538930)"
+    },
+    {
+     "position": "chr16:57075320-57095431",
+     "hgFindMatches": "ENST00000538778",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538778)"
+    },
+    {
+     "position": "chr16:57075400-57077720",
+     "hgFindMatches": "ENST00000541020",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000541020)"
+    },
+    {
+     "position": "chr16:57077493-57117436",
+     "hgFindMatches": "ENST00000537056",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000537056)"
+    },
+    {
+     "position": "chr16:57079209-57088948",
+     "hgFindMatches": "ENST00000534931",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000534931)"
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "hgFindMatches": "ENST00000399221",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000399221)"
+    },
+    {
+     "position": "chr16:57093095-57095916",
+     "hgFindMatches": "ENST00000535284",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000535284)"
+    },
+    {
+     "position": "chr16:57093112-57095845",
+     "hgFindMatches": "ENST00000543402",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000543402)"
+    },
+    {
+     "position": "chr16:57103789-57111281",
+     "hgFindMatches": "ENST00000545349",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000545349)"
+    },
+    {
+     "position": "chr16:57108083-57110763",
+     "hgFindMatches": "ENST00000544189",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000544189)"
+    },
+    {
+     "position": "chr16:57109837-57116509",
+     "hgFindMatches": "ENST00000534927",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000534927)"
+    },
+    {
+     "position": "chr16:57114731-57117432",
+     "hgFindMatches": "ENST00000543103",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000543103)"
+    },
+    {
+     "position": "chr16:57114911-57116545",
+     "hgFindMatches": "ENST00000543049",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000543049)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000257346",
+     "posName": "OTTHUMT00000257346",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000262510",
+     "posName": "ENST00000262510",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000308149",
+     "posName": "ENST00000308149",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57091977-57095915",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000399221",
+     "posName": "ENST00000399221",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000436936",
+     "posName": "ENST00000436936",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57038398-57054681",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000538059",
+     "posName": "ENST00000538059",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060335-57095845",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000538110",
+     "posName": "ENST00000538110",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57059599-57095915",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000538805",
+     "posName": "ENST00000538805",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57054625-57117431",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000539144",
+     "posName": "ENST00000539144",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57060791-57095878",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000543030",
+     "posName": "ENST00000543030",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr16:57037765-57054848",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000544641",
+     "posName": "ENST00000544641",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr16:57023410-57117436",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000140853",
+     "posName": "NLRC5",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

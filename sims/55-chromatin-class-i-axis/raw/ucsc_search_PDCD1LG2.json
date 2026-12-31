@@ -1,0 +1,1055 @@
+{
+ "downloadTime": "2026:12:31T00:18:51Z",
+ "downloadTimeStamp": 1798676331,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "hgFindMatches": "HGNC%3A18731",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "programmed cell death 1 ligand 2"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "hgFindMatches": "ENST00000397747.5_5",
+     "posName": "PDCD1LG2 (ENST00000397747.5_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "programmed cell death 1 ligand 2 (from RefSeq NM_025239.4)"
+    },
+    {
+     "position": "chr2:191273081-191367040",
+     "hgFindMatches": "ENST00000392328.6_5",
+     "posName": "MFSD6 (ENST00000392328.6_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major facilitator superfamily domain containing 6, transcript variant 2 (from RefSeq NM_017694.4)"
+    },
+    {
+     "position": "chr14:56046925-56151297",
+     "hgFindMatches": "ENST00000395314.8_8",
+     "posName": "KTN1 (ENST00000395314.8_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "kinectin 1, transcript variant 41 (from RefSeq NR_175289.1)"
+    },
+    {
+     "position": "chr12:10977818-10978957",
+     "hgFindMatches": "ENST00000240619.3_6",
+     "posName": "TAS2R10 (ENST00000240619.3_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "taste 2 receptor member 10 (from RefSeq NM_023921.2)"
+    },
+    {
+     "position": "chr2:242792036-242801046",
+     "hgFindMatches": "ENST00000334409.10_8",
+     "posName": "PDCD1 (ENST00000334409.10_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "programmed cell death 1 (from RefSeq NM_005018.3)"
+    },
+    {
+     "position": "chr9:5784572-5833117",
+     "hgFindMatches": "ENST00000339450.10_7",
+     "posName": "ERMP1 (ENST00000339450.10_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "endoplasmic reticulum metallopeptidase 1, transcript variant 1 (from RefSeq NM_024896.3)"
+    },
+    {
+     "position": "chr3:16216187-16271672",
+     "hgFindMatches": "ENST00000339732.10_5",
+     "posName": "GALNT15 (ENST00000339732.10_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "polypeptide N-acetylgalactosaminyltransferase 15, transcript variant 1 (from RefSeq NM_054110.5)"
+    },
+    {
+     "position": "chr5:150158319-150176296",
+     "hgFindMatches": "ENST00000526627.2_4",
+     "posName": "SMIM3 (ENST00000526627.2_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "small integral membrane protein 3 (from RefSeq NM_032947.5)"
+    },
+    {
+     "position": "chr14:23340949-23350922",
+     "hgFindMatches": "ENST00000359591.9_7",
+     "posName": "LRP10 (ENST00000359591.9_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "LDL receptor related protein 10, transcript variant 1 (from RefSeq NM_014045.5)"
+    },
+    {
+     "position": "chr1:202092045-202102720",
+     "hgFindMatches": "ENST00000367282.6_4",
+     "posName": "GPR37L1 (ENST00000367282.6_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "G protein-coupled receptor 37 like 1 (from RefSeq NM_004767.5)"
+    },
+    {
+     "position": "chr16:31500796-31519712",
+     "hgFindMatches": "ENST00000327237.7_11",
+     "posName": "RUSF1 (ENST00000327237.7_11)",
+     "highlight": null,
+     "canonical": true,
+     "description": "RUS family member 1 (from RefSeq NM_022744.4)"
+    },
+    {
+     "position": "chr12:105195579-105352068",
+     "hgFindMatches": "ENST00000258538.8_6",
+     "posName": "SLC41A2 (ENST00000258538.8_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "solute carrier family 41 member 2, transcript variant 11 (from RefSeq NM_001387130.1)"
+    },
+    {
+     "position": "chr20:2797010-2798708",
+     "hgFindMatches": "ENST00000380585.2_4",
+     "posName": "TMEM239 (ENST00000380585.2_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "transmembrane protein 239, transcript variant 2 (from RefSeq NM_001167670.3)"
+    },
+    {
+     "position": "chr11:124964285-124981522",
+     "hgFindMatches": "ENST00000682305.1_3",
+     "posName": "TMEM218 (ENST00000682305.1_3)",
+     "highlight": null,
+     "canonical": true,
+     "description": "transmembrane protein 218, transcript variant 61 (from RefSeq NR_170612.1)"
+    },
+    {
+     "position": "chr13:30083551-30169825",
+     "hgFindMatches": "ENST00000380752.10_7",
+     "posName": "SLC7A1 (ENST00000380752.10_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "solute carrier family 7 member 1 (from RefSeq NM_003045.5)"
+    },
+    {
+     "position": "chr16:58699013-58718674",
+     "hgFindMatches": "ENST00000219320.9_7",
+     "posName": "SLC38A7 (ENST00000219320.9_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "solute carrier family 38 member 7, transcript variant 7 (from RefSeq NR_161424.1)"
+    },
+    {
+     "position": "chr19:36036528-36038428",
+     "hgFindMatches": "ENST00000222284.10_6",
+     "posName": "TMEM147 (ENST00000222284.10_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "transmembrane protein 147, transcript variant 1 (from RefSeq NM_032635.4)"
+    },
+    {
+     "position": "chr20:44974623-44993064",
+     "hgFindMatches": "ENST00000372230.10_7",
+     "posName": "SLC35H1 (ENST00000372230.10_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "solute carrier family 35 member C2, transcript variant 1 (from RefSeq NM_173179.4)"
+    },
+    {
+     "position": "chr17:26646226-26655711",
+     "hgFindMatches": "ENST00000226230.8_4",
+     "posName": "TMEM97 (ENST00000226230.8_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "transmembrane protein 97 (from RefSeq NM_014573.3)"
+    },
+    {
+     "position": "chr12:46576846-46662826",
+     "hgFindMatches": "ENST00000398637.10_8",
+     "posName": "SLC38A1 (ENST00000398637.10_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "solute carrier family 38 member 1, transcript variant 1 (from RefSeq NM_030674.4)"
+    },
+    {
+     "position": "chr16:2563953-2570219",
+     "hgFindMatches": "ENST00000330398.9_4",
+     "posName": "ATP6V0C (ENST00000330398.9_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "ATPase H+ transporting V0 subunit c, transcript variant 1 (from RefSeq NM_001694.4)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_025239.4",
+     "posName": "NM_025239.4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_025239",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_025239) programmed cell death 1 ligand 2 precursor"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5534742-5557742",
+     "hgFindMatches": "NM_001025220",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001025220) programmed cell death 1 ligand 2 precursor"
+    },
+    {
+     "position": "chr9:5522553-5570839",
+     "hgFindMatches": "NM_001290244",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001290244) programmed cell death 1 ligand 2 precursor"
+    },
+    {
+     "position": "chr9:5510656-5570104",
+     "hgFindMatches": "NM_001083599",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001083599) programmed cell death 1 ligand 2 precursor"
+    },
+    {
+     "position": "chr9:5534851-5570071",
+     "hgFindMatches": "NM_001107582",
+     "posName": "Pdcd1lg2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001107582) programmed cell death 1 ligand 2 precursor"
+    },
+    {
+     "position": "chr9:5534743-5570097",
+     "hgFindMatches": "NM_001292036",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001292036) programmed cell death 1 ligand 2 precursor"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5485745-5571282",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5517066-5571282",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5485745-5571282",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510491-5571282",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5517066-5571282",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510491-5571253",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510531-5571252",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5517066-5571252",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510491-5571253",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510531-5571252",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5517066-5571252",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510531-5571282",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "PDCD1LG2",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510545-5571282",
+     "hgFindMatches": "Pdcd1lg2_44850",
+     "posName": "Pdcd1lg2_44850",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC074766",
+     "hgFindMatches": "BC074766",
+     "posName": "BC074766",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC074766 - Homo sapiens programmed cell death 1 ligand 2, mRNA (cDNA clone MGC:103803 IMAGE:30915184), complete cds."
+    },
+    {
+     "position": "BC113678",
+     "hgFindMatches": "BC113678",
+     "posName": "BC113678",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC113678 - Homo sapiens programmed cell death 1 ligand 2, mRNA (cDNA clone MGC:142238 IMAGE:8322730), complete cds."
+    },
+    {
+     "position": "BC113680",
+     "hgFindMatches": "BC113680",
+     "posName": "BC113680",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC113680 - Homo sapiens programmed cell death 1 ligand 2, mRNA (cDNA clone MGC:142240 IMAGE:8322732), complete cds."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC104138",
+     "hgFindMatches": "BC104138",
+     "posName": "BC104138",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC104138 - Mus musculus programmed cell death 1 ligand 2, mRNA (cDNA clone MGC:124039 IMAGE:40045578), complete cds."
+    },
+    {
+     "position": "BC104139",
+     "hgFindMatches": "BC104139",
+     "posName": "BC104139",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC104139 - Mus musculus programmed cell death 1 ligand 2, mRNA (cDNA clone MGC:124040 IMAGE:40045580), complete cds."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510545-5571282",
+     "hgFindMatches": "ENST00000397745",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000397745)"
+    },
+    {
+     "position": "chr9:5510570-5571252",
+     "hgFindMatches": "ENST00000397747",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000397747)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510570-5571252",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000051634",
+     "posName": "OTTHUMT00000051634",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510545-5571282",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000397745",
+     "posName": "ENST00000397745",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr9:5510570-5571252",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000397747",
+     "posName": "ENST00000397747",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr9:5510570-5571252",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000197646",
+     "posName": "PDCD1LG2",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

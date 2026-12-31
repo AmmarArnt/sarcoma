@@ -1,0 +1,250 @@
+{
+ "HLA-A": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "+",
+  "tss": 29910308,
+  "transcript": "NM_002116.8",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   29910308
+  ]
+ },
+ "HLA-B": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "-",
+  "tss": 31324956,
+  "transcript": "NM_005514.8",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   31324956
+  ]
+ },
+ "HLA-C": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "-",
+  "tss": 31239869,
+  "transcript": "NM_002117.6",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   31239869
+  ]
+ },
+ "HLA-E": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "+",
+  "tss": 30457285,
+  "transcript": "NM_005516.6",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   30457285
+  ]
+ },
+ "B2M": {
+  "status": "OK",
+  "chrom": "chr15",
+  "strand": "+",
+  "tss": 45003714,
+  "transcript": "NM_004048.4",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   45003714
+  ]
+ },
+ "TAP1": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "-",
+  "tss": 32821481,
+  "transcript": "NM_000593.6",
+  "n_transcripts": 2,
+  "all_annotated_tss": [
+   32820538,
+   32821481
+  ]
+ },
+ "TAP2": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "-",
+  "tss": 32806516,
+  "transcript": "NM_018833.3",
+  "n_transcripts": 2,
+  "all_annotated_tss": [
+   32806516
+  ]
+ },
+ "PSMB8": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "-",
+  "tss": 32812456,
+  "transcript": "NM_004159.5",
+  "n_transcripts": 2,
+  "all_annotated_tss": [
+   32811824,
+   32812456
+  ]
+ },
+ "PSMB9": {
+  "status": "OK",
+  "chrom": "chr6",
+  "strand": "+",
+  "tss": 32821968,
+  "transcript": "NM_002800.5",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   32821968
+  ]
+ },
+ "NLRC5": {
+  "status": "OK",
+  "chrom": "chr16",
+  "strand": "+",
+  "tss": 57023468,
+  "transcript": "NM_001384960.1",
+  "n_transcripts": 35,
+  "all_annotated_tss": [
+   57023468
+  ]
+ },
+ "CD274": {
+  "status": "OK",
+  "chrom": "chr9",
+  "strand": "+",
+  "tss": 5450541,
+  "transcript": "NM_001267706.2",
+  "n_transcripts": 4,
+  "all_annotated_tss": [
+   5450541
+  ]
+ },
+ "PDCD1LG2": {
+  "status": "OK",
+  "chrom": "chr9",
+  "strand": "+",
+  "tss": 5510530,
+  "transcript": "NM_025239.4",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   5510530
+  ]
+ },
+ "STAT1": {
+  "status": "OK",
+  "chrom": "chr2",
+  "strand": "-",
+  "tss": 191878897,
+  "transcript": "NM_001384881.1",
+  "n_transcripts": 14,
+  "all_annotated_tss": [
+   191878897
+  ]
+ },
+ "IRF1": {
+  "status": "OK",
+  "chrom": "chr5",
+  "strand": "-",
+  "tss": 131826465,
+  "transcript": "NM_002198.3",
+  "n_transcripts": 5,
+  "all_annotated_tss": [
+   131826465
+  ]
+ },
+ "ETV4": {
+  "status": "OK",
+  "chrom": "chr17",
+  "strand": "-",
+  "tss": 41623708,
+  "transcript": "NM_001079675.5",
+  "n_transcripts": 8,
+  "all_annotated_tss": [
+   41607803,
+   41623267,
+   41623708
+  ]
+ },
+ "ETV5": {
+  "status": "OK",
+  "chrom": "chr3",
+  "strand": "-",
+  "tss": 185826878,
+  "transcript": "NM_004454.3",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   185826878
+  ]
+ },
+ "DUSP6": {
+  "status": "OK",
+  "chrom": "chr12",
+  "strand": "-",
+  "tss": 89746278,
+  "transcript": "NM_001946.4",
+  "n_transcripts": 2,
+  "all_annotated_tss": [
+   89746278
+  ]
+ },
+ "DUSP4": {
+  "status": "OK",
+  "chrom": "chr8",
+  "strand": "-",
+  "tss": 29208201,
+  "transcript": "NM_001394.7",
+  "n_transcripts": 2,
+  "all_annotated_tss": [
+   29206322,
+   29208201
+  ]
+ },
+ "CCNE1": {
+  "status": "OK",
+  "chrom": "chr19",
+  "strand": "+",
+  "tss": 30302897,
+  "transcript": "NM_001322262.2",
+  "n_transcripts": 4,
+  "all_annotated_tss": [
+   30302897
+  ]
+ },
+ "ACTB": {
+  "status": "OK",
+  "chrom": "chr7",
+  "strand": "-",
+  "tss": 5570232,
+  "transcript": "NM_001101.5",
+  "n_transcripts": 1,
+  "all_annotated_tss": [
+   5570232
+  ]
+ },
+ "GAPDH": {
+  "status": "OK",
+  "chrom": "chr12",
+  "strand": "+",
+  "tss": 6643682,
+  "transcript": "NM_001357943.2",
+  "n_transcripts": 6,
+  "all_annotated_tss": [
+   6643682,
+   6644429
+  ]
+ },
+ "RPL13A": {
+  "status": "OK",
+  "chrom": "chr19",
+  "strand": "+",
+  "tss": 49990864,
+  "transcript": "NM_001270491.2",
+  "n_transcripts": 3,
+  "all_annotated_tss": [
+   49990864
+  ]
+ }
+}
