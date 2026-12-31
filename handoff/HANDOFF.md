@@ -90,6 +90,113 @@ number** (`sims/00-INDEX.md`, taken from `origin/main`, never from a stale branc
 
 ---
 
+## Night 21 — 2026-12-31 (lanes chosen by STALENESS: **V4** mandatory, **`mrna-vaccine-research`** drawn at random)
+
+> ⚠ **WRITTEN INCREMENTALLY. If this section stops at a `<!-- N21-PENDING -->` marker, the night was wrapped
+> up before that part landed — read the lane summaries directly:**
+> `simulation-output/v4-immune-watchdog/v4-night21-summary.md` and
+> `simulation-output/mrna-vaccine-research/mrna-night21-summary.md`, plus
+> `simulation-output/evidence-refresh-2026-12-31-night21.md` (the scan triage, which landed first and is
+> complete).
+
+**Branch `AmmarArnt/nightly-research-n21`, cut fresh from `origin/main` at `1799b0c`** (night 20, PR #75).
+**Night number settled by ADR-0037:** night 20 was the second run of 2026-12-30, this is the **first run of
+2026-12-31**, so it is **night 21**. Numbering taken from `origin/main`, not from any branch: **last ADR
+0038; sims 55 (V4) and 56 (mRNA lane, a deliberate gap if that lane ran no simulation).** Sim 50 remains a
+deliberate gap. **`sims/00-INDEX.md` is the authority for sim numbers, not a handoff sentence** — the
+defect night 20 §2 recorded.
+
+**The orchestrator ran on `claude-opus-5`, and the Fable experiment is OVER.** Night 20 ran a
+`claude-fable-5-2` orchestrator; it was flagged by a classifier mid-handoff and then stalled at an
+unanswerable prompt. **`claude-fable-5-2`, Opus 5.5 and Opus 5.6 are all out for the orchestrator.**
+**Both lane leads were spawned through the Agent tool with `model: opus` named EXPLICITLY** rather than
+relying on inheritance — the tool's `model` field is an enum (`opus`/`sonnet`/`haiku`/`fable`) and does not
+take a full model ID, so `claude-opus-5` was named in the only form the tool accepts. This is
+non-negotiable and costs nothing: it means a future change to the orchestrator's model can never silently
+drag the reasoning lanes along with it. **Specialists were directed to `model: sonnet`.** **No file under
+`.claude/` was written by anyone** — mandate content lives in `agent-mandates/`, and `.claude/agents/`
+holds only loader stubs (ADR-0036).
+
+### 0. Lane selection, and the record night 22 needs
+
+| Vector | Last pass | Staleness as night 22 opens |
+|---|---|---|
+| V1 | night 20 | **2** |
+| **V2** | **night 19** | **⚠⚠ 3 — MUST BE A LANE ON NIGHT 22** |
+| V3 | night 20 | **2** |
+| **V4** | **night 21 (tonight)** | **1** |
+| **`mrna-vaccine-research`** | **night 21 (tonight)** | **1** |
+
+> **NIGHT 22 MUST INCLUDE V2.** It reaches the three-night bound, which is the rule the owner set on
+> 2026-12-27: no vector waits more than three nights for a pass. **The second lane is a V1 / V3 draw at
+> staleness 2.**
+
+**Tonight's lanes.** **V4 was MANDATORY** — it was at the three-night bound as night 21 opened (last pass
+night 18). **The second lane was a V2 / `mrna-vaccine-research` tie at staleness 2, broken AT RANDOM
+before the spec was written, and `mrna-vaccine-research` won.** Not a judgement about either. ⚠ **That is
+precisely why V2 is now the stalest vector and is mandatory on night 22** — the random draw deferred it,
+and the bound does not forgive a deferral twice.
+
+### 1. ✅ The scan triage — landed first, complete, and it resolves all three flagged trial checks
+
+**`simulation-output/evidence-refresh-2026-12-31-night21.md`**, written by the orchestrator in the main
+thread while the lanes worked. **Cheap verification before expensive simulation**, which is the order the
+night was told to work in.
+
+- **Nine PMIDs re-fetched live from NCBI** via `scripts/pubmed_fetch.py`. **All nine resolve.** ⚠ **Two
+  return NO ABSTRACT** (`43255102`, a commentary; `43251311`, which **PubMed dates 2027, not 2026**) — both
+  recorded as title-only rather than summarised from their titles.
+- **All three flagged trial-status checks re-queried live, 2026-12-31, four records, all HTTP 200.**
+  **`NCT06820957`** is **TERMINATED**, `whyStopped` **"Drug supply issues"**, actual enrolment **2** — and
+  ✅ **the catalog already carries it correctly in four places**, including its **ADR-0013 R5** classification
+  and the "no negative biology" reading. **`NCT06414434`** **ACTIVE_NOT_RECRUITING** at **F3** — correct, and
+  its estimated completion **2027-06-01** matches the live `completionDate` exactly. **`NCT07089992`**
+  **RECRUITING** — correct in substance. ⚠ **Two date drifts recorded rather than silently fixed:**
+  `NCT06820957`'s last update is **2026-10-05** where two files say 2026-10-02, and `NCT07089992`'s is
+  **2026-07-28** where the register says 2026-07-27.
+- ⚠ **ONE GENUINELY STALE CELL, and the decision taken about it is in §6:** **`protocol-v3.md` §202 carries
+  `NCT02389244` (REGOBONE Cohort E) as `ACTIVE_NOT_RECRUITING`. It is `COMPLETED`** — actual completion
+  **2025-09-03**, last update 2026-07-21, actual enrolment 163, **`hasResults` false**. So it is now
+  **unreported for ~16 months.** ⚠⚠ **The substantive reading survives the status change unharmed: it is
+  `R0` — a REPORTING failure, not a negative result — and together with `NCT06820957`'s R5 closure, the
+  regorafenib question in round-cell sarcoma is UNANSWERED AT BOTH ENDS.**
+- ⭐⭐ **The night's one method find, and it is a cross-night convergence nobody engineered.** **PMID
+  43253589** (two HDACi × doxorubicin in 143B osteosarcoma, a reanalysis of `GSE218036`) reports a
+  DNA-repair transcriptional divergence between abexinostat and belinostat — **and then deflates it in its
+  own abstract: after adjustment for E2F Targets the estimate's robust interval SPANS ZERO (−0.516 to
+  +0.010), and the authors say the difference "may therefore reflect variation in proliferation or
+  cell-cycle arrest at 24 h."** **That is the SAME arrest-vs-direct-regulation confound night 20's V3 lane
+  hit on *WEE1*** (its rise travels with a p21 rise), arrived at independently, on a different axis, by a
+  different route. **It raises the priority of night 20 §8 priority 2** — an equal-magnitude arrest imposed
+  by an unrelated route — and it converges with `K-54-D1`, where a CDK2-inhibitor arrest signature did not
+  appear against a 0.90 prior. ⚠ **A methodology finding, which must NEVER be ranked above a real-data one**
+  (ADR-0009). **Handed to V2 as a labelled handover for night 22**; `GSE218036` is public and reusable but
+  **has not been opened and must be read at sample level before it is relayed as a resource** (ADR-0038).
+- **Three items the scan flagged as worth a look were CHECKED rather than assumed, and all three came back
+  negative for this stratum** — the undifferentiated-uterine-sarcoma case report has **no molecular workup
+  at all** (IHC only), the therapy-related sarcoma case is on the **radiation** axis not the alkylator one,
+  and the histiocytic-sarcoma transdifferentiation case (⭐ identical IGH/IGL rearrangements across three
+  tumours, a real lineage-plasticity precedent) is **haematologic lineage, `n = 1`**, and belongs to the
+  Tumorigenesis / Cell-of-Origin team's artifact set, not to a vector. **Recording a checked negative is
+  the point.**
+- ⚠ **Every item routed to V1, V2 or V3 is marked `UNEXAMINED` — NOT YET EXAMINED — because those vectors
+  were not dispatched. Never "found infeasible."** That includes the Timosaponin A-III natural-product item
+  (V1), whose **exposure-feasibility question comes first**, exactly as `L-V1-POLYPHENOL-EXPOSURE-DROP` was
+  handled, and for which **no pharmacokinetic figure was read**.
+- ⚠ **The CDKN2A/B GIST preprint is explicitly REFUSED as a licence for night 20's two open cell-cycle
+  items** (per-tumour `CDKN2A` against the detection floor; ***CCNE1* copy number, never searched at all**).
+  A prognostic association in GIST transfers to this class at approximately nothing, and both items still
+  **belong to no current vector**.
+- **Nils, and they are true nils:** ClinicalTrials.gov's broad query returned **ZERO** for the window — **a
+  genuine nil, not a broken query**; CTIS returned nothing newer than **23/12/2026**; archive.org returned
+  `numFound: 0`, a **clean** nil and the **fourteenth consecutive** one — **spend no further budget there**;
+  conference abstracts are out of season. **A nil in five sources is a statement about five sources, never
+  about the world** (ADR-0026).
+
+<!-- N21-PENDING: §2 the V4 lane · §3 the mRNA lane · §4 the guild relays · §5 K1 · §6 decisions taken without asking · §7 for night 22 · §8 do NOT do these · §9 verification and tooling record -->
+
+---
+
 ## Night 20 — 2026-12-30, SECOND run of the day (lanes chosen by STALENESS: **V3** mandatory, **V1** drawn at random)
 
 > ⚠ **WRITTEN INCREMENTALLY. If this section stops at a `<!-- N20-PENDING -->` marker, the night was wrapped
