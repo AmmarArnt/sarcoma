@@ -34,7 +34,9 @@ Perishable facts are **re-verified live**.
 
 **Which artifact answers which question → `docs/13-artifact-index.md`** (executed sims:
 `sims/00-INDEX.md`; architecture: `docs/06–14`). Headline catalog: **`protocol-v5.md`** (Era B; v1–v4
-retained in Era-A framing). Three rules from that index bind every change: **maintain
+retained in Era-A framing — and **every PERISHABLE cell in a retained version is STALE BY DEFAULT**: a
+stale trial/regulatory status there is corrected **forward**, into `findings-ranking.md` and the night's
+evidence refresh, and **never in place**, ADR-0039). Three rules from that index bind every change: **maintain
 `findings-ranking.md`** — add/update a row in the same change as any new result or changed feasibility
 band; promotion to the next `protocol-vN.md` is **user-gated**; **`leads-register.md` governs what leaves
 the repo — only `OWNER-READY` (≥3 independent nights) may reach the owner.** Exactly one row qualifies
