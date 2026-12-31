@@ -8,6 +8,15 @@ to executed code on downloaded data or a live API; where data was unavailable it
 Run from the repo root with the project venv: `.venv/bin/python`
 (Raw downloads are cached under each sim's `data/` and are gitignored; scripts re-download on demand.)
 
+> ⚠⚠ **THIS FILE IS THE AUTHORITY FOR SIM NUMBERS. A handoff sentence is NOT** — that is the defect night
+> 20 §2 recorded, when a lane was dispatched as "Sim 50" on the strength of a handoff line calling 50
+> *"free"* and had to be renumbered mid-flight. **Take the next number from `origin/main`, from here.**
+>
+> **RESERVED AT DISPATCH, night 21 (2026-12-31): 55 = the V4 lane · 56 = the `mrna-vaccine-research`
+> lane.** **If either lane ran no simulation, its number is a DELIBERATE GAP, not a missing artifact** —
+> do not renumber and **do not reuse 55 or 56 on a later night.** **Sim 50 likewise stays a deliberate
+> gap** (see the note under Sim 51), as do 49/50's night-19 reservations.
+
 | # | Simulation | Real input | Engine | Headline result |
 |---|---|---|---|---|
 | 1 | Signature reversal | GEO **GSE60740** (IB120 CIC-DUX4 on/off) | L1000CDS2 API | Top reversers = **IGF1R→PI3K/AKT/mTOR, CDK4/6, MEK** |
