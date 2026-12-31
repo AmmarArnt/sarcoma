@@ -1,0 +1,10 @@
+PRAME, a cancer-testis antigen also called preferentially expressed antigen in melanoma, was measured
+in CIC-DUX4 sarcoma primary tumour biopsies and compared against EWSR1-NFATc2 round cell sarcoma, an
+EWSR1 non-ETS entity. The panel also covered MAGEA4, MAGEA1 and CTAG2. CTAG1B, also known as NY-ESO-1,
+together with MAGEA3 and MAGEA2, had no probeset on the array platform and was not measurable.
+The CIC-DUX4 shRNA knockdown arm used the IB120 cell line and was gated on the canonical fusion targets
+ETV4, ETV5, DUSP6, SPRY4 and CCND2. The reproduction gate used HLA-A, HLA-B, HLA-C, B2M, TAP1, NLRC5,
+PSMB9, HLA-E and ENPP1. Housekeeping controls were ACTB, GAPDH, TUBB, RPL13A and PPIA. Comparator
+entities named for transfer class were Ewing sarcoma, BCOR rearranged sarcoma, synovial sarcoma, myxoid
+liposarcoma and melanoma. The standard of care backbone referenced is vincristine, doxorubicin,
+cyclophosphamide, ifosfamide and etoposide. SLFN11 is predicted but never measured in this tumour.

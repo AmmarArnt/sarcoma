@@ -1,0 +1,71 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	SLFN12	0.939	0	6
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.942	11	17
+oncology_detection_superclinical	Gene_or_gene_product	PDE3A	0.947	62	67
+oncology_detection_superclinical	Gene_or_gene_product	SLFN12	0.942	72	78
+oncology_detection_superclinical	Simple_chemical	velcrin	0.914	105	112
+oncology_detection_superclinical	Simple_chemical	DNMDP	0.956	131	136
+oncology_detection_superclinical	Simple_chemical	OPB-171775	0.936	138	148
+oncology_detection_superclinical	Simple_chemical	anagrelide	0.971	170	180
+oncology_detection_superclinical	Gene_or_gene_product	tRNALeu	0.934	202	209
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.938	216	222
+oncology_detection_superclinical	Gene_or_gene_product	RPA1	0.935	229	233
+oncology_detection_superclinical	Gene_or_gene_product	MCM3	0.939	238	242
+oncology_detection_superclinical	Simple_chemical	camptothecin	0.958	279	291
+oncology_detection_superclinical	Cell	cells	0.935	308	313
+oncology_detection_superclinical	Gene_or_gene_product	topoisomerase	0.811	317	330
+oncology_detection_superclinical	Simple_chemical	cisplatin	0.925	343	352
+oncology_detection_superclinical	Simple_chemical	temozolomide	0.952	354	366
+oncology_detection_superclinical	Simple_chemical	olaparib	0.952	368	376
+oncology_detection_superclinical	Simple_chemical	talazoparib	0.951	381	392
+oncology_detection_superclinical	Cancer	Gastrointestinal stromal tumor	0.943	394	424
+oncology_detection_superclinical	Gene_or_gene_product	KIT	0.946	438	441
+oncology_detection_superclinical	Gene_or_gene_product	PDGFRA	0.950	446	452
+oncology_detection_superclinical	Simple_chemical	imatinib	0.957	470	478
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.942	480	493
+oncology_detection_superclinical	Gene_or_gene_product	EWS-FLI1	0.943	504	512
+oncology_detection_superclinical	Gene_or_gene_product	SLFN11	0.951	517	523
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.822	525	541
+oncology_detection_superclinical	Cell	Osteosarcoma 143B cells	0.900	543	566
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.943	580	591
+oncology_detection_superclinical	Simple_chemical	PCI-24781	0.957	593	602
+oncology_detection_superclinical	Simple_chemical	PXD101	0.950	607	613
+oncology_detection_superclinical	Simple_chemical	belinostat	0.958	615	625
+oncology_detection_superclinical	Gene_or_gene_product	HDAC	0.936	628	632
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.962	645	655
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.947	657	673
+oncology_detection_superclinical	Simple_chemical	vincristine	0.954	675	686
+oncology_detection_superclinical	Simple_chemical	etoposide	0.966	688	697
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.926	699	703
+oncology_detection_superclinical	Gene_or_gene_product	HSP90	0.947	705	710
+oncology_detection_superclinical	Gene_or_gene_product	ACSL4	0.938	712	717
+oncology_detection_superclinical	Gene_or_gene_product	ferroptosis	0.792	719	730
+oncology_detection_superclinical	Gene_or_gene_product	NOD2	0.942	775	779
+oncology_detection_superclinical	Gene_or_gene_product	NLRP3	0.951	781	786
+oncology_detection_superclinical	Gene_or_gene_product	E2F	0.919	788	791
+oncology_detection_superclinical	Gene_or_gene_product	MCL1	0.942	818	822
+oncology_detection_superclinical	Gene_or_gene_product	GCN2	0.946	824	828
+oncology_detection_superclinical	Gene_or_gene_product	eIF3	0.950	830	834
+disease_detection_superclinical	DISEASE	Gastrointestinal stromal tumor	0.962	394	424
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.961	480	493
+disease_detection_superclinical	DISEASE	sarcoma	0.936	534	541
+disease_detection_superclinical	DISEASE	Osteosarcoma	0.958	543	555
+pharma_detection_superclinical	CHEM	velcrin	0.823	105	112
+pharma_detection_superclinical	CHEM	DNMDP	0.926	131	136
+pharma_detection_superclinical	CHEM	OPB-171775	0.931	138	148
+pharma_detection_superclinical	CHEM	BAY 2666605	0.952	153	164
+pharma_detection_superclinical	CHEM	anagrelide	0.945	170	180
+pharma_detection_superclinical	CHEM	camptothecin	0.941	279	291
+pharma_detection_superclinical	CHEM	cisplatin	0.925	343	352
+pharma_detection_superclinical	CHEM	temozolomide	0.936	354	366
+pharma_detection_superclinical	CHEM	olaparib	0.943	368	376
+pharma_detection_superclinical	CHEM	talazoparib	0.940	381	392
+pharma_detection_superclinical	CHEM	imatinib	0.936	470	478
+pharma_detection_superclinical	CHEM	doxorubicin	0.933	580	591
+pharma_detection_superclinical	CHEM	PCI-24781	0.953	593	602
+pharma_detection_superclinical	CHEM	PXD101	0.929	607	613
+pharma_detection_superclinical	CHEM	belinostat	0.927	615	625
+pharma_detection_superclinical	CHEM	ifosfamide	0.944	645	655
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.943	657	673
+pharma_detection_superclinical	CHEM	vincristine	0.936	675	686
+pharma_detection_superclinical	CHEM	etoposide	0.941	688	697

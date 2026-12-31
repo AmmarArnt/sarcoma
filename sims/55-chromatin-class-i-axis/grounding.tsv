@@ -1,0 +1,56 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	sarcoma	0.953	46	53
+disease_detection_superclinical	DISEASE	melanoma	0.945	1275	1283
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.936	0	8
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.832	31	53
+oncology_detection_superclinical	Gene_or_gene_product	histone H3	0.936	54	64
+oncology_detection_superclinical	Gene_or_gene_product	27	0.781	72	74
+oncology_detection_superclinical	Gene_or_gene_product	E1A binding protein p300 acetyltransferase
+major histocompatibility complex class I heavy chain
+human leukocyte antigen A	0.918	107	228
+oncology_detection_superclinical	Gene_or_gene_product	human leukocyte antigen B	0.916	230	255
+oncology_detection_superclinical	Gene_or_gene_product	human leukocyte antigen C
+human leukocyte antigen E
+beta-2 microglobulin
+transporter associated with antigen processing 1	0.874	257	378
+oncology_detection_superclinical	Gene_or_gene_product	associated with antigen processing 2
+proteasome subunit beta type-8	0.854	395	462
+oncology_detection_superclinical	Gene_or_gene_product	proteasome subunit beta type-9	0.915	467	497
+oncology_detection_superclinical	Gene_or_gene_product	NLR family	0.654	524	534
+oncology_detection_superclinical	Gene_or_gene_product	I	0.779	566	567
+oncology_detection_superclinical	Gene_or_gene_product	programmed death-ligand 1	0.863	583	608
+oncology_detection_superclinical	Gene_or_gene_product	programmed death-ligand 2
+signal transducer and activator of transcription 1
+interferon regulatory factor 1
+ETS variant transcription factor 4	0.898	613	755
+oncology_detection_superclinical	Gene_or_gene_product	ETS variant transcription factor 5
+dual specificity phosphatase 4	0.890	760	825
+oncology_detection_superclinical	Gene_or_gene_product	dual specificity phosphatase 6
+cyclin E1
+small interfering RNA	0.863	830	892
+oncology_detection_superclinical	Gene_or_gene_product	interferon gamma	0.946	969	985
+oncology_detection_superclinical	Gene_or_gene_product	interferon	0.937	1001	1011
+oncology_detection_superclinical	Cell	natural killer cell	0.724	1029	1048
+oncology_detection_superclinical	Simple_chemical	abemaciclib	0.960	1074	1085
+oncology_detection_superclinical	Simple_chemical	palbociclib	0.953	1087	1098
+oncology_detection_superclinical	Simple_chemical	ribociclib	0.940	1103	1113
+oncology_detection_superclinical	Gene_or_gene_product	cyclin-dependent kinase 4	0.838	1114	1139
+oncology_detection_superclinical	Gene_or_gene_product	6	0.469	1144	1145
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.951	1157	1167
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.922	1169	1185
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.806	1187	1198
+oncology_detection_superclinical	Simple_chemical	vincristine	0.951	1200	1211
+oncology_detection_superclinical	Simple_chemical	etoposide	0.961	1216	1225
+oncology_detection_superclinical	Cancer	melanoma	0.839	1275	1283
+oncology_detection_superclinical	Gene_or_gene_product	retinoblastoma protein
+DNA methyltransferase 1	0.929	1284	1330
+anatomy_detection_electramed	Anatomy	CIC-rearranged sarcoma
+histone H3 lysine	0.758	31	71
+anatomy_detection_electramed	Anatomy	leukocyte	0.668	209	218
+anatomy_detection_electramed	Anatomy	leukocyte	0.695	236	245
+anatomy_detection_electramed	Anatomy	leukocyte	0.542	263	272
+anatomy_detection_electramed	Anatomy	leukocyte	0.748	289	298
+anatomy_detection_electramed	Anatomy	chromatin	0.944	928	937
+anatomy_detection_electramed	Anatomy	natural killer cell	0.927	1029	1048
+anatomy_detection_electramed	Anatomy	melanoma
+retinoblastoma	0.955	1275	1298

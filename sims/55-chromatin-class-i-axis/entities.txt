@@ -1,0 +1,25 @@
+CIC-DUX4 fusion oncoprotein in CIC-rearranged sarcoma
+histone H3 lysine 27 acetylation at promoter regions
+E1A binding protein p300 acetyltransferase
+major histocompatibility complex class I heavy chain
+human leukocyte antigen A, human leukocyte antigen B, human leukocyte antigen C
+human leukocyte antigen E
+beta-2 microglobulin
+transporter associated with antigen processing 1 and transporter associated with antigen processing 2
+proteasome subunit beta type-8 and proteasome subunit beta type-9 immunoproteasome subunits
+NLR family CARD domain containing 5 class I transactivator
+programmed death-ligand 1 and programmed death-ligand 2
+signal transducer and activator of transcription 1
+interferon regulatory factor 1
+ETS variant transcription factor 4 and ETS variant transcription factor 5
+dual specificity phosphatase 4 and dual specificity phosphatase 6
+cyclin E1
+small interfering RNA knockdown of the fusion transcript
+chromatin immunoprecipitation sequencing
+interferon gamma signalling and interferon stimulated genes
+natural killer cell missing-self recognition
+abemaciclib, palbociclib and ribociclib cyclin-dependent kinase 4 and 6 inhibitors
+ifosfamide, cyclophosphamide, doxorubicin, vincristine and etoposide chemotherapy
+preferentially expressed antigen in melanoma
+retinoblastoma protein
+DNA methyltransferase 1

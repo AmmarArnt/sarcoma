@@ -1,0 +1,1238 @@
+{
+ "downloadTime": "2026:12:31T00:19:20Z",
+ "downloadTimeStamp": 1798676360,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "hgFindMatches": "HGNC%3A3070",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false,
+     "description": "dual specificity phosphatase 4"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "hgFindMatches": "ENST00000240100.7_8",
+     "posName": "DUSP4 (ENST00000240100.7_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "dual specificity phosphatase 4, transcript variant 1 (from RefSeq NM_001394.7)"
+    },
+    {
+     "position": "chr1:151132224-151138378",
+     "hgFindMatches": "ENST00000368908.10_7",
+     "posName": "LYSMD1 (ENST00000368908.10_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "LysM domain containing 1, transcript variant 1 (from RefSeq NM_212551.5)"
+    },
+    {
+     "position": "chr15:52015208-52029852",
+     "hgFindMatches": "ENST00000267838.7_7",
+     "posName": "LYSMD2 (ENST00000267838.7_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "LysM domain containing 2, transcript variant 1 (from RefSeq NM_153374.3)"
+    },
+    {
+     "position": "chr19:9633899-9649321",
+     "hgFindMatches": "ENST00000253115.7_11",
+     "posName": "ZNF426 (ENST00000253115.7_11)",
+     "highlight": null,
+     "canonical": true,
+     "description": "zinc finger protein 426, transcript variant 1 (from RefSeq NM_024106.3)"
+    },
+    {
+     "position": "chr8:96146013-96168913",
+     "hgFindMatches": "ENST00000315367.4_5",
+     "posName": "PLEKHF2 (ENST00000315367.4_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "pleckstrin homology and FYVE domain containing 2 (from RefSeq NM_024613.4)"
+    },
+    {
+     "position": "chr9:140317845-140328858",
+     "hgFindMatches": "ENST00000683555.1_5",
+     "posName": "NOXA1 (ENST00000683555.1_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "NADPH oxidase activator 1, transcript variant 2 (from RefSeq NM_001256067.2)"
+    },
+    {
+     "position": "chr7:99156265-99174076",
+     "hgFindMatches": "ENST00000252713.9_12",
+     "posName": "ZNF655 (ENST00000252713.9_12)",
+     "highlight": null,
+     "canonical": true,
+     "description": "zinc finger protein 655, transcript variant 1 (from RefSeq NM_138494.3)"
+    },
+    {
+     "position": "chr16:30125426-30134541",
+     "hgFindMatches": "ENST00000263025.9_8",
+     "posName": "MAPK3 (ENST00000263025.9_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "mitogen-activated protein kinase 3, transcript variant 1 (from RefSeq NM_002746.3)"
+    },
+    {
+     "position": "chr10:102759565-102767590",
+     "hgFindMatches": "ENST00000454422.2_5",
+     "posName": "LZTS2 (ENST00000454422.2_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "leucine zipper tumor suppressor 2, transcript variant 3 (from RefSeq NM_001318100.2)"
+    },
+    {
+     "position": "chr9:123664671-123689074",
+     "hgFindMatches": "ENST00000373887.8_7",
+     "posName": "TRAF1 (ENST00000373887.8_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "TNF receptor associated factor 1, transcript variant 1 (from RefSeq NM_005658.5)"
+    },
+    {
+     "position": "chr2:171785763-171823640",
+     "hgFindMatches": "ENST00000234160.5_6",
+     "posName": "GORASP2 (ENST00000234160.5_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "golgi reassembly stacking protein 2, transcript variant 1 (from RefSeq NM_015530.5)"
+    },
+    {
+     "position": "chr5:179660143-179719083",
+     "hgFindMatches": "ENST00000452135.7_14",
+     "posName": "MAPK9 (ENST00000452135.7_14)",
+     "highlight": null,
+     "canonical": true,
+     "description": "mitogen-activated protein kinase 9, transcript variant JNK2-a2 (from RefSeq NM_002752.5)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29206322",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_057158.4",
+     "posName": "NM_057158.4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001394.7",
+     "posName": "NM_001394.7",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190579-29206322",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_057158",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_057158) dual specificity protein phosphatase 4 isoform 2"
+    },
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001394",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001394) dual specificity protein phosphatase 4 isoform 1"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29194543-29207795",
+     "hgFindMatches": "NM_001016109",
+     "posName": "dusp4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001016109) dual specificity protein phosphatase 4"
+    },
+    {
+     "position": "chr8:29194543-29207795",
+     "hgFindMatches": "NM_201171",
+     "posName": "dusp4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_201171) dual specificity protein phosphatase 4"
+    },
+    {
+     "position": "chr8:29194543-29207796",
+     "hgFindMatches": "NM_204838",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_204838) dual specificity protein phosphatase 4"
+    },
+    {
+     "position": "chr8:29194543-29207795",
+     "hgFindMatches": "NM_022199",
+     "posName": "Dusp4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_022199) dual specificity protein phosphatase 4"
+    },
+    {
+     "position": "chr8:29193248-29207908",
+     "hgFindMatches": "NM_176933",
+     "posName": "Dusp4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_176933) dual specificity protein phosphatase 4"
+    },
+    {
+     "position": "chr8:29193987-29207930",
+     "hgFindMatches": "NM_001206953",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001206953) dual specificity protein phosphatase 4"
+    },
+    {
+     "position": "chr8:29207360-29207795",
+     "hgFindMatches": "NM_001096254",
+     "posName": "dusp4.S",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001096254) dual specificity phosphatase 4 S homeolog"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29206322",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29190581-29208245",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29206322",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29190581-29208245",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208201",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "DUSP4",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29193611-29208185",
+     "hgFindMatches": "Dusp4_27724",
+     "posName": "Dusp4_27724",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29193611-29208185",
+     "hgFindMatches": "Dusp4_27723",
+     "posName": "Dusp4_27723",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29193611-29208185",
+     "hgFindMatches": "Dusp4_27722",
+     "posName": "Dusp4_27722",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC002671",
+     "hgFindMatches": "BC002671",
+     "posName": "BC002671",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC002671 - Homo sapiens dual specificity phosphatase 4, mRNA (cDNA clone MGC:3713 IMAGE:3605895), complete cds."
+    },
+    {
+     "position": "BC014565",
+     "hgFindMatches": "BC014565",
+     "posName": "BC014565",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC014565 - Homo sapiens dual specificity phosphatase 4, mRNA (cDNA clone MGC:2119 IMAGE:3050199), complete cds."
+    },
+    {
+     "position": "AK314820",
+     "hgFindMatches": "AK314820",
+     "posName": "AK314820",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK314820 - Homo sapiens cDNA, FLJ95698, Homo sapiens dual specificity phosphatase 4 (DUSP4), transcript variant 1, mRNA."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC164196",
+     "hgFindMatches": "BC164196",
+     "posName": "BC164196",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC164196 - Danio rerio dual specificity phosphatase 4, mRNA (cDNA clone MGC:191371 IMAGE:100059680), complete cds."
+    },
+    {
+     "position": "AY892679",
+     "hgFindMatches": "AY892679",
+     "posName": "AY892679",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY892679 - Synthetic construct Homo sapiens clone FLH024278.01L dual specificity phosphatase 4 (DUSP4) mRNA, partial cds."
+    },
+    {
+     "position": "JU330172",
+     "hgFindMatches": "JU330172",
+     "posName": "JU330172",
+     "highlight": null,
+     "canonical": false,
+     "description": "JU330172 - TSA: Macaca mulatta Mamu_528239 mRNA sequence."
+    },
+    {
+     "position": "MK036019",
+     "hgFindMatches": "MK036019",
+     "posName": "MK036019",
+     "highlight": null,
+     "canonical": false,
+     "description": "MK036019 - Miichthys miiuy dual specificity phosphatase 4 (DUSP4) mRNA, complete cds."
+    },
+    {
+     "position": "BC118941",
+     "hgFindMatches": "BC118941",
+     "posName": "BC118941",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC118941 - Mus musculus dual specificity phosphatase 4, mRNA (cDNA clone MGC:143691 IMAGE:40092218), complete cds."
+    },
+    {
+     "position": "BC118942",
+     "hgFindMatches": "BC118942",
+     "posName": "BC118942",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC118942 - Mus musculus dual specificity phosphatase 4, mRNA (cDNA clone MGC:143692 IMAGE:40092219), complete cds."
+    },
+    {
+     "position": "AB546648",
+     "hgFindMatches": "AB546648",
+     "posName": "AB546648",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB546648 - Taeniopygia guttata dusp4 mRNA for dual specificity phosphatase 4, partial cds."
+    },
+    {
+     "position": "CR762116",
+     "hgFindMatches": "CR762116",
+     "posName": "CR762116",
+     "highlight": null,
+     "canonical": false,
+     "description": "CR762116 - Xenopus tropicalis finished cDNA, clone TEgg144i09."
+    },
+    {
+     "position": "BC052477",
+     "hgFindMatches": "BC052477",
+     "posName": "BC052477",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC052477 - Danio rerio dual specificity phosphatase 4, mRNA (cDNA clone MGC:55423 IMAGE:2639360), complete cds."
+    },
+    {
+     "position": "BC170592",
+     "hgFindMatches": "BC170592",
+     "posName": "BC170592",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC170592 - Xenopus tropicalis dual specificity phosphatase 4, mRNA (cDNA clone MGC:197319 IMAGE:9039850), complete cds."
+    },
+    {
+     "position": "BC170596",
+     "hgFindMatches": "BC170596",
+     "posName": "BC170596",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC170596 - Xenopus tropicalis dual specificity phosphatase 4, mRNA (cDNA clone MGC:197323 IMAGE:9039854), complete cds."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208185",
+     "hgFindMatches": "ENST00000240100",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000240100)"
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "hgFindMatches": "ENST00000240101",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000240101)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208185",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000257249",
+     "posName": "OTTHUMT00000257249",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000257250",
+     "posName": "OTTHUMT00000257250",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29197615-29208185",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000259144",
+     "posName": "OTTHUMT00000259144",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29197730-29208190",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000259143",
+     "posName": "OTTHUMT00000259143",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208185",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000240100",
+     "posName": "ENST00000240100",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr8:29194056-29206322",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000240101",
+     "posName": "ENST00000240101",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr8:29190581-29208185",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000120875",
+     "posName": "DUSP4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6045 @@
+{
+ "downloadTime": "2026:12:31T00:18:02Z",
+ "downloadTimeStamp": 1798676282,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334844",
+     "hgFindMatches": "HGNC%3A4932",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "major histocompatibility complex, class I, B"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "hgFindMatches": "ENST00000412585.7_10",
+     "posName": "HLA-B (ENST00000412585.7_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I, B (from RefSeq NM_005514.8)"
+    },
+    {
+     "position": "chr2:191273081-191367040",
+     "hgFindMatches": "ENST00000392328.6_5",
+     "posName": "MFSD6 (ENST00000392328.6_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major facilitator superfamily domain containing 6, transcript variant 2 (from RefSeq NM_017694.4)"
+    },
+    {
+     "position": "chr6:31629005-31632774",
+     "hgFindMatches": "ENST00000375896.9_7",
+     "posName": "GPANK1 (ENST00000375896.9_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "G-patch domain and ankyrin repeats 1, transcript variant 2 (from RefSeq NM_033177.4)"
+    },
+    {
+     "position": "chr6:30509158-30524266",
+     "hgFindMatches": "ENST00000376621.8_8",
+     "posName": "GNL1 (ENST00000376621.8_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "G protein nucleolar 1 (putative) (from RefSeq NM_005275.5)"
+    },
+    {
+     "position": "chr19:54777666-54784965",
+     "hgFindMatches": "ENST00000314446.10_12",
+     "posName": "LILRB2 (ENST00000314446.10_12)",
+     "highlight": null,
+     "canonical": true,
+     "description": "leukocyte immunoglobulin like receptor B2, transcript variant 2 (from RefSeq NM_001080978.4)"
+    },
+    {
+     "position": "chr12:6561208-6571482",
+     "hgFindMatches": "ENST00000266556.8_5",
+     "posName": "TAPBPL (ENST00000266556.8_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "TAP binding protein like, transcript variant 1 (from RefSeq NM_018009.5)"
+    },
+    {
+     "position": "chr5:143191726-143200281",
+     "hgFindMatches": "ENST00000289448.4_10",
+     "posName": "HMHB1 (ENST00000289448.4_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "histocompatibility minor HB-1 (from RefSeq NM_021182.3)"
+    },
+    {
+     "position": "chr19:55281245-55295774",
+     "hgFindMatches": "ENST00000336077.11_9",
+     "posName": "KIR2DL1 (ENST00000336077.11_9)",
+     "highlight": null,
+     "canonical": true,
+     "description": "killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 1 (from RefSeq NM_014218.3)"
+    },
+    {
+     "position": "chr19:55249978-55264504",
+     "hgFindMatches": "ENST00000342376.4_4",
+     "posName": "KIR2DL3 (ENST00000342376.4_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 3 (from RefSeq NM_015868.3)"
+    },
+    {
+     "position": "chr6:29910309-29913647",
+     "hgFindMatches": "ENST00000376809.10_12",
+     "posName": "HLA-A (ENST00000376809.10_12)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I, A, transcript variant 1 (A*03:01:01:01) (from RefSeq NM_002116.8)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514.8",
+     "posName": "NM_005514.8",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2834341-2837644",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514.8",
+     "posName": "NM_005514.8",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2668107-2671411",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514.8",
+     "posName": "NM_005514.8",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2701432-2704745",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514.8",
+     "posName": "NM_005514.8",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2615168-2618472",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514.8",
+     "posName": "NM_005514.8",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2655411-2658715",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514.8",
+     "posName": "NM_005514.8",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6_cox_hap2:2834341-2837644",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_005514) major histocompatibility complex, class I, B precursor"
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_005514) major histocompatibility complex, class I, B precursor"
+    },
+    {
+     "position": "chr6_ssto_hap7:2655411-2658715",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_005514) major histocompatibility complex, class I, B precursor"
+    },
+    {
+     "position": "chr6_qbl_hap6:2615168-2618472",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_005514) major histocompatibility complex, class I, B precursor"
+    },
+    {
+     "position": "chr6_mcf_hap5:2701432-2704745",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_005514) major histocompatibility complex, class I, B precursor"
+    },
+    {
+     "position": "chr6_mann_hap4:2668107-2671411",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_005514",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_005514) major histocompatibility complex, class I, B precursor"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr19:33321541-33355679",
+     "hgFindMatches": "NM_001173819",
+     "posName": "bat1",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001173819) HLA-B associated transcript 1"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31320972-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334844",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334805",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321654-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321653-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321646-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321645-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321644-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321643-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31320972-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31320972-31325019",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31320972-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321653-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321654-31324956",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321654-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334805",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334844",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324952",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31320972-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31320972-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321643-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321644-31325003",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321644-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321645-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321646-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31325019",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321644-31325019",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321646-31324992",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321653-31324956",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321644-31325019",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321653-31324956",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321646-31324992",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322260-31324935",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321667-31334789",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334817",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321659-31334633",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334844",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31334805",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324935",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31334789",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31322583",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31322853",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323299-31324682",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31322583",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31322853",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323299-31324682",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31322583",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31322853",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323299-31324682",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322257-31324935",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31322583",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31322853",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322257-31324935",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322278-31323181",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323299-31324682",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "HLA%2DB",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC003133",
+     "hgFindMatches": "BC003133",
+     "posName": "BC003133",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC003133 - Homo sapiens HLA-B associated transcript 3, mRNA (cDNA clone MGC:3619 IMAGE:2957896), complete cds."
+    },
+    {
+     "position": "BC031839",
+     "hgFindMatches": "BC031839",
+     "posName": "BC031839",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC031839 - Homo sapiens HLA-B associated transcript 5, mRNA (cDNA clone MGC:24847 IMAGE:4931559), complete cds."
+    },
+    {
+     "position": "BC060668",
+     "hgFindMatches": "BC060668",
+     "posName": "BC060668",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC060668 - Homo sapiens HLA-B associated transcript 2, mRNA (cDNA clone MGC:57530 IMAGE:6471026), complete cds."
+    },
+    {
+     "position": "BC000361",
+     "hgFindMatches": "BC000361",
+     "posName": "BC000361",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC000361 - Homo sapiens HLA-B associated transcript 1, mRNA (cDNA clone MGC:8674 IMAGE:2964517), complete cds."
+    },
+    {
+     "position": "BC013006",
+     "hgFindMatches": "BC013006",
+     "posName": "BC013006",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC013006 - Homo sapiens HLA-B associated transcript 1, mRNA (cDNA clone MGC:3991 IMAGE:3010263), complete cds."
+    },
+    {
+     "position": "BT009909",
+     "hgFindMatches": "BT009909",
+     "posName": "BT009909",
+     "highlight": null,
+     "canonical": false,
+     "description": "BT009909 - Homo sapiens HLA-B associated transcript 1 mRNA, complete cds."
+    },
+    {
+     "position": "BC008783",
+     "hgFindMatches": "BC008783",
+     "posName": "BC008783",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC008783 - Homo sapiens HLA-B associated transcript 4, mRNA (cDNA clone MGC:3737 IMAGE:3629572), complete cds."
+    },
+    {
+     "position": "AB008102",
+     "hgFindMatches": "AB008102",
+     "posName": "AB008102",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB008102 - Homo sapiens mRNA for HLA-B*5801, complete cds."
+    },
+    {
+     "position": "AF004370",
+     "hgFindMatches": "AF004370",
+     "posName": "AF004370",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF004370 - Homo sapiens MHC class I antigen HLA-B (B*51 variant allele) mRNA, partial cds."
+    },
+    {
+     "position": "U36392",
+     "hgFindMatches": "U36392",
+     "posName": "U36392",
+     "highlight": null,
+     "canonical": false,
+     "description": "U36392 - Human MHC class I antigen HLA-B (B-1510-new allele) mRNA, complete cds."
+    },
+    {
+     "position": "U43337",
+     "hgFindMatches": "U43337",
+     "posName": "U43337",
+     "highlight": null,
+     "canonical": false,
+     "description": "U43337 - Human MHC class I antigen HLA-B mRNA, partial cds."
+    },
+    {
+     "position": "AF022783",
+     "hgFindMatches": "AF022783",
+     "posName": "AF022783",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF022783 - Homo sapiens MHC class I histocompatibility antigen HLA-B mRNA, partial cds."
+    },
+    {
+     "position": "U63653",
+     "hgFindMatches": "U63653",
+     "posName": "U63653",
+     "highlight": null,
+     "canonical": false,
+     "description": "U63653 - Human MHC class I histocompatibility antigen HLA-B mRNA (HLA-B55 variant) mRNA, complete cds."
+    },
+    {
+     "position": "AJ002675",
+     "hgFindMatches": "AJ002675",
+     "posName": "AJ002675",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ002675 - Homo sapiens HLA-B gene, exons 2 and 3, B*07 variant."
+    },
+    {
+     "position": "AJ002676",
+     "hgFindMatches": "AJ002676",
+     "posName": "AJ002676",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ002676 - Homo sapiens HLA-B gene, exons 2 and 3, B*1805."
+    },
+    {
+     "position": "AJ002677",
+     "hgFindMatches": "AJ002677",
+     "posName": "AJ002677",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ002677 - Homo sapiens HLA-B gene, exons 2 and 3, B*4202."
+    },
+    {
+     "position": "AJ003063",
+     "hgFindMatches": "AJ003063",
+     "posName": "AJ003063",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ003063 - Homo sapiens HLA-B*07variant (B*07ML), exon 2 and 3, isolate 980048."
+    },
+    {
+     "position": "AK222912",
+     "hgFindMatches": "AK222912",
+     "posName": "AK222912",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK222912 - Homo sapiens mRNA for HLA-B associated transcript 1 variant, clone: HRC02604."
+    },
+    {
+     "position": "AB209217",
+     "hgFindMatches": "AB209217",
+     "posName": "AB209217",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB209217 - Homo sapiens mRNA for HLA-B associated transcript 1 variant protein."
+    },
+    {
+     "position": "AB209433",
+     "hgFindMatches": "AB209433",
+     "posName": "AB209433",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB209433 - Homo sapiens mRNA for HLA-B associated transcript 8 BAT8 isoform a variant, partial cds."
+    },
+    {
+     "position": "BC013187",
+     "hgFindMatches": "BC013187",
+     "posName": "BC013187",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC013187 - Homo sapiens major histocompatibility complex, class I, B, mRNA (cDNA clone MGC:17189 IMAGE:4344323), complete cds."
+    },
+    {
+     "position": "BC030127",
+     "hgFindMatches": "BC030127",
+     "posName": "BC030127",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC030127 - Homo sapiens, Similar to HLA-B associated transcript 2, clone IMAGE:3345434, mRNA, partial cds."
+    },
+    {
+     "position": "D31816",
+     "hgFindMatches": "D31816",
+     "posName": "D31816",
+     "highlight": null,
+     "canonical": false,
+     "description": "D31816 - Homo sapiens mRNA for HLA-B4007, complete cds."
+    },
+    {
+     "position": "D50290",
+     "hgFindMatches": "D50290",
+     "posName": "D50290",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50290 - Homo sapiens mRNA for HLA-B*1301 antigen, complete cds."
+    },
+    {
+     "position": "D50291",
+     "hgFindMatches": "D50291",
+     "posName": "D50291",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50291 - Homo sapiens mRNA for HLA-B*1302 antigen, complete cds."
+    },
+    {
+     "position": "D50292",
+     "hgFindMatches": "D50292",
+     "posName": "D50292",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50292 - Homo sapiens mRNA for HLA-B*1501, complete cds."
+    },
+    {
+     "position": "D50293",
+     "hgFindMatches": "D50293",
+     "posName": "D50293",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50293 - Homo sapiens mRNA for HLA-B*1502, complete cds."
+    },
+    {
+     "position": "D50294",
+     "hgFindMatches": "D50294",
+     "posName": "D50294",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50294 - Homo sapiens mRNA for HLA-B*1511, complete cds."
+    },
+    {
+     "position": "D50295",
+     "hgFindMatches": "D50295",
+     "posName": "D50295",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50295 - Homo sapiens mRNA for HLA-B*1513, complete cds."
+    },
+    {
+     "position": "D50296",
+     "hgFindMatches": "D50296",
+     "posName": "D50296",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50296 - Homo sapiens mRNA for HLA-B*1518, complete cds."
+    },
+    {
+     "position": "D50299",
+     "hgFindMatches": "D50299",
+     "posName": "D50299",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50299 - Homo sapiens mRNA for HLA-B35 antigen, complete cds."
+    },
+    {
+     "position": "D50300",
+     "hgFindMatches": "D50300",
+     "posName": "D50300",
+     "highlight": null,
+     "canonical": false,
+     "description": "D50300 - Homo sapiens mRNA for HLA-B*5901 antigen, complete cds."
+    },
+    {
+     "position": "D85761",
+     "hgFindMatches": "D85761",
+     "posName": "D85761",
+     "highlight": null,
+     "canonical": false,
+     "description": "D85761 - Homo sapiens HLA-B*5504 mRNA for HLA-B55.2, complete cds."
+    },
+    {
+     "position": "D85762",
+     "hgFindMatches": "D85762",
+     "posName": "D85762",
+     "highlight": null,
+     "canonical": false,
+     "description": "D85762 - Homo sapiens HLA-B*5603 mRNA for HLA-B22N, complete cds."
+    },
+    {
+     "position": "D87665",
+     "hgFindMatches": "D87665",
+     "posName": "D87665",
+     "highlight": null,
+     "canonical": false,
+     "description": "D87665 - Homo sapiens heart mRNA for MHC class I HLA-Bw62, partial cds."
+    },
+    {
+     "position": "L07743",
+     "hgFindMatches": "L07743",
+     "posName": "L07743",
+     "highlight": null,
+     "canonical": false,
+     "description": "L07743 - Human MHC class I HLA-B-5901 gene mRNA, complete cds."
+    },
+    {
+     "position": "L11603",
+     "hgFindMatches": "L11603",
+     "posName": "L11603",
+     "highlight": null,
+     "canonical": false,
+     "description": "L11603 - Homo sapiens MHC class I HLA-B cell surface glycoprotein (subtype HLA-B1512) mRNA, complete cds."
+    },
+    {
+     "position": "L11604",
+     "hgFindMatches": "L11604",
+     "posName": "L11604",
+     "highlight": null,
+     "canonical": false,
+     "description": "L11604 - Homo sapiens MHC class I HLA-B cell surface glycoprotein (subtype HLA-B1511) mRNA, complete cds."
+    },
+    {
+     "position": "L11666",
+     "hgFindMatches": "L11666",
+     "posName": "L11666",
+     "highlight": null,
+     "canonical": false,
+     "description": "L11666 - Homo sapiens MHC class I HLA-B cell surface glycoprotein (subtype HLA-B*1508) mRNA, complete cds."
+    },
+    {
+     "position": "L37880",
+     "hgFindMatches": "L37880",
+     "posName": "L37880",
+     "highlight": null,
+     "canonical": false,
+     "description": "L37880 - Homo sapiens MHC class I HLA-B*8101 gene exons 1-8, complete cds."
+    },
+    {
+     "position": "L17005",
+     "hgFindMatches": "L17005",
+     "posName": "L17005",
+     "highlight": null,
+     "canonical": false,
+     "description": "L17005 - Homo sapiens (clones 18.1, 18.3, 19.7, 19.10) HLA-B-6701 mRNA, complete cds."
+    },
+    {
+     "position": "L19937",
+     "hgFindMatches": "L19937",
+     "posName": "L19937",
+     "highlight": null,
+     "canonical": false,
+     "description": "L19937 - Homo sapiens MHC class I HLA-B*1514 mRNA, complete cds."
+    },
+    {
+     "position": "L37881",
+     "hgFindMatches": "L37881",
+     "posName": "L37881",
+     "highlight": null,
+     "canonical": false,
+     "description": "L37881 - Homo sapiens MHC class I HLA-B*1523 mRNA, complete cds."
+    },
+    {
+     "position": "L40562",
+     "hgFindMatches": "L40562",
+     "posName": "L40562",
+     "highlight": null,
+     "canonical": false,
+     "description": "L40562 - Homo sapiens HLA-B39G (HLA-B) mRNA, HLA-B39G allele, partial cds."
+    },
+    {
+     "position": "L41214",
+     "hgFindMatches": "L41214",
+     "posName": "L41214",
+     "highlight": null,
+     "canonical": false,
+     "description": "L41214 - Homo sapiens MHC class I HLA-B*7802 mRNA, complete cds."
+    },
+    {
+     "position": "U96942",
+     "hgFindMatches": "U96942",
+     "posName": "U96942",
+     "highlight": null,
+     "canonical": false,
+     "description": "U96942 - Homo sapiens MHC class I HLA-B (HLA-B*4002 allele variant) mRNA, partial cds."
+    },
+    {
+     "position": "M62852",
+     "hgFindMatches": "M62852",
+     "posName": "M62852",
+     "highlight": null,
+     "canonical": false,
+     "description": "M62852 - Human MHC class I HLA-B27-HS mRNA, 3' end."
+    },
+    {
+     "position": "M75138",
+     "hgFindMatches": "M75138",
+     "posName": "M75138",
+     "highlight": null,
+     "canonical": false,
+     "description": "M75138 - Human MHC class I HLA-B*1502 mRNA, complete cds."
+    },
+    {
+     "position": "M77774",
+     "hgFindMatches": "M77774",
+     "posName": "M77774",
+     "highlight": null,
+     "canonical": false,
+     "description": "M77774 - Human HLA-B*5401 mRNA, complete cds."
+    },
+    {
+     "position": "M77775",
+     "hgFindMatches": "M77775",
+     "posName": "M77775",
+     "highlight": null,
+     "canonical": false,
+     "description": "M77775 - Human HLA-B*5602 mRNA, complete cds."
+    },
+    {
+     "position": "M77776",
+     "hgFindMatches": "M77776",
+     "posName": "M77776",
+     "highlight": null,
+     "canonical": false,
+     "description": "M77776 - Human HLA-B*5601 mRNA, complete cds."
+    },
+    {
+     "position": "M77777",
+     "hgFindMatches": "M77777",
+     "posName": "M77777",
+     "highlight": null,
+     "canonical": false,
+     "description": "M77777 - Human HLA-B*5502 mRNA, complete cds."
+    },
+    {
+     "position": "M77778",
+     "hgFindMatches": "M77778",
+     "posName": "M77778",
+     "highlight": null,
+     "canonical": false,
+     "description": "M77778 - Human HLA-B*5501 mRNA, complete cds."
+    },
+    {
+     "position": "M83191",
+     "hgFindMatches": "M83191",
+     "posName": "M83191",
+     "highlight": null,
+     "canonical": false,
+     "description": "M83191 - Homo sapiens (isolate VB) HLA-Bw62 antigen (HLA-Bw62.1 IEF variant, B*1505 allele) mRNA, 3'end."
+    },
+    {
+     "position": "M83192",
+     "hgFindMatches": "M83192",
+     "posName": "M83192",
+     "highlight": null,
+     "canonical": false,
+     "description": "M83192 - Homo sapiens (isolate WL) HLA-Bw62 antigen (HLA-Bw62.2 IEF variant, B*1502 allele) mRNA, 3'end."
+    },
+    {
+     "position": "M83193",
+     "hgFindMatches": "M83193",
+     "posName": "M83193",
+     "highlight": null,
+     "canonical": false,
+     "description": "M83193 - Homo sapiens (isolate HA) HLA-Bw62 antigen (HLA-Bw62.3 IEF variant, B*1501 allele) mRNA, 3'end."
+    },
+    {
+     "position": "M83194",
+     "hgFindMatches": "M83194",
+     "posName": "M83194",
+     "highlight": null,
+     "canonical": false,
+     "description": "M83194 - Homo sapiens (isolate WI) HLA-Bw62 antigen (HLA-Bw62.4 IEF variant, B*1506 allele) mRNA, 3'end."
+    },
+    {
+     "position": "M83195",
+     "hgFindMatches": "M83195",
+     "posName": "M83195",
+     "highlight": null,
+     "canonical": false,
+     "description": "M83195 - Homo sapiens (isolate SB) HLA-Bw62 antigen (HLA-Bw62.5 IEF variant, B*1507 allele) mRNA, 3'end."
+    },
+    {
+     "position": "U03907",
+     "hgFindMatches": "U03907",
+     "posName": "U03907",
+     "highlight": null,
+     "canonical": false,
+     "description": "U03907 - Human MHC Class I HLA-B-3201 mRNA, complete cds."
+    },
+    {
+     "position": "U09864",
+     "hgFindMatches": "U09864",
+     "posName": "U09864",
+     "highlight": null,
+     "canonical": false,
+     "description": "U09864 - Human HLA-B-1521 mRNA, complete cds."
+    },
+    {
+     "position": "U11261",
+     "hgFindMatches": "U11261",
+     "posName": "U11261",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11261 - Human HLA-B50 (B-5001) mRNA, partial cds."
+    },
+    {
+     "position": "U11262",
+     "hgFindMatches": "U11262",
+     "posName": "U11262",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11262 - Human isolate GU2037 HLA-B71 (B-1510) mRNA, partial cds."
+    },
+    {
+     "position": "U11264",
+     "hgFindMatches": "U11264",
+     "posName": "U11264",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11264 - Human isolate GU2092 HLA-B71 (B-1510) mRNA, partial cds."
+    },
+    {
+     "position": "U11269",
+     "hgFindMatches": "U11269",
+     "posName": "U11269",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11269 - Human HLA-B71 *1510 mRNA, partial cds."
+    },
+    {
+     "position": "U11263",
+     "hgFindMatches": "U11263",
+     "posName": "U11263",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11263 - Human HLA-B49 (B-4901) mRNA, partial cds."
+    },
+    {
+     "position": "U11265",
+     "hgFindMatches": "U11265",
+     "posName": "U11265",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11265 - Human HLA-B35 (B-3501) mRNA, partial cds."
+    },
+    {
+     "position": "U11266",
+     "hgFindMatches": "U11266",
+     "posName": "U11266",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11266 - Human isolate GU2739 HLA-B71 variant mRNA, partial cds."
+    },
+    {
+     "position": "U11268",
+     "hgFindMatches": "U11268",
+     "posName": "U11268",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11268 - Human isolate GU2760 HLA-B71 variant mRNA, partial cds."
+    },
+    {
+     "position": "U11267",
+     "hgFindMatches": "U11267",
+     "posName": "U11267",
+     "highlight": null,
+     "canonical": false,
+     "description": "U11267 - Human HLA-B37 (B-3701) mRNA, partial cds."
+    },
+    {
+     "position": "U17107",
+     "hgFindMatches": "U17107",
+     "posName": "U17107",
+     "highlight": null,
+     "canonical": false,
+     "description": "U17107 - Human isolate MAP9 MHC class I antigen (HLA-B35) mRNA, complete cds."
+    },
+    {
+     "position": "U30936",
+     "hgFindMatches": "U30936",
+     "posName": "U30936",
+     "highlight": null,
+     "canonical": false,
+     "description": "U30936 - Human MHC class I antigen HLA-B35 (B-3502new allele) mRNA, complete cds."
+    },
+    {
+     "position": "U34618",
+     "hgFindMatches": "U34618",
+     "posName": "U34618",
+     "highlight": null,
+     "canonical": false,
+     "description": "U34618 - Human MHC class I antigen HLA-B35 IEF variant (HLA-B) mRNA, G2744 lymphocytes, partial cds."
+    },
+    {
+     "position": "U34619",
+     "hgFindMatches": "U34619",
+     "posName": "U34619",
+     "highlight": null,
+     "canonical": false,
+     "description": "U34619 - Human MHC class I antigen HLA-B35 IEF variant (HLA-B) mRNA, G2997 lymphocytes, partial cds."
+    },
+    {
+     "position": "U28759",
+     "hgFindMatches": "U28759",
+     "posName": "U28759",
+     "highlight": null,
+     "canonical": false,
+     "description": "U28759 - Human MHC class I HLA-B (HLA-B-08NR allele) mRNA, partial cds."
+    },
+    {
+     "position": "U29057",
+     "hgFindMatches": "U29057",
+     "posName": "U29057",
+     "highlight": null,
+     "canonical": false,
+     "description": "U29057 - Human MHC class I antigen HLA-B7 variant (HLA-B) mRNA, complete cds."
+    },
+    {
+     "position": "U31334",
+     "hgFindMatches": "U31334",
+     "posName": "U31334",
+     "highlight": null,
+     "canonical": false,
+     "description": "U31334 - Human MHC class I HLA-B gene (HLA-B*5106 allele), partial cds."
+    },
+    {
+     "position": "U31971",
+     "hgFindMatches": "U31971",
+     "posName": "U31971",
+     "highlight": null,
+     "canonical": false,
+     "description": "U31971 - Homo sapiens MHC class I antigen HLA-B precursor (HLA-B) mRNA, HLA-B*3702 allele, complete cds."
+    },
+    {
+     "position": "U32661",
+     "hgFindMatches": "U32661",
+     "posName": "U32661",
+     "highlight": null,
+     "canonical": false,
+     "description": "U32661 - Human MHC class I HLA-B-5104 variant mRNA, exons 2 and 3, partial cds."
+    },
+    {
+     "position": "U35734",
+     "hgFindMatches": "U35734",
+     "posName": "U35734",
+     "highlight": null,
+     "canonical": false,
+     "description": "U35734 - Human MHC class I antigen HLA-B alpha chain (HLA-B-2706 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U40498",
+     "hgFindMatches": "U40498",
+     "posName": "U40498",
+     "highlight": null,
+     "canonical": false,
+     "description": "U40498 - Human MHC class I HLA-B38 mRNA, complete cds."
+    },
+    {
+     "position": "U50710",
+     "hgFindMatches": "U50710",
+     "posName": "U50710",
+     "highlight": null,
+     "canonical": false,
+     "description": "U50710 - Human MHC class I heavy chain HLA-B allele (HLA-B) mRNA, complete cds."
+    },
+    {
+     "position": "U58110",
+     "hgFindMatches": "U58110",
+     "posName": "U58110",
+     "highlight": null,
+     "canonical": false,
+     "description": "U58110 - Human MHC class I antigen HLA-B48 mRNA, partial cds."
+    },
+    {
+     "position": "U64801",
+     "hgFindMatches": "U64801",
+     "posName": "U64801",
+     "highlight": null,
+     "canonical": false,
+     "description": "U64801 - Human MHC class I HLA-B44BO (HLA-B) mRNA, complete cds."
+    },
+    {
+     "position": "U70528",
+     "hgFindMatches": "U70528",
+     "posName": "U70528",
+     "highlight": null,
+     "canonical": false,
+     "description": "U70528 - Human MHC class I HLA-B*1504 mRNA, complete cds."
+    },
+    {
+     "position": "U70529",
+     "hgFindMatches": "U70529",
+     "posName": "U70529",
+     "highlight": null,
+     "canonical": false,
+     "description": "U70529 - Human MHC class I HLA-B*1520 mRNA, complete cds."
+    },
+    {
+     "position": "U75533",
+     "hgFindMatches": "U75533",
+     "posName": "U75533",
+     "highlight": null,
+     "canonical": false,
+     "description": "U75533 - Homo sapiens HLA class I antigen HLA-B mRNA (HLA-B*1303new allele), complete cds."
+    },
+    {
+     "position": "X61706",
+     "hgFindMatches": "X61706",
+     "posName": "X61706",
+     "highlight": null,
+     "canonical": false,
+     "description": "X61706 - Human RNA for HLA-Bw50 antigen."
+    },
+    {
+     "position": "X61707",
+     "hgFindMatches": "X61707",
+     "posName": "X61707",
+     "highlight": null,
+     "canonical": false,
+     "description": "X61707 - Human RNA for HLA-Bw57.2 antigen."
+    },
+    {
+     "position": "X61708",
+     "hgFindMatches": "X61708",
+     "posName": "X61708",
+     "highlight": null,
+     "canonical": false,
+     "description": "X61708 - Human RNA for HLA-Bw78 antigen."
+    },
+    {
+     "position": "X61709",
+     "hgFindMatches": "X61709",
+     "posName": "X61709",
+     "highlight": null,
+     "canonical": false,
+     "description": "X61709 - Human RNA for HLA-Bw72 antigen."
+    },
+    {
+     "position": "X61710",
+     "hgFindMatches": "X61710",
+     "posName": "X61710",
+     "highlight": null,
+     "canonical": false,
+     "description": "X61710 - Human RNA for HLA-Bw45 antigen."
+    },
+    {
+     "position": "X64454",
+     "hgFindMatches": "X64454",
+     "posName": "X64454",
+     "highlight": null,
+     "canonical": false,
+     "description": "X64454 - H.sapiens mRNA for HLA-BPOT."
+    },
+    {
+     "position": "X73578",
+     "hgFindMatches": "X73578",
+     "posName": "X73578",
+     "highlight": null,
+     "canonical": false,
+     "description": "X73578 - H. sapiens HLA-B*2706 mRNA."
+    },
+    {
+     "position": "X75953",
+     "hgFindMatches": "X75953",
+     "posName": "X75953",
+     "highlight": null,
+     "canonical": false,
+     "description": "X75953 - H.sapiens HLA-B mRNA."
+    },
+    {
+     "position": "X81363",
+     "hgFindMatches": "X81363",
+     "posName": "X81363",
+     "highlight": null,
+     "canonical": false,
+     "description": "X81363 - H.sapiens mRNA for HLA-B*4102."
+    },
+    {
+     "position": "X77658",
+     "hgFindMatches": "X77658",
+     "posName": "X77658",
+     "highlight": null,
+     "canonical": false,
+     "description": "X77658 - H. sapiens mRNA for HLA-B*7301."
+    },
+    {
+     "position": "X84725",
+     "hgFindMatches": "X84725",
+     "posName": "X84725",
+     "highlight": null,
+     "canonical": false,
+     "description": "X84725 - H.sapiens mRNA for HLA-B alpha chain."
+    },
+    {
+     "position": "X90390",
+     "hgFindMatches": "X90390",
+     "posName": "X90390",
+     "highlight": null,
+     "canonical": false,
+     "description": "X90390 - H.sapiens mRNA for HLA-B antigen alpha chain (B*8101)."
+    },
+    {
+     "position": "X90391",
+     "hgFindMatches": "X90391",
+     "posName": "X90391",
+     "highlight": null,
+     "canonical": false,
+     "description": "X90391 - H.sapiens mRNA for HLA-B antigen alpha chain (B*4407)."
+    },
+    {
+     "position": "X91749",
+     "hgFindMatches": "X91749",
+     "posName": "X91749",
+     "highlight": null,
+     "canonical": false,
+     "description": "X91749 - H.sapiens mRNA for HLA-B*0706 alpha chain antigen."
+    },
+    {
+     "position": "X94262",
+     "hgFindMatches": "X94262",
+     "posName": "X94262",
+     "highlight": null,
+     "canonical": false,
+     "description": "X94262 - H.sapiens mRNA for HLA-Bw4 specific inhibitory NK cell receptor."
+    },
+    {
+     "position": "X96473",
+     "hgFindMatches": "X96473",
+     "posName": "X96473",
+     "highlight": null,
+     "canonical": false,
+     "description": "X96473 - Homo sapiens HLA-B*51FA gene."
+    },
+    {
+     "position": "Y08994",
+     "hgFindMatches": "Y08994",
+     "posName": "Y08994",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y08994 - Homo sapiens mRNA for HLA-B antigen alpha chain (B*5108)."
+    },
+    {
+     "position": "Y08995",
+     "hgFindMatches": "Y08995",
+     "posName": "Y08995",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y08995 - Homo sapiens mRNA for HLA-B antigen alpha chain (B*5002)."
+    },
+    {
+     "position": "Y09058",
+     "hgFindMatches": "Y09058",
+     "posName": "Y09058",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y09058 - H.sapiens mRNA for HLA-B antigen alpha chain (B*39GB)."
+    },
+    {
+     "position": "Y09157",
+     "hgFindMatches": "Y09157",
+     "posName": "Y09157",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y09157 - H.sapiens mRNA for HLA-B antigen alpha chain (B*5703GB)."
+    },
+    {
+     "position": "Y13029",
+     "hgFindMatches": "Y13029",
+     "posName": "Y13029",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y13029 - Homo sapiens HLA-B*4012 gene."
+    },
+    {
+     "position": "Z15143",
+     "hgFindMatches": "Z15143",
+     "posName": "Z15143",
+     "highlight": null,
+     "canonical": false,
+     "description": "Z15143 - H.sapiens mRNA for MHC class I HLA-B*5104."
+    },
+    {
+     "position": "Z22651",
+     "hgFindMatches": "Z22651",
+     "posName": "Z22651",
+     "highlight": null,
+     "canonical": false,
+     "description": "Z22651 - H.sapiens HLA-B35 mRNA."
+    },
+    {
+     "position": "Z33453",
+     "hgFindMatches": "Z33453",
+     "posName": "Z33453",
+     "highlight": null,
+     "canonical": false,
+     "description": "Z33453 - H.sapiens mRNA for human leukocyte antigen HLA-B27."
+    },
+    {
+     "position": "Z46808",
+     "hgFindMatches": "Z46808",
+     "posName": "Z46808",
+     "highlight": null,
+     "canonical": false,
+     "description": "Z46808 - H.sapiens HLA-B*5101 mRNA for HLA-B51."
+    },
+    {
+     "position": "AF016641",
+     "hgFindMatches": "AF016641",
+     "posName": "AF016641",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF016641 - Homo sapiens MHC class I antigen HLA-B (HLA-B*1537) mRNA, complete cds."
+    },
+    {
+     "position": "AF026218",
+     "hgFindMatches": "AF026218",
+     "posName": "AF026218",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF026218 - Homo sapiens MHC class I antigen HLA-B (HLA-B27052 allele) mRNA, complete cds."
+    },
+    {
+     "position": "AF033351",
+     "hgFindMatches": "AF033351",
+     "posName": "AF033351",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF033351 - Homo sapiens MHC class I antigen (HLA-B) mRNA, partial cds."
+    },
+    {
+     "position": "AF081275",
+     "hgFindMatches": "AF081275",
+     "posName": "AF081275",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF081275 - Homo sapiens MHC class I antigen HLA-B mRNA (HLA-B39 variant allele), partial cds."
+    },
+    {
+     "position": "AF170577",
+     "hgFindMatches": "AF170577",
+     "posName": "AF170577",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF170577 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3531 allele, complete cds."
+    },
+    {
+     "position": "AF189017",
+     "hgFindMatches": "AF189017",
+     "posName": "AF189017",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF189017 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*0718 allele, complete cds."
+    },
+    {
+     "position": "AF298582",
+     "hgFindMatches": "AF298582",
+     "posName": "AF298582",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF298582 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*1531 allele, partial cds."
+    },
+    {
+     "position": "AF389378",
+     "hgFindMatches": "AF389378",
+     "posName": "AF389378",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF389378 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3704 allele, complete cds."
+    },
+    {
+     "position": "AF418978",
+     "hgFindMatches": "AF418978",
+     "posName": "AF418978",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF418978 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3705 allele, complete cds."
+    },
+    {
+     "position": "AF428252",
+     "hgFindMatches": "AF428252",
+     "posName": "AF428252",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF428252 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3924-C183 allele, complete cds."
+    },
+    {
+     "position": "AF436090",
+     "hgFindMatches": "AF436090",
+     "posName": "AF436090",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436090 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*15011 allele, partial cds."
+    },
+    {
+     "position": "AF436091",
+     "hgFindMatches": "AF436091",
+     "posName": "AF436091",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436091 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*1515 allele, partial cds."
+    },
+    {
+     "position": "AF436092",
+     "hgFindMatches": "AF436092",
+     "posName": "AF436092",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436092 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*35011 allele, partial cds."
+    },
+    {
+     "position": "AF436093",
+     "hgFindMatches": "AF436093",
+     "posName": "AF436093",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436093 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3504 allele, partial cds."
+    },
+    {
+     "position": "AF436094",
+     "hgFindMatches": "AF436094",
+     "posName": "AF436094",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436094 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3512 allele, partial cds."
+    },
+    {
+     "position": "AF436095",
+     "hgFindMatches": "AF436095",
+     "posName": "AF436095",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436095 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3905 allele, partial cds."
+    },
+    {
+     "position": "AF436096",
+     "hgFindMatches": "AF436096",
+     "posName": "AF436096",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436096 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*67011 allele, partial cds."
+    },
+    {
+     "position": "AF436098",
+     "hgFindMatches": "AF436098",
+     "posName": "AF436098",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF436098 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*07021 allele, partial cds."
+    },
+    {
+     "position": "AJ223602",
+     "hgFindMatches": "AJ223602",
+     "posName": "AJ223602",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ223602 - Homo sapiens HLA-B*07 variant (B*07AE), exons 2 and 3, isolate 980043."
+    },
+    {
+     "position": "AJ251593",
+     "hgFindMatches": "AJ251593",
+     "posName": "AJ251593",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ251593 - Homo sapiens mRNA for human leucocyte antigen B (HLA-B gene, HLA-B44Null allele)."
+    },
+    {
+     "position": "AJ276427",
+     "hgFindMatches": "AJ276427",
+     "posName": "AJ276427",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ276427 - Homo sapiens partial mRNA for MHC class I antigen, B*08 allele."
+    },
+    {
+     "position": "AJ506052",
+     "hgFindMatches": "AJ506052",
+     "posName": "AJ506052",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ506052 - Homo sapiens partial HLA-B gene for MHC class I antigen, HLA-B*51 allele, exon 3."
+    },
+    {
+     "position": "AJ506054",
+     "hgFindMatches": "AJ506054",
+     "posName": "AJ506054",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ506054 - Homo sapiens partial HLA-B gene for MHC class I antigen, HLA-B*51 allele, exon 4."
+    },
+    {
+     "position": "AJ535113",
+     "hgFindMatches": "AJ535113",
+     "posName": "AJ535113",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ535113 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), HLA-B*44 allele."
+    },
+    {
+     "position": "AJ634528",
+     "hgFindMatches": "AJ634528",
+     "posName": "AJ634528",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ634528 - Homo sapiens partial mRNA for MHC class I antigen (HLA-B gene)."
+    },
+    {
+     "position": "AM261441",
+     "hgFindMatches": "AM261441",
+     "posName": "AM261441",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM261441 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), HLA-B*3565Q allele."
+    },
+    {
+     "position": "AM711637",
+     "hgFindMatches": "AM711637",
+     "posName": "AM711637",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM711637 - Homo sapiens partial mRNA for HLA-B protein."
+    },
+    {
+     "position": "AY040668",
+     "hgFindMatches": "AY040668",
+     "posName": "AY040668",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY040668 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*73 new allele, partial cds."
+    },
+    {
+     "position": "AY102648",
+     "hgFindMatches": "AY102648",
+     "posName": "AY102648",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY102648 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*51 variant allele, partial cds."
+    },
+    {
+     "position": "AY221104",
+     "hgFindMatches": "AY221104",
+     "posName": "AY221104",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY221104 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*270502 variant allele, partial cds."
+    },
+    {
+     "position": "AY569160",
+     "hgFindMatches": "AY569160",
+     "posName": "AY569160",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY569160 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*35 variant allele, partial cds."
+    },
+    {
+     "position": "D83043",
+     "hgFindMatches": "D83043",
+     "posName": "D83043",
+     "highlight": null,
+     "canonical": false,
+     "description": "D83043 - Homo sapiens HLA-B mRNA, allele A*2711, complete cds."
+    },
+    {
+     "position": "DQ336696",
+     "hgFindMatches": "DQ336696",
+     "posName": "DQ336696",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ336696 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*1301 allele, partial cds."
+    },
+    {
+     "position": "DQ336697",
+     "hgFindMatches": "DQ336697",
+     "posName": "DQ336697",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ336697 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*4801 allele, partial cds."
+    },
+    {
+     "position": "DQ336698",
+     "hgFindMatches": "DQ336698",
+     "posName": "DQ336698",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ336698 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*1502 allele, partial cds."
+    },
+    {
+     "position": "EU048339",
+     "hgFindMatches": "EU048339",
+     "posName": "EU048339",
+     "highlight": null,
+     "canonical": false,
+     "description": "EU048339 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*81novel allele, partial cds."
+    },
+    {
+     "position": "FM205711",
+     "hgFindMatches": "FM205711",
+     "posName": "FM205711",
+     "highlight": null,
+     "canonical": false,
+     "description": "FM205711 - Homo sapiens partial mRNA for MHC class I antigen (HLA-B gene), HLA-B*350203 allele."
+    },
+    {
+     "position": "FR875290",
+     "hgFindMatches": "FR875290",
+     "posName": "FR875290",
+     "highlight": null,
+     "canonical": false,
+     "description": "FR875290 - Homo sapiens partial mRNA for MHC class I antigen (HLA-B gene), allele HLA-B*44new."
+    },
+    {
+     "position": "GQ141863",
+     "hgFindMatches": "GQ141863",
+     "posName": "GQ141863",
+     "highlight": null,
+     "canonical": false,
+     "description": "GQ141863 - Homo sapiens MHC class I antigen (HLA-B) gene, HLA-B*13 new allele, complete cds."
+    },
+    {
+     "position": "HE663398",
+     "hgFindMatches": "HE663398",
+     "posName": "HE663398",
+     "highlight": null,
+     "canonical": false,
+     "description": "HE663398 - Homo sapiens partial mRNA for MHC class I antigen (HLA-B gene), allele HLA-B*35 variant."
+    },
+    {
+     "position": "HG327115",
+     "hgFindMatches": "HG327115",
+     "posName": "HG327115",
+     "highlight": null,
+     "canonical": false,
+     "description": "HG327115 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), isolate 4388, allele HLA-B*27:17."
+    },
+    {
+     "position": "HG327117",
+     "hgFindMatches": "HG327117",
+     "posName": "HG327117",
+     "highlight": null,
+     "canonical": false,
+     "description": "HG327117 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), isolate 12762, allele HLA-B*55:11."
+    },
+    {
+     "position": "HG327119",
+     "hgFindMatches": "HG327119",
+     "posName": "HG327119",
+     "highlight": null,
+     "canonical": false,
+     "description": "HG327119 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), isolate 20193, allele HLA-B*56:07."
+    },
+    {
+     "position": "HG327120",
+     "hgFindMatches": "HG327120",
+     "posName": "HG327120",
+     "highlight": null,
+     "canonical": false,
+     "description": "HG327120 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), isolate 21871, allele HLA-B*35:42:01."
+    },
+    {
+     "position": "HG327121",
+     "hgFindMatches": "HG327121",
+     "posName": "HG327121",
+     "highlight": null,
+     "canonical": false,
+     "description": "HG327121 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), isolate 23293, allele HLA-B*14:06:01."
+    },
+    {
+     "position": "HG327122",
+     "hgFindMatches": "HG327122",
+     "posName": "HG327122",
+     "highlight": null,
+     "canonical": false,
+     "description": "HG327122 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), isolate 34873, allele HLA-B*27:10."
+    },
+    {
+     "position": "HG514457",
+     "hgFindMatches": "HG514457",
+     "posName": "HG514457",
+     "highlight": null,
+     "canonical": false,
+     "description": "HG514457 - Homo sapiens mRNA for MHC class I antigen (HLA-B gene), isolate 26911, allele HLA-B*07:1."
+    },
+    {
+     "position": "HM989017",
+     "hgFindMatches": "HM989017",
+     "posName": "HM989017",
+     "highlight": null,
+     "canonical": false,
+     "description": "HM989017 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*07 variant allele, partial cds."
+    },
+    {
+     "position": "HM989018",
+     "hgFindMatches": "HM989018",
+     "posName": "HM989018",
+     "highlight": null,
+     "canonical": false,
+     "description": "HM989018 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*55 variant allele, partial cds."
+    },
+    {
+     "position": "KU204955",
+     "hgFindMatches": "KU204955",
+     "posName": "KU204955",
+     "highlight": null,
+     "canonical": false,
+     "description": "KU204955 - Homo sapiens isolate 15001083/9748540 MHC class I antigen (HLA-B) pseudogene mRNA, HLA-B-B*07:44 allele, partial sequence."
+    },
+    {
+     "position": "L04695",
+     "hgFindMatches": "L04695",
+     "posName": "L04695",
+     "highlight": null,
+     "canonical": false,
+     "description": "L04695 - Human MHC class I HLA-B35 (subtype B*3507) mRNA, complete cds."
+    },
+    {
+     "position": "L04696",
+     "hgFindMatches": "L04696",
+     "posName": "L04696",
+     "highlight": null,
+     "canonical": false,
+     "description": "L04696 - Human MHC class I HLA-B35 (subtype B*3508) mRNA, complete cds."
+    },
+    {
+     "position": "L07950",
+     "hgFindMatches": "L07950",
+     "posName": "L07950",
+     "highlight": null,
+     "canonical": false,
+     "description": "L07950 - Homo sapiens MHC class I HLA B71 mRNA, complete cds."
+    },
+    {
+     "position": "L19923",
+     "hgFindMatches": "L19923",
+     "posName": "L19923",
+     "highlight": null,
+     "canonical": false,
+     "description": "L19923 - Homo sapiens MHC class I alpha chain (HLA-B) mRNA, complete cds."
+    },
+    {
+     "position": "L22027",
+     "hgFindMatches": "L22027",
+     "posName": "L22027",
+     "highlight": null,
+     "canonical": false,
+     "description": "L22027 - Human MHC class I HLA-B 1515 mRNA, complete cds."
+    },
+    {
+     "position": "L22028",
+     "hgFindMatches": "L22028",
+     "posName": "L22028",
+     "highlight": null,
+     "canonical": false,
+     "description": "L22028 - Human MHC class I HLA-B*3802 mRNA, complete cds."
+    },
+    {
+     "position": "L32862",
+     "hgFindMatches": "L32862",
+     "posName": "L32862",
+     "highlight": null,
+     "canonical": false,
+     "description": "L32862 - Human MHC class I (HLA-B15) gene, complete cds."
+    },
+    {
+     "position": "L42545",
+     "hgFindMatches": "L42545",
+     "posName": "L42545",
+     "highlight": null,
+     "canonical": false,
+     "description": "L42545 - Homo sapiens MHC class I (HLA-B) mRNA, HLA-B*35 allele, partial cds."
+    },
+    {
+     "position": "L47338",
+     "hgFindMatches": "L47338",
+     "posName": "L47338",
+     "highlight": null,
+     "canonical": false,
+     "description": "L47338 - Homo sapiens MHC class I (HLA-B) mRNA, partial cds."
+    },
+    {
+     "position": "L47984",
+     "hgFindMatches": "L47984",
+     "posName": "L47984",
+     "highlight": null,
+     "canonical": false,
+     "description": "L47984 - Homo sapiens major histocompatibility complex class I (HLA-B) mRNA, HLA-B*52012 allele, partial cds."
+    },
+    {
+     "position": "L47985",
+     "hgFindMatches": "L47985",
+     "posName": "L47985",
+     "highlight": null,
+     "canonical": false,
+     "description": "L47985 - Homo sapiens major histocompatibility complex class I (HLA-B) mRNA, HLA-B*5101 allele, partial cds."
+    },
+    {
+     "position": "L47986",
+     "hgFindMatches": "L47986",
+     "posName": "L47986",
+     "highlight": null,
+     "canonical": false,
+     "description": "L47986 - Homo sapiens major histocompatibility complex class I (HLA-B*3504) mRNA, partial cds."
+    },
+    {
+     "position": "L48400",
+     "hgFindMatches": "L48400",
+     "posName": "L48400",
+     "highlight": null,
+     "canonical": false,
+     "description": "L48400 - Homo sapiens MHC class I (HLA-B) mRNA, HLA-B*1501 allele, partial cds."
+    },
+    {
+     "position": "L49341",
+     "hgFindMatches": "L49341",
+     "posName": "L49341",
+     "highlight": null,
+     "canonical": false,
+     "description": "L49341 - Homo sapiens major histocompatibility complex (HLA-B) mRNA, HLA-B35 allele, partial cds."
+    },
+    {
+     "position": "L49342",
+     "hgFindMatches": "L49342",
+     "posName": "L49342",
+     "highlight": null,
+     "canonical": false,
+     "description": "L49342 - Homo sapiens lymphocyte antigen (HLA-B) mRNA, HLA-B*3512 allele, partial cds."
+    },
+    {
+     "position": "L49343",
+     "hgFindMatches": "L49343",
+     "posName": "L49343",
+     "highlight": null,
+     "canonical": false,
+     "description": "L49343 - Homo sapiens lymphocyte antigen (HLA-B) mRNA, HLA-B*1515 allele, partial cds."
+    },
+    {
+     "position": "L63544",
+     "hgFindMatches": "L63544",
+     "posName": "L63544",
+     "highlight": null,
+     "canonical": false,
+     "description": "L63544 - Homo sapiens lymphocyte antigen (HLA-B*3501) mRNA, partial cds."
+    },
+    {
+     "position": "L76252",
+     "hgFindMatches": "L76252",
+     "posName": "L76252",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76252 - Homo sapiens MHC HLA-B*67011 mRNA, partial cds."
+    },
+    {
+     "position": "L76639",
+     "hgFindMatches": "L76639",
+     "posName": "L76639",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76639 - Homo sapiens MHC class I (HLA-B) mRNA, HLA-B*39061 allele, partial cds."
+    },
+    {
+     "position": "L76930",
+     "hgFindMatches": "L76930",
+     "posName": "L76930",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76930 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*3505 allele, partial cds."
+    },
+    {
+     "position": "L76932",
+     "hgFindMatches": "L76932",
+     "posName": "L76932",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76932 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B-B*3509 allele, partial cds."
+    },
+    {
+     "position": "L76933",
+     "hgFindMatches": "L76933",
+     "posName": "L76933",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76933 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B-B*3501 allele, partial cds."
+    },
+    {
+     "position": "L76934",
+     "hgFindMatches": "L76934",
+     "posName": "L76934",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76934 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B-B*4002 allele, partial cds."
+    },
+    {
+     "position": "L76935",
+     "hgFindMatches": "L76935",
+     "posName": "L76935",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76935 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*2701 allele, partial cds."
+    },
+    {
+     "position": "L77114",
+     "hgFindMatches": "L77114",
+     "posName": "L77114",
+     "highlight": null,
+     "canonical": false,
+     "description": "L77114 - Homo sapiens MHC class I (HLA-B) mRNA, HLA-B*3906 allele, partial cds."
+    },
+    {
+     "position": "L79935",
+     "hgFindMatches": "L79935",
+     "posName": "L79935",
+     "highlight": null,
+     "canonical": false,
+     "description": "L79935 - Homo sapiens (individual isolate ARG50) MHC class I mRNA, exons 2 and 3 (HLA-B*3801)."
+    },
+    {
+     "position": "L79936",
+     "hgFindMatches": "L79936",
+     "posName": "L79936",
+     "highlight": null,
+     "canonical": false,
+     "description": "L79936 - Homo sapiens (individual isolate N263) MHC class I mRNA, exons 2 and 3 (HLA-B*3802)."
+    },
+    {
+     "position": "L79937",
+     "hgFindMatches": "L79937",
+     "posName": "L79937",
+     "highlight": null,
+     "canonical": false,
+     "description": "L79937 - Homo sapiens (individual isolate 17710) MHC class I mRNA, exons 2 and 3 (HLA-B40012)."
+    },
+    {
+     "position": "M12678",
+     "hgFindMatches": "M12678",
+     "posName": "M12678",
+     "highlight": null,
+     "canonical": false,
+     "description": "M12678 - Human HLA-B27 mRNA, complete cds."
+    },
+    {
+     "position": "M15470",
+     "hgFindMatches": "M15470",
+     "posName": "M15470",
+     "highlight": null,
+     "canonical": false,
+     "description": "M15470 - Human MHC class I HLA-B44 mRNA, partial cds."
+    },
+    {
+     "position": "M16102",
+     "hgFindMatches": "M16102",
+     "posName": "M16102",
+     "highlight": null,
+     "canonical": false,
+     "description": "M16102 - Human MHC HLA-B7 class I cell surface glycoprotein heavy chain mRNA, complete cds."
+    },
+    {
+     "position": "M24033",
+     "hgFindMatches": "M24033",
+     "posName": "M24033",
+     "highlight": null,
+     "canonical": false,
+     "description": "M24033 - Human MHC class I HLA-Bw46 mRNA (A2.4a; Bw46; Cw11), complete cds."
+    },
+    {
+     "position": "M28203",
+     "hgFindMatches": "M28203",
+     "posName": "M28203",
+     "highlight": null,
+     "canonical": false,
+     "description": "M28203 - Homo sapiens (clone pMF18) MHC class I HLA-Bw62 mRNA, 3' end, haplotype A1/A2,B8/Bw62,Cw3/Cw7."
+    },
+    {
+     "position": "M28204",
+     "hgFindMatches": "M28204",
+     "posName": "M28204",
+     "highlight": null,
+     "canonical": false,
+     "description": "M28204 - Homo sapiens (clone pMF28) MHC class I HLA-Bw62 mRNA, 3' end, haplotype A1/A2,B8/Bw62,Cw3/Cw7."
+    },
+    {
+     "position": "M28205",
+     "hgFindMatches": "M28205",
+     "posName": "M28205",
+     "highlight": null,
+     "canonical": false,
+     "description": "M28205 - Homo sapiens MHC class I HLA-B51 mRNA, complete cds, haplotype A2, B27/B51,Cw2/Cw3."
+    },
+    {
+     "position": "M31183",
+     "hgFindMatches": "M31183",
+     "posName": "M31183",
+     "highlight": null,
+     "canonical": false,
+     "description": "M31183 - Homo sapiens (cosmid clone cd3.3) MHC class I HLA-B51 mRNA, 3' end of cds."
+    },
+    {
+     "position": "M64254",
+     "hgFindMatches": "M64254",
+     "posName": "M64254",
+     "highlight": null,
+     "canonical": false,
+     "description": "M64254 - Human MHC class I HLA-B mRNA, partial cds."
+    },
+    {
+     "position": "M64256",
+     "hgFindMatches": "M64256",
+     "posName": "M64256",
+     "highlight": null,
+     "canonical": false,
+     "description": "M64256 - Human MHC class I HLA-B mRNA, partial cds."
+    },
+    {
+     "position": "M64258",
+     "hgFindMatches": "M64258",
+     "posName": "M64258",
+     "highlight": null,
+     "canonical": false,
+     "description": "M64258 - Human MHC class I HLA-B mRNA, partial cds."
+    },
+    {
+     "position": "M64260",
+     "hgFindMatches": "M64260",
+     "posName": "M64260",
+     "highlight": null,
+     "canonical": false,
+     "description": "M64260 - Human MHC class I HLA-B mRNA, partial cds."
+    },
+    {
+     "position": "M81798",
+     "hgFindMatches": "M81798",
+     "posName": "M81798",
+     "highlight": null,
+     "canonical": false,
+     "description": "M81798 - Human MHC class I protein (HLA-B) mRNA, complete cds."
+    },
+    {
+     "position": "M84380",
+     "hgFindMatches": "M84380",
+     "posName": "M84380",
+     "highlight": null,
+     "canonical": false,
+     "description": "M84380 - Human MHC class I lymphocyte antigen (HLA-B*4801) mRNA, complete cds."
+    },
+    {
+     "position": "M84381",
+     "hgFindMatches": "M84381",
+     "posName": "M84381",
+     "highlight": null,
+     "canonical": false,
+     "description": "M84381 - Human MHC class I lymphocyte antigen (HLA-B*3506) mRNA, complete cds."
+    },
+    {
+     "position": "M84382",
+     "hgFindMatches": "M84382",
+     "posName": "M84382",
+     "highlight": null,
+     "canonical": false,
+     "description": "M84382 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*1504 allele, complete cds."
+    },
+    {
+     "position": "M84383",
+     "hgFindMatches": "M84383",
+     "posName": "M84383",
+     "highlight": null,
+     "canonical": false,
+     "description": "M84383 - Human MHC class I lymphocyte antigen (HLA-B*4003) mRNA, complete cds."
+    },
+    {
+     "position": "M84384",
+     "hgFindMatches": "M84384",
+     "posName": "M84384",
+     "highlight": null,
+     "canonical": false,
+     "description": "M84384 - Human MHC class I lymphocyte antigen (HLA-B*4004) mRNA, complete cds."
+    },
+    {
+     "position": "M84385",
+     "hgFindMatches": "M84385",
+     "posName": "M84385",
+     "highlight": null,
+     "canonical": false,
+     "description": "M84385 - Human MHC class I lymphocyte antigen (HLA-B*3505) mRNA, complete cds."
+    },
+    {
+     "position": "M84694",
+     "hgFindMatches": "M84694",
+     "posName": "M84694",
+     "highlight": null,
+     "canonical": false,
+     "description": "M84694 - Human MHC class I HLA-B*4005 mRNA, complete cds."
+    },
+    {
+     "position": "MF582447",
+     "hgFindMatches": "MF582447",
+     "posName": "MF582447",
+     "highlight": null,
+     "canonical": false,
+     "description": "MF582447 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*44 allele, partial cds."
+    },
+    {
+     "position": "U01848",
+     "hgFindMatches": "U01848",
+     "posName": "U01848",
+     "highlight": null,
+     "canonical": false,
+     "description": "U01848 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*1517 allele, complete cds."
+    },
+    {
+     "position": "U04243",
+     "hgFindMatches": "U04243",
+     "posName": "U04243",
+     "highlight": null,
+     "canonical": false,
+     "description": "U04243 - Human MHC class I antigen HLA-B (HLA-B-39022 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U04244",
+     "hgFindMatches": "U04244",
+     "posName": "U04244",
+     "highlight": null,
+     "canonical": false,
+     "description": "U04244 - Human MHC class I antigen HLA-B (HLA-B-0802 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U04245",
+     "hgFindMatches": "U04245",
+     "posName": "U04245",
+     "highlight": null,
+     "canonical": false,
+     "description": "U04245 - Human MHC class I antigen HLA-B (HLA-B-0704 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U06697",
+     "hgFindMatches": "U06697",
+     "posName": "U06697",
+     "highlight": null,
+     "canonical": false,
+     "description": "U06697 - Human clone C21/14 MHC class I histocompatibility antigen (HLA-B) mRNA, partial cds."
+    },
+    {
+     "position": "U06862",
+     "hgFindMatches": "U06862",
+     "posName": "U06862",
+     "highlight": null,
+     "canonical": false,
+     "description": "U06862 - Human MHC class I HLA-B (HLA-B-1520 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U09912",
+     "hgFindMatches": "U09912",
+     "posName": "U09912",
+     "highlight": null,
+     "canonical": false,
+     "description": "U09912 - Human MHC class I histocompatibility antigen HLA-B (HLA-B-4803 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U14943",
+     "hgFindMatches": "U14943",
+     "posName": "U14943",
+     "highlight": null,
+     "canonical": false,
+     "description": "U14943 - Human MHC antigen (HLA-B) mRNA, complete cds."
+    },
+    {
+     "position": "U16298",
+     "hgFindMatches": "U16298",
+     "posName": "U16298",
+     "highlight": null,
+     "canonical": false,
+     "description": "U16298 - Human MHC class I HLA-B mRNA (HLA-Bw-39-DBU allele) exons 2 and 3, partial cds."
+    },
+    {
+     "position": "U16309",
+     "hgFindMatches": "U16309",
+     "posName": "U16309",
+     "highlight": null,
+     "canonical": false,
+     "description": "U16309 - Human MHC class I HLA-B mRNA (HLA-B-15ZEL allele) exons 2 and 3, partial cds."
+    },
+    {
+     "position": "U18659",
+     "hgFindMatches": "U18659",
+     "posName": "U18659",
+     "highlight": null,
+     "canonical": false,
+     "description": "U18659 - Human MHC class I HLA-B mRNA (HLA-B-27KSH allele) exons 2 and 3, partial cds."
+    },
+    {
+     "position": "U18660",
+     "hgFindMatches": "U18660",
+     "posName": "U18660",
+     "highlight": null,
+     "canonical": false,
+     "description": "U18660 - Human MHC class I HLA-B mRNA (HLA-B-15AOH allele) exons 2 and 3, partial cds."
+    },
+    {
+     "position": "U18661",
+     "hgFindMatches": "U18661",
+     "posName": "U18661",
+     "highlight": null,
+     "canonical": false,
+     "description": "U18661 - Human MHC class I HLA-B mRNA (HLA-B-07ZEL allele) exons 2 and 3, partial cds."
+    },
+    {
+     "position": "U21052",
+     "hgFindMatches": "U21052",
+     "posName": "U21052",
+     "highlight": null,
+     "canonical": false,
+     "description": "U21052 - Human MHC class I antigen heavy chain HLA-B (HLA-B-0701) mRNA, complete cds."
+    },
+    {
+     "position": "U21053",
+     "hgFindMatches": "U21053",
+     "posName": "U21053",
+     "highlight": null,
+     "canonical": false,
+     "description": "U21053 - Human MHC class I antigen heavy chain HLA-B (HLA-B-0703) mRNA, complete cds."
+    },
+    {
+     "position": "U27608",
+     "hgFindMatches": "U27608",
+     "posName": "U27608",
+     "highlight": null,
+     "canonical": false,
+     "description": "U27608 - Human MHC class I antigen HLA-B (HLA-B-2704 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U29083",
+     "hgFindMatches": "U29083",
+     "posName": "U29083",
+     "highlight": null,
+     "canonical": false,
+     "description": "U29083 - Homo sapiens MHC class I antigen (HLA-B) mRNA, complete cds."
+    },
+    {
+     "position": "U29880",
+     "hgFindMatches": "U29880",
+     "posName": "U29880",
+     "highlight": null,
+     "canonical": false,
+     "description": "U29880 - Human MHC class I antigen HLA-B (HLA-B-3516 allele) mRNA, partial cds."
+    },
+    {
+     "position": "U30904",
+     "hgFindMatches": "U30904",
+     "posName": "U30904",
+     "highlight": null,
+     "canonical": false,
+     "description": "U30904 - Human (HLA-B) mRNA, B-3515 allele, complete cds."
+    },
+    {
+     "position": "U32660",
+     "hgFindMatches": "U32660",
+     "posName": "U32660",
+     "highlight": null,
+     "canonical": false,
+     "description": "U32660 - Human MHC class I antigen (HLA-B) mRNA, Navajo CI-28, partial cds."
+    },
+    {
+     "position": "U32678",
+     "hgFindMatches": "U32678",
+     "posName": "U32678",
+     "highlight": null,
+     "canonical": false,
+     "description": "U32678 - Human MHC class I antigen HLA-B (HLA-B-1521 allele) mRNA, partial cds."
+    },
+    {
+     "position": "U34810",
+     "hgFindMatches": "U34810",
+     "posName": "U34810",
+     "highlight": null,
+     "canonical": false,
+     "description": "U34810 - Human MHC class I antigen (HLA-B) mRNA, partial cds."
+    },
+    {
+     "position": "U35431",
+     "hgFindMatches": "U35431",
+     "posName": "U35431",
+     "highlight": null,
+     "canonical": false,
+     "description": "U35431 - Human MHC class I antigen HLA-B (HLA-B-1517 allele) mRNA, complete cds."
+    },
+    {
+     "position": "U36492",
+     "hgFindMatches": "U36492",
+     "posName": "U36492",
+     "highlight": null,
+     "canonical": false,
+     "description": "U36492 - Human MHC class I antigen (HLA-B) allele HLA-B-8201 mRNA, complete cds."
+    },
+    {
+     "position": "U38800",
+     "hgFindMatches": "U38800",
+     "posName": "U38800",
+     "highlight": null,
+     "canonical": false,
+     "description": "U38800 - Human HLA class I antigen (HLA-B), B-5602*new allele, mRNA, complete cds."
+    },
+    {
+     "position": "U39088",
+     "hgFindMatches": "U39088",
+     "posName": "U39088",
+     "highlight": null,
+     "canonical": false,
+     "description": "U39088 - Homo sapiens MHC class I antigen B*5703 (HLA-B) mRNA, partial cds."
+    },
+    {
+     "position": "U57966",
+     "hgFindMatches": "U57966",
+     "posName": "U57966",
+     "highlight": null,
+     "canonical": false,
+     "description": "U57966 - Homo sapiens MHC class I antigen HLA-B mRNA (HLA-B*1510new allele), complete cds."
+    },
+    {
+     "position": "U74386",
+     "hgFindMatches": "U74386",
+     "posName": "U74386",
+     "highlight": null,
+     "canonical": false,
+     "description": "U74386 - Human MHC class I antigen HLA-B (HLA-B*0804 allele) mRNA, exons 2-4, partial cds."
+    },
+    {
+     "position": "U74387",
+     "hgFindMatches": "U74387",
+     "posName": "U74387",
+     "highlight": null,
+     "canonical": false,
+     "description": "U74387 - Human MHC class I antigen HLA-B (HLA-B*3911 allele) mRNA, exons 2-4, partial cds."
+    },
+    {
+     "position": "U80945",
+     "hgFindMatches": "U80945",
+     "posName": "U80945",
+     "highlight": null,
+     "canonical": false,
+     "description": "U80945 - Human MHC class I antigen (HLA-B) mRNA, allele HLA-B*1522, complete cds."
+    },
+    {
+     "position": "U88407",
+     "hgFindMatches": "U88407",
+     "posName": "U88407",
+     "highlight": null,
+     "canonical": false,
+     "description": "U88407 - Human MHC Class I antigen HLA-B (HLAB*4202 allele) mRNA, complete cds."
+    },
+    {
+     "position": "X83401",
+     "hgFindMatches": "X83401",
+     "posName": "X83401",
+     "highlight": null,
+     "canonical": false,
+     "description": "X83401 - H.sapiens HLA-B gene, exon 1."
+    },
+    {
+     "position": "X94574",
+     "hgFindMatches": "X94574",
+     "posName": "X94574",
+     "highlight": null,
+     "canonical": false,
+     "description": "X94574 - Homo sapiens HLA-B*1401 gene exons 2 & 3."
+    },
+    {
+     "position": "X95410",
+     "hgFindMatches": "X95410",
+     "posName": "X95410",
+     "highlight": null,
+     "canonical": false,
+     "description": "X95410 - Homo sapiens HLA-B gene (allele B*15new)."
+    },
+    {
+     "position": "Y07710",
+     "hgFindMatches": "Y07710",
+     "posName": "Y07710",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y07710 - Homo sapiens HLA-B gene, exon 2 and exon 3."
+    },
+    {
+     "position": "Y07824",
+     "hgFindMatches": "Y07824",
+     "posName": "Y07824",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y07824 - Homo sapiens HLA-B gene, exon 2 and 3."
+    },
+    {
+     "position": "Y09118",
+     "hgFindMatches": "Y09118",
+     "posName": "Y09118",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y09118 - H.sapiens mRNA for human leukocyte antigen B (HLA-B*47 variant)."
+    },
+    {
+     "position": "Y13567",
+     "hgFindMatches": "Y13567",
+     "posName": "Y13567",
+     "highlight": null,
+     "canonical": false,
+     "description": "Y13567 - Homo sapiens HLA-B*07022 gene exon 1-5."
+    },
+    {
+     "position": "MK455073",
+     "hgFindMatches": "MK455073",
+     "posName": "MK455073",
+     "highlight": null,
+     "canonical": false,
+     "description": "MK455073 - Homo sapiens MHC class I antigen (HLA-B) gene, HLA-B*27 allele, complete cds."
+    },
+    {
+     "position": "MK991299",
+     "hgFindMatches": "MK991299",
+     "posName": "MK991299",
+     "highlight": null,
+     "canonical": false,
+     "description": "MK991299 - Homo sapiens MHC class I antigen (HLA-B) mRNA, HLA-B*35:new allele, partial cds."
+    },
+    {
+     "position": "MT449715",
+     "hgFindMatches": "MT449715",
+     "posName": "MT449715",
+     "highlight": null,
+     "canonical": false,
+     "description": "MT449715 - Homo sapiens isolate D391687 MHC class I antigen (HLA-B) mRNA, HLA-B*35 allele, partial cds."
+    },
+    {
+     "position": "AF006634",
+     "hgFindMatches": "AF006634",
+     "posName": "AF006634",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF006634 - Homo sapiens histocompatibility antigen (hla-b) mRNA, partial cds."
+    },
+    {
+     "position": "AF130734",
+     "hgFindMatches": "AF130734",
+     "posName": "AF130734",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF130734 - Homo sapiens HLA class I histocompatibility antigen B-57 (HLA-B57) mRNA, complete cds."
+    },
+    {
+     "position": "AJ131118",
+     "hgFindMatches": "AJ131118",
+     "posName": "AJ131118",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ131118 - Homo sapiens mRNA for human leucocyte antigen B (HLA-B*44new gene)."
+    },
+    {
+     "position": "D14343",
+     "hgFindMatches": "D14343",
+     "posName": "D14343",
+     "highlight": null,
+     "canonical": false,
+     "description": "D14343 - Homo sapiens HLA-B61 mRNA, partial cds."
+    },
+    {
+     "position": "D25275",
+     "hgFindMatches": "D25275",
+     "posName": "D25275",
+     "highlight": null,
+     "canonical": false,
+     "description": "D25275 - Homo sapiens HLA-B18 mRNA, complete cds."
+    },
+    {
+     "position": "L15005",
+     "hgFindMatches": "L15005",
+     "posName": "L15005",
+     "highlight": null,
+     "canonical": false,
+     "description": "L15005 - Human transmembrane glycoprotein (HLA-B1513) mRNA, complete cds."
+    },
+    {
+     "position": "L24373",
+     "hgFindMatches": "L24373",
+     "posName": "L24373",
+     "highlight": null,
+     "canonical": false,
+     "description": "L24373 - Homo sapiens MHC class I antigen (HLA-B73) mRNA, complete cds."
+    },
+    {
+     "position": "L36318",
+     "hgFindMatches": "L36318",
+     "posName": "L36318",
+     "highlight": null,
+     "canonical": false,
+     "description": "L36318 - Homo sapiens lymphocyte antigen MHC class I HLA-B-3905 gene, complete cds."
+    },
+    {
+     "position": "L36591",
+     "hgFindMatches": "L36591",
+     "posName": "L36591",
+     "highlight": null,
+     "canonical": false,
+     "description": "L36591 - Human MHC class I lymphocyte antigen (HLA-B 3801) mRNA, complete cds."
+    },
+    {
+     "position": "L38504",
+     "hgFindMatches": "L38504",
+     "posName": "L38504",
+     "highlight": null,
+     "canonical": false,
+     "description": "L38504 - Homo sapiens (clones 18.1, 18.2, 19.2) MHC class I HLA-B*2702 mRNA, complete cds."
+    },
+    {
+     "position": "L41925",
+     "hgFindMatches": "L41925",
+     "posName": "L41925",
+     "highlight": null,
+     "canonical": false,
+     "description": "L41925 - Homo sapiens MHC HLA-B*51022 mRNA, complete cds."
+    },
+    {
+     "position": "L42024",
+     "hgFindMatches": "L42024",
+     "posName": "L42024",
+     "highlight": null,
+     "canonical": false,
+     "description": "L42024 - Homo sapiens MHC HLA-B39 mRNA, complete cds."
+    },
+    {
+     "position": "U29480",
+     "hgFindMatches": "U29480",
+     "posName": "U29480",
+     "highlight": null,
+     "canonical": false,
+     "description": "U29480 - Human MHC class I antigen (HLA-B39) mRNA, complete cds."
+    },
+    {
+     "position": "L42345",
+     "hgFindMatches": "L42345",
+     "posName": "L42345",
+     "highlight": null,
+     "canonical": false,
+     "description": "L42345 - Homo sapiens lymphocyte antigen HLA-B*4402 and HLA-B*5101 mRNA, exons 1-7, complete cds."
+    },
+    {
+     "position": "U03859",
+     "hgFindMatches": "U03859",
+     "posName": "U03859",
+     "highlight": null,
+     "canonical": false,
+     "description": "U03859 - Human MHC Class I HLA-B-1501 mRNA, complete cds."
+    },
+    {
+     "position": "U04787",
+     "hgFindMatches": "U04787",
+     "posName": "U04787",
+     "highlight": null,
+     "canonical": false,
+     "description": "U04787 - Human MHC Class I HLA heavy chain (HLA-B-7301) mRNA, complete cds."
+    },
+    {
+     "position": "U17572",
+     "hgFindMatches": "U17572",
+     "posName": "U17572",
+     "highlight": null,
+     "canonical": false,
+     "description": "U17572 - Human MHC class I HLA-B41 variant mRNA, partial cds."
+    },
+    {
+     "position": "X64366",
+     "hgFindMatches": "X64366",
+     "posName": "X64366",
+     "highlight": null,
+     "canonical": false,
+     "description": "X64366 - H.sapiens HLA-B*4403 mRNA for leucocyte antigen (HLA) class I molecule."
+    },
+    {
+     "position": "X86704",
+     "hgFindMatches": "X86704",
+     "posName": "X86704",
+     "highlight": null,
+     "canonical": false,
+     "description": "X86704 - H.sapiens mRNA for heavy chain of HLA-B gene, HLA-B*4102."
+    },
+    {
+     "position": "X86703",
+     "hgFindMatches": "X86703",
+     "posName": "X86703",
+     "highlight": null,
+     "canonical": false,
+     "description": "X86703 - H.sapiens mRNA for heavy chain of HLA-B gene, HLA-B*5802."
+    },
+    {
+     "position": "AK313911",
+     "hgFindMatches": "AK313911",
+     "posName": "AK313911",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK313911 - Homo sapiens cDNA, FLJ94549, Homo sapiens major histocompatibility complex, class I, B (HLA-B),mRNA."
+    },
+    {
+     "position": "AK314056",
+     "hgFindMatches": "AK314056",
+     "posName": "AK314056",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK314056 - Homo sapiens cDNA, FLJ94721, highly similar to Homo sapiens HLA-B associated transcript 4 (BAT4), mRNA."
+    },
+    {
+     "position": "BC012451",
+     "hgFindMatches": "BC012451",
+     "posName": "BC012451",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC012451 - Homo sapiens HLA-B associated transcript 2-like, mRNA (cDNA clone IMAGE:4214211), with apparent retained intron."
+    },
+    {
+     "position": "BC018875",
+     "hgFindMatches": "BC018875",
+     "posName": "BC018875",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC018875 - Homo sapiens HLA-B associated transcript 4, mRNA (cDNA clone IMAGE:3629069)."
+    },
+    {
+     "position": "E01342",
+     "hgFindMatches": "E01342",
+     "posName": "E01342",
+     "highlight": null,
+     "canonical": false,
+     "description": "E01342 - cDNA encoding C-terminal Fragment of HLA-B27."
+    },
+    {
+     "position": "AJ296376",
+     "hgFindMatches": "AJ296376",
+     "posName": "AJ296376",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ296376 - Homo sapiens partial mRNA for T-cell receptor beta chain (TCRBV1S1J2S3 gene), haplotype HLA-B27."
+    },
+    {
+     "position": "AJ296377",
+     "hgFindMatches": "AJ296377",
+     "posName": "AJ296377",
+     "highlight": null,
+     "canonical": false,
+     "description": "AJ296377 - Homo sapiens partial mRNA for T-cell receptor beta chain (TCRBV1S1J2S3 gene), haplotype HLA-B44."
+    },
+    {
+     "position": "AK026595",
+     "hgFindMatches": "AK026595",
+     "posName": "AK026595",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK026595 - Homo sapiens cDNA: FLJ22942 fis, clone KAT08170, highly similar to HUMMHBW62 Homo sapiens (clone pMF18) MHC class I HLA-Bw62 mRNA."
+    },
+    {
+     "position": "AK055255",
+     "hgFindMatches": "AK055255",
+     "posName": "AK055255",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK055255 - Homo sapiens cDNA FLJ30693 fis, clone FCBBF2000685, highly similar to HLA-B-associated transcript 5."
+    },
+    {
+     "position": "AK289469",
+     "hgFindMatches": "AK289469",
+     "posName": "AK289469",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK289469 - Homo sapiens cDNA FLJ77631 complete cds, highly similar to Homo sapiens HLA-B associated transcript 5 (BAT5), mRNA."
+    },
+    {
+     "position": "AK292226",
+     "hgFindMatches": "AK292226",
+     "posName": "AK292226",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK292226 - Homo sapiens cDNA FLJ77663 complete cds, highly similar to Homo sapiens major histocompatibility complex, class I, B (HLA-B),mRNA."
+    },
+    {
+     "position": "AK297235",
+     "hgFindMatches": "AK297235",
+     "posName": "AK297235",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK297235 - Homo sapiens cDNA FLJ50806 complete cds, highly similar to HLA-B-associated transcript 5."
+    },
+    {
+     "position": "AK297712",
+     "hgFindMatches": "AK297712",
+     "posName": "AK297712",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK297712 - Homo sapiens cDNA FLJ53140 complete cds, highly similar to HLA-B-associated transcript 5."
+    },
+    {
+     "position": "BC002872",
+     "hgFindMatches": "BC002872",
+     "posName": "BC002872",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC002872 - Homo sapiens HLA-B associated transcript 2-like, mRNA (cDNA clone IMAGE:3944379), complete cds."
+    },
+    {
+     "position": "BC002969",
+     "hgFindMatches": "BC002969",
+     "posName": "BC002969",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC002969 - Homo sapiens HLA-B associated transcript 2-like, mRNA (cDNA clone IMAGE:3546354), partial cds."
+    },
+    {
+     "position": "BC012289",
+     "hgFindMatches": "BC012289",
+     "posName": "BC012289",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC012289 - Homo sapiens HLA-B associated transcript 2-like, mRNA (cDNA clone IMAGE:3866664), complete cds."
+    },
+    {
+     "position": "BC032134",
+     "hgFindMatches": "BC032134",
+     "posName": "BC032134",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC032134 - Homo sapiens HLA-B associated transcript 2, mRNA (cDNA clone IMAGE:4653409), partial cds."
+    },
+    {
+     "position": "BC042295",
+     "hgFindMatches": "BC042295",
+     "posName": "BC042295",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC042295 - Homo sapiens HLA-B associated transcript 2, mRNA (cDNA clone MGC:48688 IMAGE:5555847), complete cds."
+    },
+    {
+     "position": "D49824",
+     "hgFindMatches": "D49824",
+     "posName": "D49824",
+     "highlight": null,
+     "canonical": false,
+     "description": "D49824 - Homo sapiens HLA-B null allele mRNA."
+    },
+    {
+     "position": "L09735",
+     "hgFindMatches": "L09735",
+     "posName": "L09735",
+     "highlight": null,
+     "canonical": false,
+     "description": "L09735 - Human (A2/29, B63/78, Cw-haplotypes) HLA-B-1516 mRNA, complete cds."
+    },
+    {
+     "position": "L11570",
+     "hgFindMatches": "L11570",
+     "posName": "L11570",
+     "highlight": null,
+     "canonical": false,
+     "description": "L11570 - Homo sapiens (clones 18.4,19.4,19.5) HLA-B*1510 protein, complete exons X through X+6."
+    },
+    {
+     "position": "L11571",
+     "hgFindMatches": "L11571",
+     "posName": "L11571",
+     "highlight": null,
+     "canonical": false,
+     "description": "L11571 - Homo sapiens (clones 18.5,18.7,19.8,19.9) HLA-b*150 mRNA, complete exons X through X+6."
+    },
+    {
+     "position": "L20086",
+     "hgFindMatches": "L20086",
+     "posName": "L20086",
+     "highlight": null,
+     "canonical": false,
+     "description": "L20086 - Human MHC class I (HLA-B 27052) mRNA fragment."
+    },
+    {
+     "position": "L20088",
+     "hgFindMatches": "L20088",
+     "posName": "L20088",
+     "highlight": null,
+     "canonical": false,
+     "description": "L20088 - Human MHC class I (HLA-B 3903) mRNA fragment."
+    },
+    {
+     "position": "L20089",
+     "hgFindMatches": "L20089",
+     "posName": "L20089",
+     "highlight": null,
+     "canonical": false,
+     "description": "L20089 - Human MHC class I (HLA-B 4802) mRNA fragment."
+    },
+    {
+     "position": "L20090",
+     "hgFindMatches": "L20090",
+     "posName": "L20090",
+     "highlight": null,
+     "canonical": false,
+     "description": "L20090 - Human MHC class I (HLA-B 52012) mRNA fragment."
+    },
+    {
+     "position": "L33923",
+     "hgFindMatches": "L33923",
+     "posName": "L33923",
+     "highlight": null,
+     "canonical": false,
+     "description": "L33923 - Homo sapiens HLA class I heavy chain (HLA-B*5802) mRNA, complete cds."
+    },
+    {
+     "position": "L76931",
+     "hgFindMatches": "L76931",
+     "posName": "L76931",
+     "highlight": null,
+     "canonical": false,
+     "description": "L76931 - Homo sapiens MHC class I (HLA) mRNA, HLA-B*4801 allele, partial cds."
+    },
+    {
+     "position": "M33509",
+     "hgFindMatches": "M33509",
+     "posName": "M33509",
+     "highlight": null,
+     "canonical": false,
+     "description": "M33509 - Human HLA-B-associated transcript 2 (BAT2) mRNA, complete cds."
+    },
+    {
+     "position": "M33519",
+     "hgFindMatches": "M33519",
+     "posName": "M33519",
+     "highlight": null,
+     "canonical": false,
+     "description": "M33519 - Human HLA-B-associated transcript 3 (BAT3) mRNA, complete cds."
+    },
+    {
+     "position": "M86403",
+     "hgFindMatches": "M86403",
+     "posName": "M86403",
+     "highlight": null,
+     "canonical": false,
+     "description": "M86403 - Human MHC class I (HLA-B 3504) mRNA fragment."
+    },
+    {
+     "position": "S83326",
+     "hgFindMatches": "S83326",
+     "posName": "S83326",
+     "highlight": null,
+     "canonical": false,
+     "description": "S83326 - T-cell receptor alpha chain variable region {junctional region} [human, alloreactive anti-HLA-B7 cytolytic T cell clone KID-8, mRNA Partial, 90 nt]."
+    },
+    {
+     "position": "U18789",
+     "hgFindMatches": "U18789",
+     "posName": "U18789",
+     "highlight": null,
+     "canonical": false,
+     "description": "U18789 - Human MHC class I HLA-B mRNA (HLA-B-67LAV allele) exons 2 and 3, partial cds."
+    },
+    {
+     "position": "U18790",
+     "hgFindMatches": "U18790",
+     "posName": "U18790",
+     "highlight": null,
+     "canonical": false,
+     "description": "U18790 - Human MHC class I HLA-B mRNA (HLA-B-57SAU allele) exons 2 and 3, partial cds."
+    },
+    {
+     "position": "V00527",
+     "hgFindMatches": "V00527",
+     "posName": "V00527",
+     "highlight": null,
+     "canonical": false,
+     "description": "V00527 - Human mRNA fragment for the histocompatibility antigen (HLA-B)."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31324964",
+     "hgFindMatches": "ENST00000412585",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000412585)"
+    },
+    {
+     "position": "chr6:31321649-31322853",
+     "hgFindMatches": "ENST00000497377",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000497377)"
+    },
+    {
+     "position": "chr6:31321649-31322583",
+     "hgFindMatches": "ENST00000481849",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000481849)"
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "hgFindMatches": "ENST00000463574",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000463574)"
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "hgFindMatches": "ENST00000498007",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000498007)"
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "hgFindMatches": "ENST00000434333",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000434333)"
+    },
+    {
+     "position": "chr6:31323299-31324682",
+     "hgFindMatches": "ENST00000474381",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000474381)"
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2837710",
+     "hgFindMatches": "ENST00000425848",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000425848)"
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2836867",
+     "hgFindMatches": "ENST00000416726",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000416726)"
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2835542",
+     "hgFindMatches": "ENST00000473379",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000473379)"
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2835272",
+     "hgFindMatches": "ENST00000472294",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000472294)"
+    },
+    {
+     "position": "chr6_cox_hap2:2835588-2836266",
+     "hgFindMatches": "ENST00000490676",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000490676)"
+    },
+    {
+     "position": "chr6_cox_hap2:2835648-2837625",
+     "hgFindMatches": "ENST00000461583",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000461583)"
+    },
+    {
+     "position": "chr6_cox_hap2:2835857-2837644",
+     "hgFindMatches": "ENST00000470915",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000470915)"
+    },
+    {
+     "position": "chr6_cox_hap2:2835973-2837653",
+     "hgFindMatches": "ENST00000445222",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000445222)"
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2671477",
+     "hgFindMatches": "ENST00000435618",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000435618)"
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2670636",
+     "hgFindMatches": "ENST00000436729",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000436729)"
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2669308",
+     "hgFindMatches": "ENST00000488367",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000488367)"
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2669038",
+     "hgFindMatches": "ENST00000492573",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000492573)"
+    },
+    {
+     "position": "chr6_mann_hap4:2669354-2670034",
+     "hgFindMatches": "ENST00000465455",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000465455)"
+    },
+    {
+     "position": "chr6_mann_hap4:2669414-2671392",
+     "hgFindMatches": "ENST00000481283",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000481283)"
+    },
+    {
+     "position": "chr6_mann_hap4:2669623-2671411",
+     "hgFindMatches": "ENST00000489762",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000489762)"
+    },
+    {
+     "position": "chr6_mann_hap4:2669739-2671376",
+     "hgFindMatches": "ENST00000430299",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000430299)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2704815",
+     "hgFindMatches": "ENST00000450871",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000450871)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2703972",
+     "hgFindMatches": "ENST00000425798",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000425798)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2702633",
+     "hgFindMatches": "ENST00000494335",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000494335)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2702363",
+     "hgFindMatches": "ENST00000488641",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000488641)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2702679-2703370",
+     "hgFindMatches": "ENST00000462100",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000462100)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2702739-2704730",
+     "hgFindMatches": "ENST00000471639",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000471639)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2702959-2704749",
+     "hgFindMatches": "ENST00000469883",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000469883)"
+    },
+    {
+     "position": "chr6_mcf_hap5:2703075-2704758",
+     "hgFindMatches": "ENST00000437866",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000437866)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2618494",
+     "hgFindMatches": "ENST00000359635",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000359635)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2617695",
+     "hgFindMatches": "ENST00000418147",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000418147)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2616359",
+     "hgFindMatches": "ENST00000479990",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000479990)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2616089",
+     "hgFindMatches": "ENST00000490054",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000490054)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2616405-2617093",
+     "hgFindMatches": "ENST00000475493",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000475493)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2616465-2618453",
+     "hgFindMatches": "ENST00000479203",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000479203)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2616685-2618472",
+     "hgFindMatches": "ENST00000493512",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000493512)"
+    },
+    {
+     "position": "chr6_qbl_hap6:2616801-2618481",
+     "hgFindMatches": "ENST00000466304",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000466304)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2658765",
+     "hgFindMatches": "ENST00000421349",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000421349)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2657940",
+     "hgFindMatches": "ENST00000437265",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000437265)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2656612",
+     "hgFindMatches": "ENST00000463600",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000463600)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2656342",
+     "hgFindMatches": "ENST00000491669",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000491669)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2656658-2657338",
+     "hgFindMatches": "ENST00000475902",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000475902)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2656718-2658696",
+     "hgFindMatches": "ENST00000498484",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000498484)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2656927-2658715",
+     "hgFindMatches": "ENST00000463832",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000463832)"
+    },
+    {
+     "position": "chr6_ssto_hap7:2657043-2658598",
+     "hgFindMatches": "ENST00000445610",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000445610)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6_ssto_hap7:2657043-2658598",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315406",
+     "posName": "OTTHUMT00000315406",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2616359",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314275",
+     "posName": "OTTHUMT00000314275",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2616089",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314276",
+     "posName": "OTTHUMT00000314276",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2618494",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314277",
+     "posName": "OTTHUMT00000314277",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2703075-2704758",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311965",
+     "posName": "OTTHUMT00000311965",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2702959-2704749",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311964",
+     "posName": "OTTHUMT00000311964",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2702739-2704730",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311966",
+     "posName": "OTTHUMT00000311966",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2702679-2703370",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311967",
+     "posName": "OTTHUMT00000311967",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2704815",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311963",
+     "posName": "OTTHUMT00000311963",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2703972",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311968",
+     "posName": "OTTHUMT00000311968",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2702633",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311969",
+     "posName": "OTTHUMT00000311969",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2615165-2617695",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314274",
+     "posName": "OTTHUMT00000314274",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2616405-2617093",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314273",
+     "posName": "OTTHUMT00000314273",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2656927-2658715",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315405",
+     "posName": "OTTHUMT00000315405",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2656718-2658696",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315407",
+     "posName": "OTTHUMT00000315407",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2656658-2657338",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315408",
+     "posName": "OTTHUMT00000315408",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2658765",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000089136",
+     "posName": "OTTHUMT00000089136",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2657940",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315409",
+     "posName": "OTTHUMT00000315409",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2656612",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315410",
+     "posName": "OTTHUMT00000315410",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_ssto_hap7:2655408-2656342",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000315411",
+     "posName": "OTTHUMT00000315411",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2616801-2618481",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314271",
+     "posName": "OTTHUMT00000314271",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2616685-2618472",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314270",
+     "posName": "OTTHUMT00000314270",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_qbl_hap6:2616465-2618453",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314272",
+     "posName": "OTTHUMT00000314272",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mcf_hap5:2701429-2702363",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311970",
+     "posName": "OTTHUMT00000311970",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2669739-2671376",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311072",
+     "posName": "OTTHUMT00000311072",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2836867",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314810",
+     "posName": "OTTHUMT00000314810",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2835542",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314811",
+     "posName": "OTTHUMT00000314811",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2835272",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314812",
+     "posName": "OTTHUMT00000314812",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323299-31324682",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000335177",
+     "posName": "OTTHUMT00000335177",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000258072",
+     "posName": "OTTHUMT00000258072",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323168-31324956",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000258071",
+     "posName": "OTTHUMT00000258071",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322959-31324937",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000258073",
+     "posName": "OTTHUMT00000258073",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31322899-31323579",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000258074",
+     "posName": "OTTHUMT00000258074",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31324964",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076280",
+     "posName": "OTTHUMT00000076280",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31322853",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000258076",
+     "posName": "OTTHUMT00000258076",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2834338-2837710",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000076924",
+     "posName": "OTTHUMT00000076924",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2835588-2836266",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314809",
+     "posName": "OTTHUMT00000314809",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2669623-2671411",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311071",
+     "posName": "OTTHUMT00000311071",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2669414-2671392",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311073",
+     "posName": "OTTHUMT00000311073",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2669354-2670034",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311074",
+     "posName": "OTTHUMT00000311074",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2671477",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311070",
+     "posName": "OTTHUMT00000311070",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2670636",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311075",
+     "posName": "OTTHUMT00000311075",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2669308",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311076",
+     "posName": "OTTHUMT00000311076",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_mann_hap4:2668104-2669038",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000311077",
+     "posName": "OTTHUMT00000311077",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2835973-2837653",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314807",
+     "posName": "OTTHUMT00000314807",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2835857-2837644",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314806",
+     "posName": "OTTHUMT00000314806",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6_cox_hap2:2835648-2837625",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000314808",
+     "posName": "OTTHUMT00000314808",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31321649-31322583",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000258077",
+     "posName": "OTTHUMT00000258077",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31324964",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000412585",
+     "posName": "ENST00000412585",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr6:31323284-31324965",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000434333",
+     "posName": "ENST00000434333",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr6:31321649-31324964",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000234745",
+     "posName": "HLA-B",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

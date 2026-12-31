@@ -1,0 +1,33 @@
+{
+ "downloadTime": "2026:12:31T00:18:16Z",
+ "downloadTimeStamp": 1798676296,
+ "genome": "hg19",
+ "dataTime": "2024-09-18T08:29:03",
+ "dataTimeStamp": 1726673343,
+ "trackType": "genePred",
+ "track": "ncbiRefSeqCurated",
+ "start": 30437286,
+ "end": 30481971,
+ "chrom": "chr6",
+ "ncbiRefSeqCurated": [
+  {
+   "bin": 817,
+   "name": "NM_005516.6",
+   "chrom": "chr6",
+   "strand": "+",
+   "txStart": 30457285,
+   "txEnd": 30461971,
+   "cdsStart": 30457308,
+   "cdsEnd": 30460358,
+   "exonCount": 8,
+   "exonStarts": "30457285,30457502,30458016,30458913,30459313,30460180,30460317,30460525,",
+   "exonEnds": "30457372,30457772,30458292,30459189,30459430,30460213,30460360,30461971,",
+   "score": 0,
+   "name2": "HLA-E",
+   "cdsStartStat": "cmpl",
+   "cdsEndStat": "cmpl",
+   "exonFrames": "0,1,1,1,1,1,1,-1,"
+  }
+ ],
+ "itemsReturned": 1
+}

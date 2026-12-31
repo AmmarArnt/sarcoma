@@ -1,0 +1,3198 @@
+{
+ "downloadTime": "2026:12:31T00:18:17Z",
+ "downloadTimeStamp": 1798676297,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45011049",
+     "hgFindMatches": "HGNC%3A914",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "beta-2-microglobulin"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003715-45010343",
+     "hgFindMatches": "ENST00000648006.3_7",
+     "posName": "B2M (ENST00000648006.3_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "beta-2-microglobulin (from RefSeq NM_004048.4)"
+    },
+    {
+     "position": "chr15:55831082-55880543",
+     "hgFindMatches": "ENST00000563719.4_8",
+     "posName": "PYGO1 (ENST00000563719.4_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "pygopus family PHD finger 1, transcript variant 3 (from RefSeq NM_001367806.1)"
+    },
+    {
+     "position": "chr8:27454434-27472217",
+     "hgFindMatches": "ENST00000316403.15_10",
+     "posName": "CLU (ENST00000316403.15_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "clusterin, transcript variant 1 (from RefSeq NM_001831.4)"
+    },
+    {
+     "position": "chr6:26087657-26098571",
+     "hgFindMatches": "ENST00000357618.10_9",
+     "posName": "HFE (ENST00000357618.10_9)",
+     "highlight": null,
+     "canonical": true,
+     "description": "homeostatic iron regulator, transcript variant 1 (from RefSeq NM_000410.4)"
+    },
+    {
+     "position": "chr1:158224214-158228059",
+     "hgFindMatches": "ENST00000289429.6_5",
+     "posName": "CD1A (ENST00000289429.6_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD1a molecule, transcript variant 1 (from RefSeq NM_001763.3)"
+    },
+    {
+     "position": "chr12:6561208-6571482",
+     "hgFindMatches": "ENST00000266556.8_5",
+     "posName": "TAPBPL (ENST00000266556.8_5)",
+     "highlight": null,
+     "canonical": true,
+     "description": "TAP binding protein like, transcript variant 1 (from RefSeq NM_018009.5)"
+    },
+    {
+     "position": "chr1:181003119-181031074",
+     "hgFindMatches": "ENST00000367580.6_4",
+     "posName": "MR1 (ENST00000367580.6_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I-related, transcript variant 6 (from RefSeq NM_001385161.1)"
+    },
+    {
+     "position": "chr19:54777666-54784965",
+     "hgFindMatches": "ENST00000314446.10_12",
+     "posName": "LILRB2 (ENST00000314446.10_12)",
+     "highlight": null,
+     "canonical": true,
+     "description": "leukocyte immunoglobulin like receptor B2, transcript variant 2 (from RefSeq NM_001080978.4)"
+    },
+    {
+     "position": "chr1:158297745-158301321",
+     "hgFindMatches": "ENST00000368168.4_7",
+     "posName": "CD1B (ENST00000368168.4_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD1b molecule (from RefSeq NM_001764.3)"
+    },
+    {
+     "position": "chr6:30457286-30461971",
+     "hgFindMatches": "ENST00000376630.5_6",
+     "posName": "HLA-E (ENST00000376630.5_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I, E (from RefSeq NM_005516.6)"
+    },
+    {
+     "position": "chr1:158259713-158264564",
+     "hgFindMatches": "ENST00000368170.8_4",
+     "posName": "CD1C (ENST00000368170.8_4)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD1c molecule (from RefSeq NM_001765.3)"
+    },
+    {
+     "position": "chr1:158323684-158327343",
+     "hgFindMatches": "ENST00000368167.8_6",
+     "posName": "CD1E (ENST00000368167.8_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD1e molecule, transcript variant 1 (from RefSeq NM_030893.4)"
+    },
+    {
+     "position": "chr1:158150685-158156217",
+     "hgFindMatches": "ENST00000674085.2_6",
+     "posName": "CD1D (ENST00000674085.2_6)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD1d molecule, transcript variant 4 (from RefSeq NM_001371762.2)"
+    },
+    {
+     "position": "chr19:55315065-55325972",
+     "hgFindMatches": "ENST00000345540.10_8",
+     "posName": "KIR2DL4 (ENST00000345540.10_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 4, transcript variant 3 (from RefSeq NM_001080770.2)"
+    },
+    {
+     "position": "chr2:87011733-87018036",
+     "hgFindMatches": "ENST00000283635.8_13",
+     "posName": "CD8A (ENST00000283635.8_13)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD8 subunit alpha, transcript variant 1 (from RefSeq NM_001768.7)"
+    },
+    {
+     "position": "chr6:29910309-29913647",
+     "hgFindMatches": "ENST00000376809.10_12",
+     "posName": "HLA-A (ENST00000376809.10_12)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I, A, transcript variant 1 (A*03:01:01:01) (from RefSeq NM_002116.8)"
+    },
+    {
+     "position": "chr1:160799950-160832677",
+     "hgFindMatches": "ENST00000368034.9_11",
+     "posName": "CD244 (ENST00000368034.9_11)",
+     "highlight": null,
+     "canonical": true,
+     "description": "CD244 molecule, transcript variant 1 (from RefSeq NM_016382.4)"
+    },
+    {
+     "position": "chr11:14479058-14521357",
+     "hgFindMatches": "ENST00000439561.7_7",
+     "posName": "COPB1 (ENST00000439561.7_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "COPI coat complex subunit beta 1, transcript variant 1 (from RefSeq NM_016451.5)"
+    },
+    {
+     "position": "chr6:31321652-31324956",
+     "hgFindMatches": "ENST00000412585.7_10",
+     "posName": "HLA-B (ENST00000412585.7_10)",
+     "highlight": null,
+     "canonical": true,
+     "description": "major histocompatibility complex, class I, B (from RefSeq NM_005514.8)"
+    },
+    {
+     "position": "chr20:5095599-5100604",
+     "hgFindMatches": "ENST00000379143.10_8",
+     "posName": "PCNA (ENST00000379143.10_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "proliferating cell nuclear antigen, transcript variant 2 (from RefSeq NM_182649.2)"
+    },
+    {
+     "position": "chr13:60971354-61148005",
+     "hgFindMatches": "ENST00000377881.8_11",
+     "posName": "TDRD3 (ENST00000377881.8_11)",
+     "highlight": null,
+     "canonical": true,
+     "description": "tudor domain containing 3, transcript variant 1 (from RefSeq NM_001146070.2)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_004048.4",
+     "posName": "NM_004048.4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_004048",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_004048) beta-2-microglobulin precursor"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45007635-45007898",
+     "hgFindMatches": "NM_001172856",
+     "posName": "B2m",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001172856) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45007626-45007899",
+     "hgFindMatches": "NM_001284479",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284479) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45003736-45010341",
+     "hgFindMatches": "NM_001047137",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001047137) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr4:77081392-77082868",
+     "hgFindMatches": "NM_001284689",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001284689) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45003711-45010343",
+     "hgFindMatches": "NM_001134031",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001134031) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45007624-45007742",
+     "hgFindMatches": "NM_001009876",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001009876) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45003738-45010340",
+     "hgFindMatches": "NM_001308516",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001308516) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45003750-45010267",
+     "hgFindMatches": "NM_001082502",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001082502) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45003714-45010343",
+     "hgFindMatches": "NM_001009066",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001009066) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45007626-45007898",
+     "hgFindMatches": "NM_213978",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_213978) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45007625-45009963",
+     "hgFindMatches": "NM_173893",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_173893) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45003715-45010156",
+     "hgFindMatches": "NM_001173535",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001173535) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45007635-45007898",
+     "hgFindMatches": "NM_001246674",
+     "posName": "B2m",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001246674) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45007623-45007898",
+     "hgFindMatches": "NM_009735",
+     "posName": "B2m",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_009735) beta-2-microglobulin precursor"
+    },
+    {
+     "position": "chr15:45007635-45007898",
+     "hgFindMatches": "NM_001009284",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001009284) beta-2-microglobulin precursor"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003451-45009227",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010354",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010347",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010344",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010343",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010341",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003451-45009227",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003710-45010350",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45010341",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45010343",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010341",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010343",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010344",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010347",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010354",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003451-45010940",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003451-45010347",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45010341",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45010344",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003451-45010347",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45010344",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45010341",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003556-45010339",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45006705-45010342",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004975-45007377",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45010357",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45006705-45010342",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004975-45007377",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45010357",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45010357",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45006705-45010342",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004975-45007377",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45010357",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45010357",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45009963",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45006705-45010342",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004975-45007377",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010343",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45010357",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45008015-45010343",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "B2M",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003685-45010357",
+     "hgFindMatches": "B2m_81465",
+     "posName": "B2m_81465",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003685-45010357",
+     "hgFindMatches": "B2m_48636",
+     "posName": "B2m_48636",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC032589",
+     "hgFindMatches": "BC032589",
+     "posName": "BC032589",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC032589 - Homo sapiens beta-2-microglobulin, mRNA (cDNA clone MGC:45276 IMAGE:5502428), complete cds."
+    },
+    {
+     "position": "BC064910",
+     "hgFindMatches": "BC064910",
+     "posName": "BC064910",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC064910 - Homo sapiens beta-2-microglobulin, mRNA (cDNA clone MGC:70796 IMAGE:6055473), complete cds."
+    },
+    {
+     "position": "CR457066",
+     "hgFindMatches": "CR457066",
+     "posName": "CR457066",
+     "highlight": null,
+     "canonical": false,
+     "description": "CR457066 - Homo sapiens full open reading frame cDNA clone RZPDo834B107D for gene B2M, beta-2-microglobulin; complete cds, incl. stopcodon."
+    },
+    {
+     "position": "AK315776",
+     "hgFindMatches": "AK315776",
+     "posName": "AK315776",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK315776 - Homo sapiens cDNA, FLJ96890, Homo sapiens beta-2-microglobulin (B2M), mRNA."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "AY246748",
+     "hgFindMatches": "AY246748",
+     "posName": "AY246748",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY246748 - Equus caballus beta 2 microglobulin (B2M) mRNA, 3' UTR and partial cds."
+    },
+    {
+     "position": "DQ178123",
+     "hgFindMatches": "DQ178123",
+     "posName": "DQ178123",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ178123 - Sus scrofa beta-2-microglobulin protein (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "DQ386890",
+     "hgFindMatches": "DQ386890",
+     "posName": "DQ386890",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ386890 - Ovis aries beta-2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "DQ533609",
+     "hgFindMatches": "DQ533609",
+     "posName": "DQ533609",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ533609 - Stenella coeruleoalba beta 2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "AY549962",
+     "hgFindMatches": "AY549962",
+     "posName": "AY549962",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY549962 - Ovis aries beta-2 microglobulin (B2M) mRNA, complete cds."
+    },
+    {
+     "position": "KC905910",
+     "hgFindMatches": "KC905910",
+     "posName": "KC905910",
+     "highlight": null,
+     "canonical": false,
+     "description": "KC905910 - Bubalus bubalis beta-2-microglobulin (B2M) mRNA, complete cds."
+    },
+    {
+     "position": "KM458619",
+     "hgFindMatches": "KM458619",
+     "posName": "KM458619",
+     "highlight": null,
+     "canonical": false,
+     "description": "KM458619 - Lynx pardinus beta-2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "KT151665",
+     "hgFindMatches": "KT151665",
+     "posName": "KT151665",
+     "highlight": null,
+     "canonical": false,
+     "description": "KT151665 - Oryctolagus cuniculus beta2-microglobulin (B2M) mRNA, complete cds."
+    },
+    {
+     "position": "KT221795",
+     "hgFindMatches": "KT221795",
+     "posName": "KT221795",
+     "highlight": null,
+     "canonical": false,
+     "description": "KT221795 - Panthera leo beta-2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "KT221802",
+     "hgFindMatches": "KT221802",
+     "posName": "KT221802",
+     "highlight": null,
+     "canonical": false,
+     "description": "KT221802 - Panthera leo beta-2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "MF133533",
+     "hgFindMatches": "MF133533",
+     "posName": "MF133533",
+     "highlight": null,
+     "canonical": false,
+     "description": "MF133533 - Syncerus caffer beta2-microglobulin (B2M) mRNA, complete cds."
+    },
+    {
+     "position": "MK217894",
+     "hgFindMatches": "MK217894",
+     "posName": "MK217894",
+     "highlight": null,
+     "canonical": false,
+     "description": "MK217894 - Odobenus rosmarus beta-2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "BC118352",
+     "hgFindMatches": "BC118352",
+     "posName": "BC118352",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC118352 - Bos taurus beta-2-microglobulin, mRNA (cDNA clone MGC:140690 IMAGE:8275195), complete cds."
+    },
+    {
+     "position": "AY349163",
+     "hgFindMatches": "AY349163",
+     "posName": "AY349163",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY349163 - Macaca mulatta beta-2-microglobulin precursor (B2M) mRNA, B2M-MAMU-B2M*011 allele, complete cds."
+    },
+    {
+     "position": "AY445834",
+     "hgFindMatches": "AY445834",
+     "posName": "AY445834",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY445834 - Macaca mulatta beta-2-microglobulin precursor (B2M) mRNA, B2M-MAMU-B2M*012 allele, complete cds."
+    },
+    {
+     "position": "AY890571",
+     "hgFindMatches": "AY890571",
+     "posName": "AY890571",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY890571 - Synthetic construct Homo sapiens clone FLH134858.01X beta-2-microglobulin (B2M) mRNA, complete cds."
+    },
+    {
+     "position": "AY893034",
+     "hgFindMatches": "AY893034",
+     "posName": "AY893034",
+     "highlight": null,
+     "canonical": false,
+     "description": "AY893034 - Synthetic construct Homo sapiens clone FLH134854.01L beta-2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "JV045380",
+     "hgFindMatches": "JV045380",
+     "posName": "JV045380",
+     "highlight": null,
+     "canonical": false,
+     "description": "JV045380 - TSA: Macaca mulatta Mamu_430132 mRNA sequence."
+    },
+    {
+     "position": "JN412132",
+     "hgFindMatches": "JN412132",
+     "posName": "JN412132",
+     "highlight": null,
+     "canonical": false,
+     "description": "JN412132 - Pimephales promelas beta 2-microglobulin (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "KM096440",
+     "hgFindMatches": "KM096440",
+     "posName": "KM096440",
+     "highlight": null,
+     "canonical": false,
+     "description": "KM096440 - Acrocephalus arundinaceus clone 111010-C1D1 beta-2-microglobulin precursor (B2M) mRNA, partial cds."
+    },
+    {
+     "position": "MK333445",
+     "hgFindMatches": "MK333445",
+     "posName": "MK333445",
+     "highlight": null,
+     "canonical": false,
+     "description": "MK333445 - Phacochoerus africanus beta-2-microglobulin (B2M) mRNA, complete cds."
+    },
+    {
+     "position": "AB436775",
+     "hgFindMatches": "AB436775",
+     "posName": "AB436775",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB436775 - Sus scrofa B2m mRNA for beta 2-microglobulin, complete cds."
+    },
+    {
+     "position": "FJ944025",
+     "hgFindMatches": "FJ944025",
+     "posName": "FJ944025",
+     "highlight": null,
+     "canonical": false,
+     "description": "FJ944025 - Sus scrofa breed Gansuwhite beta 2-microglobulin (B2m) mRNA, complete cds."
+    },
+    {
+     "position": "FJ944026",
+     "hgFindMatches": "FJ944026",
+     "posName": "FJ944026",
+     "highlight": null,
+     "canonical": false,
+     "description": "FJ944026 - Sus scrofa breed Hezuo beta 2-microglobulin (B2m) mRNA, complete cds."
+    },
+    {
+     "position": "BC085164",
+     "hgFindMatches": "BC085164",
+     "posName": "BC085164",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC085164 - Mus musculus beta-2 microglobulin, mRNA (cDNA clone MGC:99944 IMAGE:6846389), complete cds."
+    },
+    {
+     "position": "KP760473",
+     "hgFindMatches": "KP760473",
+     "posName": "KP760473",
+     "highlight": null,
+     "canonical": false,
+     "description": "KP760473 - Mus spretus beta-2-microglobulin precursor protein (B2m) mRNA, partial cds."
+    },
+    {
+     "position": "AB128862",
+     "hgFindMatches": "AB128862",
+     "posName": "AB128862",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB128862 - Ctenopharyngodon idella B2m mRNA for beta2-microglobulin, 5' end partial cds."
+    },
+    {
+     "position": "AF042144",
+     "hgFindMatches": "AF042144",
+     "posName": "AF042144",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF042144 - Aotus nancymaae beta-2 microglobulin (Aotus-B2m) mRNA, allele 1.1, complete cds."
+    },
+    {
+     "position": "AF042145",
+     "hgFindMatches": "AF042145",
+     "posName": "AF042145",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF042145 - Aotus nancymaae beta-2 microglobulin (Aotus-B2m) mRNA, allele 1.2, partial cds."
+    },
+    {
+     "position": "AF042146",
+     "hgFindMatches": "AF042146",
+     "posName": "AF042146",
+     "highlight": null,
+     "canonical": false,
+     "description": "AF042146 - Aotus azarai beta-2 microglobulin (Aotus-B2m) mRNA, allele 2.1, complete cds."
+    },
+    {
+     "position": "AM690440",
+     "hgFindMatches": "AM690440",
+     "posName": "AM690440",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM690440 - Labeo bata partial mRNA for beta 2-microglobulin (b2m gene)."
+    },
+    {
+     "position": "AM690441",
+     "hgFindMatches": "AM690441",
+     "posName": "AM690441",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM690441 - Cyprinus carpio partial mRNA for beta 2-microglobulin (b2m gene)."
+    },
+    {
+     "position": "AM690442",
+     "hgFindMatches": "AM690442",
+     "posName": "AM690442",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM690442 - Carassius auratus partial mRNA for beta 2-microglobulin (b2m gene)."
+    },
+    {
+     "position": "AM690443",
+     "hgFindMatches": "AM690443",
+     "posName": "AM690443",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM690443 - Cirrhinus mrigala partial mRNA for beta 2-microglobulin (b2m gene)."
+    },
+    {
+     "position": "AM690444",
+     "hgFindMatches": "AM690444",
+     "posName": "AM690444",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM690444 - Hypophthalmichthys molitrix partial mRNA for beta 2-microglobulin (b2m gene)."
+    },
+    {
+     "position": "AM690445",
+     "hgFindMatches": "AM690445",
+     "posName": "AM690445",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM690445 - Puntius sarana partial mRNA for beta 2-microglobulin (b2m gene)."
+    },
+    {
+     "position": "AM690446",
+     "hgFindMatches": "AM690446",
+     "posName": "AM690446",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM690446 - Catla catla partial mRNA for beta 2-microglobulin (b2m gene)."
+    },
+    {
+     "position": "AM774150",
+     "hgFindMatches": "AM774150",
+     "posName": "AM774150",
+     "highlight": null,
+     "canonical": false,
+     "description": "AM774150 - Labeo rohita partial mRNA for beta 2 microglobulin (b2m gene)."
+    },
+    {
+     "position": "KP938520",
+     "hgFindMatches": "KP938520",
+     "posName": "KP938520",
+     "highlight": null,
+     "canonical": false,
+     "description": "KP938520 - Tachysurus fulvidraco beta-2-microglobulin (b2m) mRNA, partial cds."
+    },
+    {
+     "position": "MH882722",
+     "hgFindMatches": "MH882722",
+     "posName": "MH882722",
+     "highlight": null,
+     "canonical": false,
+     "description": "MH882722 - Ctenopharyngodon idella beta2-microglobulin (b2m-b) mRNA, complete cds."
+    },
+    {
+     "position": "AB168908",
+     "hgFindMatches": "AB168908",
+     "posName": "AB168908",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB168908 - Macaca fascicularis testis cDNA, clone: QtsA-15719, similar to human beta-2-microglobulin (B2M), mRNA, RefSeq: NM_004048.2."
+    },
+    {
+     "position": "AB170892",
+     "hgFindMatches": "AB170892",
+     "posName": "AB170892",
+     "highlight": null,
+     "canonical": false,
+     "description": "AB170892 - Macaca fascicularis brain cDNA clone: QorA-10847, similar to human beta-2-microglobulin (B2M), mRNA, RefSeq: NM_004048.2."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr1:246703862-246729626",
+     "hgFindMatches": "ENST00000366514",
+     "posName": "TFB2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000366514)"
+    },
+    {
+     "position": "chr1:246711847-246729563",
+     "hgFindMatches": "ENST00000544618",
+     "posName": "TFB2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000544618)"
+    },
+    {
+     "position": "chr15:45003675-45011075",
+     "hgFindMatches": "ENST00000558401",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000558401)"
+    },
+    {
+     "position": "chr15:45003685-45009963",
+     "hgFindMatches": "ENST00000559720",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000559720)"
+    },
+    {
+     "position": "chr15:45003707-45011049",
+     "hgFindMatches": "ENST00000561424",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000561424)"
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "hgFindMatches": "ENST00000559916",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000559916)"
+    },
+    {
+     "position": "chr15:45003715-45008550",
+     "hgFindMatches": "ENST00000544417",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000544417)"
+    },
+    {
+     "position": "chr15:45003715-45010265",
+     "hgFindMatches": "ENST00000349264",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000349264)"
+    },
+    {
+     "position": "chr15:45003717-45009820",
+     "hgFindMatches": "ENST00000557901",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000557901)"
+    },
+    {
+     "position": "chr15:45004125-45009902",
+     "hgFindMatches": "ENST00000559907",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000559907)"
+    },
+    {
+     "position": "chr15:45004157-45008757",
+     "hgFindMatches": "ENST00000560681",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000560681)"
+    },
+    {
+     "position": "chr15:45006705-45010342",
+     "hgFindMatches": "ENST00000559220",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000559220)"
+    },
+    {
+     "position": "chr15:45007698-45010343",
+     "hgFindMatches": "ENST00000561139",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000561139)"
+    },
+    {
+     "position": "chr15:45007924-45009137",
+     "hgFindMatches": "ENST00000560556",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000560556)"
+    }
+   ]
+  },
+  {
+   "name": "vegaGene",
+   "trackName": "vegaGene",
+   "description": "Vega Protein-Coding Annotations",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003675-45010359",
+     "extraSel": "vegaGene_sel=1&vegaGeneComposite_sel=1&",
+     "hgFindMatches": "OTTHUMT00000254007",
+     "posName": "OTTHUMT00000254007",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003715-45008550",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000544417",
+     "posName": "ENST00000544417",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003675-45011075",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000558401",
+     "posName": "ENST00000558401",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr15:45003711-45009227",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000559916",
+     "posName": "ENST00000559916",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr15:45003675-45011075",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000166710",
+     "posName": "B2M",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  }
+ ]
+}

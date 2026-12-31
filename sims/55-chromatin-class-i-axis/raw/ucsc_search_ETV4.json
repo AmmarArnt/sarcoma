@@ -1,0 +1,3851 @@
+{
+ "downloadTime": "2026:12:31T00:19:06Z",
+ "downloadTimeStamp": 1798676346,
+ "genome": "hg19",
+ "positionMatches": [
+  {
+   "name": "hgnc",
+   "trackName": "hgnc",
+   "description": "HUGO Gene Nomenclature",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41656988",
+     "hgFindMatches": "HGNC%3A3493",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "ETS variant transcription factor 4"
+    }
+   ]
+  },
+  {
+   "name": "knownGene",
+   "trackName": "knownGene",
+   "description": "Gencode Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605214-41623708",
+     "hgFindMatches": "ENST00000319349.10_8",
+     "posName": "ETV4 (ENST00000319349.10_8)",
+     "highlight": null,
+     "canonical": true,
+     "description": "ETS variant transcription factor 4, transcript variant 2 (from RefSeq NM_001079675.5)"
+    },
+    {
+     "position": "chr18:48556583-48611412",
+     "hgFindMatches": "ENST00000342988.8_7",
+     "posName": "SMAD4 (ENST00000342988.8_7)",
+     "highlight": null,
+     "canonical": true,
+     "description": "SMAD family member 4, transcript variant 6 (from RefSeq NR_176265.1)"
+    },
+    {
+     "position": "chr2:178095036-178129455",
+     "hgFindMatches": "ENST00000397062.8_14",
+     "posName": "NFE2L2 (ENST00000397062.8_14)",
+     "highlight": null,
+     "canonical": true,
+     "description": "NFE2 like bZIP transcription factor 2, transcript variant 1 (from RefSeq NM_006164.5)"
+    }
+   ]
+  },
+  {
+   "name": "ncbiRefSeqCurated",
+   "trackName": "ncbiRefSeqCurated",
+   "description": "NCBI RefSeq genes, curated subset (NM_*, NR_*, NP_* or YP_*)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605214-41607803",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001261439.3",
+     "posName": "NM_001261439.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001369366.2",
+     "posName": "NM_001369366.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001986.4",
+     "posName": "NM_001986.4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001369368.2",
+     "posName": "NM_001369368.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001369367.2",
+     "posName": "NM_001369367.2",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001261438.3",
+     "posName": "NM_001261438.3",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001079675.5",
+     "posName": "NM_001079675.5",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "ncbiRefSeqCurated_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001261437.3",
+     "posName": "NM_001261437.3",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "refGene",
+   "trackName": "refGene",
+   "description": "RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001261438",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001261438) ETS translocation variant 4 isoform 2"
+    },
+    {
+     "position": "chr17:41605214-41607803",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001261439",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001261439) ETS translocation variant 4 isoform 3"
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001261437",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001261437) ETS translocation variant 4 isoform 2"
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001986",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001986) ETS translocation variant 4 isoform 1"
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001079675",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001079675) ETS translocation variant 4 isoform 1"
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001369368",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001369368) ETS translocation variant 4 isoform 5"
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001369366",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001369366) ETS translocation variant 4 isoform 1"
+    },
+    {
+     "position": "chr17:41605214-41623267",
+     "extraSel": "refGene_sel=1&refSeqComposite_sel=1&",
+     "hgFindMatches": "NM_001369367",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001369367) ETS translocation variant 4 isoform 4"
+    }
+   ]
+  },
+  {
+   "name": "xenoRefGene",
+   "trackName": "xenoRefGene",
+   "description": "Non-Human RefSeq Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605230-41623742",
+     "hgFindMatches": "NM_001108299",
+     "posName": "Etv4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001108299) ETS translocation variant 4"
+    },
+    {
+     "position": "chr17:41605932-41622964",
+     "hgFindMatches": "NM_131425",
+     "posName": "etv4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_131425) ETS translocation variant 4"
+    },
+    {
+     "position": "chr17:41605230-41623742",
+     "hgFindMatches": "NM_001316366",
+     "posName": "Etv4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001316366) ETS translocation variant 4 isoform 3"
+    },
+    {
+     "position": "chr17:41605230-41623742",
+     "hgFindMatches": "NM_008815",
+     "posName": "Etv4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_008815) ETS translocation variant 4 isoform 2"
+    },
+    {
+     "position": "chr17:41605230-41623742",
+     "hgFindMatches": "NM_001316365",
+     "posName": "Etv4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001316365) ETS translocation variant 4 isoform 1"
+    },
+    {
+     "position": "chr7:13934338-14028677",
+     "hgFindMatches": "NM_001090348",
+     "posName": "etv4.L",
+     "highlight": null,
+     "canonical": false,
+     "description": "(NM_001090348) eETS variant transcription factor 4 L homeolog"
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV50lift37",
+   "trackName": "wgEncodeGencodeBasicV50lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605209-41607802",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623785",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623785",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623691",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623267",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623305",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV50lift37",
+   "trackName": "wgEncodeGencodeCompV50lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 50lift37 (Ensembl 116)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623707",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623408",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623398",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623799",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605212-41623071",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605212-41623710",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623412",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623036",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605213-41623708",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605212-41623714",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623305",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623267",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623211",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623803",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623785",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623785",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623691",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41623406",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605209-41607802",
+     "extraSel": "wgEncodeGencodeCompV50lift37_sel=1&wgEncodeGencodeV50lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV49lift37",
+   "trackName": "wgEncodeGencodeBasicV49lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605210-41623785",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605216-41623267",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605215-41623260",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605213-41623381",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605212-41623048",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623785",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623708",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623702",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605210-41623789",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV49lift37",
+   "trackName": "wgEncodeGencodeCompV49lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 49lift37 (Ensembl 115)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605210-41623785",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605216-41623267",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605215-41623260",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605210-41623789",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623702",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623708",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623785",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605212-41623048",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605213-41623381",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV49lift37_sel=1&wgEncodeGencodeV49lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV48lift37",
+   "trackName": "wgEncodeGencodeBasicV48lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV48lift37",
+   "trackName": "wgEncodeGencodeCompV48lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 48lift37 (Ensembl 114)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV48lift37_sel=1&wgEncodeGencodeV48lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV47lift37",
+   "trackName": "wgEncodeGencodeBasicV47lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV47lift37",
+   "trackName": "wgEncodeGencodeCompV47lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 47lift37 (Ensembl 113)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV47lift37_sel=1&wgEncodeGencodeV47lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV46lift37",
+   "trackName": "wgEncodeGencodeBasicV46lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV46lift37",
+   "trackName": "wgEncodeGencodeCompV46lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 46lift37 (Ensembl 112)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV46lift37_sel=1&wgEncodeGencodeV46lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV45lift37",
+   "trackName": "wgEncodeGencodeBasicV45lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV45lift37",
+   "trackName": "wgEncodeGencodeCompV45lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 45lift37 (Ensembl 111)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV45lift37_sel=1&wgEncodeGencodeV45lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV44lift37",
+   "trackName": "wgEncodeGencodeBasicV44lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV44lift37",
+   "trackName": "wgEncodeGencodeCompV44lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 44lift37 (Ensembl 110)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV44lift37_sel=1&wgEncodeGencodeV44lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV43lift37",
+   "trackName": "wgEncodeGencodeBasicV43lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV43lift37",
+   "trackName": "wgEncodeGencodeCompV43lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 43lift37 (Ensembl 109)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV43lift37_sel=1&wgEncodeGencodeV43lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV42lift37",
+   "trackName": "wgEncodeGencodeBasicV42lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV42lift37",
+   "trackName": "wgEncodeGencodeCompV42lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 42lift37 (Ensembl 108)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV42lift37_sel=1&wgEncodeGencodeV42lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV41lift37",
+   "trackName": "wgEncodeGencodeBasicV41lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV41lift37",
+   "trackName": "wgEncodeGencodeCompV41lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 41lift37 (Ensembl 107)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV41lift37_sel=1&wgEncodeGencodeV41lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV40lift37",
+   "trackName": "wgEncodeGencodeBasicV40lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV40lift37",
+   "trackName": "wgEncodeGencodeCompV40lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 40lift37 (Ensembl 106)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV40lift37_sel=1&wgEncodeGencodeV40lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV39lift37",
+   "trackName": "wgEncodeGencodeBasicV39lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV39lift37",
+   "trackName": "wgEncodeGencodeCompV39lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 39lift37 (Ensembl 105)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV39lift37_sel=1&wgEncodeGencodeV39lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV38lift37",
+   "trackName": "wgEncodeGencodeBasicV38lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV38lift37",
+   "trackName": "wgEncodeGencodeCompV38lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 38lift37 (Ensembl 104)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV38lift37_sel=1&wgEncodeGencodeV38lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV37lift37",
+   "trackName": "wgEncodeGencodeBasicV37lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV37lift37",
+   "trackName": "wgEncodeGencodeCompV37lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 37lift37 (Ensembl 103)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV37lift37_sel=1&wgEncodeGencodeV37lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeBasicV36lift37",
+   "trackName": "wgEncodeGencodeBasicV36lift37",
+   "description": "Basic Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeBasicV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "wgEncodeGencodeCompV36lift37",
+   "trackName": "wgEncodeGencodeCompV36lift37",
+   "description": "Comprehensive Gene Annotation Set from GENCODE Version 36lift37 (Ensembl 102)",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623305",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623708",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "wgEncodeGencodeCompV36lift37_sel=1&wgEncodeGencodeV36lift37ViewGenes_sel=1&",
+     "hgFindMatches": "ETV4",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "hgIkmc",
+   "trackName": "hgIkmc",
+   "description": "International Knockout Mouse Consortium Genes Mapped to Human Genome",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605211-41623762",
+     "hgFindMatches": "Etv4_40545",
+     "posName": "Etv4_40545",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605211-41623762",
+     "hgFindMatches": "Etv4_40544",
+     "posName": "Etv4_40544",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "all_mrna",
+   "trackName": "mrna",
+   "description": "Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC016623",
+     "hgFindMatches": "BC016623",
+     "posName": "BC016623",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC016623 - Homo sapiens ets variant 4, mRNA (cDNA clone MGC:9090 IMAGE:3854349), complete cds."
+    },
+    {
+     "position": "EU599085",
+     "hgFindMatches": "EU599085",
+     "posName": "EU599085",
+     "highlight": null,
+     "canonical": false,
+     "description": "EU599085 - Homo sapiens DEAD box polypeptide 5/ets variant protein 4 fusion protein (DDX5-ETV4 fusion) mRNA, complete cds."
+    },
+    {
+     "position": "AK290429",
+     "hgFindMatches": "AK290429",
+     "posName": "AK290429",
+     "highlight": null,
+     "canonical": false,
+     "description": "AK290429 - Homo sapiens cDNA FLJ76253 complete cds, highly similar to Homo sapiens ets variant gene 4 (E1A enhancer binding protein, E1AF) (ETV4), mRNA."
+    },
+    {
+     "position": "DQ396625",
+     "hgFindMatches": "DQ396625",
+     "posName": "DQ396625",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ396625 - Homo sapiens TMPRSS2/ETV4a fusion transcript."
+    },
+    {
+     "position": "DQ396626",
+     "hgFindMatches": "DQ396626",
+     "posName": "DQ396626",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ396626 - Homo sapiens TMPRSS2/ETV4b fusion transcript."
+    },
+    {
+     "position": "EU693078",
+     "hgFindMatches": "EU693078",
+     "posName": "EU693078",
+     "highlight": null,
+     "canonical": false,
+     "description": "EU693078 - Homo sapiens CANT1/ETV4 fusion mRNA sequence."
+    },
+    {
+     "position": "EU693079",
+     "hgFindMatches": "EU693079",
+     "posName": "EU693079",
+     "highlight": null,
+     "canonical": false,
+     "description": "EU693079 - Homo sapiens TMPRSS2/ETV4 fusion mRNA sequence."
+    }
+   ]
+  },
+  {
+   "name": "xenoMrna",
+   "trackName": "xenoMrna",
+   "description": "Non-Human Aligned mRNA Search Results",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "BC168950",
+     "hgFindMatches": "BC168950",
+     "posName": "BC168950",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC168950 - Rattus norvegicus ets variant 4, mRNA (cDNA clone MGC:189257 IMAGE:9022277), complete cds."
+    },
+    {
+     "position": "DQ832277",
+     "hgFindMatches": "DQ832277",
+     "posName": "DQ832277",
+     "highlight": null,
+     "canonical": false,
+     "description": "DQ832277 - Mus musculus ETS variant protein 4 (Etv4) mRNA, complete cds."
+    },
+    {
+     "position": "BC148400",
+     "hgFindMatches": "BC148400",
+     "posName": "BC148400",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC148400 - Synthetic construct Mus musculus clone IMAGE:100015299, MGC:183236 ets variant gene 4 (E1A enhancer binding protein, E1AF) (Etv4) mRNA, encodes complete protein."
+    },
+    {
+     "position": "BC153020",
+     "hgFindMatches": "BC153020",
+     "posName": "BC153020",
+     "highlight": null,
+     "canonical": false,
+     "description": "BC153020 - Synthetic construct Mus musculus clone IMAGE:100016259, MGC:184513 ets variant gene 4 (E1A enhancer binding protein, E1AF) (Etv4) mRNA, encodes complete protein."
+    }
+   ]
+  },
+  {
+   "name": "ensGene",
+   "trackName": "ensGene",
+   "description": "Ensembl Genes",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623800",
+     "hgFindMatches": "ENST00000319349",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000319349)"
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "hgFindMatches": "ENST00000393664",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000393664)"
+    },
+    {
+     "position": "chr17:41605297-41623267",
+     "hgFindMatches": "ENST00000538265",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000538265)"
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "hgFindMatches": "ENST00000545954",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000545954)"
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "hgFindMatches": "ENST00000545089",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000545089)"
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "hgFindMatches": "ENST00000591713",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000591713)"
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "hgFindMatches": "ENST00000586826",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000586826)"
+    },
+    {
+     "position": "chr17:41610298-41622770",
+     "hgFindMatches": "ENST00000590236",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000590236)"
+    },
+    {
+     "position": "chr17:41610712-41623683",
+     "hgFindMatches": "ENST00000585508",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000585508)"
+    },
+    {
+     "position": "chr17:41613684-41623393",
+     "hgFindMatches": "ENST00000587151",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000587151)"
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "hgFindMatches": "ENST00000586764",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false,
+     "description": "(ENST00000586764)"
+    }
+   ]
+  },
+  {
+   "name": "pliByTranscript",
+   "trackName": "pliByTranscript",
+   "description": "gnomAD Loss of Function Metrics by Transcript",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623800",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000319349",
+     "posName": "ENST00000319349",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605214-41623039",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000393664",
+     "posName": "ENST00000393664",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605297-41623267",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000538265",
+     "posName": "ENST00000538265",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605648-41623081",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000545089",
+     "posName": "ENST00000545089",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605646-41623691",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000545954",
+     "posName": "ENST00000545954",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41622344-41656988",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000586764",
+     "posName": "ENST00000586764",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605867-41607802",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000586826",
+     "posName": "ENST00000586826",
+     "highlight": null,
+     "canonical": false
+    },
+    {
+     "position": "chr17:41605705-41623267",
+     "extraSel": "pliByTranscript_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENST00000591713",
+     "posName": "ENST00000591713",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "pliByGene",
+   "trackName": "pliByGene",
+   "description": "gnomAD Loss of Function Metrics by Gene",
+   "vis": "pack",
+   "matches": [
+    {
+     "position": "chr17:41605212-41623800",
+     "extraSel": "pliByGene_sel=1&gnomadPLI_sel=1&",
+     "hgFindMatches": "ENSG00000175832",
+     "posName": "ETV4",
+     "highlight": null,
+     "canonical": false
+    }
+   ]
+  },
+  {
+   "name": "trackDb",
+   "trackName": "trackDb",
+   "description": "Track names or descriptions",
+   "matches": [
+    {
+     "position": "encTfChipPkENCFF076NCP:HepG2 ETV4:Transcription Factor ChIP-seq Peaks of ETV4 in HepG2 from ENCODE 3 (ENCFF076NCP)",
+     "hgFindMatches": "",
+     "posName": "encTfChipPkENCFF076NCP:HepG2 ETV4:Transcription Factor ChIP-seq Peaks of ETV4 in HepG2 from ENCODE 3 (ENCFF076NCP)",
+     "highlight": null,
+     "canonical": false,
+     "description": "HepG2 <b>ETV4</b> Transcription Factor ChIP-seq Peaks of ETV4 in HepG2 from "
+    }
+   ]
+  },
+  {
+   "name": "publicHubs",
+   "trackName": "publicHubs",
+   "description": "Track names and descriptions of public hubs",
+   "matches": [
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_e6d7157f439eab8131c6a6db278b591e:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_e6d7157f439eab8131c6a6db278b591e:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG peaks optimal IDR "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_e3e87dcc90d9ec4ccd3838c2ea875904:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_e3e87dcc90d9ec4ccd3838c2ea875904:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG peaks optimal IDR "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_d3ea6c0a2a1fa0c37c2a67d3e27cebf6:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_d3ea6c0a2a1fa0c37c2a67d3e27cebf6:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG peaks optimal IDR "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_c7c812184567f28b634ddc7e4778ce8e:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_c7c812184567f28b634ddc7e4778ce8e:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG ENCFF574GHX signal fold "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_c5ccc7461ed331b7b7eb39587b43094c:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_c5ccc7461ed331b7b7eb39587b43094c:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG ENCFF574GHX signal fold "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_a17eee6d1bc047a5f2a86ee93c2a0d8e:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_a17eee6d1bc047a5f2a86ee93c2a0d8e:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG peaks optimal IDR "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_7f66d34507e48f8a7036b65caaebfb96:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_7f66d34507e48f8a7036b65caaebfb96:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG peaks optimal IDR "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_6b0bf274e21d86a30102fcca9336a382:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_6b0bf274e21d86a30102fcca9336a382:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG peaks optimal IDR "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_250e17bf8c0cde5ccad793c417225ff8:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_250e17bf8c0cde5ccad793c417225ff8:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "ChIP-seq of <b>ETV4</b> in HepG2 15 year male ENCSR714YZG ENCFF574GHX signal fold "
+    },
+    {
+     "position": "https://storage.googleapis.com/gcp.wenglab.org/hubs/dna20/hub.txt:hg19:hub_4544496_98eb98c59a0b81f693c6281940287336:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;storage.googleapis.com&#x2F;gcp.wenglab.org&#x2F;hubs&#x2F;dna20&#x2F;hub.txt:hg19:hub_4544496_98eb98c59a0b81f693c6281940287336:ENCODE DNA Trackhub:ENCODE Trackhub for DNA-based assays",
+     "highlight": null,
+     "canonical": false,
+     "description": "TF ChIP-seq by target <b>ETV4</b> 98eb98c59a0b81f693c6281940287336 TF ChIP-seq by target ETV4 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackVascular:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackVascular:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackStemcell:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackStemcell:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackSpleen:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackSpleen:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackSkin:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackSkin:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackProstate:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackProstate:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackPlacenta:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackPlacenta:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackPancreas:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackPancreas:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackMusculoskeletal:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackMusculoskeletal:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackLung:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackLung:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackLiver:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackLiver:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackKidney:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackKidney:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackHeart:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackHeart:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackGi:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackGi:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackFibroblast:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackFibroblast:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackEye:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackEye:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackCervix:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackCervix:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackBreast:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackBreast:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackBrain:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackBrain:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackBlood:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackBlood:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_superTrackAdrenal:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_superTrackAdrenal:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_36_PPARG:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_36_PPARG:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_26_HSF1:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_26_HSF1:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_25_CEBPA:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_25_CEBPA:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_24_E2F4:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_24_E2F4:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_148_CEBPA:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_148_CEBPA:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_AdipocyteAdiposeStromaMultiWig:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_AdipocyteAdiposeStromaMultiWig:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    },
+    {
+     "position": "https://raw.githubusercontent.com/alona-korzhakova/ucsc_genome_browser/master/data/conf/hub.txt:hg19:hub_4742148_AdipocyteMesenchymalStemCellMultiWig:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "hgFindMatches": "",
+     "posName": "https:&#x2F;&#x2F;raw.githubusercontent.com&#x2F;alona-korzhakova&#x2F;ucsc_genome_browser&#x2F;master&#x2F;data&#x2F;conf&#x2F;hub.txt:hg19:hub_4742148_AdipocyteMesenchymalStemCellMultiWig:IMPACT regulatory element activity:Cell-type-specific regulatory element activity profiles across 707 unique combinations of transcription factor-cell type pairs. IMPACT predicts the epigenetic regulatory activity related to a particular transcription factor in a given cell type.",
+     "highlight": null,
+     "canonical": false,
+     "description": " ... E2F6 BLOOD K-562 46 GSM714610 TFAP4 PROSTATE LNCAP 47 GSM738817 <b>ETV4</b> PROSTATE PC-3 48 GSM738818 JUND PROSTATE PC-3 49 GSM738821 "
+    }
+   ]
+  }
+ ]
+}

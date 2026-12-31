@@ -1,0 +1,64 @@
+GLOBAL SHIFT ESTIMATE from the 3 housekeeping genes: mean delta = -0.8018 log2
+  per gene: ACTB -0.8329, GAPDH -0.8672, RPL13A -0.7052
+
+POST-HOC housekeeping-CENTRED delta (mean of the two siRNAs, minus the global shift).
+*** NOT PRE-REGISTERED. NO CRITERION FIRES ON THIS. ***
+
+gene        mean_delta   centred  ratio_CTRL  pre-reg call    
+-- POSITIVE CONTROL
+ETV4           -1.3291   -0.5273      6.4327  down            
+ETV5           -1.0091   -0.2074      6.9272  down            
+DUSP6          +0.1439   +0.9457      5.8610  flat/discordant 
+DUSP4          -1.0280   -0.2262      6.5206  down            
+CCNE1          -1.3697   -0.5679      4.0284  down            
+-- ARM B class-I
+HLA-A          -0.7675   +0.0343      0.4375  down            
+HLA-B          +0.4288   +1.2306     -0.9564  flat/discordant 
+HLA-C          -0.1058   +0.6960     -0.0353  flat/discordant 
+HLA-E          +0.0178   +0.8196      3.4455  flat/discordant 
+B2M            -0.1627   +0.6391      5.0680  flat/discordant 
+TAP1           -0.1461   +0.6557      3.7073  flat/discordant 
+TAP2           -0.8108   -0.0090      3.5394  down            
+PSMB8          -0.0109   +0.7909      1.7845  flat/discordant 
+PSMB9          -0.0927   +0.7090      3.7352  flat/discordant 
+NLRC5          +0.1403   +0.9421      2.0355  flat/discordant 
+-- ARM C hazard
+CD274          +1.1786   +1.9804     -1.0626  up              
+PDCD1LG2       +0.2695   +1.0713     -1.4729  flat/discordant 
+STAT1          +0.7429   +1.5447      2.9040  up              
+IRF1           -0.1309   +0.6709      2.1385  flat/discordant 
+-- HOUSEKEEPING
+ACTB           -0.8329   -0.0311      5.2461  down            
+GAPDH          -0.8672   -0.0654      5.2346  down            
+RPL13A         -0.7052   +0.0965      4.5998  down            
+
+Ranked by centred delta (post hoc, no criterion):
+  CD274      +1.9804
+  STAT1      +1.5447
+  HLA-B      +1.2306
+  PDCD1LG2   +1.0713
+  DUSP6      +0.9457
+  NLRC5      +0.9421
+  HLA-E      +0.8196
+  PSMB8      +0.7909
+  PSMB9      +0.7090
+  HLA-C      +0.6960
+  IRF1       +0.6709
+  TAP1       +0.6557
+  B2M        +0.6391
+  RPL13A     +0.0965
+  HLA-A      +0.0343
+  TAP2       -0.0090
+  ACTB       -0.0311
+  GAPDH      -0.0654
+  ETV5       -0.2074
+  DUSP4      -0.2262
+  ETV4       -0.5273
+  CCNE1      -0.5679
+
+THE METHODOLOGICAL POINT, stated against my own interest:
+  Under the PRE-REGISTERED estimator: 0 of 10 Arm-B genes are up (K-55-B1 FIRED).
+  Under this POST-HOC centring: 9 of 10 Arm-B genes have a positive centred delta: ['HLA-A', 'HLA-B', 'HLA-C', 'HLA-E', 'B2M', 'TAP1', 'PSMB8', 'PSMB9', 'NLRC5']
+  => THE SIGN OF THE CLASS-I RESULT IS NOT ROBUST TO THE NORMALISATION CHOICE.
+  The pre-registered reading stands as the result. The centred read is reported ONLY as
+  the magnitude of the defect, and NOTHING is promoted on it (ADR-0030, ADR-0034).
