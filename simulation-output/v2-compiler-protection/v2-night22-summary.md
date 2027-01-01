@@ -402,6 +402,68 @@ either lane's data.** ⚠ **That is a shared blind spot, not a V3 limitation** �
 alternative flagged in V2's own red-team pass §9.5 item 3: **the confound may be translational, and
 neither lane can see it.**
 
+### 3.4 ⚠⚠ SECOND REVISION — V3 corrects its own p21 relay FORWARD. §3.1 is left as written.
+
+**V3's Sim 61 reports that the relay V2 received, and reproduced verbatim in §3.1, STATED IT TOO
+STRONGLY — V3's own words.** Corrected **forward** (ADR-0039), not in place; **§3.1's numbers stay on the
+page** so anyone who quoted them can see what changed.
+
+> **What survives:** the **4-of-4 PANEL MARGIN** statement (*CDKN1A* margin +1.48 median).
+> ⚠⚠ **What does NOT survive: the per-contrast coupling.** *"The *WEE1* rise travels with a p21 arrest
+> signature"* is **NOT true contrast-by-contrast.** In **`CDS1_KDQ`, p21 FALLS (−0.056) while *WEE1* RISES
+> +0.894** — and **the p21-high doxorubicin arm LOWERS *WEE1*.** **So the single concrete instance behind
+> "arrest and rise travel together" runs the wrong way in the contrast that matters most.**
+
+**Consequence for V2, stated plainly: §3.2's and §3.3's taxonomy are UNAFFECTED, but their worked example
+is weaker than V2 presented it.** V2's membership-vs-regulation cut never depended on p21 and *WEE1*
+moving together — it rests on the GO composition result plus the *RAD51* E2F-promoter mechanism. **But V2
+repeated the coupling claim uncritically from the relay, and that is V2's defect, not only V3's:** a lane
+receiving a cross-lane number **should ask for its per-contrast spread before reproducing its summary
+statistic.** **Recorded as a fourth defect of this lane.**
+
+**Three further Sim 61 results V2 records without re-running anything, attributed to the V3 lane:**
+
+- ⚠⚠ ***The WEE1 rise does NOT replicate by a second route.*** In `GSE248116`'s **p300-degrader** arm (CDS2,
+  one replicate per pair) the fusion programme falls but ***WEE1* falls too (−0.19, −0.44).** **The rise
+  has replicated only by knockdown.**
+- **`K-61-W1` is `INDETERMINATE`** — its pre-declared negative-control gate **failed on *ETV4*** (arrest
+  arms predict **57%** of its fall against a **25%** bar), **the bar was NOT re-cut**, and V3 sends the
+  `INDETERMINATE` **to the ranking as `INDETERMINATE`, below every real-data row**, with its post-hoc
+  residual figure **not going to the ranking at all.** ⭐ **That makes tonight the FIFTH consecutive
+  bar-honouring across the project** — V2's own §2.1 counts the fourth, and V3's Sim 61 is the fifth, in
+  the same night.
+- **Revised V3 confidences:** rise carried by RB/E2F- or p53-type arrest **≤ 0.10**; by any arrest
+  including unexamined types **≤ 0.25**; fusion directly represses *WEE1* **0.30**; a real knockdown
+  response **0.80** (unchanged); *WEE1* dependence established **0.15** (unchanged).
+
+### ⭐⭐ The cleanest downstream consequence Sim 57 had tonight — and another lane found it, unprompted
+
+**Sim 61 convicted its own estimator on Sim 57's result.** Its **E2F-module subtraction scales by an
+E2F-module readout — so it is a transcript-level E2F adjustment in disguise** — and ***WEE1* is itself an
+E2F target.** **Per Sim 57, its magnitude is therefore structurally unidentifiable, and the
+negative-control failure on *ETV4* is the EXPECTED behaviour of that estimator class rather than a
+surprise.** ⭐ **Its SIGN result survives**, because it uses an **independent arm** rather than the test
+genes' own module.
+
+> ⭐⭐ **This is a PREDICTION Sim 57 made that another lane confirmed on a different estimator, in a
+> different dataset, without being asked.** Sim 57's claim was that *no transcript-level E2F adjustment can
+> separate direct regulation from arrest*; V3's estimator was not built as one, **was not recognised as one
+> by its own authors**, and **failed in exactly the way the claim predicts.** ⭐ **The practical rule it
+> yields is sharper than the original finding: an adjustment that normalises by a module to which the test
+> gene belongs is not an adjustment — and that can be checked by INSPECTION, before any run.**
+
+⚠ **V2 is NOT raising its confidence further on this, and says why.** §3.3 already moved the §2.3 design
+constraint 0.80 → 0.85 on V3's hand-picked-panel argument. **This second corroboration is of the same kind
+— structural reasoning about estimators, not a new measurement** — and stacking argument on argument does
+not earn another increment. **It stays at 0.85.** ⚠ **And `K-57-B1` still did not fire**, so the underlying
+claim still reads *"not closed"*, never *"established"* (ADR-0040).
+
+⚠ **V3's own ADR-0040 shortfalls, recorded here because V3 recorded them and none was rewritten:** Sim 61's
+`G1` is **compound** (passed on both clauses); `G0a`/`G0b` and the 0.28/0.60 bars name a magnitude but
+**no confounder and no pre-committed non-firing verdict**; **`G0b`'s failure silently excluded MCF7, the
+doxorubicin arm and the copanlisib arm**; and Sim 58's `K-58-D1` is **compound with one clause lacking a
+magnitude floor.** **Nothing re-cut in either.**
+
 ---
 
 ## 4. Specialist reconciliation — merged, strongest tier kept, not concatenated
@@ -709,8 +771,17 @@ it.
 **Three defects in my own pre-registration**, all in §2: a **badly calibrated threshold** (15,000, above
 what the assay can deliver), a **mis-specified SCOPE** (an expression-matrix clause gating an arm that
 reads no expression data), and a **6-gene arrest panel declared with a median estimator** (unstable; the
-two estimators gave opposite signs). **Plus a routing defect**: two wasted `orca orchestration send`
-attempts to a channel that has no handle for V3.
+two estimators gave opposite signs).
+
+**A fourth defect, not in the pre-registration but in how this lane handled another lane's number
+(§3.4): V2 reproduced the cross-lane p21/*WEE1* coupling claim verbatim from the relay without asking for
+its per-contrast spread** — and the spread **runs the wrong way in the contrast that matters most**
+(`CDS1_KDQ`: p21 **−0.056** while *WEE1* **+0.894**). **The rule this lane should have followed, and is
+recording for the next one: ask for a cross-lane number's per-contrast spread before reproducing its
+summary statistic.**
+
+**Plus a routing defect**: two wasted `orca orchestration send` attempts to a channel that has no handle
+for V3 — the lanes cannot address each other and the orchestrator is the relay (night 21 §6).
 
 ### 8.1 ⭐ ADR-0040 already exists — this lane proposes NO new rule, and audits itself against it
 
@@ -866,11 +937,12 @@ Forward-Hypotheses lane (§6) is NOT pruned by any of these axes** (golden rule 
 | 6 | **Oxazaphosphorine active metabolite is buffered against strong CYP3A modulators** (4-OH-CPA 0.98, PMID 22245954; 4-OH-IFO n.s., PMID 11503007) ⚠ ketoconazole excepted | Clinical-Trial | 0.70 | n/a | **UNTOUCHED (CYP3A leg only)** | **credit 1 night** (data axis) |
 | 7 | ⚠⚠ **V2's interaction map shares V1's polyphenol-direction blind spot and has NO AXIS for CAR/PXR induction of the ACTIVATING enzyme, nor for prodrug direction** | Mechanistic | 0.70 | n/a | **coverage defect, not a hazard** | **credit 1 night** (direction axis — falsification achieved: quercetin INDUCES CYP3A, PMIDs 21680781/25988261) |
 | 8 | **Grapefruit juice lowered ORAL etoposide AUC 26.2%** (PMID 12389073, n=6) — ⚠ not a V2 candidate, but oral etoposide is used in relapsed Ewing (PMID 39713774) | Clinical-Trial | 0.60 | n/a | ⚠ **BLUNT, oral route only** | **credit NO night** — single n=6 study, off-candidate |
-| 9 | ⚠⚠ **`host-biology-modifier-layer.md` line 113 carries a LIVE `SCOPE.md` §4 VIOLATION** — *"imminent high-dose ifosfamide"*, both factually wrong and person-directed; **same class as the V2-mandate sentence corrected on night 16** | Established (defect) | 0.95 | n/a | not applicable | **credit NO night** — **needs an OWNER decision, not a lane's** |
-| 10 | ⚠ **`sarcoma-pre-output-check` item A6 still says "Sayin 2014 mouse melanoma"** — the exact conflation, inside the guardrail meant to prevent it. Needs `handoff/pending-claude-dir-*/` (ADR-0036) | Established (defect) | 0.95 | n/a | not applicable | **credit NO night** |
-| 11 | ⚠ **`CASE-BASELINE.md` disagrees with itself on D1+D2**: §1(b) ~0.36 vs Sim 13's 0.311+0.105 = **0.416** and §5a's ~0.42 | Established (defect) | 0.85 | n/a | not applicable | **credit NO night** |
+| 9 | ⚠⚠ **`host-biology-modifier-layer.md` line 113 carried a LIVE `SCOPE.md` §4 VIOLATION** — *"imminent high-dose ifosfamide"*, both factually wrong and person-directed; **same class as the V2-mandate sentence corrected on night 16**. ✅ **RESOLVED the same night: CORRECTED IN PLACE by the orchestrator** — a live layer, which ADR-0039 corrects in place rather than forward | Established (defect) | 0.95 | n/a | not applicable | **credit NO night** |
+| 10 | ⚠ **`sarcoma-pre-output-check` item A6 still says "Sayin 2014 mouse melanoma"** — the exact conflation, inside the guardrail meant to prevent it. ✅ **RESOLVED: STAGED in `handoff/pending-claude-dir-n22/`** with README, destination path and a ready-to-paste `cp`, because `.claude/` cannot be written unattended (ADR-0036) | Established (defect) | 0.95 | n/a | not applicable | **credit NO night** |
+| 11 | ⚠ **`CASE-BASELINE.md` disagreed with itself on D1+D2**: §1(b) ~0.36 vs Sim 13's 0.311+0.105 = **0.416** and §5a's ~0.42. ✅ **RESOLVED: `CASE-BASELINE.md` §1(b), `CLAUDE.md` §1 and the `findings-ranking.md` Era-B header corrected to ~0.42 by the orchestrator, prior values preserved inline.** ⚠ **Use ~0.42, not ~0.36, from here on** | Established (defect) | 0.85 | n/a | not applicable | **credit NO night** |
 | 12 | ⭐⭐ **METHODS — `HALLMARK_DNA_REPAIR` is 10.46× GO-repair-enriched and only 7.4% mitotic: the arrest confound is REGULATORY, not compositional. Curating a cleaner repair set would NOT fix it** (Sim 57) | Mechanistic (methods) | 0.80 | n/a | not applicable | **credit 1 night** (method axis) ⚠ absolute fraction is **coverage-contingent** |
-| 13 | **METHODS — no transcript-level E2F adjustment can separate direct regulation from arrest**, because both run through the *RAD51* E2F cis-element (PMID 19417021) and repair genes are S-phase-periodic (PMID 25881042) | Mechanistic (methods) | 0.75 | n/a | not applicable | **credit 1 night** (data axis — two independent routes, computation + literature) |
+| 13 | **METHODS — no transcript-level E2F adjustment can separate direct regulation from arrest**, because both run through the *RAD51* E2F cis-element (PMID 19417021) and repair genes are S-phase-periodic (PMID 25881042). ⭐⭐ **CONFIRMED DOWNSTREAM THE SAME NIGHT on another lane's estimator: V3's Sim 61 convicted its own E2F-module subtraction as "a transcript-level E2F adjustment in disguise" and its negative-control failure on *ETV4* is the PREDICTED behaviour of that estimator class** | Mechanistic (methods) | 0.75 | n/a | not applicable | **credit 1 night** (data axis — two independent routes, computation + literature) |
+| 16 | ⭐ **METHODS, sharper than row 13 and checkable BEFORE any run: an adjustment that normalises by a module to which the TEST GENE belongs is not an adjustment.** Derived from V3's Sim 61 self-conviction (*WEE1* is an E2F target; its estimator scaled by an E2F-module readout) | Mechanistic (methods) | 0.80 | n/a | not applicable | **credit NO night** — derived from **V3's** result, not V2's; attributed to the V3 lane |
 | 14 | ⚠⚠ **METHODS — V2 convicts itself of three pre-registration defects** (threshold anchored to convincingness not to the assay ceiling; gate COMPOUND and mis-scoped across arms, with no confounder clause; confounder clause resting on a 6-gene median that gave opposite signs) — audited against **ADR-0040**, which **already exists and is not re-proposed** | Mechanistic (methods) | 0.90 | n/a | not applicable | **credit NO night** — self-conviction (§8.1) |
 | 15 | ⚠ **METHODS — ADR-0040's grep corollary was NOT run before pre-registration and would have caught `CDKN1A`, `MDM2` and `RB1` already on disk in Sim 49** ⭐ and it surfaces that **`RB1` TRANSCRIPT values exist** (tissue Δ −1.0023) while **`RB1` functional/protein status remains genuinely unmeasured** | Mechanistic (methods) | 0.85 | n/a | not applicable | **credit NO night** — a defect plus a routing note (§8.2) |
 
@@ -878,7 +950,7 @@ Forward-Hypotheses lane (§6) is NOT pruned by any of these axes** (golden rule 
 
 | Lead ID | Statement | Conf. | Nights | Independence axis | Status | **ALKYLATOR AXIS** |
 |---|---|---|---|---|---|---|
-| `L-V2-REPAIR-SIGNATURE-REGULATORY` | The transcriptional repair-signature confound is **regulatory (E2F/S-phase), not compositional**; a curated GO-verified repair set would not fix it | 0.80 | **1** | **data** (MSigDB + GO, never opened before) | **OPEN** | not applicable |
+| `L-V2-REPAIR-SIGNATURE-REGULATORY` | The transcriptional repair-signature confound is **regulatory (E2F/S-phase), not compositional**; **neither a curated GO-verified set NOR a hand-picked panel buys immunity** | **0.85** (0.80 → 0.85, §3.3) | **1** | **data** (MSigDB + GO, never opened before) | **OPEN** ⚠ `K-57-B1` DID NOT FIRE — reads *"not closed"*, never *"established"* | not applicable |
 | `L-V2-NAC-IFOSFAMIDE-PK-NULL` | NAC does not alter ifosfamide PK in sarcoma patients | 0.50 | **1** | **data** (first human-PK read in V2) | **OPEN** | **UNTOUCHED (acute)** |
 | `L-V2-CYP2B6-UNEXAMINED` | CYP2B6, the principal cyclophosphamide activator, is **`UNEXAMINED` for every V2 candidate**; the handed 0.80 had the wrong provenance | 0.75 | **1** | **assumption** (provenance traced, not inherited) | **OPEN** | **`UNEXAMINED` — explicitly NOT `UNTOUCHED`** |
 | `L-V2-POLYPHENOL-CYP-DIRECTION` | V2's interaction map shares V1's direction blind spot **and** lacks a CAR/PXR-activating-enzyme axis | 0.70 | **1** | **direction** (falsification achieved: quercetin induces) | **OPEN** | coverage defect |
@@ -886,9 +958,10 @@ Forward-Hypotheses lane (§6) is NOT pruned by any of these axes** (golden rule 
 | `L-V2-HDACI-DOX-DIVERGENCE` | The handed HDACi × doxorubicin repair divergence is **not interpretable as repair** at transcript level | 0.65→ held | **1** | **method** | ⚠ **`UNEXAMINED` on the ifosfamide axis** | **`UNEXAMINED`** |
 | `L-V2-PREREG-MISCALIBRATION` | This project is better at **declaring** criteria than **calibrating** them — third night, both directions | 0.90 | **1** | **method** | **OPEN — ADR RECOMMENDED** | not applicable |
 
-**Rows proposed as crediting NO night: 8 of the above 23** — 1 sim-index + 15 findings + 7 register
-(findings rows **4, 5, 8, 9, 10, 11, 14, 15**). **I propose them against my own interest** because each is
-a correction, a defect or a self-conviction rather than a finding. ⚠⚠ **And `L-V2-HDACI-DOX-DIVERGENCE` must NOT be read as a second night for
+**Rows proposed as crediting NO night: 10 of the above 25** — 1 sim-index + 17 findings + 7 register
+(findings rows **4, 5, 8, 9, 10, 11, 14, 15, 16**, plus register row `L-V2-HDACI-DOX-DIVERGENCE`).
+**I propose them against my own interest** because each is a correction, a defect, a self-conviction, or —
+in row 16's case — **another lane's result that V2 merely generalised and must not bank as its own.** ⚠⚠ **And `L-V2-HDACI-DOX-DIVERGENCE` must NOT be read as a second night for
 anything** — it is the same handed item, examined once.
 
 ---
