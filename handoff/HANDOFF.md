@@ -471,8 +471,42 @@ that the lane should have known before declaring.
   is the alkylator axis working as the owner specified it.
 - **V2 states at the TOP of its summary, not the bottom, that it remains the most generic vector and its
   expected effect on an EXISTING tumour is small.**
-- **23 proposed rows handed over ready-to-paste (1 sim-index + 15 findings + 7 register), of which 8 are
+- **24 proposed rows handed over ready-to-paste (1 sim-index + 16 findings + 7 register), of which 10 are
   proposed as crediting NO NIGHT — against the lane's own interest. It edited no register file.**
+
+#### 3.7 ⭐⭐ The lane revised itself against V3 in BOTH directions, and produced the night's sharpest rule
+
+**Revisions recorded BESIDE the original text rather than replacing it** (the night-21 convention); **§3.2 of
+its summary is left exactly as written.**
+
+- **One figure moved: `L-V2-REPAIR-SIGNATURE-REGULATORY` 0.80 → 0.85**, on **V3's hand-picked-panel argument
+  only.** ⭐ **The lane deliberately did NOT raise it again on the Sim 61 corroboration — "that is a second
+  ARGUMENT, not a new measurement, and stacking argument on argument earns no increment."** Its status cell
+  now reads **"`K-57-B1` DID NOT FIRE — *not closed*, never *established*."**
+- ⭐ **It WITHDREW its own generosity.** Its §3.2 sentence that *"V3's evidence is better than mine"* is
+  withdrawn, because **V3 said it overstates V3's case** — a margin on 1-vs-1 contrasts from two lines in one
+  laboratory, transcript only, no p-value. **The honest statement both lanes now sign: NEITHER INSTRUMENT IS
+  STRONG.**
+- ⚠⚠ **It counted a FOURTH defect against itself, and it is one I caused by relaying:** **reproducing a
+  relayed summary statistic without asking for its per-contrast spread.** V3's *"the *WEE1* rise travels with
+  a p21 rise"* is true of the **4-of-4 panel margin** and **NOT true contrast-by-contrast** (`CDS1_KDQ`: p21
+  **−0.056** while *WEE1* **+0.894**). **V2's taxonomy is unaffected; its WORKED EXAMPLE was weaker than it
+  presented it.** ⚠ **I passed that statistic on without asking for its spread, so the defect is mine as much
+  as V2's — recorded in §5.**
+- ⭐⭐ **The night's sharpest and most portable result, and it is a cross-lane product neither lane could have
+  produced alone:**
+
+  > **An adjustment that normalises by a module to which the test gene belongs is not an adjustment.**
+
+  **Sim 57 predicted that no transcript-level E2F adjustment can succeed. Sim 61 then convicted its OWN
+  E2F-module subtraction on that prediction, unprompted** — the subtraction **scales by an E2F-module
+  readout** while ***WEE1* is itself an E2F target** — and its negative-control failure on *ETV4* is
+  therefore **the PREDICTED behaviour of that estimator class, not a surprise.** ⭐ **A prediction made by one
+  lane, confirmed on a different estimator in a different dataset, by the lane it inconveniences.** **The
+  rule is checkable by inspection, which is what makes it worth keeping.** ⚠ **Credited to the V3 lane, whose
+  result it is; V2 generalised it and proposes it as crediting NO night for itself.**
+- ⭐ **And it generalises Sim 57 beyond MSigDB:** if the confound is regulatory, **curation buys NO immunity
+  at all** — not by GO verification, and **not by hand-picking, which is harder to audit rather than safer.**
 
 <!-- N22-PENDING: V3 lane section (§4), the guild relays, K1, decisions, night-23 priorities, the do-NOT list, the verification record and BREAKTHROUGH CANDIDATES -->
 
