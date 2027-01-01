@@ -660,7 +660,113 @@ says nothing about infiltrate. **PMID 41813675 remains an Ewing cohort and remai
    renumber would break the sim's own `MANIFEST.md` and the cross-references already written into two
    summaries, and because **a recorded gap is more honest than a tidy sequence.**
 
-<!-- N22-PENDING: the V3 lane section (§4), night-23 priorities (§9), the do-NOT list (§10), the verification record (§11) and BREAKTHROUGH CANDIDATES -->
+### 10. ⚠ Do NOT do these
+
+1. **Do NOT report D1 as leading, and do NOT use `~0.36`.** D1 **0.311** ≈ D4 **0.306**, overlapping 90%
+   CIs; D1+D2 = **0.416 ≈ ~0.42**. `~0.36` is Sim 10's superseded sum and it was live in `CLAUDE.md` §1
+   and `CASE-BASELINE.md` §1(b) until tonight. **If you see `~0.36` anywhere outside a dated Era-A artifact
+   or a past `## Night N` section, it is a defect — correct it forward, or in place if the file is live.**
+2. **Do NOT cite tazemetostat as approved.** NDA 211723, all three indications, **withdrawn effective
+   2026-06-22**; openFDA lags the Federal Register. **Do NOT cite regional hyperthermia without its
+   setting** (positive in localized neoadjuvant STS, **negative** in advanced pretreated). **Do NOT call
+   CDK4 driver-robust** — it is unmeasured on the CIC branch.
+3. **Do NOT treat `NCT06820957` as open.** **TERMINATED**, reason *"Drug supply issues"*, n = 2. The
+   catalog already says so in four places — **verified tonight by grep, without spending a trial query.**
+4. **Do NOT reach a running lane with a fresh `Agent` call, and do NOT try `orca orchestration send` to
+   reach a sibling lane.** The orca channel has **no handle** for a subagent inside the orchestrator's
+   session; it reaches the coordinator instead. **The orchestrator is the only relay.** State this in the
+   brief (§6) — night 21 §6 stating it in the handoff was not enough.
+5. **Do NOT record a non-answer as agreement.** A lane that does not reply is **"no reply received"**.
+6. **Do NOT collapse `UNEXAMINED`, `UNTOUCHED` and `UNSUPPORTED`.** They are three states and a reader must
+   be able to tell a claim we disproved from one we never looked at. The handed HDACi × doxorubicin item is
+   **`UNEXAMINED` on the ifosfamide axis** — per the coordinator's explicit ruling tonight.
+7. **Do NOT let the E2F-adjusted estimate (−0.253, −0.516 to +0.010) enter any ranking as a repair
+   finding, in either lane.** Coordinator's ruling, and V2's §2.3 independently reaches the same place:
+   **no transcript-level E2F adjustment can separate direct regulation from arrest**, so the adjustment was
+   **structurally incapable**, not merely unsuccessful.
+8. **Do NOT quote `GSE218036` without the THYMIC-metadata note.** `!Sample_extract_protocol_ch1` says
+   *"Total RNA was isolated from each THYMIC sample"* on multiple samples of a **143B osteosarcoma**
+   experiment. Series-wide submission copy-paste; the matrix stays usable; the note travels with it.
+   **Recorded and not fixed is the right handling — do not "fix" it.**
+9. **Do NOT harden `PXD101` → belinostat or `PCI-24781` → abexinostat.** GEO carries the **codes only**.
+   The mapping stays **`[VERIFY]`** until read from a source that states it.
+10. **Do NOT re-cut a bar after seeing the data** (ADR-0034), and **do NOT write a bare existence
+    criterion** (ADR-0040). State a **magnitude** and the **confounder it must survive**, with the verdict
+    the non-firing case pre-commits you to. **Grep `sims/*/*_per_gene.csv` for a gene before pre-registering
+    a criterion about it** — tonight that corollary was not run and would have caught three genes.
+11. **Do NOT treat a CRISPR number as a CIC-branch number.** `n` = **0 CRISPR** on that branch (ADR-0031);
+    the branch is **3 lines / 2 patients** (ADR-0033); the DepMap round-cell set is **24 Ewing + 3 CIC-DUX4
+    pooled** and unsplit it is an **Ewing/P1** claim (ADR-0029).
+12. **Do NOT write into `.claude/`.** No permission grant and no permission mode covers it unattended
+    (ADR-0036, probed 2026-12-29). Agent behaviour lives in `agent-mandates/`; a stub-frontmatter or skill
+    change is **staged** under `handoff/pending-claude-dir-*/` with a `cp` list. One is staged tonight.
+13. **Do NOT relay an aggregate without its spread.** Tonight's own defect (§5.2): a 4-of-4 panel margin
+    concealed a contrast where p21 **fell** while *WEE1* rose. **A relay that drops the spread has added a
+    defect, not carried a finding.**
+14. **Do NOT approve or merge this night's pull request.** Branch `AmmarArnt/nightly-research-n22`; `main`
+    is ruleset-protected and a direct push is rejected by design.
+15. **Do NOT renumber Sim 61 to close the Sim 60 gap.** The gap is recorded as **UNINTENDED** with its
+    cause in `sims/00-INDEX.md`; a renumber would break that sim's own manifest and two summaries'
+    cross-references.
+
+### 11. Verification and tooling record (2027-01-01, night 22)
+
+⚠ **This section is written incrementally and the V3 portion is appended when that lane lands. Anything
+below is already verified.**
+
+**Every perishable status was verified live tonight; none was carried across sessions.**
+
+**By the orchestrator:** **six PMIDs resolved live and every one carries an abstract, zero flagged** —
+`scripts/pubmed_fetch.py --query "<pmid>[uid]" --summary` on **43262301, 43259364, 43260318, 43261708,
+43260256, 43261166** (`pmc: null` on the first four — abstract-only, and the briefs say so). **CDH4's
+Entrez id was read out of `GPL17811_table.txt` itself** (`1002_at 1002 cadherin 4, type 1, R-cadherin
+(retinal)`), **not assumed**. **`NCT06820957` resolved by repository grep** — four catalog locations, all
+already correct, **no trial query spent**. ⚠ **Two retained V3 files carry `2026-10-02` against a live
+`2026-10-05`; corrected FORWARD per ADR-0039, never in place.**
+
+⚠⚠ **One verification FAILED and is recorded as a FAILURE REPORT, not a nil (ADR-0026): IB120's cell-line
+provenance.** Four curl attempts, none settled anything. DSMZ Solr returned **HTTP 200 / 51,713 B with ZERO
+occurrences of "IB120"** while reporting *"456 results"* — **the catalogue default; the query term was
+never applied.** ATCC returned **HTTP 200 / 343,922 B of a Coveo JavaScript shell** — its `#q=` is a
+**fragment that never reaches the server**. Two guessed DSMZ detail URLs returned **404** (DSMZ accessions
+are numeric `ACC-###`). ⚠ **A 200 with a plausible result count is not an answer. Nothing about IB120 was
+learned, and nothing may be reported as learned.** I stopped at four attempts — **one past my own stop
+rule**, recorded as such.
+
+**Sims: 57 (V2), 58 + 61 (V3), 59 (orchestrator).** ⚠ **Sim 60 is an UNINTENDED gap**, cause recorded.
+**Real data throughout.** Sim 59 reused `GSE60740` / `GPL17811` with **both sha256 values MATCHING on a
+fourth independent recomputation from the bytes on disk** — and its adequacy gate `K-59-G0` **passed 4 of
+4** (checksums, groups 14 + 7, anchors `PRAME 10.6523` and `MAGEA4 2.6505` **exact to 4 dp**, floor 2.1647
+vs 2.1546 inside ±0.10, probe `1002_at` present). **Estimator, thresholds, detection floor and pseudocount
+declared in each script before its run (ADR-0030); every adequacy gate evaluated FIRST (ADR-0034).**
+
+⭐⭐ **A failing bar was honoured rather than re-cut for a FOURTH consecutive night (V2: 12,402 genes above
+the FPKM floor against a declared 15,000 — `NO CLAIM` on Arms C and D) and a FIFTH (V3's `K-61-W1` left
+INDETERMINATE).** ⭐ **And `K-57-B1` is the night's cleanest demonstration of why ADR-0040 exists: its
+magnitude bar was CLEARED (concordance 0.2617) but its POSITIVE CONTROL FAILED (`G2M_CHECKPOINT` 0.4091
+against a 0.65 bar), so the confounder was not survived and the claim is WITHHELD.** V2's own sentence:
+*"Had I written an existence bar, I would have reported a false finding tonight."*
+
+**Grounding:** Sim 59 **exit 0, 43 rows**, after `scripts/openmed_ner.py --check` reported **Hub ok (HTTP
+200), 9 models cached**. **No score was invented anywhere.**
+
+**Registers:** both lanes handed over **ready-to-paste** `PROPOSED …` blocks and **edited none of those
+files themselves**. A **`model: sonnet`** helper applied V2's rows against a cell-count validator and
+**FLAGGED six things rather than pasting silently — the FOURTH CONSECUTIVE NIGHT a mechanical helper has
+caught a reasoning agent's error**: a lane disagreeing with itself on a confidence (0.80 vs 0.85 — the
+later figure taken, disagreement recorded), a methods row placed above a real-data row (moved, ADR-0009), a
+6-cell row under a 5-column header, a now-stale internal cross-reference, the lane's night-credit note
+having no column to live in, and **sims 58 and 61 having directories but no index rows**. ⚠⚠ **And the
+orchestrator's OWN Sim 59 index row rendered 7 cells against a 5-column header — unescaped absolute-value
+pipes, the EXACT defect class night 21's helper caught, reproduced by the orchestrator who wrote that
+catch into the handoff.** Caught by a validator, **not by eye**. All three files now validate at **zero
+cell-count mismatches**.
+
+**Nothing was promoted.** No lead reached three independent high-confidence nights; `protocol-v5.md` was
+not superseded. **`L-W1-K3` remains the only `OWNER-READY` row, was not re-run, and is unchanged — still a
+negative result and a design constraint.**
+
+<!-- N22-PENDING: the V3 lane section (§4), the V3 half of §11, night-23 priorities (§9) and BREAKTHROUGH CANDIDATES -->
 
 ---
 
