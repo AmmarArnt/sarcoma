@@ -90,6 +90,190 @@ number** (`sims/00-INDEX.md`, taken from `origin/main`, never from a stale branc
 
 ---
 
+## Night 22 — 2027-01-01 (lanes chosen by STALENESS: **V2** mandatory, **V3** drawn at random)
+
+> ⚠ **WRITTEN INCREMENTALLY. If this section stops at a `<!-- N22-PENDING -->` marker, the night was wrapped
+> up before that part landed — read the lane summaries directly:**
+> `simulation-output/v2-compiler-protection/v2-night22-summary.md` and
+> `simulation-output/v3-hot-patching/v3-night22-summary.md`, plus
+> `simulation-output/evidence-refresh-2027-01-01-night22.md` (the scan triage, which landed first and is
+> complete) and `sims/59-cdh4-rcadherin-branch-check/RESULTS.md` (the orchestrator's own run, also complete).
+
+**Branch `AmmarArnt/nightly-research-n22`, cut fresh from `origin/main` at `7e5294a`** (night 21, PR #76).
+**Night number settled by ADR-0037:** night 21 was the first run of 2026-12-31, this is the **first run of
+2027-01-01**, so it is **night 22**. Numbering taken from `origin/main`, not from any branch: **last ADR
+0039; sims 57 (V2), 58 (V3, a deliberate gap if that lane ran no simulation) and 59 (the orchestrator's
+own).** Sims 50, 55 and 56 remain taken or deliberate gaps. **`sims/00-INDEX.md` is the authority for sim
+numbers, not a handoff sentence.**
+
+**The orchestrator ran on `claude-opus-5`.** **Both lane leads were spawned through the Agent tool with
+`model: opus` named EXPLICITLY** rather than relying on inheritance — the tool's `model` field is an enum
+(`opus`/`sonnet`/`haiku`/`fable`) and does not take a full model ID, so `claude-opus-5` was named in the only
+form the tool accepts. **`claude-fable-5-2`, Opus 5.5 and Opus 5.6 remain out for the orchestrator** (night
+20's classifier stall; settled, not revisited). **Specialists were directed to `model: sonnet`.** **No file
+under `.claude/` was written by anyone** — mandate content lives in `agent-mandates/`, and `.claude/agents/`
+holds only loader stubs (ADR-0036).
+
+### 0. Lane selection, and the record night 23 needs
+
+| Vector | Last pass | Staleness as night 23 opens |
+|---|---|---|
+| **V1** | **night 20** | **⚠⚠ 3 — MUST BE A LANE ON NIGHT 23** |
+| **V2** | **night 22 (tonight)** | **1** |
+| **V3** | **night 22 (tonight)** | **1** |
+| V4 | night 21 | **2** |
+| `mrna-vaccine-research` | night 21 | **2** |
+
+> **NIGHT 23 MUST INCLUDE V1.** It reaches the three-night bound — the rule the owner set on 2026-12-27: no
+> vector waits more than three nights for a pass. **The second lane is a V4 / `mrna-vaccine-research` draw at
+> staleness 2.**
+
+**Tonight's lanes.** **V2 was MANDATORY** — it was at the three-night bound as night 22 opened (last pass
+night 19), and night 21's random draw is what deferred it. **The second lane was a V1 / V3 draw at staleness
+2, broken AT RANDOM before the briefs were written, and V3 won.** ⭐ **The draw happened to be the useful
+one:** the cheapest open item in the repository — the `TE441T` with-and-without sensitivity pass — belongs to
+**V1 and V3**, so it arrived with a lane rather than waiting a fourth night. ⚠ **But V1 has now been deferred
+by a random draw for the second time running, and is mandatory on night 23.**
+
+### 1. ✅ The scan triage — landed first, complete, and it cost one repository grep and six abstracts
+
+**`simulation-output/evidence-refresh-2027-01-01-night22.md`**, written by the orchestrator in the main
+thread while the lanes worked. **Cheap verification before expensive simulation.**
+
+- ✅ **The one flagged trial check was answered from the repository WITHOUT SPENDING A QUERY.**
+  **`NCT06820957`** was re-queried live on 2026-12-31 by **both** the night-21 orchestrator and the V4 lane:
+  `TERMINATED`, `whyStopped` **"Drug supply issues"**, enrolment **2**, last update **2026-10-05** — and the
+  catalog carries it correctly in **four** places including its **ADR-0013 R5** classification.
+  ⚠ The residual is night 21's recorded date drift: **two retained V3 lane files carry `2026-10-02`**. Per
+  **ADR-0039** that is corrected **forward, here, never in place**.
+- **Six PMIDs read live from NCBI. All six resolve, all six carry abstracts, zero flagged.**
+- ⭐⭐ **The night's most useful paper is the one that reports its own null, and it is about OUR METHOD.**
+  **PMID 43259364** (*OMICS*) integrated **eight public transcriptomic and proteomic datasets in a rare
+  sarcoma "without merging expression matrices"** — independently, this project's own ADR-0029 discipline —
+  and then says in its own abstract: the composite immune/interferon result was **"inconclusive"**; the
+  **held-out result was statistically NULL (FDR = 0.529 for ALL THREE AXES) and "did not replicate discovery
+  after correction"**; **coverage was ZERO** for the CDK4/6, PLK1 and druggable-RTK signatures, leaving its
+  lead programme **"without usable proteomic coverage"**; and *"the findings do not establish prognostic,
+  predictive, or treatment-guiding signatures."* ⚠⚠ **This is external calibration on the CEILING of this
+  project's own approach and it is not flattering.** ⚠ **A METHODS finding, ranked BELOW every real-data row**
+  (ADR-0009), and **biologically P3–P4 — chordoma is notochordal and TBXT-driven.** **Do NOT cite its
+  immune/interferon prioritisation as support for V4's axis**; the paper calls that result inconclusive and
+  the entity is wrong.
+- **PMID 43260318** — *"EWSR1 suppression limits the development of experimental liver fibrosis"* — a
+  **wild-type EWSR1 loss-of-function phenotype that is BENEFICIAL rather than toxic over six weeks**, which is
+  a mild genuine tolerability datum for V3's PROTAC/ASO track. ⚠⚠ **And it cuts the other way on V2's axis:
+  malondialdehyde down, superoxide dismutase partially restored, apoptosis-associated responses attenuated —
+  an ANTIOXIDANT-LIKE phenotype, which on a ROS-dependent backbone is a plausible BLUNT direction, the same
+  shape as `L-V2-GPX4-ANTIOXIDANT-INVERSION` reached from an unrelated starting point.** ⚠ **The inhibitor is
+  NOT NAMED in the abstract — `[VERIFY]`, and no compound is quoted.** Hepatic stellate cells are
+  **fibroblasts**, not V2's mesenchymal progenitors; mouse liver is not human tumour; and **wild-type EWSR1 is
+  not a fusion oncoprotein.** **Both lanes were given it.**
+- **PMID 43261708** — EWSR1-region alterations in **two melanomas** mimicking clear cell sarcoma.
+  ⭐ **Its one real use: `CASE-BASELINE.md` §2's guardrail is an ASYMMETRY — "read a positive fusion call as
+  support and an ABSENT one as very nearly nothing" — and the absent-call half is extensively sourced while
+  the POSITIVE half had never been stress-tested here. This stress-tests it.** ⚠⚠ **It changes NO number:**
+  the index phenotype has **no reported EWSR1 fusion at all**, so a caution about reading positive EWSR1 calls
+  has nothing to attach to. **`n` = 2, case reports, MELANOMA.** **A diagnostic-reasoning note, not a
+  posterior update, and not a revision to §2.**
+- ⚠⚠ **`NCT06820957` aside, FOUR scan items were CHECKED rather than assumed and all four came back negative
+  for this stratum.** The **FAP radioligand** item does **not** reopen FAP — night 21 killed it **on
+  MECHANISM, not absence of data**, and a GIST case report touches none of its three legs. The
+  **hyperthermia nanoring** paper **must not be cited as hyperthermia support**: regional hyperthermia is
+  **setting-dependent** (positive phase-3 in localized neoadjuvant STS, **negative** in advanced pretreated),
+  and the index phenotype's open problem is relapsed lung nodules, i.e. the negative setting. The
+  **hydroxyapatite-targeting** negative is irrelevant because **nobody proposed bone-targeted delivery** — the
+  burden is LUNG. And ⚠ **the YAP1::KMT2A routing to V2 is DOWNGRADED to a note: it is a SPINDLE-cell,
+  CD34-diffuse-strong, Ki-67 ≈ 5%, 2 cm, no-adjuvant, NED-at-12-months tumour — NOT a round-cell entity at
+  all.** **Recording a checked negative is the point.**
+- ⚠ **The osteosarcoma costimulatory signature (PMID 43261166) does not clear this project's bar**: no
+  external validation cohort named, drug "sensitivity" is **CellMiner PREDICTION not measurement**, and the
+  validation is **qRT-PCR of three genes in cell lines**, which validates expression rather than prognosis.
+  ⭐ **Its use is the contrast with the chordoma paper: two public-data integrations in non-round-cell sarcoma
+  landed the same week, and the one that reported its own null is the more useful paper.**
+- **The two preprints are NOT PEER REVIEWED and are kept honestly as "mechanism adjacent, disease distant"** —
+  both matched only because FUS is *"fused in sarcoma"* and **both are ALS structural biology.** FET-family
+  RGG/condensate behaviour and FET–transportin recognition are the machinery the fusion oncoproteins run on.
+  **Routed to V3 for a cheap read, explicitly not a simulation.** ⚠ **Neither may be cited at any tier while
+  it is a preprint.**
+- **Nils, and they are true nils:** ClinicalTrials.gov's broad query returned **0** for the window — ⭐ and it
+  was **verified as a real nil rather than assumed**: widened to 2026-12-25 it returns **29**, latest update
+  2026-12-29, so the query works and the registry simply posted nothing over New Year. CTIS returned nothing
+  newer than **23/12/2026** (⚠ sorted locally because its sort parameter is **accepted and ignored**);
+  archive.org returned **0** — the **FIFTEENTH consecutive** nil, still the bulk AI-written *"Second Medical
+  Opinion"* series when widened — **spend no further budget there**; conference abstracts are out of season.
+  **A nil in five sources is a statement about five sources, never about the world** (ADR-0026).
+
+### 2. ⭐ The orchestrator's own run — Sim 59, and it ran BEFORE anything expensive, which is what was asked
+
+`sims/59-cdh4-rcadherin-branch-check/` · run in the **main thread**. **V4 owns the surface-antigen axis and
+V4 is not a lane tonight**, so the orchestrator absorbed the check — the night-20 / night-21 precedent for a
+carried item whose owning vector is not dispatched.
+
+The scan attached an explicit instruction to the new anti-CDH4 antibody paper: **check whether CDH4 is
+expressed in this stratum before anyone spends more on it, and do it BEFORE a simulation rather than after.**
+
+- **Adequacy gate `K-59-G0` PASSED 4/4, evaluated FIRST** (ADR-0034): both sha256 **recomputed from the bytes
+  on disk** — a **fourth** independent recomputation eleven nights after the first — the 14 + 7 groups
+  reproduced from **the GEO submitter's own characteristics** (ADR-0032), and Sim 56's anchors reproduced
+  **`PRAME` 10.6523 and `MAGEA4` 2.6505, both exact to 4 dp.**
+- **`K-59-A1` does NOT fire, against a prior of 0.55 declared before looking.** `CDH4` median **9.8169** vs an
+  expressed bar of **3.6732** — **94.12nd percentile, rank 1,011 of 18,960, 0 of 14 below the bar, 0 of 14 at
+  the background floor.** **The CDH4 route is NOT CLOSED on transcript.** ⚠⚠ **Per the confounder clause
+  written INTO the criterion before the run, that means "not closed" and NEVER "expressed on the tumour
+  cells": bulk tissue cannot assign a transcript to the tumour compartment, no deconvolution was run, and
+  CDH4 is a neural-development cadherin, so vascular and neural stroma is a live alternative this run does
+  not exclude in either direction.** Confidence the signal is tumour-cell rather than stromal: **0.35** — the
+  binding uncertainty, and it is unresolved.
+- ⚠ **`K-59-B1` FIRES: `CDH4` is NOT driver-robust** — Cliff's **δ +0.9388**, **p 0.0001**, Δ **+3.3753**
+  against `EWSR1-NFATc2`, **which `CASE-BASELINE.md` §3 makes a D4 SUB-ENTITY.** ⚠⚠ **Arm B therefore tests
+  DRIVER-ROBUSTNESS across the 0.311 / 0.306 coin flip and CANNOT test "CIC vs Ewing" — EWSR1-NFATc2 is not
+  Ewing sarcoma.** **Both readings are recorded because they point opposite ways:** against a **construct** it
+  is **the exact inverse of PRAME's virtue** (live on only ~0.36 of the posterior, silent on the rest); for a
+  **discriminator** it is the first near-separating candidate in primary tumours, and it arrives **the same
+  week night 21 retired `FH-19-2`, PRAME's discriminator claim.** ⭐ **Same samples, same platform, same run:
+  `CDH4` δ +0.9388 / p 0.0001 versus `PRAME` δ +0.2653 / p 0.3509.** A same-denominator comparison, not a
+  transfer.
+- ⚠⚠ **Two things keep it small, and both are in `RESULTS.md` §5 rather than buried.** **(a) It is NOT
+  complete separation** — one comparator sample reads **8.8986**, above the CIC **minimum of 8.5223**, so
+  δ = 0.9388 **not 1.000**. ⚠ **That is the exact claim shape night 18 had to demote for `CD276`**; here the
+  material is already primary tissue and the separation is already incomplete, so **"near-separating, one
+  overlapping comparator sample"** is the only available form. **(b) `CDH11` (+0.7959, p 0.0023) and `CDH2`
+  (+0.6939, p 0.0097) move the same way**, so this may be a **cadherin-PROGRAMME difference rather than a
+  CDH4-specific one** — confidence it is CDH4-specific: **0.30**. ⚠ `CDH1` and `CDH3` are at background in
+  **both** entities, consistent with both being mesenchymal, so they are **not informative negative controls**
+  and do not rescue the specificity argument. ⭐ **The reagent partly does: Ca4Mab-3 reports no detectable
+  cross-reactivity with 21 other cadherins, so a transcript-programme confound bears on what the BIOLOGY
+  means, not on what the ANTIBODY binds.**
+- ⭐ **The two-bar design is a deliberate correction of night 21's own defect, not a flourish.** The mRNA lane
+  convicted its `K-56-B1` of being too lenient for using a 10th-percentile **background** floor alone — a gene
+  can clear it while sitting at the 36th percentile. **Sim 59 declares BOTH a background floor (2.1647) and
+  an EXPRESSED bar (3.6732, the operative one), and reports the percentile rank alongside.** **Both criteria
+  carry a MAGNITUDE and a CONFOUNDER rather than an existence condition** — the discipline both lanes were
+  told to adopt tonight, applied to the orchestrator first.
+- **The motivating paper, PMID 43262301, read live — and it is a REAGENT paper.** ⭐ It supplies a
+  **flow-cytometry-capable IgG1κ anti-CDH4 mAb** where prior mAbs were western-blot-only, **KD ≈ 1.1–1.4 ×
+  10⁻⁹ M**, and **endogenous CDH4 detected in U2OS, an OSTEOSARCOMA line** — the nearest thing to
+  protein-level evidence on a sarcoma cell. ⚠⚠ **Zero round-cell content, zero efficacy, zero in-vivo, zero
+  safety, and its closing "may have potential applications in the development of therapeutic strategies" is
+  the authors' own speculative line and is NOT upgraded here.** `n_lines` 1, `n_patients` 1, **no round-cell
+  line tested.**
+- ⚠ **`UNEXAMINED`, not unsupported, and it is HALF of what the scan actually asked:** the **undifferentiated
+  round-cell stratum** is not in GSE60740 at all, and neither is **BCOR-altered D4**. ⚠ **`CDH4`'s
+  fusion-dependence was NOT tested** — the GSE60740 knockdown samples exist and were deliberately not used, so
+  the Arm-D-style perturbation test Sim 56 ran for PRAME is **the cheapest remaining follow-on.** ⚠ **No
+  DepMap arm was run and there is therefore NO `TE441T` with-and-without pair for `CDH4`** — deliberately,
+  because V3 was running that pass tonight and a second agent computing it would have collided.
+- **Confidence a CDH4-directed agent produces tumour control in this phenotype: 0.05.** Link 1 of 5
+  (transcript → protein → surface protein → accessible epitope → tumour-restricted enough to spare normal
+  tissue). **Alkylator axis: `UNEXAMINED`** — ⚠ **NOT `UNTOUCHED`**: an *a priori* expectation that an
+  antibody carries no oxazaphosphorine interaction **is not an examination.**
+
+<!-- N22-PENDING: lane sections (V2 = §3, V3 = §4), the guild relays, K1, decisions, night-23 priorities, the do-NOT list, the verification record and BREAKTHROUGH CANDIDATES -->
+
+---
+
+---
+
 ## Night 21 — 2026-12-31 (lanes chosen by STALENESS: **V4** mandatory, **`mrna-vaccine-research`** drawn at random)
 
 > ⚠ **WRITTEN INCREMENTALLY. If this section stops at a `<!-- N21-PENDING -->` marker, the night was wrapped
