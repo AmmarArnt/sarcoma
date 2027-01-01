@@ -24,7 +24,8 @@ runnable in-silico experiments** for clinicians and researchers — never a trea
 ## 1. Reuse the existing run first
 
 Answer from `simulation-output/` and `sims/`; extend incrementally. Reuse **through** the baseline: no P0
-anchor (`CASE-BASELINE.md` §5a), so CIC-DUX4-direct evidence is discounted to the D1+D2 posterior (~0.36),
+anchor (`CASE-BASELINE.md` §5a), so CIC-DUX4-direct evidence is discounted to the D1+D2 posterior (**~0.42**
+— 0.311 + 0.105 = 0.416, Sim 13; ⚠ this read `~0.36`, Sim 10's superseded sum, until night 22),
 Ewing/round-cell up-weighted, fusion-agnostic at full weight. Re-run a cycle (§4) or a sim **only** on
 request for a clean/fresh run, when the question needs scope the artifacts don't cover, or when findings
 need newer evidence; otherwise spawn just the specialist needed and **write a new artifact** — never

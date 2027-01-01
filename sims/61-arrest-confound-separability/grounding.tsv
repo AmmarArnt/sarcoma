@@ -1,0 +1,80 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	WEE1 kinase	0.751	0	11
+oncology_detection_superclinical	Gene_or_gene_product	CDKN1A	0.946	13	19
+oncology_detection_superclinical	Gene_or_gene_product	p21	0.923	21	24
+oncology_detection_superclinical	Gene_or_gene_product	CCNE1	0.940	27	32
+oncology_detection_superclinical	Gene_or_gene_product	CDK1	0.920	34	38
+oncology_detection_superclinical	Gene_or_gene_product	PKMYT1	0.946	40	46
+oncology_detection_superclinical	Gene_or_gene_product	CDC25A	0.934	48	54
+oncology_detection_superclinical	Gene_or_gene_product	CDK2	0.917	56	60
+oncology_detection_superclinical	Gene_or_gene_product	CDK4	0.922	62	66
+oncology_detection_superclinical	Gene_or_gene_product	RB1	0.932	68	71
+oncology_detection_superclinical	Gene_or_gene_product	CDKN2A	0.935	73	79
+oncology_detection_superclinical	Gene_or_gene_product	CDKN2B	0.939	81	87
+oncology_detection_superclinical	Gene_or_gene_product	ETV4	0.687	89	93
+oncology_detection_superclinical	Organism	ETV5	0.392	95	99
+oncology_detection_superclinical	Gene_or_gene_product	DUSP6	0.937	104	109
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.700	127	143
+oncology_detection_superclinical	Simple_chemical	Ribociclib	0.969	162	172
+oncology_detection_superclinical	Simple_chemical	palbociclib	0.969	174	185
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.933	187	198
+oncology_detection_superclinical	Simple_chemical	adavosertib	0.967	200	211
+oncology_detection_superclinical	Simple_chemical	tagtociclib	0.975	213	224
+oncology_detection_superclinical	Simple_chemical	copanlisib	0.957	226	236
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.958	241	251
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.616	299	312
+oncology_detection_superclinical	Cell	CIC-DUX4 sarcoma	0.802	314	330
+oncology_detection_superclinical	Cell	liposarcoma	0.877	332	343
+oncology_detection_superclinical	Cell	osteosarcoma lines	0.924	348	366
+oncology_detection_superclinical	Gene_or_gene_product	CIC	0.686	382	385
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.886	387	391
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.936	393	398
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.921	400	404
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.942	409	413
+genome_detection_bioclinical	GENE/PROTEIN	WEE1 kinase	0.933	0	11
+genome_detection_bioclinical	GENE/PROTEIN	CDKN1A	0.953	13	19
+genome_detection_bioclinical	GENE/PROTEIN	p21	0.899	21	24
+genome_detection_bioclinical	GENE/PROTEIN	CCNE1	0.948	27	32
+genome_detection_bioclinical	GENE/PROTEIN	CDK1	0.951	34	38
+genome_detection_bioclinical	GENE/PROTEIN	PKMYT1	0.952	40	46
+genome_detection_bioclinical	GENE/PROTEIN	CDC25A	0.959	48	54
+genome_detection_bioclinical	GENE/PROTEIN	CDK2	0.951	56	60
+genome_detection_bioclinical	GENE/PROTEIN	CDK4	0.956	62	66
+genome_detection_bioclinical	GENE/PROTEIN	RB1	0.956	68	71
+genome_detection_bioclinical	GENE/PROTEIN	CDKN2A	0.955	73	79
+genome_detection_bioclinical	GENE/PROTEIN	CDKN2B	0.950	81	87
+genome_detection_bioclinical	GENE/PROTEIN	ETV4	0.925	89	93
+genome_detection_bioclinical	GENE/PROTEIN	ETV5	0.922	95	99
+genome_detection_bioclinical	GENE/PROTEIN	DUSP6	0.933	104	109
+genome_detection_bioclinical	GENE/PROTEIN	Ribociclib	0.804	162	172
+genome_detection_bioclinical	GENE/PROTEIN	tagtociclib	0.719	213	224
+genome_detection_bioclinical	GENE/PROTEIN	DUX4	0.925	387	391
+genome_detection_bioclinical	GENE/PROTEIN	EWSR1	0.948	393	398
+genome_detection_bioclinical	GENE/PROTEIN	FLI1	0.941	400	404
+genome_detection_bioclinical	GENE/PROTEIN	POLE	0.910	409	413
+genome_detection_bioclinical	GENE/PROTEIN	E2F targets	0.892	451	462
+genome_detection_bioclinical	GENE/PROTEIN	G2/M checkpoint gene	0.815	467	487
+protein_detection_pubmed	protein	WEE1	0.937	0	4
+protein_detection_pubmed	protein_familiy_or_group	kinase	0.873	5	11
+protein_detection_pubmed	protein	CDKN1A	0.938	13	19
+protein_detection_pubmed	protein	p21	0.926	21	24
+protein_detection_pubmed	protein	CCNE1	0.940	27	32
+protein_detection_pubmed	protein	CDK1	0.940	34	38
+protein_detection_pubmed	protein	PKMYT1	0.939	40	46
+protein_detection_pubmed	protein	CDC25A	0.937	48	54
+protein_detection_pubmed	protein	CDK2	0.937	56	60
+protein_detection_pubmed	protein	CDK4	0.938	62	66
+protein_detection_pubmed	protein	RB1	0.933	68	71
+protein_detection_pubmed	protein	CDKN2A	0.932	73	79
+protein_detection_pubmed	protein	CDKN2B	0.934	81	87
+protein_detection_pubmed	protein	ETV4	0.933	89	93
+protein_detection_pubmed	protein	ETV5	0.932	95	99
+protein_detection_pubmed	protein	DUSP6	0.932	104	109
+protein_detection_pubmed	protein	CIC-DUX4	0.906	127	135
+protein_detection_pubmed	protein	CIC-DUX4	0.910	314	322
+protein_detection_pubmed	protein	CIC	0.925	382	385
+protein_detection_pubmed	protein	DUX4	0.933	387	391
+protein_detection_pubmed	protein	EWSR1	0.933	393	398
+protein_detection_pubmed	protein	FLI1	0.934	400	404
+protein_detection_pubmed	protein	POLE	0.819	409	413
+protein_detection_pubmed	protein_familiy_or_group	E2F	0.945	451	454

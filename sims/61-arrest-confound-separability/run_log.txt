@@ -160,4 +160,11 @@ IB120_shRNA    -1.208 0.914   1.069 -3.965
 WEE1's rank AMONG the E2F-module members (MOD + WEE1 itself), by delta, percentile 0=most-down..100=most-up
 {'CDS1_KDQ': (99.5, 188), 'CDS1_KDS': (100.0, 188), 'CDS2_KDQ': (99.5, 188), 'CDS2_KDS': (99.5, 188), 'A673_ribociclib': (17.6, 188), 'EW8_ribociclib': (8.0, 188), 'TC32_ribociclib': (18.1, 188), 'LS8817_palbociclib_day3': (63.3, 188), 'LS8817_palbociclib_day28': (45.2, 188), 'LS8817_doxorubicin_day21': (58.0, 188)}
 
+====================================================================================================
+SECTION 10 — POST-HOC (NOT pre-declared; NO verdict): residual WEE1 for EVERY eligible-arm x fusion-contrast pair
+====================================================================================================
+n pairs 35; arrest_pred range -2.595..-0.529; residual range 1.288..3.509; pairs with residual < +0.60: 0
+This is descriptive arithmetic under the ADDITIVITY assumption and a LINEAR slope; the declared verdict above
+(INDETERMINATE, negative-control gate failed) is NOT changed by it.
+
 DONE

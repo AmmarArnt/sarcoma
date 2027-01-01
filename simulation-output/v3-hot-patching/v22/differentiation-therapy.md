@@ -428,7 +428,7 @@ Fusion-**dependent** rationales above: the p300/CBP route (CIC::DUX4 p300-depend
 
 ## 12. Verification, grounding and bibliography
 
-**Grounding** (`scripts/openmed_ner.py --team v3-differentiation`): `[GROUNDING_RESULT]`
+**Grounding** (`scripts/openmed_ner.py --team v3-differentiation`): **exit code 0 — RAN.** 90 entity spans from ~95 submitted names (69 by `oncology_detection_superclinical`: 37 gene/gene-product, 6 cancer, plus cell/organ/organism tags; 21 by `chemical_detection_pubmed`), written to `v22/differentiation-grounding.tsv` (entity list: `v22/differentiation-entities.txt`). Grounding is **NER only — not fact-checking, not tiering**; names the model did not tag (several gene symbols and compound codes) are simply unscored, not "unverified".
 
 **PMIDs printed, all re-fetched from NCBI this session in one `[uid]` batch (63/63 resolved):**
 38137472 · 24416428 · 9607768 · 10475063 · 12646247 · 9445475 · 12888559 · 23785470 · 11980644 · 28053092 · 12885766 ·

@@ -228,7 +228,7 @@ expressed in this stratum before anyone spends more on it, and do it BEFORE a si
   against `EWSR1-NFATc2`, **which `CASE-BASELINE.md` §3 makes a D4 SUB-ENTITY.** ⚠⚠ **Arm B therefore tests
   DRIVER-ROBUSTNESS across the 0.311 / 0.306 coin flip and CANNOT test "CIC vs Ewing" — EWSR1-NFATc2 is not
   Ewing sarcoma.** **Both readings are recorded because they point opposite ways:** against a **construct** it
-  is **the exact inverse of PRAME's virtue** (live on only ~0.36 of the posterior, silent on the rest); for a
+  is **the exact inverse of PRAME's virtue** (live on only **~0.42** of the posterior — D1+D2 = 0.311 + 0.105 = **0.416**, Sim 13 — and silent on the rest); for a
   **discriminator** it is the first near-separating candidate in primary tumours, and it arrives **the same
   week night 21 retired `FH-19-2`, PRAME's discriminator claim.** ⭐ **Same samples, same platform, same run:
   `CDH4` δ +0.9388 / p 0.0001 versus `PRAME` δ +0.2653 / p 0.3509.** A same-denominator comparison, not a
@@ -267,6 +267,57 @@ expressed in this stratum before anyone spends more on it, and do it BEFORE a si
   (transcript → protein → surface protein → accessible epitope → tumour-restricted enough to spare normal
   tissue). **Alkylator axis: `UNEXAMINED`** — ⚠ **NOT `UNTOUCHED`**: an *a priori* expectation that an
   antibody carries no oxazaphosphorine interaction **is not an examination.**
+
+### 2a. ⭐⭐ ADR-0040 minted — as the REMEDY, not as a conviction of tonight's lanes
+
+**`docs/adr/0040-a-kill-criterion-must-state-a-magnitude-and-a-confounder.md`.** **`CLAUDE.md` §5 and
+`docs/adr/README.md` updated to match. The next free ADR number is 0041.**
+
+Night 21 §9 item 6 recorded this as *"a candidate ADR if a third night sees it; not written tonight."*
+**I minted it before the third night rather than after, because the mRNA lane had already proposed it against
+itself** (row `L-MRNA-CRITERION-TOO-LENIENT`) and a rule that exists only after the defect recurs is a rule
+that cost a night to learn twice.
+
+**The case, as the ADR states it: pre-registration has held for four consecutive nights — no gate re-cut
+after a failure, verdicts reported as declared even when the declared form looks worst. CALIBRATION has
+not.** Five criteria over three nights, three different agents:
+
+| Criterion | The defect |
+|---|---|
+| `K-19-A` (night 19) | The first, convicted by the mRNA lane itself |
+| `K-56-B1` | Asked whether `MAGEA4` sat at/below a **10th-percentile BACKGROUND floor** — it cleared that bar **while sitting at the 36.37th percentile, rank 11,857/18,960**, i.e. at background. **The corrected form fires; the pre-registered form did not** |
+| `K-21-F` | Asked whether an HDACi × doxorubicin repair divergence **EXISTED** rather than whether it **survived proliferation adjustment.** It exists; the authors' own E2F adjustment puts the interval at **−0.516 to +0.010, spanning zero** |
+| `K-21-E` | **Compound**, and its halves split — the operative clause held, *"mechanistically distinct"* was false |
+| Sim 55 clause (v) | ⭐ **Mis-specified in the OPPOSITE direction — too STRICT**, holding an Input track to an H3K27ac threshold. **A gate can be badly written in EITHER direction**, which was a new entry in the defect catalogue |
+
+⚠⚠ **What makes it dangerous is that every surrounding process worked.** All five were declared in advance,
+evaluated in the declared order, reported with their pre-registered verdicts and never rewritten.
+**The paperwork was impeccable and the instrument was blunt.** An existence bar almost always clears — in a
+high-dimensional matrix something is nearly always present, different and correlated — so it is **not a
+falsifier but a formality that protects the lead it was written to endanger.**
+
+**The rule:** every criterion, gate clause and falsifier states **(1) a MAGNITUDE** — a numeric threshold with
+its quantity named, using **the bar that answers the question asked** (an *expressed* bar for an expression
+question, never a *background* floor) — and **(2) a CONFOUNDER it must survive**, named in advance **with the
+verdict it pre-commits the criterion to**, so a non-firing criterion reads *"not closed"* rather than
+*"established"*. **No compound criteria.** **Over-strictness is the same class of defect as over-leniency**,
+and per ADR-0034 **neither licenses re-cutting the bar after seeing the data.** **Grep
+`sims/*/*_per_gene.csv` for a gene before pre-registering a criterion about it** — night 21 wrote a falsifier
+against a quantity another lane had computed two nights earlier.
+
+- ⚠⚠ **It RETROFITS NOTHING.** All five criteria keep their pre-registered verdicts, and **a criterion
+  convicted of mis-specification is NOT thereby a criterion that fired** — `K-56-B1` is still reported as not
+  firing, with the conviction beside it. **Nothing here licenses re-scoring a past night.**
+- ⭐ **It was applied to the orchestrator before it was asked of either lane.** Sim 59 declares **two bars
+  rather than one** explicitly because of `K-56-B1`, and **its confounder clause is what keeps `K-59-A1`'s
+  non-firing verdict reading "the route is NOT CLOSED" instead of "CDH4 is expressed on the tumour cells"** —
+  a materially weaker and materially more honest claim than the same number would otherwise have supported.
+- ⚠ **Honest costs, in the ADR rather than hidden:** it raises the cost of writing a sim; **a pro-forma
+  confounder is a NEW way to fail it** and the next night that catches one should record it there; it **does
+  not make anyone better at GUESSING the right magnitude**, only at making the guess auditable; and **it has
+  NO enforcement mechanism if lanes stop red-teaming themselves** — two of the five were caught by the agent
+  that committed them, which is the healthy version and also the fragile one.
+- **Both lanes were told the number is taken**, so neither double-mints it.
 
 <!-- N22-PENDING: lane sections (V2 = §3, V3 = §4), the guild relays, K1, decisions, night-23 priorities, the do-NOT list, the verification record and BREAKTHROUGH CANDIDATES -->
 

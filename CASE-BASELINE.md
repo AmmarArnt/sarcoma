@@ -43,7 +43,14 @@ functional DDR assay) — and whose clinical course is correspondingly poor:
 > increasing DNA damage and inducing p21-mediated senescence in vitro and in vivo.** ⚠⚠ **Read the
 > consequence carefully, because it is the opposite of the intuitive one: if POLE is a DIRECT FUSION
 > TARGET, then POLE upregulation is a property OF THE FUSION, not an independent property of this tumour's
-> repair machinery — so it is DRIVER-CONTINGENT, live on ~0.36 of the posterior (D1+D2) and SILENT on the
+> repair machinery — so it is DRIVER-CONTINGENT, live on ~0.42 of the posterior (D1+D2) and SILENT on the
+> ⟨⚠ **Figure corrected 2027-01-01 (night 22), prior value `~0.36` preserved here per ADR-0025 §1.** §3's
+> table gives **D1 0.311 + D2 0.105 = 0.416 ≈ 0.42** and §5a already read *"now ~0.42, up from ~0.36"*, so
+> **~0.36 was Sim 10's SUPERSEDED sum** and this paragraph had kept it while §3 and §5a moved on — i.e. this
+> file disagreed with itself across three sections. **Found by the night-22 V2 lane**, which also found the
+> same stale figure in `CLAUDE.md` §1 and `findings-ranking.md`'s Era-B header; both are corrected forward
+> in the same change. ⚠ **Past `## Night N` handoff sections and retained Era-A artifacts are NOT
+> retro-edited** — several still carry `~0.36` as a record of what was written then.⟩
 > rest.** **Sim 49 reached this independently from knockdown data before the paper was located**
 > (`K-49-C1`: *POLE* falls in 4 of 4 fusion-knockdown contrasts in `GSE248116`, beyond a 20-gene
 > replication panel in 4 of 4). **Two routes, one answer.**

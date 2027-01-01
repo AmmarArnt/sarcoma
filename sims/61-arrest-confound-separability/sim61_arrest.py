@@ -482,6 +482,18 @@ for k, v in arrest_vecs.items():
 say(rk)
 OUT["posthoc_rank_in_e2f"] = rk
 
+head("SECTION 10 — POST-HOC (NOT pre-declared; NO verdict): residual WEE1 for EVERY eligible-arm x fusion-contrast pair")
+pairs = []
+for a in elig:
+    for f in fusion:
+        sl = a["WEE1"] / a["modDelta"]
+        pairs.append((a["name"], f["name"], round(sl * f["modDelta"], 3), round(f["WEE1"] - sl * f["modDelta"], 3)))
+pp = pd.DataFrame(pairs, columns=["arm", "contrast", "arrest_pred", "residual"])
+say(f"n pairs {len(pp)}; arrest_pred range {pp.arrest_pred.min()}..{pp.arrest_pred.max()}; "
+    f"residual range {pp.residual.min()}..{pp.residual.max()}; pairs with residual < +0.60: {int((pp.residual < 0.60).sum())}")
+say("This is descriptive arithmetic under the ADDITIVITY assumption and a LINEAR slope; the declared verdict above")
+say("(INDETERMINATE, negative-control gate failed) is NOT changed by it.")
+
 json.dump(dict(fusion=fusion, arrest=arrest, out=OUT), open(os.path.join(HERE, "sim61_results.json"), "w"),
           default=lambda o: None if (isinstance(o, float) and not np.isfinite(o)) else str(o), indent=1)
 say("\nDONE")

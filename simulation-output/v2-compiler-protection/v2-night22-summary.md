@@ -648,19 +648,48 @@ reads no expression data), and a **6-gene arrest panel declared with a median es
 two estimators gave opposite signs). **Plus a routing defect**: two wasted `orca orchestration send`
 attempts to a channel that has no handle for V3.
 
-> ⚠⚠ **RECOMMENDATION: write the ADR.** Night 21 §9 item 6 said a third night of pre-registration failure
-> mints one. **This is the third night, and it is worse than "third": the failure has now occurred in both
-> directions** — the mRNA lane's existence-bars-where-magnitude-bars-were-needed, V4's too-strict gate
-> clause, and now V2's too-strict-and-mis-scoped gate. **The project is demonstrably better at DECLARING
-> criteria than at CALIBRATING them**, and the fix is not more declaration.
->
-> ⭐ **What I would put in it, from tonight's evidence:** (a) **every criterion names a magnitude and a
-> confounder it must survive** — this worked, and visibly: `K-57-B1`'s magnitude bar fired and its
-> confounder bar caught it, where an existence bar would have reported a false finding; (b) **an adequacy
-> clause must be scoped to the arms whose DATA it actually constrains**, because a gate can be too strict
-> as well as too lenient; (c) **a threshold needs an anchor in what the assay can deliver**, not only in
-> what would be convincing; (d) **an estimator must be declared with a minimum n at which it is stable** —
-> a median over six genes is not a statistic.
+### 8.1 ⭐ ADR-0040 already exists — this lane proposes NO new rule, and audits itself against it
+
+**`docs/adr/0040-a-kill-criterion-must-state-a-magnitude-and-a-confounder.md` is minted and committed**,
+by the orchestrator, **as the REMEDY and not as a conviction of tonight's lanes** — the mRNA lane proposed
+it against itself on night 21 and night 21 §9 item 6 recorded it as a candidate. **V2 therefore proposes
+no ADR; the next free number is 0041 and this lane does not use it.** ⚠ **ADR-0040 retrofits nothing: every
+criterion below keeps its pre-registered verdict, and a criterion convicted of mis-specification is NOT
+thereby a criterion that fired.** Nothing was rewritten after seeing a result.
+
+**Self-audit of Sim 57's four criteria against ADR-0040, shortfalls recorded BESIDE the pre-registered
+verdicts rather than replacing them:**
+
+| Criterion | Magnitude | Confounder + pre-committed verdict | ADR-0040 compliance |
+|---|---|---|---|
+| **`K-57-A0`** | ⚠ clause (i) `≥ 15,000` | ⚠ **NONE — the gate declares no confounder at all** | ⚠⚠ **FAILS on three counts:** **COMPOUND** (five clauses in one, where the corollary requires splitting); **no confounder clause**; and the magnitude used **"what would be convincing" rather than what the assay can deliver** — the wrong quantity, and **too STRICT**, the corollary's own named failure |
+| **`K-57-B1`** | ✅ `T1` < 0.40, quantity named (fraction of BP-annotated members) | ✅ annotation-coverage bias, named in advance via a positive control (`T2`/`T3`), **with the verdict pre-committed in writing**: *"the result is about GO-vs-Hallmark concordance GENERALLY and the DNA-Repair-SPECIFIC claim is WITHHELD"* — plus a second confounder (base rate, `T4`) | ⭐⭐ **FULLY COMPLIANT — and it is the one that worked.** Its non-firing reads *"withheld"*, **not** *"refuted"* and **not** *"the set is fine"*, which is exactly the distinction ADR-0040 exists to preserve |
+| **`K-57-C1`** | ✅ `T5` ≥ 0.80 on a named statistic | ✅ shared membership, pre-committed to *"does not fire → **partly separable**"* (not *"separable"*); second confounder: estimator dependence | ✅ **Compliant** |
+| **`K-57-D1`** | ✅ `T6`/`T7` ratio bars | ✅ arrest panel, pre-committed to *"NOT CREDITED whatever the repair numbers do"* | ⚠ **Compliant in form, undermined in execution** — the confounder clause rests on a **6-gene median** that gave **opposite signs** between estimators, so the clause could not discharge its own pre-committed duty |
+
+### 8.2 ⚠⚠ I did NOT run ADR-0040's grep corollary before pre-registering — and it would have caught something
+
+Running it now, retroactively: **three of my six arrest-panel genes already had per-gene numbers on disk.**
+
+- **`CDKN1A`** — in **Sim 49**'s *"A(iii) DDR / alkylator-determinant panel"* (0.5077, 9.2158, 8.7081) **and**
+  in its *"A(v) IB120 knockdown"* arm (1.0687, 12.5172, 11.4485).
+- **`MDM2`** — in the same Sim 49 panel (0.0007, 4.2413, 4.2406) and in a DepMap arm (1.0833, 5.6767, 4.5933).
+- **`RB1`** — in Sim 49's tissue arm (6.1299 / 7.1322, **Δ −1.0023**) and knockdown arm (Δ −0.0283).
+- `CDKN1B`, `GADD45A`, `E2F1` — **0 files**, genuinely new.
+
+⚠ **This is the same bookkeeping defect the mRNA lane found in its own past on night 21 §5.4** — declaring
+a criterion over a gene this project had already computed. **I reproduced it.** ⚠ **The mitigating fact,
+stated so the defect is not overstated: Sim 49's numbers come from `GSE248116` / DepMap, not `GSE218036`,
+so they are not duplicate computations of the same quantity** — but **the corollary's point is that I
+should have known before declaring, and I did not check.**
+
+⭐ **And one thing worth routing onward, found only by running this grep:** night 21 §9 item 4 calls
+***`RB1` status* the highest-value unmeasured variable the project has named.** **Sim 49 already carries
+per-gene `RB1` TRANSCRIPT values** (tissue Δ **−1.0023**). ⚠⚠ **This does NOT contradict the handoff** —
+*"`RB1` status"* there means **functional / protein / Rb-pathway** status (the night-20 metastatic lane's
+50%-of-1,043-specimens Rb-positive figure is IHC), and **that remains genuinely unmeasured.** But **"no
+`RB1` data of any kind" would be wrong**, and somebody should know the transcript values exist before
+designing around the gap.
 
 ---
 
@@ -778,7 +807,8 @@ Forward-Hypotheses lane (§6) is NOT pruned by any of these axes** (golden rule 
 | 11 | ⚠ **`CASE-BASELINE.md` disagrees with itself on D1+D2**: §1(b) ~0.36 vs Sim 13's 0.311+0.105 = **0.416** and §5a's ~0.42 | Established (defect) | 0.85 | n/a | not applicable | **credit NO night** |
 | 12 | ⭐⭐ **METHODS — `HALLMARK_DNA_REPAIR` is 10.46× GO-repair-enriched and only 7.4% mitotic: the arrest confound is REGULATORY, not compositional. Curating a cleaner repair set would NOT fix it** (Sim 57) | Mechanistic (methods) | 0.80 | n/a | not applicable | **credit 1 night** (method axis) ⚠ absolute fraction is **coverage-contingent** |
 | 13 | **METHODS — no transcript-level E2F adjustment can separate direct regulation from arrest**, because both run through the *RAD51* E2F cis-element (PMID 19417021) and repair genes are S-phase-periodic (PMID 25881042) | Mechanistic (methods) | 0.75 | n/a | not applicable | **credit 1 night** (data axis — two independent routes, computation + literature) |
-| 14 | ⚠⚠ **METHODS — a THIRD consecutive night of pre-registration mis-calibration, now in BOTH directions. V2 convicts itself of three defects** (threshold above assay ceiling; gate mis-scoped across arms; median over 6 genes) | Mechanistic (methods) | 0.90 | n/a | not applicable | **credit NO night** — **self-conviction, and the ADR recommendation in §8** |
+| 14 | ⚠⚠ **METHODS — V2 convicts itself of three pre-registration defects** (threshold anchored to convincingness not to the assay ceiling; gate COMPOUND and mis-scoped across arms, with no confounder clause; confounder clause resting on a 6-gene median that gave opposite signs) — audited against **ADR-0040**, which **already exists and is not re-proposed** | Mechanistic (methods) | 0.90 | n/a | not applicable | **credit NO night** — self-conviction (§8.1) |
+| 15 | ⚠ **METHODS — ADR-0040's grep corollary was NOT run before pre-registration and would have caught `CDKN1A`, `MDM2` and `RB1` already on disk in Sim 49** ⭐ and it surfaces that **`RB1` TRANSCRIPT values exist** (tissue Δ −1.0023) while **`RB1` functional/protein status remains genuinely unmeasured** | Mechanistic (methods) | 0.85 | n/a | not applicable | **credit NO night** — a defect plus a routing note (§8.2) |
 
 ### `PROPOSED REGISTER ROWS` (`leads-register.md`)
 
@@ -792,9 +822,9 @@ Forward-Hypotheses lane (§6) is NOT pruned by any of these axes** (golden rule 
 | `L-V2-HDACI-DOX-DIVERGENCE` | The handed HDACi × doxorubicin repair divergence is **not interpretable as repair** at transcript level | 0.65→ held | **1** | **method** | ⚠ **`UNEXAMINED` on the ifosfamide axis** | **`UNEXAMINED`** |
 | `L-V2-PREREG-MISCALIBRATION` | This project is better at **declaring** criteria than **calibrating** them — third night, both directions | 0.90 | **1** | **method** | **OPEN — ADR RECOMMENDED** | not applicable |
 
-**Rows proposed as crediting NO night: 7 of the above 21** (findings rows 4, 5, 8, 9, 10, 11, 14).
-**I propose them against my own interest** because each is a correction, a defect or a self-conviction
-rather than a finding. ⚠⚠ **And `L-V2-HDACI-DOX-DIVERGENCE` must NOT be read as a second night for
+**Rows proposed as crediting NO night: 8 of the above 23** — 1 sim-index + 15 findings + 7 register
+(findings rows **4, 5, 8, 9, 10, 11, 14, 15**). **I propose them against my own interest** because each is
+a correction, a defect or a self-conviction rather than a finding. ⚠⚠ **And `L-V2-HDACI-DOX-DIVERGENCE` must NOT be read as a second night for
 anything** — it is the same handed item, examined once.
 
 ---

@@ -189,7 +189,7 @@ Headline, in four lines:
   tumour cells"** — bulk tissue, no deconvolution, and CDH4 is a neural-development cadherin.
 - ⚠ **`K-59-B1` FIRES: `CDH4` is NOT driver-robust** — Cliff's δ **+0.9388**, p **0.0001**, Δ **+3.3753**
   against `EWSR1-NFATc2`. **Both readings recorded:** against a *construct* that is the inverse of PRAME's
-  virtue (live on only ~0.36 of the posterior); for a *discriminator* it is the first near-separating
+  virtue (live on only ~0.42 of the posterior — D1+D2 = 0.416, Sim 13); for a *discriminator* it is the first near-separating
   candidate in primary tumours, arriving the same week PRAME's discriminator claim was retired —
   **CDH4 δ +0.9388 / p 0.0001 vs PRAME δ +0.2653 / p 0.3509, same samples, same platform, same run.**
 - ⚠⚠ **Two things that keep it small:** it is **NOT complete separation** (one comparator sample reads 8.8986

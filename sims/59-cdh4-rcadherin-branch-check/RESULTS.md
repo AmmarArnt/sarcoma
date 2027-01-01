@@ -96,7 +96,7 @@ sarcoma**, which is the same refusal night 17 made of this comparator and Sim 51
 
 | Reading | What it means |
 |---|---|
-| ⚠ **Against a therapeutic construct** | A non-driver-robust antigen is live on **only ~0.36 of the posterior (D1+D2)** and **silent on the rest**, in a case whose driver is a coin flip. This is the **exact inverse of PRAME's virtue** — night 21 found PRAME high on *both* sides, and called driver-robustness "exactly what a construct needs" |
+| ⚠ **Against a therapeutic construct** | A non-driver-robust antigen is live on **only ~0.42 of the posterior (D1+D2 = 0.311 + 0.105 = 0.416, Sim 13)** and **silent on the rest**, in a case whose driver is a coin flip. This is the **exact inverse of PRAME's virtue** — night 21 found PRAME high on *both* sides, and called driver-robustness "exactly what a construct needs" |
 | ⭐⭐ **For a diagnostic discriminator** | **A near-separating branch difference in PRIMARY TUMOURS is precisely what a discriminator needs** — and it arrives the same week night 21 **retired** `FH-19-2`, PRAME's discriminator claim, on **p = 0.3509**. **In the identical samples, on the identical platform, in the same run: CDH4 δ +0.9388 / p 0.0001 versus PRAME δ +0.2653 / p 0.3509.** That is a same-run, same-denominator comparison, not a transfer |
 
 ---
