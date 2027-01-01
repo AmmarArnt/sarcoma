@@ -1,0 +1,97 @@
+{
+  "sim": 58,
+  "lane": "V3",
+  "night": 22,
+  "date": "2027-01-01",
+  "provenance": {
+    "Model.csv": {
+      "path": "/Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research/sims/14-ezh2-slfn11-chromatin-axis/data/Model.csv",
+      "bytes": 645696,
+      "sha256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa"
+    },
+    "expression": {
+      "path": "/Users/ammararnautovic/orca/workspaces/sarcoma/nightly-research/sims/14-ezh2-slfn11-chromatin-axis/data/OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+      "bytes": 506628654,
+      "sha256": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56"
+    }
+  },
+  "cohorts": {
+    "cic_labelled_models": [
+      {
+        "ModelID": "ACH-000772",
+        "StrippedCellLineName": "TE441T",
+        "PatientID": "PT-nDp3Xt"
+      },
+      {
+        "ModelID": "ACH-002795",
+        "StrippedCellLineName": "NCCCDS1X1C1",
+        "PatientID": "PT-5JIQX7"
+      },
+      {
+        "ModelID": "ACH-002796",
+        "StrippedCellLineName": "NCCCDS1X3C1",
+        "PatientID": "PT-5JIQX7"
+      }
+    ],
+    "cic_n_lines_with_expression": 3,
+    "cic_n_patients": 2,
+    "ewing_n_lines_with_expression": 24
+  },
+  "pre_registered": {
+    "T1_materiality_log2": 0.5,
+    "T2_extremeness": 0.8,
+    "T3_reproduction_log2": 0.01,
+    "detection_floor_log2": 0.0,
+    "pseudocount": "NONE \u2014 matrix is already log2(TPM+1); the contrast is a difference of medians of logged values, not a log ratio",
+    "estimator": "median per branch; Delta = CIC median - Ewing median; LOO delta = median(all 3) - median(remaining 2), per line"
+  },
+  "K-58-A0": {
+    "clauses": {
+      "i_three_cic_lines": true,
+      "ii_ewing_expr_24": true,
+      "iii_reproduction": true
+    },
+    "reproduced": "82/82",
+    "fraction": 1.0,
+    "passes": true
+  },
+  "K-58-B1": {
+    "genes_scored": 91,
+    "genes_moving_past_T1": 8,
+    "genes_attributable_to_contested_line": 1,
+    "attributable_genes": [
+      "DHRS3"
+    ],
+    "fires": true
+  },
+  "K-58-C1": {
+    "fraction_extreme": 0.8571428571428571,
+    "fires": true
+  },
+  "K-58-D1": {
+    "sign_flips": [
+      "ACTB",
+      "TBP",
+      "EP300",
+      "CD44",
+      "ATF4"
+    ],
+    "majority_flips": [
+      "SLFN5",
+      "IRF1",
+      "IRF9",
+      "NLRC5",
+      "ACTB",
+      "TBP",
+      "RARB",
+      "RXRA",
+      "WEE1",
+      "KDM5A",
+      "EP300",
+      "CD44",
+      "ATF4"
+    ],
+    "fires": true
+  },
+  "genes_not_in_matrix": []
+}
