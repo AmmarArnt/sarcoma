@@ -145,11 +145,17 @@ non-negotiables:
   reading the live source does.** Tooling, not a fifth vector. Use `scripts/pubmed_fetch.py` whenever a
   PMID needs to exist.
 
-## 6. Skills (`.claude/skills/`)
+## 6. Skills (`.claude/skills/` → `skill-mandates/`)
 
 `sarcoma-contract` (load first in any lead / sub-agent / orchestrator task) · `sarcoma-vector-context
 <v1|v2|v3|v4>` · `sarcoma-chemo-interactions` · `sarcoma-output-schema <role>` ·
 `sarcoma-pre-output-check` (run before writing) · `sarcoma-orchestrator-intake` · `github-issue-runner`.
+
+**Each is two files (ADR-0041), exactly as agents are (ADR-0036): a loader stub in
+`.claude/skills/<name>/SKILL.md` holding only frontmatter, and `skill-mandates/<name>.md` holding the
+whole content — read the mandate, and make every edit there** (`skill-mandates/README.md`). A stub whose
+mandate is missing, empty or truncated is a **hard stop**: a skill never runs on frontmatter alone,
+because the frontmatter is a registration record, not a guardrail.
 
 ## 7. GitHub Issues
 
@@ -171,9 +177,10 @@ automation.** Use `gh`.
   authoritative for how many nights a lead has accrued (ADR-0037).
 - **Honesty over completeness** — when in doubt, exclude rather than pad.
 - **Writes inside `.claude/` are impossible unattended** (no permission grant and no permission mode
-  covers them — probed 2026-12-29, ADR-0036). **Agent behaviour is therefore NOT in `.claude/`: edit
-  `agent-mandates/<name>.md` directly, normally, with no staging.** Only a change to a stub's frontmatter
-  (`name`, `description`, `tools`) or to a **skill** definition still goes to
+  covers them — probed 2026-12-29, ADR-0036). **Neither agent behaviour nor skill content is therefore in
+  `.claude/`: edit `agent-mandates/<name>.md` and `skill-mandates/<name>.md` directly, normally, with no
+  staging** (ADR-0036, ADR-0041). Only a change to a stub's **frontmatter** — an agent's
+  `name`/`description`/`tools`, a skill's `name`/`description`/`model` — still goes to
   `handoff/pending-claude-dir-*/` with a README naming every destination path and a ready-to-paste `cp`
   list. Root `CLAUDE.md` is outside `.claude/` and is edited normally.
 - **Tier every new directory or top-level file before it lands on `main`:** **1** clinician-facing

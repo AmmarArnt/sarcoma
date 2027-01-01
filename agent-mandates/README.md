@@ -53,8 +53,10 @@ for pure formatting — the mandates say so individually.
 phenotype, never a person, and nothing person-directed belongs in a mandate. Editing a mandate does not
 waive a boundary, and a mandate cannot grant what `SCOPE.md` withholds.
 
-## Not covered by this scheme (yet)
+## The sibling directory
 
-`.claude/skills/*/SKILL.md` still has the old problem and still needs a staged copy for every edit. The
-same loader/mandate split would work there and is deliberately out of this change's scope — see ADR-0036
-"Consequences".
+`skill-mandates/` is the same scheme applied to `.claude/skills/*/SKILL.md` (**ADR-0041**), closing the
+follow-up ADR-0036 "Consequences" named. The pattern is deliberately identical — loader stub with
+frontmatter only, mandate file holding the content, hard stop if the mandate cannot be read — so if you
+know one directory you know the other. Skill content is edited in `skill-mandates/<name>.md`; see
+`skill-mandates/README.md`.
