@@ -92,8 +92,11 @@ number** (`sims/00-INDEX.md`, taken from `origin/main`, never from a stale branc
 
 ## Night 22 — 2027-01-01 (lanes chosen by STALENESS: **V2** mandatory, **V3** drawn at random)
 
-> ⚠ **WRITTEN INCREMENTALLY. If this section stops at a `<!-- N22-PENDING -->` marker, the night was wrapped
-> up before that part landed — read the lane summaries directly:**
+> ✅ **COMPLETE — written incrementally, section by section, and NO `<!-- N22-PENDING -->` marker remains.
+> Both lanes landed in full, including V3's four late arrivals (§4.9).** ⚠ **The incremental discipline was
+> the reason it survived: had the wrap-up signal arrived at any point, everything written up to that point
+> was already committed.** **If a FUTURE night's section stops at such a marker, the night was wrapped up
+> before that part landed — read the lane summaries directly:**
 > `simulation-output/v2-compiler-protection/v2-night22-summary.md` and
 > `simulation-output/v3-hot-patching/v3-night22-summary.md`, plus
 > `simulation-output/evidence-refresh-2027-01-01-night22.md` (the scan triage, which landed first and is
@@ -567,6 +570,17 @@ mechanism that item named.**
   rewritten. No bar was re-cut.** ⭐ **And `K-58-B1`, the criterion that carried the night's result, was
   well-specified** — magnitude T1 = 0.50 **and** a named confounder (the estimator change, via the LOO
   triple). **That contrast is the clearest in-run demonstration ADR-0040 has.**
+- ⚠⚠ **A provenance note the lane recorded almost in passing, and it touches the project's most-cited
+  mover: THE PUBLISHED CIC `SLFN11` MEDIAN IS `TE441T`'S OWN VALUE (0.2750); without that line it is
+  0.4658.** **`SLFN11`-maintenance is Sim 10's single biggest mover (+1.145) and sits in the pursue-set in
+  100% of samples**, so a figure behind it being **one contested line's own number** is a standing
+  qualifier, not a footnote. ⚠ **It RETRACTS nothing — a 3-line median is still a 3-line median and
+  `K-58-B1` did not fire on `SLFN11` — but any future `SLFN11` claim on this branch must state which value
+  it uses and why.** **Ranked at `X-50`.**
+- ⭐ **And the cohort arithmetic was verified from the files rather than inherited**: `ACH-000772` = patient
+  `PT-nDp3Xt`, while `ACH-002795` and `ACH-002796` are **both** `PT-5JIQX7` — **confirming in this run that
+  `TE441T` is the branch's entire second patient** (ADR-0033), instead of carrying that fact from a prior
+  night.
 
 #### 4.2 Sim 61 — the arrest confound, and TWO self-disconfirmations against this lane's own prior work
 
