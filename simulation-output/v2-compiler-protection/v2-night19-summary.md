@@ -684,7 +684,7 @@ RELAY TO MRNA LANE: Routy 2018 (PMID 29097494) now carries an erratum (PMID 4298
 - **A defect under `.claude/`.** The `sarcoma-pre-output-check` skill, part A item 6, still attributes
   the melanoma result to Sayin 2014. Proposed for `handoff/pending-claude-dir-*/`; **not written.**
   ✅ **Written 2027-01-01 into `skill-mandates/sarcoma-pre-output-check.md` instead (ADR-0041 moved skill
-  content out of `.claude/`); the staging directories were deleted 2027-01-02.**
+  content out of `.claude/`); the staging directories were deleted the same afternoon.**
 - **Registry.** NCT05252416 and NCT01798485 read from the ClinicalTrials.gov API v2 by me today. No
   eligibility search was run; no investigator was contacted.
 - **Cell-line labels.** Three RRIDs read from Cellosaurus today; `TE441T` disagrees with DepMap and is

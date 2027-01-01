@@ -258,7 +258,7 @@ either is correct.
 
 Itemised, with the line quoted and what was done instead. `.claude/` was off limits tonight, so the
 corrected content was supplied in the dispatch and in `handoff/pending-claude-dir-n16/v3-lead.md` — **a
-corrected definition that exists and has never been applied.** *(Path note, 2027-01-02: it was applied on
+corrected definition that exists and has never been applied.** *(Path note, 2027-01-01: it was applied on
 2026-12-29 under ADR-0036 and that directory deleted; the definition is now `agent-mandates/v3-lead.md`.)*
 
 | # | Quoted from the live definition / loaded skill | What this lane did instead |

@@ -12,7 +12,7 @@ v3-lead", 2026-12-26) failed on the same obstacle.
 > Infrastructure only. Nothing in this ADR is a scientific claim, a treatment, testing, dietary or dosing
 > recommendation, and nothing in it is about any individual (`SCOPE.md`).
 
-> ✅ **Amendment, 2027-01-02 (owner instruction) — the staging directories this ADR names are GONE.**
+> ✅ **Amendment, 2027-01-01 (owner instruction) — the staging directories this ADR names are GONE.**
 > `handoff/pending-claude-dir-stubs/`, where §3 stages the stubs once and §4 parks the four skill files,
 > was **deleted** after its six agent stubs were verified byte-identical to the installed
 > `.claude/agents/*.md` and its four skill files were verified carried into `skill-mandates/`. `-n20/` and

@@ -184,7 +184,7 @@ automation.** Use `gh`.
   with a README naming every destination path and a ready-to-paste `cp` list. **The one that exists is
   `handoff/pending-claude-dir-stubs-skills/`** (skill frontmatter); an **agent** frontmatter change needs a
   newly created directory, because the six superseded ones — `-n20/`, `-n22/` and `-stubs/` — were
-  **deleted on 2027-01-02** once every correction they held was verified live in `skill-mandates/` and
+  **deleted on 2027-01-01** once every correction they held was verified live in `skill-mandates/` and
   `agent-mandates/`, and the five before them went with ADR-0036. Root `CLAUDE.md` is outside `.claude/`
   and is edited normally.
 - **Tier every new directory or top-level file before it lands on `main`:** **1** clinician-facing

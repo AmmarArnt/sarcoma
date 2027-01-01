@@ -1,9 +1,9 @@
 # `pending-claude-dir-stubs-skills/` — the one-time copy that ends skill staging forever
 
-> ## ✅ STATUS, 2027-01-02 — the `cp` HAS BEEN RUN; this directory is KEPT, but only as a destination
+> ## ✅ STATUS, 2027-01-01 — the `cp` HAS BEEN RUN; this directory is KEPT, but only as a destination
 >
 > The eight stubs below were installed in `.claude/skills/` by **PR #79 (`81f46a2`)** and re-verified
-> byte-identical on 2027-01-02 (`diff -ru .claude/skills handoff/pending-claude-dir-stubs-skills/skills`
+> byte-identical the same afternoon (`diff -ru .claude/skills handoff/pending-claude-dir-stubs-skills/skills`
 > → no differences). **Nothing in the "The copy" section below needs running again.**
 >
 > **This directory is kept deliberately**, as the "After applying" section says: it remains the destination
@@ -11,7 +11,7 @@
 > the file Claude Code reads to register the skill at all. **Content changes never stage again** — edit
 > `skill-mandates/<name>.md` directly.
 >
-> **`handoff/pending-claude-dir-n20/`, `-n22/` and `-stubs/` were DELETED on 2027-01-02**, on the owner's
+> **`handoff/pending-claude-dir-n20/`, `-n22/` and `-stubs/` were DELETED on 2027-01-01**, on the owner's
 > instruction, after each file in them was diffed against its live mandate and every staged correction was
 > confirmed carried forward. **It is the only staging directory that still exists.**
 
@@ -100,7 +100,7 @@ Then invoke any skill once (`/sarcoma-contract` is the cheapest) and confirm the
 corrections are already carried forward into `skill-mandates/`, which is now the authoritative copy. The PR
 body states the recommendation on when to remove them.
 
-✅ **Done 2027-01-02, on the owner's instruction.** All three are deleted. The carried-forward claim was
+✅ **Done 2027-01-01, on the owner's instruction.** All three are deleted. The carried-forward claim was
 verified first, file by file, before anything was removed:
 
 - **`-n20/`** — its three staged skill files are byte-identical to `skill-mandates/sarcoma-contract.md`,
