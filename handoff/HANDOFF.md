@@ -508,7 +508,274 @@ its summary is left exactly as written.**
 - ⭐ **And it generalises Sim 57 beyond MSigDB:** if the confound is regulatory, **curation buys NO immunity
   at all** — not by GO verification, and **not by hand-picking, which is harder to audit rather than safer.**
 
-<!-- N22-PENDING: V3 lane section (§4) -->
+### 4. LANE 2 — V3 Hot-Patching (drawn at random from the V1/V3 tie). Sims 58 + 61, on `claude-opus-5`
+
+**Model discipline clean.** The lane ran on `claude-opus-5`, named explicitly at spawn, and **its own
+system prompt names `claude-opus-5` and only that — no discrepancy**, unlike night 20's V1. **All four
+specialists and both mechanical helpers were spawned with `model: sonnet` passed explicitly** (ADR-0023);
+**`model` was never omitted on a mechanical helper.**
+
+⚠ **Three of four specialists landed: PROTAC/ASO, Synthetic Lethality, Differentiation Therapy. Still out
+at the time this was written: Epigenetic Therapy, and the Era-B citation-spine audit** — a `model: sonnet`
+helper checking V3's PMIDs live against NCBI, **the audit V3 has never had** while V1, V4 and V2 have had
+**41 defects found between them**. **The lane's summary is complete and safe without them**: only §6.2/§10
+is marked PENDING, with an explicit notice that if the marker is still there, that specialist's own file
+under `v3-hot-patching/v22/` is the primary record. **Nothing is lost.**
+
+#### 4.1 Sim 58 — ⭐⭐ the first full reproduction of V3's CIC-branch figure inventory
+
+**Question: does V3's published DepMap CIC-branch inventory depend on DepMap's contested `CIC_DUX4` label
+for `TE441T` / `ACH-000772`** — which Cellosaurus (NCIt C3359) and Cell Model Passports both call
+Rhabdomyosarcoma — **and since `TE441T` is the branch's ENTIRE SECOND PATIENT, what does "3 lines, 2
+patients" cost if the label is wrong?**
+
+**Nothing was fetched.** Both inputs were already on disk and **both sha256 were recomputed from the bytes
+and matched against Sim 14's own MANIFEST** — which exercises night 20 §8 item 10's candidate-ADR habit
+(verify a re-used object against the repository's own published checksum) **for the second time and by the
+mechanism that item named.**
+
+- ✅ **`K-58-A0` PASSES: 82 of 82 published V3 CIC-branch / Ewing-comparator medians reproduce EXACTLY** —
+  not within ±0.01 but to full printed precision, including Sim 14's 16-significant-figure values; **91/91
+  genes resolved, none absent.** Plus an **unplanned second check**: Sim 49's `B_depmap` arm, a different
+  script on a different night, agrees on CIC median, Ewing median **and** delta to 4 dp on 16/16
+  overlapping genes. ⚠ **This is reproduction of ARITHMETIC, not of interpretation** — and the lane itself
+  proposes it as crediting **no** night, because *"reproducing your own arithmetic is hygiene, not
+  evidence."*
+- ⭐⭐ **`K-58-B1` FIRES on 1 of 91 genes** — `DHRS3`, Δ **+2.6974 → +1.3627**. Eight genes move past
+  T1 = 0.50 log2 at all, **but only one attributably**: `ALDH1A3` moves 0.65, yet **either other line moves
+  it MORE** (+1.87, +2.52). ⭐ **An existence bar would have misreported that as eight.** The gene was
+  scored against a **leave-one-out triple over all three lines**, because an n=3→n=2 median change is a
+  **different estimator** and guarantees some movement on its own.
+- ⭐⭐ **The headline that looks like reassurance is an ESTIMATOR FACT and the lane refuses to report it as
+  reassurance.** `TE441T` moves the figures **LESS** than either other line (median \|LOO\| **0.1196** vs
+  **0.2196**; largest of the three in only **22/91 = 0.2418**, below the 1/3 null) — **because it is the
+  extreme value in 85.7% of genes and a 3-median ignores extremes.** ⚠⚠ **A 3-line median of which one line
+  may be a different disease is a weak estimator whatever its label sensitivity.**
+- **`K-58-C1` FIRES (0.8571)** and `TE441T` is **systematically the HIGH line** (63/91 = 0.6923; **9/11
+  cell-cycle genes, 6/6 VDR-axis**). **Leading explanation: proliferation rate, not disease label.**
+  **Label-error confidence stays 0.35, unchanged by anything tonight; the line is NOT dropped and nothing
+  is retracted.**
+- ⭐⭐ **`K-40-B2` / `CONFLICT-2` SURVIVE the drop**: all five core retinoid receptors stay above the floor
+  without `TE441T`, and **`RARB` — the weakest of the five, the one holding `K-40-B2` at 4 of 5 — RISES**
+  (0.1635 → 0.3257). **Night 15 failed to retire the concern on absence-of-target grounds; night 22
+  establishes it cannot be retired on label-error grounds either.**
+- ⚠⚠ **`K-58-D1` fires as pre-registered with TWO of its own clauses recorded as mis-specified**: clause
+  (a) was a **sign test with no magnitude floor** — a bare existence bar, **5 flips as written, 0 once a
+  0.50 floor is applied**, all five with deltas under 0.24; clause (b) used an **incoherent majority
+  denominator** (`≥2 of 3` against `≥1 of 2` — a two-thirds majority against a one-half share), **13 as
+  written, 4 coherently**. The pair is also **COMPOUND**, which ADR-0040 forbids. **Recorded, not
+  rewritten. No bar was re-cut.** ⭐ **And `K-58-B1`, the criterion that carried the night's result, was
+  well-specified** — magnitude T1 = 0.50 **and** a named confounder (the estimator change, via the LOO
+  triple). **That contrast is the clearest in-run demonstration ADR-0040 has.**
+
+#### 4.2 Sim 61 — the arrest confound, and TWO self-disconfirmations against this lane's own prior work
+
+**Created by the lane's Synthetic Lethality specialist; number PROVISIONAL, and Sim 60 is an UNINTENDED
+gap** (§2b / `sims/00-INDEX.md`). It answers night 20 §8 priority 2.
+
+- ⚠⚠ **The *WEE1* rise does NOT replicate by a second route.** In `GSE248116`'s **p300-degrader** arm the
+  fusion programme falls but ***WEE1* FALLS TOO** (−0.19, −0.44). The rise has replicated **only by
+  knockdown** — and the lane ran this as a **falsification attempt against its own register row.**
+- ⚠⚠ **The p21 framing fails contrast-by-contrast.** In `CDS1_KDQ`, **p21 FALLS (−0.056) while *WEE1*
+  rises +0.894**, and the p21-high doxorubicin arm also *lowers* *WEE1*. *"The rise travels with a p21
+  rise"* is true of the **4-of-4 panel margin** and **not** of the contrasts. **That is the claim I relayed
+  to V2 without its spread (§5.2). V3 asks that both attributions stand, and they do: the original
+  aggregate-without-spread is mine, and V3 states that it propagated it further, sending V2 a flat
+  "travels with a p21 rise" before Sim 61 had run.** ⭐ **Recording it twice, from both ends, is the right
+  outcome — neither agent is using the other as cover.**
+- **Arrest attribution collapses**: RB/E2F- or p53-type arrest **≤ 0.10**, any arrest including unexamined
+  types **≤ 0.25**, fusion directly represses *WEE1* 0.30. **Direction 0.80 and dependence 0.15 are
+  unchanged** — the demotion is on the *attribution*, not on the observation.
+- ⭐ **SIGN separable, MAGNITUDE not.** Unrelated-route arrest **lowers** *WEE1* in **7/7** arms (−1.20 to
+  −3.19 log2); knockdown **raises** it in **5/5** (+0.76 to +1.04).
+- ⚠⚠ **`K-61-W1` = INDETERMINATE, and its pre-declared negative control FAILED on `ETV4`** — the arrest
+  arms predict **57%** of `ETV4`'s fall against a **25%** bar. **The canonical fusion read-out is itself
+  partly arrest-coupled.** **The bar was NOT re-cut** (a fifth consecutive night). Per-arm slopes differ 3×.
+- ⭐ **Sim 61 convicted its OWN estimator on V2's Sim 57, unprompted**: its E2F-module subtraction **scales
+  by an E2F-module readout**, so it is *"a transcript-level E2F adjustment in disguise"* — and *WEE1* is
+  itself an E2F target. **That is the return leg of the guild (§6), and it is the night's sharpest
+  methodological result.**
+- ⚠ **NO adequate arrest arm exists in CIC-branch cells.** The only candidate, `GSE291596` (tagtociclib),
+  moved the module **+0.019 / +0.095** — **it did not arrest**, repeating `K-54-D1` on a different module.
+  Named next sources: **LINCS L1000 `sig_info`/`cell_info` (`GSE92742`)**, then `GSE165729`, then the
+  `GSE248040` bigWigs at the *WEE1* locus. **Seen but NOT opened: `GSE165729`, `GSE220114`, `GSE302748`.**
+- ⭐⭐ **Two items owned by NO vector are now answered, and one kills a transfer.** ***`CCNE1` absolute COPY
+  NUMBER = 2 in all three CIC-labelled lines***, line by line, **identical with or without `TE441T`**, and
+  **0 of 40 Ewing lines reaches the 99th-percentile amplification bar of 12.6**. **PMID 40169546's
+  PKMYT1–CCNE1 logic rests on AMPLIFICATION, so it does NOT transfer by its stated mechanism** — the
+  branch elevation is **regulatory**. This answers night 21 §9 item 12's *"`CCNE1` copy number, never
+  searched at all."* **A negative result and a design constraint, which is the class this project values.**
+  And **`CDKN2A` transcript detected in 14/14 CIC-DUX4 biopsies (median 5.00)** — ⚠⚠ **but against the
+  array's own 10th PERCENTILE, an imported convention and NOT a calibrated detection limit, which is
+  exactly what the carried question asked for; and detection is not p16 function.** **Partly closed at
+  best.**
+- ⚠ **Sim 61's own ADR-0040 shortfalls, recorded not rewritten:** `G1` is **COMPOUND**; `G0a`/`G0b` name a
+  magnitude but **no confounder and no pre-committed non-firing verdict**; and **`G0b`'s failure silently
+  excluded MCF7, the doxorubicin arm and the copanlisib arm.**
+
+#### 4.3 ⭐⭐ Differentiation — a standing V3 framing CORRECTED, and the only in-vivo ifosfamide datum in the lane
+
+**Two material corrections to framing that `protocol-v5.md` §4, this lane's mandate and several nights of
+V3 text all carry.**
+
+1. ⭐⭐ **`CONFLICT-2` HAS a published pharmacological test — it was never only an inference.**
+   **PMID 38137472** (*Biomedicines* 2023, **full text read this session**): SH-SY5Y, **1 µM retinoic acid
+   ± 15 µM C646** (a p300 HAT-domain inhibitor); **C646 lowered H3ac/H3K14ac and "almost blocked"
+   RA-induced neurite differentiation and the Tuj1/MAP2 rise.** `P-b` moves **0.55 → 0.62**, now **scoped
+   to a differentiation readout** rather than stated flatly. ⚠ Counter-data reported rather than
+   suppressed: **PMID 39267787** (ATRA + A-485 **cooperative** in liver cancer — but the readout is
+   repression of `TRIM71` and the retinoid acts as a **repressor** at that locus, so a different question,
+   not a contradiction) and **PMID 27001426** (C646 no effect on RAR-agonist-induced Scx localisation —
+   also not a differentiation test).
+   ⭐⭐ **WHY FOUR NIGHTS OF SEARCHING MISSED IT, and the lesson generalises: PMID 38137472's ABSTRACT says
+   "specific inhibition of HATs" and NEVER NAMES C646.** An abstract-level search **structurally cannot**
+   find it. ⚠⚠ **So night 20's "no pharmacological test found" was a TRUE statement about an abstract-level
+   search and a FALSE impression about the world** — the ADR-0026 distinction, in its sharpest worked
+   instance yet, and the reason that ADR is phrased as a claim about the *search*.
+2. ⚠⚠ **"p300/CBP is an OBLIGATE coactivator for RAR/RXR" is RETIRED as overstated.** The genetic tests
+   show the dependence is **paralog- and context-specific**, which "obligate" asserts it is not: **p300 but
+   NOT CBP** in F9 cells (PMIDs 9607768, 10475063); **CBP for `Stra8`, with p300 knockdown ENHANCING it**
+   (PMID 23785470); **PCAF for ATRA granulocytic differentiation** (PMID 28053092). **Replacement wording:
+   RAR/RXR output is p300/CBP-DEPENDENT AT MOST TARGETS, with the responsible paralog context-specific
+   and, in this tumour, UNKNOWN.** ⚠ **Corrected FORWARD, never in place**; `protocol-v5.md` is the current
+   catalog and promotion is user-gated either way. ⭐ **It opens a design while closing the easy version:**
+   a **paralog-sparing** p300/CBP agent could in principle lower fusion-driven output while preserving
+   RA-target output — **`P-f`, new tonight, at 0.20**, `Theoretical` / **F5 Concept-only**, because **no
+   paralog-selective agent exists and there is no bromodomain-mode × retinoid test at all.**
+
+⭐ **A cross-connection to this lane's own data that nobody engineered.** PMID 38137472 also shows
+**RIP140/`NRIP1` overexpression LOWERS RA-target expression** — and **Sim 40 found `NRIP1` at +5.3689 on
+the CIC branch**, re-verified tonight and **label-robust** (+5.3689 → +5.2986). **So the branch this
+phenotype may sit on carries a >5-log₂ elevation of a corepressor that the one confirming paper shows
+suppresses retinoid output — a second reason a retinoid route may underperform on D1, mechanistically
+SEPARATE from `CONFLICT-2`, which is about the coactivator.** `Mechanistic`, **0.45** that it transfers
+(one paper, neuroblastoma, overexpression not endogenous level). ⚠ **`NRIP1`'s FUNCTION on this branch is
+`UNEXAMINED`.**
+
+⭐⭐ **The out-of-cycle risk was EXAMINED, not assumed — and there is an in-vivo IFOSFAMIDE datum.** The
+risk: alkylator killing needs S-phase fork collision and Fanconi interstrand-crosslink repair, so an agent
+driving cells out of cycle could **protect** them. For protection: PMIDs **31455775**, **17256134**,
+**24416428**. Against: PMID **39518006** and ⭐⭐ **PMID 41463266 — the ONLY in-vivo ifosfamide datum
+anywhere in this lane: romidepsin + IE gave SMALLER tumours than IE alone**, i.e. **chemo-SENSITISATION on
+the exact alkylator axis this phenotype is defined by.** ⚠ **Bounds before anyone runs with it:
+`Preclinical-Animal`, romidepsin is a class-I HDAC inhibitor and not a differentiation agent per se, the
+model is not stated as CIC-branch, and it is ONE study. It does NOT license a combination claim and it is
+not a sequencing statement for anybody.** ⭐ **And the useful shape the specialist proposes at 0.40: the
+SIGN of an exit agent's effect on alkylator killing tracks the arrested cell's DNA-REPAIR AND CHECKPOINT
+CAPACITY, not the DEPTH of arrest — which turns "does arrest protect?" from a yes/no into a measurable,
+testable property.**
+
+#### 4.4 PROTAC / ASO — the routed paper is weightless, and two specialists converged without talking
+
+⚠⚠ **PMID 43260318 has NO INHIBITOR-ALONE ARM** (Control / CCl₄ / CCl₄+6k only), so **normal-tissue
+tolerability was never measured**; the "EWSR1 inhibitor" is a **vendor catalogue compound** (MedChemExpress
+HY-154979) with an **unverified target** and uncharacterised selectivity; EWSR1 is **raised** in fibrotic
+liver, so an induced level is what was lowered. **Male C57BL/6, 6–8 wk, n = 6/group, CCl₄ i.p. 6 wk, 6k
+10 mg/kg/day ORAL GAVAGE** — species and route stated because **stripping them is a documented defect class
+here** (V2's ten instances). **0.85 that the paper moves the tolerability question by < 0.02.** ⭐ **The
+Differentiation specialist reached the same verdict independently in its own §9.8 — two specialists, same
+conclusion, no contact.**
+
+**The concern is carried instead by mouse and human genetics**: PMIDs **17415412** (pre-B block, meiotic
+failure, **radiation hypersensitivity**), **21030557** (HSC senescence), **25918410** (mitochondrial loss
+via PGC-1α), **34100066** (male sterility), plus **gnomAD LOEUF 0.238 `EWSR1` / 0.127 `FUS` / 0.475
+`TAF15`** — ⚠ **`[VERIFY]`, release NOT pinned.** Counter-weights carried honestly: **PMID 35921433**
+(B-cell-specific deletion benign at baseline) and **PMIDs 35075293 / 40414239** (ION363 lowered wild-type
+FUS in human CNS, tolerable short-term — ⚠ **intrathecal, n = 12, fatal disease, no haematology or
+fertility read-out**). ⚠ **This is a claim about a MACHINERY CLASS, not about this tumour's driver: there
+is no confirmed EWSR1 fusion here and none has been reported. FET dependence is `UNEXAMINED` for D4 and
+`UNSUPPORTED` by one named query for D1.**
+
+**Both preprints yield no concrete handle, said plainly.** `PPR1405907` (FUS RRM/RGG2 × U1 snRNA,
+enhanced-sampling MD) targets **a region FET fusions do not retain**; `PPR1406001`'s **EGCG docking hit is
+a FREQUENT-HITTER-class result supporting no EGCG claim** and was **kept out of the dietary track** — again
+the same call, independently, from two specialists. Both `Theoretical`/`Mechanistic`, both flagged **NOT
+PEER REVIEWED**, and the fusion-retention inferences are flagged as the specialists' own,
+**`[no direct citation]`**.
+
+#### 4.5 The alkylator axis — ⚠ NO V3 candidate earned `UNTOUCHED`, and the hazard is the headline
+
+| Candidate | Call | |
+|---|---|---|
+| **CDK4/6 inhibition** | ⚠⚠ **BLUNT — HAZARD, 0.30. The hazard IS the headline** | Substrate loss is now **MEASURED** (E2F module **−0.80 to −1.65 log2** in 3 Ewing lines), 0.95 that the module falls. ⚠ The link from module fall to alkylator kill is **still inference**, and the documented blunting precedents are **anthracycline/taxane in TNBC, not alkylators** |
+| **Retinoid / rexinoid** | ⚠ **HAZARD: BLUNT 0.30 / PROTECT 0.20 / no net effect 0.50** | **Reported as a hazard despite the modal outcome being "no net effect"** — a blunting lead is reported on its hazard, not on its mode |
+| **p300/CBP inhibitor** | ⚠ **HAZARD, competing signs: 0.30 / 0.40 / 0.30** | ⭐ **Its own endpoint is arrest/senescence, so the concern attaches to the AGENT, not to the retinoid combination** |
+| **Class-I HDAC inhibition** | **PROTECT (SENSITISE sub-case): 0.15 / 0.45 / 0.40** | The call **PMID 41463266 moved**. On **Ewing P1** evidence, `fusion-confirmed only`; ⚠ **the CIC branch is `UNEXAMINED`** |
+| ***WEE1* inhibition** | **PROTECT by construction**, net **`UNEXAMINED`**, P(BLUNT) ≤ 0.08 | ⚠ Acts on the **bulk**, not the reservoir |
+| **LSD1i · BAF · BETi + retinoid · fusion disruptors · vitamin D** | ⚠ **`UNEXAMINED`** | **A coverage state — kept strictly separate from `UNSUPPORTED`** |
+
+#### 4.6 Live registry and regulatory checks by this lane
+
+**`NCT06820957` TERMINATED, `whyStopped` "Drug supply issues", last update 2026-10-05 — confirming my date
+correction INDEPENDENTLY**, which is how a perishable correction should be confirmed. **Tazemetostat's
+withdrawal verified against the FEDERAL REGISTER API itself** (doc 2026-12367, 91 FR 37120–37121, published
+2026-06-22, verbatim *"Approval is withdrawn as of June 22, 2026"*) — ⚠ **openFDA deliberately NOT used,
+because it lags.** **`NCT06403436` (TT125-802) re-verified: COMPLETED, n = 45 actual.** Thirteen further
+NCTs re-read without change. New to this lane: **`NCT04768972`** (ION363 phase 3, FUS-ALS),
+**`NCT07862959`** (ION363 expanded access, AVAILABLE — ⚠ registry fact only), and **`NCT07695311`**, titled
+"EWSR1 immunotherapy" but **an mRNA fusion-peptide vaccine requiring a confirmed breakpoint — it does NOT
+target wild-type EWSR1** and is `fusion-confirmed only`.
+
+⚠⚠ **What the differentiation-track registry reads have in common, and it is a coverage gap rather than a
+null: ATRA trials in sarcoma exist but are in RMS (`NCT07355855`) or LMS (`NCT06528769`); the recruiting
+inobrodib trial (`NCT04068597`) is HAEMATOLOGY ONLY; and `NCT04308330` is the only recruiting study here
+that includes this tumour's family at all — and it is an HDACi, not a differentiation agent.** **The
+p300/CBP feasibility band STAYS F3, with its reason changed from "results pending" to "36 dose/schedule
+arms and enrols no sarcoma."**
+
+#### 4.7 ⚠ Grounding is recorded as WEAK tonight, not as clean
+
+`scripts/openmed_ner.py --team v3-lead` on Sim 58's 62-entity list: **exit 0, 131 rows, no score invented.**
+⚠⚠ **But a weakness was found independently by two agents: a newline- or space-separated entity list
+produces MERGED SPANS and mis-typings** — `NCCCDS1X1C1` yields a spurious `X1C1` → `Gene_or_gene_product`
+0.518, `NCCCDS1X3C1` a `3C1` 0.422, `ETV5` is typed `Organism` at 0.392, and *tagtociclib* comes back
+`GENE/PROTEIN` at 0.719. **Recorded as weak rather than as clean** — stated because the merged spans make
+it tempting to read the scores as validation, **and grounding is neither fact-checking nor tiering.**
+⚠ **`scripts/research_models.py` was NOT RUN by this lane either — a FOURTH consecutive night across the
+project. Load-bearing abstracts were read directly from NCBI instead, which is the better source, but the
+tool's non-use is now a standing pattern that deserves a decision rather than another note.**
+
+#### 4.8 What this lane could NOT establish — and three things it names as NOT done
+
+**Could not establish:** which `TE441T` label is right (**0.35 unchanged**; ATCC/DSMZ unqueried by the lane
+— I tried and failed, §11); **whether Sim 28's `TE441T`-ONLY GDSC2 figures should be retracted, relabelled
+or left** — ⚠⚠ **wholly label-contingent by construction, no sensitivity pass can rescue them because
+"without" is the empty set, and this needs a DECISION rather than a computation**; **`RB1` status, for a
+THIRD night from a third direction, still owned by NOBODY**; the confound's **magnitude**; **p16
+FUNCTION**; **protein-level anything** — *"every number in this summary is transcript, chromatin or copy
+number"*; **EMA status for tazemetostat** (surface returned an error page, so *"no EU marketing
+authorisation has ever existed"* is carried `[VERIFY]`); the **gnomAD release pin**; **V1's and V4's
+CIC-branch passes**, which are `UNEXAMINED` and **not infeasible** — ⭐⭐ **V4's needs NO RECOMPUTE AT ALL,
+because `sim43_per_gene.csv` already carries a literal `cic_values` column and `sim46_per_gene.csv` a
+`line_cic_values` column, both committed: it is arithmetic on a CSV, not a simulation** — *"ownership, not
+difficulty, is why they are open"*; and **whether a cleaner dietary read exists at all** — the dietary
+track is **empty tonight**, which is a statement about what four specialists advanced and **`UNEXAMINED`,
+not `UNSUPPORTED`.**
+
+⭐ **And an honesty item worth copying: the lane states that the every-PMID-verified-live standard is met
+by its specialists for the PMIDs they introduced, but NOT by its summary as a whole**, because it
+reproduced PMIDs from its own earlier nights. **It says so rather than implying otherwise** — which is
+exactly what the still-running citation-spine audit is for.
+
+**Named as NOT done:** `RB1` (budget went to priorities 1 and 2; *"I did not record an expectation as an
+examination"*); **`findings-ranking.md`'s MCL1 feasibility cell still needs a human** — unmet from nights
+17, 18, 19, 20 **and 21**, and **night 22 did not invent a band either**; and **`IB120` against ATCC and
+DSMZ**, where the instruction stands: say ***"not in these three resources"***, never *"not a real line"*.
+
+#### 4.9 The lane's own verdict
+
+**Nine proposed register rows, SIX of them proposing credit for NO night and FOUR of those against the
+lane's own interest** (`L-V3-TE441T-SENSITIVITY`, `L-V3-CICBRANCH-REPRODUCED`, `L-D1-RETINOID-ANTAGONISM`,
+`L-V3-CDKN2A-PERTUMOUR`). Eleven ranking rows, **alkylator axis on every one**, **the two methodology rows
+placed LAST by the lane itself** (ADR-0009). **Four forward hypotheses** (`[FH-N22.1]`–`[FH-N22.4]`).
+**`BREAKTHROUGH CANDIDATES: none`** — and the reasons cut against its own work: the strongest result is
+**provenance**, the one clean new biological finding is a **negative result**, the reassuring headline is an
+**estimator fact**, **two results disconfirm its own prior work**, it **moved its own taxonomy 0.70 → 0.35**
+on an inconvenient result from the other lane, the **V3 → V4 bridge got WORSE** (Sim 55's
+`CD274`-over-`HLA-B` means the bridge's *warning* half is better evidenced than its *premise*),
+`CONFLICT-2` **survives** so V3's two most-developed sub-tracks **still antagonise each other on live
+targets**, and **the lane mis-specified pre-registered criteria on the third consecutive night.**
+Its closing line: ***"Nothing here should reach the owner."***
 
 ### 5. ⚠⚠ SIX DEFECTS OF THIS ORCHESTRATOR'S OWN, recorded not hidden (ADR-0025 §1)
 
