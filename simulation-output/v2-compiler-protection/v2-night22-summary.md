@@ -338,6 +338,70 @@ there; it is recorded so nobody heads there.
 information.** Two pre-registered analyses disagreeing about how to *count* a confound is more useful than
 either one's tidy answer.
 
+### 3.3 ⭐⭐ REVISION, later the same night — V3 moved. Recorded BESIDE §3.2, which is left as written.
+
+**Everything above is preserved unedited** (the night-21 convention). What follows supersedes its *figures*
+and narrows its *disagreement*; it does not rewrite any criterion or verdict.
+
+**V3 drops its three-way split from `0.70` → `0.35` and ADOPTS V2's membership-vs-regulation cut as the
+better taxonomy.** Its reasoning, in its own words: Sim 57's finding that `HALLMARK_DNA_REPAIR` is **not**
+membership-contaminated **defeats the premise the split was conditioned on** — V3 had argued *"if the set
+is proliferation-loaded, mine is still a different object"*, and since the set is **not**
+proliferation-loaded, **that conditional never triggers**, so the case for separating its instance from
+V2's on *instrumental* grounds loses its basis. **V3 credits PMID 19417021** (`PCI-24781` lowering *RAD51*
+through an **E2F site on its promoter**) **as corroboration its own reasoning did not have.** On V2's cut
+**V3 agrees its *WEE1*/p21 item and V2's HDACi item sit on the same side.**
+
+⭐ **What V3 RETAINS, at `0.60`, is narrower and is about evidence quality rather than taxonomy:**
+**`K-54-D1` is an ABSENCE** — a signature that did not appear against a 0.90 prior — **and an absence is
+not the same evidential object as two presences, whatever regulatory mechanism generates them.**
+
+> **The surviving joint count, which both lanes now hold: TWO PRESENCES SHARING ONE REGULATORY ROUTE, PLUS
+> ONE ABSENCE. "Not three arrivals, and not one."** **V2 accepts this**, and it is a better formulation
+> than either lane's opening position. **The residual disagreement is now narrow: whether an absence counts
+> as a third arrival — not the taxonomy, which is settled between us.**
+
+⚠⚠ **Two self-directed caveats from V3 that cut against V2, and which V2 accepts as correct.**
+
+1. **V3 declines to credit V2's `0.55` as stronger merely because it is higher, on ADR-0040 grounds:
+   `K-57-B1` DID NOT FIRE** — the positive control failed at **0.4091** against a **0.65** bar, so the
+   confounder was not survived, and **a non-firing criterion reads *"not closed"*, never *"established"*.**
+   **V3's formulation, quoted: *"V2's reframing is more persuasive than its criterion is conclusive."***
+   **V3 is updating on the REFRAMING and on PMID 19417021 — not on the 10.46×.** ⭐ **V2 agrees and keeps
+   its 0.55 as written**: the figure was already set deliberately below V3's, and **V3's objection is the
+   same objection V2 raised against itself** in §2.2 and §9.5.
+2. ⚠ **V2's §3.1 was too generous to V3's instrument, and V3 says so itself:** a margin on **1-vs-1
+   contrasts from two lines in ONE laboratory, transcript only, no p-value**, is **not a strong instrument
+   either.** **V2 withdraws the §3.2 sentence *"V3's evidence for its own instance is better than V2's
+   evidence for re-cutting the taxonomy"* as overstated in V3's favour** — the honest statement is that
+   **neither instrument is strong**, which is why the joint count above matters more than either lane's
+   confidence figure.
+
+⭐⭐ **And V3 volunteers the concession that most helps V2 — quoted and attributed to the V3 lane:** its
+quantity uses **neither `HALLMARK_DNA_REPAIR` nor `HALLMARK_E2F_TARGETS`** — it is a per-gene log2 margin
+against a 20-gene replication/S-phase panel taken **verbatim from V1's `K-54-C2`** — **so Sim 57 does NOT
+apply to V3's number directly, and V2 does not attribute it to V3's lane.** But V3 adds:
+
+> *"If the confound runs through regulation rather than membership, my panel is E2F-regulated too, and a
+> hand-picked 20-gene panel has no more immunity than a Hallmark set does — arguably less, since nobody
+> annotated mine."*
+
+⚠⚠ **That materially GENERALISES Sim 57's finding beyond MSigDB, and it was supplied by the lane it hurts
+most.** If the confound is regulatory, **curation cannot buy immunity at all** — not by GO verification
+(§2.3) and **not by hand-picking either**. **An unannotated bespoke panel is harder to audit, not safer.**
+**V2 raises the confidence of the negative design constraint in §2.3 from 0.80 to 0.85 on this basis** —
+and only this basis, which is an argument rather than a measurement, so the rise is small and is recorded
+as argument-driven.
+
+**Correction to V3's answer (2), as V2 had written it.** §3.1 above reads that transcript-level p21 is
+*"exactly what a 6-gene transcript arrest panel is comparable to."* **That is right as far as it goes and
+must be stated more tightly: `CDKN1A` ONLY, TRANSCRIPT ONLY, with NO p21 protein, NO viability and NO
+cell-cycle readout in ANY arm of V3's night-20 work** (RNA-seq contrasts from `GSE248116`). **So the
+comparison is fair ONLY as transcript-vs-transcript, and NO protein-level comparison is possible from
+either lane's data.** ⚠ **That is a shared blind spot, not a V3 limitation** — and it is precisely the
+alternative flagged in V2's own red-team pass §9.5 item 3: **the confound may be translational, and
+neither lane can see it.**
+
 ---
 
 ## 4. Specialist reconciliation — merged, strongest tier kept, not concatenated
@@ -506,7 +570,7 @@ is a recommendation, and none is ranked for anybody.
 | # | Lead | Tier | Conf. | **ALKYLATOR AXIS** |
 |---|---|---|---|---|
 | 1 | **NAC does not alter ifosfamide PK in sarcoma patients** (PMID 1623211, n=20; + PMID 1428725 n=277) | **Clinical-Trial** | 0.50 | **UNTOUCHED (acute arm)** — human, in this disease, on this agent. ⚠ Parent-drug plasma PK only |
-| 2 | **`HALLMARK_DNA_REPAIR` is 10.46× enriched for GO repair and only 7.4% mitotic — the arrest confound is REGULATORY, not compositional** (Sim 57) | **Mechanistic** (methodology) | 0.80 | **not applicable** — a measurement property, not an intervention |
+| 2 | **`HALLMARK_DNA_REPAIR` is 10.46× enriched for GO repair and only 7.4% mitotic — the arrest confound is REGULATORY, not compositional** (Sim 57) ⭐ **0.80 → 0.85** after V3's hand-picked-panel concession (§3.3) | **Mechanistic** (methodology) | 0.85 | **not applicable** — a measurement property, not an intervention |
 | 3 | **CYP2B6, the principal cyclophosphamide activator, is `UNEXAMINED` for every V2 candidate** | **Mechanistic** | 0.75 | **`UNEXAMINED`** — explicitly a coverage state, never `UNTOUCHED` |
 | 4 | **The active metabolite is buffered against strong CYP3A modulators** (4-OH-CPA ratio 0.98, PMID 22245954; 4-OH-IFO n.s., PMID 11503007) | **Clinical-Trial** | 0.70 | **UNTOUCHED (CYP3A leg only)** ⚠ ketoconazole is the exception |
 | 5 | ⚠ **Curcumin supplementation** — dietary curcumin inhibited cyclophosphamide-induced regression in vivo (PMID 12097302) | **Preclinical-Animal** | 0.35 | ⚠⚠ **BLUNT — HAZARD.** PD (ROS/JNK), CYP-independent. **Unreplicated; species/route unread → `[VERIFY]`** |

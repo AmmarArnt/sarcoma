@@ -16,8 +16,23 @@ Run from the repo root with the project venv: `.venv/bin/python`
 > orchestrator's own main-thread run** (Sim 59, executed). **Previously, night 21 (2026-12-31): 55 = the V4
 > lane · 56 = the `mrna-vaccine-research` lane**, both executed. **If any reserved number's lane ran no
 > simulation, that number is a DELIBERATE GAP, not a missing artifact** — do not renumber and **do not reuse
-> 55, 56, 57, 58 or 59 on a later night.** **Sim 50 likewise stays a deliberate gap** (see the note under
+> 55, 56, 57, 58, 59 or 61 on a later night.** **Sim 50 likewise stays a deliberate gap** (see the note under
 > Sim 51), as do 49/50's night-19 reservations.
+>
+> ⚠⚠ **SIM 60 IS AN *UNINTENDED* GAP — recorded as one deliberately, because the distinction is the whole
+> point of this note.** `sims/61-arrest-confound-separability/` was created on night 22 by the **V3 lane's
+> Synthetic Lethality specialist**, which **was never given a sim number at all**: the V3 lead assigned 58 to
+> the lane, used it for its own run, and **omitted any numbering instruction from all four specialist
+> briefs.** ⭐ **The lead reported this as its own dispatch defect rather than the specialist's, and refused
+> to reconstruct a justification before asking** — *"I will not put a guess on the record as a reason"* — then
+> **asked the specialist directly.** **The specialist's answer: it listed `sims/`, saw up to 59, and GUESSED
+> that V2's `GSE218036` item might take 60, skipping to 61 to avoid a collision. It had NO evidence that 60
+> was taken — no directory, no handoff sentence, no index row — and says it should have asked or used 60.**
+> So **60 is an unintended gap sitting behind an unverified collision-guess**, which is a different and more
+> instructive thing than an unknown reason. **61 stands and was NOT renumbered**, because renumbering
+> mid-flight is the defect night 20 recorded; the specialist marked 61 provisional in every file.
+> ⭐ **The generalisable rule for the next dispatcher: a specialist given a research question that can turn
+> into a simulation must be told its sim number, or told that it may not claim one.**
 
 | # | Simulation | Real input | Engine | Headline result |
 |---|---|---|---|---|
