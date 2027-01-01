@@ -1033,7 +1033,136 @@ cell-count mismatches**.
 not superseded. **`L-W1-K3` remains the only `OWNER-READY` row, was not re-run, and is unchanged — still a
 negative result and a design constraint.**
 
-<!-- N22-PENDING: the V3 lane section (§4), the V3 half of §11, night-23 priorities (§9) and BREAKTHROUGH CANDIDATES -->
+#### 11a. The V3 lane's half of the verification record
+
+**Read live by V3:** **PMID 43260318** resolved from NCBI and **read in full through the publisher page**.
+**Tazemetostat's withdrawal verified against the FEDERAL REGISTER API ITSELF** — doc 2026-12367, 91 FR
+37120–37121, published 2026-06-22, verbatim *"Approval is withdrawn as of June 22, 2026"* — ⚠ **openFDA
+deliberately NOT used because it lags.** **`NCT06403436` re-verified (COMPLETED, n = 45 actual).** Thirteen
+NCTs re-read without change, including **`NCT05252416` (TERMINATED, `whyStopped` null, NO R-class
+assigned)**; three new to the lane. **PMID 38137472 and PMID 39267787 full text read this session.**
+⚠ **EMA NOT re-verified** — its surface returned an error page, so *"no EU marketing authorisation has ever
+existed"* is carried **`[VERIFY]`**. ⚠ **The gnomAD release behind the FET LOEUF values is NOT pinned** →
+`[VERIFY]`; **exact EWSR1 breakpoints NOT fetched** → `[VERIFY]`.
+
+⚠⚠ **A named search that is INCOMPLETE and says so**: the Differentiation specialist's full-text scan ran
+PubMed q1a–q1d and q2a–q2i (**503 unique records, 262 co-mentioning p300/CBP and a retinoid**) plus Europe
+PMC E1–E4 and a full-text proximity scan of 347 open-access candidates — **but 64 of 347 Europe PMC fetches
+failed with HTTP 500, so ~18% of candidates were NOT scanned.** **Not found: no p300/CBP inhibitor ×
+retinoid test in ANY sarcoma, round-cell or CIC model**, and none with a bromodomain-mode or
+paralog-selective agent. **Non-open-access full text, patents and conference abstracts were not searched.**
+**That is how a nil should read** (ADR-0026).
+
+⚠ **One more honest nil, of a different kind: the CDKN2A/B GIST preprint was REFUSED by its host and was
+therefore NOT used** — recorded rather than worked around.
+
+### 9. For night 23 — in priority order
+
+⚠ **Lane selection is forced, and the record above is what makes it checkable.** Last pass by vector:
+**V1 = night 20** · V4 = 21 · mRNA = 21 · **V2 = 22** · **V3 = 22**. **V1 is the stalest and will be at
+THREE nights' wait, which is the bound — so V1 is MANDATORY on night 23 and is not a draw.** The second
+slot is a **tie between V4 and `mrna-vaccine-research`, both last run on night 21 — break it at random.**
+
+1. ⭐⭐ **V4's with-and-without-`TE441T` pass, which needs NO RECOMPUTE AT ALL.** `sim43_per_gene.csv`
+   already carries a literal `cic_values` column and `sim46_per_gene.csv` a `line_cic_values` column, **both
+   committed.** **It is arithmetic on a CSV, not a simulation** — the cheapest open item in the repository,
+   and V3 declined to run it only because it is another vector's headline. **V1's is nearly as cheap**: the
+   same two DepMap files are on disk and both sha256 were verified tonight. ⚠ **Both are `UNEXAMINED`, not
+   infeasible: ownership, not difficulty, is why they are open.**
+2. ⚠⚠ **The Sim 28 DECISION — and it is a decision, not a computation.** Sim 28's `TE441T`-ONLY GDSC2
+   drug-response figures are **wholly label-contingent by construction**: "without `TE441T`" is **the empty
+   set**, so **no sensitivity pass can ever rescue them.** Retract, relabel or leave? **V3 names this the
+   sharpest unaddressed consequence of the label conflict in the repository, and it is V3's own row.**
+3. ⚠⚠ **Assign `RB1` to a vector.** Surfaced for a **THIRD** night from a **third** direction (night 21
+   §4.2, night 20 §8 item 12, and tonight's CDK4/6i hazard row). **The hazard and the interferon-bridge
+   benefit share ONE `RB1` gate and there is no configuration yielding the bridge without the hazard.**
+   It is a `biomarker-voi-stratification.md` item and **it belongs to nobody, which is why three nights have
+   passed.** ⚠ Tonight surfaced that **`RB1` TRANSCRIPT values already exist on disk** (tissue Δ −1.0023,
+   Sim 49) while **functional/protein status remains genuinely unmeasured** — do not conflate them.
+4. **Put the relay rule in the LANE BRIEF, not only in the handoff.** One line: *the orchestrator is the
+   only relay; `orca orchestration send` does not reach a sibling lane; a non-answer is "no reply
+   received".* **Night 21 §6 stated it in the handoff and night 22 still cost two failed sends** (§6).
+   **Also tell every specialist its sim number, or that it may not claim one** (§5.6 / the Sim 60 gap).
+5. **The next unsearched source for a CIC-branch arrest arm is NAMED: LINCS L1000 `sig_info`/`cell_info`
+   (`GSE92742`)**, then `GSE165729`, then the `GSE248040` bigWigs at the *WEE1* locus. **Seen but NOT
+   opened: `GSE165729`, `GSE220114`, `GSE302748`.** ⚠ **Only the SIGN of the arrest confound is separable;
+   V2's Sim 57 and V3's Sim 61 jointly imply the MAGNITUDE is structurally unidentifiable from
+   transcript-level data, so a third transcript-level attempt is NOT the right next move** — an adequate
+   CIC-branch arrest arm, or a protein/cell-cycle readout, is.
+6. **Collect the two V3 deliverables that were still out at wrap: the Epigenetic Therapy specialist's
+   reconciliation (V3 §6.2/§10 is marked PENDING, and that specialist's own file under
+   `v3-hot-patching/v22/` is the primary record) and the Era-B citation-spine audit** — **the audit V3 has
+   never had**, while V1, V4 and V2 have **41 defects found between them.** ⚠ **Do not assume V3's
+   citation spine is clean because V2's turned out to be: V2's own finding is that the Era-A defect
+   concentration was VECTOR-SPECIFIC.**
+7. ⚠ **`findings-ranking.md`'s MCL1 feasibility cell STILL needs a human** — unmet from nights 17, 18, 19,
+   20, 21 **and 22.** **No night has invented a band and none should.**
+8. ⚠ **`scripts/research_models.py` has now gone unrun for FOUR consecutive nights across the project.**
+   Load-bearing abstracts were read directly from NCBI instead, which is the better source — **so this
+   deserves a decision (narrow the tool's stated role, or retire it) rather than a seventh note.**
+9. ⚠ **The grounding tool has a reproducible defect worth fixing rather than re-noting:** a newline- or
+   space-separated entity list produces **merged spans and mis-typings** (`X1C1` at 0.518, `3C1` at 0.422,
+   `ETV5` typed `Organism`, *tagtociclib* as `GENE/PROTEIN` at 0.719). **Found independently by two agents
+   tonight.** Grounding is recorded as **WEAK** this night, not clean.
+10. ⚠ **`IB120` — my four attempts failed and the next approach should be different, not repeated.** DSMZ's
+    Solr endpoint ignored the query term and ATCC's search lives in a URL fragment the server never sees.
+    **Try DSMZ's numeric `ACC-###` accession space or its catalogue export, not a guessed detail URL**, and
+    do not re-issue the two calls that returned 200 with nothing. **Until then: *"not in these three
+    resources"*, never *"not a real line"*.**
+11. **`K1` — say it again.** Twenty-first consecutive night. `PRIDE PXD050234` is **identified and NOT
+    downloaded, a fourth night** — that one is concrete and cheap.
+12. ⚠ **A human must run the staged `cp`** in `handoff/pending-claude-dir-n22/README.md`: the
+    `sarcoma-pre-output-check` item A6 still says *"Sayin 2014 mouse melanoma"* — **the exact conflation,
+    inside the guardrail meant to prevent it.** **Nothing in the repo can apply it** (ADR-0036).
+13. **Two `[VERIFY]`s to close cheaply if a lane has budget:** tazemetostat's **EMA** status (the surface
+    errored tonight) and the **gnomAD release pin** behind the FET LOEUF values.
+
+---
+
+**BREAKTHROUGH CANDIDATES (night 22, 2027-01-01): `none`.**
+
+**Both lanes reached that conclusion independently, before reading each other's, and both gave reasons that
+cut against their own work — the third consecutive night that has happened.** **V2's best result is a
+WITHHELD claim**: `K-57-B1`'s magnitude bar was **cleared** (concordance 0.2617) and its **positive control
+FAILED** (`G2M_CHECKPOINT` 0.4091 against 0.65), so the confounder was not survived — *"had I written an
+existence bar, I would have reported a false finding tonight."* What survives **reframes the night's central
+confound rather than resolving it**: `HALLMARK_DNA_REPAIR` is **10.46× GO-repair-enriched and only 7.4%
+mitotic**, so the arrest confound **cannot be a membership artefact — it runs through REGULATION**, which
+means **curating a cleaner gene set would not fix it** and **no transcript-level E2F adjustment can
+succeed.** ⭐⭐ **That was then confirmed downstream the SAME NIGHT on another lane's estimator**, when V3's
+Sim 61 convicted its own E2F-module subtraction as *"a transcript-level E2F adjustment in disguise."* **Two
+lanes, two estimators, one conclusion — and it is a conclusion about the limits of the project's own
+method, which is worth more than a candidate.**
+
+**V3's strongest result is PROVENANCE** — 82/82 of its CIC-branch figures reproduce exactly — **and it
+proposes that as crediting no night**, because *"reproducing your own arithmetic is hygiene, not
+evidence."* **Its one clean new biological finding, `CCNE1` copy number = 2 in 3/3 CIC lines, is a NEGATIVE
+result and a design constraint**: it removes the PKMYT1–CCNE1 transfer rather than adding a route. **Two of
+its results disconfirm its own prior work** (the *WEE1* rise does not replicate by a second route; the p21
+framing fails contrast-by-contrast), and **it moved its own confound taxonomy 0.70 → 0.35** on the other
+lane's inconvenient result. **Nine of V2's fifteen ranked rows are HAZARDS and it reported them as
+headlines; no V3 candidate earned `UNTOUCHED` at all.**
+
+**My own lane's result is the same shape.** **Sim 59 found the CDH4 antibody route NOT CLOSED on transcript
+(median 9.8169 against an expressed bar of 3.6732, 0 of 14 below it) but NOT DRIVER-ROBUST** — useless as a
+construct antigen, because it is live on only ~0.42 of the posterior. ⭐ **Its real value is accidental and
+is a DISCRIMINATOR, not a target: CDH4 is the first near-separating D1-vs-D4 candidate in primary tumours**
+(δ **+0.9388**, p **0.0001**, Δ **+3.3753**) — **arriving in the same week PRAME's discriminator claim was
+retired, from the same samples, the same platform and the same run** (PRAME δ +0.2653, p 0.3509). ⚠ **And
+it is NOT complete separation**: one comparator sample at 8.8986 sits above the CIC minimum of 8.5223, and
+CDH11 (+0.7959) and CDH2 (+0.6939) move the same way, so the signal may be a cadherin-programme shift
+rather than a CDH4 fact. **One night, one dataset, 14 + 7 samples. That is a lead to carry, not a
+breakthrough, and nothing here reaches the owner.**
+
+⚠⚠ **The night's most consequential item is a rule, not a result: ADR-0040.** Tonight produced **three
+criteria that were well-specified and carried their results** (`K-58-B1`, `K-59-A1`, `K-59-B1`) and **at
+least seven that were not** — two clauses in `K-58-D1`, three in V2's self-conviction, and Sim 61's `G1`,
+`G0a` and `G0b`. **A criterion that states a magnitude and names the confounder it must survive reads
+"not closed" when it fails to fire; a bare existence criterion reads "established" and is wrong.** **Four
+of tonight's seven defects would have produced a false positive, and one nearly did.**
+
+**`L-W1-K3` remains the only `OWNER-READY` row and is unchanged. `K1` is unresolved for a twenty-first
+consecutive night. Nothing was promoted, and promotion is user-gated in any case.**
 
 ---
 
