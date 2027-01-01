@@ -56,7 +56,7 @@ published co-treatment, plus 25 years of genetic tests of the dependence leg) an
 
 | # | Item | Status |
 |---|---|---|
-| **1** | ⚠ **A published pharmacological p300/CBP-inhibitor × retinoid co-treatment EXISTS and it CONFIRMS antagonism** — **PMID 38137472** (*Biomedicines* 2023; **full text read**, PMC10741432): in human neuroblastoma **SH-SY5Y** cells, **C646** (CBP/p300 HAT inhibitor, 15 µM) given with **1 µM RA** lowered H3ac/H3K14ac and **"almost blocked"** RA-induced neurite differentiation and the Tuj1/MAP2 increase. **It was invisible to night 17's and night 20's named-inhibitor queries because its abstract says "specific inhibition of HATs" and never names C646** — the inhibitor appears only in the full text. | **new — corrects the record: n20 §3 "no pharmacological test found" was a statement about abstract-level search, and it was too strong** |
+| **1** | ⚠ **A published pharmacological p300/CBP-inhibitor × retinoid co-treatment EXISTS and it CONFIRMS antagonism at a differentiation readout** (counter-data at non-differentiation readouts: 39267787 cooperative, 27001426 no effect — §2.4) — **PMID 38137472** (*Biomedicines* 2023; **full text read**, PMC10741432): in human neuroblastoma **SH-SY5Y** cells, **C646** (CBP/p300 HAT inhibitor, 15 µM) given with **1 µM RA** lowered H3ac/H3K14ac and **"almost blocked"** RA-induced neurite differentiation and the Tuj1/MAP2 increase. **It was invisible to night 17's and night 20's named-inhibitor queries because its abstract says "specific inhibition of HATs" and never names C646** — the inhibitor appears only in the full text. | **new — corrects the record: n20 §3 "no pharmacological test found" was a statement about abstract-level search, and it was too strong** |
 | **2** | **"Obligate coactivator" overstates it.** Published genetic tests show the RAR→p300/CBP dependence is **paralog-specific and context-specific**: p300 not CBP for F9 differentiation (9607768, 10475063); **CBP** for *Stra8* while **p300 knockdown *enhanced* it** (23785470); **PCAF** required for ATRA granulocytic differentiation (28053092); GCN5 cooperates with SRC-3 at RARα (12885766). A paralog-sparing design is therefore *conceivable* — and CIC::DUX4 itself is reported as **p300-specific** (38275898). **Untested.** | **new — qualifies `CONFLICT-2`, does not retire it** |
 | **3** | **Escape-by-construction (Q2): none with a differentiation endpoint.** HDACi, LSD1i, BAF routes are each p300-dependent at the differentiation readout, or are not differentiation (§3). | **new** |
 | **4** | **The out-of-cycle risk to the alkylator response, examined directly (§5).** The evidence points **both ways**, and what separates the two directions is **the arrested cell's repair capacity, not the arrest itself.** Class I HDACi drives G1 arrest **and** synergises with doxorubicin/etoposide, **and** improved IE in an Ewing xenograft; a retinoid–p21 programme did the opposite. | **new — sharpens the hazard into a testable discriminator** |
@@ -107,7 +107,7 @@ any CIC-DUX4 model — the only query aimed at it (q2i) returned 2 records, neit
 |---|---|---|---|---|
 | **38137472** (2023) | Human neuroblastoma **SH-SY5Y** (and mouse N2a), 1 µM RA ± **C646 15 µM**, 3–5 d. Neurite-based differentiation rate (RA 85% at day 5 vs 15.7% control), Tuj1/MAP2, H3ac/H3K14ac, mitochondrial morphology/ROS | C646 **lowered H3ac/H3K14ac and "almost blocked"** the RA-induced differentiation rate and marker induction. The same paper: **RIP140 (NRIP1) overexpression lowered histone acetylation and RA-target expression** (self-limitation loop); RARα/β antagonists used as controls | **CONFIRMS antagonism of the differentiation readout** | `Preclinical-Cell` · **P3** (neuroblastoma is a small round-cell tumour of childhood, but not this family) · **single line, tool compound, morphological + IF endpoints, n not stated in the passages read** `[VERIFY]` |
 | 24416428 (2014; carried, re-fetched) | Multiple myeloma; ATRA → non-canonical p38–MSK–CREB → CBP recruitment → *Ape/Ref-1* → melphalan resistance | **C646 abolished it** | antagonises a *retinoid effect* — here the effect is **chemoresistance** (see §5) | `Preclinical-Cell` · P4 |
-| 29235036 (2018) | SH-SY5Y; C646 modulates HDACi (TSA, butyrate)-induced *Alox15* | p300 HAT needed for an HDACi-induced gene — **not a retinoid test** | supports "HDACi arm inherits" | `Preclinical-Cell` · P4 |
+| 29235036 (2018) | SH-SY5Y; C646 modulates HDACi (TSA, butyrate)-induced *Alox15*; **full text also shows an RA arm**: C646 + RA "modulated" RA-induced neurite outgrowth/*Alox15* (direction unstated in the passages read) | p300 HAT needed for an HDACi-induced gene; **the RA arm is a second SH-SY5Y RA+C646 report** (not independent of 38137472's system) — see §2.4 | supports "HDACi arm inherits" | `Preclinical-Cell` · P4 |
 
 **(B) Genetic tests of the dependence leg (RAR/RXR output needs p300/CBP) — older than either earlier night recorded**
 
@@ -163,14 +163,37 @@ p300** ("CoREST–p300 antagonism"). `Mechanistic` only.
 
 ### 2.4 Full-text scan of open-access records (Europe PMC) — result
 
-`[FULLTEXT_SCAN_RESULT]`
+**Scope.** 347 open-access Europe PMC candidates (records matching a named p300/CBP inhibitor — C646, A-485, SGC-CBP30,
+GNE-781, GNE-049, I-CBP112, CCS1477/inobrodib, iP300w, CPI-637, garcinol, CBPD-409, dCBP-1, JQAD1 — *and* a retinoid
+term), full text fetched, scanned for an inhibitor name within **300 characters** of a retinoid term.
+**Incomplete:** **64 of 347 fetches failed (intermittent HTTP 500 from Europe PMC)**, so **~18% of candidates were
+not scanned**; I did not re-run them. **19 records had a proximity hit**; most were incidental (reviews, reprogramming
+cocktail tables). The substantive ones, read in the full text:
+
+| PMID | System · what was actually done | Direction for CONFLICT-2 | Caveat |
+|---|---|---|---|
+| **39267787** (*Theranostics* 2024; PMC11388079, read) | Liver cancer HuH-7 / HuH-6 (TRIM71-high). **ATRA 2 µM + A-485 1 µM** colony formation; HuH-6 xenograft and YAP5SA+TRIM71 hydrodynamic model (ATRA 20 mg/kg + A-485 10 mg/kg, as the paper administered them). ChIP-seq: RXRA and p300 both at the *TRIM71* promoter; ATRA **or** A-485 each lowered *TRIM71*, *CEBPA*, *PSPH*, *PSAT1* | **COOPERATIVE, not antagonistic** — the combination "almost completely abolished" colony growth; in vivo ATRA alone was weak, the combination added benefit | **Readout is repression of an oncofetal gene and proliferation — not RARE-driven differentiation.** Here the retinoid acts as a *repressor* at the locus and p300 as its activator, so the two agents pull the same way. Says nothing about a differentiation programme. *n20 dismissed this as "incidental"; it is a real counter-datum to a blanket reading.* `Preclinical-Cell` + `Preclinical-Animal` · P4 |
+| **27001426** (*Stem Cell Res Ther* 2016; PMC4802591, read) | Human tendon stem cells; RAR agonist (tazarotene, 4 days) ± **C646** (concentration not located in the windows I read `[VERIFY]`) | **C646 had NO effect** on tazarotene-induced **Scx nuclear localisation**; the methyltransferase inhibitor BIX-01294 did block it | Readout is a nuclear-translocation immunofluorescence assay; the paper itself says the RAR agonist *preserved the stem phenotype and inhibited* differentiation — so it is not a differentiation test either. A *non-antagonism* datum at a non-transcriptional-output readout. `Preclinical-Cell` · P4 |
+| **29235036** (2018; PMC5842265, read) | SH-SY5Y; RA-induced neurite outgrowth and *Alox15* mRNA ± **C646** | C646 "**modulated** the increases" — the direction is not stated in the passages I read (the authors read it as "a role of p300 HAT in differentiation-associated *Alox15* upregulation") | **Second** SH-SY5Y RA+C646 co-treatment, so it is **not independent of the system in 38137472**. Amends the §2.2(A) row that called it "not a retinoid test": it *does* include an RA arm. `Preclinical-Cell` · P4 |
+| 33968920 (*Front Cell Dev Biol* 2021) | MYCN-amplified neuroblastoma; C646/CBP30/I-CBP112 viability screen | **Not an antagonism test** — single-agent viability; RA-differentiated SY5Y-MYCN used only as a model | Listed so the hit is not mistaken for a co-treatment. |
+| 30906251 | neuronal differentiation / luteolin, cites C646 neurite inhibition | incidental / secondary citation | not read beyond the window |
+| remaining ~13 | reviews, tables, reprogramming cocktails | incidental | — |
+
+**What the scan changes.** The answer to Q1 is now **four pharmacological co-treatment reports, not one**: two
+(38137472, 29235036) in the **same neuroblastoma system** point to antagonism at a **differentiation / neurite readout**;
+one (39267787) is **cooperative at a retinoid-*repression*/proliferation readout**; one (27001426) shows **no effect** on an
+RAR-agonist readout that is not differentiation. **The antagonism is therefore supported *for a differentiation readout*
+and is readout-dependent; it is not shown to be general.** All four use a low-potency or HAT-mode tool compound
+(C646) except 39267787 (A-485, a more selective HAT inhibitor `[no direct citation; general chemical-probe knowledge]`).
+**None is in a sarcoma, round-cell or CIC model.** This **scopes P-b to the differentiation readout** (§2.5) and it
+leaves `L-D1-RETINOID-ANTAGONISM` untouched.
 
 ### 2.5 Calibrated position (a partition, not independent probabilities) — moved relative to night 20
 
 | Proposition | Night 17 | Night 20 | **Tonight** | Why |
 |---|---|---|---|---|
 | **P-a.** RAR/RXR transcription of a typical RA target needs p300/CBP | 0.80 | 0.80 | **0.80** | Unchanged. The genetic tests (B) support it, but **paralog- and HAT-specific substitutions** (PCAF, GCN5, CBP-vs-p300) cap the ceiling. **"Obligate" is retired as a word; "p300/CBP-dependent at most targets" is the supported claim.** |
-| **P-b.** …and at **pharmacologic** inhibitor exposure a p300/CBP inhibitor *attenuates* a retinoid's effect | 0.55 | 0.55 | **0.62** | One published co-treatment (38137472) and one (24416428), both confirming; but **one line, one tool compound (C646), P3–P4, none in this family**. The move is +0.07, not more, because C646 is a low-potency, widely regarded as promiscuous tool compound `[no direct citation; general chemical-probe knowledge]`. |
+| **P-b.** …and at **pharmacologic** inhibitor exposure a p300/CBP inhibitor *attenuates* a retinoid's **differentiation** effect (readout-scoped: 39267787 cooperative, 27001426 null at non-differentiation readouts) | 0.55 | 0.55 | **0.62** | One published co-treatment (38137472) and one (24416428), both confirming; but **one line, one tool compound (C646), P3–P4, none in this family**. The move is +0.07, not more, because C646 is a low-potency, widely regarded as promiscuous tool compound `[no direct citation; general chemical-probe knowledge]`. |
 | P-c. Neutral | 0.30 | 0.30 | **0.26** | |
 | P-d. Convergent (squelching — both pull on a finite p300/CBP pool) | 0.15 | 0.15 | **0.12** | 11980644 and 22142826 keep it alive; the differentiation readout in 38137472 did not move that way. |
 | **P-e.** A retinoid adds independent, durable benefit on top of p300/CBP inhibition in CIC/Ewing | 0.10 | 0.10 | **0.10** | No datum. |
@@ -430,10 +453,10 @@ Fusion-**dependent** rationales above: the p300/CBP route (CIC::DUX4 p300-depend
 
 **Grounding** (`scripts/openmed_ner.py --team v3-differentiation`): **exit code 0 — RAN.** 90 entity spans from ~95 submitted names (69 by `oncology_detection_superclinical`: 37 gene/gene-product, 6 cancer, plus cell/organ/organism tags; 21 by `chemical_detection_pubmed`), written to `v22/differentiation-grounding.tsv` (entity list: `v22/differentiation-entities.txt`). Grounding is **NER only — not fact-checking, not tiering**; names the model did not tag (several gene symbols and compound codes) are simply unscored, not "unverified".
 
-**PMIDs printed, all re-fetched from NCBI this session in one `[uid]` batch (63/63 resolved):**
+**PMIDs printed, all re-fetched from NCBI this session in one `[uid]` batch (63/63 resolved); 39267787, 27001426 and 33968920 re-fetched separately by `[uid]` (3/3 resolved, titles matched); 30906251 is named only as "incidental", not relied on:**
 38137472 · 24416428 · 9607768 · 10475063 · 12646247 · 9445475 · 12888559 · 23785470 · 11980644 · 28053092 · 12885766 ·
 22142826 · 42810684 · 40633623 · 41279630 (**bioRxiv, NOT PEER REVIEWED**) · 29699387 · 34729395 · 38564048 · 21220944 ·
-29235036 · 34654445 · 29397557 · 40478628 · 39518006 · 41463266 · 31207107 · 34453478 · 41732136 · 32842875 · 40852926 ·
+29235036 · 39267787 · 27001426 · 33968920 · 34654445 · 29397557 · 40478628 · 39518006 · 41463266 · 31207107 · 34453478 · 41732136 · 32842875 · 40852926 ·
 29997151 · 39095374 · 39344201 · 41085408 · 35182012 · 34642317 · 38275898 · 43246215 · 26951377 · 32788348 · 39367409 ·
 40760094 · 22293175 · 41698909 · 37858275 · 39550391 · 35152144 · 43260318 · 31455775 · 41596126 · 17256134 · 38350880 ·
 28619757 · 36603130 · 15470086 · 19224214 · 41299516 · 38785514 · 21755593 · 8779723 · 19289832 · 40269875 · 42600063.
