@@ -508,7 +508,77 @@ its summary is left exactly as written.**
 - ⭐ **And it generalises Sim 57 beyond MSigDB:** if the confound is regulatory, **curation buys NO immunity
   at all** — not by GO verification, and **not by hand-picking, which is harder to audit rather than safer.**
 
-<!-- N22-PENDING: V3 lane section (§4), the guild relays, K1, decisions, night-23 priorities, the do-NOT list, the verification record and BREAKTHROUGH CANDIDATES -->
+<!-- N22-PENDING: V3 lane section (§4) -->
+
+### 5. ⚠⚠ SIX DEFECTS OF THIS ORCHESTRATOR'S OWN, recorded not hidden (ADR-0025 §1)
+
+**Two of them put a wrong number or a wrong framing into another agent's work, which is the class that
+matters.**
+
+#### 5.1 ⚠⚠ I propagated the superseded driver posterior into my own sim — and a lane caught it
+
+**I wrote *"live on only ~0.36 of the posterior (D1+D2)"* in Sim 59's `RESULTS.md`, in the evidence refresh,
+in handoff §2 and in ranking row X-2.** **The current figure is ~0.42** — `CASE-BASELINE.md` §3 gives
+**D1 0.311 + D2 0.105 = 0.416**, and **~0.36 is Sim 10's SUPERSEDED sum.**
+
+⚠ **I did not invent it: I inherited it from `CLAUDE.md` §1, which carried `~0.36`, as did
+`findings-ranking.md`'s Era-B header and `CASE-BASELINE.md` §1(b) itself.** ⭐ **But inheriting a wrong number
+from a normative file is exactly how a wrong number survives, and "the instruction file said so" is not a
+defence when §3 of the same baseline contradicts it two sections away.** **Found by the V2 lane. All four of
+my uses and all three live files are corrected** (§2b.3).
+
+#### 5.2 ⚠⚠ I relayed a summary statistic without asking for its per-contrast spread — and V2 built on it
+
+**I carried V3's *"the *WEE1* rise travels with a p21 arrest signature"* to V2 with its 4-of-4 panel margin of
++1.48 and its four `CDKN1A` values. I did not ask whether the coupling held contrast-by-contrast. It does
+not** — in `CDS1_KDQ`, **p21 FALLS (−0.056) while *WEE1* RISES +0.894**, and the p21-high doxorubicin arm
+also *lowers* *WEE1*.
+
+⚠⚠ **V2 reproduced the claim on my relay and counted it as its OWN fourth defect. It is at least as much
+mine: I am the relay, and a relay that passes on an aggregate without its spread has added a defect rather
+than carried a finding.** ⭐ **Both lanes corrected it forward rather than in place, and V3 volunteered the
+correction against its own earlier message.** **The rule for the next orchestrator: when relaying an
+aggregate statistic between lanes, ask for the per-unit spread before passing it on, or label it explicitly
+as an aggregate whose spread has not been seen.**
+
+#### 5.3 My Sim 59 index row rendered 7 cells against a 5-column header
+
+**Unescaped absolute-value pipes — `|Cliff δ|` — which markdown reads as cell separators.** ⚠ **This is the
+EXACT defect class night 21's `model: sonnet` bookkeeping helper caught on the Sim 56 row**, reproduced by
+the orchestrator who recorded that catch. ⭐ **Caught by a cell-count validator I ran over all three
+bookkeeping files rather than by eye** — and the validator is now the thing I hand to the bookkeeping helper,
+because eyes demonstrably do not catch it.
+
+#### 5.4 My Sim 59 script's inline gloss mis-stated the cadherin types
+
+**`run_sim59.py`'s comments describe the moving cadherins as a *"type-II/neural"* pattern.** ⚠ **Wrong, and
+the platform file says so**: `GPL17811_table.txt` annotates **CDH1, CDH2, CDH3 and CDH4 as *type 1*** and
+**CDH11 as *type 2***, and the motivating abstract independently calls CDH4 *"a type I cadherin."* **The
+pattern is not a cadherin-type pattern at all.** ⭐ **Recorded in `RESULTS.md` §5 A3 rather than edited away;
+the script's NUMBERS are unaffected — only its gloss was wrong.**
+
+#### 5.5 I routed a paper to a lane on its TITLE and had to downgrade the routing after reading the abstract
+
+**I sent the YAP1::KMT2A case report to V2 as *"a fusion-defined sarcoma outside the FET/CIC families…
+relevant to how a fusion-negative round-cell case is classified."*** ⚠ **On reading the abstract it is a
+SPINDLE-cell, CD34-diffuse-strong, MUC4-negative, Ki-67 ≈ 5%, 2 cm, locally-resected, no-adjuvant,
+NED-at-12-months tumour — NOT a round-cell entity at all.** **Downgraded to a note in the same night by the
+orchestrator who routed it** (§1). ⭐ **I had told V2 it was "a cheap read at most", which limited the damage,
+but the honest lesson is that a routing decision made before reading the abstract is a guess wearing a
+routing's clothes.**
+
+#### 5.6 ⚠ My dispatch brief told the V3 LANE its sim number and said nothing about its SPECIALISTS
+
+**V3's Synthetic Lethality specialist created `sims/61-arrest-confound-separability/` having never been given
+a number, because the V3 lead omitted numbering from all four specialist briefs.** ⭐ **The lead reported that
+as its own defect and did not blame the specialist** — and it is right that the omission was its own. ⚠ **But
+my brief is where that instruction should have originated: I assigned 58 to the lane and never said what a
+specialist may or may not claim.** **The rule, now in `sims/00-INDEX.md`: a specialist given a research
+question that can turn into a simulation must be told its sim number, or told that it may not claim one.**
+**Sim 60 is recorded as an UNINTENDED gap behind an unverified collision-guess; 61 stands and was not
+renumbered** (§4).
+
+<!-- N22-PENDING: the guild relays (§6), K1 (§7), decisions (§8), night-23 priorities (§9), the do-NOT list (§10), the verification record (§11) and BREAKTHROUGH CANDIDATES -->
 
 ---
 
