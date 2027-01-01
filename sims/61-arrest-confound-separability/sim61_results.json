@@ -1,0 +1,1483 @@
+{
+ "fusion": [
+  {
+   "name": "CDS1_KDQ",
+   "source": "GSE248116 E2",
+   "modDelta": -1.024704023898959,
+   "n_mod": 187,
+   "modDelta2": -0.9736229780871941,
+   "n_mod2": 182,
+   "WEE1": 0.8939482080418202,
+   "WEE1_pass": true,
+   "PKMYT1": -2.3177209043334996,
+   "PKMYT1_pass": true,
+   "CDK1": -2.507420120318347,
+   "CDK1_pass": true,
+   "CCNE1": -2.650377563946499,
+   "CCNE1_pass": true,
+   "CCNE2": -2.58180273170081,
+   "CCNE2_pass": true,
+   "CDC25A": -1.664167625195493,
+   "CDC25A_pass": true,
+   "CDC25C": -2.0988639727055167,
+   "CDC25C_pass": true,
+   "CDK2": -0.8726960145121874,
+   "CDK2_pass": true,
+   "CHEK1": -0.09607184372281896,
+   "CHEK1_pass": true,
+   "CDC25B": -0.2470793496876844,
+   "CDC25B_pass": true,
+   "ATR": 0.12192399496544137,
+   "ATR_pass": true,
+   "CDKN1A": -0.056125275625181104,
+   "CDKN1A_pass": true,
+   "ETV4": -2.859015904563166,
+   "ETV4_pass": true,
+   "ETV5": -3.246176545440413,
+   "ETV5_pass": true,
+   "SPRY4": -0.49067945870618335,
+   "SPRY4_pass": true,
+   "DUSP6": 1.4308299606694908,
+   "DUSP6_pass": true
+  },
+  {
+   "name": "CDS1_KDS",
+   "source": "GSE248116 E2",
+   "modDelta": -0.927973397941142,
+   "n_mod": 187,
+   "modDelta2": -0.7946102901379533,
+   "n_mod2": 182,
+   "WEE1": 0.9241203318964493,
+   "WEE1_pass": true,
+   "PKMYT1": -1.8580004981847424,
+   "PKMYT1_pass": true,
+   "CDK1": -2.2724993510757736,
+   "CDK1_pass": true,
+   "CCNE1": -1.5830734031052227,
+   "CCNE1_pass": true,
+   "CCNE2": -1.795731852796422,
+   "CCNE2_pass": true,
+   "CDC25A": -1.633215086480988,
+   "CDC25A_pass": true,
+   "CDC25C": -1.7560139325315016,
+   "CDC25C_pass": true,
+   "CDK2": -0.9357534608358193,
+   "CDK2_pass": true,
+   "CHEK1": -0.27168459347415386,
+   "CHEK1_pass": true,
+   "CDC25B": -0.02611030470904474,
+   "CDC25B_pass": true,
+   "ATR": -0.4063151775056806,
+   "ATR_pass": true,
+   "CDKN1A": 0.29650754797205714,
+   "CDKN1A_pass": true,
+   "ETV4": -1.0654192547938681,
+   "ETV4_pass": true,
+   "ETV5": -1.2536846358646496,
+   "ETV5_pass": true,
+   "SPRY4": -0.8985516492570378,
+   "SPRY4_pass": true,
+   "DUSP6": 0.7865012254683075,
+   "DUSP6_pass": true
+  },
+  {
+   "name": "CDS2_KDQ",
+   "source": "GSE248116 E2",
+   "modDelta": -0.7308003084193491,
+   "n_mod": 187,
+   "modDelta2": -0.6244295055303657,
+   "n_mod2": 182,
+   "WEE1": 0.7585819391409769,
+   "WEE1_pass": true,
+   "PKMYT1": -1.4496148596670881,
+   "PKMYT1_pass": true,
+   "CDK1": -1.7686681543506682,
+   "CDK1_pass": true,
+   "CCNE1": -1.4144980517206802,
+   "CCNE1_pass": true,
+   "CCNE2": -1.6948089001987672,
+   "CCNE2_pass": true,
+   "CDC25A": -1.5367660764650815,
+   "CDC25A_pass": true,
+   "CDC25C": -1.5326571028840745,
+   "CDC25C_pass": true,
+   "CDK2": -0.7951850762963382,
+   "CDK2_pass": true,
+   "CHEK1": -0.9197157577529644,
+   "CHEK1_pass": true,
+   "CDC25B": 0.42250292535662215,
+   "CDC25B_pass": true,
+   "ATR": 0.2839612528251019,
+   "ATR_pass": true,
+   "CDKN1A": 0.17884199428189973,
+   "CDKN1A_pass": true,
+   "ETV4": -1.4343784454264128,
+   "ETV4_pass": true,
+   "ETV5": -1.6038955905633934,
+   "ETV5_pass": true,
+   "SPRY4": -1.5127939923382252,
+   "SPRY4_pass": true,
+   "DUSP6": -1.0992985660160786,
+   "DUSP6_pass": true
+  },
+  {
+   "name": "CDS2_KDS",
+   "source": "GSE248116 E2",
+   "modDelta": -0.8165851791465313,
+   "n_mod": 187,
+   "modDelta2": -0.6334515455520457,
+   "n_mod2": 182,
+   "WEE1": 1.0380491948977113,
+   "WEE1_pass": true,
+   "PKMYT1": -1.468516972080125,
+   "PKMYT1_pass": true,
+   "CDK1": -1.9592136864156355,
+   "CDK1_pass": true,
+   "CCNE1": -1.206867708923788,
+   "CCNE1_pass": true,
+   "CCNE2": -1.5097270530593327,
+   "CCNE2_pass": true,
+   "CDC25A": -1.569598113437051,
+   "CDC25A_pass": true,
+   "CDC25C": -1.7230647414417213,
+   "CDC25C_pass": true,
+   "CDK2": -0.9525348512143248,
+   "CDK2_pass": true,
+   "CHEK1": -0.8477727363577321,
+   "CHEK1_pass": true,
+   "CDC25B": 0.5530377271931899,
+   "CDC25B_pass": true,
+   "ATR": -0.14790834280361143,
+   "ATR_pass": true,
+   "CDKN1A": 0.48035036786597374,
+   "CDKN1A_pass": true,
+   "ETV4": -1.396588560113928,
+   "ETV4_pass": true,
+   "ETV5": -1.4569524931507232,
+   "ETV5_pass": true,
+   "SPRY4": -1.6776293037377812,
+   "SPRY4_pass": true,
+   "DUSP6": -1.2949559652214653,
+   "DUSP6_pass": true
+  },
+  {
+   "name": "IB120_shRNA",
+   "source": "GSE60740 E5",
+   "modDelta": -1.208056398,
+   "n_mod": 183,
+   "modDelta2": -0.8741445524999989,
+   "n_mod2": 187,
+   "WEE1": 0.9143161494999994,
+   "WEE1_pass": true,
+   "PKMYT1": -1.2850733434999997,
+   "PKMYT1_pass": true,
+   "CDK1": -3.653322662500001,
+   "CDK1_pass": true,
+   "CCNE1": -2.6178149405000006,
+   "CCNE1_pass": true,
+   "CCNE2": -3.9682706985000005,
+   "CCNE2_pass": true,
+   "CDC25A": -1.42545593,
+   "CDC25A_pass": true,
+   "CDC25C": -2.1356850015,
+   "CDC25C_pass": true,
+   "CDK2": -1.1685054150000003,
+   "CDK2_pass": true,
+   "CHEK1": 0.21411286100000027,
+   "CHEK1_pass": true,
+   "CDC25B": -1.9537670575000003,
+   "CDC25B_pass": true,
+   "ATR": 0.6043507165000008,
+   "ATR_pass": true,
+   "CDKN1A": 1.0687063599999984,
+   "CDKN1A_pass": true,
+   "ETV4": -3.965225394499999,
+   "ETV4_pass": true,
+   "ETV5": -2.5704473665,
+   "ETV5_pass": true,
+   "SPRY4": -2.797298349,
+   "SPRY4_pass": true,
+   "DUSP6": -1.380802095,
+   "DUSP6_pass": true
+  }
+ ],
+ "arrest": [
+  {
+   "name": "A673_ribociclib",
+   "source": "GSE279738 E1",
+   "modDelta": -1.0308550431281989,
+   "n_mod": 186,
+   "modDelta2": -0.9087731127115726,
+   "n_mod2": 184,
+   "WEE1": -1.941572151179082,
+   "WEE1_pass": true,
+   "PKMYT1": -2.3387461844911117,
+   "PKMYT1_pass": true,
+   "CDK1": -1.4257801669648247,
+   "CDK1_pass": true,
+   "CCNE1": 0.24923078106526297,
+   "CCNE1_pass": true,
+   "CCNE2": -0.8860652993544572,
+   "CCNE2_pass": true,
+   "CDC25A": -1.446672808795432,
+   "CDC25A_pass": true,
+   "CDC25C": -1.3489134247363648,
+   "CDC25C_pass": true,
+   "CDK2": -1.6901274231890397,
+   "CDK2_pass": true,
+   "CHEK1": -1.432402549422494,
+   "CHEK1_pass": true,
+   "CDC25B": -0.7765881911125794,
+   "CDC25B_pass": true,
+   "ATR": -0.10923812174199687,
+   "ATR_pass": true,
+   "CDKN1A": -0.8184333109505566,
+   "CDKN1A_pass": true,
+   "ETV4": -0.8376600532528817,
+   "ETV4_pass": true,
+   "ETV5": -0.0922564496300291,
+   "ETV5_pass": true,
+   "SPRY4": 0.15332833764306608,
+   "SPRY4_pass": true,
+   "DUSP6": 0.15337091714457607,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 2,
+   "route": "CDK4/6i (unrelated)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": true
+  },
+  {
+   "name": "EW8_ribociclib",
+   "source": "GSE279738 E1",
+   "modDelta": -0.800196952904602,
+   "n_mod": 187,
+   "modDelta2": -0.7522980019755803,
+   "n_mod2": 183,
+   "WEE1": -1.713015323897158,
+   "WEE1_pass": true,
+   "PKMYT1": -1.0727196489942017,
+   "PKMYT1_pass": true,
+   "CDK1": -1.3591291731414898,
+   "CDK1_pass": true,
+   "CCNE1": -0.17100931310625267,
+   "CCNE1_pass": true,
+   "CCNE2": -1.5412413849093989,
+   "CCNE2_pass": true,
+   "CDC25A": -1.2614707850828237,
+   "CDC25A_pass": true,
+   "CDC25C": -1.5121038693906192,
+   "CDC25C_pass": true,
+   "CDK2": -1.1221819653210607,
+   "CDK2_pass": true,
+   "CHEK1": -1.3149382543220236,
+   "CHEK1_pass": true,
+   "CDC25B": -0.382607437964924,
+   "CDC25B_pass": true,
+   "ATR": -0.009739540370027555,
+   "ATR_pass": true,
+   "CDKN1A": 0.11548575535248062,
+   "CDKN1A_pass": true,
+   "ETV4": 0.0171563383272339,
+   "ETV4_pass": false,
+   "ETV5": 1.8101931677570309,
+   "ETV5_pass": true,
+   "SPRY4": 0.31998393095322625,
+   "SPRY4_pass": false,
+   "DUSP6": 1.8659015999769233,
+   "DUSP6_pass": true,
+   "n_t": 3,
+   "n_c": 3,
+   "route": "CDK4/6i (unrelated)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": true
+  },
+  {
+   "name": "TC32_ribociclib",
+   "source": "GSE279738 E1",
+   "modDelta": -1.4871706889886276,
+   "n_mod": 186,
+   "modDelta2": -1.1119753759816908,
+   "n_mod2": 182,
+   "WEE1": -3.1943161427991815,
+   "WEE1_pass": true,
+   "PKMYT1": -5.78174937296059,
+   "PKMYT1_pass": true,
+   "CDK1": -5.131583380480841,
+   "CDK1_pass": true,
+   "CCNE1": -2.314528219835958,
+   "CCNE1_pass": true,
+   "CCNE2": -3.9234528462071023,
+   "CCNE2_pass": true,
+   "CDC25A": -3.1587138206734284,
+   "CDC25A_pass": true,
+   "CDC25C": -3.591269372718502,
+   "CDC25C_pass": true,
+   "CDK2": -2.2016819280602418,
+   "CDK2_pass": true,
+   "CHEK1": -2.2958924934007308,
+   "CHEK1_pass": true,
+   "CDC25B": -1.3832394679851916,
+   "CDC25B_pass": true,
+   "ATR": -0.3894306476906739,
+   "ATR_pass": true,
+   "CDKN1A": -0.5963375907691768,
+   "CDKN1A_pass": true,
+   "ETV4": -0.06752678540932165,
+   "ETV4_pass": false,
+   "ETV5": 0.48137815685380625,
+   "ETV5_pass": true,
+   "SPRY4": 0.4799683720286095,
+   "SPRY4_pass": false,
+   "DUSP6": 1.230091791951068,
+   "DUSP6_pass": true,
+   "n_t": 3,
+   "n_c": 3,
+   "route": "CDK4/6i (unrelated)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": true
+  },
+  {
+   "name": "A673_copanlisib",
+   "source": "GSE279738 E1",
+   "modDelta": 0.11213595337411553,
+   "n_mod": 186,
+   "modDelta2": 0.06853376845099923,
+   "n_mod2": 184,
+   "WEE1": 0.7051819199584353,
+   "WEE1_pass": true,
+   "PKMYT1": -0.08437571844032199,
+   "PKMYT1_pass": true,
+   "CDK1": 0.4277680744601682,
+   "CDK1_pass": true,
+   "CCNE1": 0.8067578999768799,
+   "CCNE1_pass": true,
+   "CCNE2": 1.170027868527449,
+   "CCNE2_pass": true,
+   "CDC25A": 0.49375114744902326,
+   "CDC25A_pass": true,
+   "CDC25C": -0.060102091448245076,
+   "CDC25C_pass": true,
+   "CDK2": -0.01471130546723387,
+   "CDK2_pass": true,
+   "CHEK1": 0.2527660294292131,
+   "CHEK1_pass": true,
+   "CDC25B": -0.2190937833747375,
+   "CDC25B_pass": true,
+   "ATR": 0.1094076234828032,
+   "ATR_pass": true,
+   "CDKN1A": -1.1667268313275656,
+   "CDKN1A_pass": true,
+   "ETV4": 0.4042404255334553,
+   "ETV4_pass": true,
+   "ETV5": 0.2881517995442424,
+   "ETV5_pass": true,
+   "SPRY4": 0.2684851258049883,
+   "SPRY4_pass": true,
+   "DUSP6": 0.2285671217519134,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 2,
+   "route": "PI3K inhibitor (not an arrest arm; descriptive)",
+   "G0b": false,
+   "G0c": true,
+   "eligible": false
+  },
+  {
+   "name": "EW8_copanlisib",
+   "source": "GSE279738 E1",
+   "modDelta": -1.0467395026157904,
+   "n_mod": 187,
+   "modDelta2": -1.0666564745327802,
+   "n_mod2": 183,
+   "WEE1": -0.6691141529546698,
+   "WEE1_pass": true,
+   "PKMYT1": -0.942372940518827,
+   "PKMYT1_pass": true,
+   "CDK1": -1.022709674316058,
+   "CDK1_pass": true,
+   "CCNE1": -0.2933236363526923,
+   "CCNE1_pass": true,
+   "CCNE2": -0.9017080799858155,
+   "CCNE2_pass": true,
+   "CDC25A": -1.718492575508781,
+   "CDC25A_pass": true,
+   "CDC25C": -0.9981295239025116,
+   "CDC25C_pass": true,
+   "CDK2": -1.2716187681070323,
+   "CDK2_pass": true,
+   "CHEK1": -0.8122667301843887,
+   "CHEK1_pass": true,
+   "CDC25B": -0.9071926237805403,
+   "CDC25B_pass": true,
+   "ATR": -0.6204618127782755,
+   "ATR_pass": true,
+   "CDKN1A": 0.5878171748861423,
+   "CDKN1A_pass": true,
+   "ETV4": 1.8638484416808914,
+   "ETV4_pass": true,
+   "ETV5": 2.1832612556620323,
+   "ETV5_pass": true,
+   "SPRY4": 1.6746877197153647,
+   "SPRY4_pass": true,
+   "DUSP6": 0.5975616339776892,
+   "DUSP6_pass": true,
+   "n_t": 3,
+   "n_c": 3,
+   "route": "PI3K inhibitor (not an arrest arm; descriptive)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": false
+  },
+  {
+   "name": "TC32_copanlisib",
+   "source": "GSE279738 E1",
+   "modDelta": -1.374949957214773,
+   "n_mod": 186,
+   "modDelta2": -1.0782291327190467,
+   "n_mod2": 182,
+   "WEE1": -0.33641670133972745,
+   "WEE1_pass": true,
+   "PKMYT1": -2.388463652406573,
+   "PKMYT1_pass": true,
+   "CDK1": -2.196887285665225,
+   "CDK1_pass": true,
+   "CCNE1": -1.8169422494166703,
+   "CCNE1_pass": true,
+   "CCNE2": -2.1896331147893426,
+   "CCNE2_pass": true,
+   "CDC25A": -2.272685626745923,
+   "CDC25A_pass": true,
+   "CDC25C": -1.7190841892572677,
+   "CDC25C_pass": true,
+   "CDK2": -1.4062335468061384,
+   "CDK2_pass": true,
+   "CHEK1": -1.3174668642703398,
+   "CHEK1_pass": true,
+   "CDC25B": -0.4145703597163175,
+   "CDC25B_pass": true,
+   "ATR": -0.6736667590937073,
+   "ATR_pass": true,
+   "CDKN1A": -0.5940639977693243,
+   "CDKN1A_pass": true,
+   "ETV4": 0.7237906460381919,
+   "ETV4_pass": false,
+   "ETV5": 1.3668111206102656,
+   "ETV5_pass": true,
+   "SPRY4": 2.8693024197094656,
+   "SPRY4_pass": true,
+   "DUSP6": 1.8264619797350505,
+   "DUSP6_pass": true,
+   "n_t": 3,
+   "n_c": 3,
+   "route": "PI3K inhibitor (not an arrest arm; descriptive)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": false
+  },
+  {
+   "name": "LS8817_palbociclib_day3",
+   "source": "GSE295260 E3",
+   "modDelta": -1.6514001245501717,
+   "n_mod": 187,
+   "modDelta2": -1.1460395173282958,
+   "n_mod2": 182,
+   "WEE1": -1.1957517833536961,
+   "WEE1_pass": true,
+   "PKMYT1": -5.139305337199917,
+   "PKMYT1_pass": true,
+   "CDK1": -5.788501232431734,
+   "CDK1_pass": true,
+   "CCNE1": -1.0017437233292998,
+   "CCNE1_pass": true,
+   "CCNE2": -3.878798748849926,
+   "CCNE2_pass": true,
+   "CDC25A": -3.371390492950713,
+   "CDC25A_pass": true,
+   "CDC25C": -5.246339281023147,
+   "CDC25C_pass": true,
+   "CDK2": -1.9754215438758376,
+   "CDK2_pass": true,
+   "CHEK1": -1.3424178463276277,
+   "CHEK1_pass": true,
+   "CDC25B": -2.0742247277564143,
+   "CDC25B_pass": true,
+   "ATR": -0.21736889440956197,
+   "ATR_pass": true,
+   "CDKN1A": -0.35519529795661064,
+   "CDKN1A_pass": true,
+   "ETV4": -1.4432185877971602,
+   "ETV4_pass": true,
+   "ETV5": -0.0034759249991793695,
+   "ETV5_pass": true,
+   "SPRY4": 0.5159943960136166,
+   "SPRY4_pass": true,
+   "DUSP6": 0.4298334417777667,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 3,
+   "route": "CDK4/6i (unrelated)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": true
+  },
+  {
+   "name": "LS8817_palbociclib_day14",
+   "source": "GSE295260 E3",
+   "modDelta": -1.5930176664836129,
+   "n_mod": 187,
+   "modDelta2": -1.1494662698257936,
+   "n_mod2": 182,
+   "WEE1": -1.490522569486565,
+   "WEE1_pass": true,
+   "PKMYT1": -3.7629535312332303,
+   "PKMYT1_pass": true,
+   "CDK1": -6.517025454573028,
+   "CDK1_pass": true,
+   "CCNE1": -0.9851297273834678,
+   "CCNE1_pass": true,
+   "CCNE2": -3.575350453838057,
+   "CCNE2_pass": true,
+   "CDC25A": -3.1073765333659127,
+   "CDC25A_pass": true,
+   "CDC25C": -4.966228538845224,
+   "CDC25C_pass": true,
+   "CDK2": -1.643794261307571,
+   "CDK2_pass": true,
+   "CHEK1": -1.6538284359661795,
+   "CHEK1_pass": true,
+   "CDC25B": -1.7596958185687797,
+   "CDC25B_pass": true,
+   "ATR": -0.2573358497409224,
+   "ATR_pass": true,
+   "CDKN1A": -2.0108182571550444,
+   "CDKN1A_pass": true,
+   "ETV4": -2.674945325103992,
+   "ETV4_pass": true,
+   "ETV5": 0.10908376225287064,
+   "ETV5_pass": true,
+   "SPRY4": 1.0815820938598728,
+   "SPRY4_pass": true,
+   "DUSP6": 0.7478865704638,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 3,
+   "route": "CDK4/6i (unrelated)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": true
+  },
+  {
+   "name": "LS8817_palbociclib_day21",
+   "source": "GSE295260 E3",
+   "modDelta": -1.4519421347768082,
+   "n_mod": 187,
+   "modDelta2": -1.064762717448935,
+   "n_mod2": 182,
+   "WEE1": -1.6563264592121847,
+   "WEE1_pass": true,
+   "PKMYT1": -3.6323210200866933,
+   "PKMYT1_pass": true,
+   "CDK1": -6.732655918814993,
+   "CDK1_pass": true,
+   "CCNE1": -1.014530508294353,
+   "CCNE1_pass": true,
+   "CCNE2": -4.095116453390482,
+   "CCNE2_pass": true,
+   "CDC25A": -3.1576956523537802,
+   "CDC25A_pass": true,
+   "CDC25C": -3.590638316028058,
+   "CDC25C_pass": true,
+   "CDK2": -1.5929495290537314,
+   "CDK2_pass": true,
+   "CHEK1": -1.8571305103845566,
+   "CHEK1_pass": true,
+   "CDC25B": -2.0432612258595455,
+   "CDC25B_pass": true,
+   "ATR": -0.07117943137840044,
+   "ATR_pass": true,
+   "CDKN1A": -2.476933644878743,
+   "CDKN1A_pass": true,
+   "ETV4": -1.3911315005651934,
+   "ETV4_pass": true,
+   "ETV5": 0.01152801278055371,
+   "ETV5_pass": true,
+   "SPRY4": 0.8777730801055164,
+   "SPRY4_pass": true,
+   "DUSP6": 0.10547522084514149,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 3,
+   "route": "CDK4/6i (unrelated)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": true
+  },
+  {
+   "name": "LS8817_palbociclib_day28",
+   "source": "GSE295260 E3",
+   "modDelta": -1.3502717559806783,
+   "n_mod": 187,
+   "modDelta2": -1.1450515979527482,
+   "n_mod2": 182,
+   "WEE1": -1.5694350010230629,
+   "WEE1_pass": true,
+   "PKMYT1": -2.920285501319743,
+   "PKMYT1_pass": true,
+   "CDK1": -6.032814557110191,
+   "CDK1_pass": true,
+   "CCNE1": -0.7050625218020361,
+   "CCNE1_pass": true,
+   "CCNE2": -4.074901518704554,
+   "CCNE2_pass": true,
+   "CDC25A": -2.54717631239998,
+   "CDC25A_pass": true,
+   "CDC25C": -3.728255872256729,
+   "CDC25C_pass": true,
+   "CDK2": -1.3726182945380376,
+   "CDK2_pass": true,
+   "CHEK1": -1.501599040052504,
+   "CHEK1_pass": true,
+   "CDC25B": -1.8517638695338796,
+   "CDC25B_pass": true,
+   "ATR": -0.1002469458753179,
+   "ATR_pass": true,
+   "CDKN1A": -2.2974629308319052,
+   "CDKN1A_pass": true,
+   "ETV4": -2.4771043256914167,
+   "ETV4_pass": true,
+   "ETV5": -0.01013062527575137,
+   "ETV5_pass": true,
+   "SPRY4": 1.343178607457566,
+   "SPRY4_pass": true,
+   "DUSP6": -0.08753574900989314,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 3,
+   "route": "CDK4/6i (unrelated)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": true
+  },
+  {
+   "name": "LS8817_doxorubicin_day3",
+   "source": "GSE295260 E3",
+   "modDelta": -0.33315788677213654,
+   "n_mod": 187,
+   "modDelta2": -0.38091831248043384,
+   "n_mod2": 182,
+   "WEE1": -0.6953635567439402,
+   "WEE1_pass": true,
+   "PKMYT1": 0.03963675584254922,
+   "PKMYT1_pass": true,
+   "CDK1": -0.5913771901276377,
+   "CDK1_pass": true,
+   "CCNE1": 0.26099324379303646,
+   "CCNE1_pass": true,
+   "CCNE2": 0.45653626456357443,
+   "CCNE2_pass": true,
+   "CDC25A": 0.14082678345448407,
+   "CDC25A_pass": true,
+   "CDC25C": -1.1563587166331137,
+   "CDC25C_pass": true,
+   "CDK2": -0.2625842747998881,
+   "CDK2_pass": true,
+   "CHEK1": -0.4435370650206174,
+   "CHEK1_pass": true,
+   "CDC25B": -0.31500784606771504,
+   "CDC25B_pass": true,
+   "ATR": -0.36388876215506727,
+   "ATR_pass": true,
+   "CDKN1A": 2.4827897321807466,
+   "CDKN1A_pass": true,
+   "ETV4": 0.4013583923836874,
+   "ETV4_pass": true,
+   "ETV5": 0.478585201557463,
+   "ETV5_pass": true,
+   "SPRY4": 1.5981276569994671,
+   "SPRY4_pass": true,
+   "DUSP6": 0.7437546681751801,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 3,
+   "route": "DNA damage (NOT unrelated \u2014 loads the checkpoint; negative control)",
+   "G0b": false,
+   "G0c": true,
+   "eligible": false
+  },
+  {
+   "name": "LS8817_doxorubicin_day14",
+   "source": "GSE295260 E3",
+   "modDelta": -0.9887208803150553,
+   "n_mod": 187,
+   "modDelta2": -0.9020178361138607,
+   "n_mod2": 182,
+   "WEE1": -0.9893844266418412,
+   "WEE1_pass": true,
+   "PKMYT1": -1.3029482021582712,
+   "PKMYT1_pass": true,
+   "CDK1": -1.7873531325472385,
+   "CDK1_pass": true,
+   "CCNE1": 0.054907884977511756,
+   "CCNE1_pass": true,
+   "CCNE2": -0.4416898885848255,
+   "CCNE2_pass": true,
+   "CDC25A": -0.6644066929579875,
+   "CDC25A_pass": true,
+   "CDC25C": -1.7803763267808597,
+   "CDC25C_pass": true,
+   "CDK2": -1.0802647367089193,
+   "CDK2_pass": true,
+   "CHEK1": -1.0319114624884502,
+   "CHEK1_pass": true,
+   "CDC25B": -1.5151089518570604,
+   "CDC25B_pass": true,
+   "ATR": -0.13592058522727868,
+   "ATR_pass": true,
+   "CDKN1A": 2.4627006701787835,
+   "CDKN1A_pass": true,
+   "ETV4": -0.6468447599428204,
+   "ETV4_pass": true,
+   "ETV5": 0.3232870842403077,
+   "ETV5_pass": true,
+   "SPRY4": 1.7917110108400243,
+   "SPRY4_pass": true,
+   "DUSP6": 0.6528147398773942,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 3,
+   "route": "DNA damage (NOT unrelated \u2014 loads the checkpoint; negative control)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": false
+  },
+  {
+   "name": "LS8817_doxorubicin_day21",
+   "source": "GSE295260 E3",
+   "modDelta": -1.517573299682737,
+   "n_mod": 187,
+   "modDelta2": -1.2556256264404118,
+   "n_mod2": 182,
+   "WEE1": -1.342980185447967,
+   "WEE1_pass": true,
+   "PKMYT1": -2.685058984177223,
+   "PKMYT1_pass": true,
+   "CDK1": -3.3637830519014624,
+   "CDK1_pass": true,
+   "CCNE1": -0.3631672594016777,
+   "CCNE1_pass": true,
+   "CCNE2": -2.0018854947920115,
+   "CCNE2_pass": true,
+   "CDC25A": -1.9176891742530522,
+   "CDC25A_pass": true,
+   "CDC25C": -3.154357983123922,
+   "CDC25C_pass": true,
+   "CDK2": -1.940608232425559,
+   "CDK2_pass": true,
+   "CHEK1": -1.6770023797145068,
+   "CHEK1_pass": true,
+   "CDC25B": -1.9780113587529424,
+   "CDC25B_pass": true,
+   "ATR": 0.10856378269774325,
+   "ATR_pass": true,
+   "CDKN1A": 2.34473341170669,
+   "CDKN1A_pass": true,
+   "ETV4": -1.3790788833529488,
+   "ETV4_pass": true,
+   "ETV5": 0.031042498894390036,
+   "ETV5_pass": true,
+   "SPRY4": 1.3268630585358894,
+   "SPRY4_pass": true,
+   "DUSP6": -0.3423979824232415,
+   "DUSP6_pass": true,
+   "n_t": 2,
+   "n_c": 3,
+   "route": "DNA damage (NOT unrelated \u2014 loads the checkpoint; negative control)",
+   "G0b": true,
+   "G0c": true,
+   "eligible": false
+  },
+  {
+   "name": "MCF7_fulv+palbo_dayGE3",
+   "source": "GSE295260 E4",
+   "modDelta": 0.28443007944995724,
+   "n_mod": 179,
+   "modDelta2": 0.24358308999273692,
+   "n_mod2": 173,
+   "WEE1": 0.5783263764217814,
+   "WEE1_pass": true,
+   "PKMYT1": 0.7029089470412426,
+   "PKMYT1_pass": true,
+   "CDK1": 0.6721704416930532,
+   "CDK1_pass": true,
+   "CCNE1": 0.7478742718353617,
+   "CCNE1_pass": true,
+   "CCNE2": 0.012837260502712056,
+   "CCNE2_pass": true,
+   "CDC25A": 1.064442475893708,
+   "CDC25A_pass": true,
+   "CDC25C": 0.3981109969231609,
+   "CDC25C_pass": true,
+   "CDK2": 0.36019497986866655,
+   "CDK2_pass": true,
+   "CHEK1": 0.2533103189296626,
+   "CHEK1_pass": true,
+   "CDC25B": 0.0797807896375824,
+   "CDC25B_pass": true,
+   "ATR": -0.283712500730958,
+   "ATR_pass": true,
+   "CDKN1A": 0.10552645045142306,
+   "CDKN1A_pass": true,
+   "ETV4": -0.267723228748436,
+   "ETV4_pass": true,
+   "ETV5": -0.07852074441177548,
+   "ETV5_pass": false,
+   "SPRY4": 0.21653431281536795,
+   "SPRY4_pass": false,
+   "DUSP6": 0.8069665382182856,
+   "DUSP6_pass": true,
+   "n_t": 5,
+   "n_c": 3,
+   "route": "CDK4/6i + fulvestrant (unrelated to WEE1/fusion; ER arm confound)",
+   "G0b": false,
+   "G0c": true,
+   "eligible": false
+  }
+ ],
+ "out": {
+  "provenance": {
+   "fusion_arm": "GSE248116 CDS1,CDS2 (n_lines 2, n_patients NOT ESTABLISHED) + GSE60740 IB120 (n_lines 1)",
+   "arrest_ewing": "GSE279738 A673/EW8/TC32: n_lines 3; n_patients 3 (PT-IAac7b, PT-m8xCzo, PT-eQaQl0)",
+   "arrest_lipo": "GSE295260 LS8817: n_lines 1, n_patients 1 (patient-derived)",
+   "arrest_breast": "GSE295260 MCF7: n_lines 1"
+  },
+  "verdict": "INDETERMINATE (negative-control gate failed)",
+  "res": {
+   "WEE1": {
+    "obs_median": 0.9143161494999994,
+    "pred_median": -1.0785931974777763,
+    "resid_median": 2.0027135293742253,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": 0.894,
+      "pred": -1.191,
+      "resid": 2.085
+     },
+     "CDS1_KDS": {
+      "obs": 0.924,
+      "pred": -1.079,
+      "resid": 2.003
+     },
+     "CDS2_KDQ": {
+      "obs": 0.759,
+      "pred": -0.849,
+      "resid": 1.608
+     },
+     "CDS2_KDS": {
+      "obs": 1.038,
+      "pred": -0.949,
+      "resid": 1.987
+     },
+     "IB120_shRNA": {
+      "obs": 0.914,
+      "pred": -1.404,
+      "resid": 2.318
+     }
+    }
+   },
+   "PKMYT1": {
+    "obs_median": -1.468516972080125,
+    "pred_median": -2.192016352449561,
+    "resid_median": 0.3340158542648184,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -2.318,
+      "pred": -2.421,
+      "resid": 0.103
+     },
+     "CDS1_KDS": {
+      "obs": -1.858,
+      "pred": -2.192,
+      "resid": 0.334
+     },
+     "CDS2_KDQ": {
+      "obs": -1.45,
+      "pred": -1.726,
+      "resid": 0.277
+     },
+     "CDS2_KDS": {
+      "obs": -1.469,
+      "pred": -1.929,
+      "resid": 0.46
+     },
+     "IB120_shRNA": {
+      "obs": -1.285,
+      "pred": -2.854,
+      "resid": 1.569
+     }
+    }
+   },
+   "CDK1": {
+    "obs_median": -2.2724993510757736,
+    "pred_median": -3.252739949447042,
+    "resid_median": 0.9030873668574038,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -2.507,
+      "pred": -3.592,
+      "resid": 1.084
+     },
+     "CDS1_KDS": {
+      "obs": -2.272,
+      "pred": -3.253,
+      "resid": 0.98
+     },
+     "CDS2_KDQ": {
+      "obs": -1.769,
+      "pred": -2.562,
+      "resid": 0.793
+     },
+     "CDS2_KDS": {
+      "obs": -1.959,
+      "pred": -2.862,
+      "resid": 0.903
+     },
+     "IB120_shRNA": {
+      "obs": -3.653,
+      "pred": -4.234,
+      "resid": 0.581
+     }
+    }
+   },
+   "CCNE1": {
+    "obs_median": -1.5830734031052227,
+    "pred_median": -0.5629111400589938,
+    "resid_median": -1.0201622630462288,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -2.65,
+      "pred": -0.622,
+      "resid": -2.029
+     },
+     "CDS1_KDS": {
+      "obs": -1.583,
+      "pred": -0.563,
+      "resid": -1.02
+     },
+     "CDS2_KDQ": {
+      "obs": -1.414,
+      "pred": -0.443,
+      "resid": -0.971
+     },
+     "CDS2_KDS": {
+      "obs": -1.207,
+      "pred": -0.495,
+      "resid": -0.712
+     },
+     "IB120_shRNA": {
+      "obs": -2.618,
+      "pred": -0.733,
+      "resid": -1.885
+     }
+    }
+   },
+   "CCNE2": {
+    "obs_median": -1.795731852796422,
+    "pred_median": -2.179618374366158,
+    "resid_median": 0.021690499199207958,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -2.582,
+      "pred": -2.407,
+      "resid": -0.175
+     },
+     "CDS1_KDS": {
+      "obs": -1.796,
+      "pred": -2.18,
+      "resid": 0.384
+     },
+     "CDS2_KDQ": {
+      "obs": -1.695,
+      "pred": -1.716,
+      "resid": 0.022
+     },
+     "CDS2_KDS": {
+      "obs": -1.51,
+      "pred": -1.918,
+      "resid": 0.408
+     },
+     "IB120_shRNA": {
+      "obs": -3.968,
+      "pred": -2.837,
+      "resid": -1.131
+     }
+    }
+   },
+   "CDC25A": {
+    "obs_median": -1.569598113437051,
+    "pred_median": -1.810126040042755,
+    "resid_median": 0.176910953561767,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -1.664,
+      "pred": -1.999,
+      "resid": 0.335
+     },
+     "CDS1_KDS": {
+      "obs": -1.633,
+      "pred": -1.81,
+      "resid": 0.177
+     },
+     "CDS2_KDQ": {
+      "obs": -1.537,
+      "pred": -1.426,
+      "resid": -0.111
+     },
+     "CDS2_KDS": {
+      "obs": -1.57,
+      "pred": -1.593,
+      "resid": 0.023
+     },
+     "IB120_shRNA": {
+      "obs": -1.425,
+      "pred": -2.356,
+      "resid": 0.931
+     }
+    }
+   },
+   "CDC25C": {
+    "obs_median": -1.7560139325315016,
+    "pred_median": -2.2948688925639678,
+    "resid_median": 0.43521878629184485,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -2.099,
+      "pred": -2.534,
+      "resid": 0.435
+     },
+     "CDS1_KDS": {
+      "obs": -1.756,
+      "pred": -2.295,
+      "resid": 0.539
+     },
+     "CDS2_KDQ": {
+      "obs": -1.533,
+      "pred": -1.807,
+      "resid": 0.275
+     },
+     "CDS2_KDS": {
+      "obs": -1.723,
+      "pred": -2.019,
+      "resid": 0.296
+     },
+     "IB120_shRNA": {
+      "obs": -2.136,
+      "pred": -2.988,
+      "resid": 0.852
+     }
+    }
+   },
+   "CDK2": {
+    "obs_median": -0.9357534608358193,
+    "pred_median": -1.1100511712362442,
+    "resid_median": 0.17429771040042485,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -0.873,
+      "pred": -1.226,
+      "resid": 0.353
+     },
+     "CDS1_KDS": {
+      "obs": -0.936,
+      "pred": -1.11,
+      "resid": 0.174
+     },
+     "CDS2_KDQ": {
+      "obs": -0.795,
+      "pred": -0.874,
+      "resid": 0.079
+     },
+     "CDS2_KDS": {
+      "obs": -0.953,
+      "pred": -0.977,
+      "resid": 0.024
+     },
+     "IB120_shRNA": {
+      "obs": -1.169,
+      "pred": -1.445,
+      "resid": 0.277
+     }
+    }
+   },
+   "CHEK1": {
+    "obs_median": -0.27168459347415386,
+    "pred_median": -1.1869396643734975,
+    "resid_median": 0.9152550708993437,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -0.096,
+      "pred": -1.311,
+      "resid": 1.215
+     },
+     "CDS1_KDS": {
+      "obs": -0.272,
+      "pred": -1.187,
+      "resid": 0.915
+     },
+     "CDS2_KDQ": {
+      "obs": -0.92,
+      "pred": -0.935,
+      "resid": 0.015
+     },
+     "CDS2_KDS": {
+      "obs": -0.848,
+      "pred": -1.044,
+      "resid": 0.197
+     },
+     "IB120_shRNA": {
+      "obs": 0.214,
+      "pred": -1.545,
+      "resid": 1.759
+     }
+    }
+   },
+   "CDC25B": {
+    "obs_median": -0.02611030470904474,
+    "pred_median": -1.0250676702817894,
+    "resid_median": 0.9989573655727446,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -0.247,
+      "pred": -1.132,
+      "resid": 0.885
+     },
+     "CDS1_KDS": {
+      "obs": -0.026,
+      "pred": -1.025,
+      "resid": 0.999
+     },
+     "CDS2_KDQ": {
+      "obs": 0.423,
+      "pred": -0.807,
+      "resid": 1.23
+     },
+     "CDS2_KDS": {
+      "obs": 0.553,
+      "pred": -0.902,
+      "resid": 1.455
+     },
+     "IB120_shRNA": {
+      "obs": -1.954,
+      "pred": -1.334,
+      "resid": -0.619
+     }
+    }
+   },
+   "ATR": {
+    "obs_median": 0.12192399496544137,
+    "pred_median": -0.09833591220547817,
+    "resid_median": 0.23051030267026573,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": 0.122,
+      "pred": -0.109,
+      "resid": 0.231
+     },
+     "CDS1_KDS": {
+      "obs": -0.406,
+      "pred": -0.098,
+      "resid": -0.308
+     },
+     "CDS2_KDQ": {
+      "obs": 0.284,
+      "pred": -0.077,
+      "resid": 0.361
+     },
+     "CDS2_KDS": {
+      "obs": -0.148,
+      "pred": -0.087,
+      "resid": -0.061
+     },
+     "IB120_shRNA": {
+      "obs": 0.604,
+      "pred": -0.128,
+      "resid": 0.732
+     }
+    }
+   },
+   "CDKN1A": {
+    "obs_median": 0.29650754797205714,
+    "pred_median": -0.7367518310298032,
+    "resid_median": 1.0332593790018603,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -0.056,
+      "pred": -0.814,
+      "resid": 0.757
+     },
+     "CDS1_KDS": {
+      "obs": 0.297,
+      "pred": -0.737,
+      "resid": 1.033
+     },
+     "CDS2_KDQ": {
+      "obs": 0.179,
+      "pred": -0.58,
+      "resid": 0.759
+     },
+     "CDS2_KDS": {
+      "obs": 0.48,
+      "pred": -0.648,
+      "resid": 1.129
+     },
+     "IB120_shRNA": {
+      "obs": 1.069,
+      "pred": -0.959,
+      "resid": 2.028
+     }
+    }
+   },
+   "ETV4": {
+    "obs_median": -1.4343784454264128,
+    "pred_median": -0.8109896789881574,
+    "resid_median": -0.7957054954858312,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -2.859,
+      "pred": -0.896,
+      "resid": -1.963
+     },
+     "CDS1_KDS": {
+      "obs": -1.065,
+      "pred": -0.811,
+      "resid": -0.254
+     },
+     "CDS2_KDQ": {
+      "obs": -1.434,
+      "pred": -0.639,
+      "resid": -0.796
+     },
+     "CDS2_KDS": {
+      "obs": -1.397,
+      "pred": -0.714,
+      "resid": -0.683
+     },
+     "IB120_shRNA": {
+      "obs": -3.965,
+      "pred": -1.056,
+      "resid": -2.909
+     }
+    }
+   },
+   "ETV5": {
+    "obs_median": -1.6038955905633934,
+    "pred_median": 0.007367848163676152,
+    "resid_median": -1.6096979397711915,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -3.246,
+      "pred": 0.008,
+      "resid": -3.254
+     },
+     "CDS1_KDS": {
+      "obs": -1.254,
+      "pred": 0.007,
+      "resid": -1.261
+     },
+     "CDS2_KDQ": {
+      "obs": -1.604,
+      "pred": 0.006,
+      "resid": -1.61
+     },
+     "CDS2_KDS": {
+      "obs": -1.457,
+      "pred": 0.006,
+      "resid": -1.463
+     },
+     "IB120_shRNA": {
+      "obs": -2.57,
+      "pred": 0.01,
+      "resid": -2.58
+     }
+    }
+   },
+   "SPRY4": {
+    "obs_median": -1.5127939923382252,
+    "pred_median": 0.371079363168519,
+    "resid_median": -1.8050274913299815,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": -0.491,
+      "pred": 0.41,
+      "resid": -0.9
+     },
+     "CDS1_KDS": {
+      "obs": -0.899,
+      "pred": 0.371,
+      "resid": -1.27
+     },
+     "CDS2_KDQ": {
+      "obs": -1.513,
+      "pred": 0.292,
+      "resid": -1.805
+     },
+     "CDS2_KDS": {
+      "obs": -1.678,
+      "pred": 0.327,
+      "resid": -2.004
+     },
+     "IB120_shRNA": {
+      "obs": -2.797,
+      "pred": 0.483,
+      "resid": -3.28
+     }
+    }
+   },
+   "DUSP6": {
+    "obs_median": -1.0992985660160786,
+    "pred_median": 0.24153685929017374,
+    "resid_median": -1.2895143757101142,
+    "per_contrast": {
+     "CDS1_KDQ": {
+      "obs": 1.431,
+      "pred": 0.267,
+      "resid": 1.164
+     },
+     "CDS1_KDS": {
+      "obs": 0.787,
+      "pred": 0.242,
+      "resid": 0.545
+     },
+     "CDS2_KDQ": {
+      "obs": -1.099,
+      "pred": 0.19,
+      "resid": -1.29
+     },
+     "CDS2_KDS": {
+      "obs": -1.295,
+      "pred": 0.213,
+      "resid": -1.508
+     },
+     "IB120_shRNA": {
+      "obs": -1.381,
+      "pred": 0.314,
+      "resid": -1.695
+     }
+    }
+   }
+  },
+  "genomewide": {
+   "A673_ribociclib": {
+    "n_genes": 13183,
+    "rho": 0.07,
+    "wee1_pctile_in_arm": 1.3,
+    "wee1_pctile_in_fusion": 93.1
+   },
+   "EW8_ribociclib": {
+    "n_genes": 13183,
+    "rho": 0.166,
+    "wee1_pctile_in_arm": 0.5,
+    "wee1_pctile_in_fusion": 93.1
+   },
+   "TC32_ribociclib": {
+    "n_genes": 13183,
+    "rho": 0.301,
+    "wee1_pctile_in_arm": 0.8,
+    "wee1_pctile_in_fusion": 93.1
+   },
+   "LS8817_palbociclib_day3": {
+    "n_genes": 13692,
+    "rho": 0.38,
+    "wee1_pctile_in_arm": 5.8,
+    "wee1_pctile_in_fusion": 93.7
+   },
+   "LS8817_palbociclib_day14": {
+    "n_genes": 13692,
+    "rho": 0.357,
+    "wee1_pctile_in_arm": 4.4,
+    "wee1_pctile_in_fusion": 93.7
+   },
+   "LS8817_palbociclib_day21": {
+    "n_genes": 13692,
+    "rho": 0.322,
+    "wee1_pctile_in_arm": 3.4,
+    "wee1_pctile_in_fusion": 93.7
+   },
+   "LS8817_palbociclib_day28": {
+    "n_genes": 13692,
+    "rho": 0.274,
+    "wee1_pctile_in_arm": 3.7,
+    "wee1_pctile_in_fusion": 93.7
+   },
+   "LS8817_doxorubicin_day3": {
+    "n_genes": 13692,
+    "rho": 0.111,
+    "wee1_pctile_in_arm": 9.9,
+    "wee1_pctile_in_fusion": 93.7
+   },
+   "LS8817_doxorubicin_day14": {
+    "n_genes": 13692,
+    "rho": 0.211,
+    "wee1_pctile_in_arm": 7.6,
+    "wee1_pctile_in_fusion": 93.7
+   },
+   "LS8817_doxorubicin_day21": {
+    "n_genes": 13692,
+    "rho": 0.274,
+    "wee1_pctile_in_arm": 5.2,
+    "wee1_pctile_in_fusion": 93.7
+   },
+   "MCF7_fulv+palbo_dayGE3": {
+    "n_genes": 14607,
+    "rho": -0.012,
+    "wee1_pctile_in_arm": 95.4,
+    "wee1_pctile_in_fusion": 93.4
+   }
+  },
+  "posthoc_rank_in_e2f": {
+   "CDS1_KDQ": [
+    99.5,
+    188
+   ],
+   "CDS1_KDS": [
+    100.0,
+    188
+   ],
+   "CDS2_KDQ": [
+    99.5,
+    188
+   ],
+   "CDS2_KDS": [
+    99.5,
+    188
+   ],
+   "A673_ribociclib": [
+    17.6,
+    188
+   ],
+   "EW8_ribociclib": [
+    8.0,
+    188
+   ],
+   "TC32_ribociclib": [
+    18.1,
+    188
+   ],
+   "LS8817_palbociclib_day3": [
+    63.3,
+    188
+   ],
+   "LS8817_palbociclib_day28": [
+    45.2,
+    188
+   ],
+   "LS8817_doxorubicin_day21": [
+    58.0,
+    188
+   ]
+  }
+ }
+}

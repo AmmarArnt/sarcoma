@@ -1,0 +1,66 @@
+POLE
+POLE2
+POLE3
+POLQ
+RAD51
+BRCA1
+BRCA2
+PALB2
+FANCA
+FANCD2
+ATM
+ATR
+CHK1
+WEE1
+CDK2
+CCNE1
+MKI67
+PCNA
+E2F1
+DREAM complex
+p21
+SLFN11
+EWSR1
+FLI1
+CIC
+DUX4
+gamma-H2AX
+53BP1
+DNA polymerase epsilon
+RAD51 foci
+homologous recombination
+microhomology-mediated end joining
+nucleotide excision repair
+Fanconi anemia
+interstrand crosslink
+DNA repair
+Ewing sarcoma
+CIC-DUX4 sarcoma
+osteosarcoma
+rhabdomyosarcoma
+doxorubicin
+ifosfamide
+cyclophosphamide
+etoposide
+vincristine
+melphalan
+4-hydroperoxycyclophosphamide
+mafosfamide
+temozolomide
+carboplatin
+cisplatin
+hydroxyurea
+belinostat
+PCI-24781
+ganetespib
+tagtociclib
+pazopanib
+zinc
+magnesium
+folate
+vitamin B12
+vitamin B6
+selenium
+nicotinamide riboside
+nicotinamide mononucleotide
+NAD+

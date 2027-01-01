@@ -1,0 +1,258 @@
+model	label	text	confidence	start	end
+dna_detection_supermedical	DNA	POLE
+POLE2
+POLE3
+POLQ	0.583	0	21
+dna_detection_supermedical	protein	RAD51
+BRCA1	0.339	22	33
+dna_detection_supermedical	protein	BRCA2
+PALB2
+FANCA
+FANCD2
+ATM
+ATR	0.534	34	66
+dna_detection_supermedical	protein	E2F1
+DREAM complex
+p21
+SLFN11
+EWSR1
+FLI1
+CIC
+DUX4
+gamma-H2AX
+53BP1
+DNA polymerase epsilon
+RAD51 foci	0.770	99	199
+dna_detection_supermedical	protein	vitamin B12
+vitamin B6	0.865	633	655
+genome_detection_bioclinical	GENE/PROTEIN	POLE
+POLE2
+POLE3
+POLQ
+RAD51
+BRCA1
+BRCA2
+PALB2
+FANCA
+FANCD2	0.852	0	58
+genome_detection_bioclinical	GENE/PROTEIN	CHK1
+WEE1
+CDK2
+CCNE1
+MKI67
+PCNA
+E2F1
+DREAM complex
+p21
+SLFN11
+EWSR1
+FLI1
+CIC
+DUX4
+gamma-H2AX
+53BP1
+DNA polymerase epsilon
+RAD51	0.863	67	194
+genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.835	349	357
+genome_detection_bioclinical	GENE/PROTEIN	doxorubicin	0.902	396	407
+genome_detection_bioclinical	GENE/PROTEIN	ganetespib
+tagtociclib
+pazopanib	0.864	578	610
+genome_detection_bioclinical	GENE/PROTEIN	B6	0.486	653	655
+protein_detection_pubmed	protein	POLE
+POLE2
+POLE3
+POLQ
+RAD51
+BRCA1
+BRCA2
+PALB2
+FANCA
+FANCD2
+ATM
+ATR
+CHK1
+WEE1
+CDK2
+CCNE1
+MKI67
+PCNA
+E2F1	0.941	0	103
+protein_detection_pubmed	protein	p21
+SLFN11
+EWSR1
+FLI1
+CIC
+DUX4
+gamma-H2AX
+53BP1	0.934	118	165
+protein_detection_pubmed	protein_complex	DNA polymerase epsilon	0.725	166	188
+protein_detection_pubmed	protein	RAD51	0.928	189	194
+protein_detection_pubmed	protein	CIC-DUX4	0.912	349	357
+## second pass: entities joined into one sentence
+model	label	text	confidence	start	end
+dna_detection_supermedical	DNA	POLE	0.754	28	32
+dna_detection_supermedical	DNA	POLE2	0.790	34	39
+dna_detection_supermedical	DNA	POLE3	0.797	41	46
+dna_detection_supermedical	DNA	POLQ	0.805	48	52
+dna_detection_supermedical	DNA	RAD51	0.741	54	59
+dna_detection_supermedical	DNA	BRCA1	0.804	61	66
+dna_detection_supermedical	DNA	BRCA2	0.820	68	73
+dna_detection_supermedical	DNA	PALB2	0.807	75	80
+dna_detection_supermedical	DNA	FANCA	0.788	82	87
+dna_detection_supermedical	DNA	FANCD2	0.793	89	95
+dna_detection_supermedical	DNA	ATM	0.703	97	100
+dna_detection_supermedical	DNA	ATR	0.722	102	105
+dna_detection_supermedical	DNA	CHK1	0.682	107	111
+dna_detection_supermedical	DNA	WEE1	0.663	113	117
+dna_detection_supermedical	DNA	CDK2	0.607	119	123
+dna_detection_supermedical	DNA	CCNE1	0.623	125	130
+dna_detection_supermedical	DNA	MKI67	0.548	132	137
+dna_detection_supermedical	DNA	PCNA	0.549	139	143
+dna_detection_supermedical	DNA	E2F1	0.515	145	149
+dna_detection_supermedical	protein	DREAM complex	0.750	151	164
+dna_detection_supermedical	DNA	p21	0.525	166	169
+dna_detection_supermedical	protein	SLFN11	0.505	171	177
+dna_detection_supermedical	protein	EWSR1	0.510	179	184
+dna_detection_supermedical	DNA	FLI1	0.490	186	190
+dna_detection_supermedical	DNA	CIC	0.502	192	195
+dna_detection_supermedical	DNA	DUX4	0.505	197	201
+dna_detection_supermedical	protein	4	0.490	200	201
+dna_detection_supermedical	protein	gamma-H2AX	0.571	203	213
+dna_detection_supermedical	DNA	53BP1	0.482	215	220
+dna_detection_supermedical	protein	BP1	0.507	217	220
+dna_detection_supermedical	protein	DNA polymerase epsilon	0.641	222	244
+dna_detection_supermedical	DNA	RAD51	0.548	246	251
+dna_detection_supermedical	protein	foci	0.482	252	256
+dna_detection_supermedical	protein	B12	0.689	729	732
+dna_detection_supermedical	protein	B6	0.626	742	744
+genome_detection_bioclinical	GENE/PROTEIN	POLE	0.776	28	32
+genome_detection_bioclinical	GENE/PROTEIN	POLE2	0.926	34	39
+genome_detection_bioclinical	GENE/PROTEIN	POLE3	0.939	41	46
+genome_detection_bioclinical	GENE/PROTEIN	POLQ	0.943	48	52
+genome_detection_bioclinical	GENE/PROTEIN	RAD51	0.955	54	59
+genome_detection_bioclinical	GENE/PROTEIN	BRCA1	0.949	61	66
+genome_detection_bioclinical	GENE/PROTEIN	BRCA2	0.944	68	73
+genome_detection_bioclinical	GENE/PROTEIN	PALB2	0.947	75	80
+genome_detection_bioclinical	GENE/PROTEIN	FANCA	0.926	82	87
+genome_detection_bioclinical	GENE/PROTEIN	FANCD2	0.935	89	95
+genome_detection_bioclinical	GENE/PROTEIN	CHK1	0.945	107	111
+genome_detection_bioclinical	GENE/PROTEIN	WEE1	0.943	113	117
+genome_detection_bioclinical	GENE/PROTEIN	CDK2	0.800	119	123
+genome_detection_bioclinical	GENE/PROTEIN	CCNE1	0.827	125	130
+genome_detection_bioclinical	GENE/PROTEIN	MKI67	0.886	132	137
+genome_detection_bioclinical	GENE/PROTEIN	E2F1	0.871	145	149
+genome_detection_bioclinical	GENE/PROTEIN	SLFN11	0.794	171	177
+genome_detection_bioclinical	GENE/PROTEIN	EWSR1	0.943	179	184
+genome_detection_bioclinical	GENE/PROTEIN	FLI1	0.940	186	190
+genome_detection_bioclinical	GENE/PROTEIN	CIC	0.826	192	195
+genome_detection_bioclinical	GENE/PROTEIN	DUX4	0.753	197	201
+genome_detection_bioclinical	GENE/PROTEIN	gamma-H2AX	0.959	203	213
+genome_detection_bioclinical	GENE/PROTEIN	53BP1	0.885	215	220
+genome_detection_bioclinical	GENE/PROTEIN	DNA polymerase epsilon	0.834	222	244
+genome_detection_bioclinical	GENE/PROTEIN	RAD51	0.940	246	251
+genome_detection_bioclinical	GENE/PROTEIN	CIC-DUX4	0.753	414	422
+genome_detection_bioclinical	GENE/PROTEIN	ganetespib	0.860	660	670
+genome_detection_bioclinical	GENE/PROTEIN	tagtociclib	0.908	672	683
+protein_detection_pubmed	protein	POLE	0.934	28	32
+protein_detection_pubmed	protein	POLE2	0.933	34	39
+protein_detection_pubmed	protein	POLE3	0.934	41	46
+protein_detection_pubmed	protein	POLQ	0.930	48	52
+protein_detection_pubmed	protein	RAD51	0.937	54	59
+protein_detection_pubmed	protein	BRCA1	0.936	61	66
+protein_detection_pubmed	protein	BRCA2	0.933	68	73
+protein_detection_pubmed	protein	PALB2	0.935	75	80
+protein_detection_pubmed	protein	FANCA	0.932	82	87
+protein_detection_pubmed	protein	FANCD2	0.936	89	95
+protein_detection_pubmed	protein	ATM	0.933	97	100
+protein_detection_pubmed	protein	ATR	0.930	102	105
+protein_detection_pubmed	protein	CHK1	0.933	107	111
+protein_detection_pubmed	protein	WEE1	0.933	113	117
+protein_detection_pubmed	protein	CDK2	0.933	119	123
+protein_detection_pubmed	protein	CCNE1	0.933	125	130
+protein_detection_pubmed	protein	MKI67	0.933	132	137
+protein_detection_pubmed	protein	PCNA	0.929	139	143
+protein_detection_pubmed	protein	E2F1	0.930	145	149
+protein_detection_pubmed	protein	DREAM	0.457	151	156
+protein_detection_pubmed	protein_complex	complex	0.588	157	164
+protein_detection_pubmed	protein	p21	0.925	166	169
+protein_detection_pubmed	protein	SLFN11	0.934	171	177
+protein_detection_pubmed	protein	EWSR1	0.930	179	184
+protein_detection_pubmed	protein	FLI1	0.932	186	190
+protein_detection_pubmed	protein	CIC	0.916	192	195
+protein_detection_pubmed	protein	DUX4	0.926	197	201
+protein_detection_pubmed	protein	gamma-H2AX	0.912	203	213
+protein_detection_pubmed	protein	53BP1	0.931	215	220
+protein_detection_pubmed	protein	DNA polymerase epsilon	0.758	222	244
+protein_detection_pubmed	protein	RAD51	0.932	246	251
+protein_detection_pubmed	protein_familiy_or_group	Fanconi anemia	0.539	348	362
+protein_detection_pubmed	protein	CIC-DUX4	0.926	414	422
+## third pass: --team v2-lead (chemical/disease models), entities joined into one sentence
+model	label	text	confidence	start	end
+dna_detection_supermedical	DNA	POLE	0.754	28	32
+dna_detection_supermedical	DNA	POLE2	0.790	34	39
+dna_detection_supermedical	DNA	POLE3	0.797	41	46
+dna_detection_supermedical	DNA	POLQ	0.805	48	52
+dna_detection_supermedical	DNA	RAD51	0.741	54	59
+dna_detection_supermedical	DNA	BRCA1	0.804	61	66
+dna_detection_supermedical	DNA	BRCA2	0.820	68	73
+dna_detection_supermedical	DNA	PALB2	0.807	75	80
+dna_detection_supermedical	DNA	FANCA	0.788	82	87
+dna_detection_supermedical	DNA	FANCD2	0.793	89	95
+dna_detection_supermedical	DNA	ATM	0.703	97	100
+dna_detection_supermedical	DNA	ATR	0.722	102	105
+dna_detection_supermedical	DNA	CHK1	0.682	107	111
+dna_detection_supermedical	DNA	WEE1	0.663	113	117
+dna_detection_supermedical	DNA	CDK2	0.607	119	123
+dna_detection_supermedical	DNA	CCNE1	0.623	125	130
+dna_detection_supermedical	DNA	MKI67	0.548	132	137
+dna_detection_supermedical	DNA	PCNA	0.549	139	143
+dna_detection_supermedical	DNA	E2F1	0.515	145	149
+dna_detection_supermedical	protein	DREAM complex	0.750	151	164
+dna_detection_supermedical	DNA	p21	0.525	166	169
+dna_detection_supermedical	protein	SLFN11	0.505	171	177
+dna_detection_supermedical	protein	EWSR1	0.510	179	184
+dna_detection_supermedical	DNA	FLI1	0.490	186	190
+dna_detection_supermedical	DNA	CIC	0.502	192	195
+dna_detection_supermedical	DNA	DUX4	0.505	197	201
+dna_detection_supermedical	protein	4	0.490	200	201
+dna_detection_supermedical	protein	gamma-H2AX	0.571	203	213
+dna_detection_supermedical	DNA	53BP1	0.482	215	220
+dna_detection_supermedical	protein	BP1	0.507	217	220
+dna_detection_supermedical	protein	DNA polymerase epsilon	0.641	222	244
+dna_detection_supermedical	DNA	RAD51	0.548	246	251
+dna_detection_supermedical	protein	foci	0.482	252	256
+dna_detection_supermedical	protein	B12	0.689	729	732
+dna_detection_supermedical	protein	B6	0.626	742	744
+chemical_detection_pubmed	CHEM	nucleotide	0.921	320	330
+chemical_detection_pubmed	CHEM	doxorubicin	0.935	464	475
+chemical_detection_pubmed	CHEM	ifosfamide	0.941	477	487
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.940	489	505
+chemical_detection_pubmed	CHEM	etoposide	0.938	507	516
+chemical_detection_pubmed	CHEM	vincristine	0.928	518	529
+chemical_detection_pubmed	CHEM	melphalan	0.934	531	540
+chemical_detection_pubmed	CHEM	4-hydroperoxycyclophosphamide	0.947	542	571
+chemical_detection_pubmed	CHEM	mafosfamide	0.935	573	584
+chemical_detection_pubmed	CHEM	temozolomide	0.936	586	598
+chemical_detection_pubmed	CHEM	carboplatin	0.937	600	611
+chemical_detection_pubmed	CHEM	cisplatin	0.937	613	622
+chemical_detection_pubmed	CHEM	hydroxyurea	0.933	624	635
+chemical_detection_pubmed	CHEM	belinostat	0.933	637	647
+chemical_detection_pubmed	CHEM	PCI-24781	0.948	649	658
+chemical_detection_pubmed	CHEM	ganetespib	0.925	660	670
+chemical_detection_pubmed	CHEM	tagtociclib	0.921	672	683
+chemical_detection_pubmed	CHEM	pazopanib	0.921	685	694
+chemical_detection_pubmed	CHEM	zinc	0.935	696	700
+chemical_detection_pubmed	CHEM	magnesium	0.935	702	711
+chemical_detection_pubmed	CHEM	folate	0.937	713	719
+chemical_detection_pubmed	CHEM	vitamin B12	0.950	721	732
+chemical_detection_pubmed	CHEM	vitamin B6	0.951	734	744
+chemical_detection_pubmed	CHEM	selenium	0.937	746	754
+chemical_detection_pubmed	CHEM	nicotinamide riboside	0.941	756	777
+chemical_detection_pubmed	CHEM	nicotinamide mononucleotide	0.944	779	806
+chemical_detection_pubmed	CHEM	NAD+	0.940	808	812
+disease_detection_superclinical	DISEASE	Fanconi anemia	0.946	348	362
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.961	399	412
+disease_detection_superclinical	DISEASE	sarcoma	0.924	423	430
+disease_detection_superclinical	DISEASE	osteosarcoma	0.943	432	444
+disease_detection_superclinical	DISEASE	rhabdomyosarcoma	0.950	446	462

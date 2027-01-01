@@ -1,0 +1,42 @@
+[load] HALLMARK_DNA_REPAIR: 150 symbols
+[load] HALLMARK_E2F_TARGETS: 200 symbols
+[load] HALLMARK_G2M_CHECKPOINT: 200 symbols
+[load] HALLMARK_MYC_TARGETS_V1: 200 symbols
+[go] GO:0006281 closure: 75 terms (incl. root)
+[go] GO:0000278 closure: 121 terms (incl. root)
+[goa] symbols with >=1 non-NOT BP annotation: 17627
+[expr] 143B_DOX1: 56140 symbols
+[expr] 143B_DOX2: 56140 symbols
+[expr] 143B_DOX3: 56140 symbols
+[expr] 143B_NC1: 56140 symbols
+[expr] 143B_NC2: 56140 symbols
+[expr] 143B_NC3: 56140 symbols
+[expr] 143B_PCI1: 56140 symbols
+[expr] 143B_PCI2: 56140 symbols
+[expr] 143B_PCI3: 56140 symbols
+[expr] 143B_PCIDOX1: 56140 symbols
+[expr] 143B_PCIDOX2: 56140 symbols
+[expr] 143B_PCIDOX3: 56140 symbols
+[expr] 143B_PXD1: 56140 symbols
+[expr] 143B_PXD2: 56140 symbols
+[expr] 143B_PXD3: 56140 symbols
+[expr] 143B_PXDDOX1: 56140 symbols
+[expr] 143B_PXDDOX2: 56140 symbols
+[expr] 143B_PXDDOX3: 56140 symbols
+[expr] samples loaded 18; symbols common to all: 56140
+[floor] genes with median FPKM >= 1.0: 12402 of 56140
+
+=== K-57-A0 ADEQUACY GATE (evaluated FIRST) ===
+  PASS  i_samples_18
+  FAIL  i_genes_above_floor_ge_15000
+  PASS  ii_set_sizes_within_5
+  PASS  iii_bp_annotated_ge_12000
+  PASS  iv_repair_closure_ge_50
+  PASS  v_set_symbol_match_ge_0.80
+        symbol match HALLMARK_DNA_REPAIR: 0.9867
+        symbol match HALLMARK_E2F_TARGETS: 0.9850
+        symbol match HALLMARK_G2M_CHECKPOINT: 0.9650
+  => K-57-A0 FAILS
+
+!! ADEQUACY GATE FAILED. Per the rule written BEFORE the run, NO CLAIM is made on Arms B/C/D
+!! and THE BAR IS NOT RE-CUT.

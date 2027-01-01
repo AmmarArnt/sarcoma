@@ -1,0 +1,43 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	curcumin	0.932	0	8
+chemical_detection_pubmed	CHEM	piperine	0.937	11	19
+chemical_detection_pubmed	CHEM	epigallocatechin gallate	0.939	22	46
+chemical_detection_pubmed	CHEM	resveratrol	0.938	69	80
+chemical_detection_pubmed	CHEM	quercetin	0.941	83	92
+chemical_detection_pubmed	CHEM	apigenin	0.939	95	103
+chemical_detection_pubmed	CHEM	chrysin	0.938	106	113
+chemical_detection_pubmed	CHEM	baicalein	0.943	116	125
+chemical_detection_pubmed	CHEM	baicalin	0.942	128	136
+chemical_detection_pubmed	CHEM	eicosapentaenoic acid	0.943	139	160
+chemical_detection_pubmed	CHEM	docosahexaenoic acid	0.944	163	183
+chemical_detection_pubmed	CHEM	icosapent ethyl	0.937	186	201
+chemical_detection_pubmed	CHEM	hexadeca-4,7,10,13-tetraenoic acid	0.940	204	238
+chemical_detection_pubmed	CHEM	naringin	0.935	241	249
+chemical_detection_pubmed	CHEM	naringenin	0.936	252	262
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.937	284	300
+chemical_detection_pubmed	CHEM	ifosfamide	0.941	303	313
+chemical_detection_pubmed	CHEM	4-hydroxycyclophosphamide	0.941	316	341
+chemical_detection_pubmed	CHEM	4-hydroxyifosfamide	0.942	344	363
+chemical_detection_pubmed	CHEM	chloroacetaldehyde	0.940	366	384
+chemical_detection_pubmed	CHEM	etoposide	0.943	387	396
+chemical_detection_pubmed	CHEM	doxorubicin	0.944	399	410
+chemical_detection_pubmed	CHEM	vincristine	0.935	413	424
+chemical_detection_pubmed	CHEM	paclitaxel	0.941	427	437
+chemical_detection_pubmed	CHEM	midazolam	0.939	440	449
+chemical_detection_pubmed	CHEM	bupropion	0.936	452	461
+chemical_detection_pubmed	CHEM	hydroxybupropion	0.936	464	480
+chemical_detection_pubmed	CHEM	buspirone	0.939	483	492
+chemical_detection_pubmed	CHEM	atorvastatin	0.938	495	507
+chemical_detection_pubmed	CHEM	omeprazole	0.942	510	520
+chemical_detection_pubmed	CHEM	warfarin	0.938	523	531
+chemical_detection_pubmed	CHEM	ketoconazole	0.943	534	546
+chemical_detection_pubmed	CHEM	rifampin	0.940	549	557
+chemical_detection_pubmed	CHEM	aprepitant	0.925	560	570
+chemical_detection_pubmed	CHEM	pazopanib	0.925	573	582
+chemical_detection_pubmed	CHEM	simvastatin	0.934	585	596
+chemical_detection_pubmed	CHEM	sirolimus	0.934	638	647
+chemical_detection_pubmed	CHEM	mafosfamide	0.938	650	661
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.959	664	677
+disease_detection_superclinical	DISEASE	osteosarcoma	0.937	680	692
+disease_detection_superclinical	DISEASE	hepatotoxicity	0.952	695	709
+disease_detection_superclinical	DISEASE	encephalopathy	0.945	712	726

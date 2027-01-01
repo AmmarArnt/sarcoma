@@ -1,0 +1,27 @@
+CDH4
+R-cadherin
+cadherin-4
+CDH2
+CDH3
+CDH11
+CDH1
+PRAME
+MAGEA4
+Ca4Mab-3
+monoclonal antibody
+flow cytometry
+CIC-DUX4 sarcoma
+CIC-rearranged sarcoma
+EWSR1-NFATc2 sarcoma
+undifferentiated round cell sarcoma
+Ewing sarcoma
+osteosarcoma
+U2OS
+MDA-MB-231
+Chinese hamster ovary
+neural development
+ifosfamide
+cyclophosphamide
+vincristine
+doxorubicin
+etoposide

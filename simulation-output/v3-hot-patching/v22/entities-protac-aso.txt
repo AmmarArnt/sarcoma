@@ -1,0 +1,5 @@
+EWSR1 FUS TAF15 FLI1 ERG WT1 TNPO1 RRM RGG2 RBM39 BCL-XL MCL1 CDK2 CDK4 CCNE1 p300 CBP EP300 BRD4 EZH2
+CIC DUX4 CIC-DUX4 PGC-1α FBXW7 Bmp7 SMAD3 TGF-β1 TNF-α IL-6 IL-1β α-SMA fibronectin Bax Bcl-2 caspase-3
+tazemetostat TAZVERIK inobrodib CCS1477 pocenbrodib TT125-802 NKT3964 NKT5097 ST-01156 DT2216 ION363 jacifusen ulefnersen
+EGCG carbon tetrachloride ifosfamide cyclophosphamide doxorubicin vincristine etoposide nocodazole YK-4-279 TK216 pembrolizumab irinotecan
+hepatic stellate cells liver fibrosis amyotrophic lateral sclerosis Ewing sarcoma desmoplastic small round cell tumor liposarcoma

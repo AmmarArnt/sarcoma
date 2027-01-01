@@ -1,0 +1,4 @@
+WEE1 kinase, CDKN1A (p21), CCNE1, CDK1, PKMYT1, CDC25A, CDK2, CDK4, RB1, CDKN2A, CDKN2B, ETV4, ETV5 and DUSP6 were scored in a CIC-DUX4 sarcoma knockdown series.
+Ribociclib, palbociclib, doxorubicin, adavosertib, tagtociclib, copanlisib and ifosfamide were named as perturbing or comparator agents.
+Ewing sarcoma, CIC-DUX4 sarcoma, liposarcoma and osteosarcoma lines were compared; CIC::DUX4, EWSR1::FLI1 and POLE are fusion or target genes.
+HALLMARK E2F targets and G2/M checkpoint gene sets define the arrest module.

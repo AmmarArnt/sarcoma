@@ -1,0 +1,39 @@
+=== K-57-A0-SET : the Arm-B-relevant clauses, thresholds UNCHANGED ===
+  PASS  ii_set_sizes_within_5
+  PASS  iii_bp_annotated_ge_12000
+  PASS  iv_repair_closure_ge_50
+  BP-annotated symbols = 17627; GO:0006281 closure = 75 terms; GO:0000278 closure = 121 terms
+  => Arm-B gate PASSES
+
+=== ARM B - K-57-B1 (prior 0.25, declared below 0.5, DESIGNED TO FIRE) ===
+  HALLMARK_DNA_REPAIR vs GO:0006281+descendants:
+    members 150 | BP-annotated 149 | hits 39
+    CONCORDANCE (of BP-annotated) = 0.2617   firing bar T1 < 0.4
+    concordance (of all 150 members) = 0.2600
+  POSITIVE CONTROL HALLMARK_G2M_CHECKPOINT vs GO:0000278+desc = 0.4091   bar T2 >= 0.65  (81/198)
+    SEPARATION = 0.1473 (14.7 pp)   bar T3 >= 0.25
+  HALLMARK_E2F_TARGETS vs GO:0000278+desc = 0.3858 (76/197)
+  CROSS-CHECK HALLMARK_DNA_REPAIR vs GO:0000278+desc = 0.0738 (11/149)
+  BACKGROUND rate of GO:0006281 among BP-annotated symbols = 0.02502 (441/17627)
+  FOLD-ENRICHMENT over background = 10.462   floor T4 >= 2.0
+  magnitude=True | confounder1 coverage-bias survived=False | confounder2 enrichment>=2.0x=True
+  => K-57-B1 DOES NOT FIRE
+  !! magnitude met but coverage confounder NOT survived -> the result is about GO-vs-Hallmark concordance GENERALLY; the DNA-Repair-SPECIFIC claim is WITHHELD.
+
+=== ARMS C & D : COMPUTED FOR DISCLOSURE ONLY. NO CLAIM. DO NOT QUOTE IN EITHER DIRECTION. ===
+    K-57-A0 clause (i) failed at the declared bar (12,402 < 15,000) and the bar was NOT re-cut.
+    genes above FPKM floor: 12402 of 56140
+    literal shared membership DNA_REPAIR ^ E2F_TARGETS = 15: ['DUT', 'LIG1', 'NME1', 'NUDT21', 'PCNA', 'POLA2', 'POLD1', 'POLD3', 'POLE4', 'RFC2', 'RFC3', 'RPA2', 'RPA3', 'SSRP1', 'TP53']
+    GO-verified repair subset = 39; remainder = 111
+    [mean] r(repair,E2F)=+0.5115  r(disjoint)=+0.3059  r(repair,G2M)=+0.4821  r(repair,MYC_V1)=+0.1701   [T5=0.8]
+    [mean] full          n=141 I(PCI)=-0.1377 I(PXD)=+0.3482 div=-0.4860
+    [mean] go_verified   n= 39 I(PCI)=-0.2628 I(PXD)=+0.2012 div=-0.4640
+    [mean] remainder     n=102 I(PCI)=-0.0899 I(PXD)=+0.4045 div=-0.4944
+    [mean] arrest_panel  n=  6 I(PCI)=+0.2023 I(PXD)=+0.1780 div=+0.0243
+    [mean] ratios verified/full=0.9548 (T6<0.5) remainder/full=1.0173 (T7>=1.0) arrest/full=0.0501 (T8>=0.5, same-sign=False)
+    [median] r(repair,E2F)=+0.5335  r(disjoint)=+0.2228  r(repair,G2M)=+0.4810  r(repair,MYC_V1)=+0.1997   [T5=0.8]
+    [median] full          n=141 I(PCI)=-0.3083 I(PXD)=+0.1702 div=-0.4785
+    [median] go_verified   n= 39 I(PCI)=-0.3597 I(PXD)=+0.2626 div=-0.6223
+    [median] remainder     n=102 I(PCI)=-0.2807 I(PXD)=+0.1810 div=-0.4617
+    [median] arrest_panel  n=  6 I(PCI)=+0.1329 I(PXD)=+0.5847 div=-0.4518
+    [median] ratios verified/full=1.3004 (T6<0.5) remainder/full=0.9649 (T7>=1.0) arrest/full=0.9443 (T8>=0.5, same-sign=True)

@@ -1,0 +1,91 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.951	0	13
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.868	15	31
+oncology_detection_superclinical	Cancer	neuroblastoma	0.893	33	46
+oncology_detection_superclinical	Cancer	rhabdomyosarcoma	0.935	48	64
+oncology_detection_superclinical	Cancer	myxoid liposarcoma	0.888	66	84
+oncology_detection_superclinical	Cancer	acute promyelocytic leukemia	0.882	86	114
+oncology_detection_superclinical	Organ	liver	0.624	116	121
+oncology_detection_superclinical	Cell	hepatic stellate cells	0.936	132	154
+oncology_detection_superclinical	Simple_chemical	all-trans retinoic acid	0.930	187	210
+oncology_detection_superclinical	Simple_chemical	13	0.956	212	214
+oncology_detection_superclinical	Simple_chemical	cis-retinoic acid	0.905	215	232
+oncology_detection_superclinical	Simple_chemical	bexarotene.	0.837	234	245
+oncology_detection_superclinical	Simple_chemical	inobrodib	0.975	259	268
+oncology_detection_superclinical	Gene_or_gene_product	JQ1	0.262	279	282
+oncology_detection_superclinical	Organism	1	0.252	281	282
+oncology_detection_superclinical	Simple_chemical	romidepsin	0.966	284	294
+oncology_detection_superclinical	Simple_chemical	panobinostat	0.959	296	308
+oncology_detection_superclinical	Simple_chemical	vorinostat	0.962	310	320
+oncology_detection_superclinical	Simple_chemical	seclidemstat	0.965	322	334
+oncology_detection_superclinical	Simple_chemical	mithramycin	0.954	345	356
+oncology_detection_superclinical	Simple_chemical	trabectedin	0.935	358	369
+oncology_detection_superclinical	Simple_chemical	ecubectedin	0.969	371	382
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.967	384	394
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.882	396	412
+oncology_detection_superclinical	Simple_chemical	mafosfamide	0.975	414	425
+oncology_detection_superclinical	Simple_chemical	palifosfamide	0.977	427	440
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.877	442	453
+oncology_detection_superclinical	Simple_chemical	etoposide	0.948	455	464
+oncology_detection_superclinical	Simple_chemical	vincristine	0.948	466	477
+oncology_detection_superclinical	Simple_chemical	melphalan	0.944	479	488
+oncology_detection_superclinical	Simple_chemical	epigallocatechin gallate	0.893	490	514
+oncology_detection_superclinical	Simple_chemical	calcitriol	0.943	516	526
+oncology_detection_superclinical	Simple_chemical	tazemetostat	0.962	528	540
+oncology_detection_superclinical	Gene_or_gene_product	p300	0.948	542	546
+oncology_detection_superclinical	Gene_or_gene_product	CBP	0.932	548	551
+oncology_detection_superclinical	Gene_or_gene_product	EP300	0.941	553	558
+oncology_detection_superclinical	Gene_or_gene_product	CREBBP	0.959	560	566
+oncology_detection_superclinical	Gene_or_gene_product	PCAF	0.945	568	572
+oncology_detection_superclinical	Gene_or_gene_product	GCN5	0.955	574	578
+oncology_detection_superclinical	Gene_or_gene_product	RARA	0.837	580	584
+oncology_detection_superclinical	Gene_or_gene_product	RXRA	0.887	586	590
+oncology_detection_superclinical	Gene_or_gene_product	NRIP1	0.947	592	597
+oncology_detection_superclinical	Gene_or_gene_product	RIP140	0.939	599	605
+oncology_detection_superclinical	Gene_or_gene_product	DHRS3	0.924	607	612
+oncology_detection_superclinical	Gene_or_gene_product	CYP26A1	0.950	614	621
+oncology_detection_superclinical	Gene_or_gene_product	ALDH1A1	0.953	623	630
+oncology_detection_superclinical	Gene_or_gene_product	ALDH1A3	0.955	632	639
+oncology_detection_superclinical	Gene_or_gene_product	HDAC1	0.942	641	646
+oncology_detection_superclinical	Gene_or_gene_product	HDAC2	0.939	648	653
+oncology_detection_superclinical	Gene_or_gene_product	HDAC3	0.947	655	660
+oncology_detection_superclinical	Gene_or_gene_product	KDM1A	0.953	662	667
+oncology_detection_superclinical	Gene_or_gene_product	LSD1	0.949	669	673
+oncology_detection_superclinical	Gene_or_gene_product	ARID1A	0.954	675	681
+oncology_detection_superclinical	Gene_or_gene_product	BRG1	0.950	683	687
+oncology_detection_superclinical	Gene_or_gene_product	BRD4	0.948	689	693
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.952	695	700
+oncology_detection_superclinical	Gene_or_gene_product	FUS	0.942	702	705
+oncology_detection_superclinical	Gene_or_gene_product	TNPO1	0.947	707	712
+oncology_detection_superclinical	Gene_or_gene_product	FLI1	0.952	714	718
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.951	720	724
+oncology_detection_superclinical	Gene_or_gene_product	UBE3A	0.949	726	731
+oncology_detection_superclinical	Gene_or_gene_product	DUSP6	0.949	733	738
+oncology_detection_superclinical	Gene_or_gene_product	CDKN1A	0.947	740	746
+oncology_detection_superclinical	Gene_or_gene_product	CHK1	0.952	748	752
+oncology_detection_superclinical	Gene_or_gene_product	WEE1	0.950	754	758
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.951	760	764
+oncology_detection_superclinical	Gene_or_gene_product	SMAD3	0.954	766	771
+oncology_detection_superclinical	Gene_or_gene_product	TGF-beta	0.958	773	781
+oncology_detection_superclinical	Gene_or_gene_product	MYC	0.951	783	786
+chemical_detection_pubmed	CHEM	all-trans retinoic acid	0.944	187	210
+chemical_detection_pubmed	CHEM	13-cis-retinoic acid	0.943	212	232
+chemical_detection_pubmed	CHEM	bexarotene	0.936	234	244
+chemical_detection_pubmed	CHEM	panobinostat	0.921	296	308
+chemical_detection_pubmed	CHEM	vorinostat	0.927	310	320
+chemical_detection_pubmed	CHEM	seclidemstat	0.927	322	334
+chemical_detection_pubmed	CHEM	SP-2509	0.949	336	343
+chemical_detection_pubmed	CHEM	mithramycin	0.940	345	356
+chemical_detection_pubmed	CHEM	trabectedin	0.933	358	369
+chemical_detection_pubmed	CHEM	ecubectedin	0.921	371	382
+chemical_detection_pubmed	CHEM	ifosfamide	0.939	384	394
+chemical_detection_pubmed	CHEM	cyclophosphamide	0.939	396	412
+chemical_detection_pubmed	CHEM	mafosfamide	0.936	414	425
+chemical_detection_pubmed	CHEM	palifosfamide	0.938	427	440
+chemical_detection_pubmed	CHEM	doxorubicin	0.939	442	453
+chemical_detection_pubmed	CHEM	etoposide	0.939	455	464
+chemical_detection_pubmed	CHEM	vincristine	0.934	466	477
+chemical_detection_pubmed	CHEM	melphalan	0.943	479	488
+chemical_detection_pubmed	CHEM	epigallocatechin gallate	0.944	490	514
+chemical_detection_pubmed	CHEM	calcitriol	0.941	516	526
+chemical_detection_pubmed	CHEM	tazemetostat	0.937	528	540

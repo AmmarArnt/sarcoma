@@ -1,0 +1,27 @@
+model	label	text	confidence	start	end
+pharma_detection_superclinical	CHEM	tazemetostat TAZVERIK inobrodib CCS1477 pocenbrodib TT125-802	0.848	207	268
+pharma_detection_superclinical	CHEM	ST-01156 DT2216 ION363 jacifusen ulefnersen
+EGCG carbon tetrachloride ifosfamide cyclophosphamide doxorubicin vincristine etoposide nocodazole YK-4-279 TK216 pembrolizumab irinotecan	0.877	285	467
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1 FUS TAF15 FLI1 ERG WT1 TNPO1 RRM RGG2 RBM39 BCL-XL MCL1 CDK2 CDK4 CCNE1 p300 CBP EP300 BRD4 EZH2
+CIC DUX4 CIC-DUX4 PGC-1α FBXW7 Bmp7 SMAD3 TGF	0.871	0	148
+oncology_detection_superclinical	Gene_or_gene_product	β1 TNF	0.922	149	155
+oncology_detection_superclinical	Gene_or_gene_product	α IL-6 IL-1β α	0.927	156	170
+oncology_detection_superclinical	Gene_or_gene_product	SMA fibronectin Bax Bcl-2 caspase-3	0.891	171	206
+oncology_detection_superclinical	Simple_chemical	tazemetostat TAZVERIK inobrodib	0.795	207	238
+oncology_detection_superclinical	Organism	1477	0.504	242	246
+oncology_detection_superclinical	Simple_chemical	pocenbrodib	0.943	247	258
+oncology_detection_superclinical	Organism	802	0.267	265	268
+oncology_detection_superclinical	Cell	NKT3964 NKT5097 ST-01156	0.649	269	293
+oncology_detection_superclinical	Simple_chemical	ION363 jacifusen ulefnersen
+EGCG carbon tetrachloride ifosfamide cyclophosphamide doxorubicin vincristine etoposide nocodazole	0.797	301	427
+oncology_detection_superclinical	Organism	YK-4-279	0.527	428	436
+oncology_detection_superclinical	Simple_chemical	pembrolizumab irinotecan	0.952	443	467
+oncology_detection_superclinical	Cell	hepatic stellate cells	0.941	468	490
+oncology_detection_superclinical	Organ	liver	0.516	491	496
+oncology_detection_superclinical	Cancer	Ewing sarcoma desmoplastic small round cell tumor liposarcoma	0.809	536	597
+protein_detection_pubmed	protein	EWSR1 FUS TAF15 FLI1 ERG WT1	0.932	0	28
+protein_detection_pubmed	protein	RGG2 RBM39 BCL-XL MCL1 CDK2 CDK4 CCNE1 p300 CBP EP300 BRD4 EZH2	0.918	39	102
+protein_detection_pubmed	protein	PGC-1α FBXW7 Bmp7 SMAD3 TGF	0.930	121	148
+protein_detection_pubmed	protein	β1 TNF	0.930	149	155
+protein_detection_pubmed	protein	α IL-6 IL-1β α	0.926	156	170
+protein_detection_pubmed	protein	SMA fibronectin Bax Bcl-2 caspase-3	0.931	171	206

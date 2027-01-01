@@ -1,0 +1,4 @@
+['CDS2_Degrader_Exp_A_control', 'CDS2_Degrader_Exp_A_100_mM', '“CDS2_Degrader_Exp_B_control"', 'CDS2_Degrader_Exp_B_100_mM']
+                                          t                              c modDelta n_mod n_mod_ge50   WEE1 CDKN1A  CCNE1   CDK1 PKMYT1   ETV4   ETV5    MYC
+CDS2_degrader_A  CDS2_Degrader_Exp_A_100_mM    CDS2_Degrader_Exp_A_control   -0.746   187       True  -0.19 -0.434 -2.275 -1.755 -1.909 -1.921  -0.55 -2.053
+CDS2_degrader_B  CDS2_Degrader_Exp_B_100_mM  “CDS2_Degrader_Exp_B_control"   -0.167   187       True -0.441  -0.26 -1.631 -0.553 -0.479 -0.986 -0.335 -1.229

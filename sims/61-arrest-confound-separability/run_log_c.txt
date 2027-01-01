@@ -1,0 +1,35 @@
+CN file lines: 1607
+CCNE1 absolute CN pan-line percentiles: 50th 3.0 | 90th 4.0 | 99th (AMP bar) 12.6 | max 68.6
+lines at/above AMP bar: 17 of 1607
+
+--- CIC-labelled lines, ONE BY ONE (ADR-0032/33; no aggregate printed) ---
+            CDK6  RB1  CDK2  CDKN2A  TP53  CCNE2  CDK4  CDKN2B  WEE1  PKMYT1  CCNE1 StrippedCellLineName   OncotreeSubtype  PatientID  expr_CCNE1  expr_CDK4  expr_RB1  expr_CDKN2A
+ModelID                                                                                                                                                                            
+ACH-000772   2.0  2.0   2.0     2.0   2.0    3.0   2.0     2.0   2.0     2.0    2.0               TE441T  CIC-DUX4 Sarcoma  PT-nDp3Xt        5.86       7.97      1.99         4.16
+ACH-002795   2.0  2.0   2.0     2.0   2.0    2.0   2.0     2.0   2.0     2.0    2.0          NCCCDS1X1C1  CIC-DUX4 Sarcoma  PT-5JIQX7        4.92       7.55      3.26         3.59
+ACH-002796   2.0  2.0   2.0     2.0   2.0    2.0   2.0     2.0   2.0     2.0    2.0          NCCCDS1X3C1  CIC-DUX4 Sarcoma  PT-5JIQX7        5.40       7.64      3.37         2.81
+in CN file: {'ACH-000772': True, 'ACH-002795': True, 'ACH-002796': True} | in expression file: {'ACH-000772': True, 'ACH-002795': True, 'ACH-002796': True}
+
+--- Ewing-labelled (OncotreeSubtype contains 'Ewing'): 51 labelled, 40 in CN file; n_patients among those = 39 ---
+CCNE1 CN distribution in Ewing lines (count of lines at each integer CN): {2.0: 25, 3.0: 7, 4.0: 7, 8.0: 1}
+Ewing lines at/above AMP bar: []
+Ewing lines with CDKN2A homdel (<=0.5): ['A673', 'CADOES1', 'TC71', 'CHLA218', 'COGE352', 'TC32', 'CHLA258', 'TC138', 'TC205', 'ES1', 'ES8', 'EW1', 'EW16'] of 40
+Ewing lines with RB1 homdel (<=0.5): []
+Ewing CCNE1 CN vs CCNE1 log2(TPM+1): n_both 20 Spearman 0.293 p 0.21  (descriptive)
+
+--- the three ARREST-ARM Ewing lines (context for sim61_arrest: is CDK4/6i arrest possible?) ---
+A673 ACH-000052 CN CCNE1 2.0 CDKN2A 0.0 RB1 1.0 CDK4 2.0 TP53 2.0
+EW8 ACH-000499 CN CCNE1 8.0 CDKN2A 2.0 RB1 1.5 CDK4 4.0 TP53 3.0
+TC32 ACH-001205 CN CCNE1 2.0 CDKN2A 0.0 RB1 2.0 CDK4 2.0 TP53 2.0
+
+=========== (ii) per-TUMOUR CDKN2A against the array detection floor ===========
+floor F3 = 2.1546; CIC-DUX4 biopsies n = 14; EWSR1-NFATc2 tumours n = 7; n_patients NOT ESTABLISHED
+CDKN2A  probes ['1029_at'] | CIC-DUX4 biopsies: median 5.00 range 3.82..5.76; at/below floor 0/14 | EWSR1-NFATc2: median 3.04 at/below floor 0/7
+   per-biopsy CDKN2A: [3.97, 5.76, 4.02, 5.57, 4.01, 5.52, 5.65, 5.66, 5.01, 4.36, 4.98, 4.04, 3.82, 5.47]
+CDKN2B  probes ['1030_at'] | CIC-DUX4 biopsies: median 2.45 range 2.40..3.27; at/below floor 0/14 | EWSR1-NFATc2: median 2.56 at/below floor 0/7
+CCNE1   probes ['898_at'] | CIC-DUX4 biopsies: median 9.58 range 7.99..10.66; at/below floor 0/14 | EWSR1-NFATc2: median 4.76 at/below floor 0/7
+RB1     probes ['5925_at'] | CIC-DUX4 biopsies: median 6.13 range 5.17..7.03; at/below floor 0/14 | EWSR1-NFATc2: median 7.13 at/below floor 0/7
+CDK4    probes ['1019_at'] | CIC-DUX4 biopsies: median 10.67 range 10.10..11.11; at/below floor 0/14 | EWSR1-NFATc2: median 9.59 at/below floor 0/7
+WEE1    probes ['7465_at'] | CIC-DUX4 biopsies: median 7.08 range 5.09..8.40; at/below floor 0/14 | EWSR1-NFATc2: median 5.29 at/below floor 0/7
+CDKN1A  probes ['1026_at'] | CIC-DUX4 biopsies: median 9.22 range 7.85..11.33; at/below floor 0/14 | EWSR1-NFATc2: median 8.71 at/below floor 0/7
+MKI67   probes ['4288_at'] | CIC-DUX4 biopsies: median 6.10 range 3.17..7.90; at/below floor 0/14 | EWSR1-NFATc2: median 4.29 at/below floor 0/7

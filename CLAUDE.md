@@ -24,7 +24,8 @@ runnable in-silico experiments** for clinicians and researchers — never a trea
 ## 1. Reuse the existing run first
 
 Answer from `simulation-output/` and `sims/`; extend incrementally. Reuse **through** the baseline: no P0
-anchor (`CASE-BASELINE.md` §5a), so CIC-DUX4-direct evidence is discounted to the D1+D2 posterior (~0.36),
+anchor (`CASE-BASELINE.md` §5a), so CIC-DUX4-direct evidence is discounted to the D1+D2 posterior (**~0.42**
+— 0.311 + 0.105 = 0.416, Sim 13; ⚠ this read `~0.36`, Sim 10's superseded sum, until night 22),
 Ewing/round-cell up-weighted, fusion-agnostic at full weight. Re-run a cycle (§4) or a sim **only** on
 request for a clean/fresh run, when the question needs scope the artifacts don't cover, or when findings
 need newer evidence; otherwise spawn just the specialist needed and **write a new artifact** — never
@@ -128,6 +129,14 @@ non-negotiables:
   has **n = 0 CRISPR**, so every CRISPR number here is Ewing-proxy P1), **0032** (name the labelling
   resource; cross-check an `n ≤ 5` branch) and **0033** (`n_lines` *and* `n_patients`; the CIC branch is
   3 lines, 2 patients). Provenance, not statistics; existing artifacts are **not** retrofitted.
+- ⚠⚠ **Every kill criterion, gate clause and falsifier states a MAGNITUDE and a CONFOUNDER it must survive —
+  never a bare existence condition (ADR-0040).** Name the numeric threshold *and* its quantity, using **the
+  bar that answers the question asked** (an *expressed* bar for an expression question, never a *background*
+  floor); then name the most plausible alternative explanation **and the verdict it pre-commits you to**, so a
+  non-firing criterion reads *"not closed"* rather than *"established"*. **No compound criteria** — split
+  them. **A gate can be too STRICT as well as too lenient**, and per **0034** neither licenses re-cutting the
+  bar after seeing the data. **Grep `sims/*/*_per_gene.csv` for a gene before pre-registering a criterion
+  about it.**
 - **Ground** every biomedical entity you name with `scripts/openmed_ner.py` before finalizing — it is
   **not** fact-checking and not tiering. **Exit 3** → record `NOT RUN` with the reason, **never invent
   scores**.

@@ -1,0 +1,28 @@
+{
+  "sim": 57,
+  "criteria": {
+    "K-57-A0": {
+      "pass": false
+    }
+  },
+  "adequacy": {
+    "clauses": {
+      "i_samples_18": true,
+      "i_genes_above_floor_ge_15000": false,
+      "ii_set_sizes_within_5": true,
+      "iii_bp_annotated_ge_12000": true,
+      "iv_repair_closure_ge_50": true,
+      "v_set_symbol_match_ge_0.80": true
+    },
+    "match_rates": {
+      "HALLMARK_DNA_REPAIR": 0.9866666666666667,
+      "HALLMARK_E2F_TARGETS": 0.985,
+      "HALLMARK_G2M_CHECKPOINT": 0.965
+    },
+    "n_genes_above_floor": 12402,
+    "n_bp_annotated": 17627,
+    "n_repair_terms": 75,
+    "n_mitotic_terms": 121
+  },
+  "arms": {}
+}

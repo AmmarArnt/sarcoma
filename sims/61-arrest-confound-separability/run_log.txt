@@ -1,0 +1,170 @@
+
+====================================================================================================
+SECTION 1 — PROVENANCE (ADR-0031/32/33), built before any arm is read
+====================================================================================================
+Hallmark GMT sha256: 8ff1f036f0988c99d42cf9e5ea24d355f10b8ece5e0d4f6edf26a0458f480780
+E2F_TARGETS raw 200 -> MOD 192 after EXCL; G2M_CHECKPOINT raw 200 -> MOD2 195
+EXCL members that ARE in E2F_TARGETS: ['CCNE1', 'CDC25A', 'CDC25B', 'CDK1', 'CDKN1A', 'CHEK1', 'POLE', 'WEE1']
+DepMap 24Q4 Model.csv  A673   : ACH-000052 Ewing Sarcoma PT-IAac7b
+DepMap 24Q4 Model.csv  EW8    : ACH-000499 Ewing Sarcoma PT-m8xCzo
+DepMap 24Q4 Model.csv  TC32   : ACH-001205 Ewing Sarcoma PT-eQaQl0
+DepMap 24Q4 Model.csv  LS8817 : NOT IN Model.csv (a coverage gap, not a disagreement)
+DepMap 24Q4 Model.csv  MCF7   : ACH-000019 Invasive Breast Carcinoma PT-viJKnw
+
+====================================================================================================
+SECTION 2 — FUSION ARM (read as Sim 52 read it; the numbers must reproduce Sim 52 §5b/§5c)
+====================================================================================================
+fusion contrasts built: ['CDS1_KDQ', 'CDS1_KDS', 'CDS2_KDQ', 'CDS2_KDS']
+IB120 knockdown cols: ['IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_1 (replicate2)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate1)', 'IB120 cell line expressing CIC-DUX4 shRNA_2 (replicate2)'] | empty-vector cols: ['IB120 cell line transfected with empty vector (replicate1)', 'IB120 cell line transfected with empty vector (replicate2)']
+IB120 WEE1 delta = 0.9143 (Sim 52 §5c: +0.9143);  ETV4 -3.9652 (Sim 52: -3.9652)
+
+====================================================================================================
+SECTION 3 — ARREST ARMS (sample-level read first, ADR-0038)
+====================================================================================================
+GSE279738 sample-level inventory (line, arm, rep): [('A673', 'Combo', '01'), ('A673', 'Combo', '02'), ('A673', 'Copan', '01'), ('A673', 'Copan', '02'), ('A673', 'DMSO', '01'), ('A673', 'DMSO', '02'), ('A673', 'Ribo', '01'), ('A673', 'Ribo', '02'), ('EW8', 'Combo', '01'), ('EW8', 'Combo', '02'), ('EW8', 'Combo', '03'), ('EW8', 'Copan', '01'), ('EW8', 'Copan', '02'), ('EW8', 'Copan', '03'), ('EW8', 'DMSO', '01'), ('EW8', 'DMSO', '02'), ('EW8', 'DMSO', '03'), ('EW8', 'Ribo', '01'), ('EW8', 'Ribo', '02'), ('EW8', 'Ribo', '03'), ('TC32', 'Combo', '01'), ('TC32', 'Combo', '02'), ('TC32', 'Combo', '03'), ('TC32', 'Copan', '01'), ('TC32', 'Copan', '02'), ('TC32', 'Copan', '03'), ('TC32', 'DMSO', '01'), ('TC32', 'DMSO', '02'), ('TC32', 'DMSO', '03'), ('TC32', 'Ribo', '01'), ('TC32', 'Ribo', '02'), ('TC32', 'Ribo', '03')]
+LS8817 normalised matrix mapped to symbols via GSE248116's ENSG_symbol index: (20568, 19)
+LS8817 columns: ['Biorep1_Cycling_day0', 'Biorep2_Cycling_day0', 'Biorep3_Cycling_day0', 'Biorep1_Doxo_day3', 'Biorep2_Doxo_day3', 'Biorep3_Doxo_day10', 'Biorep1_Doxo_day14', 'Biorep3_Doxo_day14', 'Biorep1_Doxo_day21', 'Biorep2_Doxo_day21', 'Biorep1_Palbo_day3', 'Biorep2_Palbo_day3', 'Biorep3_Palbo_day10', 'Biorep1_Palbo_day14', 'Biorep3_Palbo_day14', 'Biorep1_Palbo_day21', 'Biorep2_Palbo_day21', 'Biorep1_Palbo_day28', 'Biorep2_Palbo_day28']
+MCF7 columns: ['002Day5Cycling_11', '007Day5FP_14', '009Day3FP_15', '010Day21Cycling_1', '011Day10FP_2', '016Day1Cycling_3', '022Day15FP_8', '024Day21FP_10']
+
+====================================================================================================
+SECTION 4 — ADEQUACY GATES, evaluated BEFORE the subtraction statistic (ADR-0034)
+====================================================================================================
+fusion modDelta (E2F module minus EXCL): {'CDS1_KDQ': -1.0247, 'CDS1_KDS': -0.928, 'CDS2_KDQ': -0.7308, 'CDS2_KDS': -0.8166, 'IB120_shRNA': -1.2081} n_mod: {'CDS1_KDQ': 187, 'CDS1_KDS': 187, 'CDS2_KDQ': 187, 'CDS2_KDS': 187, 'IB120_shRNA': 183}
+G0a fusion arm is itself an arrest: modDelta<0 in 5/5 -> PASS
+weakest fusion-contrast fall = -0.7308; G0b bar: arrest-arm modDelta <= -0.3654
+                     arm  modDelta  n_mod   G0b  G0c  ELIGIBLE                                  route
+         A673_ribociclib   -1.0309    186  True True      True                    CDK4/6i (unrelated)
+          EW8_ribociclib   -0.8002    187  True True      True                    CDK4/6i (unrelated)
+         TC32_ribociclib   -1.4872    186  True True      True                    CDK4/6i (unrelated)
+         A673_copanlisib    0.1121    186 False True     False PI3K inhibitor (not an arrest arm; des
+          EW8_copanlisib   -1.0467    187  True True     False PI3K inhibitor (not an arrest arm; des
+         TC32_copanlisib   -1.3749    186  True True     False PI3K inhibitor (not an arrest arm; des
+ LS8817_palbociclib_day3   -1.6514    187  True True      True                    CDK4/6i (unrelated)
+LS8817_palbociclib_day14   -1.5930    187  True True      True                    CDK4/6i (unrelated)
+LS8817_palbociclib_day21   -1.4519    187  True True      True                    CDK4/6i (unrelated)
+LS8817_palbociclib_day28   -1.3503    187  True True      True                    CDK4/6i (unrelated)
+ LS8817_doxorubicin_day3   -0.3332    187 False True     False DNA damage (NOT unrelated — loads the 
+LS8817_doxorubicin_day14   -0.9887    187  True True     False DNA damage (NOT unrelated — loads the 
+LS8817_doxorubicin_day21   -1.5176    187  True True     False DNA damage (NOT unrelated — loads the 
+  MCF7_fulv+palbo_dayGE3    0.2844    179 False True     False CDK4/6i + fulvestrant (unrelated to WE
+eligible unrelated-route arrest arms: 7
+G1 sign agreement of WEE1 delta across eligible arms: [np.float64(-1.0), np.float64(-1.0), np.float64(-1.0), np.float64(-1.0), np.float64(-1.0), np.float64(-1.0), np.float64(-1.0)] -> PASS
+
+====================================================================================================
+SECTION 5 — WHAT EVERY ARREST ARM DID TO WEE1 and p21 (descriptive, all arms incl. non-eligible)
+====================================================================================================
+                    name  modDelta  n_mod   WEE1  CDKN1A  CCNE1   CDK1  PKMYT1  eligible
+         A673_ribociclib    -1.031    186 -1.942  -0.818  0.249 -1.426  -2.339      True
+          EW8_ribociclib    -0.800    187 -1.713   0.115 -0.171 -1.359  -1.073      True
+         TC32_ribociclib    -1.487    186 -3.194  -0.596 -2.315 -5.132  -5.782      True
+         A673_copanlisib     0.112    186  0.705  -1.167  0.807  0.428  -0.084     False
+          EW8_copanlisib    -1.047    187 -0.669   0.588 -0.293 -1.023  -0.942     False
+         TC32_copanlisib    -1.375    186 -0.336  -0.594 -1.817 -2.197  -2.388     False
+ LS8817_palbociclib_day3    -1.651    187 -1.196  -0.355 -1.002 -5.789  -5.139      True
+LS8817_palbociclib_day14    -1.593    187 -1.491  -2.011 -0.985 -6.517  -3.763      True
+LS8817_palbociclib_day21    -1.452    187 -1.656  -2.477 -1.015 -6.733  -3.632      True
+LS8817_palbociclib_day28    -1.350    187 -1.569  -2.297 -0.705 -6.033  -2.920      True
+ LS8817_doxorubicin_day3    -0.333    187 -0.695   2.483  0.261 -0.591   0.040     False
+LS8817_doxorubicin_day14    -0.989    187 -0.989   2.463  0.055 -1.787  -1.303     False
+LS8817_doxorubicin_day21    -1.518    187 -1.343   2.345 -0.363 -3.364  -2.685     False
+  MCF7_fulv+palbo_dayGE3     0.284    179  0.578   0.106  0.748  0.672   0.703     False
+
+Fusion contrasts, same columns:
+       name  modDelta  n_mod  WEE1  CDKN1A  CCNE1   CDK1  PKMYT1
+   CDS1_KDQ    -1.025    187 0.894  -0.056 -2.650 -2.507  -2.318
+   CDS1_KDS    -0.928    187 0.924   0.297 -1.583 -2.272  -1.858
+   CDS2_KDQ    -0.731    187 0.759   0.179 -1.414 -1.769  -1.450
+   CDS2_KDS    -0.817    187 1.038   0.480 -1.207 -1.959  -1.469
+IB120_shRNA    -1.208    183 0.914   1.069 -2.618 -3.653  -1.285
+
+====================================================================================================
+SECTION 6 — SUBTRACTION (only if G0a, >=1 eligible arm; decision only if G1 passes)
+====================================================================================================
+        obs_median  arrest_pred  residual
+WEE1         0.914       -1.079     2.003
+PKMYT1      -1.469       -2.192     0.334
+CDK1        -2.272       -3.253     0.903
+CCNE1       -1.583       -0.563    -1.020
+CCNE2       -1.796       -2.180     0.022
+CDC25A      -1.570       -1.810     0.177
+CDC25C      -1.756       -2.295     0.435
+CDK2        -0.936       -1.110     0.174
+CHEK1       -0.272       -1.187     0.915
+CDC25B      -0.026       -1.025     0.999
+ATR          0.122       -0.098     0.231
+CDKN1A       0.297       -0.737     1.033
+ETV4        -1.434       -0.811    -0.796
+ETV5        -1.604        0.007    -1.610
+SPRY4       -1.513        0.371    -1.805
+DUSP6       -1.099        0.242    -1.290
+NEGATIVE-CONTROL GATE (fusion read-outs must be left alone): {'ETV4': False, 'ETV5': True, 'SPRY4': True, 'DUSP6': True} -> FAIL
+
+per-contrast WEE1: {'CDS1_KDQ': {'obs': 0.894, 'pred': -1.191, 'resid': 2.085}, 'CDS1_KDS': {'obs': 0.924, 'pred': -1.079, 'resid': 2.003}, 'CDS2_KDQ': {'obs': 0.759, 'pred': -0.849, 'resid': 1.608}, 'CDS2_KDS': {'obs': 1.038, 'pred': -0.949, 'resid': 1.987}, 'IB120_shRNA': {'obs': 0.914, 'pred': -1.404, 'resid': 2.318}}
+
+*** K-61-W1 verdict for WEE1: INDETERMINATE (negative-control gate failed)  (obs +0.914, arrest-predicted -1.079, residual +2.003) ***
+per-arm slope d(WEE1)/d(module): {'A673_ribociclib': 1.883, 'EW8_ribociclib': 2.141, 'TC32_ribociclib': 2.148, 'LS8817_palbociclib_day3': 0.724, 'LS8817_palbociclib_day14': 0.936, 'LS8817_palbociclib_day21': 1.141, 'LS8817_palbociclib_day28': 1.162}
+slope range 0.724 .. 2.148
+
+====================================================================================================
+SECTION 7 — SENSITIVITIES (reported, none re-cuts a gate)
+====================================================================================================
+modDelta2 (G2M_CHECKPOINT minus EXCL): {'CDS1_KDQ': (-0.974, 182), 'CDS1_KDS': (-0.795, 182), 'CDS2_KDQ': (-0.624, 182), 'CDS2_KDS': (-0.633, 182), 'IB120_shRNA': (-0.874, 187), 'A673_ribociclib': (-0.909, 184), 'EW8_ribociclib': (-0.752, 183), 'TC32_ribociclib': (-1.112, 182), 'A673_copanlisib': (0.069, 184), 'EW8_copanlisib': (-1.067, 183), 'TC32_copanlisib': (-1.078, 182), 'LS8817_palbociclib_day3': (-1.146, 182), 'LS8817_palbociclib_day14': (-1.149, 182), 'LS8817_palbociclib_day21': (-1.065, 182), 'LS8817_palbociclib_day28': (-1.145, 182), 'LS8817_doxorubicin_day3': (-0.381, 182), 'LS8817_doxorubicin_day14': (-0.902, 182), 'LS8817_doxorubicin_day21': (-1.256, 182), 'MCF7_fulv+palbo_dayGE3': (0.244, 173)}
+floor 0.5: ribociclib modDelta,n = {'A673': (-1.031, 186), 'EW8': (-0.8, 187), 'TC32': (-1.487, 186)} | fusion modDelta,n = {'CDS1_KDQ': (-1.025, 187), 'CDS1_KDS': (-0.928, 187), 'CDS2_KDQ': (-0.731, 187), 'CDS2_KDS': (-0.817, 187)}
+floor 2.0: ribociclib modDelta,n = {'A673': (-1.023, 185), 'EW8': (-0.8, 187), 'TC32': (-1.481, 185)} | fusion modDelta,n = {'CDS1_KDQ': (-1.025, 187), 'CDS1_KDS': (-0.928, 187), 'CDS2_KDQ': (-0.731, 187), 'CDS2_KDS': (-0.817, 187)}
+
+====================================================================================================
+SECTION 8 — GENOME-WIDE SIMILARITY of the fusion delta to each arrest delta (descriptive)
+====================================================================================================
+                          n_genes    rho  wee1_pctile_in_arm  wee1_pctile_in_fusion
+A673_ribociclib           13183.0  0.070                 1.3                   93.1
+EW8_ribociclib            13183.0  0.166                 0.5                   93.1
+TC32_ribociclib           13183.0  0.301                 0.8                   93.1
+LS8817_palbociclib_day3   13692.0  0.380                 5.8                   93.7
+LS8817_palbociclib_day14  13692.0  0.357                 4.4                   93.7
+LS8817_palbociclib_day21  13692.0  0.322                 3.4                   93.7
+LS8817_palbociclib_day28  13692.0  0.274                 3.7                   93.7
+LS8817_doxorubicin_day3   13692.0  0.111                 9.9                   93.7
+LS8817_doxorubicin_day14  13692.0  0.211                 7.6                   93.7
+LS8817_doxorubicin_day21  13692.0  0.274                 5.2                   93.7
+MCF7_fulv+palbo_dayGE3    14607.0 -0.012                95.4                   93.4
+
+====================================================================================================
+SECTION 9 — POST-HOC (written AFTER Sections 4-8 were read; NOT pre-declared; NO verdict is drawn from it)
+====================================================================================================
+Why it exists: the declared NEGATIVE-CONTROL gate FAILED on ETV4, so the declared verdict is INDETERMINATE and is
+NOT re-cut. This section only tabulates raw per-arm deltas so a reader can see what failed and why.
+                     arm  modDelta   WEE1   ETV4   ETV5  SPRY4  DUSP6  CDKN1A  eligible
+         A673_ribociclib    -1.031 -1.942 -0.838 -0.092  0.153  0.153  -0.818      True
+          EW8_ribociclib    -0.800 -1.713  0.017  1.810  0.320  1.866   0.115      True
+         TC32_ribociclib    -1.487 -3.194 -0.068  0.481  0.480  1.230  -0.596      True
+         A673_copanlisib     0.112  0.705  0.404  0.288  0.268  0.229  -1.167     False
+          EW8_copanlisib    -1.047 -0.669  1.864  2.183  1.675  0.598   0.588     False
+         TC32_copanlisib    -1.375 -0.336  0.724  1.367  2.869  1.826  -0.594     False
+ LS8817_palbociclib_day3    -1.651 -1.196 -1.443 -0.003  0.516  0.430  -0.355      True
+LS8817_palbociclib_day14    -1.593 -1.491 -2.675  0.109  1.082  0.748  -2.011      True
+LS8817_palbociclib_day21    -1.452 -1.656 -1.391  0.012  0.878  0.105  -2.477      True
+LS8817_palbociclib_day28    -1.350 -1.569 -2.477 -0.010  1.343 -0.088  -2.297      True
+ LS8817_doxorubicin_day3    -0.333 -0.695  0.401  0.479  1.598  0.744   2.483     False
+LS8817_doxorubicin_day14    -0.989 -0.989 -0.647  0.323  1.792  0.653   2.463     False
+LS8817_doxorubicin_day21    -1.518 -1.343 -1.379  0.031  1.327 -0.342   2.345     False
+  MCF7_fulv+palbo_dayGE3     0.284  0.578 -0.268 -0.079  0.217  0.807   0.106     False
+
+Fusion contrasts: WEE1 vs CDKN1A (p21) vs module, per contrast:
+   contrast  modDelta  WEE1  CDKN1A   ETV4
+   CDS1_KDQ    -1.025 0.894  -0.056 -2.859
+   CDS1_KDS    -0.928 0.924   0.297 -1.065
+   CDS2_KDQ    -0.731 0.759   0.179 -1.434
+   CDS2_KDS    -0.817 1.038   0.480 -1.397
+IB120_shRNA    -1.208 0.914   1.069 -3.965
+
+WEE1's rank AMONG the E2F-module members (MOD + WEE1 itself), by delta, percentile 0=most-down..100=most-up
+{'CDS1_KDQ': (99.5, 188), 'CDS1_KDS': (100.0, 188), 'CDS2_KDQ': (99.5, 188), 'CDS2_KDS': (99.5, 188), 'A673_ribociclib': (17.6, 188), 'EW8_ribociclib': (8.0, 188), 'TC32_ribociclib': (18.1, 188), 'LS8817_palbociclib_day3': (63.3, 188), 'LS8817_palbociclib_day28': (45.2, 188), 'LS8817_doxorubicin_day21': (58.0, 188)}
+
+====================================================================================================
+SECTION 10 — POST-HOC (NOT pre-declared; NO verdict): residual WEE1 for EVERY eligible-arm x fusion-contrast pair
+====================================================================================================
+n pairs 35; arrest_pred range -2.595..-0.529; residual range 1.288..3.509; pairs with residual < +0.60: 0
+This is descriptive arithmetic under the ADDITIVITY assumption and a LINEAR slope; the declared verdict above
+(INDETERMINATE, negative-control gate failed) is NOT changed by it.
+
+DONE
