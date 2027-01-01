@@ -1,0 +1,43 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	CDH4
+R-cadherin
+cadherin-4
+CDH2
+CDH3
+CDH11
+CDH1	0.934	0	47
+oncology_detection_superclinical	Simple_chemical	Ca4Mab-3	0.587	61	69
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma
+CIC-rearranged sarcoma	0.731	105	144
+oncology_detection_superclinical	Cell	EWSR1	0.473	145	150
+oncology_detection_superclinical	Gene_or_gene_product	1	0.428	149	150
+oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.737	151	157
+oncology_detection_superclinical	Cancer	sarcoma
+undifferentiated round cell sarcoma
+Ewing sarcoma
+osteosarcoma	0.737	158	228
+oncology_detection_superclinical	Organism	U2OS
+MDA-MB-231
+Chinese hamster	0.646	229	260
+oncology_detection_superclinical	Tissue	ovary
+neural	0.333	261	273
+oncology_detection_superclinical	Simple_chemical	ifosfamide
+cyclophosphamide
+vincristine
+doxorubicin
+etoposide	0.887	286	347
+pharma_detection_superclinical	CHEM	Ca4Mab-3	0.539	61	69
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.758	105	113
+pharma_detection_superclinical	CHEM	U2OS
+MDA-MB-231	0.713	229	244
+pharma_detection_superclinical	CHEM	ifosfamide
+cyclophosphamide
+vincristine
+doxorubicin
+etoposide	0.844	286	347
+disease_detection_superclinical	DISEASE	sarcoma	0.907	114	121
+disease_detection_superclinical	DISEASE	sarcoma	0.909	137	144
+disease_detection_superclinical	DISEASE	sarcoma
+undifferentiated round cell sarcoma
+Ewing sarcoma
+osteosarcoma	0.819	158	228

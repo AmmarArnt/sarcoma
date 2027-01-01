@@ -1,0 +1,99 @@
+======================================================================================
+SIM 59 -- CDH4 / R-CADHERIN: IS THERE AN ANTIGEN HERE AT ALL?
+Night 22 (2027-01-01) -- run by the ORCHESTRATOR; V4 owns this axis and is not a lane
+======================================================================================
+
+Research simulation / hypothesis generation only. NOT medical advice, NOT a diagnosis,
+NOT a testing recommendation, and NOT about any individual (SCOPE.md, normative).
+
+--------------------------------------------------------------------------------------
+ADEQUACY GATE K-59-G0 -- EVALUATED FIRST, BEFORE ANY CDH4 NUMBER IS LOOKED AT
+--------------------------------------------------------------------------------------
+
+(i) sha256 RECOMPUTED FROM THE BYTES ON DISK THIS SESSION:
+    GSE60740_series_matrix.txt.gz
+      computed 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a
+      expected 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a   -> MATCH
+    GPL17811_table.txt
+      computed b68b1518cb2e3f13753a9adf3990ff222d6cee014c00203f217d32ab7c257191
+      expected b68b1518cb2e3f13753a9adf3990ff222d6cee014c00203f217d32ab7c257191   -> MATCH
+
+    matrix: 18,960 probesets x 31 samples
+
+(ii) GROUP ASSIGNMENT, from the GEO SUBMITTER's own sample characteristics (ADR-0032):
+     CIC-DUX4 primary tumour biopsies    n_samples = 14  n_patients = 14   (expected 14)
+     EWSR1-NFATc2 primary tumour biopsies n_samples = 7  n_patients = 7   (expected 7)
+     other samples in the series (cell lines / knockdown, NOT USED) = 10
+     ADR-0033: these are INDEPENDENT PATIENTS, one biopsy each -- no shared-patient
+     derivatives, unlike the 3-line / 2-patient DepMap CIC branch.
+
+     BACKGROUND FLOOR (choice 3a) = 2.1647  (10th pct of 587,760 probeset x sample values)
+     EXPRESSED BAR    (choice 3b) = 3.6732  (50th pct -- THE OPERATIVE BAR for K-59-A1)
+
+(iii) SIM 56 ANCHOR REPRODUCTION (tolerance +/- 0.10):
+      floor          computed 2.1647  expected 2.1546  -> OK
+      PRAME          computed 10.6523  expected 10.6523  -> OK
+      MAGEA4         computed 2.6505  expected 2.6505  -> OK
+
+(iv) MEASURABILITY: probeset `1002_at` for CDH4 on GPL17811 -> PRESENT
+
+     GATE K-59-G0: PASS -- claims may be made
+       i_checksums: pass
+       ii_groups: pass
+       iii_anchors: pass
+       iv_measurable: pass
+
+--------------------------------------------------------------------------------------
+ARM A -- CDH4 against the two bars, in 14 CIC-DUX4 PRIMARY TUMOURS (14 patients)
+ARM B -- CDH4, CIC-DUX4 vs the EWSR1-NFATc2 comparator (7 patients)
+  >>> ARM B'S COMPARATOR IS *NOT* EWING SARCOMA.  EWSR1-NFATc2 is a D4 SUB-ENTITY
+  >>> per CASE-BASELINE.md section 3, so Arm B tests DRIVER-ROBUSTNESS across the
+  >>> 0.311 / 0.306 coin flip.  It CANNOT test a CIC-vs-Ewing clause.
+--------------------------------------------------------------------------------------
+
+| gene | probeset | CIC median | CIC min..max | n<expressed bar | n<=floor | pooled pct | rank | NFATc2 median | delta | Cliff d | MW p | under criterion? |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **CDH4** | `1002_at` | **9.8169** | 8.5223..11.3363 | 0/14 | 0/14 | 94.12 | 1011/18960 | 6.4415 | +3.3753 | +0.9388 | 0.0001 | YES |
+| **CDH2** | `1000_at` | **7.3426** | 3.1899..9.2137 | 1/14 | 0/14 | 77.74 | 4091/18960 | 3.7709 | +3.5718 | +0.6939 | 0.0097 | context only |
+| **CDH3** | `1001_at` | **2.2624** | 2.2156..4.1953 | 13/14 | 0/14 | 16.58 | 15626/18960 | 2.2684 | -0.0060 | -0.2041 | 0.4880 | context only |
+| **CDH11** | `1009_at` | **10.2738** | 8.5119..11.1174 | 0/14 | 0/14 | 95.67 | 727/18960 | 8.8972 | +1.3766 | +0.7959 | 0.0023 | context only |
+| **CDH1** | `999_at` | **2.2303** | 2.1767..2.2550 | 14/14 | 0/14 | 14.42 | 16033/18960 | 2.2410 | -0.0107 | -0.4082 | 0.1490 | context only |
+| **PRAME** | `23532_at` | **10.6523** | 5.3191..11.3953 | 0/14 | 0/14 | 96.69 | 561/18960 | 9.3272 | +1.3251 | +0.2653 | 0.3509 | context only |
+| **MAGEA4** | `4103_at` | **2.6505** | 2.5290..4.6943 | 12/14 | 0/14 | 36.46 | 11857/18960 | 2.6424 | +0.0081 | +0.1224 | 0.6888 | context only |
+
+--------------------------------------------------------------------------------------
+PRE-REGISTERED CRITERIA -- VERDICTS
+--------------------------------------------------------------------------------------
+
+K-59-A1 (route closed if CDH4 CIC median is BELOW the EXPRESSED bar):
+   CDH4 CIC-DUX4 median      = 9.8169
+   EXPRESSED bar (operative) = 3.6732
+   BACKGROUND floor          = 2.1647
+   samples below expressed bar = 0/14; at/below floor = 0/14
+   percentile of pooled distribution = 94.12; rank 1011 of 18960 probeset medians
+   PRIOR DECLARED BEFORE LOOKING = 0.55 that it fires
+   >>> K-59-A1 DOES NOT FIRE.  CDH4 is at or above the expressed bar.
+   >>> PER THE PRE-REGISTERED CONFOUNDER CLAUSE this yields 'NOT CLOSED', NEVER
+   >>> 'expressed on the tumour cells': bulk tissue cannot assign the transcript to
+   >>> the tumour compartment, CDH4/R-cadherin is a retinal/neural/endothelial
+   >>> cadherin, vascular and neural stroma is a live alternative explanation, and
+   >>> NO DECONVOLUTION WAS RUN.
+
+K-59-B1 (NOT driver-robust if |Cliff d| >= 0.50 AND p < 0.05):
+   Cliff's delta = +0.9388 (bar 0.50) ; Mann-Whitney p = 0.0001 (bar 0.05)
+   >>> K-59-B1 FIRES.  CDH4 differs across the D1 / D4 branches -- NOT driver-robust.
+
+--------------------------------------------------------------------------------------
+WHAT THIS RUN CANNOT ESTABLISH
+--------------------------------------------------------------------------------------
+  - PROTEIN.  No protein, no surface protein, no epitope accessibility. Link 1 of 5.
+  - TUMOUR COMPARTMENT.  Bulk biopsy; no deconvolution; stromal/vascular/neural
+    contribution is not excluded in either direction.
+  - NORMAL-TISSUE SPARING.  CDH4 is a retinal/neural cadherin by name; this run says
+    NOTHING about a therapeutic window and nothing about on-target off-tumour risk.
+  - THE UNDIFFERENTIATED ROUND-CELL STRATUM.  GSE60740 carries CIC-DUX4 and
+    EWSR1-NFATc2 only.  'Undifferentiated round-cell sarcoma' is UNEXAMINED here,
+    NOT unsupported -- a coverage state, not a result (ADR-0026).
+  - THE ANTIBODY ITSELF.  Ca(4)Mab-3's own characterisation was NOT read in this run;
+    only its existence motivated the check.  Its reactivity, format, affinity and any
+    sarcoma testing are UNEXAMINED.
