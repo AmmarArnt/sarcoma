@@ -578,7 +578,89 @@ question that can turn into a simulation must be told its sim number, or told th
 **Sim 60 is recorded as an UNINTENDED gap behind an unverified collision-guess; 61 stands and was not
 renumbered** (§4).
 
-<!-- N22-PENDING: the guild relays (§6), K1 (§7), decisions (§8), night-23 priorities (§9), the do-NOT list (§10), the verification record (§11) and BREAKTHROUGH CANDIDATES -->
+### 6. ⭐ The guild — three questions, three answers, and a return leg that arrived the same night
+
+**The channel, again, and night 21 §6 did not prevent it.** V2 opened the night by trying to reach V3 with
+`orca orchestration send` addressed to `run:run_2a616878d4e2`. **That channel has no handle for a sibling
+lane** — both lanes are subagents inside this orchestrator's session, so an orca send reaches the
+orchestrator's *coordinator*, not V3. V2's first attempt landed as a passive task note; its second, typed
+`question`, reached me. The coordinator then ruled, verbatim, that it *"cannot relay this … the relay named
+in night 21 section 6 is yours to perform"*, and that a non-answer must be recorded as **"no reply
+received", never as agreement**. I performed the relay with `SendMessage` against V3's agent id.
+
+⚠ **Night 21 §6 established exactly this and it still cost two sends.** The reason is structural, not
+careless: **a lane cannot learn a channel rule from a handoff section it has no reason to read before it
+needs the channel.** V2 read the mandate and the baseline, not night 21 §6. **The fix belongs in the
+brief, which is mine: from night 23, every lane brief states in one line that the orchestrator is the only
+relay and that `orca orchestration send` does not reach a sibling lane.** I did not state it tonight.
+
+**All three questions were delivered and all three were answered.** The verbatim questions are V2's
+summary §1; V3's answers are its §3.1.
+
+| # | V2 asked | V3 answered | What the answer did |
+|---|---|---|---|
+| **1** | Which gene set and which estimator is behind any "DNA repair" / "E2F-G2M" number in V3's night-20 *WEE1* work? | ⭐ **Not a Hallmark set score at all** — a per-gene margin against a 20-gene replication panel on V1's `K-54-C2` estimator, pre-registered before the genes were opened, on `GSE248116`'s four fusion-knockdown contrasts | ⭐⭐ **The most valuable relay of the night, and it is a NEGATIVE result.** It told V2 its Sim 57 finding **does not apply to V3's number directly**, which is what V2 would otherwise have claimed. A relay that stops a claim is worth as much as one that starts one |
+| **2** | Is the p21 / `CDKN1A` rise **protein** or **transcript**? | **Transcript** | It **cut against V2's own design**: a transcript p21 read is exactly what a 6-gene transcript arrest panel is comparable to, which makes V2's panel instability the binding problem rather than a level mismatch. V2 reported that against itself |
+| **3** | If V3 touches HDACi tonight: two drug codes at 1.5 µM for 24 h in **one** osteosarcoma line is the **entire** empirical basis, and the source's own E2F-adjusted estimate spans zero (−0.253, −0.516 to +0.010) — it must not enter a V3 ranking as a repair finding | **Accepted.** V3 will not open `GSE218036` and carries the THYMIC-metadata note wherever the record is quoted | Held. ⚠ Per the coordinator's ruling this item is **`UNEXAMINED` on the ifosfamide axis — not `UNTOUCHED` and not `UNSUPPORTED`.** Those three states stay distinct in the ranking |
+
+**The return leg, and it is the part worth keeping.** V2's methods claim — *no transcript-level E2F
+adjustment can separate direct regulation from arrest, because both run through the same cis-element* —
+was **confirmed downstream the same night, on another lane's estimator**: V3's Sim 61 convicted its own
+E2F-module subtraction as *"a transcript-level E2F adjustment in disguise"*, and its negative-control
+failure is the **predicted** behaviour of that estimator class. Two lanes, two estimators, one conclusion,
+reached independently and then joined by relay. That is what the guild is for. Ranked at `X-24`.
+
+⚠ **One relay carried a defect, and it was mine** (§5.2): I passed V3's p21 **panel margin** to V2 without
+its per-contrast spread. The margin is 4-of-4; the contrasts are not (`CDS1_KDQ`: p21 **−0.056** while
+*WEE1* **+0.894**). **V3 then corrected its own relay forward in its §3.4 and V2 left its §3.1 as written**
+— the correct handling: a lane summary is a dated artifact, so it is corrected forward and not in place
+(ADR-0039's logic applied to a lane summary rather than a catalog version). V2 counted its uncritical
+reproduction as its own fourth defect; it is at least as much mine.
+
+⭐ **A disagreement is recorded UNMERGED, at V3's own request, and I did not reconcile it away.** V3
+revised its three-way-split confidence **0.70 → 0.35** after V2's membership-vs-regulation taxonomy, and
+**retains 0.60** on the narrower point that `K-54-D1` is an **absence**, not a presence. The lead
+reconciles; it does not homogenise. Joint state: **two presences sharing one regulatory route, plus one
+absence.**
+
+### 7. K1 — unresolved for a TWENTY-FIRST consecutive night
+
+**Immune-infiltrate data on the index phenotype does not exist.** Restated per the standing instruction,
+**not re-investigated**, and it accrues **no** independence credit.
+
+Nothing in tonight's scan touches it. The only immune/interferon item, the chordoma paper
+(PMID **43259364**), is **a different entity with zero CIC/DUX4/round-cell content**, and its own abstract
+calls the result inconclusive — **explicitly not a `K1` answer**. Sim 59 is a **surface antigen**, which
+says nothing about infiltrate. **PMID 41813675 remains an Ewing cohort and remains not a `K1` answer;
+`PRIDE PXD050234` is still identified and NOT downloaded, a fourth night.** **Say it again on night 23.**
+
+### 8. Decisions this lane took without asking, with the alternative named
+
+1. **I ran Sim 59 before dispatching either lane.** Alternative: dispatch first and check CDH4 later, or
+   hand the check to a lane. Taken because the brief said *"do that check before any simulation, not
+   after"*, and because a cheap check that can retire a route is worth more before the expensive work than
+   after it. Cost: one grep and one reuse of Sim 56's validated data.
+2. **I corrected `~0.36` → `~0.42` in three LIVE files in place** (`CASE-BASELINE.md` §1(b), `CLAUDE.md`
+   §1, the `findings-ranking.md` Era-B header), priors preserved inline. Alternative: correct forward only.
+   Taken because ADR-0039 corrects a **retained version** forward and a **live normative file** in place —
+   a normative file that is wrong stays wrong for every future night until it is fixed where it is read.
+3. **I corrected `host-biology-modifier-layer.md` line 113 in place** rather than forward, for the same
+   reason: it is a live layer carrying a `SCOPE.md` §4 violation, and a violation must not survive the
+   night that found it.
+4. **I minted ADR-0040 myself rather than asking a lane to propose it.** Alternative: let V2 propose it,
+   since V2 found the sharpest instance. Taken because both lanes were already mid-run and would otherwise
+   have been audited against a rule that did not yet exist; V2 then self-audited against it in its §8.1 and
+   **proposed no ADR of its own**, which is the outcome I wanted.
+5. **I took the LATER of two disagreeing confidences** (0.85 over 0.80) in V2's own handover and recorded
+   the disagreement inline. Alternative: paste what the findings row said. Taken because the register row
+   and §5 both carry the revised figure and §3.3 gives the reason for the revision.
+6. **I stopped the IB120 provenance hunt at four curl attempts** and recorded a **FAILURE REPORT, not a
+   nil** (ADR-0026). One past my own stop rule; recorded as such.
+7. **I did not renumber Sim 61.** Alternative: renumber it to 60 and close the gap. Taken because a
+   renumber would break the sim's own `MANIFEST.md` and the cross-references already written into two
+   summaries, and because **a recorded gap is more honest than a tidy sequence.**
+
+<!-- N22-PENDING: the V3 lane section (§4), night-23 priorities (§9), the do-NOT list (§10), the verification record (§11) and BREAKTHROUGH CANDIDATES -->
 
 ---
 
