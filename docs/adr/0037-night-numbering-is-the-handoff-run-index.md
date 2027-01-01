@@ -106,7 +106,9 @@ as much here as the confirmed one.
    it lost nothing**: HANDOFF night-15 §1 records that `bypassPermissions` does not cover writes inside
    `.claude/`, so *"at 1 AM nobody was awake and the coordinator had no allow verb"* — and the two agent
    definition edits were **deferred to `handoff/pending-claude-dir-n15/` as complete replacement files**
-   while the run itself completed and merged as PR #61. A deferral, not a loss.
+   while the run itself completed and merged as PR #61. A deferral, not a loss. *(That directory was
+   applied and deleted in the ADR-0036 change on 2026-12-29; its content lives in `agent-mandates/`, and
+   no `handoff/pending-claude-dir-n15/` exists today — the deferral itself is the point being made here.)*
 2. **"One file counts calendar nights and the other counts executed runs" — REFUTED.** Both count executed
    runs, and both always did. 2026-12-25 carries **three** nights (10, 11, 12) in both files; 2026-12-24,
    2026-12-26 and 2026-12-27 carry two each. Night 2 is governance-only with no research run and still

@@ -1097,7 +1097,7 @@ finding is the one with genuinely independent routes, because the Europe PMC ful
 | **Blocks, named as blocks** | `api.cellmodelpassports.sanger.ac.uk/models` **HTTP 500** at page 4 (enumeration declared UNSATURATED and discarded) · `orcsws.thebiogrid.org` **HTTP 401**, 32-char key required · `orcs.thebiogrid.org/Download` **HTTP 403** Cloudflare interstitial · `downloads.thebiogrid.org` JS file browser, 3 guessed paths **404** · `depmap.org/portal/api` bot gate (carried) |
 | `research_models.py` | **NOT RUN — a deliberate choice, not an exit-3 failure.** Tonight's literature was six targeted identifier reads and one full-text index query, not a wide survey needing a reranker. **No score is reported anywhere in this file.** |
 | **Sims** | **None run by this lane.** Sim 40 **not re-run** and the retinoid/VDR panel **not re-split**. Sim 41 was run by the coordinator; **I did not run, re-run, re-cut or write anything under `sims/41-*`.** |
-| **`.claude/` writes** | **NONE.** `handoff/pending-claude-dir-n15/v1-lead.md` was read and used as the authoritative definition **in-session** and was **not copied into `.claude/`**. |
+| **`.claude/` writes** | **NONE.** `handoff/pending-claude-dir-n15/v1-lead.md` was read and used as the authoritative definition **in-session** and was **not copied into `.claude/`**. *(Path note, 2027-01-02: that directory was applied and deleted on 2026-12-29 under ADR-0036; the same definition is now `agent-mandates/v1-lead.md`.)* |
 
 ### 10.1 `SCOPE.md` self-check over this file
 

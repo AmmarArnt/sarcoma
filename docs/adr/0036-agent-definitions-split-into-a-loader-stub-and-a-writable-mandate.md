@@ -12,6 +12,17 @@ v3-lead", 2026-12-26) failed on the same obstacle.
 > Infrastructure only. Nothing in this ADR is a scientific claim, a treatment, testing, dietary or dosing
 > recommendation, and nothing in it is about any individual (`SCOPE.md`).
 
+> ✅ **Amendment, 2027-01-02 (owner instruction) — the staging directories this ADR names are GONE.**
+> `handoff/pending-claude-dir-stubs/`, where §3 stages the stubs once and §4 parks the four skill files,
+> was **deleted** after its six agent stubs were verified byte-identical to the installed
+> `.claude/agents/*.md` and its four skill files were verified carried into `skill-mandates/`. `-n20/` and
+> `-n22/` went with it; the five this ADR lists as consumed (`-n15/`, `-n16/`, `-n17/`, `-models/`,
+> `-n18/`) were already gone. **The only staging directory that still exists is
+> `handoff/pending-claude-dir-stubs-skills/`** (skill frontmatter; ADR-0041). Everything §3's `cp` list
+> pointed at is installed. **An agent frontmatter change now needs a newly created directory** — the six
+> installed stubs still name `-stubs/`, and writes inside `.claude/` cannot correct them, so
+> `agent-mandates/README.md` carries that caveat instead. The decision below is unchanged.
+
 ---
 
 ## 1. The decision

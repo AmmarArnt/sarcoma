@@ -22,7 +22,7 @@ schema, kill criteria.
 | Change | Who applies it |
 |---|---|
 | Anything in the mandate — mechanism, corrections, method discipline, specialists, output, kill criteria | **A night, directly in `agent-mandates/`.** No prompt, no staging, no owner step |
-| Frontmatter: `name`, `description`, `tools` | **Still a staged copy.** It must live in the file Claude Code reads to register the agent at all, so it goes to `handoff/pending-claude-dir-stubs/` for the owner to `cp` |
+| Frontmatter: `name`, `description`, `tools` | **Still a staged copy.** It must live in the file Claude Code reads to register the agent at all, so it goes to a staging directory for the owner to `cp`. ⚠ **`handoff/pending-claude-dir-stubs/` — named here and in the six `.claude/agents/*.md` stubs themselves — was DELETED on 2027-01-02**, its stubs having been installed and verified byte-identical. **Create a new directory for the next agent frontmatter change, or add an `agents/` tree to `handoff/pending-claude-dir-stubs-skills/`**; do not resurrect `-stubs/` |
 | A **new** agent | Both: write `agent-mandates/<new>.md` directly, stage the stub |
 
 A `description:` that has drifted from the mandate is a frontmatter change and needs the staged copy. It

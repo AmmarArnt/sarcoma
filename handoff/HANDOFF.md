@@ -90,6 +90,33 @@ number** (`sims/00-INDEX.md`, taken from `origin/main`, never from a stale branc
 
 ---
 
+## ✅ STAGING DIRECTORIES — ALL CLEARED AND REMOVED (daytime, 2027-01-02, owner instruction)
+
+**Read this before following any `handoff/pending-claude-dir-*/` pointer in the night sections below.**
+Eight staging directories existed across nights 15–22. **All eight are now removed from the repo.** Every
+correction they held was carried forward first and verified file-by-file before deletion, so **no pointer
+below names a live action** — each is a historical record of where a fix was staged, not a place to go.
+
+| Directory | Night / date staged | Where its content lives now |
+|---|---|---|
+| `-n15/` `-n16/` `-n17/` `-models/` `-n18/` | nights 15–18, 2026-12-27 → 2026-12-29 | **`agent-mandates/<name>.md`** (agent content, n18 the newest intended version, byte-for-byte) and — for their four skill files — forward through `-stubs/` into **`skill-mandates/`**. Deleted in the ADR-0036 change (PR #67) |
+| `-stubs/` | daytime 2026-12-29 | Agent loader stubs **installed** in `.claude/agents/` (byte-identical, re-verified 2027-01-02); its four skill files carried into **`skill-mandates/`** |
+| `-n20/` | **night 20, 2026-12-30** — three skill files, four strings | **`skill-mandates/sarcoma-contract.md`, `-vector-context.md`, `-orchestrator-intake.md`** — tazemetostat withdrawal **effective 2026-06-22** and FISH **14–43%** are live there |
+| `-n22/` | **night 22, 2027-01-01** — one file, one line | **`skill-mandates/sarcoma-pre-output-check.md`** — item A6 now reads **Le Gal 2015, PMID 26446958**, with Sayin 2014 (PMID 24477002, lung progression) named as the other paper |
+
+**The one directory that remains is `handoff/pending-claude-dir-stubs-skills/`, and it is KEPT deliberately**
+— it is still the destination for a future *frontmatter* change to a skill (`name`, `description`, `model`),
+because that has to live in the file Claude Code reads to register the skill at all. **Content changes never
+stage again:** edit `skill-mandates/<name>.md` / `agent-mandates/<name>.md` directly (ADR-0036, ADR-0041).
+
+⚠ **Known dangling pointer, left alone on purpose:** the six stubs in `.claude/agents/*.md` each name
+`handoff/pending-claude-dir-stubs/` as the destination for a frontmatter change. **Writes inside `.claude/`
+are impossible unattended (ADR-0036), so this pass could not correct them.** The correct destination for an
+agent frontmatter change is now a **newly created** staging directory, or `-stubs-skills/` alongside the
+skill stubs — **not** the deleted `-stubs/`. `agent-mandates/README.md` carries the same note.
+
+---
+
 ## Night 22 — 2027-01-01 (lanes chosen by STALENESS: **V2** mandatory, **V3** drawn at random)
 
 > ✅ **COMPLETE — written incrementally, section by section, and NO `<!-- N22-PENDING -->` marker remains.
@@ -351,6 +378,13 @@ corrected across five lines in three files on an earlier night and this copy was
 `cp`. ⚠ **Two earlier pending directories are still present — `pending-claude-dir-n20/` and
 `pending-claude-dir-stubs/`. Night 22 did not check, apply or delete either and makes NO claim about their
 state.**
+
+> ✅ **SINCE RESOLVED (daytime, 2027-01-02).** The corrected line was applied into
+> **`skill-mandates/sarcoma-pre-output-check.md`**, where item A6 now reads *"NAC accelerated METASTASIS in a
+> mouse MELANOMA model — Le Gal 2015, PMID 26446958"* with Sayin 2014 named as the separate lung-progression
+> paper. **`handoff/pending-claude-dir-n22/` is removed**, and so are `-n20/` and `-stubs/` — the state night
+> 22 declined to claim was checked file-by-file before deletion and every staged correction was already
+> carried forward. See the standing **STAGING DIRECTORIES** section at the top of this file.
 
 #### 2b.3 ⚠⚠ `CASE-BASELINE.md` disagreed with ITSELF on the driver posterior, and the wrong figure reached MY OWN work
 
@@ -1059,6 +1093,9 @@ says nothing about infiltrate. **PMID 41813675 remains an Ewing cohort and remai
 12. **Do NOT write into `.claude/`.** No permission grant and no permission mode covers it unattended
     (ADR-0036, probed 2026-12-29). Agent behaviour lives in `agent-mandates/`; a stub-frontmatter or skill
     change is **staged** under `handoff/pending-claude-dir-*/` with a `cp` list. One is staged tonight.
+    ✅ **Updated 2027-01-02:** skill *content* no longer stages at all — it lives in `skill-mandates/<name>.md`
+    and is edited directly (ADR-0041). Only a **frontmatter** change still stages, and the only staging
+    directory that still exists is `handoff/pending-claude-dir-stubs-skills/`.
 13. **Do NOT relay an aggregate without its spread.** Tonight's own defect (§5.2): a 4-of-4 panel margin
     concealed a contrast where p21 **fell** while *WEE1* rose. **A relay that drops the spread has added a
     defect, not carried a finding.**
@@ -1222,6 +1259,9 @@ slot is a **tie between V4 and `mrna-vaccine-research`, both last run on night 2
 12. ⚠ **A human must run the staged `cp`** in `handoff/pending-claude-dir-n22/README.md`: the
     `sarcoma-pre-output-check` item A6 still says *"Sayin 2014 mouse melanoma"* — **the exact conflation,
     inside the guardrail meant to prevent it.** **Nothing in the repo can apply it** (ADR-0036).
+    ✅ **DONE, differently, 2027-01-01 → 2027-01-02:** ADR-0041 moved the skill's content out of `.claude/`
+    into **`skill-mandates/sarcoma-pre-output-check.md`**, where the corrected Le Gal 2015 line is live and
+    needs no `cp`. `handoff/pending-claude-dir-n22/` is removed. **No human step remains for this item.**
 13. **Two `[VERIFY]`s to close cheaply if a lane has budget:** tazemetostat's **EMA** status (the surface
     errored tonight) and the **gnomAD release pin** behind the FET LOEUF values.
 
@@ -2350,7 +2390,7 @@ SAMPLE LEVEL BEFORE NAMING IT** — ADR-0038, the correction night 19 earned.
 |---|---|---|
 | **The handoff said Sim 50 was free; `sims/00-INDEX.md` said it was reserved** | **The INDEX won: V1 renumbered 50 → 54 before any computation ran, and the contradiction is recorded in §2 rather than edited away** | Trusting the handoff sentence, producing a second Sim 50 and an ambiguous citation forever |
 | **Two lanes needed Opus while the orchestrator ran on Fable** | **`model: opus` named explicitly in both Agent spawns**, and each lane asked to report the model ID its own prompt carries | Omitting `model`, which silently inherits Fable — the one failure mode the night was told to avoid |
-| **The skill files still carry the retracted tazemetostat date and FISH range, for a third V3 pass** | **Staged at `handoff/pending-claude-dir-n20/` — three files, four strings, each byte-identical otherwise, with a `diff` instruction and a `cp` list** | Editing `.claude/` (impossible unattended) or recording the defect a fourth time and changing nothing |
+| **The skill files still carry the retracted tazemetostat date and FISH range, for a third V3 pass** | **Staged at `handoff/pending-claude-dir-n20/` — three files, four strings, each byte-identical otherwise, with a `diff` instruction and a `cp` list.** ✅ **Since applied into `skill-mandates/sarcoma-contract.md`, `-vector-context.md` and `-orchestrator-intake.md` (ADR-0041, 2027-01-01); the staging directory was removed 2027-01-02 after all four strings were verified live there** | Editing `.claude/` (impossible unattended) or recording the defect a fourth time and changing nothing |
 | **`CASE-BASELINE.md` §1 attributed the WEE1 chain to the wrong paper** | **Corrected in place with the original preserved, after reading both primaries live** — and then ⚠ **the correction box's OWN first version was struck the same night**, because it repeated night 19's false claim that no vector had examined WEE1 | Leaving a Tier-1 file pointing at a background citation, or "fixing" it from the lane's report without reading the sources |
 | **Sim 53's clause (c) failed again, and `GSE320108` was one clause from qualifying** | **`K-53-A1` reported as NOT FIRING, and the near-miss written up so nobody runs with it** | Dropping a clause so the sweep would fire — the ADR-0034 failure mode, declined for the second night running |
 | **V3's `NCT05275426` row arrived as `ACTION NEEDED` with posted results unread** | **The orchestrator read the results itself and relayed them, so the row closes as READ with a coverage gap named** | Carrying "the single highest-value unread item of night 20" into night 21 unread |
@@ -2591,6 +2631,11 @@ introduced the **loader-stub / `agent-mandates/` split (ADR-0036)**. ⚠ **That 
 `orchestrator.md` audit possible at all from an unattended run**, and it is the single largest change to
 how this lane can work on itself. **`handoff/pending-claude-dir-stubs/` is the only staging directory left**
 and holds frontmatter-only changes.
+
+> ✅ **Superseded 2027-01-02.** `handoff/pending-claude-dir-stubs/` is itself now removed — its agent loader
+> stubs are installed in `.claude/agents/` and its four skill files were carried into `skill-mandates/`.
+> **`handoff/pending-claude-dir-stubs-skills/` is the only staging directory left**, for a skill
+> *frontmatter* change only.
 
 ### 0. Lane selection, and the record night 20 needs
 
@@ -3002,6 +3047,13 @@ be promoted on what was found.** **Nothing here should reach the owner.**
 
 ## Night 18 — 2026-12-29 (lanes chosen by STALENESS: **V4** and **V1**)
 
+> ✅ **Editorial note, 2027-01-02 — applies to every `handoff/pending-claude-dir-*/` pointer in this
+> section.** `-n15/`, `-n16/`, `-n17/`, `-models/` and `-n18/` were all applied and deleted in the
+> ADR-0036 change (PRs #69/#70, daytime 2026-12-29); `-stubs/`, which replaced them, was deleted
+> 2027-01-02. **Their agent content lives in `agent-mandates/<name>.md` and their skill content in
+> `skill-mandates/<name>.md`.** The §0 instruction below and the next-step items that repeat it are a
+> record of what night 18 asked for, **not a live action** — nothing remains to apply.
+
 **Branch `AmmarArnt/nightly-research-n18`, cut fresh from `origin/main` at `3dfc2df`** — which carries
 night 17 (#64) **and** a daytime cost-reduction pass (#65) that trimmed root `CLAUDE.md` by 72%, moved
 mechanical subagents down a model tier, and created **`handoff/pending-claude-dir-models/`**. Numbering
@@ -3353,6 +3405,12 @@ lever.** **Nothing here should reach the owner.**
 ---
 
 ## Night 17 — 2026-12-28 (lanes chosen by STALENESS: **`mrna-vaccine-research`** and **V3**)
+
+> ✅ **Editorial note, 2027-01-02 — applies to every `handoff/pending-claude-dir-*/` pointer in this
+> section.** `-n15/`, `-n16/` and `-n17/` were applied and deleted in the ADR-0036 change (PRs #69/#70,
+> 2026-12-29), and `-stubs/`, which replaced them, was deleted 2027-01-02. **Agent content is now in
+> `agent-mandates/<name>.md`; skill content is in `skill-mandates/<name>.md`.** The §1 instruction below
+> and the files it names are a record of what night 17 asked for, **not a live action.**
 
 **Branch `AmmarArnt/nightly-research-n17`, cut fresh from `origin/main` at `d0d6842`** — which carries
 night 16 **and** the cross-vector comparison (#63). ⚠ **This worktree was stale at `d6c26c4` (night 15) on
@@ -3912,6 +3970,15 @@ each other.
 
 ## Night 16 — 2026-12-27 (lanes drawn: **V2 and V1**; started by hand, not by the 1 AM automation)
 
+> ✅ **Editorial note, 2027-01-02 — applies to every `handoff/pending-claude-dir-*/` pointer in this
+> section.** `-n15/` and `-n16/` were applied and deleted in the ADR-0036 change (PRs #69/#70,
+> 2026-12-29), and `-stubs/`, which replaced them, was deleted 2027-01-02. **Agent content is now in
+> `agent-mandates/<name>.md`.** Night 16's two real skill fixes — the **Sayin 2014 → Le Gal 2015**
+> misattribution and **interaction class 9**, the exposure-lowering axis — were carried forward through
+> `-stubs/` and are **live in `skill-mandates/sarcoma-pre-output-check.md` and
+> `skill-mandates/sarcoma-chemo-interactions.md` (§9)**. The §1 instruction below is a record of what
+> night 16 asked for, **not a live action.**
+
 **Branch `AmmarArnt/nightly-research-n16`, cut fresh from `origin/main` at `8088ece`.** Numbering taken
 from `origin/main`, never from a stale branch: **next sim was 41, next ADR was 0032.**
 
@@ -4360,6 +4427,12 @@ owner.
 ---
 
 ## Night 15 — 2026-12-27 (lanes drawn: **V1 and V4**; plus two reconciliation passes paid for by run 6)
+
+> ✅ **Editorial note, 2027-01-02 — applies to every `handoff/pending-claude-dir-*/` pointer in this
+> section.** `-n15/` was applied and deleted in the ADR-0036 change (PRs #69/#70, 2026-12-29), and
+> `-stubs/`, which replaced it, was deleted 2027-01-02. **Its agent content lives in
+> `agent-mandates/<name>.md`, byte-for-byte.** The §1 instruction below is a record of what night 15
+> asked for, **not a live action** — nothing remains to apply.
 
 **Branch `AmmarArnt/nightly-research-n15`, cut fresh from `origin/main` at `9ccd439`.** Numbering taken
 from `origin/main`, never from a stale branch: **next sim was 40, next ADR was 0031.** Five commits:

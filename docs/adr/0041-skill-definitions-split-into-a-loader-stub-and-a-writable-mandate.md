@@ -15,6 +15,15 @@ for four verified string corrections carried forward (§4).
 > Infrastructure only. Nothing in this ADR is a scientific claim, a treatment, testing, dietary or dosing
 > recommendation, and nothing in it is about any individual (`SCOPE.md`).
 
+> ✅ **Amendment, 2027-01-02 (owner instruction) — the superseded staging directories are DELETED.**
+> `handoff/pending-claude-dir-n20/` (§2, the three skill files still unapplied on 2027-01-01),
+> `handoff/pending-claude-dir-n22/` and `handoff/pending-claude-dir-stubs/` were removed after each file in
+> them was diffed against the live mandate: **all four corrections in §4 are present in
+> `skill-mandates/`**, and `-stubs/`'s six agent stubs are byte-identical to the installed
+> `.claude/agents/*.md`. **`handoff/pending-claude-dir-stubs-skills/` (§3, §5) is KEPT** — it is still the
+> destination for a skill *frontmatter* change, and its one-time `cp` has been run (PR #79). The decision
+> below is unchanged.
+
 ---
 
 ## 1. The decision
