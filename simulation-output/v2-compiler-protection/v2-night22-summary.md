@@ -618,7 +618,7 @@ UNMEASURED**, which makes this untestable here and is itself the finding. **Tier
   PubMed rather than capped** and still **ZERO** — an upgrade in **basis** with **no change in
   direction**; **EMBASE, preprint servers and full-text/figure-level mentions remain `UNEXAMINED`.**
   **The mRNA lane credited itself no night for it and neither does V2.**
-- The **acute alkylator arm** for β-carotene, vitamine E and selenium (their harm is on cancer **incidence**).
+- The **acute alkylator arm** for β-carotene, vitamin E and selenium (their harm is on cancer **incidence**).
 - Whether etoposide or cyclophosphamide is an **intestinal OATP substrate**.
 - Tumour **ALDH, GST, NRF2, TP53, SLCO1A2, RB1** status in this phenotype — DepMap and GEO **not queried**.
 - **Any repair-capacity measurement in the index phenotype or in fusion-negative round-cell sarcoma.**
@@ -680,6 +680,145 @@ identifier audit cannot see, a **correction of a borrowed 0.80** whose provenanc
 and any evidence in the index phenotype. **It also did not buy a repair-capacity measurement, and Sim 57's
 main achievement is to show that no amount of further in-silico work will produce one from transcript
 data.**
+
+### 9.1 Confidence in this output as a whole
+
+> **Confidence: MEDIUM.** The one claim I would defend hard is narrow and cell-line-independent — the GO
+> composition of `HALLMARK_DNA_REPAIR` (0.80). Everything else is either a **withheld** claim
+> (`K-57-B1`), an **embargoed** one (Arms C/D), a **human PK null with a narrow endpoint** (NAC), or a
+> **hazard inferred from models in other diseases** (nine of fifteen rows). **No row here is evidence in
+> the index phenotype, and the vector's expected effect on an existing tumour remains small.**
+
+### 9.2 Evidence in THIS tumour specifically — the per-entry answer, which is the same for every entry
+
+> ⚠⚠ **`None direct`, for every one of the fifteen ranked rows and all four forward hypotheses.** There is
+> **no** V2-relevant evidence in CIC-rearranged sarcoma, in fusion-negative round-cell sarcoma, or in the
+> index phenotype: **no repair-capacity assay, no antioxidant × alkylator study, no CYP phenotyping, and
+> `n` = 0 CRISPR on the CIC branch** (ADR-0031). The closest evidence is **row 1** — NAC in **20 sarcoma
+> patients** on **ifosfamide** (PMID 1623211) — which is **P2 (sarcoma), not P0 or P1**, and which
+> measures parent-drug plasma PK only. **Sim 57's Arms C/D are osteosarcoma, `n_lines` 1 / `n_patients` 1
+> (ADR-0033).** Per `CASE-BASELINE.md` §5a **this case has NO P0 anchor**, so nothing here is up-weighted
+> on CIC-directness.
+
+### 9.3 Driver applicability (golden rule 9) — CHECKED, not assumed
+
+**Every V2 entry is fusion-agnostic**, and this was **checked rather than assumed**: V2's mechanisms are
+host ROS handling, hepatic/intestinal CYP and transporter pharmacology, nucleotide-cofactor sufficiency
+and systemic inflammation — **none of which reads the fusion, and all of which therefore sit at full
+weight under `CASE-BASELINE.md` §5a regardless of where the D1 0.311 ≈ D4 0.306 coin flip lands.**
+**No V2 entry is driver-contingent and none requires a junction**, so the ~5% fusion-unconfirmed
+qualification does not restrict any of them.
+
+⚠ **Two exceptions, flagged rather than buried.** (a) The **`POLE` branch is driver-CONTINGENT** — if
+*POLE* is a direct CIC::DUX4 target (PMID 40760094), POLE upregulation is a property **of the fusion**,
+live on ~D1+D2 and **silent on the rest**; V2 must not read it as a property of this tumour's repair
+machinery. (b) **PMID 43260318's EWSR1 item is not a driver datum at all** — **wild-type EWSR1 is not a
+fusion oncoprotein**, and the index phenotype has **no reported EWSR1 fusion in either direction**.
+
+### 9.4 Feasibility bands (axis 3) — stated where access is the question
+
+**F-bands apply to only three rows**, because V2 is overwhelmingly dietary/mechanistic rather than
+access-gated: **NAC (rows 1, 9) is F1 — accessible now**, as is **CoQ10**; **row 12's HSP90 inhibitors are
+F3 — in development, no route here**; the rest are **not access-gated** and an F-band would be
+meaningless. ⚠ **Bands are perishable and no band above is offered as a current regulatory statement** —
+**no approval, recruitment or withdrawal status is asserted anywhere in this summary.** **The
+Forward-Hypotheses lane (§6) is NOT pruned by any of these axes** (golden rule 5, two-lane rule).
+
+### 9.5 Red-team pass (ADR-0017), recorded
+
+1. **Load-bearing assumption:** that **GO annotation coverage is adequate to judge gene-set composition.**
+   If GO is systematically under-annotated for DNA repair, 0.2617 is a **curation artefact, not a
+   composition fact.**
+2. **Disconfirmation:** the strongest evidence against my reading is **my own failed positive control** —
+   `G2M_CHECKPOINT` reached only 0.4091 against its own namesake process, which is exactly the signature
+   of inadequate GO coverage. **I reported it and withheld the claim because of it.** The second is
+   **V3's argument** that its instance is separate (§3.2), which I recorded unmerged rather than absorbed.
+3. **Alternative outside V1–V4:** the confound may be **neither compositional nor regulatory but
+   TRANSLATIONAL** — repair **protein** levels may not track transcript at all, making the entire
+   transcript-level debate moot. ⚠ **That is a measurement/proteomics question belonging to no current
+   vector**, and it is **flagged as a possible supplementary-team item, not forced into V2.**
+4. **Flip test — and this materially changes what I claim.** If GO coverage is inadequate, the **absolute**
+   0.2617 does **not** survive. But the **10.46× enrichment** and the **0.0738 mitotic concordance** are
+   **ratios computed against the same GO resource**, so systematic under-annotation affects numerator and
+   denominator alike. ⭐ **The RELATIVE claim — that the ballast is RNA/nucleotide metabolism and NOT cell
+   cycle — is substantially more robust than the absolute fraction, and §2.3's conclusion rests on the
+   relative claim.** The absolute fraction is therefore tagged **coverage-contingent**.
+5. **Steer audit:** my brief steered me hard toward *"the arrest confound matters."* **I tested it rather
+   than confirmed it**: the primary criterion **did not fire**, the membership hypothesis was **refuted**,
+   and I **disagree with the sibling lane's framing** on the basis of the result. ⚠ **The brief also
+   steered toward reporting a proliferation-loaded gene set as the likely answer; that is precisely the
+   answer the data refused, and it is reported as refused.**
+
+---
+
+## 10. PROPOSED REGISTER ROWS — ready to paste. **I edited no register file.**
+
+⚠ **I did not touch `findings-ranking.md`, `leads-register.md` or `sims/00-INDEX.md`.**
+
+### `PROPOSED SIM INDEX ROW` (`sims/00-INDEX.md`)
+
+| Sim | Topic | Night / date | Data | Verdict | Notes |
+|---|---|---|---|---|---|
+| **57** | **Repair-signature instrument validity** — is `HALLMARK_DNA_REPAIR` a DNA-repair instrument? | **22 / 2027-01-01** (V2) | MSigDB Hallmark JSON · GO `goa_human.gaf` + `go-basic.obo` · `GSE218036` (18 samples, FPKM) — **all sha256'd, all real** | **`K-57-A0` adequacy gate FAILED** (12,402 < 15,000 declared) — **bar NOT re-cut**; **`K-57-B1` DOES NOT FIRE** (magnitude met, coverage confounder not survived → claim **withheld**); **Arms C/D `NO CLAIM`, disclosed under embargo** | ⭐⭐ Surviving result: `HALLMARK_DNA_REPAIR` is **10.46×** enriched for GO repair but only **7.4%** mitotic-cell-cycle — **the arrest confound is REGULATORY, not compositional**, so **curating a cleaner repair gene set would not fix it**. ADR-0038 discharged: `GSE218036` opened at sample level; **THYMIC-tissue metadata defect** recorded |
+
+### `PROPOSED FINDINGS-RANKING ROWS` — **real-data rows FIRST, methodology rows LAST** (ADR-0009)
+
+| # | Finding | Tier | Conf. | Feas. | **ALKYLATOR AXIS** | Night credit |
+|---|---|---|---|---|---|---|
+| 1 | **NAC does not alter ifosfamide PK in 20 sarcoma patients** (PMID 1623211); response similar to mesna in 277 germ-cell patients (PMID 1428725) | Clinical-Trial | 0.50 | F1 | **UNTOUCHED (acute arm)** ⚠ parent-drug plasma PK only | **credit 1 night** (data axis: first human-PK read in V2) |
+| 2 | **V2 carries ZERO identifier defects across 281 live re-verifications** — the Era-A defect concentration was **vector-specific, not project-wide** | Established (audit) | 0.90 | n/a | not applicable | **credit 1 night** (method axis) |
+| 3 | **TEN "correct identifier, stripped context" defects in V2** — now the project's dominant defect class, **invisible to an identifier grep** | Established (audit) | 0.85 | n/a | not applicable | **credit 1 night** (method axis) |
+| 4 | ⚠⚠ **PMID 33678115's "EPA did not alter cyclophosphamide cytotoxicity" is UNINFORMATIVE BY CONSTRUCTION** — cyclophosphamide cannot be activated in a culture plate | Established (defect) | 0.90 | n/a | **a null that was never a null** | **credit NO night** — a correction, not a finding |
+| 5 | ⚠⚠ **The handed CYP oxazaphosphorine `UNTOUCHED` 0.80 had the WRONG PROVENANCE** — the only 0.80 is `L-MRNA-ALKYLATOR-UNTOUCHED` (vaccine inflammation, different subject); V2's own rows were `UNEXAMINED` 0.25 | Mechanistic | 0.75 | n/a | **CYP3A leg `UNTOUCHED` ~0.70; CYP2B6 leg `UNEXAMINED`, NO NUMBER ASSIGNED** | **credit NO night** — a bookkeeping correction |
+| 6 | **Oxazaphosphorine active metabolite is buffered against strong CYP3A modulators** (4-OH-CPA 0.98, PMID 22245954; 4-OH-IFO n.s., PMID 11503007) ⚠ ketoconazole excepted | Clinical-Trial | 0.70 | n/a | **UNTOUCHED (CYP3A leg only)** | **credit 1 night** (data axis) |
+| 7 | ⚠⚠ **V2's interaction map shares V1's polyphenol-direction blind spot and has NO AXIS for CAR/PXR induction of the ACTIVATING enzyme, nor for prodrug direction** | Mechanistic | 0.70 | n/a | **coverage defect, not a hazard** | **credit 1 night** (direction axis — falsification achieved: quercetin INDUCES CYP3A, PMIDs 21680781/25988261) |
+| 8 | **Grapefruit juice lowered ORAL etoposide AUC 26.2%** (PMID 12389073, n=6) — ⚠ not a V2 candidate, but oral etoposide is used in relapsed Ewing (PMID 39713774) | Clinical-Trial | 0.60 | n/a | ⚠ **BLUNT, oral route only** | **credit NO night** — single n=6 study, off-candidate |
+| 9 | ⚠⚠ **`host-biology-modifier-layer.md` line 113 carries a LIVE `SCOPE.md` §4 VIOLATION** — *"imminent high-dose ifosfamide"*, both factually wrong and person-directed; **same class as the V2-mandate sentence corrected on night 16** | Established (defect) | 0.95 | n/a | not applicable | **credit NO night** — **needs an OWNER decision, not a lane's** |
+| 10 | ⚠ **`sarcoma-pre-output-check` item A6 still says "Sayin 2014 mouse melanoma"** — the exact conflation, inside the guardrail meant to prevent it. Needs `handoff/pending-claude-dir-*/` (ADR-0036) | Established (defect) | 0.95 | n/a | not applicable | **credit NO night** |
+| 11 | ⚠ **`CASE-BASELINE.md` disagrees with itself on D1+D2**: §1(b) ~0.36 vs Sim 13's 0.311+0.105 = **0.416** and §5a's ~0.42 | Established (defect) | 0.85 | n/a | not applicable | **credit NO night** |
+| 12 | ⭐⭐ **METHODS — `HALLMARK_DNA_REPAIR` is 10.46× GO-repair-enriched and only 7.4% mitotic: the arrest confound is REGULATORY, not compositional. Curating a cleaner repair set would NOT fix it** (Sim 57) | Mechanistic (methods) | 0.80 | n/a | not applicable | **credit 1 night** (method axis) ⚠ absolute fraction is **coverage-contingent** |
+| 13 | **METHODS — no transcript-level E2F adjustment can separate direct regulation from arrest**, because both run through the *RAD51* E2F cis-element (PMID 19417021) and repair genes are S-phase-periodic (PMID 25881042) | Mechanistic (methods) | 0.75 | n/a | not applicable | **credit 1 night** (data axis — two independent routes, computation + literature) |
+| 14 | ⚠⚠ **METHODS — a THIRD consecutive night of pre-registration mis-calibration, now in BOTH directions. V2 convicts itself of three defects** (threshold above assay ceiling; gate mis-scoped across arms; median over 6 genes) | Mechanistic (methods) | 0.90 | n/a | not applicable | **credit NO night** — **self-conviction, and the ADR recommendation in §8** |
+
+### `PROPOSED REGISTER ROWS` (`leads-register.md`)
+
+| Lead ID | Statement | Conf. | Nights | Independence axis | Status | **ALKYLATOR AXIS** |
+|---|---|---|---|---|---|---|
+| `L-V2-REPAIR-SIGNATURE-REGULATORY` | The transcriptional repair-signature confound is **regulatory (E2F/S-phase), not compositional**; a curated GO-verified repair set would not fix it | 0.80 | **1** | **data** (MSigDB + GO, never opened before) | **OPEN** | not applicable |
+| `L-V2-NAC-IFOSFAMIDE-PK-NULL` | NAC does not alter ifosfamide PK in sarcoma patients | 0.50 | **1** | **data** (first human-PK read in V2) | **OPEN** | **UNTOUCHED (acute)** |
+| `L-V2-CYP2B6-UNEXAMINED` | CYP2B6, the principal cyclophosphamide activator, is **`UNEXAMINED` for every V2 candidate**; the handed 0.80 had the wrong provenance | 0.75 | **1** | **assumption** (provenance traced, not inherited) | **OPEN** | **`UNEXAMINED` — explicitly NOT `UNTOUCHED`** |
+| `L-V2-POLYPHENOL-CYP-DIRECTION` | V2's interaction map shares V1's direction blind spot **and** lacks a CAR/PXR-activating-enzyme axis | 0.70 | **1** | **direction** (falsification achieved: quercetin induces) | **OPEN** | coverage defect |
+| `L-V2-ERA-A-IDENTIFIERS-CLEAN` | V2's Era-A identifier base is **clean (0 / 281)**; the live defect class is **stripped context (10)** | 0.90 | **1** | **method** | **OPEN** | not applicable |
+| `L-V2-HDACI-DOX-DIVERGENCE` | The handed HDACi × doxorubicin repair divergence is **not interpretable as repair** at transcript level | 0.65→ held | **1** | **method** | ⚠ **`UNEXAMINED` on the ifosfamide axis** | **`UNEXAMINED`** |
+| `L-V2-PREREG-MISCALIBRATION` | This project is better at **declaring** criteria than **calibrating** them — third night, both directions | 0.90 | **1** | **method** | **OPEN — ADR RECOMMENDED** | not applicable |
+
+**Rows proposed as crediting NO night: 7 of the above 21** (findings rows 4, 5, 8, 9, 10, 11, 14).
+**I propose them against my own interest** because each is a correction, a defect or a self-conviction
+rather than a finding. ⚠⚠ **And `L-V2-HDACI-DOX-DIVERGENCE` must NOT be read as a second night for
+anything** — it is the same handed item, examined once.
+
+---
+
+**BREAKTHROUGH CANDIDATES: none.**
+
+**Reasons, each of which cuts against this lane's own work.** **(1)** The night's best result is a
+**METHODOLOGY** finding, and ADR-0009 forbids ranking one above a real-data finding — so even at 0.80 it
+cannot be a breakthrough candidate by construction. **(2)** My **primary criterion `K-57-B1` DID NOT
+FIRE**: its magnitude bar was met but its coverage confounder was not survived, so the
+DNA-Repair-specific claim is **withheld**, and what survives is a **broader, weaker** statement about
+Hallmark sets generally. **(3)** My **adequacy gate FAILED** and I convicted myself of **three**
+pre-registration defects — a lane that mis-calibrated a threshold above its assay's ceiling, mis-scoped a
+gate across arms, and declared a median over six genes **has not earned a breakthrough call**, which is
+the same standard the mRNA lane applied to itself on night 21. **(4)** **One night is not several**, and
+every row above shows **1**. **(5)** The strongest *positive* row — **NAC not altering ifosfamide PK in
+20 sarcoma patients** — is a **parent-drug plasma PK null with no metabolite, no response and no
+reservoir endpoint**, and **a PK null is not a PD null**. **(6)** **Nine of fifteen ranked rows are
+HAZARDS**, which is this vector honestly reporting that its main contribution is a warning list.
+**(7)** **V2 remains the most generic vector and its expected effect on an existing tumour is small** —
+stated at the top of this summary, not at the bottom. **(8)** And the single most consequential thing
+found tonight is **not a scientific result at all**: a **live `SCOPE.md` §4 violation** in
+`host-biology-modifier-layer.md` line 113, of the same class as the sentence corrected in this very
+mandate on night 16. **That needs an owner, and nothing here should reach one as a lead.**
 
 
 

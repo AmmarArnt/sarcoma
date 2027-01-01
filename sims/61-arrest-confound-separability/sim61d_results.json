@@ -1,0 +1,32 @@
+{
+ "CDS2_degrader_A": {
+  "t": "CDS2_Degrader_Exp_A_100_mM",
+  "c": "CDS2_Degrader_Exp_A_control",
+  "modDelta": -0.746,
+  "n_mod": 187,
+  "n_mod_ge50": true,
+  "WEE1": -0.19,
+  "CDKN1A": -0.434,
+  "CCNE1": -2.275,
+  "CDK1": -1.755,
+  "PKMYT1": -1.909,
+  "ETV4": -1.921,
+  "ETV5": -0.55,
+  "MYC": -2.053
+ },
+ "CDS2_degrader_B": {
+  "t": "CDS2_Degrader_Exp_B_100_mM",
+  "c": "\u201cCDS2_Degrader_Exp_B_control\"",
+  "modDelta": -0.167,
+  "n_mod": 187,
+  "n_mod_ge50": true,
+  "WEE1": -0.441,
+  "CDKN1A": -0.26,
+  "CCNE1": -1.631,
+  "CDK1": -0.553,
+  "PKMYT1": -0.479,
+  "ETV4": -0.986,
+  "ETV5": -0.335,
+  "MYC": -1.229
+ }
+}

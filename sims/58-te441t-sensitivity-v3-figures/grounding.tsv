@@ -1,0 +1,132 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Cell	NCCCDS1X1C1	0.515	18	29
+oncology_detection_superclinical	Gene_or_gene_product	X1C1	0.518	25	29
+oncology_detection_superclinical	Cell	NCCCDS1X3C1	0.567	30	41
+oncology_detection_superclinical	Gene_or_gene_product	3C1	0.422	38	41
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma
+Ewing sarcoma
+rhabdomyosarcoma
+small round cell sarcoma	0.763	42	114
+oncology_detection_superclinical	Cell	SLFN11	0.358	115	121
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A
+HLA-B	0.550	122	133
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5
+TAP1
+EZH2
+POLE
+CCNE1
+CCND2
+CDK4
+WEE1
+PKMYT1
+CDKN2A
+RB1
+MYC
+ARID1A
+KDM5B
+EP300
+CREBBP
+RARA
+RARB
+RARG	0.906	138	243
+oncology_detection_superclinical	Simple_chemical	RXRA	0.399	244	248
+oncology_detection_superclinical	Gene_or_gene_product	RXRB
+VDR
+ALDH1A3
+ALDH1A1
+NRIP1
+DHRS3
+CRABP1
+CYP26B1
+CYP24A1
+ETV4	0.877	249	313
+oncology_detection_superclinical	Simple_chemical	4	0.333	312	313
+oncology_detection_superclinical	Gene_or_gene_product	NKX2	0.939	314	318
+oncology_detection_superclinical	Gene_or_gene_product	2
+CD99
+DUX4
+IRF1
+IRF9
+STAT1
+SLFN5
+SLFN12
+GPX4
+MCL1
+BCL2L1
+ZEB1
+CD44
+ATF4
+DDIT3
+PPIA
+ACTB
+retinoic acid receptor
+retinoid X receptor
+vitamin D receptor	0.917	319	469
+pharma_detection_superclinical	CHEM	TE441T
+ACH-000772	0.886	0	17
+pharma_detection_superclinical	CHEM	SLFN11	0.682	115	121
+pharma_detection_superclinical	CHEM	EP300
+CREBBP	0.624	216	228
+pharma_detection_superclinical	CHEM	RARG
+RXRA
+RXRB	0.859	239	253
+pharma_detection_superclinical	CHEM	retinoic acid	0.955	408	421
+pharma_detection_superclinical	CHEM	vitamin D	0.948	451	460
+protein_detection_pubmed	protein	NCCCDS1X1C1
+NCCCDS1X3C1
+CIC-DUX4	0.921	18	50
+protein_detection_pubmed	protein	HLA-A
+HLA-B
+B2M
+NLRC5
+TAP1
+EZH2	0.894	122	153
+protein_detection_pubmed	protein	CCNE1
+CCND2
+CDK4
+WEE1
+PKMYT1
+CDKN2A
+RB1
+MYC
+ARID1A
+KDM5B
+EP300
+CREBBP
+RARA
+RARB
+RARG
+RXRA
+RXRB
+VDR
+ALDH1A3
+ALDH1A1
+NRIP1
+DHRS3
+CRABP1
+CYP26B1
+CYP24A1
+ETV4
+NKX2	0.923	159	318
+protein_detection_pubmed	protein	2
+CD99
+DUX4
+IRF1
+IRF9
+STAT1
+SLFN5
+SLFN12
+GPX4
+MCL1
+BCL2L1
+ZEB1
+CD44
+ATF4
+DDIT3
+PPIA
+ACTB	0.922	319	407
+protein_detection_pubmed	protein_familiy_or_group	retinoic acid receptor
+retinoid X receptor
+vitamin	0.856	408	458
+protein_detection_pubmed	protein	D	0.447	459	460
+protein_detection_pubmed	protein_familiy_or_group	receptor	0.452	461	469

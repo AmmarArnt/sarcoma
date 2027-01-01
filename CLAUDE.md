@@ -128,6 +128,14 @@ non-negotiables:
   has **n = 0 CRISPR**, so every CRISPR number here is Ewing-proxy P1), **0032** (name the labelling
   resource; cross-check an `n ≤ 5` branch) and **0033** (`n_lines` *and* `n_patients`; the CIC branch is
   3 lines, 2 patients). Provenance, not statistics; existing artifacts are **not** retrofitted.
+- ⚠⚠ **Every kill criterion, gate clause and falsifier states a MAGNITUDE and a CONFOUNDER it must survive —
+  never a bare existence condition (ADR-0040).** Name the numeric threshold *and* its quantity, using **the
+  bar that answers the question asked** (an *expressed* bar for an expression question, never a *background*
+  floor); then name the most plausible alternative explanation **and the verdict it pre-commits you to**, so a
+  non-firing criterion reads *"not closed"* rather than *"established"*. **No compound criteria** — split
+  them. **A gate can be too STRICT as well as too lenient**, and per **0034** neither licenses re-cutting the
+  bar after seeing the data. **Grep `sims/*/*_per_gene.csv` for a gene before pre-registering a criterion
+  about it.**
 - **Ground** every biomedical entity you name with `scripts/openmed_ner.py` before finalizing — it is
   **not** fact-checking and not tiering. **Exit 3** → record `NOT RUN` with the reason, **never invent
   scores**.
