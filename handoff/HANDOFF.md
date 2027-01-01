@@ -762,7 +762,85 @@ examination"*); **`findings-ranking.md`'s MCL1 feasibility cell still needs a hu
 17, 18, 19, 20 **and 21**, and **night 22 did not invent a band either**; and **`IB120` against ATCC and
 DSMZ**, where the instruction stands: say ***"not in these three resources"***, never *"not a real line"*.
 
-#### 4.9 The lane's own verdict
+#### 4.9 ⭐⭐ LANDED AFTER WRAP-CHECK — the Era-B citation audit, and THREE of the four late arrivals correct this lane
+
+**The lane completed. All four specialists landed plus the citation audit; the summary is final at 1,434
+lines.** Four things arrived after §4.1–§4.8 were written, **and three of them are corrections to V3
+itself.** ⚠ **Read §4.1–§4.8 as written BEFORE these; nothing above was retro-edited.**
+
+**(a) ⭐⭐ V3's citation spine is audited — the last of the four vectors, and it is the strongest form of
+that finding anyone here has produced, because EVERY identifier was fetched.** **175 PMIDs fetched live via
+`pubmed_fetch.py` — all 175 resolve. 98 NCT records via ClinicalTrials.gov v2 — all 98 resolve, and all 120
+status-bearing citations match live status with `whyStopped` strings VERBATIM. 9 PMCIDs + 5 DOIs
+cross-checked, 0 defective. ZERO FABRICATED IDENTIFIERS.** No `Retracted Publication` and no `Expression of
+Concern` — the one flagged record (PMID 33049208) is a **Published Erratum that V3's files already handle
+correctly**. **Six defects: class 1 = 0 · class 2 = 1 clear + 4 mild · class 3 = 0 · class 4 = 0 ·
+class 5 = 1 + 1.**
+
+⚠⚠ **The clear defect is LOAD-BEARING and must be acted on: PMID 24416428's "C646 abolishes ATRA-induced
+melphalan resistance" WAS NEVER TESTED.** C646 appears only in the Ape/Ref-1 expression experiment
+(Fig 6D); **the melphalan arms (Fig 7) use ATRA alone.** **It is one of THREE credits behind a 0.25 HAZARD
+confidence, so that figure must be RE-DERIVED ON TWO.** **Recorded, not corrected in place** (ADR-0025 §1).
+
+⚠⚠ **And the audit's most important finding is about the LEAD'S OWN ROLE, which is why it belongs in a
+handoff rather than only in a lane file.** In **both** defect `D5` (PMID 42810684 — species *"mouse ES
+cells"* dropped) and `D6` (PMID 17256134 — **phenylbutyrate + 13-cis-RA TOGETHER**, prostate/colon lines,
+**PACLITAXEL or DOXORUBICIN, not an alkylator**), **THE SPECIALIST FILE WAS RIGHT AND THE LANE SUMMARY
+STRIPPED THE QUALIFIER.** ⭐⭐ **The defect is introduced AT RECONCILIATION, not at research — and it is
+precisely the class a grep cannot find.** **This is the same class V2 independently found at ten instances
+("correct identifier stripped of species/route/endpoint") and it now has a named MECHANISM: reconciliation
+is where it enters.** ⚠ **Note for anyone tempted to relax: ~165 of the 175 were checked at title/abstract
+level only, and the one clear defect was found precisely BY READING FULL TEXT. The remainder is unchecked
+at depth, not cleared.** Mitigation applied by the lane: its §11 item 11 names exactly which PMIDs in the
+file were **carried** rather than re-fetched.
+
+**(b) ⚠⚠ The lane's own 36-arm framing was PARTLY WRONG and its specialist corrected it.** The registry
+shows **36 REPORTING GROUPS against 8 REGISTERED ARMS** — dose escalation alone produces many groups. **What
+escalation does NOT explain is the schedule mix and the "Modified Formulation"; and all the larger cohorts
+(Parts B1, E1, E2) use ONE schedule, 4-on/3-off BD.** **The "searching hard for a window" reading survives
+WEAKENED.** Outlook: haematology expanding (`NCT07772024`, `NCT07096778`, `NCT04068597`) while the
+solid-tumour study **completed with no registered successor** → **0.25** that a sarcoma route opens within a
+year. **`NCT04575766` (FT-7051) is TERMINATED, "Sponsor Decision"** (mechanism class `[VERIFY]`).
+
+⚠⚠ **A bookkeeping defect that needs a human with authority over three files: the p300/CBP feasibility band
+is recorded as F3 (`protocol-v5.md` §7), F2 (`translational-feasibility-layer.md`) and F4
+(`leads-register.md` + night 20).** **F2 is a MOLECULE-level band for MYELOMA. F4 MISUSES THE SCALE — the
+layer defines F4 as halted/withdrawn and the programme is in PHASE 3.** **The lane adopts F3 (0.70) and the
+substantive fact is unchanged under all three**, but **three files disagreeing is a defect whoever is
+right.**
+
+**(c) ⭐ The spike-in question is ANSWERED, and the answer is split by disease: YES for Ewing, NONE FOUND
+for CIC-DUX4, DSRCT or BCOR-altered.** Cleanest instance **`GSE268941`** (TTC-466 EWS::ERG knockdown,
+*E. coli* spike-in, DESeq2 median-ratio). ⚠ `GSE144651`/`GSE144688` declare spike-in **without the
+species** `[VERIFY]`; `GSE302426`'s evidence is **file names only** `[VERIFY]`; `GSE243171` aligns to dm6,
+which is **not** spike-in normalisation; `GSE165783` used spike-in for everything **except** H3K27ac.
+⭐⭐ **And the `GSE248040` paper (PMID 38275898) has ZERO spike-in mentions in full text — independently
+confirming Sim 55's method finding and RETIRING night 20 §8 item 4 for a SECOND reason.** (The same full
+text also has zero BRD4/EZH2/CDK4 mentions.) **Searched:** GEO (6 queries, 137 series, sample-level
+metadata for 135), ENCODE (A673 and SK-N-MC `spikeins_used` **EMPTY**), ArrayExpress/BioStudies (13 terms,
+26 records, none a histone ChIP in this family). **Next unsearched:** remaining CIC/DSRCT methods text, then
+bioRxiv/medRxiv, then SRA/BioSample attributes and `RAW.tar` READMEs, then ChIP-Atlas/Cistrome.
+⚠⚠ **The Ewing contrasts are a P1 CALIBRATION PROXY for the normalisation offset, NOT CIC-DUX4 data**, and
+the lane **quotes no Sim 55 class-I number anywhere.**
+
+**(d) ⚠⚠ One more alkylator datum — and a correction to a standing call in `findings-ranking.md` that the
+lane proposes against its own brief.** **PMID 33089597: EPZ011989 + cyclophosphamide in six rhabdoid
+xenografts, NO antagonism.** ⚠ **Transfer 0.30, and the reason is the useful part: rhabdoid is
+EZH2-DEPENDENT and round-cell lines are NOT, so the one disease tested is the one where the drug works for
+a reason that does not apply here.** ⚠⚠ **The specialist's verdict, which the lead adopts and which
+contradicts the brief I gave it: *"weaker than briefed — `UNTOUCHED` was a COVERAGE STATE rather than an
+evidenced absence for any drug class."* So `findings-ranking.md`'s "V3's epigenetic track → `UNTOUCHED`,
+with one `PROTECT` exception" OVERSTATES what was ever measured, and is CORRECTED FORWARD below (row
+X-46).** ⭐ **A hazard not previously named: p300/CBP inhibition as a HAZARD-CANDIDATE (0.30) via DELIVERED
+DOSE — myelosuppression overlap with the VDC/IE backbone, NOT a cell-autonomous mechanism. The specialist
+flags V2 as the right lane for the haematologic question and V3 has NOT claimed it.** ⚠ **That routing is
+correct and night 23 should honour it: it is a V2 question arriving through V3.**
+
+⭐ **And a defect the lane fixed rather than shipped:** a stray `</content>` tag leaked into its summary's
+tail from a `Write` call and was removed — **recorded because a malformed tail silently breaks a downstream
+parse.**
+
+#### 4.10 The lane's own verdict
 
 **Nine proposed register rows, SIX of them proposing credit for NO night and FOUR of those against the
 lane's own interest** (`L-V3-TE441T-SENSITIVITY`, `L-V3-CICBRANCH-REPRODUCED`, `L-D1-RETINOID-ANTAGONISM`,
@@ -1089,12 +1167,28 @@ slot is a **tie between V4 and `mrna-vaccine-research`, both last run on night 2
    V2's Sim 57 and V3's Sim 61 jointly imply the MAGNITUDE is structurally unidentifiable from
    transcript-level data, so a third transcript-level attempt is NOT the right next move** — an adequate
    CIC-branch arrest arm, or a protein/cell-cycle readout, is.
-6. **Collect the two V3 deliverables that were still out at wrap: the Epigenetic Therapy specialist's
-   reconciliation (V3 §6.2/§10 is marked PENDING, and that specialist's own file under
-   `v3-hot-patching/v22/` is the primary record) and the Era-B citation-spine audit** — **the audit V3 has
-   never had**, while V1, V4 and V2 have **41 defects found between them.** ⚠ **Do not assume V3's
-   citation spine is clean because V2's turned out to be: V2's own finding is that the Era-A defect
-   concentration was VECTOR-SPECIFIC.**
+6. ✅ **BOTH V3 deliverables LANDED before wrap and are in §4.9 — this item is CLOSED, not carried.** The
+   Epigenetic Therapy specialist reconciled (and corrected the lane's own 36-arm framing) and the Era-B
+   citation audit ran: **175/175 PMIDs, 98/98 NCTs, ZERO fabricated identifiers.** ⚠⚠ **Two things it
+   leaves for night 23, though:**
+   - ⚠⚠ **RE-DERIVE the 0.25 p300/CBP hazard confidence ON TWO CREDITS, not three.** PMID 24416428's
+     melphalan claim **was never tested** (row `X-44`). **The figure is not retired — it is
+     under-supported until re-derived.**
+   - ⚠⚠ **A HUMAN must reconcile the p300/CBP feasibility band across THREE files** (F3 in
+     `protocol-v5.md` §7, F2 in `translational-feasibility-layer.md`, F4 in `leads-register.md` +
+     night 20). **F2 is a molecule-level myeloma band; F4 MISUSES THE SCALE** — the layer defines F4 as
+     halted/withdrawn and the programme is in **phase 3**. V3 adopts **F3 (0.70)**; the substantive fact is
+     unchanged under all three, **but three files disagreeing is a defect whoever is right** (row `X-47`).
+   - ⭐ **And route the NEW hazard to the lane V3 named rather than to V3: p300/CBP inhibition as a
+     HAZARD-CANDIDATE (0.30) via DELIVERED DOSE — myelosuppression overlap with the VDC/IE backbone, not a
+     cell-autonomous mechanism. V3 flagged V2 as the right lane and did NOT claim it.** **Honour that.**
+6a. ⚠⚠ **The defect class V2 found at ten instances now has a NAMED MECHANISM, and acting on it is a
+   night-23 item rather than a note: "correct identifier stripped of species/route/endpoint" is introduced
+   AT RECONCILIATION, not at research.** V3's audit found it **twice in its own summary where the
+   specialist file had it right** (`D5`, `D6`). ⭐ **The cheap mitigation V3 invented and every lane should
+   copy: name, in the summary, exactly which identifiers were RE-FETCHED this session and which were
+   CARRIED.** ⚠ **And do not read "zero fabricated identifiers" as "clean": ~165 of V3's 175 were checked at
+   title/abstract level only, and the one clear defect was found BY READING FULL TEXT.**
 7. ⚠ **`findings-ranking.md`'s MCL1 feasibility cell STILL needs a human** — unmet from nights 17, 18, 19,
    20, 21 **and 22.** **No night has invented a band and none should.**
 8. ⚠ **`scripts/research_models.py` has now gone unrun for FOUR consecutive nights across the project.**
@@ -1160,6 +1254,17 @@ least seven that were not** — two clauses in `K-58-D1`, three in V2's self-con
 `G0a` and `G0b`. **A criterion that states a magnitude and names the confounder it must survive reads
 "not closed" when it fails to fire; a bare existence criterion reads "established" and is wrong.** **Four
 of tonight's seven defects would have produced a false positive, and one nearly did.**
+
+⭐⭐ **And the night's quietest result may outlast the loud ones: V3's citation spine was audited by
+fetching EVERY identifier — 175/175 PMIDs, 98/98 NCTs with all 120 status strings matching VERBATIM, zero
+fabricated identifiers — which completes the audit across all four vectors.** **Together with V2's 281
+clean re-verifications, the project's Era-A identifier problem is now measured rather than feared, and it
+was VECTOR-SPECIFIC.** ⚠⚠ **But the live defect class is sharper than ever and now has a MECHANISM: the
+"correct identifier stripped of species, route or endpoint" defect is introduced AT RECONCILIATION, not at
+research — V3 found it twice in its own summary where its specialist file had it right, and V2 found it at
+ten instances independently. A grep cannot see it, and the lead is where it enters.** **One of those
+instances is load-bearing** (`X-44`: a claim that was never tested, behind one third of a hazard
+confidence). **That is the finding a reader of this handoff should act on first.**
 
 **`L-W1-K3` remains the only `OWNER-READY` row and is unchanged. `K1` is unresolved for a twenty-first
 consecutive night. Nothing was promoted, and promotion is user-gated in any case.**
