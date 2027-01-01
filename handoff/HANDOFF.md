@@ -420,7 +420,7 @@ E2F target (§4).
   and it is invisible to an identifier grep.** ⭐ **The strongest: PMID 33678115's *"EPA did not alter
   cyclophosphamide cytotoxicity"* is UNINFORMATIVE BY CONSTRUCTION — cyclophosphamide cannot be activated in
   a culture plate. A null that was never a null.** ⚠ **This is the third defect class this project has
-  confirmed cannot be automated**, and tonight's staged skill fix (§2b below) is a fourth instance of the
+  confirmed cannot be automated**, and tonight's staged skill fix (§2b.2) is a fourth instance of the
   same shape found by the same lane.
 
 #### 3.4 The three handed items, and the CYP figure's provenance was wrong
