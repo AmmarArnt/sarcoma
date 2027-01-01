@@ -1,0 +1,39 @@
+DNA repair
+osteosarcoma
+small round cell sarcoma
+Ewing sarcoma
+CIC-DUX4 sarcoma
+doxorubicin
+ifosfamide
+cyclophosphamide
+etoposide
+vincristine
+histone deacetylase inhibitor
+belinostat
+abexinostat
+POLE
+CDKN1A
+CDKN1B
+GADD45A
+MDM2
+RB1
+E2F1
+PCNA
+RAD51
+TP53
+LIG1
+RPA2
+POLD1
+SLFN11
+WEE1
+homologous recombination
+non-homologous end joining
+nucleotide excision repair
+mismatch repair
+Fanconi anemia pathway
+cell cycle arrest
+S phase
+G2/M checkpoint
+reactive oxygen species
+alkylating agent
+topoisomerase II inhibitor

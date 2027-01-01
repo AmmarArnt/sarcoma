@@ -1,0 +1,89 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	beta-carotene
+retinyl palmitate
+alpha-tocopherol
+vitamin E
+vitamin C
+ascorbic acid
+selenium
+selenomethionine
+N-acetylcysteine
+glutathione
+coenzyme Q10	0.907	0	150
+chemical_detection_pubmed	CHEM	epigallocatechin gallate	0.941	160	184
+chemical_detection_pubmed	CHEM	quercetin
+sulforaphane	0.934	203	225
+chemical_detection_pubmed	CHEM	pazopanib
+fexofenadine
+nadolol
+lisinopril
+atorvastatin
+raloxifene
+aliskiren
+bortezomib
+vincristine
+doxorubicin
+cyclophosphamide
+ifosfamide
+etoposide
+mesna
+acrolein
+4-hydroperoxycyclophosphamide
+ferrostatin-1	0.832	252	459
+chemical_detection_pubmed	CHEM	glutathione S-transferase	0.937	646	671
+oncology_detection_superclinical	Simple_chemical	beta-carotene
+retinyl palmitate
+alpha-tocopherol
+vitamin E
+vitamin C
+ascorbic acid
+selenium
+selenomethionine
+N-acetylcysteine
+glutathione
+coenzyme Q10
+curcumin
+epigallocatechin gallate
+green tea extract
+quercetin
+sulforaphane
+naringin
+grapefruit juice
+pazopanib
+fexofenadine
+nadolol
+lisinopril
+atorvastatin
+raloxifene
+aliskiren
+bortezomib
+vincristine
+doxorubicin
+cyclophosphamide
+ifosfamide
+etoposide
+mesna
+acrolein
+4-hydroperoxycyclophosphamide	0.867	0	445
+oncology_detection_superclinical	Gene_or_gene_product	ferrostatin-1	0.899	446	459
+oncology_detection_superclinical	Cancer	lung cancer
+melanoma
+Ewing sarcoma
+prostate cancer
+breast cancer
+squamous cell carcinoma	0.777	460	548
+oncology_detection_superclinical	Gene_or_gene_product	OATP1A2
+OATP2B1
+OATP1B1
+OCT1
+OCT2
+P-glycoprotein
+CYP3A4
+NRF2
+BACH1
+GPX4
+FSP1
+p53
+ALDH1A1
+ALDH3A1
+glutathione S-transferase	0.899	549	671

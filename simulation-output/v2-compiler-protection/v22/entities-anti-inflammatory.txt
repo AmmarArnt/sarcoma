@@ -1,0 +1,47 @@
+curcumin
+piperine
+epigallocatechin gallate
+green tea extract
+resveratrol
+quercetin
+apigenin
+chrysin
+baicalein
+baicalin
+eicosapentaenoic acid
+docosahexaenoic acid
+icosapent ethyl
+hexadeca-4,7,10,13-tetraenoic acid
+naringin
+naringenin
+grapefruit juice
+cyclophosphamide
+ifosfamide
+4-hydroxycyclophosphamide
+4-hydroxyifosfamide
+chloroacetaldehyde
+etoposide
+doxorubicin
+vincristine
+paclitaxel
+midazolam
+bupropion
+hydroxybupropion
+buspirone
+atorvastatin
+omeprazole
+warfarin
+ketoconazole
+rifampin
+aprepitant
+pazopanib
+simvastatin
+tocilizumab
+sarilumab
+olokizumab
+sirolimus
+mafosfamide
+Ewing sarcoma
+osteosarcoma
+hepatotoxicity
+encephalopathy

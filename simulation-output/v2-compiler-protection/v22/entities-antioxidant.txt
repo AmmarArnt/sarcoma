@@ -1,0 +1,56 @@
+beta-carotene
+retinyl palmitate
+alpha-tocopherol
+vitamin E
+vitamin C
+ascorbic acid
+selenium
+selenomethionine
+N-acetylcysteine
+glutathione
+coenzyme Q10
+curcumin
+epigallocatechin gallate
+green tea extract
+quercetin
+sulforaphane
+naringin
+grapefruit juice
+pazopanib
+fexofenadine
+nadolol
+lisinopril
+atorvastatin
+raloxifene
+aliskiren
+bortezomib
+vincristine
+doxorubicin
+cyclophosphamide
+ifosfamide
+etoposide
+mesna
+acrolein
+4-hydroperoxycyclophosphamide
+ferrostatin-1
+lung cancer
+melanoma
+Ewing sarcoma
+prostate cancer
+breast cancer
+squamous cell carcinoma
+OATP1A2
+OATP2B1
+OATP1B1
+OCT1
+OCT2
+P-glycoprotein
+CYP3A4
+NRF2
+BACH1
+GPX4
+FSP1
+p53
+ALDH1A1
+ALDH3A1
+glutathione S-transferase

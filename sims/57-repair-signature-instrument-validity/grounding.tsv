@@ -1,0 +1,33 @@
+model	label	text	confidence	start	end
+dna_detection_supermedical	protein	vincristine
+histone deacetylase	0.725	130	161
+dna_detection_supermedical	protein	POLE
+CDKN1A
+CDKN1B
+GADD45A
+MDM2
+RB1
+E2F1
+PCNA
+RAD51
+TP53
+LIG1
+RPA2
+POLD1
+SLFN11
+WEE1	0.764	195	279
+dna_detection_supermedical	DNA	non-homologous end	0.565	305	323
+dna_detection_supermedical	protein	topoisomerase II	0.875	481	497
+chemical_detection_pubmed	CHEM	ifosfamide
+cyclophosphamide
+etoposide
+vincristine	0.849	92	141
+chemical_detection_pubmed	CHEM	belinostat
+abexinostat	0.931	172	194
+chemical_detection_pubmed	CHEM	nucleotide	0.943	332	342
+chemical_detection_pubmed	CHEM	oxygen	0.938	449	455
+disease_detection_superclinical	DISEASE	osteosarcoma	0.900	11	23
+disease_detection_superclinical	DISEASE	round cell sarcoma
+Ewing sarcoma	0.766	30	62
+disease_detection_superclinical	DISEASE	sarcoma	0.932	72	79
+disease_detection_superclinical	DISEASE	Fanconi anemia	0.959	375	389
