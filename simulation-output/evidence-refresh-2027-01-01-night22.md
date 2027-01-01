@@ -237,7 +237,24 @@ round-cell stratum** is not in GSE60740 at all, and neither is BCOR-altered D4.
 - **CDH4 at protein level in any round-cell sarcoma**, and **CDH4's fusion-dependence** — the GSE60740
   knockdown samples exist and were deliberately not used; that Arm-D-style test is the cheapest remaining
   follow-on (§6).
-- **`IB120` against ATCC and DSMZ** — still open; **Cellosaurus is confirmed negative** (`numFound: 0`).
+- ⚠⚠ **`IB120` against ATCC and DSMZ — ATTEMPTED TONIGHT AND THE ATTEMPT FAILED. The item stays OPEN, and
+  what follows is a failure report, NOT a nil.** Night 20 §8 priority 8 / night 21 §9 item 9 asked for the
+  half of the `IB120` provenance question that Cellosaurus does not answer. **Four `curl` attempts, all
+  recorded:**
+
+  | Endpoint | Result | Why it settles nothing |
+  |---|---|---|
+  | `dsmz.de/search?tx_solr[q]=IB120` | **HTTP 200, 51,713 B** | ⚠ **Zero `IB120` occurrences, and the page reports "456 results"** — which is the catalogue default, not a match count. **The query term was evidently not applied in the form I constructed.** An inconclusive query |
+  | `atcc.org/search#q=IB120` | **HTTP 200, 343,922 B** | ⚠⚠ **It is a Coveo JavaScript search application (188 `Coveo` references, 49 `<script>` tags) and `#q=` is a URL FRAGMENT, which never reaches the server.** The bytes are the app shell. **The query was never executed server-side and the response carries zero information** |
+  | `dsmz.de/collection/catalogue/details/culture/ACC-IB120` | **HTTP 404, 4,603 B** | ⚠ **A guessed identifier format. DSMZ accessions are numeric `ACC-###`, not line names**, so this was never a valid identifier and the 404 is about my URL, not about `IB120` |
+  | `…/human-and-animal-cell-lines/details/culture/IB120` | **HTTP 404, 4,603 B** | Same — a guessed path |
+
+  ⚠⚠ **Therefore NOTHING may be said tonight about whether `IB120` is in ATCC or DSMZ.** Closing it needs
+  **ATCC's Coveo REST API or a browser session**, and **DSMZ's correct Solr parameter name or a numeric
+  `ACC-` accession this project does not have.** ✅ **Cellosaurus remains confirmed negative**
+  (`numFound: 0`, night 21). **Say "not in Cellosaurus, and ATCC and DSMZ NOT SUCCESSFULLY QUERIED" —
+  never "not a real line", and never "absent from three resources".** ⚠ **Four attempts was already one more
+  than the stop rule allows; the fifth was not made.**
 - **Whether `NCT06820957`'s drug-supply closure has public follow-up.** Not searched.
 
 ---

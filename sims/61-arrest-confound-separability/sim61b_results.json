@@ -1,0 +1,34 @@
+{
+ "CIC01": {
+  "n_t": 3,
+  "n_c": 3,
+  "modDelta": 0.0189,
+  "n_mod": 187,
+  "G0b_adequate": false,
+  "G0c": true,
+  "WEE1": -0.062,
+  "CDKN1A": 0.033,
+  "CCNE1": 0.382,
+  "CDK1": 0.117,
+  "PKMYT1": -0.092,
+  "MYC": -0.106,
+  "ETV4": -0.237,
+  "ETV5": -0.213
+ },
+ "CIC02": {
+  "n_t": 3,
+  "n_c": 3,
+  "modDelta": 0.0954,
+  "n_mod": 187,
+  "G0b_adequate": false,
+  "G0c": true,
+  "WEE1": 0.073,
+  "CDKN1A": 0.279,
+  "CCNE1": 0.631,
+  "CDK1": -0.082,
+  "PKMYT1": 0.074,
+  "MYC": -0.183,
+  "ETV4": -0.156,
+  "ETV5": -0.161
+ }
+}

@@ -1,0 +1,8 @@
+weakest fusion fall -0.7308  G0b bar -0.3654
+{'GSM8838196': 'CIC01-DMSO R1', 'GSM8838197': 'CIC01-DMSO R2', 'GSM8838198': 'CIC01-DMSO R3', 'GSM8838199': 'CIC01-Tagtociclib 200nM R1', 'GSM8838200': 'CIC01-Tagtociclib 200nM R2', 'GSM8838201': 'CIC01-Tagtociclib 200nM R3', 'GSM8838202': 'CIC02-DMSO R1', 'GSM8838203': 'CIC02-DMSO R2', 'GSM8838204': 'CIC02-DMSO R3', 'GSM8838205': 'CIC02-Tagtociclib 200nM R1', 'GSM8838206': 'CIC02-Tagtociclib 200nM R2', 'GSM8838207': 'CIC02-Tagtociclib 200nM R3'}
+samples: ['CIC01-DMSO R1', 'CIC01-DMSO R2', 'CIC01-DMSO R3', 'CIC01-Tagtociclib 200nM R1', 'CIC01-Tagtociclib 200nM R2', 'CIC01-Tagtociclib 200nM R3', 'CIC02-DMSO R1', 'CIC02-DMSO R2', 'CIC02-DMSO R3', 'CIC02-Tagtociclib 200nM R1', 'CIC02-Tagtociclib 200nM R2', 'CIC02-Tagtociclib 200nM R3'] genes: 50777
+      n_t n_c modDelta n_mod G0b_adequate   G0c   WEE1 CDKN1A  CCNE1   CDK1 PKMYT1    MYC   ETV4   ETV5
+CIC01   3   3   0.0189   187        False  True -0.062  0.033  0.382  0.117 -0.092 -0.106 -0.237 -0.213
+CIC02   3   3   0.0954   187        False  True  0.073  0.279  0.631 -0.082  0.074 -0.183 -0.156 -0.161
+
+VERDICT (declared gate G0b): CIC01 NOT ADEQUATE — no arrest by this instrument; CIC02 NOT ADEQUATE — no arrest by this instrument
