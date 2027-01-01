@@ -219,7 +219,62 @@ below the Ewing median, so removing it leaves a 1–1 split rather than reversin
 | `KDM5B` | 4.660495 | 4.742006 | 4.488644 | 4.718322 | 2 | 1 |
 | `MYC` | 6.337176 | 7.638074 | 6.541329 | 7.200026 | 2 | 1 |
 
-### 6.3 How this is handled, and what is NOT being done
+### 6.3 Clause (a) and (b) together were a **COMPOUND criterion**, which `ADR-0040` forbids
+
+`ADR-0040` was minted **tonight, by the orchestrator, while this simulation was running** —
+`docs/adr/0040-a-kill-criterion-must-state-a-magnitude-and-a-confounder.md`. It requires every criterion
+to state **(a) a magnitude** — a numeric threshold with its quantity named — and **(b) a confounder it
+must survive, named in advance with the verdict it pre-commits the criterion to** — and its corollaries
+include **no compound criteria**.
+
+**`K-58-D1` violates all three requirements and I am recording that rather than rewording it:**
+
+| `ADR-0040` requirement | `K-58-B1` (primary) | `K-58-C1` (secondary) | **`K-58-D1`** |
+|---|---|---|---|
+| states a **magnitude** | **yes** — T1 = 0.50 log2(TPM+1), quantity named | **yes** — T2 = 0.80 of genes, against a 0.6667 symmetry null | ⚠ **clause (a) NO** (sign change with no floor); clause (b) yes but **incoherent** |
+| names a **confounder in advance** | **yes** — the n=3→n=2 estimator change, via the LOO triple | **yes** — gene non-independence, hence no p-value | **clause (b) yes** (the mechanical 3→2 denominator); **clause (a) no** |
+| pre-commits the **verdict** for a non-firing result | ⚠ **partly** — it said what *attributable* means but did not say in advance that a non-firing reading is *"not closed"* rather than *"label-robust"* | yes | no |
+| **not compound** | yes | yes | ⚠⚠ **NO — two clauses in one criterion** |
+
+⚠ **`ADR-0040` retrofits nothing, and this is not a re-scoring.** `K-58-D1` keeps its pre-registered
+verdict (**FIRES**) with the shortfall stated beside it. **A criterion convicted of mis-specification is
+not thereby one that fired**, and equally it is not thereby one that did not.
+
+⚠ **And I state the `K-58-B1` shortfall explicitly, because it is the criterion that carries the result:**
+had it *not* fired, the correct reading under `ADR-0040` would have been **"label-contingency is NOT
+CLOSED for V3's branch figures"**, not "the figures are label-robust." It *did* fire, on one gene, so the
+distinction does not change tonight's verdict — **but the pre-registration should have said so in advance
+and did not.**
+
+### 6.4 ⚠ `ADR-0040`'s grep requirement was NOT performed before pre-registration. Run retrospectively
+
+`ADR-0040` requires `grep sims/*/*_per_gene.csv` for a gene **before** pre-registering a criterion about
+it. **I did not do this** — the ADR did not exist when the pre-registration was written, but the habit
+would have been correct anyway. **Run retrospectively and reported as retrospective:**
+
+Five such files exist. Overlap with Sim 58's 91 genes: Sim 43 **15**, Sim 44 **13**, Sim 46 **10**,
+Sim 47 **11**, Sim 49 **16**. **Would it have changed the pre-registration? No** — Sim 44's and Sim 47's
+overlapping arms are **primary-tissue** (`A_tissue`, `B_knockdown`) and contain no DepMap cell-line CIC
+values, so there was no prior per-gene DepMap figure to align to. ⚠ **But it would have found something
+better, which is §6.5.**
+
+### 6.5 ⭐⭐ An UNPLANNED second reproduction check, found by `ADR-0040`'s grep and agreeing 16 / 16
+
+`sims/49-pole-branch-provenance/sim49_per_gene.csv` carries a **`B_depmap` arm** computed by a different
+script, on a different night (19), by a different lane's question, **from the same two files on disk**.
+Sixteen of its genes overlap Sim 58's panel.
+
+**Sim 58 agrees with Sim 49's `B_depmap` arm on the CIC median, the Ewing median AND the delta, to 4 dp,
+on 16 of 16 overlapping genes** — `ACTB`, `AIFM2`, `ALDH1A1`, `ATM`, `ATR`, `CCNE1`, `CDKN1A`, `CHEK1`,
+`GAPDH`, `GCLM`, `GPX4`, `POLE`, `PPIA`, `RPL13A`, `SLC7A11`, `SLFN11`. Including the two that matter
+most: **`POLE` +2.6358 / 8.2280 / 5.5922** and **`SLFN11` −6.2366 / 0.2750 / 6.5116**.
+
+**This was not pre-registered and is not claimed as a criterion.** It is a free independent
+reproduction on top of `K-58-A0` clause (iii), and it raises confidence that the inventory is computed
+consistently across this repository's sims from **0.97 to 0.98.** ⚠ It is still a reproduction of
+arithmetic, and two scripts agreeing says nothing about whether DepMap's label is right.
+
+### 6.6 How this is handled, and what is NOT being done
 
 **Per ADR-0025 §1, a defect found in earlier work is recorded, not quietly fixed — and that applies to a
 defect found in my own work three minutes after I committed it.** Following the precedent V4 set on
