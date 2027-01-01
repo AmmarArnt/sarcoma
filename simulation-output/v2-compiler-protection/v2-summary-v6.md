@@ -60,6 +60,8 @@ find this output unsatisfying; a reader looking for what the literature contrain
 `v1-lead` and `v3-lead` were) and it is stale in ways that are not merely cosmetic. I did **not** edit it
 — writes under `.claude/` raise a permission prompt only a person can click, and the owner is away. A
 corrected replacement has been prepared by the coordinator at `handoff/pending-claude-dir-n16/v2-lead.md`.
+*(Path note, 2027-01-01: that directory was applied and deleted on 2026-12-29 under ADR-0036; the corrected
+definition is now `agent-mandates/v2-lead.md`, which a night can edit directly.)*
 What follows is what I **actually hit while working**, which is the part only this agent can supply.
 
 ### 1a. Disregarded as FALSE and PERSON-DIRECTED

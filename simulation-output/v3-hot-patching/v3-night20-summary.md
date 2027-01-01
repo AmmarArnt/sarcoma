@@ -282,6 +282,8 @@ and the **retracted `14–46%` FISH false-negative range** (correct: **14–43%*
 project, including all four of tonight's specialists.** I read both in this session and confirmed it.
 **I cannot fix it: writes under `.claude/` are impossible from an unattended run** (ADR-0036), and skill
 definitions are the one category that still requires staging through `handoff/pending-claude-dir-*/`.
+✅ **No longer true as of 2027-01-01 (ADR-0041): skill content lives in `skill-mandates/` and a night edits
+it directly; both corrections are live there, and the staging directories were deleted the same afternoon.**
 **Every specialist tonight was briefed with the correction explicitly in its prompt** as the only available
 mitigation. **This is a standing, repeating defect in the project's most-loaded files and it has now survived
 three nights.** → see `RELAY TO ORCHESTRATOR` in §11.
@@ -1078,8 +1080,10 @@ loads.** The retracted **`2026-03-09`** tazemetostat date and the retracted **`1
 range (correct **14–43%**) are **still live in the `sarcoma-contract` and `sarcoma-vector-context` skill
 definitions** — confirmed by reading both this session. Recorded as night 17's defect **D5**; unfixed because
 **writes under `.claude/` are impossible unattended** and skill definitions are the one category still
-requiring `handoff/pending-claude-dir-*/` staging. **Mitigation applied: all four specialists were briefed
-with the correction explicitly in their prompts.** **This needs a staged stub/skill change from a daytime
+requiring `handoff/pending-claude-dir-*/` staging *(no longer true from 2027-01-01 — ADR-0041 moved skill
+content into `skill-mandates/`, where both corrections are now live; staging directories deleted the same
+afternoon)*. **Mitigation applied: all four specialists were briefed with the correction explicitly in
+their prompts.** **This needs a staged stub/skill change from a daytime
 session — it is not fixable from this lane, and briefing every agent around it every night is not a fix.**
 
 **RELAY TO ORCHESTRATOR:** ⚠ **A named EU block that is NEW tonight (ADR-0026):** night 15's **removal DATE**

@@ -683,6 +683,8 @@ RELAY TO MRNA LANE: Routy 2018 (PMID 29097494) now carries an erratum (PMID 4298
   cohort) with its expression evidence. **Class: identifier correct, n conflated.**
 - **A defect under `.claude/`.** The `sarcoma-pre-output-check` skill, part A item 6, still attributes
   the melanoma result to Sayin 2014. Proposed for `handoff/pending-claude-dir-*/`; **not written.**
+  ✅ **Written 2027-01-01 into `skill-mandates/sarcoma-pre-output-check.md` instead (ADR-0041 moved skill
+  content out of `.claude/`); the staging directories were deleted the same afternoon.**
 - **Registry.** NCT05252416 and NCT01798485 read from the ClinicalTrials.gov API v2 by me today. No
   eligibility search was run; no investigator was contacted.
 - **Cell-line labels.** Three RRIDs read from Cellosaurus today; `TE441T` disagrees with DepMap and is
@@ -765,7 +767,8 @@ overstated what a phenocopy tumour would look like was softened.
   required column; (c) require the 16:4(n-3) caveat on any omega-3 row; (d) require that a GDSC inventory
   names GDSC1 and GDSC2 separately.
 - **`.claude/skills/sarcoma-pre-output-check`:** correct the Sayin/Le Gal attribution (via
-  `handoff/pending-claude-dir-*/`).
+  `handoff/pending-claude-dir-*/`). ✅ **Done 2027-01-01 in `skill-mandates/sarcoma-pre-output-check.md`;
+  no staging route is involved any more (ADR-0041).**
 - **`.claude/skills/sarcoma-vector-context` V2 table:** the omega-3 row ("anti-inflammatory → fewer
   aberrant proliferation signals") needs the chemoresistance caveat (via the same handoff route).
 - **No new ADR is proposed.** One candidate for the orchestrator's judgement, not mine: a rule that a

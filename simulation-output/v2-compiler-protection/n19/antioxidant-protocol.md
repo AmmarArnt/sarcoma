@@ -153,7 +153,7 @@
 | 3 | v6 header/table: 42925917 "2026" | PubMed year field 2027; DOI 2026. Cosmetic |
 | 4 | v6 §5 dexrazoxane: "blocking a normal-tissue arm selectively need not cost efficacy" | True of the Cochrane meta-analysis (response RR 0.91, 0.79–1.04) but **incomplete**: the US label reports a FAC ± dexrazoxane trial from cycle 1 with response **48% vs 63%** and shorter time to progression; paediatric secondary malignancy RR 3.08 (1.13–8.38; low quality). §3 corrects it |
 | 5 | v6 §7.3: EFSA UL "not read `[VERIFY]`" | Now read (255 µg/day; LOAEL 330 µg/day from SELECT) — resolved, not a defect |
-| – | **Skill-text defect (outside this file; `.claude/` not touched):** `sarcoma-pre-output-check` Part A item 6 still reads "NAC accelerated metastasis in Sayin 2014 **mouse melanoma** model" (seen again live tonight). Sayin 2014 is mouse **lung-cancer progression**; melanoma metastasis is Le Gal 2015 | Needs a `handoff/pending-claude-dir-*/` entry by the owner/lead; **not fixed here** |
+| – | **Skill-text defect (outside this file; `.claude/` not touched):** `sarcoma-pre-output-check` Part A item 6 still reads "NAC accelerated metastasis in Sayin 2014 **mouse melanoma** model" (seen again live tonight). Sayin 2014 is mouse **lung-cancer progression**; melanoma metastasis is Le Gal 2015 | Needs a `handoff/pending-claude-dir-*/` entry by the owner/lead; **not fixed here**. ✅ **Fixed 2027-01-01 (ADR-0041): the line now reads Le Gal 2015, PMID 26446958 in `skill-mandates/sarcoma-pre-output-check.md`; staging directories deleted the same afternoon** |
 
 ---
 

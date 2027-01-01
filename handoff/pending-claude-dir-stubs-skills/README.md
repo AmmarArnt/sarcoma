@@ -1,5 +1,20 @@
 # `pending-claude-dir-stubs-skills/` — the one-time copy that ends skill staging forever
 
+> ## ✅ STATUS, 2027-01-01 — the `cp` HAS BEEN RUN; this directory is KEPT, but only as a destination
+>
+> The eight stubs below were installed in `.claude/skills/` by **PR #79 (`81f46a2`)** and re-verified
+> byte-identical the same afternoon (`diff -ru .claude/skills handoff/pending-claude-dir-stubs-skills/skills`
+> → no differences). **Nothing in the "The copy" section below needs running again.**
+>
+> **This directory is kept deliberately**, as the "After applying" section says: it remains the destination
+> for a future skill **frontmatter** change (`name`, `description`, `model`), because that has to live in
+> the file Claude Code reads to register the skill at all. **Content changes never stage again** — edit
+> `skill-mandates/<name>.md` directly.
+>
+> **`handoff/pending-claude-dir-n20/`, `-n22/` and `-stubs/` were DELETED on 2027-01-01**, on the owner's
+> instruction, after each file in them was diffed against its live mandate and every staged correction was
+> confirmed carried forward. **It is the only staging directory that still exists.**
+
 **Eight files. One `cp` block. After it, no skill edit ever needs a staged copy again.**
 
 This directory stages the **loader stubs** for every skill, so that `.claude/skills/` stops holding skill
@@ -84,6 +99,19 @@ Then invoke any skill once (`/sarcoma-contract` is the cheapest) and confirm the
 `handoff/pending-claude-dir-stubs/` are all **superseded by this change** and can be deleted — their
 corrections are already carried forward into `skill-mandates/`, which is now the authoritative copy. The PR
 body states the recommendation on when to remove them.
+
+✅ **Done 2027-01-01, on the owner's instruction.** All three are deleted. The carried-forward claim was
+verified first, file by file, before anything was removed:
+
+- **`-n20/`** — its three staged skill files are byte-identical to `skill-mandates/sarcoma-contract.md`,
+  `-vector-context.md` and `-orchestrator-intake.md` apart from the frontmatter→header swap and the
+  `END OF MANDATE` sentinel. Tazemetostat **2026-06-22** and FISH **14–43%** confirmed live.
+- **`-n22/`** — its one staged file is byte-identical to `skill-mandates/sarcoma-pre-output-check.md` on
+  the same terms; item A6 reads **Le Gal 2015, PMID 26446958**.
+- **`-stubs/`** — its six agent stubs are byte-identical to the installed `.claude/agents/*.md`; its four
+  skill files match the mandates, with `-vector-context` and `-orchestrator-intake` differing **only** by
+  the stale `2026-03-09` date that `-n20/` corrected, and `sarcoma-output-schema`'s `model: haiku` present
+  in the live stub. Interaction class 9 is live as §9 of `skill-mandates/sarcoma-chemo-interactions.md`.
 
 This directory itself can be deleted once the `cp` block above has run, **except** that it remains the
 destination for any future *frontmatter* change (`name`, `description`, `model`). Content changes never

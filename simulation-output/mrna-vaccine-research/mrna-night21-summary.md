@@ -800,6 +800,10 @@ Seven residual items, **recorded not fixed**:
    contract literally still carries four wrong numbers, three nights later.** None is load-bearing for
    this team. **`.claude/` is unwritable from an unattended run, so this is recorded for the third time
    rather than fixed** (ADR-0036; a skill change must be staged via `handoff/pending-claude-dir-*/`).
+   ✅ **Resolved after this night, 2027-01-01 (ADR-0041): skill content moved out of `.claude/` into
+   `skill-mandates/`, where all four numbers — `14–43%`, `D1 0.311`, `~0.42` and the `2026-06-22`
+   withdrawal — are now live. The staging directories were deleted the same afternoon. This finding stands as
+   written; only its remedy route has changed.**
 2. **The mandate's genomic-stability bullet is still framed as though the claims were non-peer-reviewed
    only** (*"Non-peer-reviewed sources may be cited only to note that they exist…"*). ⚠ **Night 19
    established this is WRONG: the residual plasmid-DNA / SV40 claim is PEER-REVIEWED AND CONTESTED BETWEEN
