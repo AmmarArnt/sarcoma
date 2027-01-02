@@ -365,6 +365,35 @@ call Rhabdomyosarcoma — **and which is the branch's ENTIRE SECOND PATIENT** (`
   `CHEM` at 0.709 and `ACH-000772` typed `Cell` at only 0.573.** ⚠⚠ **Grounding is neither fact-checking nor
   tiering and no score here is evidence.**
 
+### 2a. ⭐⭐ `RB1` finally has an OWNER — a decision taken without asking, with the alternative named
+
+**Night 22 §9 priority 3**, and the third night it was carried. `RB1` was surfaced **three nights running
+from three different directions** — night 21 §4.2, night 20 §8 item 12, night 22's CDK4/6i hazard row, which
+called it *"the highest-value unmeasured variable the project has named"* — and **it belonged to no vector,
+which is exactly why three nights passed without it moving.** Recorded in
+**`simulation-output/biomarker-voi-stratification.md` §6**, because `RB1` is a value-of-information item and
+that is the VoI layer.
+
+- **V1 owns the GATE from night 24** — whether Rb-pathway status is measurable here, what would measure it,
+  and what it implies for the **CDK4 / CCND1 cell-cycle-execution leg and that leg's alkylator hazard**.
+  ⭐ **This follows V1's existing mandate rather than inventing a remit.**
+- **V4 keeps the CONSEQUENCE** — the interferon / MHC-I bridge — and **consumes V1's reading rather than
+  re-deriving it.**
+- ⚠⚠ **The framing survives the split: the hazard and the bridge benefit share ONE gate and there is no
+  configuration yielding the bridge without the hazard.** Splitting ownership of a shared gate is
+  bookkeeping; it does not split the gate. **It is NOT a fifth vector** (golden rule 8).
+- **The alternative NOT taken:** giving the gate to V4, which is mandatory on night 24 and owns the benefit.
+  **Rejected** because the gate is a cell-cycle variable V4 would have had to reach into V1's leg to use, and
+  because an owner that is a lane *next* night rather than *this* night delays the item a fourth time.
+- ⚠ **Sent to the running V1 lane as an explicitly NON-BLOCKING routing note** — told not to re-plan around
+  it, and told that *"not done, budget went to priorities 1–3"* is a complete and correct answer, which is
+  what night 22's V3 lane did with the same item. **Owned is not examined.**
+- ⚠⚠ **The conflation the assignment exists to prevent, restated because night 22 found it live: `RB1`
+  TRANSCRIPT values already exist on disk (Sim 49 tissue Δ −1.0023 plus a DepMap arm), so "no `RB1` data of
+  any kind" is WRONG — while FUNCTIONAL / PROTEIN status remains genuinely unmeasured, the night-20
+  metastatic 50%-of-1,043-specimens figure being IHC. Quoting the transcript as though it closed the
+  functional question is the error.**
+
 **Ranking and register updated in the same change** (ADR-0009): `findings-ranking.md` §W rows **Y-1 … Y-7**,
 and register rows **`L-V4-TE441T-SENSITIVITY`**, **`L-V4-NLRC5-LINE-LABELCARRIED`** and
 **`L-ORCH-SCAN-FRAMING-DEFECT`** — ⚠ **all three proposed as crediting NO night toward promotion, because

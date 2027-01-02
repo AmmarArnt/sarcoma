@@ -157,7 +157,7 @@ food-composition database tonight.
 | Fisetin | strawberries (dominant), mango, apple skin, persimmon | a serving of strawberries | stable to freeze/thaw (v3, uncited) | aglycone → geraldol; **studies used i.p. or liposomal fisetin** |
 | Luteolin | thyme, green pepper, celery | herb amounts | — | glycosides → aglycone |
 | Selenium | Brazil nuts, sardines, eggs | **small, variable — nut selenium content differs widely by origin `[VERIFY]`** | ⚠ **narrow window:** reference upper intake limits exist (IOM; **not re-fetched** `[VERIFY]`); "more is better" is unsupported — SELECT (**19066370**, re-read: selenium 200 µg/d as L-selenomethionine, plus vitamin E 400 IU/d) stopped for futility and possible harm; 2026 secondary analysis (**42581651**) | selenomethionine (nut); **studies above used selenite, methylseleninic acid, DMSE or nano-Se** |
-| Zinc | oysters, beef, pumpkin seeds | oysters are an occasional food | ⚠ one serving of oysters can exceed the daily reference intake (v6, `[VERIFY]`); excess zinc displaces copper; phytate lowers plant-zinc uptake | Zn²⁺; **studies above used ZnCl₂/zinc salts by injection** |
+| Zinc | oysters, beef, pumpkin seeds | oysters are zinc-dense per serving (v6) | ⚠ one serving of oysters can exceed the daily reference intake (v6, `[VERIFY]`); excess zinc displaces copper; phytate lowers plant-zinc uptake | Zn²⁺; **studies above used ZnCl₂/zinc salts by injection** |
 | Sulforaphane | broccoli sprouts; raw broccoli; (PEITC: watercress) | garnish-to-small-salad portion | **needs myrosinase** — chop/chew and let stand **before** heat; raw 37% vs cooked 3.4% bioavailability (18950181, v6) | plate: glucoraphanin; studies: free SFN; plasma: thiol conjugates |
 
 **Counter-examples carried on every entry (load-bearing, not boilerplate):** supplemental **β-carotene raised
@@ -413,8 +413,7 @@ no intake statement.*
 **Statement.** A second reader running the same 14×3 query grid **plus full-text and non-PubMed sources** retrieves
 a tumour-response examination for **≥ 1 of berberine / lycopene / kaempferol / luteolin** with an oxazaphosphorine.
 **Basis.** My triage used **title-keyword filtering** and a 100-record cap; a recall check on protection-titled
-records with tumour-efficacy abstracts recovered **~10 further relevant papers** (selenium ×4, apigenin ×2, zinc
-×1, …) that the title filter had dropped (selenium ×4, apigenin ×2, zinc ×1 — seven in all) — so recall is imperfect. **Design.** Blind re-run by a lane that has not
+records with tumour-efficacy abstracts recovered **further relevant papers** that the title filter had dropped (selenium ×4, apigenin ×2, zinc ×1 — seven in all) — so recall is imperfect. **Design.** Blind re-run by a lane that has not
 seen this file; abstract-level classification against §1 U1–U4. **Falsifier.** *Magnitude:* **recall of my
 "examined" set < 0.85**, or **any new tumour-response oxazaphosphorine paper for the four** ⇒ those compounds leave
 `UNEXAMINED`. *Confounder:* both readers share PubMed's index and tiab-only matching, so **a clean second pass
