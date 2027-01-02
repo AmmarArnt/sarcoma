@@ -1,0 +1,58 @@
+model	label	text	confidence	start	end
+chemical_detection_pubmed	CHEM	palbociclib
+ribociclib
+abemaciclib	0.909	324	358
+pharma_detection_superclinical	CHEM	TE441T
+ACH-000772	0.886	0	17
+pharma_detection_superclinical	CHEM	palbociclib
+ribociclib
+abemaciclib	0.822	324	358
+oncology_detection_superclinical	Cell	NCCCDS1X1C1	0.515	18	29
+oncology_detection_superclinical	Gene_or_gene_product	X1C1	0.518	25	29
+oncology_detection_superclinical	Cell	NCCCDS1X3C1	0.567	30	41
+oncology_detection_superclinical	Gene_or_gene_product	3C1	0.422	38	41
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma
+Ewing sarcoma
+rhabdomyosarcoma
+small round cell sarcoma	0.769	42	114
+oncology_detection_superclinical	Gene_or_gene_product	CDK4
+CDK6
+CCND1
+CCND2
+CCND3
+RB1
+RBL1
+RBL2
+E2F1
+CDKN2A
+CDKN2B
+CCNE1
+CCNE2
+CDK2
+CDKN1A
+CDKN1B
+AURKA
+MYC
+FGFR1
+CDK9
+CCNT1
+CCNT2
+CDK7
+CCNH
+MNAT1
+CDK12
+CDK13
+DUX4	0.843	115	272
+oncology_detection_superclinical	Organism	ETV4	0.921	273	277
+oncology_detection_superclinical	Gene_or_gene_product	CD99
+NKX2	0.929	278	287
+oncology_detection_superclinical	Gene_or_gene_product	2
+ACTB
+GAPDH
+TBP
+RPL13A
+PPIA
+SLFN11	0.901	288	323
+oncology_detection_superclinical	Simple_chemical	palbociclib
+ribociclib
+abemaciclib	0.655	324	358

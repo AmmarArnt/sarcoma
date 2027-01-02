@@ -1,0 +1,241 @@
+{
+ "sim": 62,
+ "night": 23,
+ "date": "2027-01-02",
+ "lane": "V1 Rate-Limiting",
+ "model": "claude-opus-5",
+ "question": "Does V1's DepMap CIC-branch figure inventory -- 36 gene medians AND the three per-LINE resistance ROUTES that carry L-V1-CDK-BRANCH-RESISTANCE -- survive a with-and-without-TE441T sensitivity pass scored against the leave-one-out triple over all three lines?",
+ "fetched_anything": false,
+ "assay": "DepMap 24Q4 expression only, log2(TPM+1). No CRISPR/mutation/CN/fusion.",
+ "declared_choices": {
+  "group_estimator": "median over branch models with an expression row",
+  "contrast_statistic": "arithmetic difference of medians on native log2(TPM+1); NO pseudocount and NO fold change anywhere",
+  "pseudocount": "NONE by construction -- matrix is already log2(TPM+1)",
+  "loo_estimator": "median(all 3) - median(remaining 2), for each of 3 lines in turn",
+  "attributable_excess": "A = |loo(TE441T)| - median(|loo(other1)|,|loo(other2)|)",
+  "T1_materiality_log2tpm1": 0.5,
+  "T3_reproduction_log2tpm1": 0.01,
+  "expressed_bar_log2tpm1": 1.0,
+  "detection_floor_log2tpm1": 0.1,
+  "floor_note": "Sim 41's floor 0.1, NOT Sim 58's 0.0 -- this run reproduces Sim 41's figures so it must use Sim 41's floor",
+  "floor_handling": "flagged AT-FLOOR, delta still computed, verdict reported FLOOR-LIMITED; nothing imputed/substituted/dropped",
+  "p_values": "none computed anywhere; n=3 does not support one"
+ },
+ "priors_declared_before_run": {
+  "K-62-M1_does_not_fire_on_any_gene": 0.8,
+  "why": "Sim 58 already established the mechanism -- a 3-median ignores extremes and TE441T is usually the extreme. This is a replication with a stated prior, not a blind test."
+ },
+ "criteria": {
+  "K-62-G0": {
+   "description": "adequacy gate, evaluated FIRST",
+   "clause_i_sha256_match": {
+    "Model.csv": true,
+    "OmicsExpressionProteinCodingGenesTPMLogp1.csv": true
+   },
+   "clause_ii_cic_models_with_expression": 3,
+   "clause_ii_pass": true,
+   "clause_iii_ewing_lines": 24,
+   "clause_iii_ewing_patients": 23,
+   "clause_iii_pass": true,
+   "clause_iv_n_figures": 222,
+   "clause_iv_n_reproduced": 222,
+   "clause_iv_fraction": 1.0,
+   "clause_iv_bar": 0.9,
+   "clause_iv_pass": true,
+   "pass": true
+  },
+  "K-62-M1": {
+   "description": "median arm: fires if A(g) > T1 for any V1-owned gene",
+   "magnitude": "A > 0.5 log2(TPM+1)",
+   "prior_it_does_not_fire": 0.8,
+   "n_genes_tested": 37,
+   "fired_genes_pre_registered_reading": [],
+   "fired_genes_existence_reading_overstates": [
+    "AURKA",
+    "MYC"
+   ],
+   "te441t_extreme_of_three_count": 33,
+   "te441t_extreme_of_three_fraction": 0.8919,
+   "median_abs_loo_by_line": {
+    "TE441T": 0.1363,
+    "NCCCDS1X1C1": 0.29,
+    "NCCCDS1X3C1": 0.2473
+   },
+   "fires": false,
+   "verdict_if_not_fired": "V1's median figures are NOT CLOSED against the label conflict -- they are INSENSITIVE TO IT BY CONSTRUCTION OF THE ESTIMATOR. NOT 'established harmless' and NOT 'robust'."
+  },
+  "K-62-R1": {
+   "description": "route arm: fires if dropping TE441T loses >=1 of the 3 published routes AND loses strictly more than dropping either other line",
+   "magnitude": "n_routes_lost >= 1, out of 3 published routes, and strictly > both others",
+   "n_routes_lost_TE441T": 1,
+   "routes_lost_TE441T": [
+    "R_rb1_loss"
+   ],
+   "n_routes_lost_other_lines": {
+    "NCCCDS1X1C1": 0,
+    "NCCCDS1X3C1": 0
+   },
+   "branch_informative_routes_without_TE441T": [
+    "E_cyclinE_bypass",
+    "6_cdk6_absent"
+   ],
+   "fires": true,
+   "verdict_if_not_fired": "the route inventory is NOT CLOSED -- never 'robust'"
+  },
+  "K-62-R2": {
+   "description": "K-41-B3 reversal survives on the remaining 2 lines",
+   "magnitude": "fewer than 2 of 2 remaining CIC lines fire >=2 routes each",
+   "n_remaining_firing_two_or_more": 2,
+   "fires": false,
+   "floor_limited": true,
+   "floor_limited_note": "route 6_cdk6_absent is DEFINED ON the 0.1 detection floor, so a line fires it by measurement absence, not by a measured difference",
+   "verdict_if_not_fired": "not closed -- never 'established'"
+  },
+  "K-62-S1": {
+   "description": "records both SLFN11 CIC medians so any future claim on this branch STATES WHICH VALUE IT USES AND WHY. Retracts nothing.",
+   "cic_median_all3": 0.275,
+   "cic_median_without_TE441T": 0.4658,
+   "TE441T_own_value": 0.275,
+   "median_is_TE441T_own_value": true,
+   "ewing_median": 6.5116,
+   "per_line": {
+    "TE441T": 0.275,
+    "NCCCDS1X1C1": 0.0286,
+    "NCCCDS1X3C1": 0.903
+   },
+   "is_a_sim41_figure": false,
+   "source_of_the_question": "Sim 58 (night 22, V3 lane)"
+  }
+ },
+ "arms": {
+  "cic_per_line_routes_all3": {
+   "TE441T": {
+    "E_cyclinE_bypass": true,
+    "R_rb1_loss": true,
+    "6_cdk6_absent": false,
+    "_R_split_floor": false,
+    "_R_split_belowmin": true,
+    "n_routes": 2
+   },
+   "NCCCDS1X1C1": {
+    "E_cyclinE_bypass": true,
+    "R_rb1_loss": false,
+    "6_cdk6_absent": true,
+    "_R_split_floor": false,
+    "_R_split_belowmin": false,
+    "n_routes": 2
+   },
+   "NCCCDS1X3C1": {
+    "E_cyclinE_bypass": true,
+    "R_rb1_loss": false,
+    "6_cdk6_absent": true,
+    "_R_split_floor": false,
+    "_R_split_belowmin": false,
+    "n_routes": 2
+   }
+  },
+  "ewing_route_counts_of_24": {
+   "E_cyclinE_bypass": 1,
+   "R_rb1_loss": 1,
+   "6_cdk6_absent": 5
+  },
+  "leave_one_out_routes": {
+   "TE441T": {
+    "remaining_lines": [
+     "NCCCDS1X1C1",
+     "NCCCDS1X3C1"
+    ],
+    "routes_fired": [
+     "E_cyclinE_bypass",
+     "6_cdk6_absent"
+    ],
+    "branch_informative_routes": [
+     "E_cyclinE_bypass",
+     "6_cdk6_absent"
+    ],
+    "routes_lost": [
+     "R_rb1_loss"
+    ],
+    "n_routes_lost": 1,
+    "n_remaining_lines_firing_two_or_more": 2
+   },
+   "NCCCDS1X1C1": {
+    "remaining_lines": [
+     "TE441T",
+     "NCCCDS1X3C1"
+    ],
+    "routes_fired": [
+     "E_cyclinE_bypass",
+     "R_rb1_loss",
+     "6_cdk6_absent"
+    ],
+    "branch_informative_routes": [
+     "E_cyclinE_bypass",
+     "R_rb1_loss",
+     "6_cdk6_absent"
+    ],
+    "routes_lost": [],
+    "n_routes_lost": 0,
+    "n_remaining_lines_firing_two_or_more": 2
+   },
+   "NCCCDS1X3C1": {
+    "remaining_lines": [
+     "TE441T",
+     "NCCCDS1X1C1"
+    ],
+    "routes_fired": [
+     "E_cyclinE_bypass",
+     "R_rb1_loss",
+     "6_cdk6_absent"
+    ],
+    "branch_informative_routes": [
+     "E_cyclinE_bypass",
+     "R_rb1_loss",
+     "6_cdk6_absent"
+    ],
+    "routes_lost": [],
+    "n_routes_lost": 0,
+    "n_remaining_lines_firing_two_or_more": 2
+   }
+  }
+ },
+ "mandatory_cautions": [
+  "This run does NOT write that TE441T is a CIC-DUX4 line and does NOT write that it is not. The label conflict is UNRESOLVED; label-error confidence 0.35, unmoved.",
+  "TE441T is the branch's ENTIRE SECOND PATIENT (PT-nDp3Xt). Nothing is dropped.",
+  "Reproducing V1's own arithmetic is HYGIENE, NOT EVIDENCE. No night is proposed for it.",
+  "Every Ewing figure is an Ewing-proxy P1 figure; the CIC branch has n=0 CRISPR.",
+  "n=3 is a DIRECTION, not a precise probability (ADR-0029).",
+  "Nothing here is a diagnosis, a treatment recommendation, or about any individual."
+ ],
+ "cohorts": {
+  "cic_lines": 3,
+  "cic_patients": 2,
+  "cic_members": [
+   {
+    "ModelID": "ACH-000772",
+    "name": "TE441T",
+    "PatientID": "PT-nDp3Xt"
+   },
+   {
+    "ModelID": "ACH-002795",
+    "name": "NCCCDS1X1C1",
+    "PatientID": "PT-5JIQX7"
+   },
+   {
+    "ModelID": "ACH-002796",
+    "name": "NCCCDS1X3C1",
+    "PatientID": "PT-5JIQX7"
+   }
+  ],
+  "ewing_lines": 24,
+  "ewing_patients": 23,
+  "genes_requested": 37,
+  "genes_absent": []
+ },
+ "verdict": {
+  "K-62-G0": "PASS",
+  "K-62-M1_fires": false,
+  "K-62-R1_fires": true,
+  "K-62-R2_fires": false
+ }
+}

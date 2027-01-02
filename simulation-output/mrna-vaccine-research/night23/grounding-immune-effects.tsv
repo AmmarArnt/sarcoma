@@ -1,0 +1,14 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.961	322	335
+protein_detection_pubmed	protein	CYP3A4	0.938	0	6
+protein_detection_pubmed	protein	CYP2B6	0.938	8	14
+protein_detection_pubmed	protein	interleukin-6	0.934	95	108
+protein_detection_pubmed	protein	interferon-gamma	0.931	110	126
+protein_detection_pubmed	protein	C-reactive protein	0.839	128	146
+protein_detection_pubmed	protein	pregnane X receptor	0.880	148	167
+protein_detection_pubmed	protein	constitutive androstane receptor	0.942	169	201
+protein_detection_pubmed	protein	glucocorticoid receptor	0.936	203	226
+protein_detection_pubmed	protein_complex	NF-kappaB	0.963	228	237
+protein_detection_pubmed	protein_complex	IgM	0.967	269	272
+protein_detection_pubmed	protein_complex	IgG	0.964	283	286
+anatomy_detection_electramed	Anatomy	Ewing sarcoma	0.936	322	335

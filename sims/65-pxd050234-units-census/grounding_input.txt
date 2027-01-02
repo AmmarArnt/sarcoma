@@ -1,0 +1,1 @@
+The resource is a mass-spectrometry proteomics study of Ewing sarcoma. Its submitted keywords name neutrophils and ferroptosis. The coverage question concerns HLA-A, HLA-B, HLA-C, B2M, TAP1, PSMB8, PSMB9, NLRC5, PRAME and CD276 at protein level. The community annotation records the organism part as adipose tissue, which is wrong for a bone and soft tissue tumour.

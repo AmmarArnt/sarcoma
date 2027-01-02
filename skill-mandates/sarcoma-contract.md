@@ -29,10 +29,17 @@ Three things this changes for your output:
    covering several entities, not a molecular diagnosis. No EWSR1 fusion has been reported either.
 3. **This case has NO P0 anchor on the transferability ladder** (`docs/10`, ADR-0014). Weight the
    **Directness** sub-axis across the driver posterior instead of assuming P0 = CIC-DUX4:
-   **CIC-DUX4-direct evidence → discounted (~0.36), not excluded** · **Ewing / fusion-round-cell-family
+   **CIC-DUX4-direct evidence → discounted (~0.42), not excluded** · **Ewing / fusion-round-cell-family
    evidence → up-weighted** · **fusion-agnostic evidence (host, immune, cell-cycle, danger-signalling) →
    unchanged, full weight** · **anything premised on "CIC-DUX4 is chemo-resistant" → contradicted by this
    patient's course.**
+   > ⚠ **This `~0.42` read `~0.36` — Sim 10's superseded sum — until it was corrected on night 23
+   > (2027-01-02).** The correct figure is the D1+D2 posterior, 0.311 + 0.105 = 0.416 (Sim 13,
+   > ADR-0021/0022/0025). **Root `CLAUDE.md` was corrected forward on night 22; this file and
+   > `sarcoma-orchestrator-intake.md` were missed and went on serving `~0.36` to every agent that loaded
+   > them on nights 22 and 23.** Found by the `mrna-vaccine-research` lane on night 23, which flagged it
+   > rather than editing a shared skill mid-run. **Nobody had grepped the skills — a grep would have found
+   > it immediately.**
 
 The tumour has shown a **deep chemotherapy response twice** (>95% necrosis first-line; complete
 radiographic response of relapsed lung nodules after 4× ifosfamide). Treat that as **evidence about cell

@@ -1,0 +1,86 @@
+{
+  "sim": 65,
+  "night": 23,
+  "date": "2027-01-02",
+  "run_by": "orchestrator, main thread",
+  "resource": "PRIDE PXD050234",
+  "resource_title": "Proteomic landscapes of Ewing sarcoma unravel immunological regulation of tumor progression",
+  "resource_public_since": "2025-12-30",
+  "resource_submitted": "2024-02-29",
+  "question": "How many INDEPENDENT UNITS does PXD050234 contain, and is its disease annotation usable? NOT a protein measurement.",
+  "declared_before_run": {
+    "estimator": "counting distinct values of declared and regex-derived keys",
+    "run_to_sample": "strip _CV<d>_<d>[_<d>]ng.raw -- a string operation, not a claim about submitter intent",
+    "sample_to_donor": "first Ews<digits> group -- AN INFERENCE, [VERIFY]; the SDRF has no patient/donor/subject column",
+    "units_factor_bar": 1.5
+  },
+  "input": {
+    "file": "data/PXD050234_community_annotated.sdrf.tsv",
+    "sha256": "86e6a0ae38620f0c5ff76200ab14b838e43ba4c1af5dc4392fc7f331f6970dbd",
+    "bytes": 255582,
+    "head_content_length": 255582,
+    "url": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/12/PXD050234/PXD050234_community_annotated.sdrf.tsv",
+    "accessed": "2027-01-02"
+  },
+  "not_downloaded": {
+    "name": "search_output.7z",
+    "bytes": 3220172683,
+    "last_modified": "Wed, 31 Dec 2025 06:11:24 GMT",
+    "downloaded": false,
+    "why_not": "3.22 GB and a 7z archive; not a cheap download, which is itself half this sim's result"
+  },
+  "K-65-G0": {
+    "bytes_ok": true,
+    "column_ok": true,
+    "pass": true
+  },
+  "K-65-A1": {
+    "runs": 332,
+    "collapsed_samples": 179,
+    "donor_prefixes_inferred": 74,
+    "factor_runs_per_sample": 1.8547486033519553,
+    "factor_runs_per_donor": 4.486486486486487,
+    "runs_per_sample_distribution": {
+      "1": 26,
+      "2": 153
+    },
+    "samples_per_donor_distribution": {
+      "2": 16,
+      "5": 5,
+      "8": 2,
+      "3": 15,
+      "1": 30,
+      "4": 4,
+      "6": 1,
+      "9": 1
+    },
+    "fires": true
+  },
+  "K-65-B1": {
+    "disease_values": {
+      "not available": 332
+    },
+    "usable_runs": 0,
+    "fraction_usable": 0.0,
+    "fires": true
+  },
+  "K-65-C1": {
+    "technical_replicate": {
+      "1": 332
+    },
+    "biological_replicate": {
+      "1": 332
+    },
+    "samples_with_multiple_runs": 153,
+    "fires": true
+  },
+  "unplanned_not_scored": {
+    "organism_part": {
+      "adipose tissue": 332
+    },
+    "cell_type": {
+      "not applicable": 332
+    }
+  },
+  "scope": "PROVENANCE, not a biological claim in any vector (golden rule 8). EWING cohort, so anything derived from it is an Ewing/P1 proxy and NEVER a CIC-branch number (ADR-0029). NO protein abundance is read anywhere in this sim."
+}

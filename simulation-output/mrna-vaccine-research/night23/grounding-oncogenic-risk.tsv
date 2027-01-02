@@ -1,0 +1,47 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	CIC-DUX4	0.829	0	8
+oncology_detection_superclinical	Gene_or_gene_product	CIC	0.508	10	13
+oncology_detection_superclinical	Gene_or_gene_product	DUX4	0.807	15	19
+oncology_detection_superclinical	Gene_or_gene_product	CIC-NUTM1	0.851	21	30
+oncology_detection_superclinical	Cancer	CIC-rearranged sarcoma	0.705	32	54
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.912	56	69
+oncology_detection_superclinical	Cancer	desmoplastic small round cell tumor	0.868	71	106
+oncology_detection_superclinical	Cancer	tumor	0.955	108	113
+oncology_detection_superclinical	Gene_or_gene_product	POLE	0.924	159	163
+oncology_detection_superclinical	Gene_or_gene_product	ARID1A	0.934	165	171
+oncology_detection_superclinical	Gene_or_gene_product	KMT2D	0.945	173	178
+oncology_detection_superclinical	Gene_or_gene_product	MSK-IMPACT	0.821	180	190
+oncology_detection_superclinical	Simple_chemical	FoundationOne Heme	0.610	192	210
+oncology_detection_superclinical	Gene_or_gene_product	BNT162b2	0.860	212	220
+oncology_detection_superclinical	Simple_chemical	mRNA-lipid	0.506	222	232
+oncology_detection_superclinical	Simple_chemical	ifosfamide	0.960	247	257
+oncology_detection_superclinical	Simple_chemical	cyclophosphamide	0.927	259	275
+oncology_detection_superclinical	Simple_chemical	doxorubicin	0.876	277	288
+oncology_detection_superclinical	Simple_chemical	vincristine	0.954	290	301
+oncology_detection_superclinical	Simple_chemical	etoposide	0.960	303	312
+oncology_detection_superclinical	Simple_chemical	nivolumab	0.957	314	323
+oncology_detection_superclinical	Simple_chemical	relatlimab	0.972	325	335
+oncology_detection_superclinical	Simple_chemical	pembrolizumab	0.962	337	350
+oncology_detection_superclinical	Gene_or_gene_product	glucose oxidase	0.908	352	367
+oncology_detection_superclinical	Simple_chemical	Prussian blue	0.884	369	382
+oncology_detection_superclinical	Gene_or_gene_product	HSP70	0.941	384	389
+oncology_detection_superclinical	Gene_or_gene_product	HSP90	0.943	391	396
+oncology_detection_superclinical	Simple_chemical	gelatin methacryloyl	0.948	398	418
+oncology_detection_superclinical	Simple_chemical	nano-hydroxyapatite	0.886	420	439
+oncology_detection_superclinical	Cancer	osteosarcoma	0.819	441	453
+disease_detection_superclinical	DISEASE	sarcoma	0.935	47	54
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.951	56	69
+disease_detection_superclinical	DISEASE	tumor	0.559	101	106
+disease_detection_superclinical	DISEASE	tumor	0.912	108	113
+disease_detection_superclinical	DISEASE	osteosarcoma	0.951	441	453
+pharma_detection_superclinical	CHEM	ifosfamide	0.944	247	257
+pharma_detection_superclinical	CHEM	cyclophosphamide	0.901	259	275
+pharma_detection_superclinical	CHEM	doxorubicin	0.865	277	288
+pharma_detection_superclinical	CHEM	vincristine	0.927	290	301
+pharma_detection_superclinical	CHEM	etoposide	0.938	303	312
+pharma_detection_superclinical	CHEM	nivolumab	0.934	314	323
+pharma_detection_superclinical	CHEM	relatlimab	0.793	325	335
+pharma_detection_superclinical	CHEM	pembrolizumab	0.933	337	350
+pharma_detection_superclinical	CHEM	Prussian blue	0.816	369	382
+pharma_detection_superclinical	CHEM	methacryloyl	0.520	406	418
+pharma_detection_superclinical	CHEM	nano-hydroxyapatite	0.639	420	439

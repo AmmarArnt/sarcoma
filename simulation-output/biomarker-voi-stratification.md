@@ -128,3 +128,51 @@ citations. Not medical advice.
 
 *Decision record:* this layer was adopted via [ADR-0001](../docs/adr/0001-missing-data-taxonomy-and-voi-layer.md)
 (issue #7 / PR #15).
+
+---
+
+## 6. ⚠⚠ `RB1` functional status — assigned an OWNER on night 23 (2027-01-02), after three nights with none
+
+**This is an ownership decision, not a measurement, and it is recorded here because `RB1` is a
+value-of-information item and this is the VoI layer.** It was taken by the night-23 orchestrator under the
+standing mandate, with the alternative named.
+
+**The problem it solves:** `RB1` was surfaced on **three consecutive nights from three different
+directions** — night 21 §4.2, night 20 §8 item 12, and night 22's CDK4/6i hazard row, which called it
+*"the highest-value unmeasured variable the project has named"* — and **it belonged to no vector, which is
+exactly why three nights passed without it moving.**
+
+### The assignment
+
+| | Owner | What they own |
+|---|---|---|
+| **The GATE** | **V1 Rate-Limiting**, from **night 24** onward | Whether Rb-pathway status is measurable in this phenotype, what would measure it, and what it implies for the **CDK4 / CCND1 cell-cycle-execution leg** *and for that leg's alkylator hazard*. This follows V1's existing mandate — *"downstream CDK4 / CCND1 cell-cycle execution"* — rather than inventing a remit |
+| **The CONSEQUENCE** | **V4 Immune-Watchdog** (unchanged) | The **interferon / MHC-I bridge** benefit. ⚠ **V4 consumes V1's reading rather than re-deriving it** |
+
+> ⚠⚠ **The framing that must survive the split, from night 22: the HAZARD and the BRIDGE BENEFIT share ONE
+> `RB1` gate, and there is no configuration that yields the bridge without the hazard.** Splitting ownership
+> of a shared gate is a bookkeeping convenience; it does not split the gate.
+
+⚠ **It is NOT a fifth attack vector and does not become one** (golden rule 8). Two existing vectors each take
+the half that their own mandate already covers.
+
+**The alternative NOT taken, and why:** giving the gate to **V4**, since the bridge benefit is V4's and V4 is
+mandatory on night 24. **Rejected** because the gate is a cell-cycle variable and V4 would have had to reach
+into V1's leg to use it — and because an owner that is a lane *next* night rather than *this* night would
+have delayed the item a fourth time.
+
+### ⚠⚠ Two facts that are easy to conflate, and night 22 found that they were being conflated
+
+1. ⚠ **`RB1` TRANSCRIPT values ALREADY EXIST on disk** — Sim 49's tissue arm (Δ **−1.0023**) plus a DepMap
+   arm. **So *"no `RB1` data of any kind"* is WRONG**, and anyone designing around that supposed gap should
+   know the transcript values exist. (This was surfaced only because night 22 ran the ADR-0040 grep
+   corollary **retroactively** — it would have caught it before pre-registration.)
+2. ⚠⚠ **`RB1` FUNCTIONAL / PROTEIN / Rb-pathway status remains GENUINELY UNMEASURED.** The night-20
+   metastatic figure — **50% of 1,043 specimens Rb-positive** — is **IHC**, and that is the gap the
+   assignment is about. **Quoting the transcript values as though they closed the functional question is the
+   specific error this assignment exists to prevent.**
+
+**Status on night 23: `UNEXAMINED`, now OWNED.** ⚠ **Owned is not examined** — the night-23 V1 lane was sent
+this as an explicitly **non-blocking** routing note, told not to re-plan its run around it, and told that
+*"not done, budget went to priorities 1–3"* is a complete and correct answer. **Whether it was touched is
+recorded in that lane's summary and in `handoff/HANDOFF.md` night 23.**

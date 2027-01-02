@@ -1,0 +1,18 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Cancer	Ewing sarcoma	0.959	56	69
+oncology_detection_superclinical	Cell	neutrophils	0.961	99	110
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.937	159	164
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.924	166	171
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.929	173	178
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.935	180	183
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.932	185	189
+oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.940	191	196
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.941	198	203
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.945	205	210
+oncology_detection_superclinical	Gene_or_gene_product	PRAME	0.940	212	217
+oncology_detection_superclinical	Gene_or_gene_product	CD276	0.939	222	227
+oncology_detection_superclinical	Tissue	adipose tissue	0.716	300	314
+oncology_detection_superclinical	Cancer	bone	0.760	337	341
+oncology_detection_superclinical	Cancer	soft tissue tumour	0.788	346	364
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.962	56	69
+disease_detection_superclinical	DISEASE	bone and soft tissue tumour	0.746	337	364

@@ -1,0 +1,30 @@
+model	label	text	confidence	start	end
+oncology_detection_superclinical	Gene_or_gene_product	NLRC5	0.941	0	5
+oncology_detection_superclinical	Gene_or_gene_product	MHC-I	0.861	77	82
+oncology_detection_superclinical	Gene_or_gene_product	B2M	0.927	99	102
+oncology_detection_superclinical	Gene_or_gene_product	TAP1	0.922	104	108
+oncology_detection_superclinical	Gene_or_gene_product	PSMB8	0.934	110	115
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.934	120	125
+oncology_detection_superclinical	Gene_or_gene_product	PSMB9	0.936	168	173
+oncology_detection_superclinical	Gene_or_gene_product	CD276	0.926	211	216
+oncology_detection_superclinical	Gene_or_gene_product	STEAP1	0.937	221	227
+oncology_detection_superclinical	Gene_or_gene_product	MCAM	0.940	257	261
+oncology_detection_superclinical	Gene_or_gene_product	PVR	0.934	263	266
+oncology_detection_superclinical	Gene_or_gene_product	NECTIN2	0.943	268	275
+oncology_detection_superclinical	Gene_or_gene_product	ULBP2	0.946	280	285
+oncology_detection_superclinical	Gene_or_gene_product	B3GALT4	0.940	316	323
+oncology_detection_superclinical	Gene_or_gene_product	HLA-A	0.948	350	355
+oncology_detection_superclinical	Gene_or_gene_product	HLA-B	0.935	357	362
+oncology_detection_superclinical	Gene_or_gene_product	HLA-C	0.939	364	369
+oncology_detection_superclinical	Gene_or_gene_product	HLA-E	0.952	374	379
+oncology_detection_superclinical	Cell	cell line TE441T	0.939	403	419
+oncology_detection_superclinical	Cell	ACH-000772	0.573	439	449
+oncology_detection_superclinical	Cancer	CIC-DUX4 sarcoma	0.897	463	479
+oncology_detection_superclinical	Cancer	rhabdomyosarcoma	0.971	494	510
+oncology_detection_superclinical	Cell	Ewing sarcoma lines	0.957	527	546
+oncology_detection_superclinical	Gene_or_gene_product	ALKBH5	0.952	567	573
+oncology_detection_superclinical	Gene_or_gene_product	MYC	0.947	610	613
+pharma_detection_superclinical	CHEM	CIC-DUX4	0.709	463	471
+disease_detection_superclinical	DISEASE	sarcoma	0.952	472	479
+disease_detection_superclinical	DISEASE	rhabdomyosarcoma	0.959	494	510
+disease_detection_superclinical	DISEASE	Ewing sarcoma	0.956	527	540
