@@ -15,10 +15,15 @@
 > any vaccination**.
 
 **Summary:** the week's most relevant paper (**PMID 43265454**, an epitranscriptomic `ALKBH5` → `NLRC5` →
-MHC-I barrier in osteosarcoma) was tested against the CIC branch with an on-disk measurement (**Sim 63**);
-the route is **not closed** but the night's decision-relevant output is a **warning, not a lead** — a second
-paper found while checking the first prescribes the **opposite** intervention on the same gene, and the
-strongest numbers in the run are a **compartment confounder** rather than a finding.
+MHC-I barrier in osteosarcoma) was **tested rather than relayed**, against the CIC branch, with an on-disk
+measurement (**Sim 63**); the route is **not closed**, but the night's decision-relevant output is a
+**warning, not a lead** — a second paper found while checking the first prescribes the **opposite**
+intervention on the same gene, the strongest numbers in the run are a **compartment confounder** rather than a
+finding, and **the register's own promotion gate for `L-V34-NLRC5` turns out NOT to be met** by this paper as
+its abstract reads. Alongside: **the first quantified TMB constraint on the mutanome route** (no cohort-level
+figure; three single cases and a derived subset whose method **failed its own cross-check 14/16**), the CYP
+legs **converted from expectation into examination** and kept as **two** calls, and **a superseded figure
+found live in the skill file every agent loads**.
 
 **What this output deliberately EXCLUDES:** anything about any individual's vaccination or regimen (out of
 scope by construction); any new BNT162b2 immune-signalling, genomic-stability or pharmacovigilance search —
@@ -40,7 +45,7 @@ tonight is a documented conflict in the literature and a defect found in a live 
 | **Does my own system prompt name `claude-opus-5`, and only that?** | **YES.** It states verbatim: *"You are powered by the model named Opus 5. The exact model ID is claude-opus-5."* **No other model is named anywhere in it.** Tonight's dispatch therefore overrode `agent-mandates/README.md`'s table, which pins this agent to `sonnet`, and the override took effect. |
 | Mandate read in full? | **YES** — `agent-mandates/mrna-vaccine-lead.md`, 126 lines, heading line 1 names `mrna-vaccine-lead`, end sentinel present. Not run on frontmatter. |
 | Any file written under `.claude/`? | **NO.** None attempted. No staging directory looked for or recreated. |
-| Sim number | **63, used.** One simulation run. 62 (V1) and 64 (orchestrator) untouched. Both specialists were told **explicitly, in their briefs, that they may NOT claim a sim number** — the night-22 Sim-60-gap failure was named to them. |
+| Sim number | **63, used.** One simulation run. **62 (V1), 64 and 65 (both the orchestrator, main thread) untouched by this lane.** Both specialists were told **explicitly, in their briefs, that they may NOT claim a sim number** — the night-22 Sim-60-gap failure was named to them, and **re-stated mid-run to the second specialist when I saw helper scripts appear.** ✅ **Neither minted one; neither created a `sims/` directory.** The `oncogenic-risk-lookup-*.py` files are scratch under `night23/`, correctly placed. **No unintended gap: 63 is used, nothing between 61 and 65 is skipped by me.** |
 | Registers edited? | **NO.** `leads-register.md` and `findings-ranking.md` untouched; rows proposed in §11. |
 | ADR minted? | **NO.** 0042 remains free. |
 | Specialist model | **`sonnet`, passed explicitly on both spawns.** Never omitted. |
@@ -281,6 +286,56 @@ data: **deconvolution / IFN-signature scoring of those 14 biopsies.**
 
 ---
 
+### 4f. ⭐ The V1 relay, received before finalizing — it changes one of my readings and confirms two
+
+Carried by the orchestrator (the only relay). **Three items, and I am quoting the spreads with the medians
+because a relay that drops the spread adds a defect rather than carrying a finding.**
+
+**(1) `MYC` — V1 is right that my relay was incomplete, and the corrected reading REMOVES my support for the
+`MYC` leg.** V1 reports, recomputed from the bytes in Sim 62, DepMap **lines**: **CIC median 6.5413 vs Ewing
+7.2000, Δ −0.6587, per line 6.3372 / 7.6381 / 6.5413 — one of three CIC lines ABOVE the Ewing median, so the
+direction is not uniform.** My number is GSE60740 **primary tissue**: **CIC median 11.2221 vs EWSR1-NFATc2
+8.0758, Δ +3.1463, δ +1.0000, all 14 CIC above all 7 comparator.**
+
+⚠⚠ **These are not in contradiction and neither overrides the other — they differ on BOTH axes at once:
+tissue vs lines, AND a different comparator (EWSR1-NFATc2, a D4 sub-entity, vs Ewing).** Read together:
+**`MYC`'s direction on the CIC branch is both comparator-dependent and compartment-dependent.** That is
+exactly the confound `L-D1-MHCI` needed a comparator change to expose.
+
+⭐ **Consequence for tonight's headline, and it cuts against it: the "`ALKBH5` sustains `MYC`" leg of PMID
+43265454 gets NO support from either arm read properly** — `MYC` is *lower* in CIC lines against Ewing and
+*higher* in CIC tissue against a D4 sub-entity, with one of three lines inverting even the line result. **I
+had already attributed `MYC` to nothing (§4d, on the `ETV4` argument); V1's numbers independently reach the
+same place from the other side.** **`UNEXAMINED` stands on the `MYC` leg; it is not support.**
+
+**(2) Sim 64 — V4's `NLRC5` LINE call is carried entirely by the contested label, and MY numbers are
+untouched, by construction.** `K-64-B1` fired on exactly one weakening flip of 70 cells checked and it was
+`NLRC5`: `cic_expressed` **True → False**, median **1.2928 → 0.8629** across the declared 1.0 bar, on
+**`TE441T` 1.4594 / NCCCDS1X1C1 0.4330 / NCCCDS1X3C1 1.2928**.
+
+✅ **Sim 63 used the TISSUE arm ONLY. No cell line appears in it. Every `NLRC5` number in this file — the
+3.6728 anchor reproduced by gate clause (iv), δ −0.8776, p 0.000516 — is LABEL-INDEPENDENT BY CONSTRUCTION.**
+Stated explicitly rather than left for a reader to work out.
+
+⭐⭐ **And putting Sim 64 beside §4e yields something neither lane had alone: the two arms of the `NLRC5`
+observation have ORTHOGONAL weaknesses.** The **tissue** arm is label-robust but **infiltrate-confounded**
+(§4d–4e: bulk tissue contains immune cells). The **line** arm is **compartment-clean** — cultured lines have
+no stroma and no infiltrate, so my confounder cannot touch it — and it is precisely the arm Sim 64 just
+showed is **label-fragile** and carried by the contested line. **So neither arm alone carries the
+tumour-intrinsic reading, for two different and non-overlapping reasons.** The single-cell evidence (`B2M`
+99.4% vs `NLRC5` 3.1%) remains the only leg immune to both, which is why `L-V34-NLRC5` should stay at 0.60.
+
+**(3) `B2M` and `PSMB9` label-sensitivity — my citations are from the unaffected arm.** V1 reports `B2M`
+Δ **−2.0227 → −1.3721** (direction kept, magnitude lost) and **`PSMB9`'s Δ-vs-Ewing SIGN FLIPPING
++0.5277 → −0.2856** on one line at **0.0286**, essentially the 0.1 detection floor, while **`PSMB8` does not
+behave the same way** — all **transcript**, all **line-level**. ✅ **My §4d citation of `PSMB9` is the TISSUE
+delta (−4.5053, δ −1.0000, Sim 46), not the line delta that flips.** Unaffected. **But the flip is a real
+caution for anyone quoting the line arm and it is carried here so it is not lost.**
+
+**Relayed back to V1 in §17.**
+
+---
+
 ## 5. ⚠⚠ THE NIGHT'S MOST CONSEQUENTIAL RESULT — two literatures prescribe OPPOSITE interventions
 
 Found by running **one cheap targeted query before building anything on the headline paper**:
@@ -448,9 +503,113 @@ A **feasibility constraint on a V4 route** (a future mRNA neoantigen vaccine for
 - **Alkylator call: `UNTOUCHED`, and for once this one is safe to say — no backbone agent is PEGylated.**
   That is a route-level absence, not an *a priori* expectation.
 
-## 8. Genomic Stability · Oncogenesis Signal in Surveillance Data · TMB
+## 8. TMB, Genomic Stability, and the Oncogenesis Signal in Surveillance Data
 
-*Filled from the `mrna-oncogenic-risk` specialist — see §10.*
+From the **`mrna-oncogenic-risk`** specialist (`night23/oncogenic-risk.md`, `model: sonnet`). Reconciled; two
+of its three tasks are **recorded negatives**, which is the correct output and is said plainly.
+
+### 8a. ⭐ TMB — a real answer, and it is weaker than it first looks
+
+**No published COHORT-LEVEL TMB figure for CIC-rearranged sarcoma was found.** What exists is **three single
+cases, two qualitative series, and one subset the specialist DERIVED itself** (not published):
+
+| Source | Figure | The bound that travels with it |
+|---|---|---|
+| **PMID 35178869** (n = 18) | **4.5 mut/Mb in ONE patient**, found in **full text only**; plus "low" in five patients | **platform NOT stated**, no intervals |
+| **PMID 36591446** | **0.5 Muts/Mb** | 672-gene DNA + 633-gene RNA panel, **panel name not stated** |
+| **PMID 40128305** | **TMB 0**, MSK-IMPACT 505 | carried from the register, **re-verified this session** |
+| **PMID 27664537** | **"low"** — qualitative only | **11 samples from 8 patients — the n is 8** (ADR-0033), 1.69 Mb panel |
+| **PMID 29901569** | **"low"** — qualitative only | 4 renal cases |
+
+⚠ **PMIDs 28346326 (n = 115) and 36537582 (n = 79) report NO TMB** — re-fetched and **PMC full text read**
+this session, confirming rather than carrying the mandate's standing claim about those three cohorts.
+
+**The derived subset — the specialist's own work, explicitly NOT a published figure.** In the MSK-IMPACT
+release (**Nacev, PMID 35705560; 2,138 samples = 2,138 patients**), **8 patients** carry a CIC structural-
+variant call of the DUX4/LEUTX/NUTM1 kind; **all 8 labelled "Round Cell Sarcoma, Other", all primary
+tissue.** **Five of the 8 have a TMB value: 0, 0, 0.9, 0.9, 1.0 mut/Mb** — i.e. **one mutation is ≈0.9–1.0
+mut/Mb on these panels**, which is the honest way to read numbers that small. ⭐ **Three of the 8 have no
+value and were NOT imputed, because the specialist could not establish whether missing means zero or not
+reported.** That refusal is the right call and is the most disciplined thing in the note.
+
+**Class-level strata, which are NOT CIC claims:** "Round Cell Sarcoma, Other" **n = 35, median 0.9**, ~a
+quarter carrying a CIC SV call · FoundationOne Heme "Undifferentiated Round Cell Sarcoma/Ewing-Like"
+**n = 58, median 1.61 mut/Mb**, **none of the 58** carrying a CIC SV call.
+
+### 8b. ⚠⚠ The derived method FAILED ITS OWN CROSS-CHECK, and that is why it is not a sim tonight
+
+**The same SV join on the 7,494-sample FoundationOne Heme release returns 16 CIC–DUX4 calls, and 14 of them
+sit in unrelated histologies — leiomyosarcoma, angiosarcoma, liposarcoma.** Two are labelled Ewing; **none**
+is labelled Undifferentiated Round Cell Sarcoma/Ewing-Like. **The specialist could not tell artefact from
+mislabel, so it did NOT report those TMBs as CIC figures and did NOT pool the two releases.** Correct on both
+counts, and it is the **ADR-0032 cross-check of an `n ≤ 5`-style branch doing exactly its job — by failing.**
+
+Two further provenance findings, both self-reported:
+- **Provider-label mismatch (ADR-0032):** cBioPortal titles the 7,494-sample release **"MSK"**, but its paper
+  says **Foundation Medicine's FoundationOne Heme, tumour-only.** Noted, **not resolved.**
+- ⚠ **A pre-declared field was WRONG:** `TMB_NONSYNONYMOUS` in that release is **count ÷ 30, not mut/Mb**.
+  The specialist switched to `MUTATION_LOAD`, which **reproduces the paper's own median and IQR (2.4224,
+  0.8075–4.0373 against a stated 2.4, 0.8–4.0)**. **The switch is declared post-hoc and no threshold or
+  stratum moved** — which is the only form in which a post-hoc field correction is acceptable (ADR-0030/0034).
+
+**⭐ MY SIM DECISION, since the specialist correctly deferred it: NO. The SV-join is NOT promoted to a
+numbered simulation tonight.** Four reasons, in order: **(1) it failed its own cross-check 14/16** — a method
+that fails its cross-check must not be enshrined as a numbered result the same night; **(2) a pre-declared
+field was wrong and was switched post-hoc**, honestly declared but still the wrong footing for a first
+numbered run; **(3) three of eight values are missing and were rightly not imputed**; **(4) I hold no free sim
+number** — 63 is used, 62 is V1's, **64 and 65 are both the orchestrator's tonight**. **It stays as recorded
+scratch lookups under `night23/`, and it is a strong candidate for a FUTURE numbered sim once the 16
+discordant FoundationOne Heme records are reconciled and the `MUTATION_LOAD` choice is pre-declared rather
+than corrected into.**
+
+### 8c. The claim about the search (ADR-0026) — never a claim about the world
+
+**Not found in:** the three survival cohorts · **TCGA-SARC** (has no round-cell type) · the **ORIEN**
+whole-exome cohort (**1,340 samples, 1,232 patients** — note both, ADR-0033; no CIC stratum) · **ARCAGEN** ·
+and **16 cBioPortal studies scanned for any CIC or DUX4 label, zero label hits.**
+**Next sources to search, named, with the blocking reason:** **Nacev Supplementary Data 1** (the Europe PMC
+supplementary endpoint **errored HTTP 500** — a **reported failure, not rendered as a nil**) · the **Fig. 4b
+source data** of PMID 35705558 · **AACR GENIE proper** (needs a **Synapse login** — a missing *tool*, not a
+missing *fact*) · **cBioPortal mutation profiles**, to recompute per-sample counts for the three samples with
+no value. The **OncoTree API redirected to an HTML page and was not resolved.**
+**This is a statement about these sources on 2027-01-02. It is not a claim that no such figure exists.**
+
+### 8d. Consequence for CLIN-10, and one stale line to correct forward
+
+- **The constraint on the mutanome route is now quantified at order-of-magnitude level**, which it was not
+  before. **CLIN-10 stays `Theoretical`** — panel TMB **cannot count neoantigens**, and every sample is
+  **primary tissue only.**
+- ⚠ **`vector-comparison.md` line 582 — *"no verified TMB figure exists"* — is PARTLY STALE.** Corrected
+  **forward** into §16, **never in place** (ADR-0039).
+- ⭐ **The distinction that matters for tonight's headline, and the specialist incorporated it: a low TMB
+  constrains the MUTANOME / neoantigen route specifically and does NOT constrain an unmutated-TAA route.**
+  PMID 43265454's immunopeptidomics candidates are **unmutated TAAs and aberrantly expressed TSAs, not
+  junction or SNV neoantigens** — so **a low CIC TMB is not an argument against that class of antigen.** ⚠
+  The specialist carried PMID 43265454 **from my message and did not fetch or read it** — flagged so the
+  provenance is not overstated.
+- ⚠ **Nothing resembling "low TMB means checkpoint blockade fails" is asserted anywhere** — the one
+  documented responder had **TMB 0 (n = 1)**.
+
+### 8e. Bone-targeted delivery — a recorded checked-negative, as expected
+
+**PMID 43262778** is a **review** of osteosarcoma hydrogels; **PMID 43265059** is a **rat** post-tumorectomy
+bone-defect hydrogel (Prussian blue + glucose oxidase). **Both abstracts re-fetched live.** Both are
+**implanted, local and osteosarcoma-specific, so neither reaches a lung nodule** — and **this phenotype's
+burden is LUNG** (12 nodules at diagnosis; oligometastatic lung relapse). **Extends
+`L-MRNA-OSTEO-DELIVERY-NIL` with NO night credit.** Abstract-level only, confidence 0.90. **This is the
+correct output and is worth more than a stretch.**
+
+### 8f. Oncogenesis signal in surveillance data — nothing new, with its denominator
+
+**Four PubMed queries, 42 unique records, including one refutation-worded query. None is an
+oncogenesis-incidence or progression signal study.** **Nothing new since night 21.**
+⚠ **The standing floor is CARRIED from night 21 and was NOT re-fetched** — stated so it can be discounted:
+the Korean national series (**36,024,394 people**) **excludes a CIC-restricted effect only above roughly 3×
+at best, and only above 10–24× at the ceiling.** **An absence of signal without its detection limit is not a
+result, and that is the detection limit.**
+
+**Genomic stability: `UNSUPPORTED` with the search named** — no new search was run tonight, and nothing from
+nights 19/21 is restated here as current.
 
 ---
 
@@ -490,7 +649,20 @@ A **feasibility constraint on a V4 route** (a future mRNA neoantigen vaccine for
    model", an `ALKBH5` depletion is NOT that, so the gate is NOT met and the row stays at 0.60.** Also note
    the row's current value is **0.60**, not the **0.78** that a reader picking up the night-8 entry would
    find.
-4. **CLIN-10 (mutanome vaccine) dependency `C-1`:** see §10's TMB result from the oncogenic-risk specialist.
+4. ⭐ **CLIN-10 (mutanome vaccine), dependency `C-1` — partially discharged for the first time (§8a/§8d).**
+   **No COHORT-level TMB figure exists**, but the constraint is now quantified at order-of-magnitude level:
+   three single cases (**4.5 mut/Mb** platform-unstated · **0.5 Muts/Mb** panel-unnamed · **TMB 0** on
+   MSK-IMPACT 505) and an unpublished derived subset of **5 of 8 CIC-SV patients at 0, 0, 0.9, 0.9, 1.0
+   mut/Mb** — where **one mutation ≈ 0.9–1.0 mut/Mb on these panels**. **CLIN-10 stays `Theoretical`**: panel
+   TMB **cannot count neoantigens** and every sample is primary tissue.
+   ⚠⚠ **The distinction V4 must carry: a low TMB constrains the MUTANOME / SNV-neoantigen route and does NOT
+   constrain an unmutated-TAA route.** PMID 43265454's candidates are **unmutated TAAs and aberrantly
+   expressed TSAs** — so the TMB result is **not** an argument against that antigen class, and `L-MRNA-PRAME-CIC`
+   (also an unmutated TAA) is likewise untouched by it.
+6. ⚠ **A negative method result V4 should act on: `L-MRNA-TMB-SV-PROVIDER-DISCORDANCE`.** **14 of 16
+   CIC–DUX4 SV calls in one provider's release land in leiomyosarcoma, angiosarcoma and liposarcoma** (§8b).
+   **This repository defines CIC branches by label and call in several places.** That is a **design
+   constraint, not a finding** — something to stop doing, in the `L-W1-K3` sense.
 5. **Anti-PEG feasibility constraint: the T-cell endpoint stays `UNEXAMINED`** (§7d) — the humoral
    non-correlation in 278 patients does not cover it.
 
@@ -578,6 +750,17 @@ closed."***
 - **Whether the CIC-vs-comparator `ALKBH5` difference survives a real comparator change.** `EWSR1-NFATc2` is a
   **D4 sub-entity, not Ewing**; `K-63-B1`'s comparator confound is unresolved and a CIC-vs-Ewing contrast was
   **not** tested.
+- **Whether the three CIC-SV patients with no TMB value are zeros or not-reported** (§8a). **Not imputed.**
+  Needs cBioPortal mutation profiles to recompute per-sample counts.
+- **Whether the 14/16 discordant FoundationOne Heme CIC–DUX4 SV calls are artefact or mislabel** (§8b).
+  **Could not be told apart, so the two releases were not pooled.** This is the reason the SV-join is not a
+  numbered sim tonight.
+- **Nacev Supplementary Data 1** — the Europe PMC supplementary endpoint **errored HTTP 500**. A **reported
+  fetch failure, never rendered as a nil** (ADR-0026). **AACR GENIE proper needs a Synapse login** — a
+  **missing tool**, not a missing fact. The **OncoTree API redirected to HTML** and was not resolved.
+- **The vaccine's absolute inflammatory amplitude** (§7c) and **the T-cell anti-PEG endpoint** (§7d) — both
+  restated here because they are the two gaps that actually block quantification rather than merely limiting
+  it.
 - **Anything about any individual's vaccination.** Not a gap — **out of scope by construction** (`SCOPE.md`).
 
 ---
@@ -604,6 +787,18 @@ so "zero fabricated identifiers" is not "clean", and a grep cannot see the live 
 **GSE60740** / **GPL17811** are **on-disk objects with sha256 recomputed from the bytes this session** (fifth
 recomputation), **not** re-fetched from GEO — so this file does **not** assert GEO still serves identical
 bytes.
+
+**RE-FETCHED by the specialists this session (reported at their own provenance, not absorbed into mine):**
+`mrna-oncogenic-risk` re-fetched **28346326**, **36537582**, **35178869** (and **read their PMC full text**,
+confirming rather than carrying the "survival only" claim), **36591446**, **40128305**, **27664537**,
+**29901569**, **43262778**, **43265059**. `mrna-immune-effects` re-fetched every PMID it printed **except
+39762422 and 10692561** (title-only, **not load-bearing**) and read **four full texts** (PMC8247903,
+PMC8653122, PMC10711274, PMC11633857).
+⚠ **One provenance limit stated rather than hidden: the `mrna-oncogenic-risk` specialist CARRIED PMID 43265454
+from my brief and did NOT fetch or read it.** Its §8d remark about unmutated TAAs rests on **my** read, not an
+independent one.
+⚠ **One carried floor, named so it can be discounted:** the Korean national series (**36,024,394 people**) in
+§8f was **carried from night 21 and NOT re-fetched.**
 
 **Trial identifiers: none re-verified tonight, because tonight's sweep was done upstream and is a verified
 nil.** `NCT06820957` is **TERMINATED** (drug supply issues, n = 2, last update 2026-10-05) and is **not**
@@ -755,7 +950,47 @@ with **two amendments of my own**:
   rises are one laboratory, one cocktail, n = 30 and 28, with the authors' own non-cytokine attribution"** —
   a real, checkable provenance finding on a previously-unexamined evidence base.
 
-### 16d. Not a register row — a repo-hygiene fix that needs applying (§1)
+### 16b′. ⚠ A same-night reconciliation item the orchestrator must not miss
+
+**The V1 lane has already written `L-V1-ALKBH5-MYC-UNEXAMINED` into `findings-ranking.md` tonight**, grading
+the `ALKBH5`→`MYC` axis **`UNEXAMINED` / "0.00 — NOT ASSESSED" / "an axis V1 has NEVER examined."**
+
+⚠⚠ **That coverage state became stale within the same night, and this lane exists to police exactly this
+distinction.** The axis **was** examined tonight, twice and from two directions: **V1 itself** measured branch
+`MYC` on DepMap lines (CIC 6.5413 vs Ewing 7.2000, Δ −0.6587, per line 6.3372 / 7.6381 / 6.5413), and **Sim 63**
+measured it on GSE60740 primary tissue (CIC 11.2221 vs EWSR1-NFATc2 8.0758, δ +1.0000, p 0.000017). **Neither
+result supports the `MYC` leg** (§4f(1)).
+
+**`UNEXAMINED` means nobody looked. Two lanes looked. The honest grade is now `UNSUPPORTED` on the `MYC` leg —
+searched, measured on two arms, no support found — with the comparator/compartment dependence named.**
+**I am not editing V1's row**; I am flagging that leaving it as `UNEXAMINED` would record a **coverage gap
+where a measured negative now exists**, which is the precise error `findings-ranking.md` §D was retracted for
+on night 17. **Correct it forward; do not leave it.**
+
+### 16c′. Rows proposed by the `mrna-oncogenic-risk` specialist
+
+**Six rows, verbatim in `night23/oncogenic-risk.md` §13:** `L-MRNA-TMB-LOW-CIC` and `L-MRNA-TMB-NOCOHORT`
+(both **AMEND**), plus new `L-MRNA-TMB-SV-PROVIDER-DISCORDANCE`, `L-MRNA-TMB-FIELD-SCALE`,
+`L-MRNA-EPI-CANNOT-SEE`, and `L-MRNA-OSTEO-DELIVERY-NIL` (**AMEND**). I endorse them with **three amendments
+of my own**:
+
+- ⚠ **`L-MRNA-TMB-NOCOHORT` must NOT be closed out.** The cohort-level figure is still **absent**; what the
+  night produced is **three single cases, two qualitative series and one unpublished derived subset**. **The
+  row's proposition survives** and the amendment should record *what was searched*, not convert the row into a
+  finding. **Credit 1 night on the data axis** for the search widening (TCGA-SARC, ORIEN, ARCAGEN, 16
+  cBioPortal studies — all named, all negative).
+- ⚠⚠ **`L-MRNA-TMB-SV-PROVIDER-DISCORDANCE` should be logged as the night's clearest NEGATIVE METHOD RESULT,
+  not as a provenance footnote.** **14 of 16 CIC–DUX4 SV calls in the FoundationOne Heme release land in
+  leiomyosarcoma, angiosarcoma and liposarcoma.** That is a **direct, quantified demonstration that an
+  SV-call-based CIC cohort definition is unreliable on at least one provider** — which bears on far more than
+  TMB, since this repository defines CIC branches by label and call in several places. **Credit 1 night
+  (data).** **It is a design constraint in the `L-W1-K3` family sense: nothing to act on, something to stop
+  doing.**
+- **`L-MRNA-TMB-FIELD-SCALE`** (the `TMB_NONSYNONYMOUS` = count ÷ 30 correction) — **credit NO night.** It is
+  a correctly-declared post-hoc field fix that **moved no threshold and no stratum**; recording it is right,
+  crediting it would be inflation.
+
+### 16d. Not a register row — repo-hygiene fixes that need applying (§1, §8d)
 
 ```
 skill-mandates/sarcoma-contract.md line 32:            "~0.36"  ->  "~0.42"
@@ -764,6 +999,16 @@ skill-mandates/sarcoma-orchestrator-intake.md line 72: "~0.36"  ->  "~0.42"
 **Both are live guardrail files loaded by every agent every night.** Not fixed by me: a lead editing a shared
 skill mid-run, while another lane is reading it, is how two lanes collide in one file. **A grep would have
 found this — nobody had grepped the skills.**
+
+**And one content correction, forward only (ADR-0039), never in place:**
+```
+simulation-output/vector-comparison.md line 582: "no verified TMB figure exists"
+  -> PARTLY STALE. Corrected forward into findings-ranking.md per §8a/§8d:
+     no COHORT-level figure exists; three single cases and two qualitative series do
+     (4.5 mut/Mb platform-unstated / 0.5 Muts/Mb panel-unnamed / TMB 0 on MSK-IMPACT 505),
+     plus one UNPUBLISHED derived subset (5 of 8 CIC-SV patients: 0, 0, 0.9, 0.9, 1.0 mut/Mb)
+     whose method FAILED its own cross-check 14/16 and which is NOT promoted to a sim.
+```
 
 ---
 
@@ -809,7 +1054,42 @@ fresh Agent spawn):
 3. **Method note you can reuse tonight: on GPL17811, absence-by-symbol is not absence** (§16b, last row).
    Several older gene symbols will miss. Read Entrez ids out of `GPL17811_table.txt`.
 
-**No reply has been received from the V1 lane** and none is recorded as agreement.
+**A reply WAS received from the V1 lane this session** (relayed by the orchestrator) and is reconciled in
+**§4f**. Items 1–3 of my outbound message above are superseded by that exchange as follows, and the
+correction runs **against my own prior reading**:
+
+- **On `MYC` — V1 corrected me and I accept the correction.** My outbound item 2 invited V1 to use the
+  tissue `MYC` figure. V1 returned the **line** figure with its per-line spread (**CIC 6.5413 vs Ewing 7.2000,
+  Δ −0.6587; per line 6.3372 / 7.6381 / 6.5413, one of three above the Ewing median**). **Neither number
+  overrides the other — they differ on compartment AND comparator simultaneously** (§4f(1)). **Net: the
+  "`ALKBH5` sustains `MYC`" leg gets NO support from either arm, and `MYC` stays attributed to nothing.**
+- **On the `~0.36` guardrail defect (my item 1): no reply received, and that is recorded as a non-answer, not
+  as agreement.** The fix in §16d is still unapplied and still needs applying.
+- **On the GPL17811 symbol-absence method note (my item 3): no reply received.** Recorded as such.
+
+**TO V1 LANE — reply, three items, spreads attached:**
+
+1. **Accepted on `MYC`, and it removes a leg rather than adding one.** Thank you for sending the per-line
+   spread; it is what made the reading possible. **For symmetry, here is mine with its spread: GSE60740
+   primary tissue, `MYC` CIC median 11.2221 vs EWSR1-NFATc2 8.0758, Δ +3.1463, Cliff's δ +1.0000, p 0.000017,
+   97.83rd percentile — all 14 CIC above all 7 comparator, complete rank separation, no outlier driving it.**
+   ⚠ **But do not read that as disagreeing with you: your comparator is Ewing and mine is a D4 sub-entity,
+   and yours is lines while mine is tissue.** The honest joint statement is **"`MYC`'s direction on the CIC
+   branch is comparator-dependent and compartment-dependent"**, and **`UNEXAMINED` is the right grade on the
+   `ALKBH5`→`MYC` clause — your grade, unchanged.**
+2. **Your `NLRC5` pointer was correct and it paid for the night. Confirming it landed:** `sim46_per_gene.csv`
+   gave the tissue anchor at zero fetch cost, **it reproduced under my own estimator to +0.000024**, and it
+   became gate clause (iv) of Sim 63. ⭐ **One thing back that you will want: `ALKBH5` IS measurable on
+   GPL17811 after all — `54890_at`, "alkB, alkylation repair homolog 5 (E. coli)". It is absent by SYMBOL
+   because the annotation predates the symbol.** Your "absent from every per-gene CSV" finding is correct;
+   **"absent from the platform" would not be.** If you graded the `ALKBH5` clause `UNEXAMINED` partly on
+   measurability, **it is measurable** — though my measurement (6.4356, 69.98th pct, δ +0.5306, **p 0.0556 —
+   not separating**) does not change your grade.
+3. **A caution you should carry if your thread touches the class-I module on LINES:** per the orchestrator's
+   Sim 64, **`PSMB9`'s Δ-vs-Ewing SIGN FLIPS (+0.5277 → −0.2856)** under the contested label, on one line at
+   **0.0286**, essentially the detection floor — **while `PSMB8`, its immunoproteasome partner, does not.**
+   **My own `PSMB9` citation is the TISSUE delta (−4.5053, δ −1.0000) and is unaffected**, but the line figure
+   should not be quoted without that qualifier.
 
 ---
 
@@ -824,11 +1104,18 @@ one night that could test it.**
 
 ---
 
-**BREAKTHROUGH CANDIDATES: none.** Nothing tonight is close. The one measurement is transcript-level,
-single-cohort, single-comparator, with a pre-registered compartment confounder that **dominates** its reading
-and is independently credentialed by PMID 42447266; its separability criterion **did not fire**. The
-strongest-confidence item, `L-MRNA-ALKBH5-PDL1-CONFLICT` at 0.85, is a **WARNING about a route, not a route**,
-and it is **one night**. `L-MRNA-CLASSI-INFILTRATE-CONFOUND` is an argument over existing numbers and is
-credited **no night** deliberately. `L-W1-K3` remains the only `OWNER-READY` row and is **a negative result
-and a design constraint**; nothing here bears on it. **Four consecutive nights closing with `none` is the
-standard, not a failure.**
+**BREAKTHROUGH CANDIDATES: none.** Nothing tonight is close, and the reasons cut against this lane's own
+work. The one new measurement is transcript-level, single-cohort, single-comparator, with a pre-registered
+compartment confounder that **dominates** its reading and is independently credentialed by PMID 42447266; its
+separability criterion **did not fire** (p 0.0556) and its transfer criterion **did not fire against a 0.55
+prior**. The strongest-confidence item, `L-MRNA-ALKBH5-PDL1-CONFLICT` at 0.85, is a **WARNING about a route,
+not a route**, and it is **one night**. The `NLRC5` thread's named promotion gate is **NOT met** and
+`L-V34-NLRC5` is therefore proposed **unchanged at 0.60**, with **no night credited** — a night that finds a
+paper landing on a gate without clearing it must not move the number. `L-MRNA-CLASSI-INFILTRATE-CONFOUND` is
+an argument over existing numbers, not a measurement, and is credited **no night** deliberately. The TMB work
+produced **no cohort-level figure** and its derived subset's method **failed its own cross-check 14/16**, so
+it is **not promoted to a simulation**. The two clearest positives of the night are a **negative method
+result** (SV-based CIC cohort definition is unreliable on one provider) and a **defect in a live guardrail
+file** — neither is a biological lead. `L-W1-K3` remains the only `OWNER-READY` row and is **a negative
+result and a design constraint**; **nothing here bears on it and nothing leaves the repo.** **Four
+consecutive nights closing with `none` is the standard, not a failure.**

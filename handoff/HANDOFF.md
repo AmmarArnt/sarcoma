@@ -453,12 +453,106 @@ that is the VoI layer.
   metastatic 50%-of-1,043-specimens figure being IHC. Quoting the transcript as though it closed the
   functional question is the error.**
 
-**Ranking and register updated in the same change** (ADR-0009): `findings-ranking.md` §W rows **Y-1 … Y-7**,
+**Ranking and register updated in the same change** (ADR-0009): `findings-ranking.md` §Y rows **Y-1 … Y-7**,
 and register rows **`L-V4-TE441T-SENSITIVITY`**, **`L-V4-NLRC5-LINE-LABELCARRIED`** and
 **`L-ORCH-SCAN-FRAMING-DEFECT`** — ⚠ **all three proposed as crediting NO night toward promotion, because
 provenance about our own numbers is not a finding about the disease.** ⚠ **And `L-V4-TE441T-SENSITIVITY` is
 NOT a second night for `L-V3-TE441T-SENSITIVITY`: different panels, different genes, and the two passes
 DISAGREE on half of `K-64-C1` / `K-58-C1`.**
+
+### 3. LANE 1 — V1 Rate-Limiting (MANDATORY, at the three-night bound). Sim 62, on `claude-opus-5`
+
+**Summary: `simulation-output/v1-rate-limiting/v1-night23-summary.md`. Sim:
+`sims/62-te441t-sensitivity-v1-figures/`.** Model check clean — `claude-opus-5` only, no discrepancy
+between what was named at spawn and what ran. **Nothing written under `.claude/`. The lane edited NO
+register**; its rows were proposed ready-to-paste in §11 and **applied by the orchestrator** (see
+`findings-ranking.md` "Night 23 / V1 lane rows" and the matching `leads-register.md` section). It used Sim
+number **62** as reserved and touched **none** of 63 / 64 / 65.
+
+**⭐⭐ The night's real result — `K-62-R1` FIRES, the first published kill-criterion structure this pass
+has hit.** V1's headline claim (`L-V1-CDK-BRANCH-RESISTANCE`, via Sim 41's `K-41-B1/B2/B3`) rests on
+**three per-LINE resistance ROUTES**, never on a median — so Sim 58's median leave-one-out design could not
+see it. Route **`R_rb1_loss` is carried ENTIRELY by `TE441T`**: 1 route lost vs **0 and 0** for the other
+two lines; the branch route inventory drops **3 → 2**. ⚠ **It does NOT kill the lead** — without the line
+the remaining set {`E_cyclinE_bypass`, `6_cdk6_absent`} fires in 1/24 and 5/24 Ewing lines, both still
+branch-informative, so **`K-41-B1` still does not fire.** `K-62-M1` does **not** fire (0 of 37 on the
+pre-registered reading; 2 — `AURKA`, `MYC` — on an existence reading the lane named as overstating and did
+not score). `K-62-R2` does not fire but is **FLOOR-LIMITED**. The adequacy gate passed **222/222** with both
+sha256 recomputed from the bytes. ⚠ **No night is proposed for the reproduction** — reproducing one's own
+arithmetic is hygiene, the standard Sim 58 set.
+
+**⚠⚠ The portable finding, and it is the most transferable thing either lane produced tonight: a
+median-only pass would have certified `RB1` CLEAN.** The `RB1` median moves only **−0.0552** (`A` =
+−0.5521 — *calmer* than either other line's) while the route it carries is **wholly contested-line-
+dependent**. So **ADR-0040's "use the bar that answers the question asked" extends to the ESTIMATOR, not
+only to the threshold.** Carried as `L-V1-METHOD-ESTIMATOR-BLINDSPOT`, and **relayed to V3**, whose Sim 58
+was medians-only — ⚠ **which does NOT invalidate Sim 58**: Sim 58 answered the question V3's figures posed,
+and V1's figures posed a different one. Sim 58's mechanism otherwise **replicates** (`TE441T` extreme in
+**89.2%**, median \|LOO\| **0.1363** vs 0.2900 / 0.2473). Two figures get *stronger* without the contested
+line (`CCND2` separation 0.204 → 2.44 log2; `CCNE1`'s complete separation is `TE441T`-**independent**), and
+`K-62-S1` turns the published CIC `SLFN11` median into a **reporting requirement** — 0.2750 *is*
+`TE441T`'s own value, 0.4658 without it — **retracting nothing.** ⚠ An **ADR-0040 defect in Sim 41's own
+design** (`R_rb1_loss` is a compound OR) is **recorded, evaluated both ways, and NOT retrofitted**.
+⚠ The lane **does not** write that `TE441T` is or is not a CIC-DUX4 line; label-error confidence **0.35,
+unmoved**, and the line is **not dropped** — it is the branch's entire second patient.
+
+**⚠⚠ The phenotype lens (§4 of tonight's brief) produced the lane's most uncomfortable result, and it runs
+against the lane's own earlier work: V1's dietary track has ZERO `UNTOUCHED` compounds — 0 of 14.** Four
+are `UNEXAMINED`; the other **ten have direct oxazaphosphorine or nitrogen-mustard experiments that no
+earlier V1 night had retrieved.** V1's earlier `UNTOUCHED*` labels (EGCG, selenium, omega-3, berberine)
+were **search-coverage states, not examinations** — ⭐ **the same defect V3 found in itself on night 22,
+reached independently in another vector, which makes it a cross-vector pattern and not a second night for
+either lane.** ⚠⚠ **Ten states moved from "nobody looked" to "somebody looked", NOT from "unknown" to
+"safe."** Two new hazards: **zinc** (0.40 mechanism / **≤0.10 at dietary exposure**, `L-V1-ZINC-ALKYLATOR-
+BLUNT`) and **sulforaphane upgraded to BLUNT on direct in-cell data** (mechlorethamine IC50 **3.4–13×**,
+Nrf2-dependent, PMID 26454883) — ⚠ **non-sarcoma, ~10–1000× food-achievable, synergy-publication-biased,
+and sulforaphane's concentration is UNREAD because the abstract carries none.** ⚠⚠ **Sulforaphane is
+carried by V3 and V4 as well; the hazard must travel with it into both.** `L-V1-CURCUMIN-ALKYLATOR-BLUNT`
+gets a **caveat and no re-grade** — four opposite-direction or null papers exist against its "no
+replication in either direction" clause.
+
+**`L-V1-POLYPHENOL-EXPOSURE-DROP` — the lane addressed the night's named example directly, and the row
+survived its own falsifier's second leg.** 3 of 5 backbone agents are documented OATP1A2/2B1 substrates
+(all in vitro; **no human transporter experiment for any of them**). ⚠⚠ **The transfer SPLITS by route:
+≤0.05 for the IV backbone, ~0.30 (0.15–0.45) for ORAL ETOPOSIDE** on one human datum (**PMID 12389073**,
+grapefruit juice, AUC **−26.2%**, **n = 6**, CYP3A/P-gp co-modulation not excluded) — against **0.90** that
+the class is real. ⭐⭐ **And the phenotype-relevant line: IFOSFAMIDE has the WEAKEST OATP link of the five
+— the agent behind the complete radiographic response is the one LEAST exposed to this mechanism.** ⚠ V1's
+standing bound *"no human study of any V1 compound with any backbone agent"* is **FALSE AS WORDED and was
+NARROWED, not retired.** ⚠ **Both legs of the original falsifier have now failed, so the row needs a NEW
+one** (proposed: a human PK study of any V1 compound with oral etoposide showing AUC GMR ≥ 0.85).
+
+**The CDK4/6 + PI3K item is now primary-sourced and reported on its hazard.** Primary is **PMID 42314514**
+(Gloege et al.); its own abstract says ribociclib alone gives **"G0/G1 arrest with minimal effect on
+viability"** — *that is* the substrate-loss mechanism, stated by the authors about their own data. ⚠⚠
+**Three framings in circulation — "non-genotoxic", "maintenance or bridge", "cancer stem cell" — are the
+COMMENTATOR's (PMID 43262804) and are absent from the primary's full text.** **0.30 BLUNT unchanged from
+night 22 — better sourced, not moved**, and therefore **no independent night.** ⚠ **The alkylator
+interaction is `UNEXAMINED`, not `UNTOUCHED`: no alkylator and no etoposide appears in any of the 180
+combinations.**
+
+**Perishable and `[VERIFY]` work:** copanlisib's FDA withdrawal is **2024-03-18** (89 FR 19327, NDA
+209936), **two years old — not recent**, and **EMA authorisation never existed** (application withdrawn
+2021-12-20). The **tazemetostat EMA `[VERIFY]` is CLOSED** at centralised-dataset level (0 of 2,778), three
+residuals still open. ⚠ **The gnomAD pin is NOT closed** — the API is GRCh38, unversioned, matches neither
+v4.0 nor v4.1, **and the "FUS most constrained" ordering REVERSES in GRCh37.**
+
+**Housekeeping:** grounding **exit 0, 57 rows, recorded WEAK** (the nested-span defect reproduced on the
+same two identifiers; all three specialists used comma/prose input and none hit it). ⭐ The lane
+independently found a further mitigation — **appending a period per entity gives 0 nested spans** —
+**proposed, not adopted.** `research_models.py` **not used for a FIFTH consecutive night, stated rather
+than skipped silently.** **`IB120` not attempted**; the wording stays *"not in these three resources."*
+The `RB1` ownership note was acknowledged mid-run without re-planning, and the lane gave the cheap bounding
+statement asked for. A red-team pass is recorded in its §10.1, **including the admission that it did not
+search disconfirmation as hard as it searched the result.**
+
+**⚠ V1's closing line: `BREAKTHROUGH CANDIDATES: none`** — and it weighed three rows to get there.
+`L-V1-POLYPHENOL-EXPOSURE-DROP` now has **three nights with genuinely differing independence axes** and
+**V1 still declines it**, for two reasons that cut against its own lane: the 0.90 half is **established
+human pharmacology this project did not discover**, and the half that *is* ours stands at **≤0.05** for the
+IV agents and rests on **six patients** for the one oral agent. ⚠⚠ **V1 states plainly that the promotion
+question is live tonight and belongs to the orchestrator and the owner, not to the lane.** See §8 for what
+the orchestrator did with it.
 
 ---
 

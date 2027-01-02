@@ -69,7 +69,7 @@ Many compounds appear in multiple vectors (Quercetin in V1+V2; sulforaphane in V
 Apply these criteria, in this order:
 
 a) **Evidence tier** (highest first).
-b) **Mechanistic alignment with this tumour's biology** — not generic cancer biology. The driver is unresolved, so weight Directness across the driver posterior (`CASE-BASELINE.md` §5a): CIC-DUX4-direct evidence counts at roughly the D1+D2 share (~0.36), Ewing/round-cell-family evidence is up-weighted, and fusion-agnostic mechanisms keep full weight. A compound with strong evidence in colon cancer and a weak transfer ranks lower than one with weaker evidence but more direct mechanistic alignment.
+b) **Mechanistic alignment with this tumour's biology** — not generic cancer biology. The driver is unresolved, so weight Directness across the driver posterior (`CASE-BASELINE.md` §5a): CIC-DUX4-direct evidence counts at roughly the D1+D2 share (**~0.42** — 0.311 + 0.105 = 0.416, Sim 13; ⚠ **this cell read `~0.36`, Sim 10's superseded sum, until it was corrected on night 23, 2027-01-02**), Ewing/round-cell-family evidence is up-weighted, and fusion-agnostic mechanisms keep full weight. A compound with strong evidence in colon cancer and a weak transfer ranks lower than one with weaker evidence but more direct mechanistic alignment.
 c) **Cross-vector synergy** — among entries at the same tier, compounds active across multiple vectors rank higher.
 d) **Safety / feasibility** — dietary > supplement > clinical, within the same tier and alignment band.
 
