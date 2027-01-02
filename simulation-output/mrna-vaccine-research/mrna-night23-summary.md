@@ -20,6 +20,13 @@ the route is **not closed** but the night's decision-relevant output is a **warn
 paper found while checking the first prescribes the **opposite** intervention on the same gene, and the
 strongest numbers in the run are a **compartment confounder** rather than a finding.
 
+**What this output deliberately EXCLUDES:** anything about any individual's vaccination or regimen (out of
+scope by construction); any new BNT162b2 immune-signalling, genomic-stability or pharmacovigilance search —
+nights 19 and 21 covered those and **nothing from them is restated here as current**; the trial/registry sweep
+(done upstream tonight, a verified nil, **not re-run**); and the mandated citation audit of this lane's Era-A
+artifact `mrna-vaccine-summary-v2.md`, which is **outstanding for a fifth night** and is recorded as an unmet
+deliverable in §15, not waived.
+
 **Confidence: medium-low.** The one genuinely new measurement is transcript-level, single-cohort,
 single-comparator, and its own pre-registered confounder dominates its reading; what is *high*-confidence
 tonight is a documented conflict in the literature and a defect found in a live guardrail file.
@@ -100,10 +107,32 @@ is a REVERSIBLE one — it does not require a mutation.**
 
 ### 3a. Why it mattered enough to test: it speaks to this repository's longest-running class-I node
 
-`L-V34-NLRC5` sits at **0.78** across **four datasets that agree on the observation** that `NLRC5` is the
-suppressed node of the class-I module — and the register's own caution is that **none of the four is causal**
-and that **"all perturbation evidence remains non-sarcoma (P4)."** PMID 43265454 is a **perturbation in a
-sarcoma**. On the Directness ladder that is **P4 → P2**. That is the entire reason it was worth a night.
+⚠ **A correction to my own first draft of this section, made by checking the register instead of carrying a
+figure — and it sharpens the point rather than weakening it.** I had written *"0.78 across four datasets"*
+from the **night-8** row. **That is superseded.** The **latest** `L-V34-NLRC5` entry is **night 17**, at
+**0.60, not 0.78**, with the proposition itself narrowed to *"`NLRC5` is low in this family — **not lowest** —
+and whether it **LEADS** the module on driver removal is now **CONTESTED**"*; and the register's
+"what would move this" table records **five datasets and two assays agreeing on the observation, none
+causal**. **The correct figures are 0.60 and five datasets.** Recorded here because restating a superseded
+reading is the failure mode this repository loses most points to.
+
+⭐⭐ **And the reason this paper was worth a night is more specific than "it is a sarcoma": the register names
+tonight's exact question as this row's ONLY promotion gate.** Night 17's kill/promotion criterion reads
+verbatim: ***"An eleventh night with no `NLRC5` perturbation in a sarcoma model — still the only move that
+would promote it."*** The "what would move this" table says the same: ***"A `NLRC5` perturbation in a
+**sarcoma** model."***
+
+⚠⚠ **So the decisive question of the night is the one I am refusing to answer, and it is refused on purpose:
+an `ALKBH5` depletion is NOT an `NLRC5` perturbation.** PMID 43265454 depletes `ALKBH5` and *states* a
+mechanism running through `NLRC5` destabilization. **Read strictly, the register's promotion gate is NOT met
+by this paper as the abstract reads.** Whether the authors also perturbed `NLRC5` directly is **`[VERIFY]`**
+and needs the full text (`pmc: null`). **That single unresolved fact is worth more to this repository than
+anything else in tonight's file** — if `NLRC5` *was* perturbed, a ten-night-old gate opens on a P2 sarcoma
+model; if it was not, the gate stays shut and the row stays at 0.60.
+
+**What the paper does move, without reaching the gate:** the *upstream* leg. Prior perturbation evidence on
+this axis was **non-sarcoma (P4)**; this is a perturbation **in a sarcoma**, so the Directness rung on the
+perturbation leg moves **P4 → P2 — but not to P1 and not to P0**, because osteosarcoma is not round-cell.
 
 ⚠⚠ **Four bounds travel with it and are not softened anywhere below.**
 1. **Osteosarcoma is NOT this subtype.** It is **not round-cell**: P2 (sarcoma), **not P1, not P0**. This
@@ -198,6 +227,20 @@ Context panel (**no criterion attaches to any row**): `MYC` δ **+1.0000** / Δ 
 `YTHDF1` +0.7347 · `YTHDF2` +0.5102 · `YTHDF3` −0.3265 · `METTL14` −0.6531 · `FTO` −0.5714 ·
 **`NLRC5` 3.6728, δ −0.8776, BELOW the expressed bar** · **`CCL5` 3.0614, δ −0.9796, BELOW the expressed
 bar** · `ETV4` δ +1.0000 (declared context).
+
+### 4d′. ⚠ `NLRC5` against the operative bar, to six decimal places, because the margin is the point
+
+**Expressed bar 3.6732 (3.673157). `NLRC5` CIC median 3.6728 (3.672800). Margin −0.000357 — `NLRC5` falls
+BELOW the operative bar, by roughly three ten-thousandths of a log2 unit, and sits at exactly the 50.00th
+percentile of the pooled distribution.**
+
+**So on the bar that answers the question asked, `NLRC5` is MARGINAL on the CIC-DUX4 branch — neither clearly
+expressed nor clearly absent** — and every statement about it tonight is made against that reading and not
+against the background floor (2.1647), which it clears by 1.5182. ⚠ **A margin of 0.000357 is far smaller
+than any plausible array measurement error, so the "below the bar" call is nominal and must not be leaned on
+in either direction; the defensible statement is "at the median of the array", which is what the percentile
+rank says without any bar at all.** `CCL5` by contrast is **−0.6118 below the bar** (44.48th pct) and
+`ALKBH5` **+2.7624 above** it (69.98th pct) — those two margins are real.
 
 **`NLRC5`, `CCL5` and `CD274` are all substantially immune-cell-expressed and all interferon-inducible.**
 Sim 46 measured `CD274` in these same 14 tumours: **median 2.2966, δ −1.0000, p 1.72e-05 — 0.1420 above the
@@ -310,13 +353,232 @@ reported as a HAZARD however good its own mechanism looks. This one is reported 
 
 ---
 
-## 7. Inflammatory Context — relevance to V2
+## 7. Inflammatory Context, the CYP legs, and platform immunity — relevance to V2 and V4
 
-*Filled from the `mrna-immune-effects` specialist — see §9.*
+From the **`mrna-immune-effects`** specialist (`simulation-output/mrna-vaccine-research/night23/immune-effects.md`,
+`model: sonnet`). Reconciled, not concatenated; where I have cut or qualified its reading I say so.
+
+### 7a. ⭐ The CYP legs — the *a priori* expectation converted into an examination, and kept as TWO calls
+
+**Night 22's provenance error is not inherited.** The handed `UNTOUCHED` **0.80** had the wrong provenance —
+the only 0.80 in the registers is **`L-MRNA-ALKYLATOR-UNTOUCHED`, which is about vaccine inflammation, a
+different subject.** The two legs are reported separately and are **not merged into one call**.
+
+| Leg | Call | Number | Why |
+|---|---|---|---|
+| **CYP3A4** | **`UNTOUCHED`** at class level | **~0.70** | see below |
+| **CYP2B6** — the **principal cyclophosphamide activator** | **`UNEXAMINED`** | ⚠ **NO NUMBER, deliberately** | the sign is **indeterminate**, and inventing a number would be the night-22 error in a new costume |
+
+⚠⚠ **The 0.70 is NOT independent of V2's night-22 0.70.** Both rest on the same two sources (PMIDs
+**22245954** and **11503007**). **It is a concurrence, not a replication, and it must not be logged as a
+second night** — the specialist flagged this itself and it is the single most important qualification in this
+section.
+
+**CYP3A4 leg, with species and route kept on every number:** acute inflammation lowers CYP3A in **humans** by
+~23–61% in **metabolic-ratio** terms — hip surgery **−61%** (PMID 33341941), COVID-19 **−22.8%**
+(PMID 34473836). But **the active metabolite is buffered against moderate modulators**: aprepitant left
+**4-OH-cyclophosphamide unchanged** (ratio 0.98), and rifampin left **4-hydroxy-ifosfamide unchanged** despite
+**doubling** ifosfamide clearance. ⚠ **One exception is kept rather than smoothed: ketoconazole, a *strong*
+CYP3A4 inhibitor, DID reduce 4-hydroxy-ifosfamide exposure** (PMID 11503007). **Nothing on this leg supports
+`PROTECT`.** And the interferon arm points the *other* way — exogenous interferon has minimal CYP3A4 effect,
+and one **in-vitro** interferon-α2b experiment **raised** CYP3A4 (to 223%), so **only the IL-6 arm points
+down.**
+
+**CYP2B6 leg — why no number was assigned.** Hepatocyte data say CYP2B6 goes **down** under IL-6 and
+interferon. **Two human datasets say it goes UP** (metabolic ratio **+120%** and **+101%**). The specialist
+**read both full texts**, and the authors themselves attribute the rise to **stress-induced
+glucocorticoid-receptor activation, not to cytokines**. ⚠ **Those two datasets are ONE laboratory, ONE probe
+cocktail, n = 30 and n = 28, in surgery and COVID-19 — not vaccination.** That is a **non-independence finding
+about the evidence base**, not a result about CYP2B6. **If CYP2B6 were suppressed, that is an
+exposure-LOWERING direction for cyclophosphamide activation — a HAZARD direction for efficacy, not a safety
+reassurance** (`sarcoma-chemo-interactions` §9, now live). **The literature does not support a quantified
+effect at vaccine scale.**
+
+### 7b. ⚠ Three carried-text corrections — every one is "correct identifier, context stripped"
+
+This is **the live defect class**, it is introduced **at reconciliation**, **a grep cannot see it**, and all
+three were found by **reading full text**. **RECORDED, not fixed in place.**
+
+1. **`L-MRNA-ALKYLATOR-UNTOUCHED`'s** *"2B6 runs the other way, so a suppression story is `UNSUPPORTED`"*
+   **overstates.** Proposed replacement: ***"sign-indeterminate at a cytokine-dominated stimulus."***
+2. **The night-17 "pulse ~24 h to 1 month" MERGES TWO CLUSTERS.** The **24 h** applies to the
+   IL-15/IFN-γ/IL-6 cluster; the **1 month** to the **chemokine** cluster. ⚠ **And the word "small" is not in
+   that abstract** (PMID 38090597).
+3. **"BNT162b2's anti-PEG boost is SMALL" holds for the MEAN and drops the SPREAD** — mean **1.78× IgG**,
+   **2.64× IgM**, **ranges 0.68–16.6 and 0.76–12.84**. ⭐ *Exactly the aggregate-without-spread defect the
+   orchestrator recorded against itself on night 22, caught here on a carried row.* PMID **42514893** (2026)
+   also reports **raised levels and altered avidity** after Comirnaty.
+
+### 7c. The vaccine-specific human evidence: a claim about the SEARCH, never about the world
+
+**No vaccine × CYP-probe study was found.** Searched: **29 PubMed queries + 3 Europe PMC full-text queries**.
+**Named as unsearched:** Embase, Web of Science, Scopus, the UW Drug Interaction Database, FDA/EMA review
+documents, pharmacovigilance databases, and preprint servers directly. ⚠ **A methodological self-catch worth
+propagating: `--require-abstract` HIDES abstract-less 1980s records**, which is where older PK work lives.
+
+⚠ **One disconfirming datum, reported because it cuts against this lane's own prior.** **PMID 35322409**:
+**clozapine levels ROSE after COVID-19 vaccination** (n = 139, effect size 0.28, clinically relevant rises in
+**22–29%**). **Uncontrolled, and the platform mix is `[VERIFY]`** (not open access). It is **not** a CYP2B6
+result and is **not** about any individual — it is a class-level signal that *"the vaccine pulse is
+pharmacokinetically inert"* is **not** a safe default. **Recorded as a disconfirmation, not as a finding.**
+
+⚠ **Amplitude gap, and it is the binding one:** the specialist **could not extract the vaccine's absolute
+IL-6 or CRP amplitude**, so **no vaccine-scale effect can be sized at all.** Every percentage above is from a
+**surgical or infectious** stimulus, which is not the same amplitude. **A derived duration bound is offered
+and correctly labelled as the specialist's own arithmetic, confidence 0.50:** CYP3A4 turnover t½ ≈ 29 h
+(PMID 26076693) caps a 24-h *complete* shut-off at ~**44%** depletion. **I am carrying that as arithmetic,
+not as evidence.**
+
+### 7d. Anti-PEG / anti-LNP platform immunity — mostly a recorded replication, two new items
+
+A **feasibility constraint on a V4 route** (a future mRNA neoantigen vaccine for this tumour) and
+**fusion-agnostic**, so it keeps **full weight** under `CASE-BASELINE.md` §5a.
+
+- **New human datum — PMID 38813140:** in **278** haematological/autoimmune patients given BNT162b2,
+  **baseline anti-PEG titres did not correlate with the antibody response.** ⚠ **Humoral endpoint only, one
+  low-boost product, confounded.** **The T-cell endpoint — the one that actually matters for a neoantigen
+  vaccine — stays `UNEXAMINED`.**
+- **New mouse discordance, reported as a discordance rather than resolved:** with **intramuscular** Comirnaty,
+  plasma spike was **31–47× lower** in anti-PEG-primed mice (**PMID 39665081**), against a **"minor effect" at
+  the injection site** (**PMID 40339658**). **40339658 is the main basis of the carried 0.10 in
+  `L-MRNA-ANTIPEG-LATERMRNA-UNMEASURED`.** Net on that 0.10: **unchanged — the two offset.** ⚠ **Mouse, IM
+  route, spike readout — species and route are on the number and stay on it.**
+- **Carried unchanged:** the mRNA-1273-vs-BNT162b2 product split. The product-composition sources night 21
+  named as unsearched **remain unsearched.**
+- **Alkylator call: `UNTOUCHED`, and for once this one is safe to say — no backbone agent is PEGylated.**
+  That is a route-level absence, not an *a priori* expectation.
 
 ## 8. Genomic Stability · Oncogenesis Signal in Surveillance Data · TMB
 
 *Filled from the `mrna-oncogenic-risk` specialist — see §10.*
+
+---
+
+## 9. Relevance to V2 (Compiler Protection) — stated explicitly either way
+
+1. **The CYP2B6 leg is the one V2 must carry forward, and it carries forward as `UNEXAMINED` WITH NO
+   NUMBER.** V2's night-22 re-derivation was correct to refuse a number and tonight's examination confirms
+   **why**: the sign is indeterminate, the two human datasets pointing "up" are **one lab, one probe cocktail,
+   n = 30 and 28**, and their own authors attribute the rise to glucocorticoid-receptor activation rather than
+   cytokines. **V2 should log the non-independence of those two datasets, not the direction.**
+2. ⚠ **The CYP3A4 `UNTOUCHED` ~0.70 is a CONCURRENCE with V2's number, not a replication** — same two PMIDs.
+   **Do not log it as a second night.**
+3. **`UNSUPPORTED`, with the search named, on any new BNT162b2 genomic-stability finding** — no new search was
+   run tonight in that area and nothing from nights 19/21 is restated as current.
+4. **New for V2's microenvironment logic:** the §4d compartment confounder. If the 14 CIC-DUX4 biopsies are
+   **infiltrate-low / interferon-tone-low**, then V2's inflammatory-microenvironment reasoning on this branch
+   is operating on a **cold** substrate, and every IFN-inducible gene this repository calls "suppressed" in
+   that cohort has a second explanation. **Cheap test named in §4e.**
+
+## 10. Relevance to V4 (Immune Watchdog) — stated explicitly either way
+
+1. ⚠⚠ **The headline deliverable is a WARNING, not a candidate.** §5's opposite-direction conflict means **any
+   `ALKBH5`-directed MHC-I route is a TRADE-OFF with a named mechanism for the downside**: depleting `ALKBH5`
+   is mechanistically what mut-p53 does in PMID 42533115, and it **raises PD-L1 via `YTHDF3`** — and `YTHDF3`
+   is **expressed on this branch** (79.59th pct). This is the **second independent line of support for the
+   WARNING half of the V3 → V4 bridge**, after night 21's Sim 55 (`CD274` over `HLA-B`). **V4 should treat it
+   as strengthening a caution, not as opening a route.**
+2. **`CD274` is at BACKGROUND on this branch** (2.2966, δ −1.0000, 0.1420 above the floor, far below the
+   expressed bar; Sim 46). **Both readings are owed: little PD-L1 to lose at baseline, and the apparatus to
+   manufacture it intact.** Also relevant to `L-V4-NK-THRESHOLD` — PMID 43265454 independently reports **NK
+   cells as the dominant cytotoxic effectors** after MHC-I **restoration**, which is the *opposite* of the
+   missing-self framing and **directionally consistent with the threshold-gated reading**, in a different
+   tumour. Not a second night for that row — **different disease, no titration.**
+3. **`NLRC5`'s perturbation leg moves P4 → P2** (osteosarcoma is a sarcoma), **but not to P1 and not to P0**,
+   and **whether `NLRC5` itself was perturbed is `[VERIFY]`** pending full text. ⚠⚠ **V4 should read §3a
+   before acting on this: `L-V34-NLRC5`'s named promotion gate is "a `NLRC5` perturbation in a sarcoma
+   model", an `ALKBH5` depletion is NOT that, so the gate is NOT met and the row stays at 0.60.** Also note
+   the row's current value is **0.60**, not the **0.78** that a reader picking up the night-8 entry would
+   find.
+4. **CLIN-10 (mutanome vaccine) dependency `C-1`:** see §10's TMB result from the oncogenic-risk specialist.
+5. **Anti-PEG feasibility constraint: the T-cell endpoint stays `UNEXAMINED`** (§7d) — the humoral
+   non-correlation in 278 patients does not cover it.
+
+## 11. Forward Hypotheses
+
+**`[Forward Hypothesis]` FH-23.1 — The CIC branch's class-I deficit is an INFILTRATE artefact in bulk tissue,
+and the tumour-intrinsic component is smaller than this repository's bulk arms imply.**
+*Tier: `Theoretical`. Confidence: 0.35 that the infiltrate component is material enough to change how
+`L-D1-MHCI`'s tissue arm is read.*
+**Mechanistic basis:** `NLRC5`, `CCL5`, `CD274`, `TAP1`, `PSMB9`, `HLA-A/B/C` and `B2M` are **all**
+IFN-γ-inducible and **all** substantially immune-cell-expressed. All are low in the same 14 GSE60740
+biopsies. One low-infiltrate/low-IFN-tone explanation generates the whole pattern.
+**Design:** run an established deconvolution method and an IFN-γ signature score on the 14 CIC vs 7 comparator
+biopsies — **declaring the method, the signature gene set and its provider before the run** (ADR-0030/0032).
+Partial-correlate each class-I gene against the inferred immune fraction.
+**Falsifier, with magnitude and confounder:** *fires* — i.e. this hypothesis is wrong and the tumour-intrinsic
+reading is safe — if the CIC-vs-comparator `NLRC5` Cliff's δ stays **≤ −0.50** after conditioning on the
+inferred immune fraction. **Confounder it must survive:** deconvolution references are built on blood and
+solid-tumour mixtures, not sarcoma, so the inferred fraction is itself model-dependent; a non-firing falsifier
+therefore reads ***"the infiltrate explanation is not excluded"***, never *"class-I suppression is an
+artefact."* **No new data required — this is the cheapest high-value test in the file.**
+
+**`[Forward Hypothesis]` FH-23.2 — An `ALKBH5`-depletion strategy raises PD-L1 at the same time as MHC-I, and
+the two effects are separable in time.**
+*Tier: `Mechanistic`. Confidence: 0.45 that both move in the same direction on depletion.*
+**Mechanistic basis:** PMID 43265454 (depletion → MHC-I up, via `NLRC5` stabilization) and PMID 42533115
+(`ALKBH5` loss → PD-L1 up, via m6A-`YTHDF3`) are **both** `Preclinical-Animal` and **both** about immune
+evasion, and they are **mechanistically compatible while being therapeutically opposite**: one gene, two
+m6A-dependent substrates, two arms. `YTHDF3` is expressed on this branch; `CD274` is at background.
+**Design:** in any round-cell sarcoma model, knock down `ALKBH5` and measure **surface** MHC-I and **surface**
+PD-L1 by flow cytometry on the **same cells at the same timepoints**, across at least four timepoints — not a
+single endpoint, because the claim is about *separability in time*.
+**Falsifier, with magnitude and confounder:** *fires* — the trade-off worry is wrong — if **surface MHC-I
+rises ≥ 2-fold while surface PD-L1 stays within 1.25-fold of control at every timepoint.** **Confounder it
+must survive:** PD-L1 is strongly IFN-γ-inducible, so any co-culture or in-vivo readout confounds
+cell-intrinsic PD-L1 with IFN-γ from recruited effectors; the experiment must be run **tumour-cell-autonomous
+first**. A non-firing falsifier reads ***"the trade-off is not excluded"***, never *"`ALKBH5` depletion is
+safe."*
+
+**`[Forward Hypothesis]` FH-23.3 — `ALKBH5` inhibition blunts the alkylator response through PARALOGUE
+off-target, not through its own mechanism.**
+*Tier: `Theoretical`. Confidence: 0.20 that a selectivity problem material to oxazaphosphorine response
+exists. This is the HAZARD hypothesis and it is deliberately the one this lane would most like to be wrong
+about.*
+**Mechanistic basis:** `ALKBH2` and `ALKBH3` are DNA alkylation-damage reversal enzymes in the **same
+structural family** as `ALKBH5` (2-oxoglutarate/Fe(II) dioxygenases, shared catalytic fold).
+Cyclophosphamide and ifosfamide are alkylating agents, and **a complete radiographic response to four cycles
+of ifosfamide is this phenotype's best-evidenced functional property.** A small molecule selected against
+`ALKBH5`'s catalytic pocket is a candidate `ALKBH2`/`ALKBH3` inhibitor until shown otherwise.
+**Design:** for any published `ALKBH5` inhibitor, measure the `ALKBH2`/`ALKBH3` selectivity ratio in a
+biochemical panel, **then** run an oxazaphosphorine dose-response in a round-cell sarcoma line ± the
+inhibitor, with **`ALKBH5` genetic knockdown as the arm that separates on-target from off-target** — which is
+the whole point of the design, since genetic depletion cannot hit the paralogues.
+**Falsifier, with magnitude and confounder:** *fires* — the hazard is not real for that compound — if the
+inhibitor shifts the oxazaphosphorine IC50 by **< 1.5-fold** at a concentration giving ≥ 80% `ALKBH5` target
+engagement. **Confounder it must survive:** 4-OH-cyclophosphamide requires hepatic CYP activation that most
+cell-line assays lack, so a flat in-vitro IC50 may reflect **no active metabolite** rather than no
+interaction — the assay must use a pre-activated analogue (e.g. mafosfamide) or a hepatocyte co-culture, and
+stating which is part of the design. A non-firing falsifier reads ***"the selectivity hazard is not
+closed."***
+
+## 12. What I could not establish
+
+- ⚠⚠ **Whether `NLRC5` itself was perturbed in PMID 43265454 — and this is now the single most valuable
+  unresolved fact in the repository, not merely in this file.** `pmc: null`; full text not retrieved. **The
+  claim that an `NLRC5` knockdown has been run in a sarcoma model is `[VERIFY]` and is NOT asserted.**
+  `L-V34-NLRC5`'s night-17 entry names *"a `NLRC5` perturbation in a sarcoma model"* as **the only move that
+  would promote it** after ten nights. **An `ALKBH5` depletion is not that**, so as the abstract reads **the
+  gate is not met**. **One full-text retrieval decides whether a ten-night-old gate opens.** It is the
+  cheapest high-value action available to the next night and it requires no compute at all.
+- **Whether the CIC branch's class-I pattern is tumour-intrinsic or infiltrate-driven** (FH-23.1). **Bulk
+  tissue structurally cannot tell me**, and no deconvolution or IFN-signature scoring has been run by this
+  repository on this cohort.
+- **Whether `ALKBH5` protein or activity tracks its transcript on this branch.** `n` protein = 0, `n` m6A = 0.
+  **No m6A measurement of any kind exists on any CIC-rearranged material** — a coverage gap (ADR-0026), not a
+  null.
+- **Whether `ALKBH5` is fusion-dependent.** The GSE60740 knockdown samples exist and were **deliberately not
+  used.** The Arm-D-style estimator this lane invented for `PRAME` on Sim 56 would answer it.
+- **The family-selectivity question** (`ALKBH2`/`ALKBH3` off-target) — **`UNEXAMINED`, not searched tonight.**
+  Next sources: Europe PMC full text and the `ALKBH5`-inhibitor medicinal-chemistry literature.
+- **The vaccine's absolute IL-6/CRP amplitude**, which is the binding gap: without it **no vaccine-scale CYP
+  effect can be sized**, and every percentage in §7a comes from a surgical or infectious stimulus instead.
+- **The T-cell endpoint for pre-existing anti-PEG immunity** — `UNEXAMINED`; the 278-patient datum is humoral
+  only.
+- **Whether the CIC-vs-comparator `ALKBH5` difference survives a real comparator change.** `EWSR1-NFATc2` is a
+  **D4 sub-entity, not Ewing**; `K-63-B1`'s comparator confound is unresolved and a CIC-vs-Ewing contrast was
+  **not** tested.
+- **Anything about any individual's vaccination.** Not a gap — **out of scope by construction** (`SCOPE.md`).
 
 ---
 
@@ -369,3 +631,204 @@ Tazemetostat is **not** cited as approved (NDA 211723, all three indications, **
 ~0.42**; `~0.36` is not used · **"not CIC-DUX4" is not claimed** (~26% holds) · `L-MRNA-PRAME-DISCRIMINATOR-DEAD`
 is respected: **PRAME's discriminator claim was RETIRED on night 21** (δ +0.2653, p 0.3509) and is not
 revived.
+
+---
+
+## 14a. Required per-entry annotations, the atypical-case note, and the red-team pass
+
+*Closing four gaps `sarcoma-pre-output-check` found in my own draft.*
+
+### Evidence in CIC-DUX4 specifically? · Directness rung · Feasibility band
+
+| Entry | Evidence in CIC-DUX4 specifically? | Directness | Feasibility |
+|---|---|---|---|
+| `ALKBH5` → `NLRC5` → MHC-I barrier (PMID 43265454) | **None direct.** Osteosarcoma only — **not round-cell, no CIC-rearranged material in that paper** | **P2** (sarcoma) — **not P1, not P0** | **F5 — concept-only. There is no `ALKBH5` drug.** The published result is a **genetic depletion in mouse models** |
+| `ALKBH5` transcript on the CIC branch (Sim 63) | **Yes — this is the direct measurement**, 14 CIC-DUX4 primary tumours, 14 patients. But **transcript only**: `n` protein = 0, `n` m6A = 0 | **P0-adjacent for the measurement, on the D1 branch** — so **discounted to the D1+D2 posterior ~0.42**, per `CASE-BASELINE.md` §5a | n/a — an observation, not an intervention |
+| `ALKBH5` → PD-L1 via `YTHDF3` (PMID 42533115) | **None direct.** mut-p53 tumours; **not sarcoma, not round-cell** | **P3** (solid tumour with a named mechanism) | **F5** |
+| Stromal `ALKBH5` in CAFs (PMID 42447266) | **None direct.** PDAC | **P3** — **credentials the confounder; transfers nothing else** | n/a |
+| Inflammation → CYP3A4 / CYP2B6 (§7a) | **None direct, and none needed — fusion-agnostic host pharmacology, so FULL WEIGHT** under §5a | **P4** (pathway/host-level), but undiscounted because driver-independent | n/a — a constraint, not a candidate |
+| Anti-PEG / anti-LNP platform immunity (§7d) | **None direct — and disease-agnostic by construction.** Full weight | **P4**, undiscounted | **Feasibility constraint on an F5 V4 route** |
+
+**Two-lane rule honoured:** the bands above annotate the confirmatory lane and **prune nothing** from §11's
+Forward Hypotheses (golden rule #5).
+
+### Atypical-case note
+
+**The entire `ALKBH5` / `NLRC5` / MHC-I axis is FUSION-AGNOSTIC and therefore applies to the
+fusion-unconfirmed ~5% as much as to confirmed cases** — it is epitranscriptomic and antigen-presentation
+biology, not junction biology. **That is the main reason it was worth a night at all**, because this case has
+**no P0 anchor** and fusion-agnostic evidence keeps **full weight** while CIC-DUX4-direct evidence is
+discounted to **~0.42**. ⚠ Likewise **PMID 43265454's antigen candidates are unmutated TAAs and aberrantly
+expressed TSAs — NOT junction neoantigens**, so they are **not** driver-contingent in the way
+`L-MRNA-PRAME-CIC` and the junction-ASO/vaccine/CAR-T family are. **Nothing advanced in this file is
+fusion-contingent.** Everything here is **compartment-contingent** instead, which is a different and, tonight,
+a worse problem.
+
+⚠ **And to be explicit, because this project has a standing rule about it: m6A / epitranscriptomic control is
+NOT proposed as a fifth vector.** The four vectors are fixed. This mechanism sits **inside V3
+(Hot-Patching — restoring suppressor / differentiation control)** with its output handed to **V4**, exactly
+like every other MHC-I route. No new vector, and no supplementary team proposed.
+
+### Red-team self-challenge (ADR-0017) — one pass
+
+1. **Load-bearing assumption:** that bulk-tissue `ALKBH5` in a sarcoma biopsy reflects **tumour-cell**
+   `ALKBH5`.
+2. **Disconfirmation — searched as hard as the supporting case, and it is what the night actually found.**
+   The two strongest disconfirming items (**PMID 42533115**, opposite therapeutic direction; **PMID
+   42447266**, functional prognostic *stromal* `ALKBH5`) were found by a **refutation-shaped query run before
+   anything was built on the headline paper**, and both were **promoted to the headline rather than
+   buried**.
+3. **Alternative outside this lane:** the **low-infiltrate / low-IFN-tone** explanation (FH-23.1) is
+   host-immunology and sits closer to **V4**; the **"CIC-DUX4 is a transcriptional amplifier, so `MYC` is
+   high"** explanation sits in **V1**. Both are flagged and the `MYC` number is relayed to V1 (§17). **Neither
+   requires a new team.**
+4. **Flip test — the conclusion does NOT survive.** If assumption (1) is wrong, §4's reading collapses into a
+   statement about stroma. **Every `ALKBH5` entry is therefore tagged COMPARTMENT-CONTINGENT**, which is why
+   `L-MRNA-ALKBH5-NODE-PRESENT` carries **0.80 / 0.20** as two separate numbers rather than one blended one.
+5. **Steer audit — and this is the part worth recording.** Tonight's dispatch pointed hard at PMID 43265454,
+   calling it *"the night's most relevant paper"* and supplying the `NLRC5` numbers in advance. **I tested it
+   rather than confirming it**, and the test returned: a criterion that did **not** fire against a 0.55 prior,
+   a separability criterion that did **not** fire, a dominant confounder, and **a second paper that
+   prescribes the opposite intervention.** **The net effect of the steer is a WARNING against an MHC-I route,
+   not support for one.** A steer reframed the search; **it supplied no evidence tier and none was borrowed
+   from it.**
+
+---
+
+## 15. What this team had to disregard in its own agent definition
+
+Itemised, as the mandate requires.
+
+1. **The mandate's output filename.** It says `mrna-vaccine-summary-vN.md`; tonight's dispatch and the
+   directory's own convention (`mrna-night19-summary.md`, `mrna-night21-summary.md`) say
+   **`mrna-night23-summary.md`**. Followed the dispatch. **`mrna-vaccine-summary-v2.md` was not overwritten.**
+2. **The mandate's `model: sonnet` pin via `agent-mandates/README.md`.** Tonight's dispatch named
+   **`claude-opus-5`** explicitly for both lane leads and **overrides it** (§0).
+3. **The required citation audit of `mrna-vaccine-summary-v2.md`.** ⚠ **NOT DONE TONIGHT, and this is a real
+   unmet deliverable, not a waiver.** The mandate requires auditing that Era-A artifact's identifiers against
+   live NCBI before reusing anything from it. **Nothing from it was reused tonight**, so no claim here depends
+   on it — but the audit itself remains **outstanding for a fifth night**. It was displaced by the drawn
+   priority (the antigen-presentation bottleneck), which I judge was the right call and am recording as a
+   judgement rather than hiding.
+4. **The mandate's "do not wait on any gate and nothing waits on you."** Honoured — `dispatch.py check` was
+   not run as a gate and no wave was blocked.
+5. **CLAUDE.md §5 / ADR-0009's "add a row to `sims/00-INDEX.md` in the same change".** Tonight's dispatch
+   instead routes that row through the **proposed-rows** section (§16). **I did not write to
+   `sims/00-INDEX.md`**, so **Sim 63 is currently unindexed and the row in §16 must be applied** — flagged
+   explicitly so it is not lost.
+
+---
+
+## 16. Proposed register rows — READY TO PASTE. I wrote to NO register.
+
+⚠ **`leads-register.md`, `findings-ranking.md` and `sims/00-INDEX.md` were NOT edited by me or by either
+specialist.** Proposed honestly, **including rows crediting no night**.
+
+### 16a. `sims/00-INDEX.md` — ⚠ MUST BE APPLIED OR SIM 63 GOES UNINDEXED
+
+```
+| **63** | `63-alkbh5-epitranscriptomic-barrier/` | Night 23 · 2027-01-02 · `mrna-vaccine-lead` | **ALKBH5: is the osteosarcoma epitranscriptomic barrier's upstream node present on the CIC-DUX4 branch?** GSE60740/GPL17811, 14 CIC-DUX4 vs 7 EWSR1-NFATc2 primary biopsies (14/7 patients), expression by array. Gate `K-63-G0` 5/5 PASS (5th sha256 recomputation; Sim 46 `NLRC5` anchor reproduces to +0.000024). `ALKBH5` 6.4356, 69.98th pct, **above** the expressed bar 3.6732 → `K-63-A1` does not fire, route **NOT CLOSED**. `K-63-B1` FIRES (δ +0.5306) while `K-63-B2` does not (p 0.055624) — **the split that ADR-0040 mandated made the discordance legible**. `K-63-C1` does not fire (prior 0.55): `ALKBH5`↑ / `NLRC5`↓ direction reproduced, weakly, one comparator. ⚠ Dominant reading is a **compartment confounder** (`NLRC5`/`CCL5`/`CD274` all immune-expressed and IFN-inducible → one explanation, not eight findings). ⚠ Headline output is a **WARNING**: PMID 42533115 prescribes the **opposite** `ALKBH5` manipulation to PMID 43265454. `n` CRISPR/protein/m6A/deconvolution = 0 | `RESULTS.md` |
+```
+
+### 16b. `findings-ranking.md` / `leads-register.md` — this lead's own rows
+
+| Row | Statement | Night | Confidence | Tier | Independence axis | Kill criterion | Alkylator | Status / crediting |
+|---|---|---|---|---|---|---|---|---|
+| **NEW `L-MRNA-ALKBH5-NODE-PRESENT`** | `ALKBH5`, the upstream node of the osteosarcoma epitranscriptomic barrier (PMID 43265454), **is transcribed on the CIC-DUX4 branch above the expressed bar** (6.4356, 69.98th pct, margin +2.7624; 14 tumours, 14 patients; spread 5.5968–7.0875). **The route is NOT CLOSED.** ⚠ Explicitly **not** "expressed by tumour cells" and **not** "overexpressed" | **23** (2027-01-02) | **0.80** that the transcript is present in this tissue (measurement is clean, gate 5/5) · **0.20** that it is tumour-cell-intrinsic — the compartment confounder is credentialed by **PMID 42447266** (functional, prognostic **stromal** `ALKBH5` in PDAC CAFs) | `Mechanistic` (primary human tumour expression, array) | **data** — first m6A-machinery measurement on any CIC-rearranged material; grep-verified absent from every per-gene CSV beforehand | `K-63-A1`: `ALKBH5` CIC median below the expressed bar 3.6732 — **did not fire** | ⚠ **HAZARD — `UNSUPPORTED` on direct evidence, `UNEXAMINED` on family selectivity. NOT `UNTOUCHED`** | `EXPLORING` — **credit 1 night (data).** Weakest possible positive: it only fails to close |
+| **NEW `L-MRNA-ALKBH5-DIRECTION-WEAK`** | The `ALKBH5`↑ / `NLRC5`↓ direction the osteosarcoma mechanism requires **is reproduced on the CIC branch, weakly**: `ALKBH5` δ **+0.5306** (p **0.055624**) against `NLRC5` δ **−0.8776** (p 0.000516) in the **same 14 vs 7 samples, same array, same estimator** — a same-denominator comparison, not a transfer | **23** | **0.35.** `K-63-B1` FIRES on magnitude, **`K-63-B2` does NOT fire** on separability — large-effect rank dominance **without** statistical separation at n=14 vs 7, missing by **0.0056**, **no multiplicity correction** across ten genes (declared in advance). Held low for exactly that | `Mechanistic` | **data** (same night as the row above — **one run, not two nights**) | `K-63-C1`: `ALKBH5` δ ≤ 0.00 in those samples — **did not fire**, against a declared **0.55** prior that it would | as above | `EXPLORING` — **credit NO ADDITIONAL night** (same run as `L-MRNA-ALKBH5-NODE-PRESENT`) |
+| ⭐ **NEW `L-MRNA-ALKBH5-PDL1-CONFLICT`** | **Two `Preclinical-Animal` literatures prescribe OPPOSITE manipulations of `ALKBH5` on the same endpoint class (immune evasion): PMID 43265454 says DEPLETE (restores MHC-I via `NLRC5`); PMID 42533115 says RESTORE (suppresses PD-L1 via m6A-`YTHDF3`).** So an `ALKBH5`-depletion MHC-I route carries **a named mechanism for raising PD-L1**. `YTHDF3` **is expressed** on this branch (79.59th pct); `CD274` is at **background** (2.2966, Sim 46) — **both readings owed** | **23** | **0.85** that the conflict as stated is real (both abstracts read live in full, 2027-01-02) · **0.45** that both arms move together on depletion in a round-cell model | `Preclinical-Animal` (mouse; one osteosarcoma, one mut-p53 — **neither round-cell**) | **direction** — found by an attempt to *support* the headline paper that instead complicated it | FH-23.2's falsifier: surface MHC-I ≥ 2-fold up while surface PD-L1 stays within 1.25-fold at **every** timepoint | **`UNEXAMINED`** on both directions | `EXPLORING` — **credit 1 night (direction).** ⚠⚠ **Reported as a WARNING, not a lead.** **Orchestrator action, now named precisely rather than left vague:** the row this bears on is **this lane's own `L-MRNA-IFN-PULSE-HLAI`** (night 17, **0.25**, `Theoretical`, 1 night) — *"an mRNA-LNP IFN pulse raises HLA-I **and PD-L1** on round-cell sarcoma cells"*. ⭐ **Tonight supports the COUPLING half by an entirely separate route: PMID 42533115's `ALKBH5`→m6A→`YTHDF3`→PD-L1 axis is NOT interferon-driven, so it generalises "an MHC-I-raising intervention also raises PD-L1" beyond the trivially-IFN case where both genes are simply IFN-γ-inducible.** Independence axes: **data** (new literature, new provider) **and assumption** (a cell-intrinsic m6A mechanism, not an IFN pulse). ⚠ **But night 17's row is scoped to an *IFN pulse* specifically, so crediting tonight to it would widen the row's proposition mid-history. My recommendation: open the NEW row as written and cross-reference it, rather than credit a second night to `L-MRNA-IFN-PULSE-HLAI`. The crediting decision is the orchestrator's, not mine.** |
+| ⚠ **NEW `L-MRNA-CLASSI-INFILTRATE-CONFOUND`** | **The CIC branch's bulk class-I deficit has a second, more parsimonious explanation that this repository has not recorded against the TISSUE arm: low immune infiltrate / low interferon tone.** `NLRC5` (−0.8776), `CCL5` (−0.9796), `CD274` (−1.0000), `TAP1`, `PSMB9`, `HLA-A/B/C`, `B2M` are **all** IFN-γ-inducible and **all** substantially immune-cell-expressed, and all are low in the **same 14 GSE60740 biopsies** — **one explanation, not eight findings; NOT independent observations** | **23** | **0.35** that the infiltrate component is material enough to change how `L-D1-MHCI`'s night-5 tissue arm reads. Held there because the **single-cell** evidence behind `L-V34-NLRC5` (`B2M` **99.4%** of tumour cells vs `NLRC5` **3.1%**) is what a pure-infiltrate story **cannot** produce — the row survives this caution | `Mechanistic` — **an argument over existing numbers, NOT a new measurement** | **n/a — no new data.** No deconvolution and no IFN-signature scoring was run | FH-23.1: `NLRC5` δ stays **≤ −0.50** after conditioning on inferred immune fraction | n/a | **RECORDED, NOT FIXED** (ADR-0025 §1). **Credit NO night** — an argument is not a night. ⚠ **`L-D1-MHCI` is 0.90 / `CORROBORATED`; this does NOT overturn it** and is filed as a mandatory caution on its tissue arm. **Cheapest high-value test in the file; needs no new data** |
+| **NEW `L-MRNA-ALKBH5-ALKYLATOR-SEARCH`** | **Claim about the SEARCH (ADR-0026):** *"`ALKBH5` modulates alkylating-agent sensitivity"* is **`UNSUPPORTED`** — PubMed, `(ALKBH5) AND (alkylating OR cyclophosphamide OR ifosfamide OR "alkylation repair" OR chemosensitivity OR chemoresistance)`, `--retmax 40 --require-abstract`, live 2027-01-02, **40 records, none on that axis** (nearest: sorafenib/HCC **42691501**, AML resistance **43051605** — different drug classes). ⚠ **But the FAMILY-SELECTIVITY question — `ALKBH2`/`ALKBH3`, which repair precisely the lesion class ifosfamide creates — is `UNEXAMINED`, not searched.** Next: Europe PMC full text; `ALKBH5`-inhibitor med-chem literature | **23** | — (a statement about the search, not about the world) | n/a | **data** (widens the search; finds nothing) | FH-23.3's falsifier: inhibitor shifts oxazaphosphorine IC50 **< 1.5-fold** at ≥ 80% target engagement | ⚠ **HAZARD direction.** An *a priori* expectation that an RNA demethylase carries no alkylator interaction **is not an examination** | `STALLED` on the selectivity half. **Credit NO night** |
+| ⚠⚠ **`L-V34-NLRC5` — AMEND, and this is the row that matters most tonight** | **(a) Two figure corrections for anyone quoting this row: the current value is **0.60** (night 17), **not** the night-8 **0.78**, and the observation now rests on **five datasets and two assays**, not four. (b) Its named promotion gate — *"a `NLRC5` perturbation in a **sarcoma** model", "the only move that would promote it"* — is **NOT MET** by PMID 43265454 as the abstract reads: **an `ALKBH5` depletion is not an `NLRC5` perturbation**, and whether `NLRC5` was itself perturbed is **`[VERIFY]`** (`pmc: null`). (c) What *does* move: the **upstream** perturbation leg goes **P4 → P2** (a sarcoma), **not P1, not P0** | **23** (2027-01-02) | **0.60 — UNCHANGED, deliberately.** A night that locates a paper landing on a row's promotion gate **without clearing it** must not move the number. ⚠ **Moving it on an unverified mechanism sentence is exactly how this lane would manufacture a night** | `Preclinical-Animal` for the new source (mouse, osteosarcoma) | **n/a — NO independence axis claimed.** The gate is not met, so **no night is credited** | unchanged: *"an eleventh night with no `NLRC5` perturbation in a sarcoma model"* | **`UNEXAMINED`** on the alkylator axis, as before | `EXPLORING`, **credit NO night.** ⭐ **ACTION FOR THE NEXT NIGHT, highest value per unit cost in the file: retrieve PMID 43265454's full text and answer one question — was `NLRC5` perturbed directly? If yes, a ten-night gate opens on a P2 model. If no, it stays shut.** No compute required |
+| **NEW `L-MRNA-ARRAY-SYMBOL-ABSENCE`** *(method note)* | **On GPL17811, absence-by-symbol is NOT absence.** `ALKBH5` appears nowhere by symbol; the annotation predates it and reads `54890_at  54890  alkB, alkylation repair homolog 5 (E. coli)`. **A lane that grepped the symbol and stopped would have recorded a FALSE COVERAGE GAP and closed this thread for the wrong reason** | **23** | **0.95** (verified directly in the platform file) | n/a — method | **method** | n/a | n/a | **Credit NO night.** Carry forward: read Entrez ids out of `GPL17811_table.txt`, never from memory |
+
+### 16c. Rows proposed by the `mrna-immune-effects` specialist
+
+**Seven rows, reproduced verbatim in `night23/immune-effects.md` §"Proposed register rows".** I endorse them
+with **two amendments of my own**:
+- **`L-MRNA-ALKYLATOR-UNTOUCHED` — AMEND:** I agree the single **0.80** should be **retired** and split into
+  **CYP3A `UNTOUCHED` ~0.70** / **CYP2B6 `UNEXAMINED`, no number**. ⚠ **Add to that row that the 0.70 is a
+  CONCURRENCE with V2's night-22 number and NOT independent of it** (same two PMIDs) — **so it must not be
+  logged as a second night.** **Credit no night.**
+- **`L-MRNA-CYP2B6-INVIVO-NOT-INDEPENDENT` — the specialist deferred the crediting call to me. I credit it
+  1 night on the data axis.** The finding is not "CYP2B6 rises"; it is **"the two human datasets that say it
+  rises are one laboratory, one cocktail, n = 30 and 28, with the authors' own non-cytokine attribution"** —
+  a real, checkable provenance finding on a previously-unexamined evidence base.
+
+### 16d. Not a register row — a repo-hygiene fix that needs applying (§1)
+
+```
+skill-mandates/sarcoma-contract.md line 32:            "~0.36"  ->  "~0.42"
+skill-mandates/sarcoma-orchestrator-intake.md line 72: "~0.36"  ->  "~0.42"
+```
+**Both are live guardrail files loaded by every agent every night.** Not fixed by me: a lead editing a shared
+skill mid-run, while another lane is reading it, is how two lanes collide in one file. **A grep would have
+found this — nobody had grepped the skills.**
+
+---
+
+## 16e. The carried `CDH4` Arm-D follow-on — LEAVING IT, and saying so rather than silently
+
+Tonight's dispatch asked this lane to state whether it was taking or leaving the **`CDH4` fusion-dependence
+test** (the GSE60740 knockdown samples, using the Arm-D-style estimator **this lane invented for `PRAME` on
+Sim 56**), and not to leave it silently.
+
+**LEAVING IT.** Three reasons, in order:
+
+1. **It is V4's axis by ownership.** `CDH4` is a surface-antigen question and `K-59-B1` **FIRED** — `CDH4` is
+   **NOT driver-robust**, the exact inverse of `PRAME`'s virtue. V4 has not been a lane for three nights, and
+   the orchestrator has already absorbed two V4-axis items tonight (Sims 64/65, main thread). **Taking a third
+   into this lane would duplicate rather than divide.**
+2. **Tonight's own thread produced a cheaper and more consequential follow-on** that needs the **same**
+   knockdown samples: whether **`ALKBH5`** and **`NLRC5`** are fusion-dependent. **Running one Arm-D test
+   rather than two, on the genes this night actually touched, is the better use of the same data.**
+3. **The deconvolution test (FH-23.1) outranks both** on value-per-cost and needs **no** new data at all.
+
+⭐ **The estimator is this lane's and is offered without conditions:** Sim 56's Arm-D contrast (`IB120` shRNA
+vs empty vector, group median of submitter log2 values, material-change threshold declared before the run) is
+reusable as-is by whoever takes `CDH4`. **Sim 63 deliberately did not use the knockdown samples**, following
+Sim 59's precedent, so they remain unspent for exactly this purpose.
+
+---
+
+## 17. Cross-lane relay
+
+**TO V1 LANE** (relayed through the orchestrator, which is the only relay — no `orca orchestration send`, no
+fresh Agent spawn):
+
+1. ⚠ **`skill-mandates/sarcoma-contract.md` line 32 still says the CIC-DUX4 discount is `~0.36`. It is
+   `~0.42` (D1 0.311 + D2 0.105 = 0.416, Sim 13).** You loaded that file tonight and so did your specialists.
+   **Check any Directness weighting you have already applied.** `sarcoma-orchestrator-intake.md` line 72 has
+   the same defect. Fix proposed in §16d, **not applied by me.**
+2. **`MYC` is δ +1.0000, Δ +3.1463, p 0.000017, 97.83rd percentile in 14 CIC-DUX4 primary tumours**
+   (GSE60740, Sim 63 context panel, **no criterion attached**). **Per-unit spread: complete rank separation,
+   all 14 CIC above all 7 comparator.** ⚠ **Do not read it as an `ALKBH5`/m6A result: `ETV4`, a canonical
+   direct CIC-DUX4 target with nothing to do with m6A, is δ +1.0000 / Δ +3.1191 in the same samples.** If V1's
+   rate-limiting thread touches `MYC` amplitude, **this is a measurement you can use and a confound you must
+   carry.**
+3. **Method note you can reuse tonight: on GPL17811, absence-by-symbol is not absence** (§16b, last row).
+   Several older gene symbols will miss. Read Entrez ids out of `GPL17811_table.txt`.
+
+**No reply has been received from the V1 lane** and none is recorded as agreement.
+
+---
+
+## 18. ⭐ A note on ADR-0040's first night in force
+
+**ADR-0040 was minted last night, partly because of this lane's own `K-56-B1`. Tonight was the first night it
+was applied, and its no-compound-criteria clause paid for itself immediately:** Sim 59's bundled
+`δ ≥ 0.50 AND p < 0.05` form would have returned a **single flat "does not fire"** for `ALKBH5` and hidden the
+fact that the magnitude bar was **cleared** while the significance bar was **missed by 0.0056**. Splitting
+them is the only reason §4c's honest sentence is sayable. **Recorded as evidence that the ADR works, on the
+one night that could test it.**
+
+---
+
+**BREAKTHROUGH CANDIDATES: none.** Nothing tonight is close. The one measurement is transcript-level,
+single-cohort, single-comparator, with a pre-registered compartment confounder that **dominates** its reading
+and is independently credentialed by PMID 42447266; its separability criterion **did not fire**. The
+strongest-confidence item, `L-MRNA-ALKBH5-PDL1-CONFLICT` at 0.85, is a **WARNING about a route, not a route**,
+and it is **one night**. `L-MRNA-CLASSI-INFILTRATE-CONFOUND` is an argument over existing numbers and is
+credited **no night** deliberately. `L-W1-K3` remains the only `OWNER-READY` row and is **a negative result
+and a design constraint**; nothing here bears on it. **Four consecutive nights closing with `none` is the
+standard, not a failure.**

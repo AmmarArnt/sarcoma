@@ -1,0 +1,15 @@
+Ewing sarcoma
+HLA-A
+HLA-B
+HLA-C
+B2M
+TAP1
+PSMB8
+PSMB9
+NLRC5
+PRAME
+CD276
+neutrophils
+ferroptosis
+adipose tissue
+proteomics

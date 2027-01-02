@@ -365,6 +365,65 @@ call Rhabdomyosarcoma — **and which is the branch's ENTIRE SECOND PATIENT** (`
   `CHEM` at 0.709 and `ACH-000772` typed `Cell` at only 0.573.** ⚠⚠ **Grounding is neither fact-checking nor
   tiering and no score here is evidence.**
 
+### 2b. ⭐⭐ Sim 65 — `K1`'s fourth-night resource, and the useful half of the result is a RE-SCOPING
+
+`sims/65-pxd050234-units-census/` · main thread, second orchestrator run. **Night 22 §9 item 11**, and
+`L-V4-EWS-PROTEOME-HLA-PROGNOSIS`'s named-but-unopened resource. **V4's axis again, and V4 is not a lane.**
+
+- ⚠⚠ **THE HANDOFF HAS CALLED THIS ITEM "CONCRETE AND CHEAP" FOR FOUR NIGHTS. It is concrete. It is NOT
+  cheap — the processed DIA-NN output is `search_output.7z`, 3,220,172,683 bytes ≈ 3.22 GB in a 7z archive,
+  read from a HEAD request tonight.** ⭐ **That mis-scoping explains four nights better than any lane's
+  budget does, and it is the single most actionable line in this section.** **The cheapest remaining step is
+  now NAMED and is three orders of magnitude smaller: `samples_runs_stages.xlsx`, 16,695 bytes, which may
+  carry the donor and stage columns the SDRF lacks.**
+- **What WAS cheap was the annotation, and all three criteria on it FIRE.** One 255,582-byte download, sha256
+  recomputed from the bytes and **matched against a separately-requested `Content-Length`**.
+- ⚠⚠ **`K-65-A1` FIRES at 4.4865×, and it is the ADR-0033 defect in its purest form on a resource this
+  project was about to build on: `PXD050234` is 332 RUNS / 179 COLLAPSED SAMPLES / 74 INFERRED DONOR
+  PREFIXES.** **Quoting "n = 332" overstates independence by up to ~4.5×; "n = 179" by up to ~2.4×.**
+  ⚠ **The trap is that `source name` has 332 DISTINCT VALUES — it reads like a sample id and is not one.**
+  ⚠ **The 74 is an INFERENCE from file-name structure and is `[VERIFY]` at 0.45: the SDRF carries NO
+  patient, donor or subject column at all, so it is an upper bound on independence, not a patient count.**
+  ⭐ **All three levels are quoted together by pre-registration, so a reader who rejects either collapse can
+  still see the count they reject.**
+- ⚠⚠ **`K-65-B1` FIRES: `characteristics[disease] = "not available"` on 332 of 332 rows, so THIS ANNOTATION
+  FILE cannot be used to select a disease cohort.** ⚠ **Per its confounder clause that is NOT "the disease is
+  unknown" — the project title is *"Proteomic landscapes of Ewing sarcoma…"* and `Ewing sarcoma` is an
+  explicit submitted keyword. The annotation layer and the submission are different artifacts.** An ADR-0032
+  finding in a new place: **the project record and its own community annotation disagree about whether the
+  disease is recorded at all.**
+- ⚠ **`K-65-C1` FIRES: every row declares `technical replicate` = 1 while 153 samples carry TWO runs each**
+  (two compensation-voltage settings). **Reported as "the replicate fields cannot be taken at face value",
+  NOT as "the submitters mislabelled their replicates" — it may be a VOCABULARY mismatch, and the clause
+  pre-committed that wording.** Operationally: an analysis trusting that field would treat **332 correlated
+  measurements as 332 independent ones.**
+- ⚠⚠ **Unplanned and NOT scored: `characteristics[organism part] = "adipose tissue"` on all 332 rows of a
+  BONE and soft-tissue tumour study**, and `cell type = "not applicable"` throughout. ⭐ **Handled exactly as
+  night 22 settled `GSE218036`'s THYMIC note: RECORD IT, DO NOT "FIX" IT.** The resource stays usable and
+  the note travels with it.
+- ⭐⭐ **A 200 IS NOT AN ANSWER, and tonight it was live rather than quoted: the PRIDE v2 `files/byProject`
+  endpoint returned HTTP 200 with ZERO BYTES twice — with a filter and without, so it is the ENDPOINT and
+  not the filter — and the successful SDRF GET took THREE attempts (`curl (7)` connect failure, `curl (52)`
+  empty reply, then 200 with `--retry-all-errors`). The whole record is in `MANIFEST.md` rather than
+  smoothed into "downloaded the file".** ⭐ **And the portable routing lesson, which is the first POSITIVE
+  counter-example this project has to set beside night 22's DSMZ and ATCC failures: the three non-RAW files
+  are NOT on the v3 API's first page and ARE in the plain HTTPS directory listing. An agent that asked the
+  API alone would have concluded there are no processed results, and would have been WRONG.**
+- ⚠⚠ **What it does NOT do: it reads NO PROTEIN.** The `HLA-A/B/C` · `B2M` · `TAP1` · `PSMB8/9` · `NLRC5` ·
+  `PRAME` coverage question `K1` actually asks **remains a COVERAGE GAP, never a null** (ADR-0026). ⚠ **And
+  note how directly it would have borne on tonight: Sim 64 found `B2M`, `CD276` and `PSMB9` label-sensitive
+  and `NLRC5`'s line call label-carried — ALL AT TRANSCRIPT LEVEL — and this is the resource that could in
+  principle answer them at protein level. It did not.** ⚠ **EWING cohort throughout: every figure is an
+  Ewing / P1 statement and NEVER a CIC-branch number** (ADR-0029).
+- ⭐ **Grounding clean again on prose input** — exit 0, 17 rows, every gene `Gene_or_gene_product` at
+  0.924–0.945, **a second confirmation that night 22's merged-span defect is specific to list input.**
+  ⚠ **Recorded honestly: *ferroptosis* was NOT detected at all, and *bone* is typed `Cancer` at 0.760.**
+
+**Ranking and register updated in the same change:** `findings-ranking.md` rows **Y-8 … Y-10** and register
+row **`L-V4-PXD050234-UNITS`** — ⚠ **crediting NO night, and explicitly NOT a night for
+`L-V4-EWS-PROTEOME-HLA-PROGNOSIS`: that row is about a prognostic ASSOCIATION and this one reads no protein
+and tests no association.**
+
 ### 2a. ⭐⭐ `RB1` finally has an OWNER — a decision taken without asking, with the alternative named
 
 **Night 22 §9 priority 3**, and the third night it was carried. `RB1` was surfaced **three nights running

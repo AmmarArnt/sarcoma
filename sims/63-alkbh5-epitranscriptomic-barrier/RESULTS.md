@@ -159,6 +159,17 @@ Context panel, **no criterion attaches to any row** (choice 5, declared before t
 | `NLRC5` | class-I transactivator | **3.6728** | 5.6331 | −1.9603 | −0.8776 | 0.000516 | 50.00 | **no** |
 | `CCL5` | immune-permissive hub PMID 43265454 reports | **3.0614** | 7.1457 | **−4.0842** | **−0.9796** | 0.000034 | 44.48 | **no** |
 
+### 4a′. `NLRC5` against the operative bar, to six decimal places
+
+**Expressed bar 3.673157 · `NLRC5` CIC median 3.672800 · margin −0.000357 · percentile rank 50.00.**
+`NLRC5` falls **below** the operative bar by ~3 ten-thousandths of a log2 unit, and clears the background
+floor (2.164710) by 1.5182. ⚠ **A margin that small is far below any plausible array measurement error, so
+the "below the bar" call is NOMINAL and must not be leaned on in either direction.** The defensible statement
+is **"`NLRC5` sits at the median of this array"** — which the percentile rank says without needing either
+bar, and which makes it **MARGINAL on this branch: neither clearly expressed nor clearly absent.** By
+contrast `CCL5` is **−0.611757** below the bar and `ALKBH5` **+2.762443** above it; **those two margins are
+real.**
+
 ### 4a. The compartment confounder, stated as the dominant reading
 
 ⚠⚠ **`NLRC5` and `CCL5` are both substantially IMMUNE-CELL-EXPRESSED and both interferon-inducible. So is

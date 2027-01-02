@@ -1,0 +1,161 @@
+### lookup 1 (pre-declared fields) -- run 2027-01-02
+===== sarcoma_mskcc_2022 records(clinical-data rows) 40727 n_samples 2138 n_patients 2138
+CIC-label hits: 0 []
+all distinct CANCER_TYPE_DETAILED labels: 45
+  [Desmoplastic Small Round Cell Tumor] n_samples=53 n_patients=53 n_with_TMB=36 median 0.95 IQR 0.00-1.80 max 3.9
+  [Ewing Sarcoma] n_samples=99 n_patients=99 n_with_TMB=69 median 1.80 IQR 0.90-2.60 max 6.7
+  [Myxoid/Round-Cell Liposarcoma] n_samples=48 n_patients=48 n_with_TMB=44 median 1.80 IQR 1.00-2.70 max 5.9
+  [Round Cell Sarcoma, Other] n_samples=35 n_patients=35 n_with_TMB=21 median 0.90 IQR 0.90-1.10 max 2.0
+  pan-sarcoma TMB median (all samples with TMB): 1.80 n=1794
+===== sarcoma_msk_2022 records(clinical-data rows) 76146 n_samples 7494 n_patients 7494
+CIC-label hits: 0 []
+all distinct CANCER_TYPE_DETAILED labels: 45
+  [Desmoplastic Small Round Cell Tumor] n_samples=100 n_patients=100 n_with_TMB=100 median 0.00 IQR 0.00-0.03 max 0.1
+  [Ewing] n_samples=295 n_patients=295 n_with_TMB=295 median 0.03 IQR 0.00-0.03 max 0.2
+  [Undifferentiated Round Cell Sarcoma/Ewing-Like] n_samples=58 n_patients=58 n_with_TMB=58 median 0.00 IQR 0.00-0.03 max 0.2
+  pan-sarcoma TMB median (all samples with TMB): 0.03 n=7494
+
+### lookup 3 (post-hoc field correction for study B)
+pan-sarcoma MUTATION_LOAD median 2.4224 IQR 0.8075-4.0373 n=7494 (paper states 2.4, 0.8-4.0)
+Undifferentiated Round Cell Sarcoma/Ewing-Like: n_samples=58 n_patients=58 median=1.61 IQR=0.81-3.23 max=6.46 n>=10: 0 min_nonzero(1 mutation)=0.807
+Ewing: n_samples=295 n_patients=295 median=1.61 IQR=0.81-2.42 max=11.30 n>=10: 1 min_nonzero(1 mutation)=0.807
+Desmoplastic Small Round Cell Tumor: n_samples=100 n_patients=100 median=1.61 IQR=0.81-3.23 max=10.50 n>=10: 1 min_nonzero(1 mutation)=0.807
+
+### lookup 2 (label scan, 14 studies) -- run 2027-01-02, log as emitted
+es_dsrct_msk_2023: sha256=b42da47f3b7735c9 bytes=1225643 n_samples=290 n_patients=277 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Desmoplastic Small-Round-Cell Tumor': 111}
+dsrct_msk_2026: sha256=c45dadce955a5036 bytes=469730 n_samples=110 n_patients=82 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Desmoplastic Small-Round-Cell Tumor': 110}
+soft_tissue_msk_2025: sha256=71124814a965447f bytes=1845710 n_samples=422 n_patients=421 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Desmoplastic Small-Round-Cell Tumor': 81, 'Myxoid/Round-Cell Liposarcoma': 26, 'Round Cell Sarcoma, NOS': 11}
+sarcoma_msk_2023: sha256=6fd7eb5484e1ed0a bytes=393297 n_samples=82 n_patients=82 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 14}
+sarcoma_msk_2026: sha256=2ad4364674285a33 bytes=288433 n_samples=157 n_patients=157 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 24}
+lms_msk_2026: sha256=fff954eeda340b47 bytes=228658 n_samples=41 n_patients=41 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 6, 'Undifferentiated Malignant Neoplasm': 1}
+sarc_tcga_pub: sha256=b043c25f77fa6fc1 bytes=1610578 n_samples=206 n_patients=206 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 44}
+sarcoma_ucla_2024: sha256=fce86ea47cf9b881 bytes=142629 n_samples=63 n_patients=63 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 4, 'Desmoplastic Small-Round-Cell Tumor': 1}
+sarcoma_dfci_genie_2026: sha256=a10c842639f0233a bytes=510107 n_samples=48 n_patients=48 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 6, 'Undifferentiated Malignant Neoplasm': 1, 'Desmoplastic Small-Round-Cell Tumor': 1}
+pancan_mappyacts_2022: sha256=7efdd16fd67fb2ce bytes=1500954 n_samples=785 n_patients=785 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 12, 'Desmoplastic Small-Round-Cell Tumor': 9, 'Undifferentiated Embryonal Sarcoma of the Liver': 2}
+mixed_kunga_msk_2022: sha256=73d8b51a6aab135d bytes=574841 n_samples=135 n_patients=134 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Desmoplastic Small-Round-Cell Tumor': 3, 'Round Cell Sarcoma, NOS': 3, 'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 1}
+pancan_ped_mai_msk_2025: sha256=f0ea7c17161aeb2e bytes=210033 n_samples=60 n_patients=55 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Embryonal Sarcoma of the Liver': 2, 'Undifferentiated Malignant Neoplasm': 1, 'Round Cell Sarcoma, NOS': 1}
+pediatric_dkfz_2017: sha256=bc16b4b53693cf0b bytes=2455958 n_samples=961 n_patients=961 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={}
+pog570_bcgsc_2020: sha256=080b7ef8e6b9dbd7 bytes=1839884 n_samples=570 n_patients=570 CIC/DUX4-label hits=0 [] | round/undiff/Ewing-like labels={'Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma': 6, 'Round Cell Sarcoma, NOS': 1, 'Myxoid/Round-Cell Liposarcoma': 1}
+
+### served-object fingerprints (sha256 of bytes received 2027-01-02; no upstream checksum exists, ADR-0027)
+a55332f4dac953e2e8e39f02d9b52be6399b25eca4d9b965bde82e5471bfe9bf  /tmp/n23/api/sarcoma_mskcc_2022_sample.json
+c00b10f6a84de69cf6799147e2290018b728246c3e789157daec65c50a878c84  /tmp/n23/api/sarcoma_msk_2022_sample.json
+
+### lookup 4 (CIC structural-variant records in the served SV profiles) -- run 2027-01-02
+sarcoma_msk_2022 SV records with CIC as a partner: 41 sha256 d4b68f4d3fcfabec
+   sarcoma_msk_2022-106 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-1403 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-1427 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-176 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-183 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-1871 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-2848 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-531 CIC |  | NA | SOMATIC | NA
+   sarcoma_msk_2022-704 CIC | ADTRP | NA | SOMATIC | NA
+   sarcoma_msk_2022-602 CIC | AGAP2 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2365 CIC | CDCA3 | NA | SOMATIC | NA
+   sarcoma_msk_2022-1024 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-1263 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-1618 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-1670 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-1756 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2058 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2293 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2908 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2963 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-337 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-3618 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-510 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-67 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-680 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-810 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-835 CIC | DUX4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2399 CIC | DUX4L4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2907 CIC | DUX4L4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2956 CIC | FOXO4 | NA | SOMATIC | NA
+   sarcoma_msk_2022-3282 CIC | GNS | NA | SOMATIC | NA
+   sarcoma_msk_2022-2051 CIC | GSK3A | NA | SOMATIC | NA
+   sarcoma_msk_2022-2232 CIC | MEGF8 | NA | SOMATIC | NA
+   sarcoma_msk_2022-3347 CIC | NLRP9 | NA | SOMATIC | NA
+   sarcoma_msk_2022-382 CIC | NPAS1 | NA | SOMATIC | NA
+   sarcoma_msk_2022-3053 CIC | NUTM1 | NA | SOMATIC | NA
+   sarcoma_msk_2022-501 CIC | NUTM1 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2199 CIC | RALGPS2 | NA | SOMATIC | NA
+   sarcoma_msk_2022-1088 CIC | SIGLEC12 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2055 CIC | ZNF423 | NA | SOMATIC | NA
+   sarcoma_msk_2022-2469 CIC | ZNF526 | NA | SOMATIC | NA
+   control (EWSR1 as a partner): 576 records; partners: [(('EWSR1', 'FLI1'), 253), (('EWSR1', 'WT1'), 97), (('EWSR1', 'NR4A3'), 63), (('EWSR1', 'ATF1'), 41)]
+sarcoma_mskcc_2022 SV records with CIC as a partner: 14 sha256 95a23a08ba6d5e39
+   P-0042355-T01-IM6 CIC |  | TRANSLOCATION | SOMATIC | CIC-intergenic
+   P-0012337-T01-IM5 CIC | CIC | NA | SOMATIC | CIC-intragenic fusion
+   P-0037407-T01-IM6 CIC | CIC | NA | SOMATIC | CIC-intragenic fusion
+   P-0003486-T01-IM5 CIC | DUX4 | NA | SOMATIC | CIC-DUX4 fusion
+   P-0004772-T01-IM5 CIC | DUX4 | NA | SOMATIC | CIC-DUX4 fusion
+   P-0038698-T02-IM6 CIC | DUX4 | NA | SOMATIC | CIC-DUX4 fusion
+   P-0040316-T02-IM6 CIC | DUX4 | NA | SOMATIC | CIC-DUX4 fusion
+   P-0043486-T01-IM6 CIC | DUX4 | NA | SOMATIC | CIC-DUX4 fusion
+   P-0018769-T02-IM6 CIC | NDST3 | TRANSLOCATION | SOMATIC | CIC-NDST3 Fusion
+   P-0038411-T01-IM6 CIC | NUTM1 | TRANSLOCATION | SOMATIC | Protein Fusion: mid-exon  {CIC:NUTM1}
+   P-0037724-T01-IM6 CIC | PAFAH1B3 | DUPLICATION | SOMATIC | CIC-intergenic
+   P-0027224-T01-IM6 DUX4 | CIC | NA | SOMATIC | DUX4-CIC fusion - Archer
+   P-0030528-T01-IM6 ERF | CIC | DELETION | SOMATIC | ERF-CIC Fusion
+   P-0004473-T01-IM5 LEUTX | CIC | DUPLICATION | SOMATIC | Protein fusion: mid-exon (CIC-LEUTX)
+   control (EWSR1 as a partner): 195 records; partners: [(('EWSR1', 'FLI1'), 77), (('EWSR1', 'WT1'), 50), (('EWSR1', 'ERG'), 12), (('EWSR1', 'ATF1'), 11)]
+
+### lookup 5 (tier + TMB join; tiers fixed before any TMB was joined) -- run 2027-01-02
+===== sarcoma_msk_2022 SV records 41
+  T1: n_samples=16 n_patients=16 | median 1.61 min 0.00 max 5.65 n_with_TMB 16
+      sarcoma_msk_2022-1024 partner=['DUX4'] label='Well-Differentiated Liposarcoma' MUTATION_LOAD=0.807459635
+      sarcoma_msk_2022-1263 partner=['DUX4'] label='Leiomyosarcoma' MUTATION_LOAD=1.61491927
+      sarcoma_msk_2022-1618 partner=['DUX4'] label='Angiosarcoma' MUTATION_LOAD=0.807459635
+      sarcoma_msk_2022-1670 partner=['DUX4'] label='Sarcoma, NOS' MUTATION_LOAD=5.652217446
+      sarcoma_msk_2022-1756 partner=['DUX4'] label='Solitary Fibrous Tumor' MUTATION_LOAD=4.844757811
+      sarcoma_msk_2022-2058 partner=['DUX4'] label='Undifferentiated Pleomorphic Sarcoma' MUTATION_LOAD=0.807459635
+      sarcoma_msk_2022-2293 partner=['DUX4'] label='Myxoid Liposarcoma' MUTATION_LOAD=1.61491927
+      sarcoma_msk_2022-2908 partner=['DUX4'] label='Inflammatory Myofibroblastic Tumor' MUTATION_LOAD=2.422378905
+      sarcoma_msk_2022-2963 partner=['DUX4'] label='Alveolar Rhabdomyosarcoma' MUTATION_LOAD=4.037298175
+      sarcoma_msk_2022-337 partner=['DUX4'] label='Osteosarcoma' MUTATION_LOAD=1.61491927
+      sarcoma_msk_2022-3618 partner=['DUX4'] label='Ewing' MUTATION_LOAD=1.61491927
+      sarcoma_msk_2022-510 partner=['DUX4'] label='Uterus Leiomyosarcoma' MUTATION_LOAD=4.037298175
+      sarcoma_msk_2022-67 partner=['DUX4'] label='Well-Differentiated Liposarcoma' MUTATION_LOAD=4.844757811
+      sarcoma_msk_2022-680 partner=['DUX4'] label='Ewing' MUTATION_LOAD=0
+      sarcoma_msk_2022-810 partner=['DUX4'] label='Uterus Leiomyosarcoma' MUTATION_LOAD=1.61491927
+      sarcoma_msk_2022-835 partner=['DUX4'] label='Sarcoma, NOS' MUTATION_LOAD=2.422378905
+  T2: n_samples=3 n_patients=3 | median 2.42 min 0.00 max 4.04 n_with_TMB 3
+      sarcoma_msk_2022-2956 partner=['FOXO4'] label='Sarcoma, NOS' MUTATION_LOAD=2.422378905
+      sarcoma_msk_2022-3053 partner=['NUTM1'] label='Sarcoma, NOS' MUTATION_LOAD=0
+      sarcoma_msk_2022-501 partner=['NUTM1'] label='Undifferentiated Pleomorphic Sarcoma' MUTATION_LOAD=4.037298175
+  T3: n_samples=2 n_patients=2 | median 2.42 min 0.81 max 4.04 n_with_TMB 2
+      sarcoma_msk_2022-2399 partner=['DUX4L4'] label='Leiomyosarcoma' MUTATION_LOAD=4.037298175
+      sarcoma_msk_2022-2907 partner=['DUX4L4'] label='Osteosarcoma' MUTATION_LOAD=0.807459635
+  T4: n_samples=20 n_patients=20 | median 3.23 min 0.81 max 16.15 n_with_TMB 20
+  T4 label distribution: {'Sarcoma, NOS': 5, 'Leiomyosarcoma': 4, 'Uterus Endometrial Stromal Sarcoma': 2, 'Osteosarcoma': 2, 'Myxoid Liposarcoma': 2, 'Angiosarcoma': 1}
+===== sarcoma_mskcc_2022 SV records 14
+  T1: n_samples=6 n_patients=6 | median 0.90 min 0.00 max 0.90 n_with_TMB 3
+      P-0003486-T01-IM5 partner=['DUX4'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=None
+      P-0004772-T01-IM5 partner=['DUX4'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=None
+      P-0027224-T01-IM6 partner=['DUX4'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=None
+      P-0038698-T02-IM6 partner=['DUX4'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=0.9
+      P-0040316-T02-IM6 partner=['DUX4'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=0.9
+      P-0043486-T01-IM6 partner=['DUX4'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=0
+  T2: n_samples=2 n_patients=2 | median 0.50 min 0.00 max 1.00 n_with_TMB 2
+      P-0004473-T01-IM5 partner=['LEUTX'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=1
+      P-0038411-T01-IM6 partner=['NUTM1'] label='Round Cell Sarcoma, Other' CVR_TMB_SCORE=0
+  T3: n_samples=0 n_patients=0 | n/a
+
+  T4: n_samples=6 n_patients=6 | median 0.90 min 0.90 max 2.60 n_with_TMB 3
+  T4 label distribution: {'Round Cell Sarcoma, Other': 3, 'Dedifferentiated Liposarcoma': 1, 'Pleomorphic Liposarcoma': 1, 'Uterine Leiomyosarcoma': 1}
+
+### lookup 5b (study-A SV-called samples: panel / sample type / purity / missing-TMB audit) and study-B label concordance (run inline 2027-01-02; output transcribed verbatim below)
+T1 P-0003486-T01-IM5 {'GENE_PANEL': 'IMPACT410', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Unknown', 'CVR_TMB_SCORE': None, 'MUTATION_COUNT': None, 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '60', 'SAMPLE_COVERAGE': '574'}
+T1 P-0004772-T01-IM5 {'GENE_PANEL': 'IMPACT410', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Extremity', 'CVR_TMB_SCORE': None, 'MUTATION_COUNT': None, 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '80', 'SAMPLE_COVERAGE': '716'}
+T1 P-0027224-T01-IM6 {'GENE_PANEL': 'IMPACT468', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Unknown', 'CVR_TMB_SCORE': None, 'MUTATION_COUNT': None, 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '30', 'SAMPLE_COVERAGE': '291'}
+T1 P-0038698-T02-IM6 {'GENE_PANEL': 'IMPACT468', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Unknown', 'CVR_TMB_SCORE': '0.9', 'MUTATION_COUNT': '1', 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '50', 'SAMPLE_COVERAGE': '424'}
+T1 P-0040316-T02-IM6 {'GENE_PANEL': 'IMPACT468', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Unknown', 'CVR_TMB_SCORE': '0.9', 'MUTATION_COUNT': '1', 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '70', 'SAMPLE_COVERAGE': '723'}
+T1 P-0043486-T01-IM6 {'GENE_PANEL': 'IMPACT468', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Thoracic', 'CVR_TMB_SCORE': '0', 'MUTATION_COUNT': None, 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '80', 'SAMPLE_COVERAGE': '570'}
+T2 P-0004473-T01-IM5 {'GENE_PANEL': 'IMPACT410', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Trunk', 'CVR_TMB_SCORE': '1', 'MUTATION_COUNT': '1', 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '60', 'SAMPLE_COVERAGE': '844'}
+T2 P-0038411-T01-IM6 {'GENE_PANEL': 'IMPACT468', 'SAMPLE_TYPE': 'Primary', 'PRIMARY_SITE': 'Unknown', 'CVR_TMB_SCORE': '0', 'MUTATION_COUNT': None, 'MSI_TYPE': 'Stable', 'TUMOR_PURITY': '60', 'SAMPLE_COVERAGE': '634'}
+RCS other: MUTATION_COUNT present 16 CVR_TMB present 21 ; both absent: 14
+
+study B: CIC-SV records by provider label: {'Uterus Endometrial Stromal Sarcoma': 2, 'Sarcoma, NOS': 9, 'Leiomyosarcoma': 6, 'Osteosarcoma': 4, 'Angiosarcoma': 2, 'Undifferentiated Pleomorphic Sarcoma': 3, 'Myxoid Liposarcoma': 3, 'Well-Differentiated Liposarcoma': 2, 'Solitary Fibrous Tumor': 2, 'Inflammatory Myofibroblastic Tumor': 1, 'Alveolar Rhabdomyosarcoma': 1, 'Ewing': 2, 'Uterus Leiomyosarcoma': 2, 'Chondrosarcoma': 1, 'Desmoplastic Small Round Cell Tumor': 1}
+study B: URC/EL samples with any CIC SV record: 0 of 58 ; Ewing samples with any CIC SV record: 2 of 295

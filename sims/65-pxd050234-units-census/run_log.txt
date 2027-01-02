@@ -1,0 +1,88 @@
+================================================================================================
+Sim 65 -- independent-units census of PRIDE PXD050234 (Ewing proteome)
+Night 23, 2027-01-02.  Orchestrator, main thread.
+================================================================================================
+
+DECLARED BEFORE THE RUN (ADR-0030):
+  estimator            counting distinct values; no statistic, no threshold, no pseudocount
+  run -> sample        strip trailing _CV<d>_<d>[_<d>]ng.raw  (a STRING OPERATION on file
+                       names, NOT a claim about submitter intent)
+  sample -> donor      first Ews<digits> group.  ⚠⚠ AN INFERENCE, NOT A READING -- the SDRF
+                       has NO patient/donor/subject column at all.  [VERIFY].  Reported as
+                       an UPPER BOUND on independence, never as a patient count
+  K-65-A1 bar          units factor >= 1.5
+
+------------------------------------------------------------------------------------------------
+K-65-G0  ADEQUACY GATE -- evaluated FIRST (ADR-0034)
+------------------------------------------------------------------------------------------------
+  sha256 recomputed from the bytes on disk : 86e6a0ae38620f0c5ff76200ab14b838e43ba4c1af5dc4392fc7f331f6970dbd
+  bytes on disk                            : 255582
+  Content-Length reported by a SEPARATE HEAD: 255582
+  byte equality                            : PASS
+  required column `comment[data file]` present: PASS
+  ⚠ The confounder this clause exists for, and it WAS LIVE in this session: the PRIDE v2
+    `files/byProject` endpoint returned HTTP 200 with ZERO BYTES, twice, and night 22
+    recorded a 200 carrying a catalogue default and a 200 carrying a JavaScript shell.
+    A 200 is not an answer.
+
+  => K-65-G0 PASSES 2/2
+
+------------------------------------------------------------------------------------------------
+K-65-A1  are the independent units materially fewer than the rows?
+------------------------------------------------------------------------------------------------
+  RUNS (rows in the SDRF)                      : 332
+  distinct `source name` values                : 332
+  COLLAPSED SAMPLES (CV suffix stripped)       : 179
+  DONOR PREFIXES (Ews<digits>, INFERRED)       : 74
+  base samples with no Ews<digits> key         : 0
+  runs per collapsed sample                    : {1: 26, 2: 153}
+  collapsed samples per donor prefix           : {2: 16, 5: 5, 8: 2, 3: 15, 1: 30, 4: 4, 6: 1, 9: 1}
+  factor runs / samples                        : 1.8547
+  factor runs / donor prefixes                 : 4.4865
+
+  => K-65-A1 FIRES (4.4865 vs bar 1.5)
+  ⚠ Per the confounder clause, ALL THREE counts are quoted together so a reader who
+    rejects either collapse can still see the count they reject.
+
+------------------------------------------------------------------------------------------------
+K-65-B1  is the disease annotation usable for cohort selection?
+------------------------------------------------------------------------------------------------
+      332  characteristics[disease] = 'not available'
+  runs carrying a usable disease value         : 0/332 = 0.0000
+
+  => K-65-B1 FIRES
+     PRE-COMMITTED VERDICT: THIS ANNOTATION FILE cannot be used to select a disease
+     cohort.  ⚠⚠ It does NOT say the disease is unknown -- the project title names it
+     (`Proteomic landscapes of Ewing sarcoma…`) and the annotation layer is a different
+     artifact from the submission.
+
+  ⚠⚠ ADDITIONAL, UNPLANNED AND NOT UNDER ANY CRITERION (ADR-0025 §1): the organism-part
+     field.  It is reported because it is plainly wrong and because anything quoting this
+     file must carry the note, exactly as GSE218036's THYMIC-metadata defect does.
+         332  characteristics[organism part] = 'adipose tissue'
+         332  characteristics[cell type]     = 'not applicable'
+
+------------------------------------------------------------------------------------------------
+K-65-C1  do the SDRF's own replicate fields contradict its own file names?
+------------------------------------------------------------------------------------------------
+  comment[technical replicate]                 : {'1': 332}
+  characteristics[biological replicate]        : {'1': 332}
+  collapsed samples carrying >= 2 runs         : 153
+
+  => K-65-C1 FIRES
+     PRE-COMMITTED VERDICT: the replicate fields cannot be taken at face value.
+     ⚠⚠ It does NOT say the submitters mislabelled anything -- two runs of one sample
+     at two compensation voltages may not be 'technical replicates' in their sense, so
+     this may be a VOCABULARY mismatch rather than an error.
+
+------------------------------------------------------------------------------------------------
+WHAT WAS NOT DOWNLOADED, AND IT IS HALF THE RESULT
+------------------------------------------------------------------------------------------------
+  search_output.7z  =  3,220,172,683 bytes (3.22 GB), last modified Wed, 31 Dec 2025 06:11:24 GMT
+  ⚠⚠ The processed DIA-NN search output EXISTS and is IDENTIFIED -- and it is 3.22 GB in a
+     7z archive.  The handoff has called this item 'concrete and cheap' for FOUR NIGHTS.
+     It is concrete.  It is NOT cheap, and that mis-scoping is why four nights passed.
+  ⚠ So the HLA/B2M/TAP1/PSMB8/PSMB9/NLRC5/PRAME coverage question that `K1` actually asks
+    remains a COVERAGE GAP and is NOT answered here (ADR-0026).  Nothing in this sim reads
+    a single protein abundance.
+
