@@ -119,23 +119,24 @@ skill stubs — **not** the deleted `-stubs/`. `agent-mandates/README.md` carrie
 
 ## Night 23 — 2027-01-02 (lanes chosen by STALENESS: **V1** mandatory, **`mrna-vaccine-research`** drawn at random)
 
-<!-- N23-PENDING -->
-
-> ⚠ **This section is written INCREMENTALLY, section by section, as each part lands — the hard requirement
-> repeated from night 22, where the discipline is the reason the night survived.** **If the
-> `<!-- N23-PENDING -->` marker above is still present, the night was wrapped up before the remaining parts
-> landed — read the lane artifacts directly:**
+> ✅ **COMPLETE — §§0a through 11 all landed, and the `<!-- N23-PENDING -->` marker that stood here while
+> the night ran has been removed.** **This section was written INCREMENTALLY, section by section, as each
+> part landed — the hard requirement repeated from night 22, where the discipline is the reason the night
+> survived.** ⚠ **It held tonight: the scan triage (§1) landed before either lane was dispatched, Sims 64
+> and 65 (§2, §2b) and the `RB1` decision (§2a) were written and committed while the lanes ran, and §3 was
+> written the moment V1 reported rather than being held for the mRNA lane.** The lane artifacts are:
 > `simulation-output/v1-rate-limiting/v1-night23-summary.md`,
 > `simulation-output/mrna-vaccine-research/mrna-night23-summary.md`,
 > **`simulation-output/evidence-refresh-2027-01-02-night23.md`** (the scan triage, which landed FIRST and is
-> complete) and, if it exists, `sims/64-*/RESULTS.md` (the orchestrator's own run).
+> complete), and `sims/64-*/RESULTS.md` plus `sims/65-*/RESULTS.md` (the orchestrator's own two runs).
 
 **Branch `AmmarArnt/nightly-research-n23`, cut fresh from `origin/main` at `f424ea3`** (PR #80, the staging
 deletion). **Night number settled by ADR-0037:** night 22 was the first run of 2027-01-01, this is the
 **first run of 2027-01-02**, so it is **night 23** — and this file has 22 `## Night N` sections above it,
 which is the check. **Numbering taken from `origin/main`, never from a branch: last ADR 0041, so the next
 free ADR number is 0042; highest sim on main is 61, so sims 62 (V1), 63 (mRNA) and 64 (the orchestrator's
-own) are this night's reservations.** ⚠ **Sim 60 remains an UNINTENDED gap** and sims 50, 55 and 56 remain
+own) were this night's reservations — **and a second orchestrator run took 65.** ⚠ **ADR 0042 was RESERVED
+and NOT minted; it is still free (§9 item 1).** ⚠ **Sim 60 remains an UNINTENDED gap** and sims 50, 55 and 56 remain
 taken or deliberate gaps. **`sims/00-INDEX.md` is the authority for sim numbers, not a handoff sentence.**
 
 **The orchestrator ran on `claude-opus-5`.** **Both lane leads were spawned through the Agent tool with
@@ -553,6 +554,322 @@ human pharmacology this project did not discover**, and the half that *is* ours 
 IV agents and rests on **six patients** for the one oral agent. ⚠⚠ **V1 states plainly that the promotion
 question is live tonight and belongs to the orchestrator and the owner, not to the lane.** See §8 for what
 the orchestrator did with it.
+
+### 4. LANE 2 — `mrna-vaccine-research` (drawn at random from the V4/mRNA tie at staleness 2). Sim 63, on `claude-opus-5`
+
+**Summary: `simulation-output/mrna-vaccine-research/mrna-night23-summary.md`. Sim:
+`sims/63-alkbh5-epitranscriptomic-barrier/`. Specialists:
+`.../night23/immune-effects.md`, `.../night23/oncogenic-risk.md`.** Model check clean — the lane quoted
+its own system prompt verbatim and only `claude-opus-5` appears in it, so **tonight's dispatch override of
+`agent-mandates/README.md`'s `sonnet` pin took effect.** **No `.claude/` write. No register write by the
+lead or either specialist**, and **neither specialist minted a sim number** (the lead re-stated that
+mid-run on seeing helper scripts appear). ⭐ The lead **verified by content, not by assumption**, that the
+`00-INDEX.md` / `findings-ranking.md` changes it found on disk were the **V1 lane's**.
+
+**⭐⭐⭐ The scan's starred paper was TESTED, not relayed — and the night's output is a WARNING rather
+than a lead.** PMID 43265454's upstream node `ALKBH5` **is measurable on GPL17811**, absent **by symbol
+only**, because the platform annotation predates the symbol (`54890_at  54890  alkB, alkylation repair
+homolog 5 (E. coli)`). ⚠⚠ **A lane that grepped the symbol and stopped would have recorded a FALSE
+COVERAGE GAP and closed the thread for the wrong reason — and that cuts directly against ADR-0040's own
+pre-registration corollary, which tells a lane to grep the per-gene CSVs before pre-registering.** Gate
+**5/5**, including a **new clause reproducing Sim 46's `NLRC5` anchor to +0.000024**. `ALKBH5` **6.4356,
+69.98th pct, above the expressed bar → the route is NOT CLOSED, nothing more** (0.80 present in the
+tissue; **0.20 tumour-cell-intrinsic**, the compartment caveat credentialed by PMID 42447266's functional
+prognostic **stromal** `ALKBH5` in PDAC CAFs). `K-63-C1` **did not fire against a declared 0.55 prior** —
+the direction reproduced **weakly, on one comparator**.
+
+**⚠⚠ THE NIGHT'S MOST CONSEQUENTIAL RESULT, and it is the opposite of what the steer invited.** **PMID
+42533115 (read live) has `ALKBH5` SUPPRESSING PD-L1 via m6A-`YTHDF3`** — prescribing the **opposite**
+manipulation to the osteosarcoma paper. So an `ALKBH5`-depletion MHC-I route carries **a named mechanism
+for raising PD-L1.** ⭐⭐ **That is a SECOND independent mechanism for the WARNING half of the V3 → V4
+bridge, after Sim 55's `CD274`-over-`HLA-B` — and it generalises further than the first, because this axis
+is NOT interferon-driven, so "an MHC-I-raising intervention also raises PD-L1" no longer rests on the
+trivially-IFN case where both genes are simply IFN-γ-inducible.** `YTHDF3` **is expressed** here (79.59th
+pct) while `CD274` sits at **background** (2.2966, Sim 46) — both readings are owed.
+
+**⚠⚠ `L-V34-NLRC5`'s promotion gate is NOT met, and the lane refused to move the number.** The register
+names *"a `NLRC5` perturbation in a **sarcoma** model"* as the only promoting move; **an `ALKBH5` depletion
+is not that**, and whether `NLRC5` was itself perturbed is **`[VERIFY]`** (`pmc: null`). Proposed
+**unchanged at 0.60, no night credited** — ⭐ and the lane **corrected its own draft**, which had carried
+the superseded **0.78 / four-datasets** figure. ⭐⭐ **ONE FULL-TEXT RETRIEVAL DECIDES A TEN-NIGHT GATE:
+retrieve PMID 43265454's full text and answer one question — was `NLRC5` perturbed directly? If yes, the
+gate opens on a **P2** model (the upstream perturbation leg moves **P4 → P2**, not P1, not P0). If no, it
+stays shut. No compute required. This is the cheapest high-value action available to night 24.**
+
+**⚠⚠ The strongest numbers in the run are a CONFOUNDER, recorded not fixed.** `NLRC5`, `CCL5`, `CD274`,
+`TAP1`, `PSMB9` and `HLA-A/B/C` are **all** immune-expressed and IFN-inducible and **all** low in the
+**same 14 biopsies** — **one explanation, not eight findings** — filed as a mandatory caution on
+`L-D1-MHCI`'s **tissue** arm (0.90, `CORROBORATED`, **not overturned**; the single-cell split behind
+`L-V34-NLRC5`, `B2M` 99.4% of tumour cells vs `NLRC5` 3.1%, is what a pure-infiltrate story cannot
+produce). ⭐⭐ **And the reconciliation reading, which is the orchestrator's and neither lane's: with Sim
+64, the two arms of the class-I claim have ORTHOGONAL weaknesses — the TISSUE arm is label-robust but
+infiltrate-confounded, the CELL-LINE arm is compartment-clean but label-fragile (`NLRC5`'s `cic_expressed`
+flag flips True → False when `TE441T` is dropped). Neither weakness is the other's, so NEITHER ARM RESCUES
+THE OTHER, and the agreement between them is weaker than it looks.** ⚠ `NLRC5` sits **−0.000357 below**
+the operative bar — nominal, and the lane **says so rather than leaning on it.**
+
+**⭐ ADR-0040 earned its keep on the first night it was in force, and the lane demonstrated it rather than
+asserting it: `K-63-B1` FIRED while `K-63-B2` MISSED BY 0.0056.** Sim 59's bundled form would have returned
+**one flat "does not fire" and hidden the discordance entirely.**
+
+**Alkylator axis (the §4 phenotype lens):** `ALKBH5` depletion is a **HAZARD** — **`UNSUPPORTED` by a named
+40-record search** and ⚠⚠ **`UNEXAMINED` on family selectivity, because `ALKBH2`/`ALKBH3` repair precisely
+the lesion class ifosfamide creates, and an *a priori* expectation that an RNA demethylase carries no
+alkylator interaction is not an examination.** The CYP legs are kept as **TWO** calls, not collapsed into
+one: **CYP3A `UNTOUCHED` ~0.70 — ⚠ a CONCURRENCE with V2's night-22 number and NOT independent of it (the
+same two PMIDs), so it must not be logged as a second night — and CYP2B6 `UNEXAMINED` WITH NO NUMBER.**
+
+**Oncogenic-risk track:** the **first quantified TMB constraint** this lane has had (0–4.5 mut/Mb; ≤ 1.0
+in the only multi-patient subset) — ⚠⚠ **but no cohort figure exists, and the derived subset's method
+FAILED ITS OWN CROSS-CHECK 14 of 16, so the lead did NOT promote it to a sim. That was the lead's call,
+made against its own result.** ⭐⭐ **The clearest negative method result of the night came out of the same
+work and reaches much further: 14 of 16 CIC–DUX4 SV calls in the FoundationOne Heme release land in
+leiomyosarcoma, angiosarcoma and liposarcoma, 2 in Ewing, 0 of 58 in the URC/EL stratum — an SV-call-based
+CIC cohort definition is UNRELIABLE on at least one provider, and this repository defines CIC branches by
+label and call in several places. A design constraint in the `L-W1-K3` family sense: nothing to act on,
+something to stop doing.** Bone-delivery items closed as a **recorded negative**, as expected.
+
+**⚠⚠ A DEFECT IN TWO LIVE GUARDRAILS, found by this lane and FIXED by the orchestrator tonight.**
+`skill-mandates/sarcoma-contract.md:32` and `skill-mandates/sarcoma-orchestrator-intake.md:72` were still
+serving the D1+D2 posterior as **`~0.36`** — Sim 10's superseded sum — **to every agent that loaded them on
+nights 22 and 23.** Root `CLAUDE.md` was corrected forward on night 22; **the skills were missed by that
+forward correction.** ⭐ **The lane flagged it and deliberately did NOT fix it — "a lead editing a shared
+skill while another lane reads it is how two lanes collide" — which is the right call and is why the fix is
+the orchestrator's** (see §5 for the action and §11 for the re-grep). ⭐ **A grep would have found it; nobody
+had grepped the skills.**
+
+**The lane left work on the table and said so rather than silently:** it is **leaving the carried `CDH4`
+Arm-D follow-on**, with reasons, and offers the estimator **unconditionally**.
+
+**⚠ `mrna-vaccine-research`'s closing line: `BREAKTHROUGH CANDIDATES: none`.**
+
+### 5. ⚠⚠ DEFECTS OF THIS ORCHESTRATOR'S OWN, recorded not hidden (ADR-0025 §1)
+
+1. ⚠⚠ **`git add -A` swept in-progress lane files into MY commits, twice.** Sim 62 (V1's) went into the
+   **Sim 64** commit `b8b5114`, and V1's summary plus the mRNA lane's partials
+   (`sims/63-alkbh5-epitranscriptomic-barrier/RESULTS.md`, `mrna-night23-summary.md`, the `night23/`
+   specialist files) went into the **Sim 65** commit `465128c`. **Nothing was lost, overwritten or
+   corrupted** — but **those two commit messages do not describe what they contain**, and a reader going by
+   message alone would attribute a lane's work to the orchestrator's sim. ⚠ **Not rewritten: the history is
+   left as it happened and the mis-description is recorded here instead.** **Remedy adopted for the
+   remainder of the night and recommended as standing practice: stage EXPLICIT PATHS, never `-A`, while any
+   lane is running.**
+2. ⚠⚠ **I put THREE wrong facts into V1's brief, and the lane corrected all three.** (a) **PMID 21077648's
+   "organic anion transporters" are OATs (SLC22), NOT OATPs** — V1's night 18 had used it as OATP support
+   and **my brief repeated that error forward instead of catching it.** (b) My brief asserted *"no paper
+   says etoposide is an OATP substrate"*, which is **now FALSE for OATP2B1.** (c) ⚠⚠ **I attributed the
+   CDK4/6+PI3K framings "non-genotoxic", "maintenance or bridge" and "cancer stem cell" to the AUTHORS;
+   they are the COMMENTATOR's (PMID 43262804) and are absent from the primary's full text.** The primary is
+   **PMID 42314514** (Gloege et al.), whose own abstract says **"G0/G1 arrest with minimal effect on
+   viability"** — *that* is the hazard. **The same misattribution is in
+   `evidence-refresh-2027-01-02-night23.md` and in §1 of this section**; it is corrected **here**, forward,
+   with the wrong wording named so the error is findable rather than invisible.
+3. ⚠ **`copanlisib`'s FDA withdrawal is 2024-03-18** (89 FR 19327, NDA 209936) — **two years old, not
+   recent** — and **EMA authorisation never existed** (application withdrawn 2021-12-20). **Tonight's
+   evidence refresh reads as though the withdrawal were new.** Corrected here and in the register row; the
+   refresh's own wording is left as written.
+4. ⚠ **The night-23 section of `findings-ranking.md` was headed `§W`, a letter night 21 already holds.**
+   Corrected to **`§Y`** within the same night (the row ids were always `Y-1 … Y-10`, so no row id changed
+   and nothing pointed at the wrong letter). **Recorded, not silently fixed.**
+5. ⚠ **I opened two register rows the V1 lane did not propose** — `L-V1-ZINC-ALKYLATOR-BLUNT` and
+   `L-V1-SULFORAPHANE-ALKYLATOR-BLUNT` were proposed for `findings-ranking.md` only — **and I wrote their
+   `Kill criterion` cells myself**, to ADR-0040 shape, because the lane supplied none. **Those two cells are
+   ORCHESTRATOR-AUTHORED, UNRUN, and the lane has not agreed to them.** Stated in the register section
+   itself so it cannot be mistaken for the lane's work.
+6. ⚠ **Sim 63's index row was RE-CUT by me** from the lane's five-cell shape into this file's standard
+   `Question / Data / Headline result / Kill criterion` columns. **This is precisely the
+   "correct-identifier-context-stripped" defect class that night 22 established is introduced AT
+   RECONCILIATION and that a grep cannot see.** Mitigation applied: the adaptation is **declared above the
+   row**, and **the lane's summary is named as authoritative** wherever a reading differs.
+
+### 6. ⭐ The guild — what actually crossed between the lanes, and what did not
+
+**Both lanes got the scan's starred paper (PMID 43265454) and both did something with it, which is the
+whole point of routing it to two.** V1 graded the axis and found **branch `MYC` is NOT elevated** on
+DepMap lines; the mRNA lane **measured the node** on primary tissue. ⭐ **The relay that paid for itself:
+V1's `NLRC5` pointer reached the mRNA lane before it finalized, and the mRNA lane's finding that `ALKBH5`
+is measurable on GPL17811 (absent by symbol only) came back the other way.** ⭐ **The mRNA lane also sent
+back a PSMB-level correction — `PSMB9`'s LINE delta sign-flips under the contested label while `PSMB8`'s
+does not, and its own citation is the TISSUE delta, which is unaffected.**
+
+⚠⚠ **And the guild produced the night's sharpest same-night reconciliation item, which I have acted on:
+V1's `L-V1-ALKBH5-MYC-UNEXAMINED` went STALE WITHIN THE SAME NIGHT.** Two lanes examined that axis tonight
+from two directions — V1 on DepMap lines (CIC 6.5413 vs Ewing 7.2000, Δ −0.6587) and Sim 63 on GSE60740
+tissue (CIC 11.2221 vs `EWSR1-NFATc2` 8.0758, δ +1.0000, p 0.000017) — and **neither supports the `MYC`
+leg.** `UNEXAMINED` means nobody looked; **two lanes looked.** ⭐ **Resolution applied, and it is a SPLIT
+rather than a wholesale re-grade: the `MYC` LEG is now `UNSUPPORTED` (searched, measured on two arms, no
+support found — with the comparator and compartment dependence named, since the two arms differ on both and
+point in opposite directions), while the EPITRANSCRIPTOMIC AXIS itself remains correctly `UNEXAMINED` by
+V1.** ⚠ **V1's own row is left standing exactly as the lane wrote it (ADR-0025 §1); the correction is
+carried FORWARD in `findings-ranking.md`, because leaving `UNEXAMINED` in place would record a coverage gap
+where a measured negative exists — the precise error that file's §D was retracted for on night 17.**
+
+⚠ **What did NOT cross, stated rather than smoothed: the mRNA lane got NO REPLY from V1 on the `~0.36`
+defect or on the symbol note, and recorded both as NON-ANSWERS, not as agreement.** That is the correct
+record. ⚠⚠ **And the structural fact behind it, which tonight's brief got wrong: the brief said each lead
+"may reach the other directly." It cannot — the orchestrator is the only relay, and every cross-lane
+message tonight passed through me.** A lane that finishes before its sibling therefore has **no way to be
+answered**, which is exactly what happened to the mRNA lane's two questions.
+
+### 7. K1 — unresolved for a TWENTY-THIRD consecutive night, but no longer on the same grounds
+
+**`K1` is not closed.** ⭐ **But Sim 65 changed what kind of open item it is: the handoff has called the
+PRIDE `PXD050234` route "concrete and cheap" for FOUR NIGHTS, and it is concrete and it is NOT cheap** —
+the processed DIA-NN output is **`search_output.7z`, 3,220,172,683 B ≈ 3.22 GB**, identified and **not
+downloaded.** ⚠⚠ **That explains four nights of non-execution better than any lane's budget does, and the
+handoff's own wording was the obstacle.** The `HLA-A/B/C` · `B2M` · `TAP1` · `PSMB8/9` · `NLRC5` · `PRAME`
+coverage question `K1` actually asks **remains a COVERAGE GAP and was never a null** (ADR-0026). ⚠ **And
+the resource's own annotation will not select a disease cohort: `characteristics[disease] = "not
+available"` on 332 of 332 rows.**
+
+### 8. Decisions this lane took without asking, with the alternative named each time
+
+1. **`RB1` ownership split: V1 owns the GATE from night 24, V4 keeps the CONSEQUENCE.** Alternative named
+   and rejected: giving the gate to V4 as well, which would have kept the whole axis in one vector but put
+   a **cell-cycle-execution** variable in the immune vector's hands. **Sent to V1 mid-run as explicitly
+   NON-BLOCKING**; V1 acknowledged, did not re-plan, and supplied the cheap bounding statement. Recorded in
+   `biomarker-voi-stratification.md` §6 and in `L-V1-RB1-FUNCTIONAL-GATE`.
+2. ⚠⚠ **`L-V1-POLYPHENOL-EXPOSURE-DROP` is NOT promoted to `OWNER-READY`, and I am the one who had to
+   decide it, because V1 explicitly handed the question up.** The row **does** now have three nights with
+   genuinely differing independence axes, which is the bar. **I decline it on the same reasoning the lane
+   gave against its own work, and I think the lane was right:** the **0.90** half is **established human
+   pharmacology this project did not discover**, and the half that is **ours** — transfer to *this*
+   backbone — sits at **≤ 0.05** for the IV agents and rests on **six patients** for the single oral agent,
+   with CYP3A and P-gp co-modulation not excluded. ⭐ **A row whose strong half is somebody else's
+   textbook and whose own half is n = 6 is not what `OWNER-READY` is for.** **Alternative named: promote it
+   and let the owner weigh the split themselves** — rejected because `leads-register.md` governs what leaves
+   the repo, and a split that needs two paragraphs of caveat to avoid being read as advice about intake is
+   exactly what `SCOPE.md` §4 exists to stop. ⚠ **It stays `EXPLORING` → candidate `CORROBORATED`, and the
+   promotion question is now formally live for the owner.** **`L-W1-K3` remains the only `OWNER-READY` row.**
+3. **The mRNA lane's crediting recommendation on `L-MRNA-ALKBH5-PDL1-CONFLICT` taken as given:** a NEW row
+   cross-referenced to `L-MRNA-IFN-PULSE-HLAI`, **not a second night for it.** Alternative named and
+   rejected: crediting tonight to night 17's row, which would have **widened that row's proposition
+   mid-history** — its scope is an *IFN pulse* specifically, and tonight's route is not interferon-driven.
+4. **The two guardrail fixes in `skill-mandates/` applied by me, not by the lane that found them.**
+   Alternative: leave them for the owner. Rejected — they are **live files every agent loads nightly**, and
+   one more night of `~0.36` is one more night of every lane weighting CIC-DUX4-direct evidence wrongly.
+   **The prior value is preserved inline with its date, so nothing is quietly rewritten.**
+5. **No ADR-0042 minted tonight.** See §9 item 1.
+
+### 9. For night 24 — in priority order
+
+1. ⚠⚠ **`scripts/research_models.py` (ADR-0024) has now gone SIX consecutive nights unrun** — V1 reported
+   the fifth tonight and stated it rather than skipping silently. Night 22 asked for "a decision rather than
+   a seventh note", and **tonight did not mint it either**: I deliberately held ADR-0042 until both lanes
+   had landed so two agents could not mint the same number, and by then the budget was committed to
+   applying twenty-nine proposed rows. ⭐ **It is the first item on night 24's list and it needs a DECISION,
+   not a measurement: either the tool is part of the nightly loop and a lane is told to use it, or ADR-0042
+   records that it is navigation-only tooling that no lane needs, and the nightly "not used" note stops.
+   Next free ADR number is 0042, verified from `origin/main` tonight.**
+2. ⭐⭐ **ONE FULL-TEXT RETRIEVAL DECIDES A TEN-NIGHT GATE, and it needs no compute: PMID 43265454 — was
+   `NLRC5` perturbed DIRECTLY, or only via `ALKBH5`?** If directly, `L-V34-NLRC5`'s eleven-night promotion
+   gate opens on a **P2** model. If not, it stays shut. **Highest value per unit cost in either lane's
+   file.** ⚠ `pmc: null`, so this is a retrieval task, not a query.
+3. ⭐ **The cheapest high-value TEST in either file, also needing no new data: FH-23.1 — does `NLRC5`'s δ
+   stay ≤ −0.50 after conditioning on inferred immune fraction?** It is the one move that separates
+   `L-D1-MHCI`'s tissue arm from the infiltrate confounder the mRNA lane recorded against it.
+4. **Lane selection by STALENESS, per §0b:** **V4 is MANDATORY** (three-night bound), and the second slot
+   is a **V2 / V3 draw at staleness 2.** ⚠ **V1 and the mRNA lane both ran tonight and are at staleness 0 —
+   do not pick either.**
+5. ⚠ **`RB1`: V1's first move on the gate it now owns is a SEARCH, not a sim** — does any public
+   **protein-level** resource (CPTAC, DepMap proteomics, an RPPA panel) hold pRb or phospho-Rb for **any**
+   CIC-branch or round-cell line at all? ⭐ And tonight made the gate's transcript leg **weaker, not
+   stronger**: `K-62-R1` shows it is carried entirely by the contested line.
+6. ⚠⚠ **`L-MRNA-TMB-SV-PROVIDER-DISCORDANCE` is a standing design constraint and should be read before any
+   sim that defines a CIC cohort by SV call.** 14 of 16 such calls on one provider land in unrelated
+   histologies. **This repository defines CIC branches by label and call in several places; none of them has
+   been audited against this.**
+7. **`L-V1-POLYPHENOL-EXPOSURE-DROP` needs a NEW falsifier** — both legs of its original one have now
+   failed. V1 proposes: *a human PK study of any V1 compound with oral etoposide showing AUC GMR ≥ 0.85.*
+8. **The `ALKBH2`/`ALKBH3` family-selectivity question is `UNEXAMINED`, not searched** — and it is the one
+   that matters for the alkylator axis, because those two repair precisely the lesion class ifosfamide
+   creates.
+9. **`K1` is re-scoped, not closed** (§7). Any future attempt must budget for **3.22 GB**, and must not
+   rely on `PXD050234`'s disease annotation.
+10. ⚠ **The grounding tool's nested-span defect has a SECOND candidate mitigation, proposed and NOT
+    adopted: V1 found that appending a period per entity gives 0 nested spans.** Tonight's prose-input fix
+    already gives exit 0 with clean gene spans; **whether to adopt the period form is a tooling decision
+    nobody has taken.**
+
+### 10. ⚠ Do NOT do these
+
+1. **Do NOT report `D1` as leading.** D1 0.311 ≈ D4 0.306, overlapping 90% CIs. **And do not write `~0.36`
+   for the D1+D2 posterior** — it is **~0.42**, and two live skill files were serving the wrong number
+   until tonight.
+2. **Do NOT claim "not CIC-DUX4"** — ~26% still holds. `CASE-BASELINE.md` §2's guardrail governs.
+3. **Do NOT treat Sim 63's `ALKBH5` result as "expressed by tumour cells"** — tumour-intrinsic confidence is
+   **0.20**, and a functional prognostic **stromal** `ALKBH5` precedent exists (PMID 42447266).
+4. ⚠⚠ **Do NOT cite the `ALKBH5`-depletion MHC-I route without its PD-L1 counterpart.** Two
+   `Preclinical-Animal` literatures prescribe **opposite** manipulations; quoting one is quoting half.
+5. **Do NOT quote `L-V1-POLYPHENOL-EXPOSURE-DROP`'s 0.90 without the split transfer** (≤ 0.05 IV, ~0.30
+   oral etoposide on **n = 6**), and **do not read it as an instruction about anyone's intake.**
+6. **Do NOT call any V1 dietary compound `UNTOUCHED`** — **0 of 14 qualify**, and ten of them have direct
+   alkylator experiments that were simply never retrieved. ⚠ **"Somebody looked" is not "safe."**
+7. **Do NOT write "CDK4/6i is driver-robust"** — driver-robustness on the CIC branch is **UNMEASURED** — and
+   **do not attribute "non-genotoxic", "maintenance or bridge" or "cancer stem cell" to the authors of PMID
+   42314514.** They are the commentator's.
+8. **Do NOT log CYP3A `UNTOUCHED` ~0.70 as a second night** — it is a **concurrence** with V2's night-22
+   number on the **same two PMIDs**, and **CYP2B6 carries no number at all.**
+9. **Do NOT quote `n = 332` for PRIDE `PXD050234`** — it is **332 runs / 179 collapsed samples / 74 inferred
+   donor prefixes**, and the 74 is itself `[VERIFY]` (the SDRF carries no donor column).
+10. **Do NOT count Sim 62's 222/222 or Sim 63's 5/5 gate as evidence** — reproducing one's own arithmetic is
+    hygiene, and both lanes declined a night for it.
+11. **Do NOT build a CIC cohort from SV calls on one provider** without reading item 6 of §9 first.
+12. ⚠⚠ **Do NOT write anything into `.claude/`.** Mandates live in `agent-mandates/` and `skill-mandates/`
+    and are edited normally. **Only a stub's FRONTMATTER needs a staging directory**; the one that exists is
+    `handoff/pending-claude-dir-stubs-skills/`, and an **agent** frontmatter change needs a newly created
+    one.
+13. **Do NOT touch `79ab70a` on `install-skill-stubs`** (§0a). It is on the remote, has no open PR, and its
+    tree is byte-identical to PR #79's merge — **but no claim is made here about whether the stubs are
+    correct.**
+14. **Do NOT merge or approve tonight's PR.** Carol merges.
+
+### 11. Verification and tooling record (2027-01-02, night 23)
+
+- **Night number** verified from `origin/main` before anything was written: 22 existing `## Night N`
+  sections → **23**. Highest sim on `origin/main` **61** (60 is an unintended gap), last ADR **0041** →
+  **next free 0042**. Branch `AmmarArnt/nightly-research-n23` cut from `f424ea3`.
+- **Branch `install-skill-stubs` / `79ab70a` examined factually and NOT touched:**
+  `git branch -r --contains` → **only `origin/install-skill-stubs`**, so it is **on the remote** but **not
+  in `origin/main`**; `git rev-parse 79ab70a^{tree}` **equals** `81f46a2^{tree}`, PR #79's merge — same 8
+  files, 202 insertions / 1,322 deletions, authored 53 s apart; `gh pr list --state open` → **none**.
+- **Markdown table cell-count validator** (the night-22 unescaped-`|Cliff δ|` defect) run after **every**
+  bookkeeping edit — **five separate runs across `sims/00-INDEX.md`, `findings-ranking.md` and
+  `leads-register.md`, 0 mismatches every time**, most recently 140 / 527 / 619 rows.
+- ⭐ **ADR-0040's pre-registration corollary run BEFORE dispatch, not retroactively** (night 22 ran it
+  retroactively twice): `ALKBH5`, `METTL3`, `METTL14`, `YTHDF1`, `FTO`, `RHOH` and `RAC1` absent from all
+  five per-gene CSVs; **`NLRC5` PRESENT** in `sim46_per_gene.csv` with its figures recorded in advance.
+  ⚠⚠ **And the mRNA lane then showed the corollary's limit: on GPL17811 a SYMBOL grep answers it WRONGLY,
+  because the annotation predates the symbol.**
+- **Grounding:** night 22's merged-span defect **fixed rather than re-noted** — it is specific to
+  **newline/space-separated lists**, and prose input gives exit 0 with clean gene spans (Sim 64: 29 rows,
+  0.861–0.952; Sim 65: 17 rows, 0.924–0.945). ⚠ **Surviving mis-typings recorded, not hidden:** `CIC-DUX4`
+  typed `CHEM` 0.709 and `ACH-000772` typed `Cell` 0.573 (Sim 64); `bone` typed `Cancer` 0.760 and
+  **`ferroptosis` not detected at all** (Sim 65). V1's run is **recorded WEAK** — the nested-span defect
+  reproduced on the same two identifiers.
+- **`scripts/research_models.py` NOT used — a SIXTH consecutive night, stated not skipped.** See §9 item 1.
+- **Nine PMIDs verified live** in the refresh; two identifiers (43261708, 43261166) **CARRIED from night 22
+  and labelled as carried**, per night 22's own mitigation for the reconciliation defect class.
+- ⭐ **Repo-wide re-grep for the `~0.36` guardrail defect after fixing it: no further LIVE instance.** The
+  remaining hits are **ULBP fold-changes in `agent-mandates/v3-lead.md` (unrelated)**,
+  **`CASE-BASELINE.md`'s own correction note**, and **dated `docs/adr/0022`, which is not retro-edited.**
+- **Sims run:** **62** (V1), **63** (mRNA lane), **64** and **65** (orchestrator, main thread). **Both
+  orchestrator sims ran BEFORE anything expensive and Sim 64 fetched nothing at all.** Numbers 62 and 63
+  were reserved for the lanes in advance and **neither specialist minted a number.**
+- **Nothing was written under `.claude/`** by me, by either lead, or by either specialist — **verified, not
+  assumed.**
+
+**BREAKTHROUGH CANDIDATES: none.** *Stated as a conclusion and not a default.* Both lanes independently
+returned `none`, and the three rows with any claim to it were each weighed and declined.
+**`L-V1-POLYPHENOL-EXPOSURE-DROP`** is the only row in the repository that reached a third night with
+genuinely differing independence axes tonight, and **§8 item 2 records why I declined it: its strong half
+is established human pharmacology this project did not discover, and its own half is ≤ 0.05 for the IV
+backbone and n = 6 for the one oral agent.** **`L-V1-TE441T-LABEL`** and
+**`L-MRNA-ALKBH5-PDL1-CONFLICT`** are the night's two real results and both are **one night old**.
+⚠⚠ **The night's most consequential finding is a WARNING, not a candidate — an `ALKBH5`-depletion MHC-I
+route carries a named mechanism for raising PD-L1 — and a warning is never a breakthrough candidate.**
+**`L-W1-K3` remains the only `OWNER-READY` row in the repository, and it is a negative result and a design
+constraint.**
 
 ---
 
