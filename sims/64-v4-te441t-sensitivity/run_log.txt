@@ -1,0 +1,110 @@
+====================================================================================================
+Sim 64 -- V4's with-and-without-TE441T sensitivity pass (arithmetic on two committed CSVs)
+Night 23, 2027-01-02.  Orchestrator, main thread.  NOTHING FETCHED.
+====================================================================================================
+
+DECLARED BEFORE THE RUN (ADR-0030):
+  estimator              median over CIC line values; contrast cic_median - ewing_median
+  units                  d(log2TPM+1); DepMap 24Q4 ships log2(TPM+1) -- NO pseudocount, NO log applied
+  leave-one-out          med_without_L = median of the other two = their MEAN (a DIFFERENT estimator)
+  EXPRESSED_BAR          1.0  (the operative bar for an expression verdict, ADR-0040)
+  DETECTION_FLOOR        0.1  (reported alongside; never the operative bar)
+  T1 materiality         0.5  (taken from V3's K-58-B1 so the two passes are comparable)
+  extreme-value null     0.6667  (K-64-C1's bar is set ABOVE it, not at it)
+
+  input sim43_per_gene.csv       sha256 817e06f5275f1852...  6842 B
+  input sim43_verdict.json       sha256 c80661f4d1e6f25a...  6076 B
+  input sim46_per_gene.csv       sha256 265676d8eb29c17e...  7680 B
+  input sim46_verdict.json       sha256 a2f2b6c941fb2e60...  38561 B
+
+  sim43 CIC line order, from its OWN verdict JSON: ['TE441T', 'NCCCDS1X1C1', 'NCCCDS1X3C1']
+  sim46 CIC line order, from its OWN verdict JSON: ['ACH-000772', 'ACH-002795', 'ACH-002796']
+  ADR-0033 independent units: 3 lines / 2 PATIENTS -- ACH-000772 = PT-nDp3Xt is the
+  branch's ENTIRE SECOND PATIENT; ACH-002795 and ACH-002796 are both PT-5JIQX7.
+
+----------------------------------------------------------------------------------------------------
+K-64-G0  ADEQUACY GATE -- evaluated FIRST (ADR-0034)
+----------------------------------------------------------------------------------------------------
+  (a)+(b) sim43: 35/35 rows reproduce their own published median at 4 dp, n=3 each
+  (a)+(b) sim46: 27/27 rows reproduce their own published median at 4 dp, n=3 each
+  (c) line order read from each verdict JSON, TE441T/ACH-000772 at index 0: PASS
+  (d) NLRC5 cross-file anchor (sim43 night 18 vs sim46 night 18, different scripts): PASS
+      sim43 [1.4594, 0.433, 1.2928] / ewing 0.8196   vs   sim46 [1.4594, 0.433, 1.2928] / ewing 0.8196
+
+  => K-64-G0 PASSES 4/4
+
+----------------------------------------------------------------------------------------------------
+K-64-A1  does any gene's CIC line median move >= T1 = 0.50 ATTRIBUTABLY to TE441T?
+----------------------------------------------------------------------------------------------------
+  rows scored: 62  (sim43 35 + sim46 27; NLRC5, CD276, PVR,
+  NECTIN2, STEAP1, ULBP2, HLA-A/B/C/E, B2M, TAP1, ACTB, GAPDH, RPL13A, PPIA appear in BOTH,
+  and are scored ONCE PER FILE deliberately -- two scripts, two nights, same question.)
+  genes moving >= 0.5 on TE441T-out at all           : 6
+  of those, ATTRIBUTABLE (TE441T's LOO the largest)   : 5
+  moving >= 0.5 under ALL THREE LOO variants          : 1   <- estimator artefact by the confounder clause
+
+    sim46 PSMB9      published   1.6554 -> without TE441T   0.8420  move  0.8134   largest mover ACH-000772   ATTRIBUTABLE
+    sim46 B2M        published   8.5781 -> without TE441T   9.2286  move  0.6505   largest mover ACH-000772   ATTRIBUTABLE
+    sim43 B2M        published   8.5781 -> without TE441T   9.2286  move  0.6505   largest mover TE441T       ATTRIBUTABLE
+    sim43 CD276      published   7.3598 -> without TE441T   6.8164  move  0.5434   largest mover TE441T       ATTRIBUTABLE
+    sim46 CD276      published   7.3598 -> without TE441T   6.8164  move  0.5434   largest mover ACH-000772   ATTRIBUTABLE
+    sim43 MCAM       published   2.7570 -> without TE441T   2.2287  move  0.5283   largest mover NCCCDS1X3C1  not attributable
+
+  => K-64-A1 FIRES (5 attributable of 62 rows)
+
+----------------------------------------------------------------------------------------------------
+K-64-B1  does any published BINARY verdict cell flip?  (sim43 cic_expressed, branch_absent)
+----------------------------------------------------------------------------------------------------
+  sim43 verdict cells checked: 35 x 2 = 70
+  flips of ANY kind                      : 14
+  flips that WEAKEN a published claim    : 1   <- the material ones
+  flips toward a STRONGER claim          : 13   <- estimator artefact by the confounder clause (with n=2, 'ALL below' has one fewer chance to fail)
+    B4GALNT1   branch_absent    False -> True   artefact   values [4.967168607532628, 1.8237493603082728, 2.533563348214512] vs Ewing median 3.6443
+    B3GALT4    cic_expressed    False -> True   artefact   median 0.9928 -> 1.0584 against bar 1.0
+    ST3GAL5    branch_absent    False -> True   artefact   values [2.933572638261024, 2.356143810225275, 3.23112515787905] vs Ewing median 3.7519
+    ULBP1      branch_absent    False -> True   artefact   values [0.2141248053528473, 1.4750848829487828, 1.3161457422933562] vs Ewing median 2.4390
+    MICA       branch_absent    False -> True   artefact   values [5.258518924711301, 4.611172380044005, 4.133399125417198] vs Ewing median 4.7857
+    PVR        branch_absent    False -> True   artefact   values [3.451540833017832, 3.1811025507537978, 3.070389327891398] vs Ewing median 4.0036
+    MCAM       branch_absent    False -> True   artefact   values [6.710393192170516, 2.75702324650746, 1.7004397181410922] vs Ewing median 3.7614
+    HLA-A      branch_absent    False -> True   artefact   values [2.761285273361619, 2.927896453728821, 2.144046369616707] vs Ewing median 7.8100
+    HLA-B      branch_absent    False -> True   artefact   values [3.319039815562536, 2.0669502439246266, 2.782408564927373] vs Ewing median 4.5463
+    B2M        branch_absent    False -> True   artefact   values [8.393047173175773, 8.578070722276552, 9.87912371941591] vs Ewing median 10.6007
+    TAP1       branch_absent    False -> True   artefact   values [2.5084286525318573, 0.9781956296816516, 3.1009776477248208] vs Ewing median 3.4502
+    NLRC5      cic_expressed    True -> False   WEAKENS   median 1.2928 -> 0.8629 against bar 1.0
+    GAPDH      branch_absent    False -> True   artefact   values [12.084708750728394, 11.331700738520148, 11.504620392403552] vs Ewing median 11.9634
+    CD99       branch_absent    False -> True   artefact   values [9.862234400418624, 8.33199177823206, 8.017977566454508] vs Ewing median 10.0788
+
+  => K-64-B1 FIRES
+
+----------------------------------------------------------------------------------------------------
+K-64-C1  is TE441T the EXTREME value in > 2/3 of genes?  (Sim 58's K-58-C1, re-run on V4)
+----------------------------------------------------------------------------------------------------
+  TE441T is the extreme (max or min) of the three in 49/62 = 0.7903
+  of those, TE441T is the HIGH line in              39/62 = 0.6290
+  null for n=3 is 0.6667; the bar is set ABOVE it
+  median |LOO movement|: TE441T 0.1762   vs   the other two lines 0.2447
+
+  => K-64-C1 FIRES (0.7903 vs 0.6667)
+     Sim 58's comparison, for reference and NOT as a target: 0.8571 extreme, 63/91 = 0.6923
+     high, median |LOO| 0.1196 for TE441T vs 0.2196 for the other lines -- i.e. the contested
+     line moved the figures LESS, because a 3-median ignores extremes.
+
+----------------------------------------------------------------------------------------------------
+NLRC5 -- tonight's headline gene, reported because it is in BOTH files, NOT under a criterion
+----------------------------------------------------------------------------------------------------
+  sim43: CIC values [1.4594, 0.433, 1.2928] (order ['TE441T', 'NCCCDS1X1C1', 'NCCCDS1X3C1'])
+          published median 1.2928, Ewing median 0.8196, delta +0.4732
+          without TE441T: median 0.8629, delta +0.0433, movement 0.4299
+          expressed bar 1.0: published ABOVE, without TE441T BELOW
+  sim46: CIC values [1.4594, 0.433, 1.2928] (order ['ACH-000772', 'ACH-002795', 'ACH-002796'])
+          published median 1.2928, Ewing median 0.8196, delta +0.4732
+          without TE441T: median 0.8629, delta +0.0433, movement 0.4299
+          expressed bar 1.0: published ABOVE, without TE441T BELOW
+
+  *** THE LINE ARM IS NOT THE TISSUE ARM AND MUST NOT BE READ AS ONE.  sim46's PRIMARY
+      TUMOUR arm (GSE60740, 14 CIC-DUX4 vs 7 comparator) gives NLRC5 CIC median 3.6728 vs
+      comparator 5.6331, Cliff's delta -0.8776, p 0.000516 -- DOWN in tissue -- while the
+      LINE arm here is +0.4732 UP against Ewing.  Those are OPPOSITE DIRECTIONS in
+      different material, and no cell line appears in the tissue arm at all, so NOTHING in
+      this script touches the tissue figure. ***
+

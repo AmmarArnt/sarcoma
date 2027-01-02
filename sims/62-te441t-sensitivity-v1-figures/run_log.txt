@@ -1,0 +1,60 @@
+==============================================================================
+Sim 62 -- TE441T sensitivity pass over V1's DepMap CIC-branch figure inventory
+V1 lane | night 23 | 2027-01-02 | claude-opus-5 | NOTHING FETCHED
+==============================================================================
+
+--- K-62-G0 ADEQUACY GATE, evaluated FIRST ----------------------------------
+  sha256 Model.csv: b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa  match=True
+  sha256 OmicsExpressionProteinCodingGenesTPMLogp1.csv: 2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56  match=True
+  labelled rows: CIC=3  Ewing=51
+  reading the expression matrix (506,628,654 B) ...
+  matrix: 1673 models x 19193 genes
+  CIC with expression: 3 lines / 2 patients -> ['TE441T', 'NCCCDS1X1C1', 'NCCCDS1X3C1']
+      ACH-000772  TE441T  PT-nDp3Xt
+      ACH-002795  NCCCDS1X1C1  PT-5JIQX7
+      ACH-002796  NCCCDS1X3C1  PT-5JIQX7
+  Ewing with expression: 24 lines / 23 patients
+  requested genes: 37  absent from matrix: NONE
+
+  wrote sim62_per_gene.csv  (37 genes)
+
+--- K-62-G0 clause (iv): reproduction of Sim 41's published figures --------
+  reproduced 222 / 222 = 1.0000 within +/-0.01
+  K-62-G0 PASS = True
+
+--- K-62-M1 MEDIAN ARM (prior 0.80 that it does NOT fire) ------------------
+  genes where |loo(TE441T)| > 0.5  (EXISTENCE reading, OVERSTATES): 2 of 37 -> ['AURKA', 'MYC']
+  genes where A > 0.5  (PRE-REGISTERED reading): 0 of 37 -> NONE
+  TE441T is the extreme of the three in 33 / 37 genes (89.2%)
+  median |LOO| per line: {'TE441T': 0.1363, 'NCCCDS1X1C1': 0.29, 'NCCCDS1X3C1': 0.2473}
+
+--- ROUTE ARM: per-LINE routes, with and without each CIC line -------------
+  ewing_max(CCNE1) = 4.5466   ewing_min(RB1) = 2.1408
+  TE441T         E=True  R=True  6=False n_routes=2   [R split: floor=False belowmin=True]
+  NCCCDS1X1C1    E=True  R=False 6=True  n_routes=2   [R split: floor=False belowmin=False]
+  NCCCDS1X3C1    E=True  R=False 6=True  n_routes=2   [R split: floor=False belowmin=False]
+  Ewing lines firing each route, of 24: {'E_cyclinE_bypass': 1, 'R_rb1_loss': 1, '6_cdk6_absent': 5}
+  routes fired by >=1 CIC line, ALL THREE present: ['E_cyclinE_bypass', 'R_rb1_loss', '6_cdk6_absent'] (count 3)
+  drop TE441T         -> fired ['E_cyclinE_bypass', '6_cdk6_absent']  lost ['R_rb1_loss']  (n_lost=1, lines firing >=2: 2/2)
+  drop NCCCDS1X1C1    -> fired ['E_cyclinE_bypass', 'R_rb1_loss', '6_cdk6_absent']  lost NONE  (n_lost=0, lines firing >=2: 2/2)
+  drop NCCCDS1X3C1    -> fired ['E_cyclinE_bypass', 'R_rb1_loss', '6_cdk6_absent']  lost NONE  (n_lost=0, lines firing >=2: 2/2)
+
+--- K-62-R1 --------------------------------------------------------------
+  routes lost by dropping TE441T: 1 (['R_rb1_loss'])
+  routes lost by dropping each other line: [0, 0]
+  K-62-R1 FIRES = True
+
+--- K-62-R2 --------------------------------------------------------------
+  remaining lines firing >=2 routes: 2 / 2   K-62-R2 FIRES = False
+  floor-limited (route 6 contributes): True
+
+--- K-62-S1 SLFN11 provenance clause (no kill threshold) ------------------
+  description: records both SLFN11 CIC medians so any future claim on this branch STATES WHICH VALUE IT USES AND WHY. Retracts nothing.
+  cic_median_all3: 0.275
+  cic_median_without_TE441T: 0.4658
+  TE441T_own_value: 0.275
+  median_is_TE441T_own_value: True
+  ewing_median: 6.5116
+  per_line: {'TE441T': 0.275, 'NCCCDS1X1C1': 0.0286, 'NCCCDS1X3C1': 0.903}
+  is_a_sim41_figure: False
+  source_of_the_question: Sim 58 (night 22, V3 lane)

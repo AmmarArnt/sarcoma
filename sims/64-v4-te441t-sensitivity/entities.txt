@@ -1,0 +1,38 @@
+# Sim 64 — biomedical entities named in this sim.
+#
+# ⚠ GROUNDING NOTE (night 23): night 22 found, independently in two agents, that
+# `scripts/openmed_ner.py` produces MERGED SPANS and mis-typings when fed a newline- or
+# space-separated entity list. This sim therefore fed it PROSE instead of this list —
+# `--team orchestrator --text-file <prose>` — and the merged-span defect did NOT recur:
+# exit 0, 29 rows, every gene span clean and typed `Gene_or_gene_product` at 0.861–0.952.
+# That is a fix for the reproducible defect night 22 asked to have fixed rather than re-noted.
+# ⚠ ONE mis-typing survives and is recorded, not hidden: `CIC-DUX4` is typed `CHEM` at 0.709
+# by the second model, and `ACH-000772` is typed `Cell` at only 0.573.
+# ⚠ Grounding is NEITHER fact-checking NOR tiering (CLAUDE.md §5). No score here is evidence.
+NLRC5
+B2M
+TAP1
+PSMB8
+PSMB9
+CD276
+STEAP1
+MCAM
+PVR
+NECTIN2
+ULBP2
+B3GALT4
+HLA-A
+HLA-B
+HLA-C
+HLA-E
+MHC class I
+antigen presentation
+immunoproteasome
+enhanceosome
+TE441T
+ACH-000772
+CIC-DUX4 sarcoma
+Ewing sarcoma
+rhabdomyosarcoma
+ALKBH5
+MYC

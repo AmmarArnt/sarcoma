@@ -287,6 +287,91 @@ thread while the lanes worked. **Cheap verification before expensive simulation.
   returned **0 preprints**. Conference abstracts are out of season. **A nil in five sources is a statement
   about five sources, never about the world** (ADR-0026).
 
+### 2. ⭐⭐ The orchestrator's own run — Sim 64, and it ran BEFORE anything expensive, on ZERO fetches
+
+`sims/64-v4-te441t-sensitivity/` · run in the **main thread**. **This is night 22 §9 priority 1, which that
+night called *"the cheapest open item in the repository"* — and it was cheap to RUN and expensive in
+CONSEQUENCE.** **V4 owns the surface-antigen and class-I axes and V4 is NOT a lane for the third night
+running**, so the orchestrator absorbed it, on the night-20/21/22 precedent for a carried item whose owning
+vector is not dispatched. ⚠ **Ownership, not difficulty, is why it was open.**
+
+**The question:** do V4's published DepMap CIC-branch **LINE** figures depend on DepMap's contested
+`CIC_DUX4` label for `TE441T` / `ACH-000772` — which Cellosaurus (NCIt C3359) and Cell Model Passports both
+call Rhabdomyosarcoma — **and which is the branch's ENTIRE SECOND PATIENT** (`ACH-000772` = `PT-nDp3Xt`;
+`ACH-002795` and `ACH-002796` are **both** `PT-5JIQX7`)? V3 ran the equivalent on night 22 as Sim 58.
+
+- ✅ **`K-64-G0` PASSES 4/4, evaluated FIRST** (ADR-0034): **62 of 62 rows reproduce their own published
+  median at 4 dp with exactly three values each**, the **line order was read from each sim's OWN verdict
+  JSON rather than guessed from column position**, and ⭐ **the one clause that is not a self-check passed
+  too: `NLRC5` appears in BOTH source tables, computed by different scripts on night 18, and the values
+  agree exactly.** ⚠ **Its confounder clause — that a printed-precision disagreement is a different
+  quantity, not a failed reproduction (ADR-0030) — was declared and did not have to be used.**
+- ⭐⭐ **`K-64-A1` FIRES on 3 distinct genes, and the comparison with V3 is the result: `B2M`, `CD276` and
+  `PSMB9` move ≥ T1 = 0.50 attributably, a 6.5% rate against Sim 58's 1 of 91 (1.1%). V4's line panels are
+  ~6× more label-sensitive than V3's.** **T1 was taken deliberately from `K-58-B1` so the two passes are
+  comparable, and the n=3→n=2 estimator change was the named confounder, discharged by a leave-one-out
+  triple over all three lines** — ⚠ **`MCAM` moved 0.5283 and was CORRECTLY NOT COUNTED because another
+  line is the larger mover, which is exactly what that clause is for.**
+- ⭐⭐ **`PSMB9` is the sharpest number in the run and it is a SIGN FLIP: Δ-vs-Ewing `+0.5277 → −0.2856`.**
+  The cause is mechanical and worth stating because it generalises: **one of the three lines sits at
+  `0.0286`, essentially at the declared 0.1 detection floor, so the published median is the mean of the two
+  survivors and falls 0.8134 when one of them is removed.** ⚠ **`B2M` keeps its direction and loses
+  magnitude (Δ −2.0227 → −1.3721; `TE441T` is the LOW line there); `CD276` keeps its direction and loses
+  ~21% (Δ +2.5767 → +2.0332; `TE441T` is the HIGH line) — and night 18 already had to demote a `CD276`
+  claim for an unrelated reason.**
+- ⚠⚠ **`K-64-B1` FIRES on exactly ONE weakening flip of 70 verdict cells — and it is `NLRC5`, the gene
+  tonight's scan made load-bearing, four hours earlier and from a completely different direction.** V4's
+  published *"expressed on the CIC branch"* **line** call is `cic_expressed` **True → False**, median
+  **1.2928 → 0.8629** across the declared 1.0 bar, on values `TE441T 1.4594 / NCCCDS1X1C1 0.4330 /
+  NCCCDS1X3C1 1.2928`. ⚠⚠ **That is COINCIDENCE OF TIMING and is NOT corroboration of anything** — one is a
+  paper about osteosarcoma, the other is arithmetic on three cell lines.
+- ⭐⭐ **The confounder clause did more work here than any other single clause this week.** **14 flips
+  occurred. 13 are `branch_absent` False → True — exactly the direction the clause pre-committed to calling
+  artefacts, because with n = 2 the *"ALL below"* condition has one fewer chance to fail — and one is
+  `B3GALT4` crossing the expressed bar on a move of 0.0656, i.e. marginal on both sides of it.**
+  ⚠⚠ **Without that clause this criterion would have reported fourteen flips and read as "V4's line verdicts
+  collapse without `TE441T`". The honest count is one.**
+- ⚠ **`K-64-C1` FIRES at 0.7903 — but reproduces only HALF of Sim 58's pattern, and the disagreement is
+  reported rather than smoothed over.** `TE441T` is the **extreme** line more often than the n = 3 null
+  (**0.7826** on distinct genes vs 0.6667) but is **NOT predominantly the HIGH line** (**0.6522**, at or
+  below the null, against Sim 58's **0.6923** above it). ⭐ **The reassuring half does reproduce and is still
+  an ESTIMATOR FACT, not reassurance: `TE441T` moves the figures LESS than either other line (median |LOO|
+  0.1762 vs 0.2447) because it is usually the extreme value and a 3-median ignores extremes.** ⚠ **The
+  immune-context-panel-versus-proliferation-panel explanation of the split is a hypothesis this run
+  generated and tested by NOTHING — no proliferation measurement was made. 0.30.**
+- ✅ **V4's PRIMARY-TUMOUR figures need no qualifier from this pass at all: no cell line appears in them, so
+  they are label-independent BY CONSTRUCTION.** ⚠⚠ **Reported as a structural fact and NOT as reassurance**
+  — and the sharpest case is `NLRC5` itself, where **the two arms point OPPOSITE WAYS in different
+  material** (tissue δ **−0.8776** DOWN vs comparator; lines **+0.4732** UP vs Ewing), with the tissue median
+  **3.6728** sitting **one ten-thousandth below** Sim 59's expressed bar of **3.6732**, i.e. **MARGINAL**.
+  **A discordance to report, not to resolve by preferring an arm.**
+- ⚠⚠ **Four unplanned observations are recorded and explicitly NOT scored** (ADR-0025 §1). The one that
+  matters most for how this sim is read: **three of the four Δ-sign flips are HOUSEKEEPING CONTROLS with
+  published deltas of ±0.04** — `ACTB` and `TBP` — **and a sign flip on a quantity already indistinguishable
+  from zero is not information.** It is recorded so nobody later counts four sign flips where there is one.
+  Also: **`PSMB8`, `PSMB9`'s immunoproteasome partner in the same panel, does NOT behave the same way**
+  (movement 0.2450, below T1, largest mover `ACH-002795`) — **so the immunoproteasome pair splits**, with no
+  explanation offered.
+- ⚠⚠ **What it does NOT do, stated in `RESULTS.md` §6 rather than buried: it does not resolve the label
+  (0.35, unchanged), does not drop the line, retracts nothing, and does not verify either source table
+  against the DepMap matrix — Sim 43's `data/` is not committed, so Sim 64 checks each table against ITSELF
+  and against the OTHER, while Sim 58 did the stronger check against the bytes on a different panel set.**
+  **Confidence that any of it changes a therapeutic conclusion in V4: 0.05. It changes which numbers need a
+  qualifier, not which routes are viable.**
+- ⭐ **And one piece of tooling is FIXED rather than re-noted: night 22's reproducible grounding defect is
+  confirmed to be specific to a newline- or space-separated entity list.** Sim 64 fed `openmed_ner.py`
+  **prose** instead — **exit 0, 29 rows, every gene span clean and typed `Gene_or_gene_product` at
+  0.861–0.952, no merged spans.** ⚠ **One mis-typing survives and is recorded, not hidden: `CIC-DUX4` typed
+  `CHEM` at 0.709 and `ACH-000772` typed `Cell` at only 0.573.** ⚠⚠ **Grounding is neither fact-checking nor
+  tiering and no score here is evidence.**
+
+**Ranking and register updated in the same change** (ADR-0009): `findings-ranking.md` §W rows **Y-1 … Y-7**,
+and register rows **`L-V4-TE441T-SENSITIVITY`**, **`L-V4-NLRC5-LINE-LABELCARRIED`** and
+**`L-ORCH-SCAN-FRAMING-DEFECT`** — ⚠ **all three proposed as crediting NO night toward promotion, because
+provenance about our own numbers is not a finding about the disease.** ⚠ **And `L-V4-TE441T-SENSITIVITY` is
+NOT a second night for `L-V3-TE441T-SENSITIVITY`: different panels, different genes, and the two passes
+DISAGREE on half of `K-64-C1` / `K-58-C1`.**
+
 ---
 
 ## Night 22 — 2027-01-01 (lanes chosen by STALENESS: **V2** mandatory, **V3** drawn at random)

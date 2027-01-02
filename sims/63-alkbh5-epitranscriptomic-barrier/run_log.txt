@@ -1,0 +1,130 @@
+========================================================================================
+SIM 63 -- ALKBH5: IS THE OSTEOSARCOMA EPITRANSCRIPTOMIC BARRIER'S UPSTREAM NODE
+          EVEN PRESENT ON THE CIC-DUX4 BRANCH?
+Night 23 (2027-01-02) -- mRNA vaccine research lane
+========================================================================================
+
+Research simulation / hypothesis generation only. NOT medical advice, NOT a
+diagnosis, NOT a testing recommendation, and NOT about any individual
+(SCOPE.md, normative). The unit of analysis is a disease phenotype, never a person.
+
+SOURCE PAPER: PMID 43265454, Sci Adv 2027, doi 10.1126/sciadv.aej2660 --
+  abstract RE-FETCHED LIVE FROM NCBI 2027-01-02, `pmc: null`, FULL TEXT NOT READ.
+  OSTEOSARCOMA IS NOT THIS SUBTYPE (P2, sarcoma; not round-cell, not P0, not P1).
+
+----------------------------------------------------------------------------------------
+ADEQUACY GATE K-63-G0 -- EVALUATED FIRST, BEFORE ANY ALKBH5 NUMBER IS LOOKED AT
+----------------------------------------------------------------------------------------
+
+(i) sha256 RECOMPUTED FROM THE BYTES ON DISK THIS SESSION (fifth recomputation):
+    GSE60740_series_matrix.txt.gz
+      computed 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a
+      expected 710f7a3edc9e0cc0dde55a364d340d1812b8a5ac193da354bff350223957594a   -> MATCH
+    GPL17811_table.txt
+      computed b68b1518cb2e3f13753a9adf3990ff222d6cee014c00203f217d32ab7c257191
+      expected b68b1518cb2e3f13753a9adf3990ff222d6cee014c00203f217d32ab7c257191   -> MATCH
+
+    matrix: 18,960 probesets x 31 samples
+
+(ii) GROUP ASSIGNMENT, from the GEO SUBMITTER's own sample characteristics (ADR-0032):
+     CIC-DUX4 primary tumour biopsies      n_samples = 14  n_patients = 14   (expected 14)
+     EWSR1-NFATc2 primary tumour biopsies  n_samples = 7  n_patients = 7   (expected 7)
+     other samples (cell lines / knockdown, NOT USED) = 10
+     ADR-0033: INDEPENDENT PATIENTS, one biopsy each -- no shared-patient
+     derivatives, unlike the 3-line / 2-patient DepMap CIC branch.
+     >>> THE COMPARATOR IS EWSR1-NFATc2, A D4 SUB-ENTITY. IT IS NOT EWING SARCOMA.
+
+     BACKGROUND FLOOR (choice 3a) = 2.1647  (10th pct of 587,760 probeset x sample values)
+     EXPRESSED BAR    (choice 3b) = 3.6732  (50th pct -- THE OPERATIVE BAR for K-63-A1)
+
+(iii) SIM 56 / 59 ANCHOR REPRODUCTION (tolerance +/- 0.10):
+      floor          computed 2.1647  expected 2.1546  -> OK
+      PRAME          computed 10.6523  expected 10.6523  -> OK
+      MAGEA4         computed 2.6505  expected 2.6505  -> OK
+
+(iv) SIM 46 NLRC5 ANCHOR REPRODUCTION -- NEW TONIGHT (tolerance +/- 0.10):
+      NLRC5 CIC med  computed 3.6728  expected 3.6728  (Sim 46)  -> OK
+      exact delta from Sim 46: +0.000024
+
+(v) MEASURABILITY: probeset `54890_at` for ALKBH5 on GPL17811 -> PRESENT
+    >>> METHOD NOTE: a grep of this platform file for the SYMBOL 'ALKBH5' returns
+    >>> NOTHING. The annotation predates the symbol and reads 'alkB, alkylation
+    >>> repair homolog 5 (E. coli)'. A lane that grepped the symbol and stopped
+    >>> would have recorded a FALSE COVERAGE GAP. Entrez id read from the file.
+
+     GATE K-63-G0: PASS -- claims may be made
+       i_checksums: pass
+       ii_groups: pass
+       iii_anchors: pass
+       iv_nlrc5_anchor: pass
+       v_measurable: pass
+
+----------------------------------------------------------------------------------------
+THE TARGET -- ALKBH5 (the only gene carrying criteria)
+----------------------------------------------------------------------------------------
+  probeset                 54890_at
+  CIC-DUX4 median          6.4356   (percentile rank 69.98 of the pooled distribution)
+  EWSR1-NFATc2 median      6.2194
+  delta (CIC - comparator) +0.2161
+  Cliff's delta            +0.5306
+  Mann-Whitney two-sided p 0.055624
+  vs EXPRESSED BAR 3.6732 -> AT OR ABOVE (margin +2.7624)
+  vs background floor 2.1647 -> at or above
+  per-sample CIC values: 6.3938; 7.0875; 6.6402; 6.3713; 6.4166; 6.6093; 6.5949; 6.4407; 6.1209; 6.5234; 6.4122; 6.4518; 6.4305; 5.5968
+
+----------------------------------------------------------------------------------------
+CONTEXT -- NO CRITERION ATTACHES TO ANY ROW BELOW (choice 5; ADR-0030)
+----------------------------------------------------------------------------------------
+  gene       CIC med  cmp med    delta   cliffs      mwu p     pct  expressed?
+  NLRC5       3.6728   5.6331  -1.9603  -0.8776   0.000516   50.00  no
+  METTL3      9.2015   8.0165  +1.1850  +0.9796   0.000034   91.23  YES
+  METTL14     7.8540   8.4412  -0.5872  -0.6531   0.015858   81.95  YES
+  FTO         7.9216   8.3097  -0.3881  -0.5714   0.037874   82.47  YES
+  YTHDF1      9.6167   9.0483  +0.5684  +0.7347   0.005642   93.27  YES
+  YTHDF2      9.9070   9.5898  +0.3173  +0.5102   0.066684   94.47  YES
+  YTHDF3      7.5654   7.8603  -0.2949  -0.3265   0.254524   79.59  YES
+  MYC        11.2221   8.0758  +3.1463  +1.0000   0.000017   97.83  YES
+  CCL5        3.0614   7.1457  -4.0842  -0.9796   0.000034   44.48  no
+  ETV4       10.6508   7.5316  +3.1191  +1.0000   0.000017   96.68  YES
+
+  ETV4 expectation declared BEFORE the run: Cliff's delta >= +0.50
+  ETV4 observed: +1.0000 -> consistent with the declared expectation
+  (ETV4 is DECLARED CONTEXT and was deliberately NOT made a gate clause -- see the
+   'NOT A GATE CLAUSE, AND WHY' block in the docstring.)
+
+========================================================================================
+PRE-REGISTERED CRITERIA -- EVALUATED AFTER THE GATE, NEVER RE-CUT (ADR-0034/0040)
+========================================================================================
+
+K-63-A1  route-closing. ALKBH5 CIC median 6.4356 vs EXPRESSED BAR 3.6732
+         -> DOES NOT FIRE   (prior 0.20)
+         READING, PRE-COMMITTED BEFORE THE RUN: 'the ALKBH5 route is NOT
+         CLOSED'. NOT 'ALKBH5 is expressed by the tumour cells' and NOT
+         'ALKBH5 is overexpressed'. Bulk tissue cannot assign a transcript to
+         the tumour compartment; ALKBH5 is broadly expressed in stroma,
+         endothelium and infiltrating immune cells; NO DECONVOLUTION IS RUN.
+
+K-63-B1  magnitude half. ALKBH5 Cliff's delta +0.5306 vs bar +0.50
+         -> FIRES   (prior 0.25)
+
+K-63-B2  separability half (SPLIT from B1, not a conjunct). p 0.055624 vs bar 0.05
+         -> DOES NOT FIRE   (prior 0.25)
+
+K-63-C1  the transfer criterion. ALKBH5 Cliff's delta +0.5306 vs no-difference point +0.00,
+         in the SAME 14-vs-7 samples in which NLRC5's delta is -0.8776 (gate-reproduced)
+         -> DOES NOT FIRE   (prior 0.55)
+         READING: ALKBH5 is higher in CIC-DUX4 than in the comparator, which is
+         DIRECTIONALLY CONSISTENT with the osteosarcoma mechanism in ONE cohort
+         against ONE comparator -- never 'ALKBH5 is overexpressed in CIC
+         sarcoma'. The comparator confound is unresolved (see K-63-B1).
+
+========================================================================================
+WHAT THIS RUN DOES NOT CONTAIN
+========================================================================================
+  n CRISPR = 0 . n PROTEIN = 0 . n m6A = 0 . n deconvolution = 0 .
+  No m6A measurement of any kind exists for the CIC branch in any public dataset --
+  that is a COVERAGE GAP (ADR-0026), not a null.
+  The GSE60740 knockdown samples exist and were DELIBERATELY NOT USED (Sim 59's
+  precedent): an Arm-D-style fusion-dependence test is a separate, named follow-on.
+  MHC-I restoration is reported as a TRADE-OFF, never a win: night 21's Sim 55 found
+  CD274 moving over HLA-B on this axis.

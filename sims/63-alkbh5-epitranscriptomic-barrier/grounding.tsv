@@ -1,0 +1,60 @@
+model	label	text	confidence	start	end
+disease_detection_superclinical	DISEASE	osteosarcoma	0.895	134	146
+disease_detection_superclinical	DISEASE	round-cell sarcoma
+Ewing sarcoma	0.824	153	185
+disease_detection_superclinical	DISEASE	cancer-associated	0.953	296	313
+disease_detection_superclinical	DISEASE	pancreatic ductal adenocarcinoma	0.969	325	357
+pharma_detection_superclinical	CHEM	CD274	0.488	67	72
+pharma_detection_superclinical	CHEM	PSMB9	0.746	100	105
+pharma_detection_superclinical	CHEM	N6-methyladenosine	0.961	186	204
+pharma_detection_superclinical	CHEM	ifosfamide
+cyclophosphamide
+doxorubicin
+vincristine
+etoposide	0.889	429	490
+oncology_detection_superclinical	Gene_or_gene_product	ALKBH5
+NLRC5
+METTL3
+METTL14
+FTO
+YTHDF1
+YTHDF2
+YTHDF3
+MYC
+CCL5
+ETV4
+CD274
+HLA-A
+HLA-B
+HLA-C
+B2M
+TAP1
+PSMB9
+HLA-E	0.882	0	111
+oncology_detection_superclinical	Organism	CIC-DUX4	0.357	112	120
+oncology_detection_superclinical	Gene_or_gene_product	EWSR1	0.882	121	126
+oncology_detection_superclinical	Gene_or_gene_product	NFATc2	0.933	127	133
+oncology_detection_superclinical	Cancer	osteosarcoma
+small round-cell sarcoma
+Ewing sarcoma	0.838	134	185
+oncology_detection_superclinical	Gene_or_gene_product	N6	0.770	186	188
+oncology_detection_superclinical	Simple_chemical	6	0.583	187	188
+oncology_detection_superclinical	Simple_chemical	methyladenosine	0.659	189	204
+oncology_detection_superclinical	Gene_or_gene_product	RNA demethylase
+major histocompatibility complex class I
+antigen	0.908	205	269
+oncology_detection_superclinical	Cell	cancer-associated fibroblast	0.862	296	324
+oncology_detection_superclinical	Cancer	pancreatic ductal adenocarcinoma	0.947	325	357
+oncology_detection_superclinical	Gene_or_gene_product	HSF1
+LIF
+IGF2BP3
+TP53
+PD-L1	0.917	358	385
+oncology_detection_superclinical	Cell	cytotoxic T lymphocyte
+natural killer cell	0.855	386	428
+oncology_detection_superclinical	Simple_chemical	ifosfamide
+cyclophosphamide
+doxorubicin
+vincristine
+etoposide	0.868	429	490
+oncology_detection_superclinical	Gene_or_gene_product	interferon gamma	0.899	491	507

@@ -1,0 +1,46 @@
+ALKBH5
+NLRC5
+METTL3
+METTL14
+FTO
+YTHDF1
+YTHDF2
+YTHDF3
+MYC
+CCL5
+ETV4
+CD274
+HLA-A
+HLA-B
+HLA-C
+B2M
+TAP1
+PSMB9
+HLA-E
+CIC-DUX4
+EWSR1-NFATc2
+osteosarcoma
+small round-cell sarcoma
+Ewing sarcoma
+N6-methyladenosine
+RNA demethylase
+major histocompatibility complex class I
+antigen presentation
+enhanceosome
+cancer-associated fibroblast
+pancreatic ductal adenocarcinoma
+HSF1
+LIF
+IGF2BP3
+TP53
+PD-L1
+cytotoxic T lymphocyte
+natural killer cell
+ifosfamide
+cyclophosphamide
+doxorubicin
+vincristine
+etoposide
+interferon gamma
+immunopeptidomics
+lipid nanoparticle
